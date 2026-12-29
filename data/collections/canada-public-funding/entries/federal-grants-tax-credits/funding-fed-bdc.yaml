@@ -1,0 +1,28 @@
+id: "funding-fed-bdc"
+name: "BDC Financing, Advisory & Venture Capital"
+category: "federal-grants-tax-credits"
+jurisdiction: "CA"
+entry_type:
+  - "funding-program"
+url: "https://www.bdc.ca/en/financing"
+summary: "Business Development Bank of Canada (BDC) (Debt / Venture Equity / Advisory, Loans from CAD 10K to CAD 50M+; Venture Capital varies by round): Canada's development bank providing flexible working-capital, equipment, software, and venture financing."
+coverage:
+  scope: "canada-wide"
+access: "free-open"
+status: "active"
+last_verified: "2026-12-28"
+verification:
+  method: "fetched-page"
+  confidence: "high"
+provenance:
+  discovered_via: "open-data-portal"
+  added_by: "eyeeh-ecosystem-importer"
+  added_date: "2026-12-28"
+creators:
+  - "Business Development Bank of Canada (BDC)"
+tags:
+  - "funding"
+  - "federal"
+  - "ca-ca"
+  - "co-investment"
+notes: "Eligibility: Canadian-registered businesses across startup, growth, acquisition, and technology modernization stages. Intake: Continuous rolling applications"

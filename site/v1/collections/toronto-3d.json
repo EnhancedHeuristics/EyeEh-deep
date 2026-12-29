@@ -1703,7 +1703,7 @@
       "related_urls": [
         {
           "label": "Dynamic Web Map",
-          "url": "http://inizicraft.net/torontomap/"
+          "url": "https://inizicraft.net/torontomap/"
         },
         {
           "label": "Community Subreddit (r/MCBuildingToronto)",
@@ -1981,9 +1981,9 @@
       "coverage": {
         "scope": "downtown-core"
       },
-      "access": "free-open",
+      "access": "free-account",
       "status": "active",
-      "last_verified": "2026-12-28",
+      "last_verified": "2026-12-29",
       "verification": {
         "method": "github-api",
         "confidence": "high"
@@ -1994,7 +1994,7 @@
         "added_date": "2026-12-28"
       },
       "repo_url": "https://github.com/rami-maalouf/open-city-streets",
-      "demo_url": "https://opencitystreets.com/toronto",
+      "demo_url": "https://playthe6ix.com/",
       "creators": [
         "Rami Maalouf & contributors"
       ],
@@ -2010,6 +2010,7 @@
         "multiplayer",
         "cn-tower"
       ],
+      "notes": "Free account sign-in is required to launch play sessions on playthe6ix.com.",
       "collection": "toronto-3d",
       "collection_name": "Toronto 3D Index",
       "jurisdiction": "ON",

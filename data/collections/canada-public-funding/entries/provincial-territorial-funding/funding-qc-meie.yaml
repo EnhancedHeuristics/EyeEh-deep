@@ -1,0 +1,27 @@
+id: "funding-qc-meie"
+name: "Québec — Businesses and Self-Employed Workers (MEIE Programs)"
+category: "provincial-territorial-funding"
+jurisdiction: "QC"
+entry_type:
+  - "funding-program"
+url: "https://www.quebec.ca/en/businesses-and-self-employed-workers"
+summary: "Official Government of Québec business portal consolidating provincial financing, innovation grants, export assistance, tax measures, and regulatory guidance for businesses and self-employed workers in Québec."
+coverage:
+  scope: "provincial-territorial"
+access: "free-open"
+status: "active"
+last_verified: "2026-12-29"
+verification:
+  method: "fetched-page"
+  confidence: "high"
+provenance:
+  discovered_via: "open-data-portal"
+  added_by: "eyeeh-ecosystem-importer"
+  added_date: "2026-12-29"
+creators:
+  - "Gouvernement du Québec"
+tags:
+  - "funding"
+  - "provincial"
+  - "qc-ca"
+notes: "Central entry point to Ministère de l'Économie, de l'Innovation et de l'Énergie (MEIE) financial assistance programs and business services."

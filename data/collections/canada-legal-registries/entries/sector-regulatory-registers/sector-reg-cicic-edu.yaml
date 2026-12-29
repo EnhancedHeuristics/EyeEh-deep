@@ -1,0 +1,27 @@
+id: "sector-reg-cicic-edu"
+name: "Directory of Recognized Educational Institutions"
+category: "sector-regulatory-registers"
+jurisdiction: "CA"
+entry_type:
+  - "registry"
+url: "https://www.cicic.ca/"
+summary: "Statutory register by Canadian Information Centre for International Credentials (CICIC) (education-research): Recognized Canadian universities, colleges, CEGEPs, and polytechnics authorized by provincial/territorial governments."
+coverage:
+  scope: "canada-wide"
+access: "free-open"
+status: "active"
+last_verified: "2026-12-28"
+verification:
+  method: "fetched-page"
+  confidence: "high"
+provenance:
+  discovered_via: "open-data-portal"
+  added_by: "eyeeh-ecosystem-importer"
+  added_date: "2026-12-28"
+creators:
+  - "Canadian Information Centre for International Credentials (CICIC)"
+tags:
+  - "regulator"
+  - "ca-ca"
+  - "education-research"
+notes: "Verify degree-granting recognition prior to academic partnerships, research sub-grants, or credential acceptance."

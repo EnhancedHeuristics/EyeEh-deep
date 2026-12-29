@@ -1,0 +1,27 @@
+id: "sector-reg-canadabuys-proc"
+name: "CanadaBuys Federal Procurement & Contract History"
+category: "sector-regulatory-registers"
+jurisdiction: "CA"
+entry_type:
+  - "registry"
+url: "https://canadabuys.canada.ca/"
+summary: "Statutory register by Public Services and Procurement Canada (PSPC) (public-sector): Open federal tenders, standing offers, supply arrangements, and awarded federal supplier contracts."
+coverage:
+  scope: "canada-wide"
+access: "free-open"
+status: "active"
+last_verified: "2026-12-28"
+verification:
+  method: "fetched-page"
+  confidence: "high"
+provenance:
+  discovered_via: "open-data-portal"
+  added_by: "eyeeh-ecosystem-importer"
+  added_date: "2026-12-28"
+creators:
+  - "Public Services and Procurement Canada (PSPC)"
+tags:
+  - "regulator"
+  - "ca-ca"
+  - "public-sector"
+notes: "Use historical contract awards to verify whether a GovTech vendor actively holds federal standing offers."

@@ -1,0 +1,26 @@
+id: "entity-src-corporations-canada-cbca"
+name: "Corporations Canada (CBCA Active Corporations — opt-in enrichment)"
+category: "sector-regulatory-registers"
+jurisdiction: "CA"
+entry_type:
+  - "registry"
+  - "dataset"
+url: "https://ised-isde.canada.ca/cc/lgcy/fdrlCrpSrch.html"
+summary: "Canadian entity registry/enrichment source (ckan_csv_enrich, sector: other) used in EyeEh Entity Impact Intelligence."
+coverage:
+  scope: "canada-wide"
+access: "free-open"
+status: "active"
+last_verified: "2026-12-28"
+verification:
+  method: "fetched-page"
+  confidence: "high"
+provenance:
+  discovered_via: "open-data-portal"
+  added_by: "eyeeh-ecosystem-importer"
+  added_date: "2026-12-28"
+license: "Open Government Licence — Canada"
+tags:
+  - "entity-source"
+  - "ca-ca"
+  - "other"

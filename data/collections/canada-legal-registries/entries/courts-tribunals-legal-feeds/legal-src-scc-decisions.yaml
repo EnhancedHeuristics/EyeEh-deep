@@ -1,0 +1,26 @@
+id: "legal-src-scc-decisions"
+name: "Supreme Court of Canada"
+category: "courts-tribunals-legal-feeds"
+jurisdiction: "CA"
+entry_type:
+  - "legal-feed"
+url: "https://decisions.scc-csc.ca/scc-csc/scc-csc/en/rss.do"
+summary: "Canadian legal/court/tribunal feed (csc-scc, rss) tracked metadata-only by EyeEh Intelligence. Attribution: Supreme Court of Canada (decisions.scc-csc.ca)"
+coverage:
+  scope: "canada-wide"
+access: "free-open"
+status: "active"
+last_verified: "2026-12-28"
+verification:
+  method: "fetched-page"
+  confidence: "high"
+provenance:
+  discovered_via: "open-data-portal"
+  added_by: "eyeeh-ecosystem-importer"
+  added_date: "2026-12-28"
+formats:
+  - "RSS"
+tags:
+  - "legal-feed"
+  - "courts"
+  - "ca-ca"

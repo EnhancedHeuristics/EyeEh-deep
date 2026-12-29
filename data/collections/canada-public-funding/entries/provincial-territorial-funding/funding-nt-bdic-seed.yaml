@@ -1,0 +1,28 @@
+id: "funding-nt-bdic-seed"
+name: "NWT BDIC Financing & GNWT SEED Program"
+category: "provincial-territorial-funding"
+jurisdiction: "NT"
+entry_type:
+  - "funding-program"
+url: "https://www.iti.gov.nt.ca/en/services/support-entrepreneurs-and-economic-development-seed"
+summary: "NWT BDIC / Industry, Tourism and Investment (GNWT) (Grant / Loan / Venture Investment, Up to CAD 15K–CAD 50K (SEED grants) / loans up to CAD 2M+ (BDIC)): Territorial grants, micro-grants, and commercial lending supporting NWT businesses."
+coverage:
+  scope: "provincial-territorial"
+access: "free-open"
+status: "active"
+last_verified: "2026-12-28"
+verification:
+  method: "fetched-page"
+  confidence: "high"
+provenance:
+  discovered_via: "open-data-portal"
+  added_by: "eyeeh-ecosystem-importer"
+  added_date: "2026-12-28"
+creators:
+  - "NWT BDIC / Industry, Tourism and Investment (GNWT)"
+tags:
+  - "funding"
+  - "provincial"
+  - "nt-ca"
+  - "grant"
+notes: "Eligibility: Registered businesses, Indigenous development corporations, and entrepreneurs in the Northwest Territories. Intake: Annual fiscal-year intakes (SEED) & rolling (BDIC)"

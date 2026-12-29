@@ -1,0 +1,28 @@
+categories:
+  - id: "federal-grants-tax-credits"
+    name: "Federal Grants, Crown Capital & Tax Credits"
+    name_fr: "Subventions fédérales, sociétés d'État et crédits d'impôt"
+    short_name: "Federal Funding"
+    short_name_fr: "Financement fédéral"
+    dimension: "legal-registries-funding"
+    description: "National non-dilutive grants, R&D tax incentives, Crown financing, Tri-Agency research, and innovation funds."
+    description_fr: "Subventions nationales, incitatifs fiscaux R-D, financement public, organismes subventionnaires et fonds d'innovation."
+    order: 1
+  - id: "regional-development-agencies"
+    name: "Regional Development Agencies (7 RDAs)"
+    name_fr: "Agences de développement régional (7 ADR)"
+    short_name: "7 RDAs"
+    short_name_fr: "7 ADR"
+    dimension: "legal-registries-funding"
+    description: "All seven federal Regional Development Agencies covering Atlantic, Québec, Ontario, Prairies, BC, and the North."
+    description_fr: "Les sept agences fédérales de développement régional couvrant tout le Canada."
+    order: 2
+  - id: "provincial-territorial-funding"
+    name: "Provincial & Territorial Programs & Credits"
+    name_fr: "Programmes et crédits provinciaux et territoriaux"
+    short_name: "P/T Funding"
+    short_name_fr: "Financement P/T"
+    dimension: "legal-registries-funding"
+    description: "Provincial and territorial innovation agencies, grant programs, and R&D/digital tax credits across BC–NU."
+    description_fr: "Agences d'innovation, subventions et crédits d'impôt provinciaux et territoriaux de la C.-B. au Nunavut."
+    order: 3

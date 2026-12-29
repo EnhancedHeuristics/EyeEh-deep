@@ -1,0 +1,28 @@
+id: "funding-mb-tax-rd"
+name: "Manitoba R&D Tax Credit & Small Business Venture Capital Credit"
+category: "provincial-territorial-funding"
+jurisdiction: "MB"
+entry_type:
+  - "funding-program"
+url: "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/corporations/provincial-territorial-corporation-tax/manitoba-provincial-corporation-tax/manitoba-research-development-tax-credit.html"
+summary: "Government of Manitoba (Tax Credit (Partially Refundable), 15% R&D tax credit (50% refundable for in-house; 100% if eligible institute contract)): Provincial R&D incentive supporting corporate and university-partnered innovation in Manitoba."
+coverage:
+  scope: "provincial-territorial"
+access: "free-open"
+status: "active"
+last_verified: "2026-12-29"
+verification:
+  method: "fetched-page"
+  confidence: "high"
+provenance:
+  discovered_via: "open-data-portal"
+  added_by: "eyeeh-ecosystem-importer"
+  added_date: "2026-12-28"
+creators:
+  - "Government of Manitoba"
+tags:
+  - "funding"
+  - "provincial"
+  - "mb-ca"
+  - "tax-credit"
+notes: "Eligibility: Corporations with permanent establishment in Manitoba conducting qualifying SR&ED. Intake: Annual corporate tax return (T2SCH380)"

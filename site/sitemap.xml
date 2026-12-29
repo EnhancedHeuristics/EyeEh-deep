@@ -24,6 +24,21 @@
   <url><loc>https://deep.eyeeh.ca/collections/bc-vancouver-3d/physical-scale-models/</loc></url>
   <url><loc>https://deep.eyeeh.ca/collections/bc-vancouver-3d/simulations/</loc></url>
   <url><loc>https://deep.eyeeh.ca/collections/bc-vancouver-3d/transit-infrastructure/</loc></url>
+  <url><loc>https://deep.eyeeh.ca/collections/canada-digital-infrastructure/datacentre-cloud-directories/</loc></url>
+  <url><loc>https://deep.eyeeh.ca/collections/canada-digital-infrastructure/</loc></url>
+  <url><loc>https://deep.eyeeh.ca/collections/canada-digital-infrastructure/peering-ixp-routing-telemetry/</loc></url>
+  <url><loc>https://deep.eyeeh.ca/collections/canada-digital-infrastructure/power-grids-satellites-policy/</loc></url>
+  <url><loc>https://deep.eyeeh.ca/collections/canada-digital-infrastructure/subsea-fibre-telecom-maps/</loc></url>
+  <url><loc>https://deep.eyeeh.ca/collections/canada-govdata-portals/economic-fiscal-open-data/</loc></url>
+  <url><loc>https://deep.eyeeh.ca/collections/canada-govdata-portals/federal-portals-apis/</loc></url>
+  <url><loc>https://deep.eyeeh.ca/collections/canada-govdata-portals/health-safety-immigration-data/</loc></url>
+  <url><loc>https://deep.eyeeh.ca/collections/canada-govdata-portals/</loc></url>
+  <url><loc>https://deep.eyeeh.ca/collections/canada-govdata-portals/legislation-parliament-open-data/</loc></url>
+  <url><loc>https://deep.eyeeh.ca/collections/canada-govdata-portals/provincial-territorial-portals/</loc></url>
+  <url><loc>https://deep.eyeeh.ca/collections/canada-legal-registries/corporate-business-registries/</loc></url>
+  <url><loc>https://deep.eyeeh.ca/collections/canada-legal-registries/courts-tribunals-legal-feeds/</loc></url>
+  <url><loc>https://deep.eyeeh.ca/collections/canada-legal-registries/</loc></url>
+  <url><loc>https://deep.eyeeh.ca/collections/canada-legal-registries/sector-regulatory-registers/</loc></url>
   <url><loc>https://deep.eyeeh.ca/collections/canada-open-deep/climate-hydrology/</loc></url>
   <url><loc>https://deep.eyeeh.ca/collections/canada-open-deep/elevation-lidar/</loc></url>
   <url><loc>https://deep.eyeeh.ca/collections/canada-open-deep/heritage-open-archives/</loc></url>
@@ -32,6 +47,10 @@
   <url><loc>https://deep.eyeeh.ca/collections/canada-open-deep/open-media-research/</loc></url>
   <url><loc>https://deep.eyeeh.ca/collections/canada-open-deep/spatial-platforms-tools/</loc></url>
   <url><loc>https://deep.eyeeh.ca/collections/canada-open-deep/transit-infrastructure/</loc></url>
+  <url><loc>https://deep.eyeeh.ca/collections/canada-public-funding/federal-grants-tax-credits/</loc></url>
+  <url><loc>https://deep.eyeeh.ca/collections/canada-public-funding/</loc></url>
+  <url><loc>https://deep.eyeeh.ca/collections/canada-public-funding/provincial-territorial-funding/</loc></url>
+  <url><loc>https://deep.eyeeh.ca/collections/canada-public-funding/regional-development-agencies/</loc></url>
   <url><loc>https://deep.eyeeh.ca/collections/</loc></url>
   <url><loc>https://deep.eyeeh.ca/collections/manitoba-winnipeg-3d/3d-models-lidar/</loc></url>
   <url><loc>https://deep.eyeeh.ca/collections/manitoba-winnipeg-3d/culture-community-media/</loc></url>
@@ -128,10 +147,13 @@
   <url><loc>https://deep.eyeeh.ca/dimensions/3d-spatial/</loc></url>
   <url><loc>https://deep.eyeeh.ca/dimensions/civic-transit/</loc></url>
   <url><loc>https://deep.eyeeh.ca/dimensions/culture-community/</loc></url>
+  <url><loc>https://deep.eyeeh.ca/dimensions/digital-infra-energy/</loc></url>
   <url><loc>https://deep.eyeeh.ca/dimensions/environment-climate/</loc></url>
   <url><loc>https://deep.eyeeh.ca/dimensions/geospatial-maps/</loc></url>
+  <url><loc>https://deep.eyeeh.ca/dimensions/government-open-data/</loc></url>
   <url><loc>https://deep.eyeeh.ca/dimensions/heritage-archives/</loc></url>
   <url><loc>https://deep.eyeeh.ca/dimensions/</loc></url>
+  <url><loc>https://deep.eyeeh.ca/dimensions/legal-registries-funding/</loc></url>
   <url><loc>https://deep.eyeeh.ca/explore/</loc></url>
   <url><loc>https://deep.eyeeh.ca/</loc></url>
   <url><loc>https://deep.eyeeh.ca/jurisdictions/ab/</loc></url>

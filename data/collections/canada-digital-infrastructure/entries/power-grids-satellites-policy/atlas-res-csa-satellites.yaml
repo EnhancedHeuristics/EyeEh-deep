@@ -1,0 +1,30 @@
+id: "atlas-res-csa-satellites"
+name: "Canadian Space Agency — Satellites Portal"
+category: "power-grids-satellites-policy"
+jurisdiction: "CA"
+entry_type:
+  - "infrastructure-directory"
+  - "dataset"
+url: "https://www.asc-csa.gc.ca/eng/satellites/"
+summary: "Official overview of Canadian Earth observation, radar (RCM), scientific, and space-domain awareness satellite missions."
+coverage:
+  scope: "canada-wide"
+access: "free-open"
+status: "active"
+last_verified: "2026-12-28"
+verification:
+  method: "fetched-page"
+  confidence: "high"
+provenance:
+  discovered_via: "open-data-portal"
+  added_by: "eyeeh-ecosystem-importer"
+  added_date: "2026-12-28"
+creators:
+  - "CSA / ASC"
+formats:
+  - "Gov. Portal"
+tags:
+  - "atlas"
+  - "infrastructure"
+  - "grid-satellite-policy"
+notes: "Présentation officielle des missions canadiennes d'observation de la Terre, radar (MCR) et sciences spatiales."

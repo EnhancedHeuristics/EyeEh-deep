@@ -1,0 +1,27 @@
+id: "sector-reg-hc-del"
+name: "Drug Establishment Licensing (DEL) & Inspection Database"
+category: "sector-regulatory-registers"
+jurisdiction: "CA"
+entry_type:
+  - "registry"
+url: "https://www.canada.ca/en/health-canada/services/drugs-health-products/compliance-enforcement/establishment-licences.html"
+summary: "Statutory register by Health Canada (healthcare): Fabricators, packagers, labs, testers, distributors, importers, and wholesalers of human and veterinary drugs."
+coverage:
+  scope: "canada-wide"
+access: "free-open"
+status: "active"
+last_verified: "2026-12-28"
+verification:
+  method: "fetched-page"
+  confidence: "high"
+provenance:
+  discovered_via: "open-data-portal"
+  added_by: "eyeeh-ecosystem-importer"
+  added_date: "2026-12-28"
+creators:
+  - "Health Canada"
+tags:
+  - "regulator"
+  - "ca-ca"
+  - "healthcare"
+notes: "Confirm GMP compliance rating and authorized building activities before onboarding pharmaceutical suppliers."

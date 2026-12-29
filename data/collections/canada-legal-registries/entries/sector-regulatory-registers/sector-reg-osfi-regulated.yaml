@@ -1,0 +1,27 @@
+id: "sector-reg-osfi-regulated"
+name: "Who We Regulate — Financial Institutions & Pension Plans"
+category: "sector-regulatory-registers"
+jurisdiction: "CA"
+entry_type:
+  - "registry"
+url: "https://www.osfi-bsif.gc.ca/en/supervision/who-we-regulate"
+summary: "Statutory register by Office of the Superintendent of Financial Institutions (OSFI) (financial-services): Federally regulated banks, foreign bank branches, trust & loan companies, life/P&C insurers, fraternal benefit societies, and private pension plans."
+coverage:
+  scope: "canada-wide"
+access: "free-open"
+status: "active"
+last_verified: "2026-12-28"
+verification:
+  method: "fetched-page"
+  confidence: "high"
+provenance:
+  discovered_via: "open-data-portal"
+  added_by: "eyeeh-ecosystem-importer"
+  added_date: "2026-12-28"
+creators:
+  - "Office of the Superintendent of Financial Institutions (OSFI)"
+tags:
+  - "regulator"
+  - "ca-ca"
+  - "financial-services"
+notes: "Confirm Schedule I/II/III bank or insurance classification and verify no active supervisory intervention notices."

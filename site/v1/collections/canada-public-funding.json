@@ -1,0 +1,2131 @@
+{
+  "schema_version": 1,
+  "collection": {
+    "id": "canada-public-funding",
+    "name": "Canadian Public Funding, Grants & R&D Tax Credits",
+    "name_fr": "Financement public, subventions et crédits d'impôt R-D du Canada",
+    "summary": "Comprehensive reference of Canadian federal grants, repayable contributions, 7 regional development agencies, innovation agencies, and R&D tax credits across all 14 jurisdictions from EyeEh.",
+    "summary_fr": "Répertoire complet des subventions fédérales, contributions remboursables, 7 agences de développement régional, agences d'innovation et crédits d'impôt R-D des 14 juridictions issu d'EyeEh.",
+    "jurisdiction": "CA",
+    "dimensions": [
+      "legal-registries-funding"
+    ],
+    "status": "active",
+    "coverage_scopes": [
+      "canada-wide",
+      "regional-ca",
+      "provincial-territorial"
+    ],
+    "imported_from": "https://github.com/TitanHold/EyeEh",
+    "maintainer": "TitanHold / EyeEh-deep",
+    "roadmap_doc": "docs/ROADMAP.md",
+    "created_date": "2026-12-28",
+    "tags": [
+      "funding",
+      "grants",
+      "tax-credits",
+      "innovation",
+      "rda"
+    ]
+  },
+  "categories": [
+    {
+      "id": "federal-grants-tax-credits",
+      "name": "Federal Grants, Crown Capital & Tax Credits",
+      "name_fr": "Subventions fédérales, sociétés d'État et crédits d'impôt",
+      "short_name": "Federal Funding",
+      "short_name_fr": "Financement fédéral",
+      "dimension": "legal-registries-funding",
+      "description": "National non-dilutive grants, R&D tax incentives, Crown financing, Tri-Agency research, and innovation funds.",
+      "description_fr": "Subventions nationales, incitatifs fiscaux R-D, financement public, organismes subventionnaires et fonds d'innovation.",
+      "order": 1
+    },
+    {
+      "id": "regional-development-agencies",
+      "name": "Regional Development Agencies (7 RDAs)",
+      "name_fr": "Agences de développement régional (7 ADR)",
+      "short_name": "7 RDAs",
+      "short_name_fr": "7 ADR",
+      "dimension": "legal-registries-funding",
+      "description": "All seven federal Regional Development Agencies covering Atlantic, Québec, Ontario, Prairies, BC, and the North.",
+      "description_fr": "Les sept agences fédérales de développement régional couvrant tout le Canada.",
+      "order": 2
+    },
+    {
+      "id": "provincial-territorial-funding",
+      "name": "Provincial & Territorial Programs & Credits",
+      "name_fr": "Programmes et crédits provinciaux et territoriaux",
+      "short_name": "P/T Funding",
+      "short_name_fr": "Financement P/T",
+      "dimension": "legal-registries-funding",
+      "description": "Provincial and territorial innovation agencies, grant programs, and R&D/digital tax credits across BC–NU.",
+      "description_fr": "Agences d'innovation, subventions et crédits d'impôt provinciaux et territoriaux de la C.-B. au Nunavut.",
+      "order": 3
+    }
+  ],
+  "count": 50,
+  "entries": [
+    {
+      "id": "funding-fed-acoa",
+      "name": "ACOA (Atlantic Canada RDA)",
+      "category": "federal-grants-tax-credits",
+      "jurisdiction": "CA",
+      "entry_type": [
+        "funding-program"
+      ],
+      "url": "https://www.canada.ca/en/atlantic-canada-opportunities.html",
+      "summary": "Atlantic Canada Opportunities Agency (Repayable / Non-Repayable Contribution, Up to CAD 500K–CAD 5M+ CAD (REGI / BDP / RAII)): Federal RDA driving business scale-up, clean energy, ocean tech, and productivity in Atlantic Canada.",
+      "coverage": {
+        "scope": "canada-wide"
+      },
+      "access": "free-open",
+      "status": "active",
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "eyeeh-ecosystem-importer",
+        "added_date": "2026-12-28"
+      },
+      "creators": [
+        "Atlantic Canada Opportunities Agency"
+      ],
+      "tags": [
+        "funding",
+        "federal",
+        "ca-ca",
+        "repayable-contribution"
+      ],
+      "notes": "Eligibility: SMEs, non-profits, and communities in NB, NS, PE, and NL. Intake: Continuous rolling intake via regional account officers",
+      "collection": "canada-public-funding",
+      "collection_name": "Canadian Public Funding, Grants & R&D Tax Credits",
+      "city": "",
+      "category_name": "Federal Grants, Crown Capital & Tax Credits",
+      "dimension": "legal-registries-funding"
+    },
+    {
+      "id": "funding-ab-innovates",
+      "name": "Alberta Innovates (Vouchers, AICE, Digital Health & AI)",
+      "category": "provincial-territorial-funding",
+      "jurisdiction": "AB",
+      "entry_type": [
+        "funding-program"
+      ],
+      "url": "https://albertainnovates.ca/",
+      "summary": "Alberta Innovates (Non-Repayable Grant / Voucher, CAD 10K–CAD 100K (Vouchers) / CAD 200K–CAD 300K+ (AICE / Health / AI)): Alberta's provincial research and innovation corporation funding health AI, clean energy, and SME tech validation.",
+      "coverage": {
+        "scope": "provincial-territorial"
+      },
+      "access": "free-open",
+      "status": "active",
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "eyeeh-ecosystem-importer",
+        "added_date": "2026-12-28"
+      },
+      "creators": [
+        "Alberta Innovates"
+      ],
+      "tags": [
+        "funding",
+        "provincial",
+        "ab-ca",
+        "grant"
+      ],
+      "notes": "Eligibility: Alberta-based SMEs, researchers, and health-system innovators. Intake: Continuous rolling intake for core streams",
+      "collection": "canada-public-funding",
+      "collection_name": "Canadian Public Funding, Grants & R&D Tax Credits",
+      "city": "",
+      "category_name": "Provincial & Territorial Programs & Credits",
+      "dimension": "legal-registries-funding"
+    },
+    {
+      "id": "funding-ab-ieg",
+      "name": "Alberta Innovation Employment Grant (IEG)",
+      "category": "provincial-territorial-funding",
+      "jurisdiction": "AB",
+      "entry_type": [
+        "funding-program"
+      ],
+      "url": "https://www.alberta.ca/innovation-employment-grant",
+      "summary": "Alberta Treasury Board and Finance (Refundable R&D Grant (Tax Return), 8% on base R&D + 12% incremental (up to 20% effective on incremental spend, CAD 4M cap)): Generous refundable provincial grant encouraging SMEs to expand R&D spending and hiring in Alberta.",
+      "coverage": {
+        "scope": "provincial-territorial"
+      },
+      "access": "free-open",
+      "status": "active",
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "eyeeh-ecosystem-importer",
+        "added_date": "2026-12-28"
+      },
+      "creators": [
+        "Alberta Treasury Board and Finance"
+      ],
+      "tags": [
+        "funding",
+        "provincial",
+        "ab-ca",
+        "tax-credit"
+      ],
+      "notes": "Eligibility: Small/medium corporations performing eligible SR&ED work in Alberta. Intake: Annual Alberta AT1 corporate tax filing",
+      "collection": "canada-public-funding",
+      "collection_name": "Canadian Public Funding, Grants & R&D Tax Credits",
+      "city": "",
+      "category_name": "Provincial & Territorial Programs & Credits",
+      "dimension": "legal-registries-funding"
+    },
+    {
+      "id": "funding-bc-sred",
+      "name": "BC Scientific Research & Experimental Development Tax Credit",
+      "category": "provincial-territorial-funding",
+      "jurisdiction": "BC",
+      "entry_type": [
+        "funding-program"
+      ],
+      "url": "https://www2.gov.bc.ca/gov/content/taxes/income-taxes/corporate/credits/scientific-research-development",
+      "summary": "Government of British Columbia / CRA (Refundable Tax Credit (CCPCs), 10% refundable (CCPCs, capped on enhanced base) / non-refundable otherwise): 10% provincial SR&ED credit stacking on top of federal R&D incentives for BC innovators.",
+      "coverage": {
+        "scope": "provincial-territorial"
+      },
+      "access": "free-open",
+      "status": "active",
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "eyeeh-ecosystem-importer",
+        "added_date": "2026-12-28"
+      },
+      "creators": [
+        "Government of British Columbia / CRA"
+      ],
+      "tags": [
+        "funding",
+        "provincial",
+        "bc-ca",
+        "tax-credit"
+      ],
+      "notes": "Eligibility: Corporations with a permanent establishment in BC performing qualifying SR&ED work. Intake: Annual corporate tax return (T2SCH425)",
+      "collection": "canada-public-funding",
+      "collection_name": "Canadian Public Funding, Grants & R&D Tax Credits",
+      "city": "",
+      "category_name": "Provincial & Territorial Programs & Credits",
+      "dimension": "legal-registries-funding"
+    },
+    {
+      "id": "funding-fed-bdc",
+      "name": "BDC Financing, Advisory & Venture Capital",
+      "category": "federal-grants-tax-credits",
+      "jurisdiction": "CA",
+      "entry_type": [
+        "funding-program"
+      ],
+      "url": "https://www.bdc.ca/en/financing",
+      "summary": "Business Development Bank of Canada (BDC) (Debt / Venture Equity / Advisory, Loans from CAD 10K to CAD 50M+; Venture Capital varies by round): Canada's development bank providing flexible working-capital, equipment, software, and venture financing.",
+      "coverage": {
+        "scope": "canada-wide"
+      },
+      "access": "free-open",
+      "status": "active",
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "eyeeh-ecosystem-importer",
+        "added_date": "2026-12-28"
+      },
+      "creators": [
+        "Business Development Bank of Canada (BDC)"
+      ],
+      "tags": [
+        "funding",
+        "federal",
+        "ca-ca",
+        "co-investment"
+      ],
+      "notes": "Eligibility: Canadian-registered businesses across startup, growth, acquisition, and technology modernization stages. Intake: Continuous rolling applications",
+      "collection": "canada-public-funding",
+      "collection_name": "Canadian Public Funding, Grants & R&D Tax Credits",
+      "city": "",
+      "category_name": "Federal Grants, Crown Capital & Tax Credits",
+      "dimension": "legal-registries-funding"
+    },
+    {
+      "id": "funding-fed-canexport",
+      "name": "CanExport SMEs & CanExport Innovation",
+      "category": "federal-grants-tax-credits",
+      "jurisdiction": "CA",
+      "entry_type": [
+        "funding-program"
+      ],
+      "url": "https://www.tradecommissioner.gc.ca/funding-financement/canexport/index.aspx?lang=eng",
+      "summary": "Global Affairs Canada / Trade Commissioner Service (Non-Repayable Cost-Share Grant, CAD 10K–CAD 50K (SMEs, 50% cost share) / up to CAD 75K (Innovation R&D partners)): Matches export marketing, trade-show, IP protection, and international R&D partnering expenses.",
+      "coverage": {
+        "scope": "canada-wide"
+      },
+      "access": "free-open",
+      "status": "active",
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "eyeeh-ecosystem-importer",
+        "added_date": "2026-12-28"
+      },
+      "creators": [
+        "Global Affairs Canada / Trade Commissioner Service"
+      ],
+      "tags": [
+        "funding",
+        "federal",
+        "ca-ca",
+        "grant"
+      ],
+      "notes": "Eligibility: Incorporated Canadian businesses (1–500 FTEs, CAD 100K–CAD 100M revenue) targeting new export markets. Intake: Annual/seasonal intakes (often pauses when annual envelope fills)",
+      "collection": "canada-public-funding",
+      "collection_name": "Canadian Public Funding, Grants & R&D Tax Credits",
+      "city": "",
+      "category_name": "Federal Grants, Crown Capital & Tax Credits",
+      "dimension": "legal-registries-funding"
+    },
+    {
+      "id": "funding-fed-cannor",
+      "name": "CanNor (YT, NT & NU RDA)",
+      "category": "federal-grants-tax-credits",
+      "jurisdiction": "CA",
+      "entry_type": [
+        "funding-program"
+      ],
+      "url": "https://www.canada.ca/en/northern-economic-development.html",
+      "summary": "Canadian Northern Economic Development Agency (CanNor): Federal regional development agency delivering business development, community diversification, and IDEANorth contributions across Yukon, the Northwest Territories, and Nunavut.",
+      "coverage": {
+        "scope": "canada-wide"
+      },
+      "access": "free-open",
+      "status": "active",
+      "last_verified": "2026-12-29",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "eyeeh-ecosystem-importer",
+        "added_date": "2026-12-29"
+      },
+      "creators": [
+        "Canadian Northern Economic Development Agency (CanNor)"
+      ],
+      "tags": [
+        "funding",
+        "federal",
+        "ca-ca",
+        "rda"
+      ],
+      "notes": "Completes Canada's 7 federal RDAs; regional offices operate in Whitehorse (YT), Yellowknife (NT), and Iqaluit (NU).",
+      "collection": "canada-public-funding",
+      "collection_name": "Canadian Public Funding, Grants & R&D Tax Credits",
+      "city": "",
+      "category_name": "Federal Grants, Crown Capital & Tax Credits",
+      "dimension": "legal-registries-funding"
+    },
+    {
+      "id": "funding-fed-cedq",
+      "name": "CED-Q / DEC (Québec RDA)",
+      "category": "federal-grants-tax-credits",
+      "jurisdiction": "QC",
+      "entry_type": [
+        "funding-program"
+      ],
+      "url": "https://www.canada.ca/en/economic-development-quebec-regions.html",
+      "summary": "Canada Economic Development for Quebec Regions (Repayable / Non-Repayable Contribution, CAD 50K–CAD 5M+ CAD (REGI / RAII streams)): Federal RDA supporting productivity, digital transition, clean growth, and AI adoption across Québec.",
+      "coverage": {
+        "scope": "canada-wide"
+      },
+      "access": "free-open",
+      "status": "active",
+      "last_verified": "2026-12-29",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "eyeeh-ecosystem-importer",
+        "added_date": "2026-12-28"
+      },
+      "creators": [
+        "Canada Economic Development for Quebec Regions"
+      ],
+      "tags": [
+        "funding",
+        "federal",
+        "qc-ca",
+        "repayable-contribution"
+      ],
+      "notes": "Eligibility: Québec SMEs and regional economic development non-profits. Intake: Continuous intake",
+      "collection": "canada-public-funding",
+      "collection_name": "Canadian Public Funding, Grants & R&D Tax Credits",
+      "city": "",
+      "category_name": "Federal Grants, Crown Capital & Tax Credits",
+      "dimension": "legal-registries-funding"
+    },
+    {
+      "id": "funding-fed-cfi",
+      "name": "CFI Innovation Fund & JELF",
+      "category": "federal-grants-tax-credits",
+      "jurisdiction": "CA",
+      "entry_type": [
+        "funding-program"
+      ],
+      "url": "https://www.innovation.ca/",
+      "summary": "Canada Foundation for Innovation (CFI) (Research Infrastructure Capital Grant, Up to 40% of eligible capital research infrastructure (matched by PTs/institutions)): Major federal fund financing labs, imaging platforms, compute clusters, and clinical research infrastructure.",
+      "coverage": {
+        "scope": "canada-wide"
+      },
+      "access": "free-open",
+      "status": "active",
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "eyeeh-ecosystem-importer",
+        "added_date": "2026-12-28"
+      },
+      "creators": [
+        "Canada Foundation for Innovation (CFI)"
+      ],
+      "tags": [
+        "funding",
+        "federal",
+        "ca-ca",
+        "grant"
+      ],
+      "notes": "Eligibility: Canadian universities, colleges, research hospitals, and non-profit research institutes. Intake: Periodic national competitions",
+      "collection": "canada-public-funding",
+      "collection_name": "Canadian Public Funding, Grants & R&D Tax Credits",
+      "city": "",
+      "category_name": "Federal Grants, Crown Capital & Tax Credits",
+      "dimension": "legal-registries-funding"
+    },
+    {
+      "id": "funding-fed-clean-itc",
+      "name": "Clean Economy Investment Tax Credits (ITCs)",
+      "category": "federal-grants-tax-credits",
+      "jurisdiction": "CA",
+      "entry_type": [
+        "funding-program"
+      ],
+      "url": "https://www.canada.ca/en/services/taxes/income-tax/corporation-income-tax/clean-economy-tax-credits.html",
+      "summary": "Department of Finance Canada / CRA (Refundable Tax Credit, 15%–60% refundable depending on technology & labour conditions): Suite of refundable federal capital investment tax credits accelerating decarbonization and grid infrastructure.",
+      "coverage": {
+        "scope": "canada-wide"
+      },
+      "access": "free-open",
+      "status": "active",
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "eyeeh-ecosystem-importer",
+        "added_date": "2026-12-28"
+      },
+      "creators": [
+        "Department of Finance Canada / CRA"
+      ],
+      "tags": [
+        "funding",
+        "federal",
+        "ca-ca",
+        "tax-credit"
+      ],
+      "notes": "Eligibility: Taxable Canadian corporations investing in clean electricity, clean tech manufacturing, CCUS, or clean hydrogen. Intake: Claimed on corporate tax return following asset commissioning",
+      "collection": "canada-public-funding",
+      "collection_name": "Canadian Public Funding, Grants & R&D Tax Credits",
+      "city": "",
+      "category_name": "Federal Grants, Crown Capital & Tax Credits",
+      "dimension": "legal-registries-funding"
+    },
+    {
+      "id": "funding-bc-health-clean",
+      "name": "CleanBC Industry Fund & Michael Smith Health Research BC",
+      "category": "provincial-territorial-funding",
+      "jurisdiction": "BC",
+      "entry_type": [
+        "funding-program"
+      ],
+      "url": "https://healthresearchbc.ca/",
+      "summary": "BC Ministry of Environment / Health Research BC (Sectoral Transition / Research Grant, Project-dependent decarbonization and clinical research grants): BC's targeted sectoral funds for industrial decarbonization and clinical/health-system research.",
+      "coverage": {
+        "scope": "provincial-territorial"
+      },
+      "access": "free-open",
+      "status": "active",
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "eyeeh-ecosystem-importer",
+        "added_date": "2026-12-28"
+      },
+      "creators": [
+        "BC Ministry of Environment / Health Research BC"
+      ],
+      "tags": [
+        "funding",
+        "provincial",
+        "bc-ca",
+        "grant"
+      ],
+      "notes": "Eligibility: BC industrial emitters (CleanBC) or BC health researchers and health-system partners. Intake: Annual calls for proposals",
+      "collection": "canada-public-funding",
+      "collection_name": "Canadian Public Funding, Grants & R&D Tax Credits",
+      "city": "",
+      "category_name": "Provincial & Territorial Programs & Credits",
+      "dimension": "legal-registries-funding"
+    },
+    {
+      "id": "funding-fed-edc",
+      "name": "EDC Export Financing, Insurance & Guarantees",
+      "category": "federal-grants-tax-credits",
+      "jurisdiction": "CA",
+      "entry_type": [
+        "funding-program"
+      ],
+      "url": "https://www.edc.ca/",
+      "summary": "Export Development Canada (EDC) (Credit Insurance / Loan Guarantee / Direct Lending, Varies by export volume and contract value): Crown export credit agency helping Canadian businesses protect foreign receivables and scale globally.",
+      "coverage": {
+        "scope": "canada-wide"
+      },
+      "access": "free-open",
+      "status": "active",
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "eyeeh-ecosystem-importer",
+        "added_date": "2026-12-28"
+      },
+      "creators": [
+        "Export Development Canada (EDC)"
+      ],
+      "tags": [
+        "funding",
+        "federal",
+        "ca-ca",
+        "co-investment"
+      ],
+      "notes": "Eligibility: Canadian exporters selling goods, SaaS, or services internationally (including domestic supply-chain exporters). Intake: Continuous rolling intake",
+      "collection": "canada-public-funding",
+      "collection_name": "Canadian Public Funding, Grants & R&D Tax Credits",
+      "city": "",
+      "category_name": "Federal Grants, Crown Capital & Tax Credits",
+      "dimension": "legal-registries-funding"
+    },
+    {
+      "id": "funding-ab-era",
+      "name": "Emissions Reduction Alberta (ERA)",
+      "category": "provincial-territorial-funding",
+      "jurisdiction": "AB",
+      "entry_type": [
+        "funding-program"
+      ],
+      "url": "https://www.eralberta.ca/",
+      "summary": "Emissions Reduction Alberta (Non-Repayable Clean-Tech Contribution, CAD 250K–CAD 15M+ CAD per project): Province-backed fund accelerating commercial decarbonization, grid modernization, and industrial innovation.",
+      "coverage": {
+        "scope": "provincial-territorial"
+      },
+      "access": "free-open",
+      "status": "active",
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "eyeeh-ecosystem-importer",
+        "added_date": "2026-12-28"
+      },
+      "creators": [
+        "Emissions Reduction Alberta"
+      ],
+      "tags": [
+        "funding",
+        "provincial",
+        "ab-ca",
+        "grant"
+      ],
+      "notes": "Eligibility: Technology developers, utilities, and industrial operators deploying GHG-reducing tech in Alberta. Intake: Periodic competitive calls (TIER-funded)",
+      "collection": "canada-public-funding",
+      "collection_name": "Canadian Public Funding, Grants & R&D Tax Credits",
+      "city": "",
+      "category_name": "Provincial & Territorial Programs & Credits",
+      "dimension": "legal-registries-funding"
+    },
+    {
+      "id": "eyeeh-knowledge-funding",
+      "name": "EyeEh Federal & Provincial Public Funding Explorer",
+      "category": "federal-grants-tax-credits",
+      "jurisdiction": "CA",
+      "entry_type": [
+        "web-app",
+        "funding-program",
+        "document"
+      ],
+      "url": "https://eyeeh.ca/knowledge/funding/",
+      "summary": "Structured reference of 23 federal programs, 7 regional development agencies, 30 provincial/territorial innovation programs, and a 14-jurisdiction R&D tax credit comparison matrix.",
+      "coverage": {
+        "scope": "canada-wide"
+      },
+      "access": "free-open",
+      "status": "active",
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "other",
+        "added_by": "eyeeh-ecosystem-importer",
+        "added_date": "2026-12-28"
+      },
+      "creators": [
+        "Andrew Paolucci / TitanHold"
+      ],
+      "license": "Apache-2.0",
+      "tags": [
+        "eyeeh",
+        "funding",
+        "grants",
+        "tax-credits",
+        "canada"
+      ],
+      "open_source": true,
+      "repo_url": "https://github.com/TitanHold/EyeEh",
+      "collection": "canada-public-funding",
+      "collection_name": "Canadian Public Funding, Grants & R&D Tax Credits",
+      "city": "",
+      "category_name": "Federal Grants, Crown Capital & Tax Credits",
+      "dimension": "legal-registries-funding"
+    },
+    {
+      "id": "funding-fed-feddev",
+      "name": "FedDev Ontario (Southern Ontario RDA)",
+      "category": "federal-grants-tax-credits",
+      "jurisdiction": "ON",
+      "entry_type": [
+        "funding-program"
+      ],
+      "url": "https://feddev-ontario.canada.ca/en",
+      "summary": "Federal Economic Development Agency for Southern Ontario (Repayable / Ecosystem Contribution, CAD 125K–CAD 10M CAD (BSP / REGI / RAII streams)): Primary federal regional development agency supporting scaling businesses and clusters across Southern Ontario.",
+      "coverage": {
+        "scope": "canada-wide"
+      },
+      "access": "free-open",
+      "status": "active",
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "eyeeh-ecosystem-importer",
+        "added_date": "2026-12-28"
+      },
+      "creators": [
+        "Federal Economic Development Agency for Southern Ontario"
+      ],
+      "tags": [
+        "funding",
+        "federal",
+        "on-ca",
+        "repayable-contribution"
+      ],
+      "notes": "Eligibility: SMEs and non-profit ecosystem organizations located in Southern Ontario. Intake: Continuous or periodic intakes (verify RAII/BSP portal)",
+      "collection": "canada-public-funding",
+      "collection_name": "Canadian Public Funding, Grants & R&D Tax Credits",
+      "city": "",
+      "category_name": "Federal Grants, Crown Capital & Tax Credits",
+      "dimension": "legal-registries-funding"
+    },
+    {
+      "id": "funding-fed-fednor",
+      "name": "FedNor (Northern Ontario RDA)",
+      "category": "federal-grants-tax-credits",
+      "jurisdiction": "ON",
+      "entry_type": [
+        "funding-program"
+      ],
+      "url": "https://fednor.canada.ca/en",
+      "summary": "Federal Economic Development Agency for Northern Ontario (Repayable / Non-Repayable Contribution, Project-dependent (REGI / NODP / RAII)): Federal development agency investing in diversification, connectivity, and commercialization across Northern Ontario.",
+      "coverage": {
+        "scope": "canada-wide"
+      },
+      "access": "free-open",
+      "status": "active",
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "eyeeh-ecosystem-importer",
+        "added_date": "2026-12-28"
+      },
+      "creators": [
+        "Federal Economic Development Agency for Northern Ontario"
+      ],
+      "tags": [
+        "funding",
+        "federal",
+        "on-ca",
+        "repayable-contribution"
+      ],
+      "notes": "Eligibility: Businesses, municipalities, Indigenous organizations, and non-profits in Northern Ontario. Intake: Continuous intake",
+      "collection": "canada-public-funding",
+      "collection_name": "Canadian Public Funding, Grants & R&D Tax Credits",
+      "city": "",
+      "category_name": "Federal Grants, Crown Capital & Tax Credits",
+      "dimension": "legal-registries-funding"
+    },
+    {
+      "id": "funding-qc-frq",
+      "name": "Fonds de recherche du Québec (FRQ)",
+      "category": "provincial-territorial-funding",
+      "jurisdiction": "QC",
+      "entry_type": [
+        "funding-program"
+      ],
+      "url": "https://frq.gouv.qc.ca/en/",
+      "summary": "Fonds de recherche du Québec (FRQ) (Academic & Health Research Grant, Competition-specific fellowships and team grants): Québec's consolidated research granting agency across health, natural sciences, and social research.",
+      "coverage": {
+        "scope": "provincial-territorial"
+      },
+      "access": "free-open",
+      "status": "active",
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "eyeeh-ecosystem-importer",
+        "added_date": "2026-12-28"
+      },
+      "creators": [
+        "Fonds de recherche du Québec (FRQ)"
+      ],
+      "tags": [
+        "funding",
+        "provincial",
+        "qc-ca",
+        "grant"
+      ],
+      "notes": "Eligibility: Québec researchers, universities, hospital research centres, and intersected partners. Intake: Annual competition calendar",
+      "collection": "canada-public-funding",
+      "collection_name": "Canadian Public Funding, Grants & R&D Tax Credits",
+      "city": "",
+      "category_name": "Provincial & Territorial Programs & Credits",
+      "dimension": "legal-registries-funding"
+    },
+    {
+      "id": "funding-bc-inbc",
+      "name": "InBC Investment Corp.",
+      "category": "provincial-territorial-funding",
+      "jurisdiction": "BC",
+      "entry_type": [
+        "funding-program"
+      ],
+      "url": "https://www.inbcinvestment.ca/",
+      "summary": "InBC Investment Corp. (BC Crown) (Strategic Venture Equity, Multi-million Series A–growth equity checks (and VC fund investments)): CAD 500M provincial strategic investment fund anchoring high-growth businesses in British Columbia.",
+      "coverage": {
+        "scope": "provincial-territorial"
+      },
+      "access": "free-open",
+      "status": "active",
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "eyeeh-ecosystem-importer",
+        "added_date": "2026-12-28"
+      },
+      "creators": [
+        "InBC Investment Corp. (BC Crown)"
+      ],
+      "tags": [
+        "funding",
+        "provincial",
+        "bc-ca",
+        "co-investment"
+      ],
+      "notes": "Eligibility: High-growth companies with significant BC presence aligning with climate, health, or inclusion goals. Intake: Continuous investment pipeline",
+      "collection": "canada-public-funding",
+      "collection_name": "Canadian Public Funding, Grants & R&D Tax Credits",
+      "city": "",
+      "category_name": "Provincial & Territorial Programs & Credits",
+      "dimension": "legal-registries-funding"
+    },
+    {
+      "id": "funding-bc-innovatebc",
+      "name": "Innovate BC (Ignite, Integrated Marketplace, ISI)",
+      "category": "provincial-territorial-funding",
+      "jurisdiction": "BC",
+      "entry_type": [
+        "funding-program"
+      ],
+      "url": "https://www.innovatebc.ca/",
+      "summary": "Innovate BC (Non-Repayable Grant / Wage Subsidy, CAD 10K (ISI talent) up to CAD 300K (Ignite R&D) and pilot testbeds): Crown agency accelerating BC tech commercialization, industrial testbeds, and tech-talent hiring.",
+      "coverage": {
+        "scope": "provincial-territorial"
+      },
+      "access": "free-open",
+      "status": "active",
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "eyeeh-ecosystem-importer",
+        "added_date": "2026-12-28"
+      },
+      "creators": [
+        "Innovate BC"
+      ],
+      "tags": [
+        "funding",
+        "provincial",
+        "bc-ca",
+        "grant"
+      ],
+      "notes": "Eligibility: BC-based tech companies and industry-academia R&D partnerships. Intake: Periodic intakes (Ignite/Marketplace) & rolling (ISI)",
+      "collection": "canada-public-funding",
+      "collection_name": "Canadian Public Funding, Grants & R&D Tax Credits",
+      "city": "",
+      "category_name": "Provincial & Territorial Programs & Credits",
+      "dimension": "legal-registries-funding"
+    },
+    {
+      "id": "funding-fed-raii",
+      "name": "Innovation Canada — Business Benefits & Program Finder",
+      "category": "federal-grants-tax-credits",
+      "jurisdiction": "CA",
+      "entry_type": [
+        "funding-program",
+        "platform"
+      ],
+      "url": "https://ised-isde.canada.ca/site/innovation-canada/en",
+      "summary": "Innovation, Science and Economic Development Canada (ISED) hub connecting Canadian businesses to federal and provincial grants, loans, tax credits, wage subsidies, and regional innovation programs.",
+      "coverage": {
+        "scope": "canada-wide"
+      },
+      "access": "free-open",
+      "status": "active",
+      "last_verified": "2026-12-29",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "eyeeh-ecosystem-importer",
+        "added_date": "2026-12-29"
+      },
+      "creators": [
+        "Innovation, Science and Economic Development Canada (ISED)"
+      ],
+      "tags": [
+        "funding",
+        "federal",
+        "ca-ca",
+        "innovation"
+      ],
+      "notes": "Central federal gateway including the Business Benefits Finder and Accelerated Growth Service advisory pathways.",
+      "collection": "canada-public-funding",
+      "collection_name": "Canadian Public Funding, Grants & R&D Tax Credits",
+      "city": "",
+      "category_name": "Federal Grants, Crown Capital & Tax Credits",
+      "dimension": "legal-registries-funding"
+    },
+    {
+      "id": "funding-pe-innovationpei",
+      "name": "Innovation PEI (Ignition Startup Fund & Commercialization)",
+      "category": "provincial-territorial-funding",
+      "jurisdiction": "PE",
+      "entry_type": [
+        "funding-program"
+      ],
+      "url": "https://www.innovationpei.com/",
+      "summary": "Innovation PEI (Non-Repayable Grant / Rebate, CAD 25K (Ignition) / up to CAD 250K+ (R&D / Commercialization / Export)): Island-wide innovation agency supporting startups, bioscience, IT, and export-focused SMEs.",
+      "coverage": {
+        "scope": "provincial-territorial"
+      },
+      "access": "free-open",
+      "status": "active",
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "eyeeh-ecosystem-importer",
+        "added_date": "2026-12-28"
+      },
+      "creators": [
+        "Innovation PEI"
+      ],
+      "tags": [
+        "funding",
+        "provincial",
+        "pe-ca",
+        "grant"
+      ],
+      "notes": "Eligibility: Businesses and entrepreneurs headquartered or establishing operations in Prince Edward Island. Intake: Cohort calls (Ignition) & continuous officer intake",
+      "collection": "canada-public-funding",
+      "collection_name": "Canadian Public Funding, Grants & R&D Tax Credits",
+      "city": "",
+      "category_name": "Provincial & Territorial Programs & Credits",
+      "dimension": "legal-registries-funding"
+    },
+    {
+      "id": "funding-sk-innovationsask",
+      "name": "Innovation Saskatchewan (SAIF, MIST & Agtech)",
+      "category": "provincial-territorial-funding",
+      "jurisdiction": "SK",
+      "entry_type": [
+        "funding-program"
+      ],
+      "url": "https://innovationsask.ca/",
+      "summary": "Innovation Saskatchewan (Grant / Pilot Co-Investment, Up to CAD 50K–CAD 300K+ depending on stream): Provincial innovation agency running made-in-Saskatchewan tech pilots, agtech, and commercialization grants.",
+      "coverage": {
+        "scope": "provincial-territorial"
+      },
+      "access": "free-open",
+      "status": "active",
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "search-snippet",
+        "confidence": "high",
+        "notes": "Automated probe returned HTTP 403 (Forbidden); official portal inherited from verified EyeEh/EyeEh-GovData catalog."
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "eyeeh-ecosystem-importer",
+        "added_date": "2026-12-28"
+      },
+      "creators": [
+        "Innovation Saskatchewan"
+      ],
+      "tags": [
+        "funding",
+        "provincial",
+        "sk-ca",
+        "grant"
+      ],
+      "notes": "Eligibility: Saskatchewan tech startups, SMEs, and research institutions (incl. agtech and public-sector tech pilots). Intake: Scheduled rounds (MIST/SAIF) — check portal",
+      "collection": "canada-public-funding",
+      "collection_name": "Canadian Public Funding, Grants & R&D Tax Credits",
+      "city": "",
+      "category_name": "Provincial & Territorial Programs & Credits",
+      "dimension": "legal-registries-funding"
+    },
+    {
+      "id": "funding-fed-isc",
+      "name": "Innovative Solutions Canada (ISC)",
+      "category": "federal-grants-tax-credits",
+      "jurisdiction": "CA",
+      "entry_type": [
+        "funding-program"
+      ],
+      "url": "https://ised-isde.canada.ca/site/innovative-solutions-canada/en",
+      "summary": "Federal R&D procurement program operated by ISED that funds Canadian small businesses through grants and contracts to develop, test, and prototype pre-commercial solutions for Government of Canada challenges.",
+      "coverage": {
+        "scope": "canada-wide"
+      },
+      "access": "free-open",
+      "status": "active",
+      "last_verified": "2026-12-29",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "eyeeh-ecosystem-importer",
+        "added_date": "2026-12-29"
+      },
+      "creators": [
+        "Innovation, Science and Economic Development Canada (ISED)"
+      ],
+      "tags": [
+        "funding",
+        "federal",
+        "ca-ca",
+        "procurement",
+        "innovation"
+      ],
+      "notes": "Includes Challenge and Testing streams enabling Canadian SMEs to sell early prototypes to federal departments.",
+      "collection": "canada-public-funding",
+      "collection_name": "Canadian Public Funding, Grants & R&D Tax Credits",
+      "city": "",
+      "category_name": "Federal Grants, Crown Capital & Tax Credits",
+      "dimension": "legal-registries-funding"
+    },
+    {
+      "id": "funding-ns-investns",
+      "name": "Invest Nova Scotia (Innovation Rebate, Voucher & Accelerate)",
+      "category": "provincial-territorial-funding",
+      "jurisdiction": "NS",
+      "entry_type": [
+        "funding-program"
+      ],
+      "url": "https://investnovascotia.ca/",
+      "summary": "Invest Nova Scotia (Rebate / Voucher / Pre-Seed Grant, CAD 15K–CAD 25K (Vouchers) / up to CAD 50K (Accelerate) / capital rebates): Provincial business development Crown corporation backing innovation vouchers, startups, and capital upgrades.",
+      "coverage": {
+        "scope": "provincial-territorial"
+      },
+      "access": "free-open",
+      "status": "active",
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "eyeeh-ecosystem-importer",
+        "added_date": "2026-12-28"
+      },
+      "creators": [
+        "Invest Nova Scotia"
+      ],
+      "tags": [
+        "funding",
+        "provincial",
+        "ns-ca",
+        "grant"
+      ],
+      "notes": "Eligibility: Nova Scotia-based export-oriented SMEs and early-stage technology startups. Intake: Stream-specific rolling and cohort calls",
+      "collection": "canada-public-funding",
+      "collection_name": "Canadian Public Funding, Grants & R&D Tax Credits",
+      "city": "",
+      "category_name": "Provincial & Territorial Programs & Credits",
+      "dimension": "legal-registries-funding"
+    },
+    {
+      "id": "funding-on-invest-ontario",
+      "name": "Invest Ontario Fund",
+      "category": "provincial-territorial-funding",
+      "jurisdiction": "ON",
+      "entry_type": [
+        "funding-program"
+      ],
+      "url": "https://www.investontario.ca/",
+      "summary": "Invest Ontario (Strategic Capital Grant / Loan, Large-scale strategic investments (CAD 2.5M+ capital / job-creation targets)): Province of Ontario investment attraction fund supporting major industrial, biomanufacturing, and tech expansions.",
+      "coverage": {
+        "scope": "provincial-territorial"
+      },
+      "access": "free-open",
+      "status": "active",
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "eyeeh-ecosystem-importer",
+        "added_date": "2026-12-28"
+      },
+      "creators": [
+        "Invest Ontario"
+      ],
+      "tags": [
+        "funding",
+        "provincial",
+        "on-ca",
+        "grant"
+      ],
+      "notes": "Eligibility: Domestic and global firms making major capital investments in advanced manufacturing, life sciences, or tech in Ontario. Intake: Case-managed continuous intake",
+      "collection": "canada-public-funding",
+      "collection_name": "Canadian Public Funding, Grants & R&D Tax Credits",
+      "city": "",
+      "category_name": "Provincial & Territorial Programs & Credits",
+      "dimension": "legal-registries-funding"
+    },
+    {
+      "id": "funding-qc-iq",
+      "name": "Investissement Québec (ESSOR & Impulsion PME)",
+      "category": "provincial-territorial-funding",
+      "jurisdiction": "QC",
+      "entry_type": [
+        "funding-program"
+      ],
+      "url": "https://www.investquebec.com/",
+      "summary": "Investissement Québec (Loans, Equity & Non-Repayable Grants, Varies by stream (CAD 50K to multi-million)): Québec's primary financing and innovation agency delivering ESSOR, loan guarantees, and venture equity.",
+      "coverage": {
+        "scope": "provincial-territorial"
+      },
+      "access": "free-open",
+      "status": "active",
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "eyeeh-ecosystem-importer",
+        "added_date": "2026-12-28"
+      },
+      "creators": [
+        "Investissement Québec"
+      ],
+      "tags": [
+        "funding",
+        "provincial",
+        "qc-ca",
+        "co-investment"
+      ],
+      "notes": "Eligibility: Québec-registered businesses investing in productivity, automation, digitization, or commercialization. Intake: Continuous advisor-led intake",
+      "collection": "canada-public-funding",
+      "collection_name": "Canadian Public Funding, Grants & R&D Tax Credits",
+      "city": "",
+      "category_name": "Provincial & Territorial Programs & Credits",
+      "dimension": "legal-registries-funding"
+    },
+    {
+      "id": "funding-mb-tax-rd",
+      "name": "Manitoba R&D Tax Credit & Small Business Venture Capital Credit",
+      "category": "provincial-territorial-funding",
+      "jurisdiction": "MB",
+      "entry_type": [
+        "funding-program"
+      ],
+      "url": "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/corporations/provincial-territorial-corporation-tax/manitoba-provincial-corporation-tax/manitoba-research-development-tax-credit.html",
+      "summary": "Government of Manitoba (Tax Credit (Partially Refundable), 15% R&D tax credit (50% refundable for in-house; 100% if eligible institute contract)): Provincial R&D incentive supporting corporate and university-partnered innovation in Manitoba.",
+      "coverage": {
+        "scope": "provincial-territorial"
+      },
+      "access": "free-open",
+      "status": "active",
+      "last_verified": "2026-12-29",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "eyeeh-ecosystem-importer",
+        "added_date": "2026-12-28"
+      },
+      "creators": [
+        "Government of Manitoba"
+      ],
+      "tags": [
+        "funding",
+        "provincial",
+        "mb-ca",
+        "tax-credit"
+      ],
+      "notes": "Eligibility: Corporations with permanent establishment in Manitoba conducting qualifying SR&ED. Intake: Annual corporate tax return (T2SCH380)",
+      "collection": "canada-public-funding",
+      "collection_name": "Canadian Public Funding, Grants & R&D Tax Credits",
+      "city": "",
+      "category_name": "Provincial & Territorial Programs & Credits",
+      "dimension": "legal-registries-funding"
+    },
+    {
+      "id": "funding-qc-rsri",
+      "name": "MEDTEQ+ & Prompt (Québec Sectoral Consortia)",
+      "category": "provincial-territorial-funding",
+      "jurisdiction": "QC",
+      "entry_type": [
+        "funding-program"
+      ],
+      "url": "https://www.medteq.ca/en/",
+      "summary": "MEDTEQ+ / Prompt (supported by MEIE) (Collaborative R&D Co-Funding, Up to 40%–50% of collaborative SME/academic project costs): Québec's flagship sectoral innovation consortia accelerating healthcare technology, cybersecurity, and AI.",
+      "coverage": {
+        "scope": "provincial-territorial"
+      },
+      "access": "free-open",
+      "status": "active",
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "eyeeh-ecosystem-importer",
+        "added_date": "2026-12-28"
+      },
+      "creators": [
+        "MEDTEQ+ / Prompt (supported by MEIE)"
+      ],
+      "tags": [
+        "funding",
+        "provincial",
+        "qc-ca",
+        "co-investment"
+      ],
+      "notes": "Eligibility: Consortia with Québec SMEs and public research institutions in medtech/health-AI (MEDTEQ+) or ICT/cyber/AI (Prompt). Intake: Rolling and themed calls",
+      "collection": "canada-public-funding",
+      "collection_name": "Canadian Public Funding, Grants & R&D Tax Credits",
+      "city": "",
+      "category_name": "Provincial & Territorial Programs & Credits",
+      "dimension": "legal-registries-funding"
+    },
+    {
+      "id": "funding-fed-mitacs",
+      "name": "Mitacs Accelerate & Elevate",
+      "category": "federal-grants-tax-credits",
+      "jurisdiction": "CA",
+      "entry_type": [
+        "funding-program"
+      ],
+      "url": "https://www.mitacs.ca/our-programs/",
+      "summary": "Mitacs (Co-Funded Research Internship / Fellowship, 50%+ subsidy on CAD 15K+ internship units (students/postdocs)): Pairs industry and healthcare partners with graduate students and postdocs for applied R&D projects.",
+      "coverage": {
+        "scope": "canada-wide"
+      },
+      "access": "free-open",
+      "status": "active",
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "eyeeh-ecosystem-importer",
+        "added_date": "2026-12-28"
+      },
+      "creators": [
+        "Mitacs"
+      ],
+      "tags": [
+        "funding",
+        "federal",
+        "ca-ca",
+        "voucher-talent"
+      ],
+      "notes": "Eligibility: Canadian businesses, non-profits, and hospitals partnered with eligible post-secondary institutions. Intake: Rolling continuous intake",
+      "collection": "canada-public-funding",
+      "collection_name": "Canadian Public Funding, Grants & R&D Tax Credits",
+      "city": "",
+      "category_name": "Federal Grants, Crown Capital & Tax Credits",
+      "dimension": "legal-registries-funding"
+    },
+    {
+      "id": "funding-nb-nbif-tax",
+      "name": "NBIF Research/Venture Funds & NB 15% R&D Tax Credit",
+      "category": "provincial-territorial-funding",
+      "jurisdiction": "NB",
+      "entry_type": [
+        "funding-program"
+      ],
+      "url": "https://nbif.ca/",
+      "summary": "New Brunswick Innovation Foundation (NBIF) / NB Finance (Grant / Venture Equity / 15% Refundable Tax Credit, 15% fully refundable R&D tax credit; NBIF grants & seed VC): Combined innovation foundation grants, seed venture capital, and 15% refundable R&D tax credit in NB.",
+      "coverage": {
+        "scope": "provincial-territorial"
+      },
+      "access": "free-open",
+      "status": "active",
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "eyeeh-ecosystem-importer",
+        "added_date": "2026-12-28"
+      },
+      "creators": [
+        "New Brunswick Innovation Foundation (NBIF) / NB Finance"
+      ],
+      "tags": [
+        "funding",
+        "provincial",
+        "nb-ca",
+        "tax-credit"
+      ],
+      "notes": "Eligibility: NB-based SR&ED claimants and innovative startups/researchers. Intake: Annual tax return; continuous NBIF intake",
+      "collection": "canada-public-funding",
+      "collection_name": "Canadian Public Funding, Grants & R&D Tax Credits",
+      "city": "",
+      "category_name": "Provincial & Territorial Programs & Credits",
+      "dimension": "legal-registries-funding"
+    },
+    {
+      "id": "funding-nl-iet-rd",
+      "name": "NL Innovation, Business Investment & 15% R&D Tax Credit",
+      "category": "provincial-territorial-funding",
+      "jurisdiction": "NL",
+      "entry_type": [
+        "funding-program"
+      ],
+      "url": "https://www.gov.nl.ca/iet/",
+      "summary": "NL Industry, Energy and Technology (IET) (Grant / Equity / 15% Refundable Tax Credit, 15% refundable R&D tax credit + IBIC loans/grants): Provincial R&D, ocean-tech, energy, and digital-innovation grants paired with a 15% refundable R&D credit.",
+      "coverage": {
+        "scope": "provincial-territorial"
+      },
+      "access": "free-open",
+      "status": "active",
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "eyeeh-ecosystem-importer",
+        "added_date": "2026-12-28"
+      },
+      "creators": [
+        "NL Industry, Energy and Technology (IET)"
+      ],
+      "tags": [
+        "funding",
+        "provincial",
+        "nl-ca",
+        "tax-credit"
+      ],
+      "notes": "Eligibility: Corporations and startups operating in Newfoundland and Labrador. Intake: Continuous IBIC/IET intake; annual tax return for R&D credit",
+      "collection": "canada-public-funding",
+      "collection_name": "Canadian Public Funding, Grants & R&D Tax Credits",
+      "city": "",
+      "category_name": "Provincial & Territorial Programs & Credits",
+      "dimension": "legal-registries-funding"
+    },
+    {
+      "id": "funding-ns-tax-rd",
+      "name": "Nova Scotia R&D Tax Credit & Research Nova Scotia",
+      "category": "provincial-territorial-funding",
+      "jurisdiction": "NS",
+      "entry_type": [
+        "funding-program"
+      ],
+      "url": "https://researchnovascotia.ca/",
+      "summary": "Government of Nova Scotia / Research Nova Scotia (15% Fully Refundable Tax Credit, 15% refundable R&D tax credit on qualifying NS SR&ED expenditures): Core Nova Scotia R&D tax credit complementing provincial health and ocean research grants.",
+      "coverage": {
+        "scope": "provincial-territorial"
+      },
+      "access": "free-open",
+      "status": "active",
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "eyeeh-ecosystem-importer",
+        "added_date": "2026-12-28"
+      },
+      "creators": [
+        "Government of Nova Scotia / Research Nova Scotia"
+      ],
+      "tags": [
+        "funding",
+        "provincial",
+        "ns-ca",
+        "tax-credit"
+      ],
+      "notes": "Eligibility: Corporations with permanent establishment in Nova Scotia claiming eligible SR&ED. Intake: Annual corporate tax return (T2SCH340)",
+      "collection": "canada-public-funding",
+      "collection_name": "Canadian Public Funding, Grants & R&D Tax Credits",
+      "city": "",
+      "category_name": "Provincial & Territorial Programs & Credits",
+      "dimension": "legal-registries-funding"
+    },
+    {
+      "id": "funding-fed-irap",
+      "name": "NRC IRAP (Industrial Research Assistance Program)",
+      "category": "federal-grants-tax-credits",
+      "jurisdiction": "CA",
+      "entry_type": [
+        "funding-program"
+      ],
+      "url": "https://nrc.canada.ca/en/support-technology-innovation",
+      "summary": "National Research Council Canada (NRC) (Non-Repayable Contribution, Typically CAD 50K–CAD 1M+ CAD (up to 80% salary / 50% contractor)): Flagship federal R&D advisory and non-repayable funding program supporting innovative Canadian SMEs.",
+      "coverage": {
+        "scope": "canada-wide"
+      },
+      "access": "free-open",
+      "status": "active",
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "search-snippet",
+        "confidence": "high",
+        "notes": "Automated probe returned HTTP 403 (Forbidden); official portal inherited from verified EyeEh/EyeEh-GovData catalog."
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "eyeeh-ecosystem-importer",
+        "added_date": "2026-12-28"
+      },
+      "creators": [
+        "National Research Council Canada (NRC)"
+      ],
+      "tags": [
+        "funding",
+        "federal",
+        "ca-ca",
+        "grant"
+      ],
+      "notes": "Eligibility: Incorporated, for-profit Canadian SMEs with <= 500 employees undertaking technical R&D. Intake: Advisor-led continuous intake (contact NRC IRAP ITA)",
+      "collection": "canada-public-funding",
+      "collection_name": "Canadian Public Funding, Grants & R&D Tax Credits",
+      "city": "",
+      "category_name": "Federal Grants, Crown Capital & Tax Credits",
+      "dimension": "legal-registries-funding"
+    },
+    {
+      "id": "funding-fed-irap-ai-assist",
+      "name": "NRC IRAP — AI Assist",
+      "category": "federal-grants-tax-credits",
+      "jurisdiction": "CA",
+      "entry_type": [
+        "funding-program"
+      ],
+      "url": "https://nrc.canada.ca/en/support-technology-innovation/ai-assist",
+      "summary": "National Research Council Canada (NRC) (Non-Repayable Contribution, Advisory & project-scoped SME AI adoption funding): Dedicated CAD 100M-envelope IRAP stream helping Canadian SMEs prototype, integrate, and scale AI solutions.",
+      "coverage": {
+        "scope": "canada-wide"
+      },
+      "access": "free-open",
+      "status": "active",
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "search-snippet",
+        "confidence": "high",
+        "notes": "Automated probe returned HTTP 403 (Forbidden); official portal inherited from verified EyeEh/EyeEh-GovData catalog."
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "eyeeh-ecosystem-importer",
+        "added_date": "2026-12-28"
+      },
+      "creators": [
+        "National Research Council Canada (NRC)"
+      ],
+      "tags": [
+        "funding",
+        "federal",
+        "ca-ca",
+        "grant"
+      ],
+      "notes": "Eligibility: Innovative Canadian SMEs working with an IRAP Industrial Technology Advisor to adopt or build AI. Intake: Advisor-led; confirm current envelope availability",
+      "collection": "canada-public-funding",
+      "collection_name": "Canadian Public Funding, Grants & R&D Tax Credits",
+      "city": "",
+      "category_name": "Federal Grants, Crown Capital & Tax Credits",
+      "dimension": "legal-registries-funding"
+    },
+    {
+      "id": "funding-fed-nrcan-eip",
+      "name": "NRCan Energy Innovation Program & SREPs",
+      "category": "federal-grants-tax-credits",
+      "jurisdiction": "CA",
+      "entry_type": [
+        "funding-program"
+      ],
+      "url": "https://natural-resources.canada.ca/science-and-data/funding-partnerships/funding-opportunities/grants-incentives/energy-innovation-program/18876",
+      "summary": "Natural Resources Canada (NRCan) (Non-Repayable Contribution, Project-dependent (CAD 100K–CAD 15M+ CAD)): Federal energy R&D, smart-grid, storage, and renewable electricity deployment funding.",
+      "coverage": {
+        "scope": "canada-wide"
+      },
+      "access": "free-open",
+      "status": "active",
+      "last_verified": "2026-12-29",
+      "verification": {
+        "method": "search-snippet",
+        "confidence": "medium",
+        "notes": "Automated probe returned AWS WAF HTTP 202 challenge (x-amzn-waf-action: challenge); official NRCan program URL."
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "eyeeh-ecosystem-importer",
+        "added_date": "2026-12-28"
+      },
+      "creators": [
+        "Natural Resources Canada (NRCan)"
+      ],
+      "tags": [
+        "funding",
+        "federal",
+        "ca-ca",
+        "grant"
+      ],
+      "notes": "Eligibility: Utilities, Indigenous communities, municipalities, industry, and academia advancing grid/clean energy. Intake: Targeted themed calls (check NRCan portal)",
+      "collection": "canada-public-funding",
+      "collection_name": "Canadian Public Funding, Grants & R&D Tax Credits",
+      "city": "",
+      "category_name": "Federal Grants, Crown Capital & Tax Credits",
+      "dimension": "legal-registries-funding"
+    },
+    {
+      "id": "funding-nu-edt-nbcc",
+      "name": "Nunavut Small Business Support & NBCC Credit",
+      "category": "provincial-territorial-funding",
+      "jurisdiction": "NU",
+      "entry_type": [
+        "funding-program"
+      ],
+      "url": "https://www.gov.nu.ca/en/economic-development-and-transportation",
+      "summary": "Nunavut Economic Development & Transportation / NBCC (Grant / Business Loan / Strategic Investment, Micro-grants to project-based loans (verify community officer limits)): Territorial business contributions, equipment grants, and lending supporting Nunavut enterprises.",
+      "coverage": {
+        "scope": "provincial-territorial"
+      },
+      "access": "free-open",
+      "status": "active",
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "search-snippet",
+        "confidence": "high",
+        "notes": "Automated probe returned HTTP 403 (Forbidden); official portal inherited from verified EyeEh/EyeEh-GovData catalog."
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "eyeeh-ecosystem-importer",
+        "added_date": "2026-12-28"
+      },
+      "creators": [
+        "Nunavut Economic Development & Transportation / NBCC"
+      ],
+      "tags": [
+        "funding",
+        "provincial",
+        "nu-ca",
+        "grant"
+      ],
+      "notes": "Eligibility: Nunavut-registered businesses, Inuit-owned enterprises, and community economic organizations. Intake: Continuous regional economic development officer intake",
+      "collection": "canada-public-funding",
+      "collection_name": "Canadian Public Funding, Grants & R&D Tax Credits",
+      "city": "",
+      "category_name": "Provincial & Territorial Programs & Credits",
+      "dimension": "legal-registries-funding"
+    },
+    {
+      "id": "funding-nt-bdic-seed",
+      "name": "NWT BDIC Financing & GNWT SEED Program",
+      "category": "provincial-territorial-funding",
+      "jurisdiction": "NT",
+      "entry_type": [
+        "funding-program"
+      ],
+      "url": "https://www.iti.gov.nt.ca/en/services/support-entrepreneurs-and-economic-development-seed",
+      "summary": "NWT BDIC / Industry, Tourism and Investment (GNWT) (Grant / Loan / Venture Investment, Up to CAD 15K–CAD 50K (SEED grants) / loans up to CAD 2M+ (BDIC)): Territorial grants, micro-grants, and commercial lending supporting NWT businesses.",
+      "coverage": {
+        "scope": "provincial-territorial"
+      },
+      "access": "free-open",
+      "status": "active",
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "eyeeh-ecosystem-importer",
+        "added_date": "2026-12-28"
+      },
+      "creators": [
+        "NWT BDIC / Industry, Tourism and Investment (GNWT)"
+      ],
+      "tags": [
+        "funding",
+        "provincial",
+        "nt-ca",
+        "grant"
+      ],
+      "notes": "Eligibility: Registered businesses, Indigenous development corporations, and entrepreneurs in the Northwest Territories. Intake: Annual fiscal-year intakes (SEED) & rolling (BDIC)",
+      "collection": "canada-public-funding",
+      "collection_name": "Canadian Public Funding, Grants & R&D Tax Credits",
+      "city": "",
+      "category_name": "Provincial & Territorial Programs & Credits",
+      "dimension": "legal-registries-funding"
+    },
+    {
+      "id": "funding-on-oci",
+      "name": "Ontario Centre of Innovation (OCI) Programs",
+      "category": "provincial-territorial-funding",
+      "jurisdiction": "ON",
+      "entry_type": [
+        "funding-program"
+      ],
+      "url": "https://www.oc-innovation.ca/",
+      "summary": "Ontario Centre of Innovation (OCI) (Matching R&D / Commercialization Grant, CAD 25K–CAD 500K+ CAD (Collaborate 2 Commercialize, Critical Tech, LSIF, OVIN)): Ontario's flagship commercialization agency funding life sciences, critical technologies, AI, and mobility.",
+      "coverage": {
+        "scope": "provincial-territorial"
+      },
+      "access": "free-open",
+      "status": "active",
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "eyeeh-ecosystem-importer",
+        "added_date": "2026-12-28"
+      },
+      "creators": [
+        "Ontario Centre of Innovation (OCI)"
+      ],
+      "tags": [
+        "funding",
+        "provincial",
+        "on-ca",
+        "grant"
+      ],
+      "notes": "Eligibility: Ontario-based SMEs, often partnered with Ontario universities, colleges, or hospitals. Intake: Stream-specific rolling and cohort deadlines",
+      "collection": "canada-public-funding",
+      "collection_name": "Canadian Public Funding, Grants & R&D Tax Credits",
+      "city": "",
+      "category_name": "Provincial & Territorial Programs & Credits",
+      "dimension": "legal-registries-funding"
+    },
+    {
+      "id": "funding-on-oitc",
+      "name": "Ontario Innovation Tax Credit (OITC) & ORDTC",
+      "category": "provincial-territorial-funding",
+      "jurisdiction": "ON",
+      "entry_type": [
+        "funding-program"
+      ],
+      "url": "https://www.ontario.ca/page/ontario-innovation-tax-credit",
+      "summary": "Government of Ontario / CRA (Refundable & Non-Refundable Tax Credit, 8% refundable OITC (up to CAD 240K/yr) + 3.5% non-refundable ORDTC): Provincial R&D tax credits stacked on top of federal SR&ED for Ontario-based innovators.",
+      "coverage": {
+        "scope": "provincial-territorial"
+      },
+      "access": "free-open",
+      "status": "active",
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "eyeeh-ecosystem-importer",
+        "added_date": "2026-12-28"
+      },
+      "creators": [
+        "Government of Ontario / CRA"
+      ],
+      "tags": [
+        "funding",
+        "provincial",
+        "on-ca",
+        "tax-credit"
+      ],
+      "notes": "Eligibility: Corporations with permanent establishment in Ontario performing SR&ED-eligible work. Intake: Annual corporate tax return (Schedule 566 / 508)",
+      "collection": "canada-public-funding",
+      "collection_name": "Canadian Public Funding, Grants & R&D Tax Credits",
+      "city": "",
+      "category_name": "Provincial & Territorial Programs & Credits",
+      "dimension": "legal-registries-funding"
+    },
+    {
+      "id": "funding-on-rdp",
+      "name": "Ontario Regional Development Program (SWODF / EODF / NOHFC)",
+      "category": "provincial-territorial-funding",
+      "jurisdiction": "ON",
+      "entry_type": [
+        "funding-program"
+      ],
+      "url": "https://www.ontario.ca/page/regional-development-program",
+      "summary": "Ontario MEDJCT / NOHFC (Grant / Conditional Loan, 10%–50% of eligible capital/expansion costs (varies by region)): Regional Ontario capital grants accelerating business expansion, equipment upgrades, and rural job growth.",
+      "coverage": {
+        "scope": "provincial-territorial"
+      },
+      "access": "free-open",
+      "status": "active",
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "eyeeh-ecosystem-importer",
+        "added_date": "2026-12-28"
+      },
+      "creators": [
+        "Ontario MEDJCT / NOHFC"
+      ],
+      "tags": [
+        "funding",
+        "provincial",
+        "on-ca",
+        "grant"
+      ],
+      "notes": "Eligibility: Businesses investing in Southwestern, Eastern, or Northern Ontario regional growth and job creation. Intake: Scheduled application rounds (SWODF/EODF) / continuous (NOHFC)",
+      "collection": "canada-public-funding",
+      "collection_name": "Canadian Public Funding, Grants & R&D Tax Credits",
+      "city": "",
+      "category_name": "Provincial & Territorial Programs & Credits",
+      "dimension": "legal-registries-funding"
+    },
+    {
+      "id": "funding-nb-onb",
+      "name": "Opportunities NB (ONB) Growth & Innovation",
+      "category": "provincial-territorial-funding",
+      "jurisdiction": "NB",
+      "entry_type": [
+        "funding-program"
+      ],
+      "url": "https://onbcanada.ca/",
+      "summary": "Opportunities New Brunswick (Payroll Rebate / Non-Repayable Grant / Loan, Tailored per business case (investment, productivity, cyber/AI adoption)): New Brunswick's Crown economic development agency delivering growth capital, payroll rebates, and advisory.",
+      "coverage": {
+        "scope": "provincial-territorial"
+      },
+      "access": "free-open",
+      "status": "active",
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "eyeeh-ecosystem-importer",
+        "added_date": "2026-12-28"
+      },
+      "creators": [
+        "Opportunities New Brunswick"
+      ],
+      "tags": [
+        "funding",
+        "provincial",
+        "nb-ca",
+        "grant"
+      ],
+      "notes": "Eligibility: Growth-oriented companies expanding operations, exports, or R&D in New Brunswick. Intake: Continuous advisor-led intake",
+      "collection": "canada-public-funding",
+      "collection_name": "Canadian Public Funding, Grants & R&D Tax Credits",
+      "city": "",
+      "category_name": "Provincial & Territorial Programs & Credits",
+      "dimension": "legal-registries-funding"
+    },
+    {
+      "id": "funding-fed-pacifican",
+      "name": "PacifiCan (British Columbia RDA)",
+      "category": "federal-grants-tax-credits",
+      "jurisdiction": "BC",
+      "entry_type": [
+        "funding-program"
+      ],
+      "url": "https://www.canada.ca/en/pacific-economic-development.html",
+      "summary": "Pacific Economic Development Canada (Repayable / Ecosystem Contribution, CAD 100K–CAD 5M+ CAD (BSP / REGI / RAII)): Federal RDA supporting clean tech, digital media, life sciences, and AI adoption in BC.",
+      "coverage": {
+        "scope": "canada-wide"
+      },
+      "access": "free-open",
+      "status": "active",
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "eyeeh-ecosystem-importer",
+        "added_date": "2026-12-28"
+      },
+      "creators": [
+        "Pacific Economic Development Canada"
+      ],
+      "tags": [
+        "funding",
+        "federal",
+        "bc-ca",
+        "repayable-contribution"
+      ],
+      "notes": "Eligibility: Innovative SMEs and ecosystem organizations headquartered or expanding in British Columbia. Intake: Continuous intake and periodic themed calls",
+      "collection": "canada-public-funding",
+      "collection_name": "Canadian Public Funding, Grants & R&D Tax Credits",
+      "city": "",
+      "category_name": "Federal Grants, Crown Capital & Tax Credits",
+      "dimension": "legal-registries-funding"
+    },
+    {
+      "id": "funding-fed-prairiescan",
+      "name": "PrairiesCan (AB, SK & MB RDA)",
+      "category": "federal-grants-tax-credits",
+      "jurisdiction": "CA",
+      "entry_type": [
+        "funding-program"
+      ],
+      "url": "https://www.canada.ca/en/prairies-economic-development.html",
+      "summary": "Prairies Economic Development Canada (Repayable / Ecosystem Contribution, CAD 100K–CAD 5M+ CAD (BSP / REGI / RAII)): Federal RDA advancing AI, clean resources, life sciences, and digital scale-ups across the Prairie provinces.",
+      "coverage": {
+        "scope": "canada-wide"
+      },
+      "access": "free-open",
+      "status": "active",
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "eyeeh-ecosystem-importer",
+        "added_date": "2026-12-28"
+      },
+      "creators": [
+        "Prairies Economic Development Canada"
+      ],
+      "tags": [
+        "funding",
+        "federal",
+        "ca-ca",
+        "repayable-contribution"
+      ],
+      "notes": "Eligibility: High-growth SMEs and non-profit innovation hubs operating in Alberta, Saskatchewan, or Manitoba. Intake: Continuous expression of interest and targeted calls",
+      "collection": "canada-public-funding",
+      "collection_name": "Canadian Public Funding, Grants & R&D Tax Credits",
+      "city": "",
+      "category_name": "Federal Grants, Crown Capital & Tax Credits",
+      "dimension": "legal-registries-funding"
+    },
+    {
+      "id": "funding-qc-tax-rd",
+      "name": "Québec Refundable R&D & CDAE / CDAEIA Tax Credits",
+      "category": "provincial-territorial-funding",
+      "jurisdiction": "QC",
+      "entry_type": [
+        "funding-program"
+      ],
+      "url": "https://www.revenuquebec.ca/en/citizens/tax-credits/tax-credits-for-scientific-research-and-experimental-development-rd/",
+      "summary": "Revenu Québec refundable tax-credit suite for scientific research and experimental development (R&D) and IT/digital innovation firms with an establishment in Québec, transitioning under Québec's 2025 R&D tax-credit reforms.",
+      "coverage": {
+        "scope": "provincial-territorial"
+      },
+      "access": "free-open",
+      "status": "active",
+      "last_verified": "2026-12-29",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "eyeeh-ecosystem-importer",
+        "added_date": "2026-12-28"
+      },
+      "creators": [
+        "Revenu Québec"
+      ],
+      "tags": [
+        "funding",
+        "provincial",
+        "qc-ca",
+        "tax-credit"
+      ],
+      "notes": "Eligibility: Businesses with an establishment in Québec carrying out qualifying R&D or digital/AI activities. Intake: Annual CO-17 corporate tax return. Verify current post-March 2025 CRIC credit rates with Revenu Québec.",
+      "collection": "canada-public-funding",
+      "collection_name": "Canadian Public Funding, Grants & R&D Tax Credits",
+      "city": "",
+      "category_name": "Provincial & Territorial Programs & Credits",
+      "dimension": "legal-registries-funding"
+    },
+    {
+      "id": "funding-qc-meie",
+      "name": "Québec — Businesses and Self-Employed Workers (MEIE Programs)",
+      "category": "provincial-territorial-funding",
+      "jurisdiction": "QC",
+      "entry_type": [
+        "funding-program"
+      ],
+      "url": "https://www.quebec.ca/en/businesses-and-self-employed-workers",
+      "summary": "Official Government of Québec business portal consolidating provincial financing, innovation grants, export assistance, tax measures, and regulatory guidance for businesses and self-employed workers in Québec.",
+      "coverage": {
+        "scope": "provincial-territorial"
+      },
+      "access": "free-open",
+      "status": "active",
+      "last_verified": "2026-12-29",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "eyeeh-ecosystem-importer",
+        "added_date": "2026-12-29"
+      },
+      "creators": [
+        "Gouvernement du Québec"
+      ],
+      "tags": [
+        "funding",
+        "provincial",
+        "qc-ca"
+      ],
+      "notes": "Central entry point to Ministère de l'Économie, de l'Innovation et de l'Énergie (MEIE) financial assistance programs and business services.",
+      "collection": "canada-public-funding",
+      "collection_name": "Canadian Public Funding, Grants & R&D Tax Credits",
+      "city": "",
+      "category_name": "Provincial & Territorial Programs & Credits",
+      "dimension": "legal-registries-funding"
+    },
+    {
+      "id": "funding-mb-researchmb",
+      "name": "Research Manitoba (Innovation Proof-of-Concept & Health)",
+      "category": "provincial-territorial-funding",
+      "jurisdiction": "MB",
+      "entry_type": [
+        "funding-program"
+      ],
+      "url": "https://researchmanitoba.ca/",
+      "summary": "Research Manitoba (Proof-of-Concept / Health Research Grant, Up to CAD 150K (IPoC) plus health/trainee awards): Manitoba's primary granting body for health research, biotech, and innovation proof-of-concept.",
+      "coverage": {
+        "scope": "provincial-territorial"
+      },
+      "access": "free-open",
+      "status": "active",
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "eyeeh-ecosystem-importer",
+        "added_date": "2026-12-28"
+      },
+      "creators": [
+        "Research Manitoba"
+      ],
+      "tags": [
+        "funding",
+        "provincial",
+        "mb-ca",
+        "grant"
+      ],
+      "notes": "Eligibility: Manitoba businesses, universities, and health researchers advancing applied innovation. Intake: Annual / semi-annual competitions",
+      "collection": "canada-public-funding",
+      "collection_name": "Canadian Public Funding, Grants & R&D Tax Credits",
+      "city": "",
+      "category_name": "Provincial & Territorial Programs & Credits",
+      "dimension": "legal-registries-funding"
+    },
+    {
+      "id": "funding-fed-sred",
+      "name": "SR&ED (Scientific Research & Experimental Development)",
+      "category": "federal-grants-tax-credits",
+      "jurisdiction": "CA",
+      "entry_type": [
+        "funding-program"
+      ],
+      "url": "https://www.canada.ca/en/revenue-agency/services/scientific-research-experimental-development-tax-incentive-program.html",
+      "summary": "Canada Revenue Agency (CRA) (Tax Credit (Refundable for CCPCs), 35% refundable (enhanced CCPCs) / 15% non-refundable (general)): Canada's largest federal R&D incentive supporting eligible salaries, materials, and Canadian contractor costs.",
+      "coverage": {
+        "scope": "canada-wide"
+      },
+      "access": "free-open",
+      "status": "active",
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "eyeeh-ecosystem-importer",
+        "added_date": "2026-12-28"
+      },
+      "creators": [
+        "Canada Revenue Agency (CRA)"
+      ],
+      "tags": [
+        "funding",
+        "federal",
+        "ca-ca",
+        "tax-credit"
+      ],
+      "notes": "Eligibility: Canadian businesses performing eligible technological advancement / experimental development in Canada. Intake: Annual corporate tax filing (Form T661, within 18 months of fiscal year-end)",
+      "collection": "canada-public-funding",
+      "collection_name": "Canadian Public Funding, Grants & R&D Tax Credits",
+      "city": "",
+      "category_name": "Federal Grants, Crown Capital & Tax Credits",
+      "dimension": "legal-registries-funding"
+    },
+    {
+      "id": "funding-fed-srf-sif",
+      "name": "Strategic Innovation Fund (SIF)",
+      "category": "federal-grants-tax-credits",
+      "jurisdiction": "CA",
+      "entry_type": [
+        "funding-program"
+      ],
+      "url": "https://ised-isde.canada.ca/site/strategic-innovation-fund/en",
+      "summary": "Innovation, Science and Economic Development Canada (ISED) flagship funding program offering repayable and non-repayable contributions for large-scale R&D, commercialization, industrial transformation, and clean-technology investments in Canada.",
+      "coverage": {
+        "scope": "canada-wide"
+      },
+      "access": "free-open",
+      "status": "active",
+      "last_verified": "2026-12-29",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "eyeeh-ecosystem-importer",
+        "added_date": "2026-12-29"
+      },
+      "creators": [
+        "Innovation, Science and Economic Development Canada (ISED)"
+      ],
+      "tags": [
+        "funding",
+        "federal",
+        "ca-ca",
+        "innovation"
+      ],
+      "notes": "Supports major private-sector and collaborative research-network projects; check current intake and stream eligibility on the ISED portal.",
+      "collection": "canada-public-funding",
+      "collection_name": "Canadian Public Funding, Grants & R&D Tax Credits",
+      "city": "",
+      "category_name": "Federal Grants, Crown Capital & Tax Credits",
+      "dimension": "legal-registries-funding"
+    },
+    {
+      "id": "funding-fed-triagency",
+      "name": "Tri-Agency Research Grants (CIHR, NSERC, SSHRC)",
+      "category": "federal-grants-tax-credits",
+      "jurisdiction": "CA",
+      "entry_type": [
+        "funding-program"
+      ],
+      "url": "https://www.nserc-crsng.gc.ca/index_eng.asp",
+      "summary": "CIHR / NSERC (Natural Sciences and Research Council of Canada) / SSHRC (Academic / Partnered Research Grant, CAD 25K–CAD 5M+ CAD depending on stream (Alliance, Project, Discovery, NFRF)): Core federal academic and health-research granting councils funding discovery, applied AI, and clinical studies.",
+      "coverage": {
+        "scope": "canada-wide"
+      },
+      "access": "free-open",
+      "status": "active",
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "eyeeh-ecosystem-importer",
+        "added_date": "2026-12-28"
+      },
+      "creators": [
+        "CIHR / NSERC (Natural Sciences and Research Council of Canada) / SSHRC"
+      ],
+      "tags": [
+        "funding",
+        "federal",
+        "ca-ca",
+        "grant"
+      ],
+      "notes": "Eligibility: Eligible Canadian post-secondary institutions, hospitals, and partnered industry/public organizations. Intake: Scheduled national competitions (ResearchNet / agency portals)",
+      "collection": "canada-public-funding",
+      "collection_name": "Canadian Public Funding, Grants & R&D Tax Credits",
+      "city": "",
+      "category_name": "Federal Grants, Crown Capital & Tax Credits",
+      "dimension": "legal-registries-funding"
+    },
+    {
+      "id": "funding-yt-etf-rd",
+      "name": "Yukon Enterprise Trade Fund & 15% R&D Tax Credit",
+      "category": "provincial-territorial-funding",
+      "jurisdiction": "YT",
+      "entry_type": [
+        "funding-program"
+      ],
+      "url": "https://yukon.ca/en/doing-business/funding-and-supports-business",
+      "summary": "Yukon Economic Development (Grant / 15% Refundable Tax Credit, Up to CAD 75K/yr (ETF/RED) + 15% refundable Yukon R&D tax credit (20% with YukonU)): Territorial business growth, trade, and R&D incentives serving Yukon enterprises.",
+      "coverage": {
+        "scope": "provincial-territorial"
+      },
+      "access": "free-open",
+      "status": "active",
+      "last_verified": "2026-12-29",
+      "verification": {
+        "method": "search-snippet",
+        "confidence": "medium",
+        "notes": "Corrected slug to plural funding-and-supports-business; automated probe returned Cloudflare HTTP 403 WAF challenge."
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "eyeeh-ecosystem-importer",
+        "added_date": "2026-12-28"
+      },
+      "creators": [
+        "Yukon Economic Development"
+      ],
+      "tags": [
+        "funding",
+        "provincial",
+        "yt-ca",
+        "grant"
+      ],
+      "notes": "Eligibility: Yukon-registered businesses and organizations advancing trade, innovation, or community growth. Intake: Continuous intake (ETF); annual tax return for R&D credit",
+      "collection": "canada-public-funding",
+      "collection_name": "Canadian Public Funding, Grants & R&D Tax Credits",
+      "city": "",
+      "category_name": "Provincial & Territorial Programs & Credits",
+      "dimension": "legal-registries-funding"
+    }
+  ]
+}

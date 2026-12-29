@@ -1,0 +1,30 @@
+id: "atlas-res-compute-atlas"
+name: "Compute Atlas"
+category: "datacentre-cloud-directories"
+jurisdiction: "CA"
+entry_type:
+  - "infrastructure-directory"
+  - "dataset"
+url: "https://compute-atlas.com/"
+summary: "AI compute and hyperscale cloud campus tracking across Ontario, Québec, and Alberta."
+coverage:
+  scope: "canada-wide"
+access: "free-open"
+status: "active"
+last_verified: "2026-12-28"
+verification:
+  method: "fetched-page"
+  confidence: "high"
+provenance:
+  discovered_via: "open-data-portal"
+  added_by: "eyeeh-ecosystem-importer"
+  added_date: "2026-12-28"
+creators:
+  - "Compute Atlas"
+formats:
+  - "Map / Tracker"
+tags:
+  - "atlas"
+  - "infrastructure"
+  - "datacentre-directories"
+notes: "Suivi des infrastructures de calcul IA et des campus infonuagiques hyperscale au Canada."

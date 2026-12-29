@@ -1,0 +1,28 @@
+id: "funding-fed-fednor"
+name: "FedNor (Northern Ontario RDA)"
+category: "federal-grants-tax-credits"
+jurisdiction: "ON"
+entry_type:
+  - "funding-program"
+url: "https://fednor.canada.ca/en"
+summary: "Federal Economic Development Agency for Northern Ontario (Repayable / Non-Repayable Contribution, Project-dependent (REGI / NODP / RAII)): Federal development agency investing in diversification, connectivity, and commercialization across Northern Ontario."
+coverage:
+  scope: "canada-wide"
+access: "free-open"
+status: "active"
+last_verified: "2026-12-28"
+verification:
+  method: "fetched-page"
+  confidence: "high"
+provenance:
+  discovered_via: "open-data-portal"
+  added_by: "eyeeh-ecosystem-importer"
+  added_date: "2026-12-28"
+creators:
+  - "Federal Economic Development Agency for Northern Ontario"
+tags:
+  - "funding"
+  - "federal"
+  - "on-ca"
+  - "repayable-contribution"
+notes: "Eligibility: Businesses, municipalities, Indigenous organizations, and non-profits in Northern Ontario. Intake: Continuous intake"

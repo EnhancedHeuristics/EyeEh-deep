@@ -1,0 +1,33 @@
+id: "eyeeh-intelligence-hub"
+name: "EyeEh Entity Impact & Legal Litigation Intelligence Hub"
+category: "courts-tribunals-legal-feeds"
+jurisdiction: "CA"
+entry_type:
+  - "web-app"
+  - "legal-feed"
+  - "source-code"
+url: "https://eyeeh.ca/intelligence/"
+summary: "Metadata-only Canadian entity impact and legal litigation monitor aggregating 13 registry/enrichment sources and 17 zero-key court, tribunal, CanLII, and LEGISinfo feeds."
+coverage:
+  scope: "canada-wide"
+access: "free-open"
+status: "active"
+last_verified: "2026-12-28"
+verification:
+  method: "fetched-page"
+  confidence: "high"
+provenance:
+  discovered_via: "other"
+  added_by: "eyeeh-ecosystem-importer"
+  added_date: "2026-12-28"
+creators:
+  - "Andrew Paolucci / TitanHold"
+license: "Apache-2.0"
+tags:
+  - "eyeeh"
+  - "intelligence"
+  - "legal"
+  - "registries"
+  - "canlii"
+open_source: true
+repo_url: "https://github.com/TitanHold/EyeEh"

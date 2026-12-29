@@ -14,6 +14,9 @@ Every collection category maps to one primary dimension:
 | `heritage-archives` | Historical Reconstructions & Open Archives | Multi-decade urban timelines, lost-landmark reconstructions, archival imagery, temporal change models |
 | `environment-climate` | Environment, Hydrology & Climate Models | Flood, solar, shadow, wind, thermal, mobility, and urban-systems simulations |
 | `culture-community` | Open Media, Games, Virtual Worlds & Community | Minecraft builds, city-builder maps, flight-sim scenery, indie virtual worlds, physical scale models |
+| `government-open-data` | Government Open Data, Statistics & Legislation | Federal, P/T, and municipal open-data portals, APIs, economic indicators, bills, statutes, recalls, immigration data |
+| `legal-registries-funding` | Legal Intelligence, Corporate Registries & Public Funding | Corporate registries, sector regulators, court/privacy feeds, federal & P/T grants, RDAs, R&D tax credits |
+| `digital-infra-energy` | Digital Infrastructure, Telecom, Energy & Space | Subsea/long-haul fibre maps, IXPs, routing telemetry, data centres, power grids, satellites, spectrum policy |
 
 ## 2. Collection #1: `toronto-3d` Coverage Scopes
 

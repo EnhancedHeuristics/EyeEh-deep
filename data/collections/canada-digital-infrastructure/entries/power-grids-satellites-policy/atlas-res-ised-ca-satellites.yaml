@@ -1,0 +1,30 @@
+id: "atlas-res-ised-ca-satellites"
+name: "Authorized & Approved Canadian Satellites"
+category: "power-grids-satellites-policy"
+jurisdiction: "CA"
+entry_type:
+  - "infrastructure-directory"
+  - "dataset"
+url: "https://ised-isde.canada.ca/site/spectrum-management-telecommunications/en/licences-and-certificates/authorized-and-approved-canadian-satellites"
+summary: "Official federal registry of Canadian-licensed domestic satellites in operation or authorized across GEO, MEO, and LEO."
+coverage:
+  scope: "canada-wide"
+access: "free-open"
+status: "active"
+last_verified: "2026-12-28"
+verification:
+  method: "fetched-page"
+  confidence: "high"
+provenance:
+  discovered_via: "open-data-portal"
+  added_by: "eyeeh-ecosystem-importer"
+  added_date: "2026-12-28"
+creators:
+  - "ISED Canada"
+formats:
+  - "Gov. Registry"
+tags:
+  - "atlas"
+  - "infrastructure"
+  - "grid-satellite-policy"
+notes: "Registre fédéral officiel des satellites canadiens autorisés et en exploitation (GEO, MEO et LEO)."

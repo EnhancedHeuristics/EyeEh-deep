@@ -1,0 +1,27 @@
+id: "sector-reg-cpso-register"
+name: "CPSO Public Doctor & Practice Register"
+category: "sector-regulatory-registers"
+jurisdiction: "ON"
+entry_type:
+  - "registry"
+url: "https://doctors.cpso.on.ca/"
+summary: "Statutory register by College of Physicians and Surgeons of Ontario (CPSO) (healthcare): Licensed physicians, certificates of registration, practice restrictions, and discipline decisions in Ontario."
+coverage:
+  scope: "provincial-territorial"
+access: "free-open"
+status: "active"
+last_verified: "2026-12-28"
+verification:
+  method: "fetched-page"
+  confidence: "high"
+provenance:
+  discovered_via: "open-data-portal"
+  added_by: "eyeeh-ecosystem-importer"
+  added_date: "2026-12-28"
+creators:
+  - "College of Physicians and Surgeons of Ontario (CPSO)"
+tags:
+  - "regulator"
+  - "on-ca"
+  - "healthcare"
+notes: "Verify medical corporation authorization and active practice status without restrictions."

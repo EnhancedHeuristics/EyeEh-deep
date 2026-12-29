@@ -1,0 +1,27 @@
+id: "corp-reg-nu-reg"
+name: "Nunavut Legal Registries"
+category: "corporate-business-registries"
+jurisdiction: "NU"
+entry_type:
+  - "registry"
+url: "https://www.gov.nu.ca/en/justice-and-law/legal-registries"
+summary: "Nunavut corporate registry operated by Department of Justice, Government of Nunavut. Verifies: Territorial and extra-territorial corporations, societies, and registered business names."
+coverage:
+  scope: "provincial-territorial"
+access: "paid-commercial"
+status: "active"
+last_verified: "2026-12-28"
+verification:
+  method: "search-snippet"
+  confidence: "high"
+  notes: "Automated probe returned HTTP 403 (Forbidden); official portal inherited from verified EyeEh/EyeEh-GovData catalog."
+provenance:
+  discovered_via: "open-data-portal"
+  added_by: "eyeeh-ecosystem-importer"
+  added_date: "2026-12-28"
+creators:
+  - "Department of Justice, Government of Nunavut"
+tags:
+  - "corporate-registry"
+  - "nu-ca"
+notes: "Public corporate searches are submitted directly to Nunavut Legal Registries by request form."

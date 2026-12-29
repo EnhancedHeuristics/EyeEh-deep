@@ -1,0 +1,31 @@
+id: "atlas-res-crtc-broadband-fund"
+name: "CRTC Broadband Fund & Transport Tracker"
+category: "subsea-fibre-telecom-maps"
+jurisdiction: "CA"
+entry_type:
+  - "infrastructure-directory"
+  - "dataset"
+url: "https://crtc.gc.ca/eng/internet/internet.htm"
+summary: "Tracks federally funded rural and northern fibre backbone builds and wholesale transport obligations across Canada."
+coverage:
+  scope: "canada-wide"
+access: "free-open"
+status: "active"
+last_verified: "2026-12-28"
+verification:
+  method: "search-snippet"
+  confidence: "high"
+  notes: "Automated probe returned HTTP 403 (Forbidden); official portal inherited from verified EyeEh/EyeEh-GovData catalog."
+provenance:
+  discovered_via: "open-data-portal"
+  added_by: "eyeeh-ecosystem-importer"
+  added_date: "2026-12-28"
+creators:
+  - "CRTC"
+formats:
+  - "Policy / Project List"
+tags:
+  - "atlas"
+  - "infrastructure"
+  - "subsea-fibre-maps"
+notes: "Suit les projets de dorsales optiques rurales et nordiques financés et les obligations de transport de gros."

@@ -1,0 +1,36 @@
+id: "govdata-portal-bc-data-catalogue"
+name: "BC Data Catalogue"
+category: "provincial-territorial-portals"
+jurisdiction: "BC"
+entry_type:
+  - "open-data-portal"
+  - "dataset"
+  - "api-tiles"
+url: "https://catalogue.data.gov.bc.ca/"
+summary: "BC Data Catalogue (Catalogue de données de la Colombie-Britannique) — official provincial open-data portal operated by Government of British Columbia. Protocol: ckan_v3."
+coverage:
+  scope: "provincial-territorial"
+access: "free-open"
+status: "active"
+last_verified: "2026-12-28"
+verification:
+  method: "fetched-page"
+  confidence: "high"
+provenance:
+  discovered_via: "open-data-portal"
+  added_by: "eyeeh-ecosystem-importer"
+  added_date: "2026-12-28"
+creators:
+  - "Government of British Columbia"
+license: "OGL-BC-2.0"
+formats:
+  - "JSON"
+  - "CSV"
+tags:
+  - "govdata"
+  - "provincial"
+  - "bc-ca"
+  - "ckan-v3"
+related_urls:
+  - label: "ckan_v3 Endpoint"
+    url: "https://catalogue.data.gov.bc.ca/api/3/action"

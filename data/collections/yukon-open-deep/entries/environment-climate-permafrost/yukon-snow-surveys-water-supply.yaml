@@ -20,11 +20,11 @@ tags:
 - snow-survey
 - water
 - flood
-last_verified: '2026-12-28'
+last_verified: '2026-12-29'
 verification:
-  method: search-snippet
+  method: fetched-page
   confidence: high
-  notes: Canonical redirect target verified during HTTP probe; returned 403 WAF to automated client.
+  notes: HTTP 200 confirmed via curl.exe recheck during Dec 2026 audit.
 provenance:
   discovered_via: web-search
   added_by: col-north-agent

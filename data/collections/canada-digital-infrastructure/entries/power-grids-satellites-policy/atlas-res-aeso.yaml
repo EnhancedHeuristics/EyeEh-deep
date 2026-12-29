@@ -1,0 +1,30 @@
+id: "atlas-res-aeso"
+name: "AESO — Alberta Grid & Connection Queue"
+category: "power-grids-satellites-policy"
+jurisdiction: "AB"
+entry_type:
+  - "infrastructure-directory"
+  - "dataset"
+url: "https://www.aeso.ca/"
+summary: "Current supply/demand dashboard, pool pricing, and Alberta's large-load connection queue metrics."
+coverage:
+  scope: "provincial-territorial"
+access: "free-open"
+status: "active"
+last_verified: "2026-12-28"
+verification:
+  method: "fetched-page"
+  confidence: "high"
+provenance:
+  discovered_via: "open-data-portal"
+  added_by: "eyeeh-ecosystem-importer"
+  added_date: "2026-12-28"
+creators:
+  - "AESO"
+formats:
+  - "Live Dashboard / Reports"
+tags:
+  - "atlas"
+  - "infrastructure"
+  - "grid-satellite-policy"
+notes: "Tableau de bord offre/demande, prix et file d'attente de raccordement en Alberta."

@@ -1,0 +1,27 @@
+id: "sector-reg-fintrac-msb"
+name: "Money Services Business (MSB) Registry"
+category: "sector-regulatory-registers"
+jurisdiction: "CA"
+entry_type:
+  - "registry"
+url: "https://fintrac-canafe.canada.ca/msb-esm/reg-eng"
+summary: "Statutory register by FINTRAC / CANAFE (financial-services): Foreign exchange dealers, money transmitters, virtual currency dealers, crowdfunding platforms, and cheque-cashing businesses."
+coverage:
+  scope: "canada-wide"
+access: "free-open"
+status: "active"
+last_verified: "2026-12-28"
+verification:
+  method: "fetched-page"
+  confidence: "high"
+provenance:
+  discovered_via: "open-data-portal"
+  added_by: "eyeeh-ecosystem-importer"
+  added_date: "2026-12-28"
+creators:
+  - "FINTRAC / CANAFE"
+tags:
+  - "regulator"
+  - "ca-ca"
+  - "financial-services"
+notes: "Verify MSB registration number, active expiry date, and permitted activities; check separate enforcement notices."

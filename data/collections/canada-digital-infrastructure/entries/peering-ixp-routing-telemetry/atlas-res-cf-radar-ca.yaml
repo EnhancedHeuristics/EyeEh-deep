@@ -1,0 +1,31 @@
+id: "atlas-res-cf-radar-ca"
+name: "Cloudflare Radar — Canada"
+category: "peering-ixp-routing-telemetry"
+jurisdiction: "CA"
+entry_type:
+  - "infrastructure-directory"
+  - "dataset"
+url: "https://radar.cloudflare.com/ca"
+summary: "Aggregated national traffic, DNS, RPKI, BGP route-leak, and outage visibility across Canadian ASNs (CC BY-NC 4.0)."
+coverage:
+  scope: "global-with-canada"
+access: "free-open"
+status: "active"
+last_verified: "2026-12-28"
+verification:
+  method: "search-snippet"
+  confidence: "high"
+  notes: "Automated probe returned HTTP 403 (Forbidden); official portal inherited from verified EyeEh/EyeEh-GovData catalog."
+provenance:
+  discovered_via: "open-data-portal"
+  added_by: "eyeeh-ecosystem-importer"
+  added_date: "2026-12-28"
+creators:
+  - "Cloudflare"
+formats:
+  - "Interactive / API"
+tags:
+  - "atlas"
+  - "infrastructure"
+  - "peering-routing-telemetry"
+notes: "Visibilité nationale sur le trafic, DNS, RPKI, fuites BGP et pannes au Canada (CC BY-NC 4.0)."

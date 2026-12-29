@@ -1,0 +1,28 @@
+id: "funding-qc-rsri"
+name: "MEDTEQ+ & Prompt (Québec Sectoral Consortia)"
+category: "provincial-territorial-funding"
+jurisdiction: "QC"
+entry_type:
+  - "funding-program"
+url: "https://www.medteq.ca/en/"
+summary: "MEDTEQ+ / Prompt (supported by MEIE) (Collaborative R&D Co-Funding, Up to 40%–50% of collaborative SME/academic project costs): Québec's flagship sectoral innovation consortia accelerating healthcare technology, cybersecurity, and AI."
+coverage:
+  scope: "provincial-territorial"
+access: "free-open"
+status: "active"
+last_verified: "2026-12-28"
+verification:
+  method: "fetched-page"
+  confidence: "high"
+provenance:
+  discovered_via: "open-data-portal"
+  added_by: "eyeeh-ecosystem-importer"
+  added_date: "2026-12-28"
+creators:
+  - "MEDTEQ+ / Prompt (supported by MEIE)"
+tags:
+  - "funding"
+  - "provincial"
+  - "qc-ca"
+  - "co-investment"
+notes: "Eligibility: Consortia with Québec SMEs and public research institutions in medtech/health-AI (MEDTEQ+) or ICT/cyber/AI (Prompt). Intake: Rolling and themed calls"

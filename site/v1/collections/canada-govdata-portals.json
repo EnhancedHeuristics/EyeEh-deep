@@ -1,0 +1,1036 @@
+{
+  "schema_version": 1,
+  "collection": {
+    "id": "canada-govdata-portals",
+    "name": "Canadian Open Government Data Portals & Flagship Datasets",
+    "name_fr": "Portails de données ouvertes gouvernementales du Canada",
+    "summary": "Official federal, provincial, territorial, and municipal open-data portals, APIs, economic indicators, legislative feeds, recalls, and immigration datasets aggregated from EyeEh GovData.",
+    "summary_fr": "Portails officiels fédéraux, provinciaux, territoriaux et municipaux de données ouvertes, API, indicateurs économiques, flux législatifs, rappels et données d'immigration issus d'EyeEh GovData.",
+    "jurisdiction": "CA",
+    "dimensions": [
+      "government-open-data"
+    ],
+    "status": "active",
+    "coverage_scopes": [
+      "canada-wide",
+      "provincial-territorial",
+      "municipal"
+    ],
+    "imported_from": "https://github.com/TitanHold/EyeEh-GovData",
+    "maintainer": "TitanHold / EyeEh-deep",
+    "roadmap_doc": "docs/ROADMAP.md",
+    "created_date": "2026-12-28",
+    "tags": [
+      "open-data",
+      "govdata",
+      "canada",
+      "ckan",
+      "apis"
+    ]
+  },
+  "categories": [
+    {
+      "id": "federal-portals-apis",
+      "name": "Federal Open-Data Portals & APIs",
+      "name_fr": "Portails et API fédéraux de données ouvertes",
+      "short_name": "Federal Portals",
+      "short_name_fr": "Portails fédéraux",
+      "dimension": "government-open-data",
+      "description": "National open government portals, CKAN hubs, and federated catalog mirrors across Canada.",
+      "description_fr": "Portails nationaux du gouvernement ouvert, hubs CKAN et miroirs fédérés au Canada.",
+      "order": 1
+    },
+    {
+      "id": "provincial-territorial-portals",
+      "name": "Provincial & Territorial Open-Data Portals",
+      "name_fr": "Portails provinciaux et territoriaux",
+      "short_name": "P/T Portals",
+      "short_name_fr": "Portails P/T",
+      "dimension": "government-open-data",
+      "description": "Official provincial, territorial, and major municipal open-data catalogues complementing geospatial hubs.",
+      "description_fr": "Catalogues officiels provinciaux, territoriaux et municipaux complétant les hubs géospatiaux.",
+      "order": 2
+    },
+    {
+      "id": "economic-fiscal-open-data",
+      "name": "Economic, Fiscal & Spending Open Data",
+      "name_fr": "Données économiques, fiscales et dépenses publiques",
+      "short_name": "Economy & Fiscal",
+      "short_name_fr": "Économie et finances",
+      "dimension": "government-open-data",
+      "description": "Bank of Canada Valet APIs, Statistics Canada WDS, proactive disclosure contracts, grants, and public accounts.",
+      "description_fr": "API Valet de la Banque du Canada, SDW de Statistique Canada, contrats divulgués proactivement et subventions.",
+      "order": 3
+    },
+    {
+      "id": "legislation-parliament-open-data",
+      "name": "Legislation, Parliament & Elections Open Data",
+      "name_fr": "Législation, Parlement et élections",
+      "short_name": "Parliament & Laws",
+      "short_name_fr": "Parlement et lois",
+      "dimension": "government-open-data",
+      "description": "LEGISinfo bills, Justice Laws consolidated statutes/regulations XML, House of Commons, and Gazette sources.",
+      "description_fr": "Projets de loi LEGISinfo, lois et règlements codifiés XML, Chambre des communes et Gazette du Canada.",
+      "order": 4
+    },
+    {
+      "id": "health-safety-immigration-data",
+      "name": "Health, Safety Recalls & Immigration Data",
+      "name_fr": "Santé, rappels de sécurité et immigration",
+      "short_name": "Health & Immigration",
+      "short_name_fr": "Santé et immigration",
+      "dimension": "government-open-data",
+      "description": "Official recall advisories, food/vehicle safety alerts, IRCC immigration releases, and public health data feeds.",
+      "description_fr": "Avis officiels de rappels, sécurité alimentaire et routière, données IRCC et santé publique.",
+      "order": 5
+    }
+  ],
+  "count": 18,
+  "entries": [
+    {
+      "id": "govdata-portal-ca-bankofcanada",
+      "name": "Bank of Canada Valet & RPAA APIs",
+      "category": "economic-fiscal-open-data",
+      "jurisdiction": "CA",
+      "entry_type": [
+        "open-data-portal",
+        "dataset",
+        "api-tiles"
+      ],
+      "url": "https://www.bankofcanada.ca/valet/docs",
+      "summary": "Bank of Canada Valet & RPAA APIs (API Valet et LPAP de la Banque du Canada) — official federal open-data portal operated by Bank of Canada. Protocol: rest_json.",
+      "coverage": {
+        "scope": "canada-wide"
+      },
+      "access": "free-open",
+      "status": "active",
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "eyeeh-ecosystem-importer",
+        "added_date": "2026-12-28"
+      },
+      "creators": [
+        "Bank of Canada"
+      ],
+      "license": "BoC-Open",
+      "formats": [
+        "JSON",
+        "CSV"
+      ],
+      "tags": [
+        "govdata",
+        "federal",
+        "ca-ca",
+        "rest-json"
+      ],
+      "related_urls": [
+        {
+          "label": "rest_json Endpoint",
+          "url": "https://www.bankofcanada.ca/valet"
+        }
+      ],
+      "collection": "canada-govdata-portals",
+      "collection_name": "Canadian Open Government Data Portals & Flagship Datasets",
+      "city": "",
+      "category_name": "Economic, Fiscal & Spending Open Data",
+      "dimension": "government-open-data"
+    },
+    {
+      "id": "govdata-portal-bc-data-catalogue",
+      "name": "BC Data Catalogue",
+      "category": "provincial-territorial-portals",
+      "jurisdiction": "BC",
+      "entry_type": [
+        "open-data-portal",
+        "dataset",
+        "api-tiles"
+      ],
+      "url": "https://catalogue.data.gov.bc.ca/",
+      "summary": "BC Data Catalogue (Catalogue de données de la Colombie-Britannique) — official provincial open-data portal operated by Government of British Columbia. Protocol: ckan_v3.",
+      "coverage": {
+        "scope": "provincial-territorial"
+      },
+      "access": "free-open",
+      "status": "active",
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "eyeeh-ecosystem-importer",
+        "added_date": "2026-12-28"
+      },
+      "creators": [
+        "Government of British Columbia"
+      ],
+      "license": "OGL-BC-2.0",
+      "formats": [
+        "JSON",
+        "CSV"
+      ],
+      "tags": [
+        "govdata",
+        "provincial",
+        "bc-ca",
+        "ckan-v3"
+      ],
+      "related_urls": [
+        {
+          "label": "ckan_v3 Endpoint",
+          "url": "https://catalogue.data.gov.bc.ca/api/3/action"
+        }
+      ],
+      "collection": "canada-govdata-portals",
+      "collection_name": "Canadian Open Government Data Portals & Flagship Datasets",
+      "city": "",
+      "category_name": "Provincial & Territorial Open-Data Portals",
+      "dimension": "government-open-data"
+    },
+    {
+      "id": "govdata-portal-muni-edmonton",
+      "name": "City of Edmonton Open Data",
+      "category": "provincial-territorial-portals",
+      "jurisdiction": "AB",
+      "entry_type": [
+        "open-data-portal",
+        "dataset",
+        "api-tiles"
+      ],
+      "url": "https://data.edmonton.ca/",
+      "summary": "City of Edmonton Open Data (Données ouvertes de la Ville d'Edmonton) — official municipal open-data portal operated by City of Edmonton. Protocol: socrata_soda.",
+      "coverage": {
+        "scope": "municipal"
+      },
+      "access": "free-open",
+      "status": "active",
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "eyeeh-ecosystem-importer",
+        "added_date": "2026-12-28"
+      },
+      "creators": [
+        "City of Edmonton"
+      ],
+      "license": "OGL-Edmonton-1.0",
+      "formats": [
+        "JSON",
+        "CSV"
+      ],
+      "tags": [
+        "govdata",
+        "municipal",
+        "ab-ca",
+        "socrata-soda"
+      ],
+      "related_urls": [
+        {
+          "label": "socrata_soda Endpoint",
+          "url": "https://data.edmonton.ca/api/catalog/v1"
+        }
+      ],
+      "collection": "canada-govdata-portals",
+      "collection_name": "Canadian Open Government Data Portals & Flagship Datasets",
+      "city": "",
+      "category_name": "Provincial & Territorial Open-Data Portals",
+      "dimension": "government-open-data"
+    },
+    {
+      "id": "govdata-portal-muni-toronto",
+      "name": "City of Toronto Open Data",
+      "category": "provincial-territorial-portals",
+      "jurisdiction": "ON",
+      "entry_type": [
+        "open-data-portal",
+        "dataset",
+        "api-tiles"
+      ],
+      "url": "https://open.toronto.ca/",
+      "summary": "City of Toronto Open Data (Données ouvertes de la Ville de Toronto) — official municipal open-data portal operated by City of Toronto. Protocol: ckan_v3.",
+      "coverage": {
+        "scope": "municipal"
+      },
+      "access": "free-open",
+      "status": "active",
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "eyeeh-ecosystem-importer",
+        "added_date": "2026-12-28"
+      },
+      "creators": [
+        "City of Toronto"
+      ],
+      "license": "OGL-Toronto-1.0",
+      "formats": [
+        "JSON",
+        "CSV"
+      ],
+      "tags": [
+        "govdata",
+        "municipal",
+        "on-ca",
+        "ckan-v3"
+      ],
+      "related_urls": [
+        {
+          "label": "ckan_v3 Endpoint",
+          "url": "https://ckan0.cf.opendata.inter.prod-toronto.ca/api/3/action"
+        }
+      ],
+      "collection": "canada-govdata-portals",
+      "collection_name": "Canadian Open Government Data Portals & Flagship Datasets",
+      "city": "",
+      "category_name": "Provincial & Territorial Open-Data Portals",
+      "dimension": "government-open-data"
+    },
+    {
+      "id": "govdata-portal-muni-vancouver",
+      "name": "City of Vancouver Open Data",
+      "category": "provincial-territorial-portals",
+      "jurisdiction": "BC",
+      "entry_type": [
+        "open-data-portal",
+        "dataset",
+        "api-tiles"
+      ],
+      "url": "https://opendata.vancouver.ca/",
+      "summary": "City of Vancouver Open Data (Données ouvertes de la Ville de Vancouver) — official municipal open-data portal operated by City of Vancouver. Protocol: opendatasoft.",
+      "coverage": {
+        "scope": "municipal"
+      },
+      "access": "free-open",
+      "status": "active",
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "eyeeh-ecosystem-importer",
+        "added_date": "2026-12-28"
+      },
+      "creators": [
+        "City of Vancouver"
+      ],
+      "license": "OGL-Vancouver-1.0",
+      "formats": [
+        "JSON",
+        "CSV"
+      ],
+      "tags": [
+        "govdata",
+        "municipal",
+        "bc-ca",
+        "opendatasoft"
+      ],
+      "related_urls": [
+        {
+          "label": "opendatasoft Endpoint",
+          "url": "https://opendata.vancouver.ca/api/explore/v2.1"
+        }
+      ],
+      "collection": "canada-govdata-portals",
+      "collection_name": "Canadian Open Government Data Portals & Flagship Datasets",
+      "city": "",
+      "category_name": "Provincial & Territorial Open-Data Portals",
+      "dimension": "government-open-data"
+    },
+    {
+      "id": "eyeeh-govdata-explorer",
+      "name": "EyeEh GovData — Open Canadian Government Data Mirror",
+      "category": "federal-portals-apis",
+      "jurisdiction": "CA",
+      "entry_type": [
+        "web-app",
+        "open-data-portal",
+        "api-tiles",
+        "source-code"
+      ],
+      "url": "https://govdata.eyeeh.ca/",
+      "summary": "Zero-cost pure-static explorer and SHA-256-verified mirror of 71 official Canadian federal, provincial, territorial, and municipal open government datasets with bilingual EN/FR metadata and OpenAPI 3.1.",
+      "coverage": {
+        "scope": "canada-wide"
+      },
+      "access": "free-open",
+      "status": "active",
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "other",
+        "added_by": "eyeeh-ecosystem-importer",
+        "added_date": "2026-12-28"
+      },
+      "creators": [
+        "Andrew Paolucci / TitanHold"
+      ],
+      "license": "Apache-2.0",
+      "formats": [
+        "JSON",
+        "CSV",
+        "Atom",
+        "OpenAPI"
+      ],
+      "tags": [
+        "eyeeh",
+        "govdata",
+        "mirror",
+        "sha256",
+        "bilingual"
+      ],
+      "related_urls": [
+        {
+          "label": "Static API Catalog",
+          "url": "https://govdata-api.eyeeh.ca/v1/catalog/index.json"
+        }
+      ],
+      "open_source": true,
+      "repo_url": "https://github.com/TitanHold/EyeEh-GovData",
+      "collection": "canada-govdata-portals",
+      "collection_name": "Canadian Open Government Data Portals & Flagship Datasets",
+      "city": "",
+      "category_name": "Federal Open-Data Portals & APIs",
+      "dimension": "government-open-data"
+    },
+    {
+      "id": "govdata-portal-ca-ourcommons",
+      "name": "House of Commons of Canada — Open Data & Parliamentary Records",
+      "category": "legislation-parliament-open-data",
+      "jurisdiction": "CA",
+      "entry_type": [
+        "open-data-portal",
+        "dataset"
+      ],
+      "url": "https://www.ourcommons.ca/en",
+      "summary": "Official website of the House of Commons of Canada providing parliamentary proceedings, Hansard debates, committee evidence, recorded votes, Members of Parliament directories, and downloadable structured datasets.",
+      "coverage": {
+        "scope": "canada-wide"
+      },
+      "access": "free-open",
+      "status": "active",
+      "last_verified": "2026-12-29",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "eyeeh-ecosystem-importer",
+        "added_date": "2026-12-29"
+      },
+      "creators": [
+        "House of Commons of Canada"
+      ],
+      "formats": [
+        "HTML",
+        "XML",
+        "CSV"
+      ],
+      "tags": [
+        "govdata",
+        "federal",
+        "ca-ca",
+        "parliament"
+      ],
+      "notes": "Complements Parliament of Canada LEGISinfo with debates, votes, committee records, and MP publication data.",
+      "collection": "canada-govdata-portals",
+      "collection_name": "Canadian Open Government Data Portals & Flagship Datasets",
+      "city": "",
+      "category_name": "Legislation, Parliament & Elections Open Data",
+      "dimension": "government-open-data"
+    },
+    {
+      "id": "govdata-portal-ca-ircc-opendata",
+      "name": "IRCC Open Government Immigration Data",
+      "category": "federal-portals-apis",
+      "jurisdiction": "CA",
+      "entry_type": [
+        "open-data-portal",
+        "dataset",
+        "api-tiles"
+      ],
+      "url": "https://www.ircc.canada.ca/opendata-donneesouvertes/data/",
+      "summary": "IRCC Open Government Immigration Data (Données ouvertes en immigration d'IRCC) — official federal open-data portal operated by Immigration, Refugees and Citizenship Canada. Protocol: csv_tables.",
+      "coverage": {
+        "scope": "canada-wide"
+      },
+      "access": "free-open",
+      "status": "active",
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "search-snippet",
+        "confidence": "high",
+        "notes": "Automated probe returned HTTP 403 (Forbidden); official portal inherited from verified EyeEh/EyeEh-GovData catalog."
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "eyeeh-ecosystem-importer",
+        "added_date": "2026-12-28"
+      },
+      "creators": [
+        "Immigration, Refugees and Citizenship Canada"
+      ],
+      "license": "OGL-Canada-2.0",
+      "formats": [
+        "XML",
+        "CSV"
+      ],
+      "tags": [
+        "govdata",
+        "federal",
+        "ca-ca",
+        "csv-tables"
+      ],
+      "related_urls": [
+        {
+          "label": "csv_tables Endpoint",
+          "url": "https://www.ircc.canada.ca/opendata-donneesouvertes/data/ODP-Asylum-PT_OfficeType.csv"
+        }
+      ],
+      "collection": "canada-govdata-portals",
+      "collection_name": "Canadian Open Government Data Portals & Flagship Datasets",
+      "city": "",
+      "category_name": "Federal Open-Data Portals & APIs",
+      "dimension": "government-open-data"
+    },
+    {
+      "id": "govdata-portal-ca-justice-laws",
+      "name": "Justice Laws Website (Consolidated Acts & Regulations)",
+      "category": "legislation-parliament-open-data",
+      "jurisdiction": "CA",
+      "entry_type": [
+        "open-data-portal",
+        "dataset",
+        "api-tiles"
+      ],
+      "url": "https://laws-lois.justice.gc.ca/eng/",
+      "summary": "Justice Laws Website (Consolidated Acts & Regulations) (Site Web de la législation (Lois et règlements codifiés)) — official federal open-data portal operated by Department of Justice Canada. Protocol: xml_git.",
+      "coverage": {
+        "scope": "canada-wide"
+      },
+      "access": "free-open",
+      "status": "active",
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "search-snippet",
+        "confidence": "high",
+        "notes": "Automated probe returned HTTP 403 (Forbidden); official portal inherited from verified EyeEh/EyeEh-GovData catalog."
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "eyeeh-ecosystem-importer",
+        "added_date": "2026-12-28"
+      },
+      "creators": [
+        "Department of Justice Canada"
+      ],
+      "license": "SI-97-5-Federal-Law",
+      "formats": [
+        "XML",
+        "CSV"
+      ],
+      "tags": [
+        "govdata",
+        "federal",
+        "ca-ca",
+        "xml-git"
+      ],
+      "related_urls": [
+        {
+          "label": "xml_git Endpoint",
+          "url": "https://laws-lois.justice.gc.ca/eng/XML"
+        }
+      ],
+      "collection": "canada-govdata-portals",
+      "collection_name": "Canadian Open Government Data Portals & Flagship Datasets",
+      "city": "",
+      "category_name": "Legislation, Parliament & Elections Open Data",
+      "dimension": "government-open-data"
+    },
+    {
+      "id": "govdata-portal-nu-stats",
+      "name": "Nunavut Bureau of Statistics",
+      "category": "provincial-territorial-portals",
+      "jurisdiction": "NU",
+      "entry_type": [
+        "open-data-portal",
+        "dataset",
+        "api-tiles"
+      ],
+      "url": "https://www.gov.nu.ca/en/stats",
+      "summary": "Nunavut Bureau of Statistics (Bureau de la statistique du Nunavut) — official territorial open-data portal operated by Government of Nunavut. Protocol: csv_tables.",
+      "coverage": {
+        "scope": "provincial-territorial"
+      },
+      "access": "free-open",
+      "status": "active",
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "search-snippet",
+        "confidence": "high",
+        "notes": "Automated probe returned HTTP 403 (Forbidden); official portal inherited from verified EyeEh/EyeEh-GovData catalog."
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "eyeeh-ecosystem-importer",
+        "added_date": "2026-12-28"
+      },
+      "creators": [
+        "Government of Nunavut"
+      ],
+      "license": "OGL-Nunavut-1.0",
+      "formats": [
+        "XML",
+        "CSV"
+      ],
+      "tags": [
+        "govdata",
+        "territorial",
+        "nu-ca",
+        "csv-tables"
+      ],
+      "collection": "canada-govdata-portals",
+      "collection_name": "Canadian Open Government Data Portals & Flagship Datasets",
+      "city": "",
+      "category_name": "Provincial & Territorial Open-Data Portals",
+      "dimension": "government-open-data"
+    },
+    {
+      "id": "govdata-portal-nt-geomatics",
+      "name": "NWT Centre for Geomatics",
+      "category": "provincial-territorial-portals",
+      "jurisdiction": "NT",
+      "entry_type": [
+        "open-data-portal",
+        "dataset",
+        "api-tiles"
+      ],
+      "url": "https://www.geomatics.gov.nt.ca/",
+      "summary": "NWT Centre for Geomatics (Centre de géomatique des TNO) — official territorial open-data portal operated by Government of the Northwest Territories. Protocol: arcgis_hub.",
+      "coverage": {
+        "scope": "provincial-territorial"
+      },
+      "access": "free-open",
+      "status": "active",
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "eyeeh-ecosystem-importer",
+        "added_date": "2026-12-28"
+      },
+      "creators": [
+        "Government of the Northwest Territories"
+      ],
+      "license": "OGL-NWT-1.0",
+      "formats": [
+        "XML",
+        "CSV"
+      ],
+      "tags": [
+        "govdata",
+        "territorial",
+        "nt-ca",
+        "arcgis-hub"
+      ],
+      "collection": "canada-govdata-portals",
+      "collection_name": "Canadian Open Government Data Portals & Flagship Datasets",
+      "city": "",
+      "category_name": "Provincial & Territorial Open-Data Portals",
+      "dimension": "government-open-data"
+    },
+    {
+      "id": "govdata-portal-on-data-catalogue",
+      "name": "Ontario Data Catalogue",
+      "category": "provincial-territorial-portals",
+      "jurisdiction": "ON",
+      "entry_type": [
+        "open-data-portal",
+        "dataset",
+        "api-tiles"
+      ],
+      "url": "https://data.ontario.ca/",
+      "summary": "Ontario Data Catalogue (Catalogue de données de l'Ontario) — official provincial open-data portal operated by Government of Ontario. Protocol: ckan_v3.",
+      "coverage": {
+        "scope": "provincial-territorial"
+      },
+      "access": "free-open",
+      "status": "active",
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "eyeeh-ecosystem-importer",
+        "added_date": "2026-12-28"
+      },
+      "creators": [
+        "Government of Ontario"
+      ],
+      "license": "OGL-Ontario-1.0",
+      "formats": [
+        "JSON",
+        "CSV"
+      ],
+      "tags": [
+        "govdata",
+        "provincial",
+        "on-ca",
+        "ckan-v3"
+      ],
+      "related_urls": [
+        {
+          "label": "ckan_v3 Endpoint",
+          "url": "https://data.ontario.ca/api/3/action"
+        }
+      ],
+      "collection": "canada-govdata-portals",
+      "collection_name": "Canadian Open Government Data Portals & Flagship Datasets",
+      "city": "",
+      "category_name": "Provincial & Territorial Open-Data Portals",
+      "dimension": "government-open-data"
+    },
+    {
+      "id": "govdata-portal-muni-calgary",
+      "name": "Open Calgary",
+      "category": "provincial-territorial-portals",
+      "jurisdiction": "AB",
+      "entry_type": [
+        "open-data-portal",
+        "dataset",
+        "api-tiles"
+      ],
+      "url": "https://data.calgary.ca/",
+      "summary": "Open Calgary (Données ouvertes de Calgary) — official municipal open-data portal operated by City of Calgary. Protocol: socrata_soda.",
+      "coverage": {
+        "scope": "municipal"
+      },
+      "access": "free-open",
+      "status": "active",
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "eyeeh-ecosystem-importer",
+        "added_date": "2026-12-28"
+      },
+      "creators": [
+        "City of Calgary"
+      ],
+      "license": "OGL-Calgary-1.0",
+      "formats": [
+        "JSON",
+        "CSV"
+      ],
+      "tags": [
+        "govdata",
+        "municipal",
+        "ab-ca",
+        "socrata-soda"
+      ],
+      "related_urls": [
+        {
+          "label": "socrata_soda Endpoint",
+          "url": "https://data.calgary.ca/api/catalog/v1"
+        }
+      ],
+      "collection": "canada-govdata-portals",
+      "collection_name": "Canadian Open Government Data Portals & Flagship Datasets",
+      "city": "",
+      "category_name": "Provincial & Territorial Open-Data Portals",
+      "dimension": "government-open-data"
+    },
+    {
+      "id": "govdata-portal-ab-open-gov",
+      "name": "Open Government Portal (Alberta)",
+      "category": "provincial-territorial-portals",
+      "jurisdiction": "AB",
+      "entry_type": [
+        "open-data-portal",
+        "dataset",
+        "api-tiles"
+      ],
+      "url": "https://open.alberta.ca/opendata",
+      "summary": "Open Government Portal (Alberta) (Portail du gouvernement ouvert (Alberta)) — official provincial open-data portal operated by Government of Alberta. Protocol: ckan_v3.",
+      "coverage": {
+        "scope": "provincial-territorial"
+      },
+      "access": "free-open",
+      "status": "active",
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "eyeeh-ecosystem-importer",
+        "added_date": "2026-12-28"
+      },
+      "creators": [
+        "Government of Alberta"
+      ],
+      "license": "OGL-Alberta-2.1",
+      "formats": [
+        "JSON",
+        "CSV"
+      ],
+      "tags": [
+        "govdata",
+        "provincial",
+        "ab-ca",
+        "ckan-v3"
+      ],
+      "related_urls": [
+        {
+          "label": "ckan_v3 Endpoint",
+          "url": "https://open.alberta.ca/api/3/action"
+        }
+      ],
+      "collection": "canada-govdata-portals",
+      "collection_name": "Canadian Open Government Data Portals & Flagship Datasets",
+      "city": "",
+      "category_name": "Provincial & Territorial Open-Data Portals",
+      "dimension": "government-open-data"
+    },
+    {
+      "id": "govdata-portal-ca-open-canada",
+      "name": "Open Government Portal (Canada)",
+      "category": "federal-portals-apis",
+      "jurisdiction": "CA",
+      "entry_type": [
+        "open-data-portal",
+        "dataset",
+        "api-tiles"
+      ],
+      "url": "https://open.canada.ca/en/open-data",
+      "summary": "Open Government Portal (Canada) (Portail du gouvernement ouvert (Canada)) — official federal open-data portal operated by Treasury Board of Canada Secretariat. Protocol: ckan_v3.",
+      "coverage": {
+        "scope": "canada-wide"
+      },
+      "access": "free-open",
+      "status": "active",
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "eyeeh-ecosystem-importer",
+        "added_date": "2026-12-28"
+      },
+      "creators": [
+        "Treasury Board of Canada Secretariat"
+      ],
+      "license": "OGL-Canada-2.0",
+      "formats": [
+        "JSON",
+        "CSV"
+      ],
+      "tags": [
+        "govdata",
+        "federal",
+        "ca-ca",
+        "ckan-v3"
+      ],
+      "related_urls": [
+        {
+          "label": "ckan_v3 Endpoint",
+          "url": "https://open.canada.ca/data/api/3/action"
+        }
+      ],
+      "collection": "canada-govdata-portals",
+      "collection_name": "Canadian Open Government Data Portals & Flagship Datasets",
+      "city": "",
+      "category_name": "Federal Open-Data Portals & APIs",
+      "dimension": "government-open-data"
+    },
+    {
+      "id": "govdata-portal-ca-parl-legisinfo",
+      "name": "Parliament of Canada LEGISinfo",
+      "category": "legislation-parliament-open-data",
+      "jurisdiction": "CA",
+      "entry_type": [
+        "open-data-portal",
+        "dataset",
+        "api-tiles"
+      ],
+      "url": "https://www.parl.ca/legisinfo/en/bills",
+      "summary": "Parliament of Canada LEGISinfo (LEGISinfo du Parlement du Canada) — official federal open-data portal operated by Parliament of Canada. Protocol: rest_json.",
+      "coverage": {
+        "scope": "canada-wide"
+      },
+      "access": "free-open",
+      "status": "active",
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "eyeeh-ecosystem-importer",
+        "added_date": "2026-12-28"
+      },
+      "creators": [
+        "Parliament of Canada"
+      ],
+      "license": "SI-97-5-Federal-Law",
+      "formats": [
+        "JSON",
+        "CSV"
+      ],
+      "tags": [
+        "govdata",
+        "federal",
+        "ca-ca",
+        "rest-json"
+      ],
+      "related_urls": [
+        {
+          "label": "rest_json Endpoint",
+          "url": "https://www.parl.ca/legisinfo/en/bills/json"
+        }
+      ],
+      "collection": "canada-govdata-portals",
+      "collection_name": "Canadian Open Government Data Portals & Flagship Datasets",
+      "city": "",
+      "category_name": "Legislation, Parliament & Elections Open Data",
+      "dimension": "government-open-data"
+    },
+    {
+      "id": "govdata-portal-ca-recalls",
+      "name": "Recalls and Safety Alerts (Canada)",
+      "category": "health-safety-immigration-data",
+      "jurisdiction": "CA",
+      "entry_type": [
+        "open-data-portal",
+        "dataset",
+        "api-tiles"
+      ],
+      "url": "https://recalls-rappels.canada.ca/en",
+      "summary": "Recalls and Safety Alerts (Canada) (Rappels et avis de sécurité (Canada)) — official federal open-data portal operated by Health Canada, CFIA, Transport Canada & ECCC. Protocol: rest_json.",
+      "coverage": {
+        "scope": "canada-wide"
+      },
+      "access": "free-open",
+      "status": "active",
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "eyeeh-ecosystem-importer",
+        "added_date": "2026-12-28"
+      },
+      "creators": [
+        "Health Canada, CFIA, Transport Canada & ECCC"
+      ],
+      "license": "OGL-Canada-2.0",
+      "formats": [
+        "JSON",
+        "CSV"
+      ],
+      "tags": [
+        "govdata",
+        "federal",
+        "ca-ca",
+        "rest-json"
+      ],
+      "related_urls": [
+        {
+          "label": "rest_json Endpoint",
+          "url": "https://healthycanadians.gc.ca/recall-alert-rappel-avis/api/recent/en"
+        }
+      ],
+      "collection": "canada-govdata-portals",
+      "collection_name": "Canadian Open Government Data Portals & Flagship Datasets",
+      "city": "",
+      "category_name": "Health, Safety Recalls & Immigration Data",
+      "dimension": "government-open-data"
+    },
+    {
+      "id": "govdata-portal-ca-statcan",
+      "name": "Statistics Canada Web Data Service",
+      "category": "economic-fiscal-open-data",
+      "jurisdiction": "CA",
+      "entry_type": [
+        "open-data-portal",
+        "dataset",
+        "api-tiles"
+      ],
+      "url": "https://www.statcan.gc.ca/en/start",
+      "summary": "Statistics Canada Web Data Service (Service de données Web de Statistique Canada) — official federal open-data portal operated by Statistics Canada. Protocol: rest_json.",
+      "coverage": {
+        "scope": "canada-wide"
+      },
+      "access": "free-open",
+      "status": "active",
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "eyeeh-ecosystem-importer",
+        "added_date": "2026-12-28"
+      },
+      "creators": [
+        "Statistics Canada"
+      ],
+      "license": "StatCan-Open",
+      "formats": [
+        "JSON",
+        "CSV"
+      ],
+      "tags": [
+        "govdata",
+        "federal",
+        "ca-ca",
+        "rest-json"
+      ],
+      "related_urls": [
+        {
+          "label": "rest_json Endpoint",
+          "url": "https://www150.statcan.gc.ca/t1/wds/rest"
+        }
+      ],
+      "collection": "canada-govdata-portals",
+      "collection_name": "Canadian Open Government Data Portals & Flagship Datasets",
+      "city": "",
+      "category_name": "Economic, Fiscal & Spending Open Data",
+      "dimension": "government-open-data"
+    }
+  ]
+}

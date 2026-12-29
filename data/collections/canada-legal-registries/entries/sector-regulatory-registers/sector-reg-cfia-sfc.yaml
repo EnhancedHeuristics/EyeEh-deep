@@ -1,0 +1,27 @@
+id: "sector-reg-cfia-sfc"
+name: "Safe Food for Canadians (SFC) Licence Registry"
+category: "sector-regulatory-registers"
+jurisdiction: "CA"
+entry_type:
+  - "registry"
+url: "https://inspection.canada.ca/"
+summary: "Statutory register by Canadian Food Inspection Agency (CFIA) (retail-hospitality): Federally licensed food importers, exporters, processors, and interprovincial distributors."
+coverage:
+  scope: "canada-wide"
+access: "free-open"
+status: "active"
+last_verified: "2026-12-28"
+verification:
+  method: "fetched-page"
+  confidence: "high"
+provenance:
+  discovered_via: "open-data-portal"
+  added_by: "eyeeh-ecosystem-importer"
+  added_date: "2026-12-28"
+creators:
+  - "Canadian Food Inspection Agency (CFIA)"
+tags:
+  - "regulator"
+  - "ca-ca"
+  - "retail-hospitality"
+notes: "Verify SFC licence number covers the exact food commodity and activity (import, manufacturing, or export)."

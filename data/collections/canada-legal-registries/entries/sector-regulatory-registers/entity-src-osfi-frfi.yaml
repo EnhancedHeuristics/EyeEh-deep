@@ -1,0 +1,28 @@
+id: "entity-src-osfi-frfi"
+name: "Office of the Superintendent of Financial Institutions (OSFI)"
+category: "sector-regulatory-registers"
+jurisdiction: "CA"
+entry_type:
+  - "registry"
+url: "https://www.osfi-bsif.gc.ca/en"
+summary: "Official federal prudential regulator portal overseeing federally regulated financial institutions (FRFIs) and private pension plans in Canada, providing supervisory notices, regulatory guidance, and institutional oversight resources."
+coverage:
+  scope: "canada-wide"
+access: "free-open"
+status: "active"
+last_verified: "2026-12-29"
+verification:
+  method: "fetched-page"
+  confidence: "high"
+provenance:
+  discovered_via: "open-data-portal"
+  added_by: "eyeeh-ecosystem-importer"
+  added_date: "2026-12-29"
+creators:
+  - "Office of the Superintendent of Financial Institutions (OSFI)"
+tags:
+  - "entity-source"
+  - "regulator"
+  - "ca-ca"
+  - "financial-services"
+notes: "Complements the specific Who We Regulate register with broader OSFI supervisory advisories, guidelines, and policy updates."

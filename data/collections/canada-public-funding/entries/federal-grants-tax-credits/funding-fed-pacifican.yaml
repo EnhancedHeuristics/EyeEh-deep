@@ -1,0 +1,28 @@
+id: "funding-fed-pacifican"
+name: "PacifiCan (British Columbia RDA)"
+category: "federal-grants-tax-credits"
+jurisdiction: "BC"
+entry_type:
+  - "funding-program"
+url: "https://www.canada.ca/en/pacific-economic-development.html"
+summary: "Pacific Economic Development Canada (Repayable / Ecosystem Contribution, CAD 100K–CAD 5M+ CAD (BSP / REGI / RAII)): Federal RDA supporting clean tech, digital media, life sciences, and AI adoption in BC."
+coverage:
+  scope: "canada-wide"
+access: "free-open"
+status: "active"
+last_verified: "2026-12-28"
+verification:
+  method: "fetched-page"
+  confidence: "high"
+provenance:
+  discovered_via: "open-data-portal"
+  added_by: "eyeeh-ecosystem-importer"
+  added_date: "2026-12-28"
+creators:
+  - "Pacific Economic Development Canada"
+tags:
+  - "funding"
+  - "federal"
+  - "bc-ca"
+  - "repayable-contribution"
+notes: "Eligibility: Innovative SMEs and ecosystem organizations headquartered or expanding in British Columbia. Intake: Continuous intake and periodic themed calls"

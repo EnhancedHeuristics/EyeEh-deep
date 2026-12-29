@@ -1,0 +1,36 @@
+id: "govdata-portal-muni-calgary"
+name: "Open Calgary"
+category: "provincial-territorial-portals"
+jurisdiction: "AB"
+entry_type:
+  - "open-data-portal"
+  - "dataset"
+  - "api-tiles"
+url: "https://data.calgary.ca/"
+summary: "Open Calgary (Données ouvertes de Calgary) — official municipal open-data portal operated by City of Calgary. Protocol: socrata_soda."
+coverage:
+  scope: "municipal"
+access: "free-open"
+status: "active"
+last_verified: "2026-12-28"
+verification:
+  method: "fetched-page"
+  confidence: "high"
+provenance:
+  discovered_via: "open-data-portal"
+  added_by: "eyeeh-ecosystem-importer"
+  added_date: "2026-12-28"
+creators:
+  - "City of Calgary"
+license: "OGL-Calgary-1.0"
+formats:
+  - "JSON"
+  - "CSV"
+tags:
+  - "govdata"
+  - "municipal"
+  - "ab-ca"
+  - "socrata-soda"
+related_urls:
+  - label: "socrata_soda Endpoint"
+    url: "https://data.calgary.ca/api/catalog/v1"

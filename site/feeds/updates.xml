@@ -2,12 +2,215 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://deep.eyeeh.ca/feeds/updates.xml</id>
   <title>EyeEh-deep — Open Canadian Content Updates</title>
-  <updated>2026-12-28T00:00:00Z</updated>
+  <updated>2026-12-29T00:00:00Z</updated>
   <link href="https://deep.eyeeh.ca/" rel="alternate" />
   <link href="https://deep.eyeeh.ca/feeds/updates.xml" rel="self" />
   <author>
     <name>EyeEh-deep</name>
   </author>
+  <entry>
+    <id>https://deep.eyeeh.ca/collections/yukon-open-deep/environment-climate-permafrost/#yukon-snow-surveys-water-supply</id>
+    <title>[yukon-open-deep] Yukon Snow Surveys &amp; Water Supply Forecasts</title>
+    <updated>2026-12-29T00:00:00Z</updated>
+    <link href="https://yukon.ca/en/science-and-natural-resources/water/snow-surveys-and-water-supply-forecasts" rel="alternate" />
+    <summary type="text">Territorial hydrology program providing seasonal snowpack survey measurements, basin water supply forecasts, and flood preparedness guidance across Yukon watersheds.</summary>
+  </entry>
+  <entry>
+    <id>https://deep.eyeeh.ca/collections/canada-public-funding/provincial-territorial-funding/#funding-yt-etf-rd</id>
+    <title>[canada-public-funding] Yukon Enterprise Trade Fund &amp; 15% R&amp;D Tax Credit</title>
+    <updated>2026-12-29T00:00:00Z</updated>
+    <link href="https://yukon.ca/en/doing-business/funding-and-supports-business" rel="alternate" />
+    <summary type="text">Yukon Economic Development (Grant / 15% Refundable Tax Credit, Up to CAD 75K/yr (ETF/RED) + 15% refundable Yukon R&amp;D tax credit (20% with YukonU)): Territorial business growth, trade, and R&amp;D incentives serving Yukon enterprises.</summary>
+  </entry>
+  <entry>
+    <id>https://deep.eyeeh.ca/collections/canada-public-funding/federal-grants-tax-credits/#funding-fed-srf-sif</id>
+    <title>[canada-public-funding] Strategic Innovation Fund (SIF)</title>
+    <updated>2026-12-29T00:00:00Z</updated>
+    <link href="https://ised-isde.canada.ca/site/strategic-innovation-fund/en" rel="alternate" />
+    <summary type="text">Innovation, Science and Economic Development Canada (ISED) flagship funding program offering repayable and non-repayable contributions for large-scale R&amp;D, commercialization, industrial transformation, and clean-technology investments in Canada.</summary>
+  </entry>
+  <entry>
+    <id>https://deep.eyeeh.ca/collections/canada-public-funding/provincial-territorial-funding/#funding-qc-meie</id>
+    <title>[canada-public-funding] Québec — Businesses and Self-Employed Workers (MEIE Programs)</title>
+    <updated>2026-12-29T00:00:00Z</updated>
+    <link href="https://www.quebec.ca/en/businesses-and-self-employed-workers" rel="alternate" />
+    <summary type="text">Official Government of Québec business portal consolidating provincial financing, innovation grants, export assistance, tax measures, and regulatory guidance for businesses and self-employed workers in Québec.</summary>
+  </entry>
+  <entry>
+    <id>https://deep.eyeeh.ca/collections/canada-public-funding/provincial-territorial-funding/#funding-qc-tax-rd</id>
+    <title>[canada-public-funding] Québec Refundable R&amp;D &amp; CDAE / CDAEIA Tax Credits</title>
+    <updated>2026-12-29T00:00:00Z</updated>
+    <link href="https://www.revenuquebec.ca/en/citizens/tax-credits/tax-credits-for-scientific-research-and-experimental-development-rd/" rel="alternate" />
+    <summary type="text">Revenu Québec refundable tax-credit suite for scientific research and experimental development (R&amp;D) and IT/digital innovation firms with an establishment in Québec, transitioning under Québec's 2025 R&amp;D tax-credit reforms.</summary>
+  </entry>
+  <entry>
+    <id>https://deep.eyeeh.ca/collections/toronto-3d/games-virtual-worlds/#open-city-streets-toronto</id>
+    <title>[toronto-3d] Open City Streets — The 6ix (Toronto Edition)</title>
+    <updated>2026-12-29T00:00:00Z</updated>
+    <link href="https://playthe6ix.com/" rel="alternate" />
+    <summary type="text">Open-source multiplayer browser game where players drive, race, and fly past the CN Tower and downtown Toronto, part of the multi-city Open City Streets engine.</summary>
+  </entry>
+  <entry>
+    <id>https://deep.eyeeh.ca/collections/canada-legal-registries/sector-regulatory-registers/#entity-src-osfi-frfi</id>
+    <title>[canada-legal-registries] Office of the Superintendent of Financial Institutions (OSFI)</title>
+    <updated>2026-12-29T00:00:00Z</updated>
+    <link href="https://www.osfi-bsif.gc.ca/en" rel="alternate" />
+    <summary type="text">Official federal prudential regulator portal overseeing federally regulated financial institutions (FRFIs) and private pension plans in Canada, providing supervisory notices, regulatory guidance, and institutional oversight resources.</summary>
+  </entry>
+  <entry>
+    <id>https://deep.eyeeh.ca/collections/nwt-open-deep/official-open-data/#nwt-centre-for-geomatics</id>
+    <title>[nwt-open-deep] NWT Centre for Geomatics</title>
+    <updated>2026-12-29T00:00:00Z</updated>
+    <link href="https://www.geomatics.gov.nt.ca/en" rel="alternate" />
+    <summary type="text">Central Government of the Northwest Territories hub for geospatial services, remote sensing, web-mapping applications, and downloadable territorial spatial data.</summary>
+  </entry>
+  <entry>
+    <id>https://deep.eyeeh.ca/collections/canada-digital-infrastructure/power-grids-satellites-policy/#atlas-res-nrcan-sat</id>
+    <title>[canada-digital-infrastructure] NRCan Satellite Station Facilities</title>
+    <updated>2026-12-29T00:00:00Z</updated>
+    <link href="https://natural-resources.canada.ca/science-and-data/science-and-research/earth-observations/canada-centre-for-mapping-and-earth-observation/satellite-station-facilities" rel="alternate" />
+    <summary type="text">Official overview of Canada's three federal Earth-observation ground stations (Inuvik, Prince Albert, Gatineau).</summary>
+  </entry>
+  <entry>
+    <id>https://deep.eyeeh.ca/collections/canada-public-funding/federal-grants-tax-credits/#funding-fed-nrcan-eip</id>
+    <title>[canada-public-funding] NRCan Energy Innovation Program &amp; SREPs</title>
+    <updated>2026-12-29T00:00:00Z</updated>
+    <link href="https://natural-resources.canada.ca/science-and-data/funding-partnerships/funding-opportunities/grants-incentives/energy-innovation-program/18876" rel="alternate" />
+    <summary type="text">Natural Resources Canada (NRCan) (Non-Repayable Contribution, Project-dependent (CAD 100K–CAD 15M+ CAD)): Federal energy R&amp;D, smart-grid, storage, and renewable electricity deployment funding.</summary>
+  </entry>
+  <entry>
+    <id>https://deep.eyeeh.ca/collections/canada-legal-registries/sector-regulatory-registers/#sector-reg-hc-mdall</id>
+    <title>[canada-legal-registries] Medical Devices Active Licence Listing (MDALL)</title>
+    <updated>2026-12-29T00:00:00Z</updated>
+    <link href="https://dhpp.hpfb-dgpsa.ca/medical-devices" rel="alternate" />
+    <summary type="text">Statutory register by Health Canada (healthcare): Active Class II, III, and IV medical devices and Software as a Medical Device (SaMD) licensed for sale in Canada.</summary>
+  </entry>
+  <entry>
+    <id>https://deep.eyeeh.ca/collections/canada-public-funding/provincial-territorial-funding/#funding-mb-tax-rd</id>
+    <title>[canada-public-funding] Manitoba R&amp;D Tax Credit &amp; Small Business Venture Capital Credit</title>
+    <updated>2026-12-29T00:00:00Z</updated>
+    <link href="https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/corporations/provincial-territorial-corporation-tax/manitoba-provincial-corporation-tax/manitoba-research-development-tax-credit.html" rel="alternate" />
+    <summary type="text">Government of Manitoba (Tax Credit (Partially Refundable), 15% R&amp;D tax credit (50% refundable for in-house; 100% if eligible institute contract)): Provincial R&amp;D incentive supporting corporate and university-partnered innovation in Manitoba.</summary>
+  </entry>
+  <entry>
+    <id>https://deep.eyeeh.ca/collections/canada-public-funding/federal-grants-tax-credits/#funding-fed-isc</id>
+    <title>[canada-public-funding] Innovative Solutions Canada (ISC)</title>
+    <updated>2026-12-29T00:00:00Z</updated>
+    <link href="https://ised-isde.canada.ca/site/innovative-solutions-canada/en" rel="alternate" />
+    <summary type="text">Federal R&amp;D procurement program operated by ISED that funds Canadian small businesses through grants and contracts to develop, test, and prototype pre-commercial solutions for Government of Canada challenges.</summary>
+  </entry>
+  <entry>
+    <id>https://deep.eyeeh.ca/collections/canada-public-funding/federal-grants-tax-credits/#funding-fed-raii</id>
+    <title>[canada-public-funding] Innovation Canada — Business Benefits &amp; Program Finder</title>
+    <updated>2026-12-29T00:00:00Z</updated>
+    <link href="https://ised-isde.canada.ca/site/innovation-canada/en" rel="alternate" />
+    <summary type="text">Innovation, Science and Economic Development Canada (ISED) hub connecting Canadian businesses to federal and provincial grants, loans, tax credits, wage subsidies, and regional innovation programs.</summary>
+  </entry>
+  <entry>
+    <id>https://deep.eyeeh.ca/collections/canada-legal-registries/corporate-business-registries/#corp-reg-sk-isc</id>
+    <title>[canada-legal-registries] Information Services Corporation (ISC) — Saskatchewan Corporate Registry</title>
+    <updated>2026-12-29T00:00:00Z</updated>
+    <link href="https://www.isc.ca/" rel="alternate" />
+    <summary type="text">Official Saskatchewan registry operator delivering the Saskatchewan Corporate Registry, land titles, and personal property registry services on behalf of the Government of Saskatchewan.</summary>
+  </entry>
+  <entry>
+    <id>https://deep.eyeeh.ca/collections/canada-digital-infrastructure/power-grids-satellites-policy/#atlas-res-ised-sms-search</id>
+    <title>[canada-digital-infrastructure] ISED Spectrum Management System (SMS) Data Search</title>
+    <updated>2026-12-29T00:00:00Z</updated>
+    <link href="https://ised-isde.canada.ca/site/spectrum-management-system/en/search-sms-data" rel="alternate" />
+    <summary type="text">Official ISED Canada search interface for Spectrum Management System (SMS) radio-frequency licence assignments, station locations, technical parameters, and telecommunications infrastructure records across Canada.</summary>
+  </entry>
+  <entry>
+    <id>https://deep.eyeeh.ca/collections/canada-govdata-portals/legislation-parliament-open-data/#govdata-portal-ca-ourcommons</id>
+    <title>[canada-govdata-portals] House of Commons of Canada — Open Data &amp; Parliamentary Records</title>
+    <updated>2026-12-29T00:00:00Z</updated>
+    <link href="https://www.ourcommons.ca/en" rel="alternate" />
+    <summary type="text">Official website of the House of Commons of Canada providing parliamentary proceedings, Hansard debates, committee evidence, recorded votes, Members of Parliament directories, and downloadable structured datasets.</summary>
+  </entry>
+  <entry>
+    <id>https://deep.eyeeh.ca/collections/canada-legal-registries/corporate-business-registries/#corp-reg-nt-reg</id>
+    <title>[canada-legal-registries] GNWT Corporate Registries</title>
+    <updated>2026-12-29T00:00:00Z</updated>
+    <link href="https://gnwt.ca/business-and-economy/business-licences-taxes-and-regulations/business-names-and-partnerships/corporate-registries-and-registry-search" rel="alternate" />
+    <summary type="text">Northwest Territories corporate registry operated by Department of Justice, Government of the Northwest Territories. Verifies: Territorial and extra-territorial corporations, business names, societies, and cooperative associations.</summary>
+  </entry>
+  <entry>
+    <id>https://deep.eyeeh.ca/collections/nwt-open-deep/environment-climate-permafrost/#gnwt-climate-change-archive</id>
+    <title>[nwt-open-deep] GNWT Climate Change Legacy Portal (ECC)</title>
+    <updated>2026-12-29T00:00:00Z</updated>
+    <link href="https://climatelibrary.ecc.gov.nt.ca/" rel="alternate" />
+    <summary type="text">NWT Climate Change Library preserving climate change impact documentation, research, and the NWT Climate Change Strategic Framework following retirement of the legacy ECC web subsite.</summary>
+  </entry>
+  <entry>
+    <id>https://deep.eyeeh.ca/collections/canada-legal-registries/sector-regulatory-registers/#entity-src-donnees-qc-rena</id>
+    <title>[canada-legal-registries] Données Québec — Registre des entreprises non admissibles aux contrats publics (RENA)</title>
+    <updated>2026-12-29T00:00:00Z</updated>
+    <link href="https://www.donneesquebec.ca/recherche/dataset/registre-des-entreprises-non-admissibles-aux-contrats-publics-rena" rel="alternate" />
+    <summary type="text">Open-data dataset on Données Québec publishing Québec's Register of Enterprises Ineligible for Public Contracts (RENA), listing firms barred from provincial and municipal public procurement.</summary>
+  </entry>
+  <entry>
+    <id>https://deep.eyeeh.ca/collections/canada-digital-infrastructure/datacentre-cloud-directories/#atlas-res-datacenters-com</id>
+    <title>[canada-digital-infrastructure] Datacenters.com — Canada</title>
+    <updated>2026-12-29T00:00:00Z</updated>
+    <link href="https://www.datacenters.com/locations/canada" rel="alternate" />
+    <summary type="text">Commercial marketplace and technical spec comparisons for Canadian colocation and interconnection facilities.</summary>
+  </entry>
+  <entry>
+    <id>https://deep.eyeeh.ca/collections/canada-digital-infrastructure/datacentre-cloud-directories/#atlas-res-dcm-ca</id>
+    <title>[canada-digital-infrastructure] Data Center Map — Canada</title>
+    <updated>2026-12-29T00:00:00Z</updated>
+    <link href="https://www.datacentermap.com/canada/" rel="alternate" />
+    <summary type="text">Comprehensive crowdsourced directory of Canadian colocation, carrier hotel, and enterprise data centres by province and city.</summary>
+  </entry>
+  <entry>
+    <id>https://deep.eyeeh.ca/collections/canada-legal-registries/corporate-business-registries/#corp-reg-ca-federal</id>
+    <title>[canada-legal-registries] Corporations Canada</title>
+    <updated>2026-12-29T00:00:00Z</updated>
+    <link href="https://ised-isde.canada.ca/site/corporations-canada/en" rel="alternate" />
+    <summary type="text">Federal corporate registry operated by Innovation, Science and Economic Development Canada (ISED). Administers incorporations, filings, and public corporation searches under the Canada Business Corporations Act (CBCA), Canada Not-for-profit Corporations Act, and Canada Cooperatives Act.</summary>
+  </entry>
+  <entry>
+    <id>https://deep.eyeeh.ca/collections/canada-legal-registries/corporate-business-registries/#corp-reg-pe-reg</id>
+    <title>[canada-legal-registries] Corporate and Business Names Registry</title>
+    <updated>2026-12-29T00:00:00Z</updated>
+    <link href="https://www.princeedwardisland.ca/en/topic/corporate-and-business-names-registry" rel="alternate" />
+    <summary type="text">Prince Edward Island corporate registry operated by Government of Prince Edward Island. Verifies: Registered business names, PEI corporations, partnerships, and active status.</summary>
+  </entry>
+  <entry>
+    <id>https://deep.eyeeh.ca/collections/canada-legal-registries/sector-regulatory-registers/#sector-reg-csa-nrs</id>
+    <title>[canada-legal-registries] Canadian Securities Administrators (CSA)</title>
+    <updated>2026-12-29T00:00:00Z</updated>
+    <link href="https://www.securities-administrators.ca/" rel="alternate" />
+    <summary type="text">Umbrella council of Canada's provincial and territorial securities regulators coordinating capital-markets rules, national registration search links, disciplined persons lists, and investor protection notices.</summary>
+  </entry>
+  <entry>
+    <id>https://deep.eyeeh.ca/collections/canada-public-funding/federal-grants-tax-credits/#funding-fed-cannor</id>
+    <title>[canada-public-funding] CanNor (YT, NT &amp; NU RDA)</title>
+    <updated>2026-12-29T00:00:00Z</updated>
+    <link href="https://www.canada.ca/en/northern-economic-development.html" rel="alternate" />
+    <summary type="text">Canadian Northern Economic Development Agency (CanNor): Federal regional development agency delivering business development, community diversification, and IDEANorth contributions across Yukon, the Northwest Territories, and Nunavut.</summary>
+  </entry>
+  <entry>
+    <id>https://deep.eyeeh.ca/collections/canada-public-funding/federal-grants-tax-credits/#funding-fed-cedq</id>
+    <title>[canada-public-funding] CED-Q / DEC (Québec RDA)</title>
+    <updated>2026-12-29T00:00:00Z</updated>
+    <link href="https://www.canada.ca/en/economic-development-quebec-regions.html" rel="alternate" />
+    <summary type="text">Canada Economic Development for Quebec Regions (Repayable / Non-Repayable Contribution, CAD 50K–CAD 5M+ CAD (REGI / RAII streams)): Federal RDA supporting productivity, digital transition, clean growth, and AI adoption across Québec.</summary>
+  </entry>
+  <entry>
+    <id>https://deep.eyeeh.ca/collections/canada-legal-registries/sector-regulatory-registers/#entity-src-boc-rpaa</id>
+    <title>[canada-legal-registries] Bank of Canada RPAA Payment Service Providers Registry</title>
+    <updated>2026-12-29T00:00:00Z</updated>
+    <link href="https://www.bankofcanada.ca/core-functions/retail-payments-supervision/psp-registry/" rel="alternate" />
+    <summary type="text">Bank of Canada public registry of payment service providers (PSPs) registered under the Retail Payment Activities Act (RPAA). Used as an entity registry and enrichment source in EyeEh Entity Impact Intelligence.</summary>
+  </entry>
+  <entry>
+    <id>https://deep.eyeeh.ca/collections/canada-legal-registries/corporate-business-registries/#corp-reg-ab-alberta</id>
+    <title>[canada-legal-registries] Alberta Corporate Registry — Find Corporation Details</title>
+    <updated>2026-12-29T00:00:00Z</updated>
+    <link href="https://www.alberta.ca/find-corporation-details" rel="alternate" />
+    <summary type="text">Government of Alberta portal explaining how to obtain official corporate registry searches, certified current searches, and corporation profile records for Alberta corporations, non-profits, partnerships, and trade names.</summary>
+  </entry>
   <entry>
     <id>https://deep.eyeeh.ca/collections/manitoba-winnipeg-3d/culture-community-media/#wpg-weatherchan</id>
     <title>[manitoba-winnipeg-3d] wpg-weatherchan — 1990s Winnipeg Cable Weather Channel</title>
@@ -72,6 +275,13 @@
     <summary type="text">City of Ottawa's public interactive web mapping viewer offering property lookup, historical and current aerial imagery, zoning overlays, and municipal infrastructure layers.</summary>
   </entry>
   <entry>
+    <id>https://deep.eyeeh.ca/collections/canada-digital-infrastructure/datacentre-cloud-directories/#atlas-res-op-estruxture</id>
+    <title>[canada-digital-infrastructure] eStruxture Data Centers</title>
+    <updated>2026-12-28T00:00:00Z</updated>
+    <link href="https://www.estruxture.com/" rel="alternate" />
+    <summary type="text">Largest Canadian-owned carrier-neutral operator with campuses across Montréal, Toronto, Barrie, Vancouver, and Calgary.</summary>
+  </entry>
+  <entry>
     <id>https://deep.eyeeh.ca/collections/pei-open-deep/academic-community-tools/#charlottetown-zoning-archive</id>
     <title>[pei-open-deep] charlottetown-zoning (Planning Maps Archive)</title>
     <updated>2026-12-28T00:00:00Z</updated>
@@ -91,13 +301,6 @@
     <updated>2026-12-28T00:00:00Z</updated>
     <link href="https://wildfires.service.yukon.ca/" rel="alternate" />
     <summary type="text">Official ArcGIS Hub operated by Yukon Wildland Fire Management hosting active wildfire dashboards, spatial applications, fire danger ratings, and seasonal wildfire information.</summary>
-  </entry>
-  <entry>
-    <id>https://deep.eyeeh.ca/collections/yukon-open-deep/environment-climate-permafrost/#yukon-snow-surveys-water-supply</id>
-    <title>[yukon-open-deep] Yukon Snow Surveys &amp; Water Supply Forecasts</title>
-    <updated>2026-12-28T00:00:00Z</updated>
-    <link href="https://yukon.ca/en/science-and-natural-resources/water/snow-surveys-and-water-supply-forecasts" rel="alternate" />
-    <summary type="text">Territorial hydrology program providing seasonal snowpack survey measurements, basin water supply forecasts, and flood preparedness guidance across Yukon watersheds.</summary>
   </entry>
   <entry>
     <id>https://deep.eyeeh.ca/collections/yukon-open-deep/heritage-archives-place-names/#yukon-register-historic-places</id>
@@ -128,6 +331,13 @@
     <summary type="text">Geoscience database and publication repository maintained by the Yukon Geological Survey covering bedrock and surficial geology, MINFILE mineral occurrences, assessment reports, and drill core records.</summary>
   </entry>
   <entry>
+    <id>https://deep.eyeeh.ca/collections/canada-legal-registries/corporate-business-registries/#corp-reg-yt-reg</id>
+    <title>[canada-legal-registries] Yukon Corporate Affairs</title>
+    <updated>2026-12-28T00:00:00Z</updated>
+    <link href="https://yukon.ca/en/doing-business/corporate-affairs" rel="alternate" />
+    <summary type="text">Yukon corporate registry operated by Government of Yukon. Verifies: Corporations, societies, business names, partnerships, and extra-territorial registrations.</summary>
+  </entry>
+  <entry>
     <id>https://deep.eyeeh.ca/collections/yukon-open-deep/heritage-archives-place-names/#yukon-archives-portal</id>
     <title>[yukon-open-deep] Yukon Archives Online Collections</title>
     <updated>2026-12-28T00:00:00Z</updated>
@@ -147,215 +357,5 @@
     <updated>2026-12-28T00:00:00Z</updated>
     <link href="https://data.winnipeg.ca/Transit/Recent-Transit-On-Time-Performance-Data/gp3k-am4u" rel="alternate" />
     <summary type="text">Open GPS telemetry dataset recording scheduled versus actual stop departure times across Winnipeg Transit buses for schedule reliability analysis.</summary>
-  </entry>
-  <entry>
-    <id>https://deep.eyeeh.ca/collections/manitoba-winnipeg-3d/transit-walkways/#winnipeg-transit-gtfs</id>
-    <title>[manitoba-winnipeg-3d] Winnipeg Transit GTFS Schedule Feed</title>
-    <updated>2026-12-28T00:00:00Z</updated>
-    <link href="https://gtfs.winnipegtransit.com/google_transit.zip" rel="alternate" />
-    <summary type="text">Official static General Transit Feed Specification (GTFS) schedule archive for Winnipeg Transit routes, stops, shapes, and timetables.</summary>
-  </entry>
-  <entry>
-    <id>https://deep.eyeeh.ca/collections/manitoba-winnipeg-3d/flood-hydrology-climate/#winnipeg-river-water-levels</id>
-    <title>[manitoba-winnipeg-3d] Winnipeg River Water Levels (Red &amp; Assiniboine)</title>
-    <updated>2026-12-28T00:00:00Z</updated>
-    <link href="https://data.winnipeg.ca/Water-and-Waste/River-Water-Levels/tgrf-v2zc" rel="alternate" />
-    <summary type="text">City of Winnipeg open dataset tracking water levels on the Assiniboine and Red Rivers at monitoring stations across Winnipeg in James Avenue Datum feet, geodetic feet, and geodetic metres.</summary>
-  </entry>
-  <entry>
-    <id>https://deep.eyeeh.ca/collections/manitoba-winnipeg-3d/3d-models-lidar/#festudio-winnipeg-trees</id>
-    <title>[manitoba-winnipeg-3d] Winnipeg Individual Tree Canopy Data (Future Elements Studio)</title>
-    <updated>2026-12-28T00:00:00Z</updated>
-    <link href="https://festudio.ca/research/trees" rel="alternate" />
-    <summary type="text">High-resolution urban forest inventory delineating individual tree crowns across Winnipeg from aerial laser scanning, including tree height, crown size, canopy density, and neighbourhood attributes.</summary>
-  </entry>
-  <entry>
-    <id>https://deep.eyeeh.ca/collections/manitoba-winnipeg-3d/3d-models-lidar/#festudio-winnipeg-buildings</id>
-    <title>[manitoba-winnipeg-3d] Winnipeg Individual Building Data (Future Elements Studio)</title>
-    <updated>2026-12-28T00:00:00Z</updated>
-    <link href="https://festudio.ca/research/buildings" rel="alternate" />
-    <summary type="text">Open university dataset mapping individual Winnipeg buildings with LiDAR-derived height estimates, construction age, property assessment value, and neighbourhood name, accompanied by interactive light and dark web maps.</summary>
-  </entry>
-  <entry>
-    <id>https://deep.eyeeh.ca/collections/manitoba-winnipeg-3d/transit-walkways/#winnipeg-election-open-democracy</id>
-    <title>[manitoba-winnipeg-3d] Winnipeg Election (Open Democracy Manitoba)</title>
-    <updated>2026-12-28T00:00:00Z</updated>
-    <link href="https://github.com/OpenDemocracyManitoba/winnipegelection" rel="alternate" />
-    <summary type="text">Citizen-built open-source civic election information resource documenting municipal elections in Winnipeg.</summary>
-  </entry>
-  <entry>
-    <id>https://deep.eyeeh.ca/collections/saskatchewan-open-deep/heritage-archives/#western-development-museum-collections</id>
-    <title>[saskatchewan-open-deep] Western Development Museum Online Collection</title>
-    <updated>2026-12-28T00:00:00Z</updated>
-    <link href="https://wdm.ca/discover/collections/" rel="alternate" />
-    <summary type="text">Searchable online artifact, photograph, and library collections portal operated by the Western Development Museum covering Saskatchewan's social, agricultural, and industrial history.</summary>
-  </entry>
-  <entry>
-    <id>https://deep.eyeeh.ca/collections/quebec-montreal-3d/underground-indoor-transit/#walkundermtl-reso</id>
-    <title>[quebec-montreal-3d] WalkUnderMTL — Montréal Underground City (RÉSO) Route Planner &amp; Map</title>
-    <updated>2026-12-28T00:00:00Z</updated>
-    <link href="https://walkundermtl.com/" rel="alternate" />
-    <summary type="text">Free indoor walking route planner and map navigating Montréal's RÉSO underground pedestrian network connecting downtown métro stations, shopping complexes, hotels, Palais des congrès, and Gare Centrale.</summary>
-  </entry>
-  <entry>
-    <id>https://deep.eyeeh.ca/collections/saskatchewan-open-deep/hydrology-flood-soils/#saskatchewan-wsa-flood-mapping</id>
-    <title>[saskatchewan-open-deep] WSA Flood Mapping Program</title>
-    <updated>2026-12-28T00:00:00Z</updated>
-    <link href="https://wsask.ca/irrigation-development/programs-and-funding/flood-mapping-program/" rel="alternate" />
-    <summary type="text">Provincial flood hazard identification and mapping program documenting flood risk studies and water-level planning across Saskatchewan communities.</summary>
-  </entry>
-  <entry>
-    <id>https://deep.eyeeh.ca/collections/yukon-open-deep/environment-climate-permafrost/#wcs-yukon-spatial-data-tool</id>
-    <title>[yukon-open-deep] WCS Canada Yukon Spatial Data Tool</title>
-    <updated>2026-12-28T00:00:00Z</updated>
-    <link href="https://ysdt.wcscanada-yukon.databasin.org/" rel="alternate" />
-    <summary type="text">Interactive Data Basin mapping tool created by Wildlife Conservation Society Canada to explore ecological regions, conservation areas including Kluane, and traditional territories in Yukon.</summary>
-  </entry>
-  <entry>
-    <id>https://deep.eyeeh.ca/collections/quebec-montreal-3d/official-open-data/#ville-de-quebec-empreintes-batiments</id>
-    <title>[quebec-montreal-3d] Ville de Québec — Empreintes des bâtiments</title>
-    <updated>2026-12-28T00:00:00Z</updated>
-    <link href="https://www.donneesquebec.ca/recherche/dataset/empreintes-des-batiments" rel="alternate" />
-    <summary type="text">Official vector building footprints for the City of Québec in CSV, GeoJSON, and Shapefile formats, commonly extruded with provincial MRNF LiDAR elevation layers to generate 3D city scenes.</summary>
-  </entry>
-  <entry>
-    <id>https://deep.eyeeh.ca/collections/quebec-montreal-3d/simulations/#ville-de-montreal-ilots-de-chaleur</id>
-    <title>[quebec-montreal-3d] Ville de Montréal — Îlots de chaleur</title>
-    <updated>2026-12-28T00:00:00Z</updated>
-    <link href="https://www.donneesquebec.ca/recherche/dataset/vmtl-ilots-de-chaleur" rel="alternate" />
-    <summary type="text">Municipal urban heat-island dataset mapping surface temperature anomaly polygons and thermal imagery layers used to guide greening priorities under Montréal's Plan climat 2020–2030.</summary>
-  </entry>
-  <entry>
-    <id>https://deep.eyeeh.ca/collections/quebec-montreal-3d/underground-indoor-transit/#ville-de-montreal-voies-ferrees-3d</id>
-    <title>[quebec-montreal-3d] Ville de Montréal — Voies ferrées 3D</title>
-    <updated>2026-12-28T00:00:00Z</updated>
-    <link href="https://www.donneesquebec.ca/recherche/dataset/vmtl-voies-ferrees-3d" rel="alternate" />
-    <summary type="text">Official 3D railway line geometry layer for the City of Montréal published in GeoPackage and Shapefile formats supporting rail corridor modeling and urban digital twins.</summary>
-  </entry>
-  <entry>
-    <id>https://deep.eyeeh.ca/collections/quebec-montreal-3d/official-open-data/#ville-de-montreal-mnt</id>
-    <title>[quebec-montreal-3d] Ville de Montréal — Modèle numérique de terrain (MNT)</title>
-    <updated>2026-12-28T00:00:00Z</updated>
-    <link href="https://www.donneesquebec.ca/recherche/dataset/vmtl-modele-numerique-de-terrain-mnt" rel="alternate" />
-    <summary type="text">Official digital terrain model (MNT) for the City of Montréal representing bare-earth ground elevation in DXF, GML, and XML formats to serve as the topographic base for 3D city models.</summary>
-  </entry>
-  <entry>
-    <id>https://deep.eyeeh.ca/collections/quebec-montreal-3d/lidar-photogrammetry/#ville-de-montreal-canopee-mnc</id>
-    <title>[quebec-montreal-3d] Ville de Montréal — Modèle numérique de canopée (MNC)</title>
-    <updated>2026-12-28T00:00:00Z</updated>
-    <link href="https://www.donneesquebec.ca/recherche/dataset/vmtl-modele-numerique-de-canopee-mnc" rel="alternate" />
-    <summary type="text">Municipal digital canopy height model (MNC) raster dataset in GeoTIFF format representing tree and vegetation height across Montréal for urban forestry and heat-mitigation modeling.</summary>
-  </entry>
-  <entry>
-    <id>https://deep.eyeeh.ca/collections/quebec-montreal-3d/historical-temporal/#ville-de-montreal-maquette-2011</id>
-    <title>[quebec-montreal-3d] Ville de Montréal — Maquette 3D du centre-ville (2011, SketchUp)</title>
-    <updated>2026-12-28T00:00:00Z</updated>
-    <link href="https://www.donneesquebec.ca/recherche/dataset/vmtl-maquette-3d-2011-centre-ville" rel="alternate" />
-    <summary type="text">Archived non-georeferenced 2011 SketchUp (.SKP) 3D massing model of downtown Montréal preserved on Données Québec as a historical urban-form snapshot alongside later 2016 and 2020 LOD2 models.</summary>
-  </entry>
-  <entry>
-    <id>https://deep.eyeeh.ca/collections/quebec-montreal-3d/lidar-photogrammetry/#ville-de-montreal-lidar-aerien-2015</id>
-    <title>[quebec-montreal-3d] Ville de Montréal — LiDAR aérien 2015</title>
-    <updated>2026-12-28T00:00:00Z</updated>
-    <link href="https://www.donneesquebec.ca/recherche/dataset/vmtl-lidar-aerien-2015" rel="alternate" />
-    <summary type="text">High-density 2015 airborne LiDAR point-cloud survey covering the City of Montréal in compressed LAZ format alongside CSV/SHP tile index files, widely used for roof reconstruction and canopy analysis.</summary>
-  </entry>
-  <entry>
-    <id>https://deep.eyeeh.ca/collections/quebec-montreal-3d/official-open-data/#ville-de-montreal-batiments-3d-2020</id>
-    <title>[quebec-montreal-3d] Ville de Montréal — Bâtiments 3D 2020 (Maquette LOD2 avec textures)</title>
-    <updated>2026-12-28T00:00:00Z</updated>
-    <link href="https://www.donneesquebec.ca/recherche/dataset/vmtl-batiments-3d-2020-maquette-lod2-avec-textures" rel="alternate" />
-    <summary type="text">Official textured LOD2 3D building model of Montréal from 2020 aerial imagery, published in CityGML, Rhino 3DM, and AutoCAD DWG formats for urban planning, architecture, and visualization.</summary>
-  </entry>
-  <entry>
-    <id>https://deep.eyeeh.ca/collections/quebec-montreal-3d/official-open-data/#ville-de-montreal-arbres-publics</id>
-    <title>[quebec-montreal-3d] Ville de Montréal — Arbres publics</title>
-    <updated>2026-12-28T00:00:00Z</updated>
-    <link href="https://www.donneesquebec.ca/recherche/dataset/vmtl-arbres" rel="alternate" />
-    <summary type="text">Geolocated inventory of public street and park trees managed by the City of Montréal, widely combined with 3D building massing and canopy rasters for urban visualization and climate analysis.</summary>
-  </entry>
-  <entry>
-    <id>https://deep.eyeeh.ca/collections/quebec-montreal-3d/official-open-data/#ville-de-laval-referentiel-batiment</id>
-    <title>[quebec-montreal-3d] Ville de Laval — Référentiel de bâtiment</title>
-    <updated>2026-12-28T00:00:00Z</updated>
-    <link href="https://www.donneesquebec.ca/recherche/dataset/referentiel-de-batiment" rel="alternate" />
-    <summary type="text">Authoritative municipal building reference layer published by the City of Laval across CSV, GeoJSON, KML, and Shapefile formats for urban planning, GIS workflows, and 3D extrusion.</summary>
-  </entry>
-  <entry>
-    <id>https://deep.eyeeh.ca/collections/quebec-montreal-3d/official-open-data/#ville-de-gatineau-zones-inondables</id>
-    <title>[quebec-montreal-3d] Ville de Gatineau — Zones inondables normé v1</title>
-    <updated>2026-12-28T00:00:00Z</updated>
-    <link href="https://www.donneesquebec.ca/recherche/dataset/vgat-zones-inondables-norme-v1" rel="alternate" />
-    <summary type="text">Standardized GeoJSON flood-zone layer published by the City of Gatineau supporting municipal risk mapping, shoreline planning, and hydrological modeling along the Ottawa and Gatineau rivers.</summary>
-  </entry>
-  <entry>
-    <id>https://deep.eyeeh.ca/collections/toronto-3d/commercial-aec-platforms/#vexcel-3d-cities-toronto</id>
-    <title>[toronto-3d] Vexcel 3D Cities (Toronto)</title>
-    <updated>2026-12-28T00:00:00Z</updated>
-    <link href="https://vexceldata.com/products/3d-cities/" rel="alternate" />
-    <summary type="text">Commercial aerial photogrammetry 3D mesh city model of Toronto packaged in the OGC 3D Tiles Community Standard for digital twins, urban planning, and simulation.</summary>
-  </entry>
-  <entry>
-    <id>https://deep.eyeeh.ca/collections/bc-vancouver-3d/lidar-photogrammetry/#vancouver-lidar-downloader</id>
-    <title>[bc-vancouver-3d] Vancouver LiDAR Downloader</title>
-    <updated>2026-12-28T00:00:00Z</updated>
-    <link href="https://github.com/geospatialize/VancouverLidarDownloader" rel="alternate" />
-    <summary type="text">Open-source Python utility for automating downloads of City of Vancouver open LiDAR point-cloud tiles.</summary>
-  </entry>
-  <entry>
-    <id>https://deep.eyeeh.ca/collections/bc-vancouver-3d/interactive-web-maps/#mountainmath-home-values-map</id>
-    <title>[bc-vancouver-3d] Vancouver Home Values Map (MountainMath)</title>
-    <updated>2026-12-28T00:00:00Z</updated>
-    <link href="https://mountainmath.ca/map/values/" rel="alternate" />
-    <summary type="text">Interactive spatial visualization by MountainMath mapping Vancouver property assessment values and land-versus-building relationships using municipal open data.</summary>
-  </entry>
-  <entry>
-    <id>https://deep.eyeeh.ca/collections/bc-vancouver-3d/interactive-web-maps/#vancouver-3d-explorer</id>
-    <title>[bc-vancouver-3d] Vancouver &amp; Metropolitan Vancouver 3D Explorer</title>
-    <updated>2026-12-28T00:00:00Z</updated>
-    <link href="https://github.com/hvndal/vancouver-3d-explorer" rel="alternate" />
-    <summary type="text">Real-time interactive 3D map and landmark explorer of Vancouver and Metropolitan Vancouver, British Columbia, built with Three.js and Vite.</summary>
-  </entry>
-  <entry>
-    <id>https://deep.eyeeh.ca/collections/saskatchewan-open-deep/heritage-archives/#uregina-ourspace-repository</id>
-    <title>[saskatchewan-open-deep] University of Regina oURspace Repository</title>
-    <updated>2026-12-28T00:00:00Z</updated>
-    <link href="https://uregina.scholaris.ca/" rel="alternate" />
-    <summary type="text">Open institutional digital repository preserving University of Regina theses, research publications, historical reports, and scholarly collections.</summary>
-  </entry>
-  <entry>
-    <id>https://deep.eyeeh.ca/collections/saskatchewan-open-deep/spatial-research-3d/#frdr-usask-research-data</id>
-    <title>[saskatchewan-open-deep] USask Research Data Collection (FRDR)</title>
-    <updated>2026-12-28T00:00:00Z</updated>
-    <link href="https://www.frdr-dfdr.ca/repo/collection/usask" rel="alternate" />
-    <summary type="text">Curated institutional research dataset collection hosted on the Federated Research Data Repository for University of Saskatchewan researchers, spanning environmental, spatial, and hydrological datasets.</summary>
-  </entry>
-  <entry>
-    <id>https://deep.eyeeh.ca/collections/saskatchewan-open-deep/spatial-research-3d/#usask-gig-cities-lab</id>
-    <title>[saskatchewan-open-deep] USask Geospatial Intelligence for Green Cities (GIG-Cities) Lab</title>
-    <updated>2026-12-28T00:00:00Z</updated>
-    <link href="https://research-groups.usask.ca/gig-cities-lab/" rel="alternate" />
-    <summary type="text">Research group within the School of Environment and Sustainability at the University of Saskatchewan studying urban sustainability, GeoAI, remote sensing, LiDAR, and climate-resilient urban digital twins.</summary>
-  </entry>
-  <entry>
-    <id>https://deep.eyeeh.ca/collections/pei-open-deep/coastal-climate-risk/#upei-applied-climate-adaptation</id>
-    <title>[pei-open-deep] UPEI Applied Climate Change &amp; Adaptation</title>
-    <updated>2026-12-28T00:00:00Z</updated>
-    <link href="https://www.upei.ca/programs/applied-climate-change-and-adaptation" rel="alternate" />
-    <summary type="text">University of Prince Edward Island program page connected with coastal erosion monitoring, drone mapping, and climate resilience research on PEI.</summary>
-  </entry>
-  <entry>
-    <id>https://deep.eyeeh.ca/collections/new-brunswick-open-deep/academic-research-tools/#unb-libraries-gddm</id>
-    <title>[new-brunswick-open-deep] UNB Libraries Government Documents, Data &amp; Maps/GIS</title>
-    <updated>2026-12-28T00:00:00Z</updated>
-    <link href="https://lib.unb.ca/gddm" rel="alternate" />
-    <summary type="text">University of New Brunswick Libraries hub providing access to cartographic collections, GIS datasets, government documents, and spatial research support.</summary>
-  </entry>
-  <entry>
-    <id>https://deep.eyeeh.ca/collections/bc-vancouver-3d/official-open-data/#ubc-geospatial-opendata</id>
-    <title>[bc-vancouver-3d] UBC Geospatial Open Data</title>
-    <updated>2026-12-28T00:00:00Z</updated>
-    <link href="https://github.com/UBCGeodata/ubc-geospatial-opendata" rel="alternate" />
-    <summary type="text">University of British Columbia open geospatial data repository containing operational and wayfinding layers for the UBC Vancouver campus, including building footprints, addresses, and landscape features.</summary>
   </entry>
 </feed>

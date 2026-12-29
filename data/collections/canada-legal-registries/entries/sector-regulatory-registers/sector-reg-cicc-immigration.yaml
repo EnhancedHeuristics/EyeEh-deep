@@ -1,0 +1,27 @@
+id: "sector-reg-cicc-immigration"
+name: "CICC Public Register of Licensed Immigration Consultants"
+category: "sector-regulatory-registers"
+jurisdiction: "CA"
+entry_type:
+  - "registry"
+url: "https://college-ic.ca/"
+summary: "Statutory register by College of Immigration and Citizenship Consultants (CICC) (professional-services): Active Regulated Canadian Immigration Consultants (RCICs) authorized to represent clients before IRCC."
+coverage:
+  scope: "canada-wide"
+access: "free-open"
+status: "active"
+last_verified: "2026-12-28"
+verification:
+  method: "fetched-page"
+  confidence: "high"
+provenance:
+  discovered_via: "open-data-portal"
+  added_by: "eyeeh-ecosystem-importer"
+  added_date: "2026-12-28"
+creators:
+  - "College of Immigration and Citizenship Consultants (CICC)"
+tags:
+  - "regulator"
+  - "ca-ca"
+  - "professional-services"
+notes: "Only active 'Active' status licensees (or licensed lawyers/notaries) may charge fees for immigration representation."

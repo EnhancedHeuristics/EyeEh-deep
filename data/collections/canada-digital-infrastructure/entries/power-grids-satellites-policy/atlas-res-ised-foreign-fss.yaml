@@ -1,0 +1,30 @@
+id: "atlas-res-ised-foreign-fss"
+name: "Foreign Satellites Approved for FSS in Canada"
+category: "power-grids-satellites-policy"
+jurisdiction: "CA"
+entry_type:
+  - "infrastructure-directory"
+  - "dataset"
+url: "https://ised-isde.canada.ca/site/spectrum-management-telecommunications/en/licences-and-certificates/list-foreign-satellites-approved-provide-fixed-satellite-services-fss-canada"
+summary: "Official CPC-2-6-04 list of foreign-licensed fixed-satellite service (FSS) satellites authorized to serve Canadian businesses."
+coverage:
+  scope: "canada-wide"
+access: "free-open"
+status: "active"
+last_verified: "2026-12-28"
+verification:
+  method: "fetched-page"
+  confidence: "high"
+provenance:
+  discovered_via: "open-data-portal"
+  added_by: "eyeeh-ecosystem-importer"
+  added_date: "2026-12-28"
+creators:
+  - "ISED Canada"
+formats:
+  - "Gov. Registry"
+tags:
+  - "atlas"
+  - "infrastructure"
+  - "grid-satellite-policy"
+notes: "Liste officielle CPC-2-6-04 des satellites étrangers approuvés pour les services fixes (SFS) au Canada."

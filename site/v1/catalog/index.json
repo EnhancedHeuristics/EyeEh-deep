@@ -4,16 +4,16 @@
   "repository": "https://github.com/TitanHold/EyeEh-deep",
   "geo_policy": "CA_only",
   "counts": {
-    "collections": 15,
-    "categories": 105,
-    "entries": 399,
-    "free_open": 355,
-    "open_source": 79,
-    "high_confidence": 380,
+    "collections": 19,
+    "categories": 120,
+    "entries": 585,
+    "free_open": 531,
+    "open_source": 87,
+    "high_confidence": 560,
     "active_jurisdictions": 14,
-    "active_dimensions": 6
+    "active_dimensions": 9
   },
-  "last_verified": "2026-12-28",
+  "last_verified": "2026-12-29",
   "collections": [
     {
       "id": "canada-open-deep",
@@ -25,6 +25,50 @@
       "entry_count": 31,
       "category_count": 7,
       "api_url": "https://deep.eyeeh.ca/v1/collections/canada-open-deep.json"
+    },
+    {
+      "id": "canada-legal-registries",
+      "name": "Canadian Corporate Registries, Regulators & Legal Intelligence",
+      "name_fr": "Registres corporatifs, régulateurs et veille juridique du Canada",
+      "summary": "Official federal and provincial/territorial corporate registries, sectoral licensing registers, entity enrichment APIs, courts, privacy tribunals, and CanLII legal intelligence sources from EyeEh.",
+      "jurisdiction": "CA",
+      "city": "",
+      "entry_count": 68,
+      "category_count": 3,
+      "api_url": "https://deep.eyeeh.ca/v1/collections/canada-legal-registries.json"
+    },
+    {
+      "id": "canada-digital-infrastructure",
+      "name": "Canadian Digital Infrastructure, Telecom, Energy & Space",
+      "name_fr": "Infrastructures numériques, télécoms, énergie et espace du Canada",
+      "summary": "Curated directory of subsea and long-haul fibre maps, internet exchange points (IXPs), BGP/routing telemetry, data-centre directories, provincial electricity grids, satellite resources, and spectrum policy from the EyeEh Atlas.",
+      "jurisdiction": "CA",
+      "city": "",
+      "entry_count": 50,
+      "category_count": 4,
+      "api_url": "https://deep.eyeeh.ca/v1/collections/canada-digital-infrastructure.json"
+    },
+    {
+      "id": "canada-govdata-portals",
+      "name": "Canadian Open Government Data Portals & Flagship Datasets",
+      "name_fr": "Portails de données ouvertes gouvernementales du Canada",
+      "summary": "Official federal, provincial, territorial, and municipal open-data portals, APIs, economic indicators, legislative feeds, recalls, and immigration datasets aggregated from EyeEh GovData.",
+      "jurisdiction": "CA",
+      "city": "",
+      "entry_count": 18,
+      "category_count": 5,
+      "api_url": "https://deep.eyeeh.ca/v1/collections/canada-govdata-portals.json"
+    },
+    {
+      "id": "canada-public-funding",
+      "name": "Canadian Public Funding, Grants & R&D Tax Credits",
+      "name_fr": "Financement public, subventions et crédits d'impôt R-D du Canada",
+      "summary": "Comprehensive reference of Canadian federal grants, repayable contributions, 7 regional development agencies, innovation agencies, and R&D tax credits across all 14 jurisdictions from EyeEh.",
+      "jurisdiction": "CA",
+      "city": "",
+      "entry_count": 50,
+      "category_count": 3,
+      "api_url": "https://deep.eyeeh.ca/v1/collections/canada-public-funding.json"
     },
     {
       "id": "alberta-calgary-edmonton-3d",
@@ -241,6 +285,36 @@
       "description_fr": "Reconstructions Minecraft à l'échelle, cartes de simulateurs urbains et de vol, mondes virtuels indépendants et maquettes physiques.",
       "entry_count": 38,
       "api_url": "https://deep.eyeeh.ca/v1/dimensions/culture-community.json"
+    },
+    {
+      "id": "government-open-data",
+      "order": 7,
+      "name_en": "Government Open Data, Statistics & Legislation",
+      "name_fr": "Données ouvertes gouvernementales, statistiques et législation",
+      "description_en": "Official Canadian federal, provincial, territorial, and municipal open-data portals, APIs, economic indicators, parliamentary bills, consolidated laws, recalls, and immigration datasets.",
+      "description_fr": "Portails officiels canadiens de données ouvertes fédéraux, provinciaux, territoriaux et municipaux, API, indicateurs économiques, projets de loi, lois codifiées, rappels et données d'immigration.",
+      "entry_count": 18,
+      "api_url": "https://deep.eyeeh.ca/v1/dimensions/government-open-data.json"
+    },
+    {
+      "id": "legal-registries-funding",
+      "order": 8,
+      "name_en": "Legal Intelligence, Corporate Registries & Public Funding",
+      "name_fr": "Veille juridique, registres d'entreprises et financement public",
+      "description_en": "Authoritative Canadian corporate registries, sector licensing regulators, court and privacy-tribunal intelligence feeds, federal and provincial grants, regional development agencies, and R&D tax credits.",
+      "description_fr": "Registres corporatifs officiels, organismes de réglementation sectoriels, flux des tribunaux et commissaires à la vie privée, subventions, agences de développement régional et crédits d'impôt R-D.",
+      "entry_count": 118,
+      "api_url": "https://deep.eyeeh.ca/v1/dimensions/legal-registries-funding.json"
+    },
+    {
+      "id": "digital-infra-energy",
+      "order": 9,
+      "name_en": "Digital Infrastructure, Telecom, Energy & Space",
+      "name_fr": "Infrastructures numériques, télécoms, énergie et espace",
+      "description_en": "Subsea and long-haul fibre maps, internet exchange points (IXPs), routing telemetry, data-centre directories, provincial electricity grids, satellite orbital resources, and spectrum policy.",
+      "description_fr": "Cartes de câbles sous-marins et fibre longue distance, points d'échange Internet (IXP), télémétrie de routage, répertoires de centres de données, réseaux électriques, satellites et spectre.",
+      "entry_count": 50,
+      "api_url": "https://deep.eyeeh.ca/v1/dimensions/digital-infra-energy.json"
     }
   ],
   "jurisdictions": [
@@ -251,18 +325,21 @@
       "tier": "federal",
       "row": 1,
       "col": 1,
-      "collection_count": 1,
-      "entry_count": 31,
-      "free_open_count": 31,
-      "open_source_count": 5,
-      "high_confidence_count": 31,
+      "collection_count": 5,
+      "entry_count": 139,
+      "free_open_count": 139,
+      "open_source_count": 13,
+      "high_confidence_count": 135,
       "active_dimensions": [
         "3d-spatial",
         "civic-transit",
         "culture-community",
+        "digital-infra-energy",
         "environment-climate",
         "geospatial-maps",
-        "heritage-archives"
+        "government-open-data",
+        "heritage-archives",
+        "legal-registries-funding"
       ],
       "api_url": "https://deep.eyeeh.ca/v1/jurisdictions/ca.json"
     },
@@ -273,17 +350,18 @@
       "tier": "territorial",
       "row": 1,
       "col": 2,
-      "collection_count": 1,
-      "entry_count": 16,
-      "free_open_count": 16,
+      "collection_count": 3,
+      "entry_count": 18,
+      "free_open_count": 17,
       "open_source_count": 0,
-      "high_confidence_count": 16,
+      "high_confidence_count": 17,
       "active_dimensions": [
         "3d-spatial",
         "civic-transit",
         "environment-climate",
         "geospatial-maps",
-        "heritage-archives"
+        "heritage-archives",
+        "legal-registries-funding"
       ],
       "api_url": "https://deep.eyeeh.ca/v1/jurisdictions/yt.json"
     },
@@ -294,18 +372,20 @@
       "tier": "territorial",
       "row": 1,
       "col": 3,
-      "collection_count": 1,
-      "entry_count": 14,
-      "free_open_count": 14,
+      "collection_count": 4,
+      "entry_count": 17,
+      "free_open_count": 16,
       "open_source_count": 1,
-      "high_confidence_count": 14,
+      "high_confidence_count": 17,
       "active_dimensions": [
         "3d-spatial",
         "civic-transit",
         "culture-community",
         "environment-climate",
         "geospatial-maps",
-        "heritage-archives"
+        "government-open-data",
+        "heritage-archives",
+        "legal-registries-funding"
       ],
       "api_url": "https://deep.eyeeh.ca/v1/jurisdictions/nt.json"
     },
@@ -316,18 +396,20 @@
       "tier": "territorial",
       "row": 1,
       "col": 4,
-      "collection_count": 1,
-      "entry_count": 16,
-      "free_open_count": 15,
+      "collection_count": 4,
+      "entry_count": 19,
+      "free_open_count": 17,
       "open_source_count": 2,
-      "high_confidence_count": 16,
+      "high_confidence_count": 19,
       "active_dimensions": [
         "3d-spatial",
         "civic-transit",
         "culture-community",
         "environment-climate",
         "geospatial-maps",
-        "heritage-archives"
+        "government-open-data",
+        "heritage-archives",
+        "legal-registries-funding"
       ],
       "api_url": "https://deep.eyeeh.ca/v1/jurisdictions/nu.json"
     },
@@ -338,17 +420,18 @@
       "tier": "provincial",
       "row": 1,
       "col": 7,
-      "collection_count": 1,
-      "entry_count": 18,
-      "free_open_count": 17,
+      "collection_count": 3,
+      "entry_count": 20,
+      "free_open_count": 18,
       "open_source_count": 0,
-      "high_confidence_count": 18,
+      "high_confidence_count": 20,
       "active_dimensions": [
         "civic-transit",
         "culture-community",
         "environment-climate",
         "geospatial-maps",
-        "heritage-archives"
+        "heritage-archives",
+        "legal-registries-funding"
       ],
       "api_url": "https://deep.eyeeh.ca/v1/jurisdictions/nl.json"
     },
@@ -359,17 +442,20 @@
       "tier": "provincial",
       "row": 2,
       "col": 1,
-      "collection_count": 1,
-      "entry_count": 28,
-      "free_open_count": 26,
+      "collection_count": 5,
+      "entry_count": 40,
+      "free_open_count": 37,
       "open_source_count": 9,
-      "high_confidence_count": 28,
+      "high_confidence_count": 40,
       "active_dimensions": [
         "3d-spatial",
         "civic-transit",
         "culture-community",
+        "digital-infra-energy",
         "environment-climate",
-        "geospatial-maps"
+        "geospatial-maps",
+        "government-open-data",
+        "legal-registries-funding"
       ],
       "api_url": "https://deep.eyeeh.ca/v1/jurisdictions/bc.json"
     },
@@ -380,18 +466,21 @@
       "tier": "provincial",
       "row": 2,
       "col": 2,
-      "collection_count": 1,
-      "entry_count": 32,
-      "free_open_count": 29,
+      "collection_count": 5,
+      "entry_count": 43,
+      "free_open_count": 39,
       "open_source_count": 6,
-      "high_confidence_count": 32,
+      "high_confidence_count": 43,
       "active_dimensions": [
         "3d-spatial",
         "civic-transit",
         "culture-community",
+        "digital-infra-energy",
         "environment-climate",
         "geospatial-maps",
-        "heritage-archives"
+        "government-open-data",
+        "heritage-archives",
+        "legal-registries-funding"
       ],
       "api_url": "https://deep.eyeeh.ca/v1/jurisdictions/ab.json"
     },
@@ -402,17 +491,18 @@
       "tier": "provincial",
       "row": 2,
       "col": 3,
-      "collection_count": 1,
-      "entry_count": 22,
-      "free_open_count": 22,
+      "collection_count": 3,
+      "entry_count": 24,
+      "free_open_count": 23,
       "open_source_count": 2,
-      "high_confidence_count": 22,
+      "high_confidence_count": 24,
       "active_dimensions": [
         "3d-spatial",
         "civic-transit",
         "environment-climate",
         "geospatial-maps",
-        "heritage-archives"
+        "heritage-archives",
+        "legal-registries-funding"
       ],
       "api_url": "https://deep.eyeeh.ca/v1/jurisdictions/sk.json"
     },
@@ -423,18 +513,19 @@
       "tier": "provincial",
       "row": 2,
       "col": 4,
-      "collection_count": 1,
-      "entry_count": 25,
-      "free_open_count": 25,
+      "collection_count": 3,
+      "entry_count": 28,
+      "free_open_count": 27,
       "open_source_count": 3,
-      "high_confidence_count": 25,
+      "high_confidence_count": 28,
       "active_dimensions": [
         "3d-spatial",
         "civic-transit",
         "culture-community",
         "environment-climate",
         "geospatial-maps",
-        "heritage-archives"
+        "heritage-archives",
+        "legal-registries-funding"
       ],
       "api_url": "https://deep.eyeeh.ca/v1/jurisdictions/mb.json"
     },
@@ -445,18 +536,21 @@
       "tier": "provincial",
       "row": 2,
       "col": 5,
-      "collection_count": 2,
-      "entry_count": 104,
-      "free_open_count": 71,
+      "collection_count": 6,
+      "entry_count": 124,
+      "free_open_count": 90,
       "open_source_count": 36,
-      "high_confidence_count": 87,
+      "high_confidence_count": 107,
       "active_dimensions": [
         "3d-spatial",
         "civic-transit",
         "culture-community",
+        "digital-infra-energy",
         "environment-climate",
         "geospatial-maps",
-        "heritage-archives"
+        "government-open-data",
+        "heritage-archives",
+        "legal-registries-funding"
       ],
       "api_url": "https://deep.eyeeh.ca/v1/jurisdictions/on.json"
     },
@@ -467,18 +561,20 @@
       "tier": "provincial",
       "row": 2,
       "col": 6,
-      "collection_count": 1,
-      "entry_count": 41,
-      "free_open_count": 39,
+      "collection_count": 4,
+      "entry_count": 53,
+      "free_open_count": 51,
       "open_source_count": 7,
-      "high_confidence_count": 40,
+      "high_confidence_count": 52,
       "active_dimensions": [
         "3d-spatial",
         "civic-transit",
         "culture-community",
+        "digital-infra-energy",
         "environment-climate",
         "geospatial-maps",
-        "heritage-archives"
+        "heritage-archives",
+        "legal-registries-funding"
       ],
       "api_url": "https://deep.eyeeh.ca/v1/jurisdictions/qc.json"
     },
@@ -489,16 +585,17 @@
       "tier": "provincial",
       "row": 2,
       "col": 7,
-      "collection_count": 1,
-      "entry_count": 14,
-      "free_open_count": 14,
+      "collection_count": 3,
+      "entry_count": 16,
+      "free_open_count": 16,
       "open_source_count": 4,
-      "high_confidence_count": 13,
+      "high_confidence_count": 14,
       "active_dimensions": [
         "civic-transit",
         "environment-climate",
         "geospatial-maps",
-        "heritage-archives"
+        "heritage-archives",
+        "legal-registries-funding"
       ],
       "api_url": "https://deep.eyeeh.ca/v1/jurisdictions/pe.json"
     },
@@ -509,17 +606,18 @@
       "tier": "provincial",
       "row": 3,
       "col": 6,
-      "collection_count": 1,
-      "entry_count": 18,
-      "free_open_count": 18,
+      "collection_count": 3,
+      "entry_count": 21,
+      "free_open_count": 20,
       "open_source_count": 1,
-      "high_confidence_count": 18,
+      "high_confidence_count": 21,
       "active_dimensions": [
         "3d-spatial",
         "civic-transit",
         "environment-climate",
         "geospatial-maps",
-        "heritage-archives"
+        "heritage-archives",
+        "legal-registries-funding"
       ],
       "api_url": "https://deep.eyeeh.ca/v1/jurisdictions/nb.json"
     },
@@ -530,17 +628,18 @@
       "tier": "provincial",
       "row": 3,
       "col": 7,
-      "collection_count": 1,
-      "entry_count": 20,
-      "free_open_count": 18,
+      "collection_count": 3,
+      "entry_count": 23,
+      "free_open_count": 21,
       "open_source_count": 3,
-      "high_confidence_count": 20,
+      "high_confidence_count": 23,
       "active_dimensions": [
         "3d-spatial",
         "civic-transit",
         "environment-climate",
         "geospatial-maps",
-        "heritage-archives"
+        "heritage-archives",
+        "legal-registries-funding"
       ],
       "api_url": "https://deep.eyeeh.ca/v1/jurisdictions/ns.json"
     }

@@ -1,0 +1,27 @@
+id: "sector-reg-ircc-dli"
+name: "Designated Learning Institutions (DLI) List"
+category: "sector-regulatory-registers"
+jurisdiction: "CA"
+entry_type:
+  - "registry"
+url: "https://www.canada.ca/en/immigration-refugees-citizenship/services/study-canada/study-permit/prepare/designated-learning-institutions-list.html"
+summary: "Statutory register by Immigration, Refugees and Citizenship Canada (IRCC) (education-research): Post-secondary institutions approved by provincial/territorial governments to host international students."
+coverage:
+  scope: "canada-wide"
+access: "free-open"
+status: "active"
+last_verified: "2026-12-28"
+verification:
+  method: "fetched-page"
+  confidence: "high"
+provenance:
+  discovered_via: "open-data-portal"
+  added_by: "eyeeh-ecosystem-importer"
+  added_date: "2026-12-28"
+creators:
+  - "Immigration, Refugees and Citizenship Canada (IRCC)"
+tags:
+  - "regulator"
+  - "ca-ca"
+  - "education-research"
+notes: "Confirm DLI number and PGWP eligibility where relevant to institutional verification."

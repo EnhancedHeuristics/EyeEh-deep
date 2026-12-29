@@ -1,0 +1,32 @@
+id: "atlas-res-ised-sms-search"
+name: "ISED Spectrum Management System (SMS) Data Search"
+category: "power-grids-satellites-policy"
+jurisdiction: "CA"
+entry_type:
+  - "infrastructure-directory"
+  - "dataset"
+url: "https://ised-isde.canada.ca/site/spectrum-management-system/en/search-sms-data"
+summary: "Official ISED Canada search interface for Spectrum Management System (SMS) radio-frequency licence assignments, station locations, technical parameters, and telecommunications infrastructure records across Canada."
+coverage:
+  scope: "canada-wide"
+access: "free-open"
+status: "active"
+last_verified: "2026-12-29"
+verification:
+  method: "fetched-page"
+  confidence: "high"
+provenance:
+  discovered_via: "open-data-portal"
+  added_by: "eyeeh-ecosystem-importer"
+  added_date: "2026-12-29"
+creators:
+  - "ISED Canada"
+formats:
+  - "Gov. Registry"
+  - "CSV"
+tags:
+  - "atlas"
+  - "infrastructure"
+  - "spectrum"
+  - "grid-satellite-policy"
+notes: "Recherche officielle dans le Système de gestion du spectre (SGS) d'ISDE pour les licences radio et données techniques au Canada."

@@ -10,9 +10,9 @@ summary: Open-source multiplayer browser game where players drive, race, and fly
   downtown Toronto, part of the multi-city Open City Streets engine.
 coverage:
   scope: downtown-core
-access: free-open
+access: free-account
 status: active
-last_verified: '2026-12-28'
+last_verified: '2026-12-29'
 verification:
   method: github-api
   confidence: high
@@ -21,7 +21,7 @@ provenance:
   added_by: antigravity-agent
   added_date: '2026-12-28'
 repo_url: https://github.com/rami-maalouf/open-city-streets
-demo_url: https://opencitystreets.com/toronto
+demo_url: https://playthe6ix.com/
 creators:
 - Rami Maalouf & contributors
 year_published: 2026
@@ -35,3 +35,4 @@ tags:
 - flight
 - multiplayer
 - cn-tower
+notes: Free account sign-in is required to launch play sessions on playthe6ix.com.

@@ -1,0 +1,27 @@
+id: "sector-reg-cra-charities"
+name: "CRA List of Charities & Qualified Donees"
+category: "sector-regulatory-registers"
+jurisdiction: "CA"
+entry_type:
+  - "registry"
+url: "https://apps.cra-arc.gc.ca/ebci/hacc/srch/pub/dsplyBscSrch"
+summary: "Statutory register by Canada Revenue Agency (CRA) (public-sector): Registered charities, public/private foundations, revocation status, and annual T3010 financial filings."
+coverage:
+  scope: "canada-wide"
+access: "free-open"
+status: "active"
+last_verified: "2026-12-28"
+verification:
+  method: "fetched-page"
+  confidence: "high"
+provenance:
+  discovered_via: "open-data-portal"
+  added_by: "eyeeh-ecosystem-importer"
+  added_date: "2026-12-28"
+creators:
+  - "Canada Revenue Agency (CRA)"
+tags:
+  - "regulator"
+  - "ca-ca"
+  - "public-sector"
+notes: "Confirm active registration status (never revoked or annulled) before issuing donations or public-sector grants."

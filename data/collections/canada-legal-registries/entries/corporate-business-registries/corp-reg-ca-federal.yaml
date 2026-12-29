@@ -1,0 +1,27 @@
+id: "corp-reg-ca-federal"
+name: "Corporations Canada"
+category: "corporate-business-registries"
+jurisdiction: "CA"
+entry_type:
+  - "registry"
+url: "https://ised-isde.canada.ca/site/corporations-canada/en"
+summary: "Federal corporate registry operated by Innovation, Science and Economic Development Canada (ISED). Administers incorporations, filings, and public corporation searches under the Canada Business Corporations Act (CBCA), Canada Not-for-profit Corporations Act, and Canada Cooperatives Act."
+coverage:
+  scope: "canada-wide"
+access: "free-open"
+status: "active"
+last_verified: "2026-12-29"
+verification:
+  method: "fetched-page"
+  confidence: "high"
+provenance:
+  discovered_via: "open-data-portal"
+  added_by: "eyeeh-ecosystem-importer"
+  added_date: "2026-12-29"
+creators:
+  - "Innovation, Science and Economic Development Canada (ISED)"
+tags:
+  - "corporate-registry"
+  - "federal"
+  - "ca-ca"
+notes: "Free online lookup of federal corporations, directors, registered offices, and filing history; complements the CBCA bulk enrichment feed."

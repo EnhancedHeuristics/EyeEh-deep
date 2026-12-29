@@ -1,0 +1,27 @@
+id: "corp-reg-qc-req"
+name: "Registraire des entreprises (REQ)"
+category: "corporate-business-registries"
+jurisdiction: "QC"
+entry_type:
+  - "registry"
+url: "https://www.registreentreprises.gouv.qc.ca/"
+summary: "Québec corporate registry operated by Gouvernement du Québec. Verifies: Numéro d'entreprise du Québec (NEQ), legal form, declared activities (CAE), ultimate beneficiaries, directors, and establishments."
+coverage:
+  scope: "provincial-territorial"
+access: "free-open"
+status: "active"
+last_verified: "2026-12-28"
+verification:
+  method: "search-snippet"
+  confidence: "high"
+  notes: "Automated probe returned HTTP 403 (Forbidden); official portal inherited from verified EyeEh/EyeEh-GovData catalog."
+provenance:
+  discovered_via: "open-data-portal"
+  added_by: "eyeeh-ecosystem-importer"
+  added_date: "2026-12-28"
+creators:
+  - "Gouvernement du Québec"
+tags:
+  - "corporate-registry"
+  - "qc-ca"
+notes: "Free, rich public dossier including declared business activities and ultimate beneficial ownership disclosures."

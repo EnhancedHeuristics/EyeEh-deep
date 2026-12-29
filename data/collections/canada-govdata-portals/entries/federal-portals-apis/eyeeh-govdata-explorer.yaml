@@ -1,0 +1,42 @@
+id: "eyeeh-govdata-explorer"
+name: "EyeEh GovData — Open Canadian Government Data Mirror"
+category: "federal-portals-apis"
+jurisdiction: "CA"
+entry_type:
+  - "web-app"
+  - "open-data-portal"
+  - "api-tiles"
+  - "source-code"
+url: "https://govdata.eyeeh.ca/"
+summary: "Zero-cost pure-static explorer and SHA-256-verified mirror of 71 official Canadian federal, provincial, territorial, and municipal open government datasets with bilingual EN/FR metadata and OpenAPI 3.1."
+coverage:
+  scope: "canada-wide"
+access: "free-open"
+status: "active"
+last_verified: "2026-12-28"
+verification:
+  method: "fetched-page"
+  confidence: "high"
+provenance:
+  discovered_via: "other"
+  added_by: "eyeeh-ecosystem-importer"
+  added_date: "2026-12-28"
+creators:
+  - "Andrew Paolucci / TitanHold"
+license: "Apache-2.0"
+formats:
+  - "JSON"
+  - "CSV"
+  - "Atom"
+  - "OpenAPI"
+tags:
+  - "eyeeh"
+  - "govdata"
+  - "mirror"
+  - "sha256"
+  - "bilingual"
+related_urls:
+  - label: "Static API Catalog"
+    url: "https://govdata-api.eyeeh.ca/v1/catalog/index.json"
+open_source: true
+repo_url: "https://github.com/TitanHold/EyeEh-GovData"

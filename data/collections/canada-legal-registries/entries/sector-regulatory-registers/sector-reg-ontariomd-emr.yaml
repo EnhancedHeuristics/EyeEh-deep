@@ -1,0 +1,27 @@
+id: "sector-reg-ontariomd-emr"
+name: "OntarioMD Certified EMR Offerings"
+category: "sector-regulatory-registers"
+jurisdiction: "ON"
+entry_type:
+  - "registry"
+url: "https://www.ontariomd.ca/"
+summary: "Statutory register by OntarioMD (Ontario Health subsidiary) (healthcare): Electronic Medical Record products certified for provincial digital health integration (HRM, OLIS, eConsult, eReferral)."
+coverage:
+  scope: "provincial-territorial"
+access: "free-open"
+status: "active"
+last_verified: "2026-12-28"
+verification:
+  method: "fetched-page"
+  confidence: "high"
+provenance:
+  discovered_via: "open-data-portal"
+  added_by: "eyeeh-ecosystem-importer"
+  added_date: "2026-12-28"
+creators:
+  - "OntarioMD (Ontario Health subsidiary)"
+tags:
+  - "regulator"
+  - "on-ca"
+  - "healthcare"
+notes: "EMR certification covers the vendor's central platform — clinics remain accountable for local devices, Wi-Fi, logins, and backups under PHIPA."

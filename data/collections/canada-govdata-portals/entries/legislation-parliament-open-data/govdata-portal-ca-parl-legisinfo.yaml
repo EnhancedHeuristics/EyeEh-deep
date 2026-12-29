@@ -1,0 +1,36 @@
+id: "govdata-portal-ca-parl-legisinfo"
+name: "Parliament of Canada LEGISinfo"
+category: "legislation-parliament-open-data"
+jurisdiction: "CA"
+entry_type:
+  - "open-data-portal"
+  - "dataset"
+  - "api-tiles"
+url: "https://www.parl.ca/legisinfo/en/bills"
+summary: "Parliament of Canada LEGISinfo (LEGISinfo du Parlement du Canada) — official federal open-data portal operated by Parliament of Canada. Protocol: rest_json."
+coverage:
+  scope: "canada-wide"
+access: "free-open"
+status: "active"
+last_verified: "2026-12-28"
+verification:
+  method: "fetched-page"
+  confidence: "high"
+provenance:
+  discovered_via: "open-data-portal"
+  added_by: "eyeeh-ecosystem-importer"
+  added_date: "2026-12-28"
+creators:
+  - "Parliament of Canada"
+license: "SI-97-5-Federal-Law"
+formats:
+  - "JSON"
+  - "CSV"
+tags:
+  - "govdata"
+  - "federal"
+  - "ca-ca"
+  - "rest-json"
+related_urls:
+  - label: "rest_json Endpoint"
+    url: "https://www.parl.ca/legisinfo/en/bills/json"

@@ -1,0 +1,31 @@
+id: "atlas-res-cira-ixp"
+name: "CIRA Canadian Internet Exchange Resources"
+category: "peering-ixp-routing-telemetry"
+jurisdiction: "CA"
+entry_type:
+  - "infrastructure-directory"
+  - "dataset"
+url: "https://www.cira.ca/en/resources/"
+summary: "Canadian domain registry's IXP initiative, domestic routing resilience briefs, and Canadian Shield DNS telemetry."
+coverage:
+  scope: "canada-wide"
+access: "free-open"
+status: "active"
+last_verified: "2026-12-28"
+verification:
+  method: "search-snippet"
+  confidence: "high"
+  notes: "Automated probe returned HTTP 403 (Forbidden); official portal inherited from verified EyeEh/EyeEh-GovData catalog."
+provenance:
+  discovered_via: "open-data-portal"
+  added_by: "eyeeh-ecosystem-importer"
+  added_date: "2026-12-28"
+creators:
+  - "CIRA"
+formats:
+  - "Reports / Guides"
+tags:
+  - "atlas"
+  - "infrastructure"
+  - "peering-routing-telemetry"
+notes: "Initiative IXP de l'ACEI, analyses de résilience du routage domestique et télémétrie Bouclier canadien."

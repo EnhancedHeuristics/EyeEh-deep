@@ -1,0 +1,26 @@
+id: "corp-reg-nb-snb"
+name: "Service New Brunswick Corporate Registry"
+category: "corporate-business-registries"
+jurisdiction: "NB"
+entry_type:
+  - "registry"
+url: "https://www.snb.ca/"
+summary: "New Brunswick corporate registry operated by Service New Brunswick (SNB). Verifies: Corporation reference number, active/dissolved status, registered office, and annual returns."
+coverage:
+  scope: "provincial-territorial"
+access: "paid-commercial"
+status: "active"
+last_verified: "2026-12-28"
+verification:
+  method: "fetched-page"
+  confidence: "high"
+provenance:
+  discovered_via: "open-data-portal"
+  added_by: "eyeeh-ecosystem-importer"
+  added_date: "2026-12-28"
+creators:
+  - "Service New Brunswick (SNB)"
+tags:
+  - "corporate-registry"
+  - "nb-ca"
+notes: "Not yet in Canada's Business Registries multi-search; query SNB Corporate Affairs directly."

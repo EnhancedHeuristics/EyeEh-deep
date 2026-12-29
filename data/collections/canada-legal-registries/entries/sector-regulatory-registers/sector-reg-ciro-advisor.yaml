@@ -1,0 +1,28 @@
+id: "sector-reg-ciro-advisor"
+name: "CIRO Dealer & AdvisorReport"
+category: "sector-regulatory-registers"
+jurisdiction: "CA"
+entry_type:
+  - "registry"
+url: "https://www.ciro.ca/"
+summary: "Statutory register by Canadian Investment Regulatory Organization (CIRO) (financial-services): Investment dealer and mutual fund dealer member firms, plus individual advisor disciplinary histories."
+coverage:
+  scope: "canada-wide"
+access: "free-open"
+status: "active"
+last_verified: "2026-12-28"
+verification:
+  method: "search-snippet"
+  confidence: "high"
+  notes: "Automated probe returned HTTP 403 (Forbidden); official portal inherited from verified EyeEh/EyeEh-GovData catalog."
+provenance:
+  discovered_via: "open-data-portal"
+  added_by: "eyeeh-ecosystem-importer"
+  added_date: "2026-12-28"
+creators:
+  - "Canadian Investment Regulatory Organization (CIRO)"
+tags:
+  - "regulator"
+  - "ca-ca"
+  - "financial-services"
+notes: "Confirm member firm status for investor-protection coverage (CIPF) before transferring funds."

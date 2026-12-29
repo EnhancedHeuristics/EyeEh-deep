@@ -1,0 +1,28 @@
+id: "funding-fed-triagency"
+name: "Tri-Agency Research Grants (CIHR, NSERC, SSHRC)"
+category: "federal-grants-tax-credits"
+jurisdiction: "CA"
+entry_type:
+  - "funding-program"
+url: "https://www.nserc-crsng.gc.ca/index_eng.asp"
+summary: "CIHR / NSERC (Natural Sciences and Research Council of Canada) / SSHRC (Academic / Partnered Research Grant, CAD 25K–CAD 5M+ CAD depending on stream (Alliance, Project, Discovery, NFRF)): Core federal academic and health-research granting councils funding discovery, applied AI, and clinical studies."
+coverage:
+  scope: "canada-wide"
+access: "free-open"
+status: "active"
+last_verified: "2026-12-28"
+verification:
+  method: "fetched-page"
+  confidence: "high"
+provenance:
+  discovered_via: "open-data-portal"
+  added_by: "eyeeh-ecosystem-importer"
+  added_date: "2026-12-28"
+creators:
+  - "CIHR / NSERC (Natural Sciences and Research Council of Canada) / SSHRC"
+tags:
+  - "funding"
+  - "federal"
+  - "ca-ca"
+  - "grant"
+notes: "Eligibility: Eligible Canadian post-secondary institutions, hospitals, and partnered industry/public organizations. Intake: Scheduled national competitions (ResearchNet / agency portals)"

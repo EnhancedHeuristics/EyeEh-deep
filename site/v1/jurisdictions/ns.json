@@ -9,12 +9,12 @@
     "col": 7
   },
   "counts": {
-    "collections": 1,
-    "entries": 20,
-    "free_open": 18,
+    "collections": 3,
+    "entries": 23,
+    "free_open": 21,
     "open_source": 3,
-    "high_confidence": 20,
-    "active_dimensions": 5
+    "high_confidence": 23,
+    "active_dimensions": 6
   },
   "collections": [
     {
@@ -31,7 +31,8 @@
     "civic-transit",
     "environment-climate",
     "geospatial-maps",
-    "heritage-archives"
+    "heritage-archives",
+    "legal-registries-funding"
   ],
   "entries": [
     {
@@ -578,6 +579,47 @@
       "dimension": "civic-transit"
     },
     {
+      "id": "funding-ns-investns",
+      "name": "Invest Nova Scotia (Innovation Rebate, Voucher & Accelerate)",
+      "category": "provincial-territorial-funding",
+      "jurisdiction": "NS",
+      "entry_type": [
+        "funding-program"
+      ],
+      "url": "https://investnovascotia.ca/",
+      "summary": "Invest Nova Scotia (Rebate / Voucher / Pre-Seed Grant, CAD 15K–CAD 25K (Vouchers) / up to CAD 50K (Accelerate) / capital rebates): Provincial business development Crown corporation backing innovation vouchers, startups, and capital upgrades.",
+      "coverage": {
+        "scope": "provincial-territorial"
+      },
+      "access": "free-open",
+      "status": "active",
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "eyeeh-ecosystem-importer",
+        "added_date": "2026-12-28"
+      },
+      "creators": [
+        "Invest Nova Scotia"
+      ],
+      "tags": [
+        "funding",
+        "provincial",
+        "ns-ca",
+        "grant"
+      ],
+      "notes": "Eligibility: Nova Scotia-based export-oriented SMEs and early-stage technology startups. Intake: Stream-specific rolling and cohort calls",
+      "collection": "canada-public-funding",
+      "collection_name": "Canadian Public Funding, Grants & R&D Tax Credits",
+      "city": "",
+      "category_name": "Provincial & Territorial Programs & Credits",
+      "dimension": "legal-registries-funding"
+    },
+    {
       "id": "maritime-museum-atlantic",
       "name": "Maritime Museum of the Atlantic",
       "category": "heritage-museums-archives",
@@ -747,6 +789,47 @@
       "city": "Halifax",
       "category_name": "Official & Open Geospatial Data",
       "dimension": "geospatial-maps"
+    },
+    {
+      "id": "funding-ns-tax-rd",
+      "name": "Nova Scotia R&D Tax Credit & Research Nova Scotia",
+      "category": "provincial-territorial-funding",
+      "jurisdiction": "NS",
+      "entry_type": [
+        "funding-program"
+      ],
+      "url": "https://researchnovascotia.ca/",
+      "summary": "Government of Nova Scotia / Research Nova Scotia (15% Fully Refundable Tax Credit, 15% refundable R&D tax credit on qualifying NS SR&ED expenditures): Core Nova Scotia R&D tax credit complementing provincial health and ocean research grants.",
+      "coverage": {
+        "scope": "provincial-territorial"
+      },
+      "access": "free-open",
+      "status": "active",
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "eyeeh-ecosystem-importer",
+        "added_date": "2026-12-28"
+      },
+      "creators": [
+        "Government of Nova Scotia / Research Nova Scotia"
+      ],
+      "tags": [
+        "funding",
+        "provincial",
+        "ns-ca",
+        "tax-credit"
+      ],
+      "notes": "Eligibility: Corporations with permanent establishment in Nova Scotia claiming eligible SR&ED. Intake: Annual corporate tax return (T2SCH340)",
+      "collection": "canada-public-funding",
+      "collection_name": "Canadian Public Funding, Grants & R&D Tax Credits",
+      "city": "",
+      "category_name": "Provincial & Territorial Programs & Credits",
+      "dimension": "legal-registries-funding"
     },
     {
       "id": "nscc-cogs-campus",
@@ -924,6 +1007,46 @@
       "city": "Halifax",
       "category_name": "Official & Open Geospatial Data",
       "dimension": "geospatial-maps"
+    },
+    {
+      "id": "corp-reg-ns-rjsc",
+      "name": "Registry of Joint Stock Companies (RJSC)",
+      "category": "corporate-business-registries",
+      "jurisdiction": "NS",
+      "entry_type": [
+        "registry"
+      ],
+      "url": "https://rjsc.novascotia.ca/",
+      "summary": "Nova Scotia corporate registry operated by Service Nova Scotia. Verifies: Registry ID, entity type, standing, directors/officers, and recognized agent.",
+      "coverage": {
+        "scope": "provincial-territorial"
+      },
+      "access": "free-open",
+      "status": "active",
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "search-snippet",
+        "confidence": "high",
+        "notes": "Automated probe returned HTTP 403 (Forbidden); official portal inherited from verified EyeEh/EyeEh-GovData catalog."
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "eyeeh-ecosystem-importer",
+        "added_date": "2026-12-28"
+      },
+      "creators": [
+        "Service Nova Scotia"
+      ],
+      "tags": [
+        "corporate-registry",
+        "ns-ca"
+      ],
+      "notes": "Free online lookup plus inclusion in Canada's Business Registries.",
+      "collection": "canada-legal-registries",
+      "collection_name": "Canadian Corporate Registries, Regulators & Legal Intelligence",
+      "city": "",
+      "category_name": "Corporate & Business Registries",
+      "dimension": "legal-registries-funding"
     }
   ]
 }

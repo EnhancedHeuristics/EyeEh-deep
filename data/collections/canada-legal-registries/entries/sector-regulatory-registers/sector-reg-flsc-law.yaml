@@ -1,0 +1,27 @@
+id: "sector-reg-flsc-law"
+name: "Federation of Law Societies — Provincial Lawyer Directories"
+category: "sector-regulatory-registers"
+jurisdiction: "CA"
+entry_type:
+  - "registry"
+url: "https://flsc.ca/"
+summary: "Statutory register by Federation of Law Societies of Canada (14 member law societies) (professional-services): Gateway to every provincial and territorial law society public register for licensed lawyers, paralegals, and law firms."
+coverage:
+  scope: "canada-wide"
+access: "free-open"
+status: "active"
+last_verified: "2026-12-28"
+verification:
+  method: "fetched-page"
+  confidence: "high"
+provenance:
+  discovered_via: "open-data-portal"
+  added_by: "eyeeh-ecosystem-importer"
+  added_date: "2026-12-28"
+creators:
+  - "Federation of Law Societies of Canada (14 member law societies)"
+tags:
+  - "regulator"
+  - "ca-ca"
+  - "professional-services"
+notes: "Check trust-account status, practising insurance, and discipline history in the practitioner's home province/territory."

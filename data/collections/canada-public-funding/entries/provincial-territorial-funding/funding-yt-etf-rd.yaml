@@ -1,0 +1,29 @@
+id: "funding-yt-etf-rd"
+name: "Yukon Enterprise Trade Fund & 15% R&D Tax Credit"
+category: "provincial-territorial-funding"
+jurisdiction: "YT"
+entry_type:
+  - "funding-program"
+url: "https://yukon.ca/en/doing-business/funding-and-supports-business"
+summary: "Yukon Economic Development (Grant / 15% Refundable Tax Credit, Up to CAD 75K/yr (ETF/RED) + 15% refundable Yukon R&D tax credit (20% with YukonU)): Territorial business growth, trade, and R&D incentives serving Yukon enterprises."
+coverage:
+  scope: "provincial-territorial"
+access: "free-open"
+status: "active"
+last_verified: "2026-12-29"
+verification:
+  method: "search-snippet"
+  confidence: "medium"
+  notes: "Corrected slug to plural funding-and-supports-business; automated probe returned Cloudflare HTTP 403 WAF challenge."
+provenance:
+  discovered_via: "open-data-portal"
+  added_by: "eyeeh-ecosystem-importer"
+  added_date: "2026-12-28"
+creators:
+  - "Yukon Economic Development"
+tags:
+  - "funding"
+  - "provincial"
+  - "yt-ca"
+  - "grant"
+notes: "Eligibility: Yukon-registered businesses and organizations advancing trade, innovation, or community growth. Intake: Continuous intake (ETF); annual tax return for R&D credit"

@@ -1,0 +1,30 @@
+id: "atlas-res-dcatlas"
+name: "DC Atlas"
+category: "datacentre-cloud-directories"
+jurisdiction: "CA"
+entry_type:
+  - "infrastructure-directory"
+  - "dataset"
+url: "https://dcatlas.io/"
+summary: "Operator and facility discovery index covering global and Canadian colocation campuses."
+coverage:
+  scope: "canada-wide"
+access: "free-open"
+status: "active"
+last_verified: "2026-12-28"
+verification:
+  method: "fetched-page"
+  confidence: "high"
+provenance:
+  discovered_via: "open-data-portal"
+  added_by: "eyeeh-ecosystem-importer"
+  added_date: "2026-12-28"
+creators:
+  - "DC Atlas"
+formats:
+  - "Directory"
+tags:
+  - "atlas"
+  - "infrastructure"
+  - "datacentre-directories"
+notes: "Index de découverte des opérateurs et centres de colocation canadiens et mondiaux."

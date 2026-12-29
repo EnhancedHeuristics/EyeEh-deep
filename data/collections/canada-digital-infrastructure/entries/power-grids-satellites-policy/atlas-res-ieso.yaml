@@ -1,0 +1,30 @@
+id: "atlas-res-ieso"
+name: "IESO — Ontario Power Data & Supply Mix"
+category: "power-grids-satellites-policy"
+jurisdiction: "ON"
+entry_type:
+  - "infrastructure-directory"
+  - "dataset"
+url: "https://www.ieso.ca/"
+summary: "Real-time Ontario generation mix, hourly demand reports, and Data Centre >50 MW connection planning."
+coverage:
+  scope: "provincial-territorial"
+access: "free-open"
+status: "active"
+last_verified: "2026-12-28"
+verification:
+  method: "fetched-page"
+  confidence: "high"
+provenance:
+  discovered_via: "open-data-portal"
+  added_by: "eyeeh-ecosystem-importer"
+  added_date: "2026-12-28"
+creators:
+  - "IESO"
+formats:
+  - "Live Dashboard / CSV"
+tags:
+  - "atlas"
+  - "infrastructure"
+  - "grid-satellite-policy"
+notes: "Production électrique ontarienne en temps réel, demande horaire et planification des charges >50 MW."

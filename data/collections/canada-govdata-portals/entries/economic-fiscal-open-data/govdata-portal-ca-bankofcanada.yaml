@@ -1,0 +1,36 @@
+id: "govdata-portal-ca-bankofcanada"
+name: "Bank of Canada Valet & RPAA APIs"
+category: "economic-fiscal-open-data"
+jurisdiction: "CA"
+entry_type:
+  - "open-data-portal"
+  - "dataset"
+  - "api-tiles"
+url: "https://www.bankofcanada.ca/valet/docs"
+summary: "Bank of Canada Valet & RPAA APIs (API Valet et LPAP de la Banque du Canada) — official federal open-data portal operated by Bank of Canada. Protocol: rest_json."
+coverage:
+  scope: "canada-wide"
+access: "free-open"
+status: "active"
+last_verified: "2026-12-28"
+verification:
+  method: "fetched-page"
+  confidence: "high"
+provenance:
+  discovered_via: "open-data-portal"
+  added_by: "eyeeh-ecosystem-importer"
+  added_date: "2026-12-28"
+creators:
+  - "Bank of Canada"
+license: "BoC-Open"
+formats:
+  - "JSON"
+  - "CSV"
+tags:
+  - "govdata"
+  - "federal"
+  - "ca-ca"
+  - "rest-json"
+related_urls:
+  - label: "rest_json Endpoint"
+    url: "https://www.bankofcanada.ca/valet"

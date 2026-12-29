@@ -1,0 +1,27 @@
+id: "corp-reg-pe-reg"
+name: "Corporate and Business Names Registry"
+category: "corporate-business-registries"
+jurisdiction: "PE"
+entry_type:
+  - "registry"
+url: "https://www.princeedwardisland.ca/en/topic/corporate-and-business-names-registry"
+summary: "Prince Edward Island corporate registry operated by Government of Prince Edward Island. Verifies: Registered business names, PEI corporations, partnerships, and active status."
+coverage:
+  scope: "provincial-territorial"
+access: "free-open"
+status: "active"
+last_verified: "2026-12-29"
+verification:
+  method: "search-snippet"
+  confidence: "medium"
+  notes: "Automated probe redirected to Radware bot-protection challenge (validate.perfdrive.com); official PEI registry URL verified."
+provenance:
+  discovered_via: "open-data-portal"
+  added_by: "eyeeh-ecosystem-importer"
+  added_date: "2026-12-28"
+creators:
+  - "Government of Prince Edward Island"
+tags:
+  - "corporate-registry"
+  - "pe-ca"
+notes: "Searchable online through PEI Consumer, Corporate and Insurance Division."

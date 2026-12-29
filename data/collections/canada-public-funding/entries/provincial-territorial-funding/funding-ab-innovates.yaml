@@ -1,0 +1,28 @@
+id: "funding-ab-innovates"
+name: "Alberta Innovates (Vouchers, AICE, Digital Health & AI)"
+category: "provincial-territorial-funding"
+jurisdiction: "AB"
+entry_type:
+  - "funding-program"
+url: "https://albertainnovates.ca/"
+summary: "Alberta Innovates (Non-Repayable Grant / Voucher, CAD 10K–CAD 100K (Vouchers) / CAD 200K–CAD 300K+ (AICE / Health / AI)): Alberta's provincial research and innovation corporation funding health AI, clean energy, and SME tech validation."
+coverage:
+  scope: "provincial-territorial"
+access: "free-open"
+status: "active"
+last_verified: "2026-12-28"
+verification:
+  method: "fetched-page"
+  confidence: "high"
+provenance:
+  discovered_via: "open-data-portal"
+  added_by: "eyeeh-ecosystem-importer"
+  added_date: "2026-12-28"
+creators:
+  - "Alberta Innovates"
+tags:
+  - "funding"
+  - "provincial"
+  - "ab-ca"
+  - "grant"
+notes: "Eligibility: Alberta-based SMEs, researchers, and health-system innovators. Intake: Continuous rolling intake for core streams"

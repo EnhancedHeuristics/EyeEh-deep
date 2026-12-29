@@ -1,0 +1,31 @@
+id: "atlas-res-datacenters-com"
+name: "Datacenters.com — Canada"
+category: "datacentre-cloud-directories"
+jurisdiction: "CA"
+entry_type:
+  - "infrastructure-directory"
+  - "dataset"
+url: "https://www.datacenters.com/locations/canada"
+summary: "Commercial marketplace and technical spec comparisons for Canadian colocation and interconnection facilities."
+coverage:
+  scope: "canada-wide"
+access: "free-open"
+status: "active"
+last_verified: "2026-12-29"
+verification:
+  method: "search-snippet"
+  confidence: "medium"
+  notes: "Automated probe returned HTTP 429 (Too Many Requests); commercial directory inherited from EyeEh Atlas."
+provenance:
+  discovered_via: "open-data-portal"
+  added_by: "eyeeh-ecosystem-importer"
+  added_date: "2026-12-28"
+creators:
+  - "Datacenters.com"
+formats:
+  - "Directory"
+tags:
+  - "atlas"
+  - "infrastructure"
+  - "datacentre-directories"
+notes: "Place de marché et comparateur technique de colocation et d'interconnexion au Canada."

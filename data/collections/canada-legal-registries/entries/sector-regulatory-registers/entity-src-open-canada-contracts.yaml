@@ -1,0 +1,26 @@
+id: "entity-src-open-canada-contracts"
+name: "Open Canada Proactive Disclosure — Contracts"
+category: "sector-regulatory-registers"
+jurisdiction: "CA"
+entry_type:
+  - "registry"
+  - "dataset"
+url: "https://search.open.canada.ca/contracts/"
+summary: "Canadian entity registry/enrichment source (open_canada_contracts_datastore, sector: all) used in EyeEh Entity Impact Intelligence."
+coverage:
+  scope: "canada-wide"
+access: "free-open"
+status: "active"
+last_verified: "2026-12-28"
+verification:
+  method: "fetched-page"
+  confidence: "high"
+provenance:
+  discovered_via: "open-data-portal"
+  added_by: "eyeeh-ecosystem-importer"
+  added_date: "2026-12-28"
+license: "Open Government Licence — Canada (Proactive Disclosure)"
+tags:
+  - "entity-source"
+  - "ca-ca"
+  - "general"

@@ -1,0 +1,36 @@
+id: "govdata-portal-on-data-catalogue"
+name: "Ontario Data Catalogue"
+category: "provincial-territorial-portals"
+jurisdiction: "ON"
+entry_type:
+  - "open-data-portal"
+  - "dataset"
+  - "api-tiles"
+url: "https://data.ontario.ca/"
+summary: "Ontario Data Catalogue (Catalogue de données de l'Ontario) — official provincial open-data portal operated by Government of Ontario. Protocol: ckan_v3."
+coverage:
+  scope: "provincial-territorial"
+access: "free-open"
+status: "active"
+last_verified: "2026-12-28"
+verification:
+  method: "fetched-page"
+  confidence: "high"
+provenance:
+  discovered_via: "open-data-portal"
+  added_by: "eyeeh-ecosystem-importer"
+  added_date: "2026-12-28"
+creators:
+  - "Government of Ontario"
+license: "OGL-Ontario-1.0"
+formats:
+  - "JSON"
+  - "CSV"
+tags:
+  - "govdata"
+  - "provincial"
+  - "on-ca"
+  - "ckan-v3"
+related_urls:
+  - label: "ckan_v3 Endpoint"
+    url: "https://data.ontario.ca/api/3/action"

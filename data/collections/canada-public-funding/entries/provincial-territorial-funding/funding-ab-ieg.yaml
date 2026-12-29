@@ -1,0 +1,28 @@
+id: "funding-ab-ieg"
+name: "Alberta Innovation Employment Grant (IEG)"
+category: "provincial-territorial-funding"
+jurisdiction: "AB"
+entry_type:
+  - "funding-program"
+url: "https://www.alberta.ca/innovation-employment-grant"
+summary: "Alberta Treasury Board and Finance (Refundable R&D Grant (Tax Return), 8% on base R&D + 12% incremental (up to 20% effective on incremental spend, CAD 4M cap)): Generous refundable provincial grant encouraging SMEs to expand R&D spending and hiring in Alberta."
+coverage:
+  scope: "provincial-territorial"
+access: "free-open"
+status: "active"
+last_verified: "2026-12-28"
+verification:
+  method: "fetched-page"
+  confidence: "high"
+provenance:
+  discovered_via: "open-data-portal"
+  added_by: "eyeeh-ecosystem-importer"
+  added_date: "2026-12-28"
+creators:
+  - "Alberta Treasury Board and Finance"
+tags:
+  - "funding"
+  - "provincial"
+  - "ab-ca"
+  - "tax-credit"
+notes: "Eligibility: Small/medium corporations performing eligible SR&ED work in Alberta. Intake: Annual Alberta AT1 corporate tax filing"

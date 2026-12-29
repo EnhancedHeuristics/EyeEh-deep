@@ -1,0 +1,33 @@
+id: "eyeeh-knowledge-funding"
+name: "EyeEh Federal & Provincial Public Funding Explorer"
+category: "federal-grants-tax-credits"
+jurisdiction: "CA"
+entry_type:
+  - "web-app"
+  - "funding-program"
+  - "document"
+url: "https://eyeeh.ca/knowledge/funding/"
+summary: "Structured reference of 23 federal programs, 7 regional development agencies, 30 provincial/territorial innovation programs, and a 14-jurisdiction R&D tax credit comparison matrix."
+coverage:
+  scope: "canada-wide"
+access: "free-open"
+status: "active"
+last_verified: "2026-12-28"
+verification:
+  method: "fetched-page"
+  confidence: "high"
+provenance:
+  discovered_via: "other"
+  added_by: "eyeeh-ecosystem-importer"
+  added_date: "2026-12-28"
+creators:
+  - "Andrew Paolucci / TitanHold"
+license: "Apache-2.0"
+tags:
+  - "eyeeh"
+  - "funding"
+  - "grants"
+  - "tax-credits"
+  - "canada"
+open_source: true
+repo_url: "https://github.com/TitanHold/EyeEh"

@@ -1,0 +1,30 @@
+id: "atlas-res-op-udcs"
+name: "Urbacon Data Centre Solutions (UDCS)"
+category: "datacentre-cloud-directories"
+jurisdiction: "CA"
+entry_type:
+  - "infrastructure-directory"
+  - "dataset"
+url: "https://udcsdatacentres.com/"
+summary: "100% Canadian-owned developer/operator of Barker Business Park (DC1–DC6, Richmond Hill) and Toronto DC7."
+coverage:
+  scope: "canada-wide"
+access: "free-open"
+status: "active"
+last_verified: "2026-12-28"
+verification:
+  method: "fetched-page"
+  confidence: "high"
+provenance:
+  discovered_via: "open-data-portal"
+  added_by: "eyeeh-ecosystem-importer"
+  added_date: "2026-12-28"
+creators:
+  - "UDCS"
+formats:
+  - "Operator Site"
+tags:
+  - "atlas"
+  - "infrastructure"
+  - "datacentre-directories"
+notes: "Promoteur et opérateur 100 % canadien du campus Barker Business Park (Richmond Hill) et Toronto DC7."

@@ -1,0 +1,30 @@
+id: "atlas-res-op-hut8"
+name: "Hut 8"
+category: "datacentre-cloud-directories"
+jurisdiction: "CA"
+entry_type:
+  - "infrastructure-directory"
+  - "dataset"
+url: "https://www.hut8.com/"
+summary: "North American digital infrastructure and HPC operator with Canadian sites in Vaughan, Mississauga, and Kingston."
+coverage:
+  scope: "canada-wide"
+access: "free-open"
+status: "active"
+last_verified: "2026-12-28"
+verification:
+  method: "fetched-page"
+  confidence: "high"
+provenance:
+  discovered_via: "open-data-portal"
+  added_by: "eyeeh-ecosystem-importer"
+  added_date: "2026-12-28"
+creators:
+  - "Hut 8"
+formats:
+  - "Operator Site"
+tags:
+  - "atlas"
+  - "infrastructure"
+  - "datacentre-directories"
+notes: "Opérateur d'infrastructure numérique et CHP présent à Vaughan, Mississauga et Kingston."

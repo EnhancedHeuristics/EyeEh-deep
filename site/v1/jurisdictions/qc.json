@@ -9,12 +9,12 @@
     "col": 6
   },
   "counts": {
-    "collections": 1,
-    "entries": 41,
-    "free_open": 39,
+    "collections": 4,
+    "entries": 53,
+    "free_open": 51,
     "open_source": 7,
-    "high_confidence": 40,
-    "active_dimensions": 6
+    "high_confidence": 52,
+    "active_dimensions": 8
   },
   "collections": [
     {
@@ -30,9 +30,11 @@
     "3d-spatial",
     "civic-transit",
     "culture-community",
+    "digital-infra-energy",
     "environment-climate",
     "geospatial-maps",
-    "heritage-archives"
+    "heritage-archives",
+    "legal-registries-funding"
   ],
   "entries": [
     {
@@ -238,6 +240,86 @@
       "city": "Montréal",
       "category_name": "Digital Twins & Real-Time City Feeds",
       "dimension": "3d-spatial"
+    },
+    {
+      "id": "legal-src-canlii-qccai",
+      "name": "CAI Québec (via CanLII)",
+      "category": "courts-tribunals-legal-feeds",
+      "jurisdiction": "QC",
+      "entry_type": [
+        "legal-feed"
+      ],
+      "url": "https://www.canlii.org/fr/qc/qccai/rss_new.xml",
+      "summary": "Canadian legal/court/tribunal feed (qccai, rss) tracked metadata-only by EyeEh Intelligence. Attribution: CanLII metadata & link — Commission d'accès à l'information du Québec (canlii.org)",
+      "coverage": {
+        "scope": "provincial-territorial"
+      },
+      "access": "free-open",
+      "status": "active",
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "eyeeh-ecosystem-importer",
+        "added_date": "2026-12-28"
+      },
+      "formats": [
+        "RSS"
+      ],
+      "tags": [
+        "legal-feed",
+        "courts",
+        "qc-ca"
+      ],
+      "collection": "canada-legal-registries",
+      "collection_name": "Canadian Corporate Registries, Regulators & Legal Intelligence",
+      "city": "",
+      "category_name": "Courts, Privacy Tribunals & Legal Feeds",
+      "dimension": "legal-registries-funding"
+    },
+    {
+      "id": "funding-fed-cedq",
+      "name": "CED-Q / DEC (Québec RDA)",
+      "category": "federal-grants-tax-credits",
+      "jurisdiction": "QC",
+      "entry_type": [
+        "funding-program"
+      ],
+      "url": "https://www.canada.ca/en/economic-development-quebec-regions.html",
+      "summary": "Canada Economic Development for Quebec Regions (Repayable / Non-Repayable Contribution, CAD 50K–CAD 5M+ CAD (REGI / RAII streams)): Federal RDA supporting productivity, digital transition, clean growth, and AI adoption across Québec.",
+      "coverage": {
+        "scope": "canada-wide"
+      },
+      "access": "free-open",
+      "status": "active",
+      "last_verified": "2026-12-29",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "eyeeh-ecosystem-importer",
+        "added_date": "2026-12-28"
+      },
+      "creators": [
+        "Canada Economic Development for Quebec Regions"
+      ],
+      "tags": [
+        "funding",
+        "federal",
+        "qc-ca",
+        "repayable-contribution"
+      ],
+      "notes": "Eligibility: Québec SMEs and regional economic development non-profits. Intake: Continuous intake",
+      "collection": "canada-public-funding",
+      "collection_name": "Canadian Public Funding, Grants & R&D Tax Credits",
+      "city": "",
+      "category_name": "Federal Grants, Crown Capital & Tax Credits",
+      "dimension": "legal-registries-funding"
     },
     {
       "id": "cities-skylines-montreal-vanilla",
@@ -528,6 +610,90 @@
       "dimension": "geospatial-maps"
     },
     {
+      "id": "entity-src-donnees-qc-rena",
+      "name": "Données Québec — Registre des entreprises non admissibles aux contrats publics (RENA)",
+      "category": "sector-regulatory-registers",
+      "jurisdiction": "QC",
+      "entry_type": [
+        "registry",
+        "dataset"
+      ],
+      "url": "https://www.donneesquebec.ca/recherche/dataset/registre-des-entreprises-non-admissibles-aux-contrats-publics-rena",
+      "summary": "Open-data dataset on Données Québec publishing Québec's Register of Enterprises Ineligible for Public Contracts (RENA), listing firms barred from provincial and municipal public procurement.",
+      "coverage": {
+        "scope": "provincial-territorial"
+      },
+      "access": "free-open",
+      "status": "active",
+      "last_verified": "2026-12-29",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "eyeeh-ecosystem-importer",
+        "added_date": "2026-12-29"
+      },
+      "creators": [
+        "Secrétariat du Conseil du trésor du Québec",
+        "Données Québec"
+      ],
+      "tags": [
+        "entity-source",
+        "regulator",
+        "procurement",
+        "qc-ca"
+      ],
+      "notes": "Authoritative Québec public-contract debarment registry useful for vendor due diligence and entity risk enrichment.",
+      "collection": "canada-legal-registries",
+      "collection_name": "Canadian Corporate Registries, Regulators & Legal Intelligence",
+      "city": "",
+      "category_name": "Sector Licensing & Entity Registers",
+      "dimension": "legal-registries-funding"
+    },
+    {
+      "id": "funding-qc-frq",
+      "name": "Fonds de recherche du Québec (FRQ)",
+      "category": "provincial-territorial-funding",
+      "jurisdiction": "QC",
+      "entry_type": [
+        "funding-program"
+      ],
+      "url": "https://frq.gouv.qc.ca/en/",
+      "summary": "Fonds de recherche du Québec (FRQ) (Academic & Health Research Grant, Competition-specific fellowships and team grants): Québec's consolidated research granting agency across health, natural sciences, and social research.",
+      "coverage": {
+        "scope": "provincial-territorial"
+      },
+      "access": "free-open",
+      "status": "active",
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "eyeeh-ecosystem-importer",
+        "added_date": "2026-12-28"
+      },
+      "creators": [
+        "Fonds de recherche du Québec (FRQ)"
+      ],
+      "tags": [
+        "funding",
+        "provincial",
+        "qc-ca",
+        "grant"
+      ],
+      "notes": "Eligibility: Québec researchers, universities, hospital research centres, and intersected partners. Intake: Annual competition calendar",
+      "collection": "canada-public-funding",
+      "collection_name": "Canadian Public Funding, Grants & R&D Tax Credits",
+      "city": "",
+      "category_name": "Provincial & Territorial Programs & Credits",
+      "dimension": "legal-registries-funding"
+    },
+    {
       "id": "foret-ouverte-gouv-qc",
       "name": "Forêt ouverte — Carte interactive LiDAR & écoforestière du Québec",
       "category": "lidar-photogrammetry",
@@ -627,6 +793,50 @@
       "dimension": "civic-transit"
     },
     {
+      "id": "atlas-res-hydro-quebec",
+      "name": "Hydro-Québec Electricity & Large Loads",
+      "category": "power-grids-satellites-policy",
+      "jurisdiction": "QC",
+      "entry_type": [
+        "infrastructure-directory",
+        "dataset"
+      ],
+      "url": "https://www.hydroquebec.com/",
+      "summary": "Provincial renewable hydro capacity, grid transparency, and large-load industrial/data centre allocation guidelines.",
+      "coverage": {
+        "scope": "provincial-territorial"
+      },
+      "access": "free-open",
+      "status": "active",
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "eyeeh-ecosystem-importer",
+        "added_date": "2026-12-28"
+      },
+      "creators": [
+        "Hydro-Québec"
+      ],
+      "formats": [
+        "Utility Portal"
+      ],
+      "tags": [
+        "atlas",
+        "infrastructure",
+        "grid-satellite-policy"
+      ],
+      "notes": "Capacité hydroélectrique provinciale et lignes directrices d'allocation aux grands centres de données.",
+      "collection": "canada-digital-infrastructure",
+      "collection_name": "Canadian Digital Infrastructure, Telecom, Energy & Space",
+      "city": "",
+      "category_name": "Power Grids, Satellites & Spectrum Policy",
+      "dimension": "digital-infra-energy"
+    },
+    {
       "id": "inspq-ilots-de-chaleur-urbains",
       "name": "INSPQ — Îlots de chaleur et de fraîcheur urbains (2020–2022)",
       "category": "simulations",
@@ -677,6 +887,47 @@
       "city": "Montréal",
       "category_name": "Climate, Flood & Analytical Simulations",
       "dimension": "environment-climate"
+    },
+    {
+      "id": "funding-qc-iq",
+      "name": "Investissement Québec (ESSOR & Impulsion PME)",
+      "category": "provincial-territorial-funding",
+      "jurisdiction": "QC",
+      "entry_type": [
+        "funding-program"
+      ],
+      "url": "https://www.investquebec.com/",
+      "summary": "Investissement Québec (Loans, Equity & Non-Repayable Grants, Varies by stream (CAD 50K to multi-million)): Québec's primary financing and innovation agency delivering ESSOR, loan guarantees, and venture equity.",
+      "coverage": {
+        "scope": "provincial-territorial"
+      },
+      "access": "free-open",
+      "status": "active",
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "eyeeh-ecosystem-importer",
+        "added_date": "2026-12-28"
+      },
+      "creators": [
+        "Investissement Québec"
+      ],
+      "tags": [
+        "funding",
+        "provincial",
+        "qc-ca",
+        "co-investment"
+      ],
+      "notes": "Eligibility: Québec-registered businesses investing in productivity, automation, digitization, or commercialization. Intake: Continuous advisor-led intake",
+      "collection": "canada-public-funding",
+      "collection_name": "Canadian Public Funding, Grants & R&D Tax Credits",
+      "city": "",
+      "category_name": "Provincial & Territorial Programs & Credits",
+      "dimension": "legal-registries-funding"
     },
     {
       "id": "luxterra-quebec-solar-lidar",
@@ -776,6 +1027,47 @@
       "city": "Montréal",
       "category_name": "Historical Reconstructions & Open Archives",
       "dimension": "heritage-archives"
+    },
+    {
+      "id": "funding-qc-rsri",
+      "name": "MEDTEQ+ & Prompt (Québec Sectoral Consortia)",
+      "category": "provincial-territorial-funding",
+      "jurisdiction": "QC",
+      "entry_type": [
+        "funding-program"
+      ],
+      "url": "https://www.medteq.ca/en/",
+      "summary": "MEDTEQ+ / Prompt (supported by MEIE) (Collaborative R&D Co-Funding, Up to 40%–50% of collaborative SME/academic project costs): Québec's flagship sectoral innovation consortia accelerating healthcare technology, cybersecurity, and AI.",
+      "coverage": {
+        "scope": "provincial-territorial"
+      },
+      "access": "free-open",
+      "status": "active",
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "eyeeh-ecosystem-importer",
+        "added_date": "2026-12-28"
+      },
+      "creators": [
+        "MEDTEQ+ / Prompt (supported by MEIE)"
+      ],
+      "tags": [
+        "funding",
+        "provincial",
+        "qc-ca",
+        "co-investment"
+      ],
+      "notes": "Eligibility: Consortia with Québec SMEs and public research institutions in medtech/health-AI (MEDTEQ+) or ICT/cyber/AI (Prompt). Intake: Rolling and themed calls",
+      "collection": "canada-public-funding",
+      "collection_name": "Canadian Public Funding, Grants & R&D Tax Credits",
+      "city": "",
+      "category_name": "Provincial & Territorial Programs & Credits",
+      "dimension": "legal-registries-funding"
     },
     {
       "id": "melccfp-bdzi-zones-inondables",
@@ -1291,6 +1583,45 @@
       "dimension": "geospatial-maps"
     },
     {
+      "id": "legal-src-canlii-qcca",
+      "name": "Quebec Court of Appeal (CanLII)",
+      "category": "courts-tribunals-legal-feeds",
+      "jurisdiction": "QC",
+      "entry_type": [
+        "legal-feed"
+      ],
+      "url": "https://www.canlii.org/en/qc/qcca/rss_new.xml",
+      "summary": "Canadian legal/court/tribunal feed (qcca, rss) tracked metadata-only by EyeEh Intelligence. Attribution: CanLII metadata & link — Court of Appeal of Quebec (canlii.org)",
+      "coverage": {
+        "scope": "provincial-territorial"
+      },
+      "access": "free-open",
+      "status": "active",
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "eyeeh-ecosystem-importer",
+        "added_date": "2026-12-28"
+      },
+      "formats": [
+        "RSS"
+      ],
+      "tags": [
+        "legal-feed",
+        "courts",
+        "qc-ca"
+      ],
+      "collection": "canada-legal-registries",
+      "collection_name": "Canadian Corporate Registries, Regulators & Legal Intelligence",
+      "city": "",
+      "category_name": "Courts, Privacy Tribunals & Legal Feeds",
+      "dimension": "legal-registries-funding"
+    },
+    {
       "id": "quebec-lidar-3d-forest",
       "name": "quebec-lidar-3d — Southern Québec 3D Forest Structure Pipeline",
       "category": "lidar-photogrammetry",
@@ -1387,6 +1718,167 @@
       "city": "Montréal",
       "category_name": "Interactive 3D Web Maps & Viewers",
       "dimension": "3d-spatial"
+    },
+    {
+      "id": "funding-qc-tax-rd",
+      "name": "Québec Refundable R&D & CDAE / CDAEIA Tax Credits",
+      "category": "provincial-territorial-funding",
+      "jurisdiction": "QC",
+      "entry_type": [
+        "funding-program"
+      ],
+      "url": "https://www.revenuquebec.ca/en/citizens/tax-credits/tax-credits-for-scientific-research-and-experimental-development-rd/",
+      "summary": "Revenu Québec refundable tax-credit suite for scientific research and experimental development (R&D) and IT/digital innovation firms with an establishment in Québec, transitioning under Québec's 2025 R&D tax-credit reforms.",
+      "coverage": {
+        "scope": "provincial-territorial"
+      },
+      "access": "free-open",
+      "status": "active",
+      "last_verified": "2026-12-29",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "eyeeh-ecosystem-importer",
+        "added_date": "2026-12-28"
+      },
+      "creators": [
+        "Revenu Québec"
+      ],
+      "tags": [
+        "funding",
+        "provincial",
+        "qc-ca",
+        "tax-credit"
+      ],
+      "notes": "Eligibility: Businesses with an establishment in Québec carrying out qualifying R&D or digital/AI activities. Intake: Annual CO-17 corporate tax return. Verify current post-March 2025 CRIC credit rates with Revenu Québec.",
+      "collection": "canada-public-funding",
+      "collection_name": "Canadian Public Funding, Grants & R&D Tax Credits",
+      "city": "",
+      "category_name": "Provincial & Territorial Programs & Credits",
+      "dimension": "legal-registries-funding"
+    },
+    {
+      "id": "funding-qc-meie",
+      "name": "Québec — Businesses and Self-Employed Workers (MEIE Programs)",
+      "category": "provincial-territorial-funding",
+      "jurisdiction": "QC",
+      "entry_type": [
+        "funding-program"
+      ],
+      "url": "https://www.quebec.ca/en/businesses-and-self-employed-workers",
+      "summary": "Official Government of Québec business portal consolidating provincial financing, innovation grants, export assistance, tax measures, and regulatory guidance for businesses and self-employed workers in Québec.",
+      "coverage": {
+        "scope": "provincial-territorial"
+      },
+      "access": "free-open",
+      "status": "active",
+      "last_verified": "2026-12-29",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "eyeeh-ecosystem-importer",
+        "added_date": "2026-12-29"
+      },
+      "creators": [
+        "Gouvernement du Québec"
+      ],
+      "tags": [
+        "funding",
+        "provincial",
+        "qc-ca"
+      ],
+      "notes": "Central entry point to Ministère de l'Économie, de l'Innovation et de l'Énergie (MEIE) financial assistance programs and business services.",
+      "collection": "canada-public-funding",
+      "collection_name": "Canadian Public Funding, Grants & R&D Tax Credits",
+      "city": "",
+      "category_name": "Provincial & Territorial Programs & Credits",
+      "dimension": "legal-registries-funding"
+    },
+    {
+      "id": "corp-reg-qc-req",
+      "name": "Registraire des entreprises (REQ)",
+      "category": "corporate-business-registries",
+      "jurisdiction": "QC",
+      "entry_type": [
+        "registry"
+      ],
+      "url": "https://www.registreentreprises.gouv.qc.ca/",
+      "summary": "Québec corporate registry operated by Gouvernement du Québec. Verifies: Numéro d'entreprise du Québec (NEQ), legal form, declared activities (CAE), ultimate beneficiaries, directors, and establishments.",
+      "coverage": {
+        "scope": "provincial-territorial"
+      },
+      "access": "free-open",
+      "status": "active",
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "search-snippet",
+        "confidence": "high",
+        "notes": "Automated probe returned HTTP 403 (Forbidden); official portal inherited from verified EyeEh/EyeEh-GovData catalog."
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "eyeeh-ecosystem-importer",
+        "added_date": "2026-12-28"
+      },
+      "creators": [
+        "Gouvernement du Québec"
+      ],
+      "tags": [
+        "corporate-registry",
+        "qc-ca"
+      ],
+      "notes": "Free, rich public dossier including declared business activities and ultimate beneficial ownership disclosures.",
+      "collection": "canada-legal-registries",
+      "collection_name": "Canadian Corporate Registries, Regulators & Legal Intelligence",
+      "city": "",
+      "category_name": "Corporate & Business Registries",
+      "dimension": "legal-registries-funding"
+    },
+    {
+      "id": "sector-reg-regie-energie-qc",
+      "name": "Régie de l'énergie — Regulated Carriers & Distributors",
+      "category": "sector-regulatory-registers",
+      "jurisdiction": "QC",
+      "entry_type": [
+        "registry"
+      ],
+      "url": "https://www.regie-energie.qc.ca/",
+      "summary": "Statutory register by Régie de l'énergie du Québec (energy-utilities): Electricity transmission/distribution (Hydro-Québec) and natural gas distribution oversight in Québec.",
+      "coverage": {
+        "scope": "provincial-territorial"
+      },
+      "access": "free-open",
+      "status": "active",
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "eyeeh-ecosystem-importer",
+        "added_date": "2026-12-28"
+      },
+      "creators": [
+        "Régie de l'énergie du Québec"
+      ],
+      "tags": [
+        "regulator",
+        "qc-ca",
+        "energy-utilities"
+      ],
+      "notes": "Consult approved rate schedules and reliability standards.",
+      "collection": "canada-legal-registries",
+      "collection_name": "Canadian Corporate Registries, Regulators & Legal Intelligence",
+      "city": "",
+      "category_name": "Sector Licensing & Entity Registers",
+      "dimension": "legal-registries-funding"
     },
     {
       "id": "sketchfab-montreal-tag",

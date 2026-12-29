@@ -1,0 +1,26 @@
+id: "corp-reg-nt-reg"
+name: "GNWT Corporate Registries"
+category: "corporate-business-registries"
+jurisdiction: "NT"
+entry_type:
+  - "registry"
+url: "https://gnwt.ca/business-and-economy/business-licences-taxes-and-regulations/business-names-and-partnerships/corporate-registries-and-registry-search"
+summary: "Northwest Territories corporate registry operated by Department of Justice, Government of the Northwest Territories. Verifies: Territorial and extra-territorial corporations, business names, societies, and cooperative associations."
+coverage:
+  scope: "provincial-territorial"
+access: "paid-commercial"
+status: "active"
+last_verified: "2026-12-29"
+verification:
+  method: "fetched-page"
+  confidence: "high"
+provenance:
+  discovered_via: "open-data-portal"
+  added_by: "eyeeh-ecosystem-importer"
+  added_date: "2026-12-28"
+creators:
+  - "Department of Justice, Government of the Northwest Territories"
+tags:
+  - "corporate-registry"
+  - "nt-ca"
+notes: "Official status searches and certificates processed by GNWT Legal Registries. Note: CROS online system was temporarily offline for security improvements as of Dec 2026; manual requests are handled via email, phone, mail, or in person."

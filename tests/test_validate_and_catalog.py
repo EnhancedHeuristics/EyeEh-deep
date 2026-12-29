@@ -22,9 +22,26 @@ class TestValidateAndCatalog(unittest.TestCase):
     def test_validate_all_clean(self) -> None:
         errors, _warnings, stats = validate_all(REPO_ROOT)
         self.assertEqual(errors, [], f"Unexpected validation errors: {errors[:5]}")
-        self.assertGreaterEqual(stats["collections"], 15)
-        self.assertGreaterEqual(stats["categories"], 105)
-        self.assertGreaterEqual(stats["entries"], 399)
+        self.assertGreaterEqual(stats["collections"], 19)
+        self.assertGreaterEqual(stats["categories"], 120)
+        self.assertGreaterEqual(stats["entries"], 540)
+
+    def test_all_9_dimensions_covered(self) -> None:
+        dims_cfg = json.loads((REPO_ROOT / "config" / "dimensions.json").read_text(encoding="utf-8"))
+        expected_dims = [d["id"] for d in dims_cfg["dimensions"]]
+        self.assertEqual(len(expected_dims), 9)
+
+        collections = load_collections(REPO_ROOT)
+        entries_by_dim: dict[str, int] = {dim: 0 for dim in expected_dims}
+        for col in collections:
+            cat_dim = {c["id"]: c.get("dimension") for c in col["categories"]}
+            for entry in col["entries"]:
+                dim = cat_dim.get(entry["category"])
+                if dim:
+                    entries_by_dim[dim] = entries_by_dim.get(dim, 0) + 1
+
+        for dim in expected_dims:
+            self.assertGreaterEqual(entries_by_dim[dim], 1, f"Dimension {dim} has no entries")
 
     def test_all_14_jurisdictions_covered(self) -> None:
         jurs_cfg = json.loads((REPO_ROOT / "config" / "jurisdictions.json").read_text(encoding="utf-8"))
@@ -50,8 +67,8 @@ class TestValidateAndCatalog(unittest.TestCase):
     def test_catalog_render_matches_committed_file_with_unique_anchors(self) -> None:
         collections = load_collections(REPO_ROOT)
         stats = compute_stats(collections)
-        self.assertGreaterEqual(stats["collections"], 15)
-        self.assertGreaterEqual(stats["entries"], 399)
+        self.assertGreaterEqual(stats["collections"], 19)
+        self.assertGreaterEqual(stats["entries"], 540)
         expected = render_catalog(collections)
         anchors = re.findall(r'<a id="([^"]+)"></a>', expected)
         self.assertEqual(len(anchors), len(set(anchors)), "Duplicate anchors found in rendered catalog")

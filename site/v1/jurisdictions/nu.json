@@ -9,12 +9,12 @@
     "col": 4
   },
   "counts": {
-    "collections": 1,
-    "entries": 16,
-    "free_open": 15,
+    "collections": 4,
+    "entries": 19,
+    "free_open": 17,
     "open_source": 2,
-    "high_confidence": 16,
-    "active_dimensions": 6
+    "high_confidence": 19,
+    "active_dimensions": 8
   },
   "collections": [
     {
@@ -32,7 +32,9 @@
     "culture-community",
     "environment-climate",
     "geospatial-maps",
-    "heritage-archives"
+    "government-open-data",
+    "heritage-archives",
+    "legal-registries-funding"
   ],
   "entries": [
     {
@@ -452,6 +454,54 @@
       "dimension": "heritage-archives"
     },
     {
+      "id": "govdata-portal-nu-stats",
+      "name": "Nunavut Bureau of Statistics",
+      "category": "provincial-territorial-portals",
+      "jurisdiction": "NU",
+      "entry_type": [
+        "open-data-portal",
+        "dataset",
+        "api-tiles"
+      ],
+      "url": "https://www.gov.nu.ca/en/stats",
+      "summary": "Nunavut Bureau of Statistics (Bureau de la statistique du Nunavut) — official territorial open-data portal operated by Government of Nunavut. Protocol: csv_tables.",
+      "coverage": {
+        "scope": "provincial-territorial"
+      },
+      "access": "free-open",
+      "status": "active",
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "search-snippet",
+        "confidence": "high",
+        "notes": "Automated probe returned HTTP 403 (Forbidden); official portal inherited from verified EyeEh/EyeEh-GovData catalog."
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "eyeeh-ecosystem-importer",
+        "added_date": "2026-12-28"
+      },
+      "creators": [
+        "Government of Nunavut"
+      ],
+      "license": "OGL-Nunavut-1.0",
+      "formats": [
+        "XML",
+        "CSV"
+      ],
+      "tags": [
+        "govdata",
+        "territorial",
+        "nu-ca",
+        "csv-tables"
+      ],
+      "collection": "canada-govdata-portals",
+      "collection_name": "Canadian Open Government Data Portals & Flagship Datasets",
+      "city": "",
+      "category_name": "Provincial & Territorial Open-Data Portals",
+      "dimension": "government-open-data"
+    },
+    {
       "id": "nunavut-climate-change-secretariat",
       "name": "Nunavut Climate Change Secretariat & Permafrost Databank",
       "category": "environment-climate-permafrost",
@@ -538,6 +588,46 @@
       "city": "Iqaluit",
       "category_name": "Official Planning, Lands & Geoscience",
       "dimension": "geospatial-maps"
+    },
+    {
+      "id": "corp-reg-nu-reg",
+      "name": "Nunavut Legal Registries",
+      "category": "corporate-business-registries",
+      "jurisdiction": "NU",
+      "entry_type": [
+        "registry"
+      ],
+      "url": "https://www.gov.nu.ca/en/justice-and-law/legal-registries",
+      "summary": "Nunavut corporate registry operated by Department of Justice, Government of Nunavut. Verifies: Territorial and extra-territorial corporations, societies, and registered business names.",
+      "coverage": {
+        "scope": "provincial-territorial"
+      },
+      "access": "paid-commercial",
+      "status": "active",
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "search-snippet",
+        "confidence": "high",
+        "notes": "Automated probe returned HTTP 403 (Forbidden); official portal inherited from verified EyeEh/EyeEh-GovData catalog."
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "eyeeh-ecosystem-importer",
+        "added_date": "2026-12-28"
+      },
+      "creators": [
+        "Department of Justice, Government of Nunavut"
+      ],
+      "tags": [
+        "corporate-registry",
+        "nu-ca"
+      ],
+      "notes": "Public corporate searches are submitted directly to Nunavut Legal Registries by request form.",
+      "collection": "canada-legal-registries",
+      "collection_name": "Canadian Corporate Registries, Regulators & Legal Intelligence",
+      "city": "",
+      "category_name": "Corporate & Business Registries",
+      "dimension": "legal-registries-funding"
     },
     {
       "id": "nunavut-map-viewer-cirnac",
@@ -670,6 +760,48 @@
       "city": "Iqaluit",
       "category_name": "Community Knowledge Apps & Research",
       "dimension": "culture-community"
+    },
+    {
+      "id": "funding-nu-edt-nbcc",
+      "name": "Nunavut Small Business Support & NBCC Credit",
+      "category": "provincial-territorial-funding",
+      "jurisdiction": "NU",
+      "entry_type": [
+        "funding-program"
+      ],
+      "url": "https://www.gov.nu.ca/en/economic-development-and-transportation",
+      "summary": "Nunavut Economic Development & Transportation / NBCC (Grant / Business Loan / Strategic Investment, Micro-grants to project-based loans (verify community officer limits)): Territorial business contributions, equipment grants, and lending supporting Nunavut enterprises.",
+      "coverage": {
+        "scope": "provincial-territorial"
+      },
+      "access": "free-open",
+      "status": "active",
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "search-snippet",
+        "confidence": "high",
+        "notes": "Automated probe returned HTTP 403 (Forbidden); official portal inherited from verified EyeEh/EyeEh-GovData catalog."
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "eyeeh-ecosystem-importer",
+        "added_date": "2026-12-28"
+      },
+      "creators": [
+        "Nunavut Economic Development & Transportation / NBCC"
+      ],
+      "tags": [
+        "funding",
+        "provincial",
+        "nu-ca",
+        "grant"
+      ],
+      "notes": "Eligibility: Nunavut-registered businesses, Inuit-owned enterprises, and community economic organizations. Intake: Continuous regional economic development officer intake",
+      "collection": "canada-public-funding",
+      "collection_name": "Canadian Public Funding, Grants & R&D Tax Credits",
+      "city": "",
+      "category_name": "Provincial & Territorial Programs & Credits",
+      "dimension": "legal-registries-funding"
     },
     {
       "id": "siku-indigenous-knowledge-app",

@@ -1,0 +1,28 @@
+id: "funding-fed-edc"
+name: "EDC Export Financing, Insurance & Guarantees"
+category: "federal-grants-tax-credits"
+jurisdiction: "CA"
+entry_type:
+  - "funding-program"
+url: "https://www.edc.ca/"
+summary: "Export Development Canada (EDC) (Credit Insurance / Loan Guarantee / Direct Lending, Varies by export volume and contract value): Crown export credit agency helping Canadian businesses protect foreign receivables and scale globally."
+coverage:
+  scope: "canada-wide"
+access: "free-open"
+status: "active"
+last_verified: "2026-12-28"
+verification:
+  method: "fetched-page"
+  confidence: "high"
+provenance:
+  discovered_via: "open-data-portal"
+  added_by: "eyeeh-ecosystem-importer"
+  added_date: "2026-12-28"
+creators:
+  - "Export Development Canada (EDC)"
+tags:
+  - "funding"
+  - "federal"
+  - "ca-ca"
+  - "co-investment"
+notes: "Eligibility: Canadian exporters selling goods, SaaS, or services internationally (including domestic supply-chain exporters). Intake: Continuous rolling intake"

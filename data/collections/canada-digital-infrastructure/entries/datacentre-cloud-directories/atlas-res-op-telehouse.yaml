@@ -1,0 +1,30 @@
+id: "atlas-res-op-telehouse"
+name: "Telehouse Canada"
+category: "datacentre-cloud-directories"
+jurisdiction: "CA"
+entry_type:
+  - "infrastructure-directory"
+  - "dataset"
+url: "https://www.telehouse.ca/"
+summary: "Downtown Toronto interconnection operator anchoring 151 Front St W, 250 Front St W, and 905 King St W."
+coverage:
+  scope: "canada-wide"
+access: "free-open"
+status: "active"
+last_verified: "2026-12-28"
+verification:
+  method: "fetched-page"
+  confidence: "high"
+provenance:
+  discovered_via: "open-data-portal"
+  added_by: "eyeeh-ecosystem-importer"
+  added_date: "2026-12-28"
+creators:
+  - "Telehouse Canada"
+formats:
+  - "Operator Site"
+tags:
+  - "atlas"
+  - "infrastructure"
+  - "datacentre-directories"
+notes: "Opérateur d'interconnexion au centre-ville de Toronto (151 Front O., 250 Front O., 905 King O.)."

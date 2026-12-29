@@ -1,0 +1,23 @@
+id: "canada-legal-registries"
+name: "Canadian Corporate Registries, Regulators & Legal Intelligence"
+name_fr: "Registres corporatifs, régulateurs et veille juridique du Canada"
+summary: "Official federal and provincial/territorial corporate registries, sectoral licensing registers, entity enrichment APIs, courts, privacy tribunals, and CanLII legal intelligence sources from EyeEh."
+summary_fr: "Registres corporatifs fédéraux, provinciaux et territoriaux, registres sectoriels, API d'entités, tribunaux, commissaires à la vie privée et sources CanLII issus d'EyeEh."
+jurisdiction: "CA"
+dimensions:
+  - "legal-registries-funding"
+status: "active"
+coverage_scopes:
+  - "canada-wide"
+  - "provincial-territorial"
+  - "international-ca-linked"
+imported_from: "https://github.com/TitanHold/EyeEh"
+maintainer: "TitanHold / EyeEh-deep"
+roadmap_doc: "docs/ROADMAP.md"
+created_date: "2026-12-28"
+tags:
+  - "registries"
+  - "regulators"
+  - "legal"
+  - "courts"
+  - "privacy"

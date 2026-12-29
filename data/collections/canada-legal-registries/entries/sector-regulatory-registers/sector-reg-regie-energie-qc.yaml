@@ -1,0 +1,27 @@
+id: "sector-reg-regie-energie-qc"
+name: "Régie de l'énergie — Regulated Carriers & Distributors"
+category: "sector-regulatory-registers"
+jurisdiction: "QC"
+entry_type:
+  - "registry"
+url: "https://www.regie-energie.qc.ca/"
+summary: "Statutory register by Régie de l'énergie du Québec (energy-utilities): Electricity transmission/distribution (Hydro-Québec) and natural gas distribution oversight in Québec."
+coverage:
+  scope: "provincial-territorial"
+access: "free-open"
+status: "active"
+last_verified: "2026-12-28"
+verification:
+  method: "fetched-page"
+  confidence: "high"
+provenance:
+  discovered_via: "open-data-portal"
+  added_by: "eyeeh-ecosystem-importer"
+  added_date: "2026-12-28"
+creators:
+  - "Régie de l'énergie du Québec"
+tags:
+  - "regulator"
+  - "qc-ca"
+  - "energy-utilities"
+notes: "Consult approved rate schedules and reliability standards."

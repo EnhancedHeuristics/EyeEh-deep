@@ -1,0 +1,23 @@
+id: "canada-public-funding"
+name: "Canadian Public Funding, Grants & R&D Tax Credits"
+name_fr: "Financement public, subventions et crédits d'impôt R-D du Canada"
+summary: "Comprehensive reference of Canadian federal grants, repayable contributions, 7 regional development agencies, innovation agencies, and R&D tax credits across all 14 jurisdictions from EyeEh."
+summary_fr: "Répertoire complet des subventions fédérales, contributions remboursables, 7 agences de développement régional, agences d'innovation et crédits d'impôt R-D des 14 juridictions issu d'EyeEh."
+jurisdiction: "CA"
+dimensions:
+  - "legal-registries-funding"
+status: "active"
+coverage_scopes:
+  - "canada-wide"
+  - "regional-ca"
+  - "provincial-territorial"
+imported_from: "https://github.com/TitanHold/EyeEh"
+maintainer: "TitanHold / EyeEh-deep"
+roadmap_doc: "docs/ROADMAP.md"
+created_date: "2026-12-28"
+tags:
+  - "funding"
+  - "grants"
+  - "tax-credits"
+  - "innovation"
+  - "rda"

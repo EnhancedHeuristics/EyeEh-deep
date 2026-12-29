@@ -1,0 +1,29 @@
+id: "funding-sk-innovationsask"
+name: "Innovation Saskatchewan (SAIF, MIST & Agtech)"
+category: "provincial-territorial-funding"
+jurisdiction: "SK"
+entry_type:
+  - "funding-program"
+url: "https://innovationsask.ca/"
+summary: "Innovation Saskatchewan (Grant / Pilot Co-Investment, Up to CAD 50K–CAD 300K+ depending on stream): Provincial innovation agency running made-in-Saskatchewan tech pilots, agtech, and commercialization grants."
+coverage:
+  scope: "provincial-territorial"
+access: "free-open"
+status: "active"
+last_verified: "2026-12-28"
+verification:
+  method: "search-snippet"
+  confidence: "high"
+  notes: "Automated probe returned HTTP 403 (Forbidden); official portal inherited from verified EyeEh/EyeEh-GovData catalog."
+provenance:
+  discovered_via: "open-data-portal"
+  added_by: "eyeeh-ecosystem-importer"
+  added_date: "2026-12-28"
+creators:
+  - "Innovation Saskatchewan"
+tags:
+  - "funding"
+  - "provincial"
+  - "sk-ca"
+  - "grant"
+notes: "Eligibility: Saskatchewan tech startups, SMEs, and research institutions (incl. agtech and public-sector tech pilots). Intake: Scheduled rounds (MIST/SAIF) — check portal"

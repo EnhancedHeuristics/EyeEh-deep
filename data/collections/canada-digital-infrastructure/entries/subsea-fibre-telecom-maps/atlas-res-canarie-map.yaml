@@ -1,0 +1,30 @@
+id: "atlas-res-canarie-map"
+name: "CANARIE National R&E Network Map"
+category: "subsea-fibre-telecom-maps"
+jurisdiction: "CA"
+entry_type:
+  - "infrastructure-directory"
+  - "dataset"
+url: "https://www.canarie.ca/network/"
+summary: "Map and partner directory of Canada's ultra-high-speed optical backbone connecting universities, hospitals, and federal labs."
+coverage:
+  scope: "canada-wide"
+access: "free-open"
+status: "active"
+last_verified: "2026-12-28"
+verification:
+  method: "fetched-page"
+  confidence: "high"
+provenance:
+  discovered_via: "open-data-portal"
+  added_by: "eyeeh-ecosystem-importer"
+  added_date: "2026-12-28"
+creators:
+  - "CANARIE"
+formats:
+  - "Network Map"
+tags:
+  - "atlas"
+  - "infrastructure"
+  - "subsea-fibre-maps"
+notes: "Carte et répertoire des partenaires de la dorsale optique de recherche reliant universités et laboratoires."

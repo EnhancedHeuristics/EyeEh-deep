@@ -1,0 +1,31 @@
+id: "eyeeh-digital-infra-atlas"
+name: "EyeEh Canadian Physical Digital Infrastructure Atlas"
+category: "datacentre-cloud-directories"
+jurisdiction: "CA"
+entry_type:
+  - "web-app"
+  - "infrastructure-directory"
+  - "source-code"
+url: "https://eyeeh.ca/atlas/"
+summary: "Pure-static interactive atlas mapping 141 Canadian data centres, 48 physical network/fibre/cable systems, 40 satellites/constellations with NORAD TLE snapshots, 13 power grids, and 6 compute corridors."
+coverage:
+  scope: "canada-wide"
+access: "free-open"
+status: "active"
+last_verified: "2026-12-28"
+verification:
+  method: "fetched-page"
+  confidence: "high"
+provenance:
+  discovered_via: "other"
+  added_by: "eyeeh-ecosystem-importer"
+  added_date: "2026-12-28"
+creators:
+  - "Andrew Paolucci / TitanHold"
+license: "Apache-2.0"
+tags:
+  - "eyeeh"
+  - "canada"
+  - "infrastructure"
+open_source: true
+repo_url: "https://github.com/TitanHold/EyeEh"

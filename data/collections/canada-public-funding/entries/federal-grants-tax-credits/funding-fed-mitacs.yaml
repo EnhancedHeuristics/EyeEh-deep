@@ -1,0 +1,28 @@
+id: "funding-fed-mitacs"
+name: "Mitacs Accelerate & Elevate"
+category: "federal-grants-tax-credits"
+jurisdiction: "CA"
+entry_type:
+  - "funding-program"
+url: "https://www.mitacs.ca/our-programs/"
+summary: "Mitacs (Co-Funded Research Internship / Fellowship, 50%+ subsidy on CAD 15K+ internship units (students/postdocs)): Pairs industry and healthcare partners with graduate students and postdocs for applied R&D projects."
+coverage:
+  scope: "canada-wide"
+access: "free-open"
+status: "active"
+last_verified: "2026-12-28"
+verification:
+  method: "fetched-page"
+  confidence: "high"
+provenance:
+  discovered_via: "open-data-portal"
+  added_by: "eyeeh-ecosystem-importer"
+  added_date: "2026-12-28"
+creators:
+  - "Mitacs"
+tags:
+  - "funding"
+  - "federal"
+  - "ca-ca"
+  - "voucher-talent"
+notes: "Eligibility: Canadian businesses, non-profits, and hospitals partnered with eligible post-secondary institutions. Intake: Rolling continuous intake"

@@ -1,0 +1,31 @@
+id: "atlas-res-op-equinix"
+name: "Equinix Canada"
+category: "datacentre-cloud-directories"
+jurisdiction: "CA"
+entry_type:
+  - "infrastructure-directory"
+  - "dataset"
+url: "https://www.equinix.com/data-centers/americas-colocation/canada-colocation"
+summary: "Global IBX operator with 16 Canadian sites across Toronto, Markham, Brampton, Montréal, Gatineau, Calgary, Vancouver, Kamloops, Winnipeg, and Saint John."
+coverage:
+  scope: "canada-wide"
+access: "free-open"
+status: "active"
+last_verified: "2026-12-28"
+verification:
+  method: "search-snippet"
+  confidence: "high"
+  notes: "Automated probe returned HTTP 403 (Forbidden); official portal inherited from verified EyeEh/EyeEh-GovData catalog."
+provenance:
+  discovered_via: "open-data-portal"
+  added_by: "eyeeh-ecosystem-importer"
+  added_date: "2026-12-28"
+creators:
+  - "Equinix"
+formats:
+  - "Operator Site"
+tags:
+  - "atlas"
+  - "infrastructure"
+  - "datacentre-directories"
+notes: "Opérateur IBX mondial comptant 16 sites canadiens dans 7 provinces."

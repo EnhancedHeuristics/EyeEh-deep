@@ -1,0 +1,28 @@
+id: "funding-on-rdp"
+name: "Ontario Regional Development Program (SWODF / EODF / NOHFC)"
+category: "provincial-territorial-funding"
+jurisdiction: "ON"
+entry_type:
+  - "funding-program"
+url: "https://www.ontario.ca/page/regional-development-program"
+summary: "Ontario MEDJCT / NOHFC (Grant / Conditional Loan, 10%–50% of eligible capital/expansion costs (varies by region)): Regional Ontario capital grants accelerating business expansion, equipment upgrades, and rural job growth."
+coverage:
+  scope: "provincial-territorial"
+access: "free-open"
+status: "active"
+last_verified: "2026-12-28"
+verification:
+  method: "fetched-page"
+  confidence: "high"
+provenance:
+  discovered_via: "open-data-portal"
+  added_by: "eyeeh-ecosystem-importer"
+  added_date: "2026-12-28"
+creators:
+  - "Ontario MEDJCT / NOHFC"
+tags:
+  - "funding"
+  - "provincial"
+  - "on-ca"
+  - "grant"
+notes: "Eligibility: Businesses investing in Southwestern, Eastern, or Northern Ontario regional growth and job creation. Intake: Scheduled application rounds (SWODF/EODF) / continuous (NOHFC)"

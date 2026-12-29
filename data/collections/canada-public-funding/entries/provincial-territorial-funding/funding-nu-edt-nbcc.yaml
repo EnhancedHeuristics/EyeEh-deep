@@ -1,0 +1,29 @@
+id: "funding-nu-edt-nbcc"
+name: "Nunavut Small Business Support & NBCC Credit"
+category: "provincial-territorial-funding"
+jurisdiction: "NU"
+entry_type:
+  - "funding-program"
+url: "https://www.gov.nu.ca/en/economic-development-and-transportation"
+summary: "Nunavut Economic Development & Transportation / NBCC (Grant / Business Loan / Strategic Investment, Micro-grants to project-based loans (verify community officer limits)): Territorial business contributions, equipment grants, and lending supporting Nunavut enterprises."
+coverage:
+  scope: "provincial-territorial"
+access: "free-open"
+status: "active"
+last_verified: "2026-12-28"
+verification:
+  method: "search-snippet"
+  confidence: "high"
+  notes: "Automated probe returned HTTP 403 (Forbidden); official portal inherited from verified EyeEh/EyeEh-GovData catalog."
+provenance:
+  discovered_via: "open-data-portal"
+  added_by: "eyeeh-ecosystem-importer"
+  added_date: "2026-12-28"
+creators:
+  - "Nunavut Economic Development & Transportation / NBCC"
+tags:
+  - "funding"
+  - "provincial"
+  - "nu-ca"
+  - "grant"
+notes: "Eligibility: Nunavut-registered businesses, Inuit-owned enterprises, and community economic organizations. Intake: Continuous regional economic development officer intake"

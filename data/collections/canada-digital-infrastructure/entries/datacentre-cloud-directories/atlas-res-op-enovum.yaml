@@ -1,0 +1,30 @@
+id: "atlas-res-op-enovum"
+name: "Enovum Data Centers"
+category: "datacentre-cloud-directories"
+jurisdiction: "CA"
+entry_type:
+  - "infrastructure-directory"
+  - "dataset"
+url: "https://www.enovumdc.com/"
+summary: "Hydro-powered Montréal high-density GPU/AI colocation operator (MTL01–MTL03)."
+coverage:
+  scope: "canada-wide"
+access: "free-open"
+status: "active"
+last_verified: "2026-12-28"
+verification:
+  method: "fetched-page"
+  confidence: "high"
+provenance:
+  discovered_via: "open-data-portal"
+  added_by: "eyeeh-ecosystem-importer"
+  added_date: "2026-12-28"
+creators:
+  - "Enovum"
+formats:
+  - "Operator Site"
+tags:
+  - "atlas"
+  - "infrastructure"
+  - "datacentre-directories"
+notes: "Opérateur montréalais de colocation GPU/IA haute densité alimenté à l'hydroélectricité."

@@ -1,0 +1,31 @@
+id: "atlas-res-dcm-ca"
+name: "Data Center Map — Canada"
+category: "datacentre-cloud-directories"
+jurisdiction: "CA"
+entry_type:
+  - "infrastructure-directory"
+  - "dataset"
+url: "https://www.datacentermap.com/canada/"
+summary: "Comprehensive crowdsourced directory of Canadian colocation, carrier hotel, and enterprise data centres by province and city."
+coverage:
+  scope: "global-with-canada"
+access: "free-open"
+status: "active"
+last_verified: "2026-12-29"
+verification:
+  method: "search-snippet"
+  confidence: "medium"
+  notes: "Automated probe returned HTTP 429 (Too Many Requests); commercial directory inherited from EyeEh Atlas."
+provenance:
+  discovered_via: "open-data-portal"
+  added_by: "eyeeh-ecosystem-importer"
+  added_date: "2026-12-28"
+creators:
+  - "Data Center Map"
+formats:
+  - "Directory"
+tags:
+  - "atlas"
+  - "infrastructure"
+  - "datacentre-directories"
+notes: "Répertoire complet des centres de colocation et hôtels de télécoms canadiens par province et ville."

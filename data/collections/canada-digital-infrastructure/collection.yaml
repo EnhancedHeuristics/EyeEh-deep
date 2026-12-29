@@ -1,0 +1,23 @@
+id: "canada-digital-infrastructure"
+name: "Canadian Digital Infrastructure, Telecom, Energy & Space"
+name_fr: "Infrastructures numériques, télécoms, énergie et espace du Canada"
+summary: "Curated directory of subsea and long-haul fibre maps, internet exchange points (IXPs), BGP/routing telemetry, data-centre directories, provincial electricity grids, satellite resources, and spectrum policy from the EyeEh Atlas."
+summary_fr: "Répertoire de cartes de câbles sous-marins et de fibre, points d'échange Internet (IXP), télémétrie BGP, centres de données, réseaux électriques, satellites et spectre issu de l'Atlas EyeEh."
+jurisdiction: "CA"
+dimensions:
+  - "digital-infra-energy"
+status: "active"
+coverage_scopes:
+  - "canada-wide"
+  - "provincial-territorial"
+  - "global-with-canada"
+imported_from: "https://github.com/TitanHold/EyeEh"
+maintainer: "TitanHold / EyeEh-deep"
+roadmap_doc: "docs/ROADMAP.md"
+created_date: "2026-12-28"
+tags:
+  - "infrastructure"
+  - "telecom"
+  - "datacentre"
+  - "energy"
+  - "satellites"

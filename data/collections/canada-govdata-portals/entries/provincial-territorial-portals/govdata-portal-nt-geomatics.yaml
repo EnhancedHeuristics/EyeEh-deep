@@ -1,0 +1,33 @@
+id: "govdata-portal-nt-geomatics"
+name: "NWT Centre for Geomatics"
+category: "provincial-territorial-portals"
+jurisdiction: "NT"
+entry_type:
+  - "open-data-portal"
+  - "dataset"
+  - "api-tiles"
+url: "https://www.geomatics.gov.nt.ca/"
+summary: "NWT Centre for Geomatics (Centre de géomatique des TNO) — official territorial open-data portal operated by Government of the Northwest Territories. Protocol: arcgis_hub."
+coverage:
+  scope: "provincial-territorial"
+access: "free-open"
+status: "active"
+last_verified: "2026-12-28"
+verification:
+  method: "fetched-page"
+  confidence: "high"
+provenance:
+  discovered_via: "open-data-portal"
+  added_by: "eyeeh-ecosystem-importer"
+  added_date: "2026-12-28"
+creators:
+  - "Government of the Northwest Territories"
+license: "OGL-NWT-1.0"
+formats:
+  - "XML"
+  - "CSV"
+tags:
+  - "govdata"
+  - "territorial"
+  - "nt-ca"
+  - "arcgis-hub"

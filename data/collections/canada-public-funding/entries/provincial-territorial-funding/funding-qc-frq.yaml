@@ -1,0 +1,28 @@
+id: "funding-qc-frq"
+name: "Fonds de recherche du Québec (FRQ)"
+category: "provincial-territorial-funding"
+jurisdiction: "QC"
+entry_type:
+  - "funding-program"
+url: "https://frq.gouv.qc.ca/en/"
+summary: "Fonds de recherche du Québec (FRQ) (Academic & Health Research Grant, Competition-specific fellowships and team grants): Québec's consolidated research granting agency across health, natural sciences, and social research."
+coverage:
+  scope: "provincial-territorial"
+access: "free-open"
+status: "active"
+last_verified: "2026-12-28"
+verification:
+  method: "fetched-page"
+  confidence: "high"
+provenance:
+  discovered_via: "open-data-portal"
+  added_by: "eyeeh-ecosystem-importer"
+  added_date: "2026-12-28"
+creators:
+  - "Fonds de recherche du Québec (FRQ)"
+tags:
+  - "funding"
+  - "provincial"
+  - "qc-ca"
+  - "grant"
+notes: "Eligibility: Québec researchers, universities, hospital research centres, and intersected partners. Intake: Annual competition calendar"

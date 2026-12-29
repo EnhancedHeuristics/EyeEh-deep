@@ -1,0 +1,30 @@
+id: "atlas-res-op-beacon"
+name: "Beacon Data Centers"
+category: "datacentre-cloud-directories"
+jurisdiction: "CA"
+entry_type:
+  - "infrastructure-directory"
+  - "dataset"
+url: "https://beacondatacenters.com/"
+summary: "Developer of gigascale energy-integrated AI campuses in Alberta (Heartland 800 MW & Indus 1,200 MW)."
+coverage:
+  scope: "canada-wide"
+access: "free-open"
+status: "active"
+last_verified: "2026-12-28"
+verification:
+  method: "fetched-page"
+  confidence: "high"
+provenance:
+  discovered_via: "open-data-portal"
+  added_by: "eyeeh-ecosystem-importer"
+  added_date: "2026-12-28"
+creators:
+  - "Beacon AI"
+formats:
+  - "Operator Site"
+tags:
+  - "atlas"
+  - "infrastructure"
+  - "datacentre-directories"
+notes: "Promoteur de campus IA gigawatts intégrés énergétiquement en Alberta (Heartland et Indus)."

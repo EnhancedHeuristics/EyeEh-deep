@@ -1,0 +1,32 @@
+id: "eyeeh-knowledge-registries"
+name: "EyeEh Canadian Business Registries & Approved Operators Guide"
+category: "corporate-business-registries"
+jurisdiction: "CA"
+entry_type:
+  - "web-app"
+  - "registry"
+  - "document"
+url: "https://eyeeh.ca/knowledge/registries/"
+summary: "Structured reference covering Canada's Business Registries, all 14 federal/provincial/territorial corporate registries, 32 sector licensing registers, and curated approved-operator snapshots."
+coverage:
+  scope: "canada-wide"
+access: "free-open"
+status: "active"
+last_verified: "2026-12-28"
+verification:
+  method: "fetched-page"
+  confidence: "high"
+provenance:
+  discovered_via: "other"
+  added_by: "eyeeh-ecosystem-importer"
+  added_date: "2026-12-28"
+creators:
+  - "Andrew Paolucci / TitanHold"
+license: "Apache-2.0"
+tags:
+  - "eyeeh"
+  - "registries"
+  - "compliance"
+  - "canada"
+open_source: true
+repo_url: "https://github.com/TitanHold/EyeEh"

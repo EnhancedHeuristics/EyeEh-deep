@@ -1,0 +1,23 @@
+id: "canada-govdata-portals"
+name: "Canadian Open Government Data Portals & Flagship Datasets"
+name_fr: "Portails de données ouvertes gouvernementales du Canada"
+summary: "Official federal, provincial, territorial, and municipal open-data portals, APIs, economic indicators, legislative feeds, recalls, and immigration datasets aggregated from EyeEh GovData."
+summary_fr: "Portails officiels fédéraux, provinciaux, territoriaux et municipaux de données ouvertes, API, indicateurs économiques, flux législatifs, rappels et données d'immigration issus d'EyeEh GovData."
+jurisdiction: "CA"
+dimensions:
+  - "government-open-data"
+status: "active"
+coverage_scopes:
+  - "canada-wide"
+  - "provincial-territorial"
+  - "municipal"
+imported_from: "https://github.com/TitanHold/EyeEh-GovData"
+maintainer: "TitanHold / EyeEh-deep"
+roadmap_doc: "docs/ROADMAP.md"
+created_date: "2026-12-28"
+tags:
+  - "open-data"
+  - "govdata"
+  - "canada"
+  - "ckan"
+  - "apis"

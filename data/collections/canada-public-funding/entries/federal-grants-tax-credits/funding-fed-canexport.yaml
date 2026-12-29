@@ -1,0 +1,28 @@
+id: "funding-fed-canexport"
+name: "CanExport SMEs & CanExport Innovation"
+category: "federal-grants-tax-credits"
+jurisdiction: "CA"
+entry_type:
+  - "funding-program"
+url: "https://www.tradecommissioner.gc.ca/funding-financement/canexport/index.aspx?lang=eng"
+summary: "Global Affairs Canada / Trade Commissioner Service (Non-Repayable Cost-Share Grant, CAD 10K–CAD 50K (SMEs, 50% cost share) / up to CAD 75K (Innovation R&D partners)): Matches export marketing, trade-show, IP protection, and international R&D partnering expenses."
+coverage:
+  scope: "canada-wide"
+access: "free-open"
+status: "active"
+last_verified: "2026-12-28"
+verification:
+  method: "fetched-page"
+  confidence: "high"
+provenance:
+  discovered_via: "open-data-portal"
+  added_by: "eyeeh-ecosystem-importer"
+  added_date: "2026-12-28"
+creators:
+  - "Global Affairs Canada / Trade Commissioner Service"
+tags:
+  - "funding"
+  - "federal"
+  - "ca-ca"
+  - "grant"
+notes: "Eligibility: Incorporated Canadian businesses (1–500 FTEs, CAD 100K–CAD 100M revenue) targeting new export markets. Intake: Annual/seasonal intakes (often pauses when annual envelope fills)"

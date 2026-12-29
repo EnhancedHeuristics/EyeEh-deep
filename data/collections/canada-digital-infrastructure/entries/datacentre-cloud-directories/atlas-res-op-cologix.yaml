@@ -1,0 +1,30 @@
+id: "atlas-res-op-cologix"
+name: "Cologix Canada"
+category: "datacentre-cloud-directories"
+jurisdiction: "CA"
+entry_type:
+  - "infrastructure-directory"
+  - "dataset"
+url: "https://cologix.com/"
+summary: "Major carrier-hotel and Scalelogix operator across Montréal (12 sites), Toronto (5), Vancouver (5), and Calgary (1)."
+coverage:
+  scope: "canada-wide"
+access: "free-open"
+status: "active"
+last_verified: "2026-12-28"
+verification:
+  method: "fetched-page"
+  confidence: "high"
+provenance:
+  discovered_via: "open-data-portal"
+  added_by: "eyeeh-ecosystem-importer"
+  added_date: "2026-12-28"
+creators:
+  - "Cologix"
+formats:
+  - "Operator Site"
+tags:
+  - "atlas"
+  - "infrastructure"
+  - "datacentre-directories"
+notes: "Grand opérateur d'hôtels de télécoms et Scalelogix à Montréal, Toronto, Vancouver et Calgary."

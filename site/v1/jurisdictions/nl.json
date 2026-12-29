@@ -9,12 +9,12 @@
     "col": 7
   },
   "counts": {
-    "collections": 1,
-    "entries": 18,
-    "free_open": 17,
+    "collections": 3,
+    "entries": 20,
+    "free_open": 18,
     "open_source": 0,
-    "high_confidence": 18,
-    "active_dimensions": 5
+    "high_confidence": 20,
+    "active_dimensions": 6
   },
   "collections": [
     {
@@ -31,7 +31,8 @@
     "culture-community",
     "environment-climate",
     "geospatial-maps",
-    "heritage-archives"
+    "heritage-archives",
+    "legal-registries-funding"
   ],
   "entries": [
     {
@@ -672,6 +673,47 @@
       "dimension": "environment-climate"
     },
     {
+      "id": "funding-nl-iet-rd",
+      "name": "NL Innovation, Business Investment & 15% R&D Tax Credit",
+      "category": "provincial-territorial-funding",
+      "jurisdiction": "NL",
+      "entry_type": [
+        "funding-program"
+      ],
+      "url": "https://www.gov.nl.ca/iet/",
+      "summary": "NL Industry, Energy and Technology (IET) (Grant / Equity / 15% Refundable Tax Credit, 15% refundable R&D tax credit + IBIC loans/grants): Provincial R&D, ocean-tech, energy, and digital-innovation grants paired with a 15% refundable R&D credit.",
+      "coverage": {
+        "scope": "provincial-territorial"
+      },
+      "access": "free-open",
+      "status": "active",
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "eyeeh-ecosystem-importer",
+        "added_date": "2026-12-28"
+      },
+      "creators": [
+        "NL Industry, Energy and Technology (IET)"
+      ],
+      "tags": [
+        "funding",
+        "provincial",
+        "nl-ca",
+        "tax-credit"
+      ],
+      "notes": "Eligibility: Corporations and startups operating in Newfoundland and Labrador. Intake: Continuous IBIC/IET intake; annual tax return for R&D credit",
+      "collection": "canada-public-funding",
+      "collection_name": "Canadian Public Funding, Grants & R&D Tax Credits",
+      "city": "",
+      "category_name": "Provincial & Territorial Programs & Credits",
+      "dimension": "legal-registries-funding"
+    },
+    {
       "id": "nl-open-data-portal",
       "name": "Open Data Newfoundland and Labrador",
       "category": "official-open-data",
@@ -683,7 +725,7 @@
       "related_urls": [
         {
           "label": "Open Data NL Licence",
-          "url": "https://opendata.gov.nl.ca/licence"
+          "url": "https://opendata.gov.nl.ca/public/opendata/page/?page-id=licence"
         }
       ],
       "summary": "Official provincial open data portal publishing machine-readable tabular and spatial datasets for Newfoundland and Labrador.",
@@ -717,6 +759,45 @@
       "city": "St. John's",
       "category_name": "Official & Open Geospatial Data",
       "dimension": "geospatial-maps"
+    },
+    {
+      "id": "corp-reg-nl-reg",
+      "name": "Registry of Companies",
+      "category": "corporate-business-registries",
+      "jurisdiction": "NL",
+      "entry_type": [
+        "registry"
+      ],
+      "url": "https://www.gov.nl.ca/dgsnl/registries/",
+      "summary": "Newfoundland and Labrador corporate registry operated by Digital Government and Service NL. Verifies: Company number, incorporation date, status, annual filing currency, and extra-provincial registrations.",
+      "coverage": {
+        "scope": "provincial-territorial"
+      },
+      "access": "paid-commercial",
+      "status": "active",
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "eyeeh-ecosystem-importer",
+        "added_date": "2026-12-28"
+      },
+      "creators": [
+        "Digital Government and Service NL"
+      ],
+      "tags": [
+        "corporate-registry",
+        "nl-ca"
+      ],
+      "notes": "Use CADO (Companies and Deeds Online) portal linked from Digital Government and Service NL.",
+      "collection": "canada-legal-registries",
+      "collection_name": "Canadian Corporate Registries, Regulators & Legal Intelligence",
+      "city": "",
+      "category_name": "Corporate & Business Registries",
+      "dimension": "legal-registries-funding"
     },
     {
       "id": "smartatlantic-ocean-portal",

@@ -1,0 +1,30 @@
+id: "atlas-res-op-qscale"
+name: "QScale"
+category: "datacentre-cloud-directories"
+jurisdiction: "CA"
+entry_type:
+  - "infrastructure-directory"
+  - "dataset"
+url: "https://www.qscale.com/"
+summary: "Québec-based developer of the 142 MW liquid-cooled, hydro-powered Q01 AI campus in Lévis with waste-heat recovery."
+coverage:
+  scope: "canada-wide"
+access: "free-open"
+status: "active"
+last_verified: "2026-12-28"
+verification:
+  method: "fetched-page"
+  confidence: "high"
+provenance:
+  discovered_via: "open-data-portal"
+  added_by: "eyeeh-ecosystem-importer"
+  added_date: "2026-12-28"
+creators:
+  - "QScale"
+formats:
+  - "Operator Site"
+tags:
+  - "atlas"
+  - "infrastructure"
+  - "datacentre-directories"
+notes: "Promoteur québécois du campus IA Q01 (142 MW, refroidissement liquide et récupération thermique) à Lévis."

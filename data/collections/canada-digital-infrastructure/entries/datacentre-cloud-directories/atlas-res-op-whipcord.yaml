@@ -1,0 +1,30 @@
+id: "atlas-res-op-whipcord"
+name: "Whipcord Edge"
+category: "datacentre-cloud-directories"
+jurisdiction: "CA"
+entry_type:
+  - "infrastructure-directory"
+  - "dataset"
+url: "https://www.whipcord.com/"
+summary: "100% Canadian-owned colocation and hybrid infrastructure operator across Alberta, Ontario, and BC."
+coverage:
+  scope: "canada-wide"
+access: "free-open"
+status: "active"
+last_verified: "2026-12-28"
+verification:
+  method: "fetched-page"
+  confidence: "high"
+provenance:
+  discovered_via: "open-data-portal"
+  added_by: "eyeeh-ecosystem-importer"
+  added_date: "2026-12-28"
+creators:
+  - "Whipcord Edge"
+formats:
+  - "Operator Site"
+tags:
+  - "atlas"
+  - "infrastructure"
+  - "datacentre-directories"
+notes: "Opérateur canadien de colocation et d'infrastructure hybride en Alberta, Ontario et C.-B."

@@ -1,0 +1,28 @@
+id: "funding-fed-cannor"
+name: "CanNor (YT, NT & NU RDA)"
+category: "federal-grants-tax-credits"
+jurisdiction: "CA"
+entry_type:
+  - "funding-program"
+url: "https://www.canada.ca/en/northern-economic-development.html"
+summary: "Canadian Northern Economic Development Agency (CanNor): Federal regional development agency delivering business development, community diversification, and IDEANorth contributions across Yukon, the Northwest Territories, and Nunavut."
+coverage:
+  scope: "canada-wide"
+access: "free-open"
+status: "active"
+last_verified: "2026-12-29"
+verification:
+  method: "fetched-page"
+  confidence: "high"
+provenance:
+  discovered_via: "open-data-portal"
+  added_by: "eyeeh-ecosystem-importer"
+  added_date: "2026-12-29"
+creators:
+  - "Canadian Northern Economic Development Agency (CanNor)"
+tags:
+  - "funding"
+  - "federal"
+  - "ca-ca"
+  - "rda"
+notes: "Completes Canada's 7 federal RDAs; regional offices operate in Whitehorse (YT), Yellowknife (NT), and Iqaluit (NU)."

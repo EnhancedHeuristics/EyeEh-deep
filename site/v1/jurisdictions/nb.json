@@ -9,12 +9,12 @@
     "col": 6
   },
   "counts": {
-    "collections": 1,
-    "entries": 18,
-    "free_open": 18,
+    "collections": 3,
+    "entries": 21,
+    "free_open": 20,
     "open_source": 1,
-    "high_confidence": 18,
-    "active_dimensions": 5
+    "high_confidence": 21,
+    "active_dimensions": 6
   },
   "collections": [
     {
@@ -31,7 +31,8 @@
     "civic-transit",
     "environment-climate",
     "geospatial-maps",
-    "heritage-archives"
+    "heritage-archives",
+    "legal-registries-funding"
   ],
   "entries": [
     {
@@ -658,6 +659,47 @@
       "dimension": "geospatial-maps"
     },
     {
+      "id": "funding-nb-nbif-tax",
+      "name": "NBIF Research/Venture Funds & NB 15% R&D Tax Credit",
+      "category": "provincial-territorial-funding",
+      "jurisdiction": "NB",
+      "entry_type": [
+        "funding-program"
+      ],
+      "url": "https://nbif.ca/",
+      "summary": "New Brunswick Innovation Foundation (NBIF) / NB Finance (Grant / Venture Equity / 15% Refundable Tax Credit, 15% fully refundable R&D tax credit; NBIF grants & seed VC): Combined innovation foundation grants, seed venture capital, and 15% refundable R&D tax credit in NB.",
+      "coverage": {
+        "scope": "provincial-territorial"
+      },
+      "access": "free-open",
+      "status": "active",
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "eyeeh-ecosystem-importer",
+        "added_date": "2026-12-28"
+      },
+      "creators": [
+        "New Brunswick Innovation Foundation (NBIF) / NB Finance"
+      ],
+      "tags": [
+        "funding",
+        "provincial",
+        "nb-ca",
+        "tax-credit"
+      ],
+      "notes": "Eligibility: NB-based SR&ED claimants and innovative startups/researchers. Intake: Annual tax return; continuous NBIF intake",
+      "collection": "canada-public-funding",
+      "collection_name": "Canadian Public Funding, Grants & R&D Tax Credits",
+      "city": "",
+      "category_name": "Provincial & Territorial Programs & Credits",
+      "dimension": "legal-registries-funding"
+    },
+    {
       "id": "moncton-open-data",
       "name": "Open Data City of Moncton",
       "category": "official-open-data",
@@ -701,6 +743,47 @@
       "jurisdiction": "NB",
       "category_name": "Official & Open Geospatial Data",
       "dimension": "geospatial-maps"
+    },
+    {
+      "id": "funding-nb-onb",
+      "name": "Opportunities NB (ONB) Growth & Innovation",
+      "category": "provincial-territorial-funding",
+      "jurisdiction": "NB",
+      "entry_type": [
+        "funding-program"
+      ],
+      "url": "https://onbcanada.ca/",
+      "summary": "Opportunities New Brunswick (Payroll Rebate / Non-Repayable Grant / Loan, Tailored per business case (investment, productivity, cyber/AI adoption)): New Brunswick's Crown economic development agency delivering growth capital, payroll rebates, and advisory.",
+      "coverage": {
+        "scope": "provincial-territorial"
+      },
+      "access": "free-open",
+      "status": "active",
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "eyeeh-ecosystem-importer",
+        "added_date": "2026-12-28"
+      },
+      "creators": [
+        "Opportunities New Brunswick"
+      ],
+      "tags": [
+        "funding",
+        "provincial",
+        "nb-ca",
+        "grant"
+      ],
+      "notes": "Eligibility: Growth-oriented companies expanding operations, exports, or R&D in New Brunswick. Intake: Continuous advisor-led intake",
+      "collection": "canada-public-funding",
+      "collection_name": "Canadian Public Funding, Grants & R&D Tax Credits",
+      "city": "",
+      "category_name": "Provincial & Territorial Programs & Credits",
+      "dimension": "legal-registries-funding"
     },
     {
       "id": "panb-land-grants",
@@ -783,6 +866,45 @@
       "city": "Fredericton",
       "category_name": "Provincial Heritage & Archival Maps",
       "dimension": "heritage-archives"
+    },
+    {
+      "id": "corp-reg-nb-snb",
+      "name": "Service New Brunswick Corporate Registry",
+      "category": "corporate-business-registries",
+      "jurisdiction": "NB",
+      "entry_type": [
+        "registry"
+      ],
+      "url": "https://www.snb.ca/",
+      "summary": "New Brunswick corporate registry operated by Service New Brunswick (SNB). Verifies: Corporation reference number, active/dissolved status, registered office, and annual returns.",
+      "coverage": {
+        "scope": "provincial-territorial"
+      },
+      "access": "paid-commercial",
+      "status": "active",
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "eyeeh-ecosystem-importer",
+        "added_date": "2026-12-28"
+      },
+      "creators": [
+        "Service New Brunswick (SNB)"
+      ],
+      "tags": [
+        "corporate-registry",
+        "nb-ca"
+      ],
+      "notes": "Not yet in Canada's Business Registries multi-search; query SNB Corporate Affairs directly.",
+      "collection": "canada-legal-registries",
+      "collection_name": "Canadian Corporate Registries, Regulators & Legal Intelligence",
+      "city": "",
+      "category_name": "Corporate & Business Registries",
+      "dimension": "legal-registries-funding"
     },
     {
       "id": "unb-libraries-gddm",

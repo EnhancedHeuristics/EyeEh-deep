@@ -1,0 +1,28 @@
+id: "funding-fed-cedq"
+name: "CED-Q / DEC (Québec RDA)"
+category: "federal-grants-tax-credits"
+jurisdiction: "QC"
+entry_type:
+  - "funding-program"
+url: "https://www.canada.ca/en/economic-development-quebec-regions.html"
+summary: "Canada Economic Development for Quebec Regions (Repayable / Non-Repayable Contribution, CAD 50K–CAD 5M+ CAD (REGI / RAII streams)): Federal RDA supporting productivity, digital transition, clean growth, and AI adoption across Québec."
+coverage:
+  scope: "canada-wide"
+access: "free-open"
+status: "active"
+last_verified: "2026-12-29"
+verification:
+  method: "fetched-page"
+  confidence: "high"
+provenance:
+  discovered_via: "open-data-portal"
+  added_by: "eyeeh-ecosystem-importer"
+  added_date: "2026-12-28"
+creators:
+  - "Canada Economic Development for Quebec Regions"
+tags:
+  - "funding"
+  - "federal"
+  - "qc-ca"
+  - "repayable-contribution"
+notes: "Eligibility: Québec SMEs and regional economic development non-profits. Intake: Continuous intake"

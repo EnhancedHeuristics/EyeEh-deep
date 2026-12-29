@@ -3947,8 +3947,8 @@
       "url": "https://www.geomatics.gov.nt.ca/en",
       "related_urls": [
         {
-          "label": "GNWT ECC Geomatics Program Page",
-          "url": "https://www.gov.nt.ca/ecc/en/services/nwt-centre-geomatics"
+          "label": "GNWT Environment and Energy Portal",
+          "url": "https://gnwt.ca/environment-and-energy"
         }
       ],
       "summary": "Central Government of the Northwest Territories hub for geospatial services, remote sensing, web-mapping applications, and downloadable territorial spatial data.",
@@ -3968,7 +3968,7 @@
         "remote-sensing",
         "open-data"
       ],
-      "last_verified": "2026-12-28",
+      "last_verified": "2026-12-29",
       "verification": {
         "method": "fetched-page",
         "confidence": "high",
@@ -4320,7 +4320,7 @@
       "related_urls": [
         {
           "label": "Open Data NL Licence",
-          "url": "https://opendata.gov.nl.ca/licence"
+          "url": "https://opendata.gov.nl.ca/public/opendata/page/?page-id=licence"
         }
       ],
       "summary": "Official provincial open data portal publishing machine-readable tabular and spatial datasets for Newfoundland and Labrador.",

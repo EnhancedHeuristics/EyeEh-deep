@@ -1,0 +1,26 @@
+id: "corp-reg-bc-reg"
+name: "BC Registries and Online Services"
+category: "corporate-business-registries"
+jurisdiction: "BC"
+entry_type:
+  - "registry"
+url: "https://www.bcregistry.gov.bc.ca/"
+summary: "British Columbia corporate registry operated by BC Ministry of Citizens' Services. Verifies: Incorporation number, legal status, registered/records office, directors, and extra-provincial registrations."
+coverage:
+  scope: "provincial-territorial"
+access: "paid-commercial"
+status: "active"
+last_verified: "2026-12-28"
+verification:
+  method: "fetched-page"
+  confidence: "high"
+provenance:
+  discovered_via: "open-data-portal"
+  added_by: "eyeeh-ecosystem-importer"
+  added_date: "2026-12-28"
+creators:
+  - "BC Ministry of Citizens' Services"
+tags:
+  - "corporate-registry"
+  - "bc-ca"
+notes: "Free name lookup via Canada's Business Registries; detailed filings require a BC Registries account and statutory fee."

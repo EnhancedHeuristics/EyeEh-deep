@@ -1,0 +1,26 @@
+id: "legal-src-ipc-on-privacy"
+name: "IPC Ontario (Privacy Decisions)"
+category: "courts-tribunals-legal-feeds"
+jurisdiction: "ON"
+entry_type:
+  - "legal-feed"
+url: "https://decisions.ipc.on.ca/ipc-cipvp/privacy/en/rss.do"
+summary: "Canadian legal/court/tribunal feed (onipc-privacy, rss) tracked metadata-only by EyeEh Intelligence. Attribution: Information and Privacy Commissioner of Ontario (decisions.ipc.on.ca)"
+coverage:
+  scope: "provincial-territorial"
+access: "free-open"
+status: "active"
+last_verified: "2026-12-28"
+verification:
+  method: "fetched-page"
+  confidence: "high"
+provenance:
+  discovered_via: "open-data-portal"
+  added_by: "eyeeh-ecosystem-importer"
+  added_date: "2026-12-28"
+formats:
+  - "RSS"
+tags:
+  - "legal-feed"
+  - "courts"
+  - "on-ca"

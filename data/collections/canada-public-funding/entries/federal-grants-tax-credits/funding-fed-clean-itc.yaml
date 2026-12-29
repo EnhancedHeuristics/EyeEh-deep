@@ -1,0 +1,28 @@
+id: "funding-fed-clean-itc"
+name: "Clean Economy Investment Tax Credits (ITCs)"
+category: "federal-grants-tax-credits"
+jurisdiction: "CA"
+entry_type:
+  - "funding-program"
+url: "https://www.canada.ca/en/services/taxes/income-tax/corporation-income-tax/clean-economy-tax-credits.html"
+summary: "Department of Finance Canada / CRA (Refundable Tax Credit, 15%–60% refundable depending on technology & labour conditions): Suite of refundable federal capital investment tax credits accelerating decarbonization and grid infrastructure."
+coverage:
+  scope: "canada-wide"
+access: "free-open"
+status: "active"
+last_verified: "2026-12-28"
+verification:
+  method: "fetched-page"
+  confidence: "high"
+provenance:
+  discovered_via: "open-data-portal"
+  added_by: "eyeeh-ecosystem-importer"
+  added_date: "2026-12-28"
+creators:
+  - "Department of Finance Canada / CRA"
+tags:
+  - "funding"
+  - "federal"
+  - "ca-ca"
+  - "tax-credit"
+notes: "Eligibility: Taxable Canadian corporations investing in clean electricity, clean tech manufacturing, CCUS, or clean hydrogen. Intake: Claimed on corporate tax return following asset commissioning"

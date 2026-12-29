@@ -1,0 +1,31 @@
+id: "atlas-res-nrcan-sat"
+name: "NRCan Satellite Station Facilities"
+category: "power-grids-satellites-policy"
+jurisdiction: "CA"
+entry_type:
+  - "infrastructure-directory"
+  - "dataset"
+url: "https://natural-resources.canada.ca/science-and-data/science-and-research/earth-observations/canada-centre-for-mapping-and-earth-observation/satellite-station-facilities"
+summary: "Official overview of Canada's three federal Earth-observation ground stations (Inuvik, Prince Albert, Gatineau)."
+coverage:
+  scope: "canada-wide"
+access: "free-open"
+status: "active"
+last_verified: "2026-12-29"
+verification:
+  method: "search-snippet"
+  confidence: "medium"
+  notes: "Automated probe returned AWS WAF HTTP 202 challenge (x-amzn-waf-action: challenge); official NRCan portal URL."
+provenance:
+  discovered_via: "open-data-portal"
+  added_by: "eyeeh-ecosystem-importer"
+  added_date: "2026-12-28"
+creators:
+  - "Natural Resources Canada"
+formats:
+  - "Government Portal"
+tags:
+  - "atlas"
+  - "infrastructure"
+  - "grid-satellite-policy"
+notes: "Présentation officielle des trois stations satellites fédérales (Inuvik, Prince Albert, Gatineau)."

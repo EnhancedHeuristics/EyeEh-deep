@@ -1,0 +1,29 @@
+id: "entity-src-boc-rpaa"
+name: "Bank of Canada RPAA Payment Service Providers Registry"
+category: "sector-regulatory-registers"
+jurisdiction: "CA"
+entry_type:
+  - "registry"
+  - "dataset"
+url: "https://www.bankofcanada.ca/core-functions/retail-payments-supervision/psp-registry/"
+summary: "Bank of Canada public registry of payment service providers (PSPs) registered under the Retail Payment Activities Act (RPAA). Used as an entity registry and enrichment source in EyeEh Entity Impact Intelligence."
+coverage:
+  scope: "canada-wide"
+access: "free-open"
+status: "active"
+last_verified: "2026-12-29"
+verification:
+  method: "fetched-page"
+  confidence: "high"
+provenance:
+  discovered_via: "open-data-portal"
+  added_by: "eyeeh-ecosystem-importer"
+  added_date: "2026-12-28"
+creators:
+  - "Bank of Canada"
+license: "Bank of Canada RPAA Public Registry"
+tags:
+  - "entity-source"
+  - "regulator"
+  - "ca-ca"
+  - "financial-services"

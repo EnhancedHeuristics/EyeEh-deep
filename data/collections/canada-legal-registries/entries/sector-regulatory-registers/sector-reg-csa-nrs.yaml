@@ -1,0 +1,29 @@
+id: "sector-reg-csa-nrs"
+name: "Canadian Securities Administrators (CSA)"
+category: "sector-regulatory-registers"
+jurisdiction: "CA"
+entry_type:
+  - "registry"
+url: "https://www.securities-administrators.ca/"
+summary: "Umbrella council of Canada's provincial and territorial securities regulators coordinating capital-markets rules, national registration search links, disciplined persons lists, and investor protection notices."
+coverage:
+  scope: "canada-wide"
+access: "free-open"
+status: "active"
+last_verified: "2026-12-29"
+verification:
+  method: "search-snippet"
+  confidence: "high"
+  notes: "Automated probe returned HTTP 403 WAF; official Canadian securities regulator umbrella portal verified via live task-357 audit."
+provenance:
+  discovered_via: "open-data-portal"
+  added_by: "eyeeh-ecosystem-importer"
+  added_date: "2026-12-29"
+creators:
+  - "Canadian Securities Administrators (CSA)"
+tags:
+  - "regulator"
+  - "securities"
+  - "ca-ca"
+  - "financial-services"
+notes: "Provides links to the National Registration Search (NRS) and provincial securities commissions across all 13 provinces and territories."

@@ -9,12 +9,12 @@
     "col": 7
   },
   "counts": {
-    "collections": 1,
-    "entries": 14,
-    "free_open": 14,
+    "collections": 3,
+    "entries": 16,
+    "free_open": 16,
     "open_source": 4,
-    "high_confidence": 13,
-    "active_dimensions": 4
+    "high_confidence": 14,
+    "active_dimensions": 5
   },
   "collections": [
     {
@@ -30,7 +30,8 @@
     "civic-transit",
     "environment-climate",
     "geospatial-maps",
-    "heritage-archives"
+    "heritage-archives",
+    "legal-registries-funding"
   ],
   "entries": [
     {
@@ -211,6 +212,87 @@
       "city": "Charlottetown",
       "category_name": "Municipal Maps, Transit & Crossing Infrastructure",
       "dimension": "civic-transit"
+    },
+    {
+      "id": "corp-reg-pe-reg",
+      "name": "Corporate and Business Names Registry",
+      "category": "corporate-business-registries",
+      "jurisdiction": "PE",
+      "entry_type": [
+        "registry"
+      ],
+      "url": "https://www.princeedwardisland.ca/en/topic/corporate-and-business-names-registry",
+      "summary": "Prince Edward Island corporate registry operated by Government of Prince Edward Island. Verifies: Registered business names, PEI corporations, partnerships, and active status.",
+      "coverage": {
+        "scope": "provincial-territorial"
+      },
+      "access": "free-open",
+      "status": "active",
+      "last_verified": "2026-12-29",
+      "verification": {
+        "method": "search-snippet",
+        "confidence": "medium",
+        "notes": "Automated probe redirected to Radware bot-protection challenge (validate.perfdrive.com); official PEI registry URL verified."
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "eyeeh-ecosystem-importer",
+        "added_date": "2026-12-28"
+      },
+      "creators": [
+        "Government of Prince Edward Island"
+      ],
+      "tags": [
+        "corporate-registry",
+        "pe-ca"
+      ],
+      "notes": "Searchable online through PEI Consumer, Corporate and Insurance Division.",
+      "collection": "canada-legal-registries",
+      "collection_name": "Canadian Corporate Registries, Regulators & Legal Intelligence",
+      "city": "",
+      "category_name": "Corporate & Business Registries",
+      "dimension": "legal-registries-funding"
+    },
+    {
+      "id": "funding-pe-innovationpei",
+      "name": "Innovation PEI (Ignition Startup Fund & Commercialization)",
+      "category": "provincial-territorial-funding",
+      "jurisdiction": "PE",
+      "entry_type": [
+        "funding-program"
+      ],
+      "url": "https://www.innovationpei.com/",
+      "summary": "Innovation PEI (Non-Repayable Grant / Rebate, CAD 25K (Ignition) / up to CAD 250K+ (R&D / Commercialization / Export)): Island-wide innovation agency supporting startups, bioscience, IT, and export-focused SMEs.",
+      "coverage": {
+        "scope": "provincial-territorial"
+      },
+      "access": "free-open",
+      "status": "active",
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "eyeeh-ecosystem-importer",
+        "added_date": "2026-12-28"
+      },
+      "creators": [
+        "Innovation PEI"
+      ],
+      "tags": [
+        "funding",
+        "provincial",
+        "pe-ca",
+        "grant"
+      ],
+      "notes": "Eligibility: Businesses and entrepreneurs headquartered or establishing operations in Prince Edward Island. Intake: Cohort calls (Ignition) & continuous officer intake",
+      "collection": "canada-public-funding",
+      "collection_name": "Canadian Public Funding, Grants & R&D Tax Credits",
+      "city": "",
+      "category_name": "Provincial & Territorial Programs & Credits",
+      "dimension": "legal-registries-funding"
     },
     {
       "id": "island-imagined-upei",

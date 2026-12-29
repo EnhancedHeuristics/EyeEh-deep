@@ -76,7 +76,12 @@
           "archive",
           "document",
           "audio-media",
-          "tool-library"
+          "tool-library",
+          "registry",
+          "funding-program",
+          "legal-feed",
+          "open-data-portal",
+          "infrastructure-directory"
         ]
       },
       "description": "One or more artifact types describing this resource."

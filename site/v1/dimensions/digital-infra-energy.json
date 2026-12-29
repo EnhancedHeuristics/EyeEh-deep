@@ -1,0 +1,2233 @@
+{
+  "schema_version": 1,
+  "dimension": {
+    "id": "digital-infra-energy",
+    "order": 9,
+    "name_en": "Digital Infrastructure, Telecom, Energy & Space",
+    "name_fr": "Infrastructures numériques, télécoms, énergie et espace",
+    "description_en": "Subsea and long-haul fibre maps, internet exchange points (IXPs), routing telemetry, data-centre directories, provincial electricity grids, satellite orbital resources, and spectrum policy.",
+    "description_fr": "Cartes de câbles sous-marins et fibre longue distance, points d'échange Internet (IXP), télémétrie de routage, répertoires de centres de données, réseaux électriques, satellites et spectre."
+  },
+  "count": 50,
+  "collections": [
+    "canada-digital-infrastructure"
+  ],
+  "jurisdictions": [
+    "AB",
+    "BC",
+    "CA",
+    "ON",
+    "QC"
+  ],
+  "entries": [
+    {
+      "id": "atlas-res-op-5c",
+      "name": "5C Data Centers (5C Group)",
+      "category": "datacentre-cloud-directories",
+      "jurisdiction": "CA",
+      "entry_type": [
+        "infrastructure-directory",
+        "dataset"
+      ],
+      "url": "https://www.5c.ai/",
+      "summary": "High-density sovereign AI factory developer collaborating with Mila and Hypertec in Montréal.",
+      "coverage": {
+        "scope": "canada-wide"
+      },
+      "access": "free-open",
+      "status": "active",
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "eyeeh-ecosystem-importer",
+        "added_date": "2026-12-28"
+      },
+      "creators": [
+        "5C Group"
+      ],
+      "formats": [
+        "Operator Site"
+      ],
+      "tags": [
+        "atlas",
+        "infrastructure",
+        "datacentre-directories"
+      ],
+      "notes": "Développeur d'usines IA souveraines haute densité collaborant avec Mila et Hypertec à Montréal.",
+      "collection": "canada-digital-infrastructure",
+      "collection_name": "Canadian Digital Infrastructure, Telecom, Energy & Space",
+      "city": "",
+      "category_name": "Data Centres, Carrier Hotels & Cloud Regions",
+      "dimension": "digital-infra-energy"
+    },
+    {
+      "id": "atlas-res-aeso",
+      "name": "AESO — Alberta Grid & Connection Queue",
+      "category": "power-grids-satellites-policy",
+      "jurisdiction": "AB",
+      "entry_type": [
+        "infrastructure-directory",
+        "dataset"
+      ],
+      "url": "https://www.aeso.ca/",
+      "summary": "Current supply/demand dashboard, pool pricing, and Alberta's large-load connection queue metrics.",
+      "coverage": {
+        "scope": "provincial-territorial"
+      },
+      "access": "free-open",
+      "status": "active",
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "eyeeh-ecosystem-importer",
+        "added_date": "2026-12-28"
+      },
+      "creators": [
+        "AESO"
+      ],
+      "formats": [
+        "Live Dashboard / Reports"
+      ],
+      "tags": [
+        "atlas",
+        "infrastructure",
+        "grid-satellite-policy"
+      ],
+      "notes": "Tableau de bord offre/demande, prix et file d'attente de raccordement en Alberta.",
+      "collection": "canada-digital-infrastructure",
+      "collection_name": "Canadian Digital Infrastructure, Telecom, Energy & Space",
+      "city": "",
+      "category_name": "Power Grids, Satellites & Spectrum Policy",
+      "dimension": "digital-infra-energy"
+    },
+    {
+      "id": "atlas-res-ised-mss",
+      "name": "Approved Mobile Satellite Service (MSS) Providers",
+      "category": "power-grids-satellites-policy",
+      "jurisdiction": "CA",
+      "entry_type": [
+        "infrastructure-directory",
+        "dataset"
+      ],
+      "url": "https://ised-isde.canada.ca/site/spectrum-management-telecommunications/en/licences-and-certificates/authorized-and-approved-mobile-satellite-service-providers",
+      "summary": "Official list of mobile satellite service operators (Iridium, Globalstar, TerreStar, Inmarsat/Viasat) authorized in Canada.",
+      "coverage": {
+        "scope": "canada-wide"
+      },
+      "access": "free-open",
+      "status": "active",
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "eyeeh-ecosystem-importer",
+        "added_date": "2026-12-28"
+      },
+      "creators": [
+        "ISED Canada"
+      ],
+      "formats": [
+        "Gov. Registry"
+      ],
+      "tags": [
+        "atlas",
+        "infrastructure",
+        "grid-satellite-policy"
+      ],
+      "notes": "Liste officielle des fournisseurs de services mobiles par satellite (SMS) autorisés au Canada.",
+      "collection": "canada-digital-infrastructure",
+      "collection_name": "Canadian Digital Infrastructure, Telecom, Energy & Space",
+      "city": "",
+      "category_name": "Power Grids, Satellites & Spectrum Policy",
+      "dimension": "digital-infra-energy"
+    },
+    {
+      "id": "atlas-res-ised-ca-satellites",
+      "name": "Authorized & Approved Canadian Satellites",
+      "category": "power-grids-satellites-policy",
+      "jurisdiction": "CA",
+      "entry_type": [
+        "infrastructure-directory",
+        "dataset"
+      ],
+      "url": "https://ised-isde.canada.ca/site/spectrum-management-telecommunications/en/licences-and-certificates/authorized-and-approved-canadian-satellites",
+      "summary": "Official federal registry of Canadian-licensed domestic satellites in operation or authorized across GEO, MEO, and LEO.",
+      "coverage": {
+        "scope": "canada-wide"
+      },
+      "access": "free-open",
+      "status": "active",
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "eyeeh-ecosystem-importer",
+        "added_date": "2026-12-28"
+      },
+      "creators": [
+        "ISED Canada"
+      ],
+      "formats": [
+        "Gov. Registry"
+      ],
+      "tags": [
+        "atlas",
+        "infrastructure",
+        "grid-satellite-policy"
+      ],
+      "notes": "Registre fédéral officiel des satellites canadiens autorisés et en exploitation (GEO, MEO et LEO).",
+      "collection": "canada-digital-infrastructure",
+      "collection_name": "Canadian Digital Infrastructure, Telecom, Energy & Space",
+      "city": "",
+      "category_name": "Power Grids, Satellites & Spectrum Policy",
+      "dimension": "digital-infra-energy"
+    },
+    {
+      "id": "atlas-res-bc-hydro",
+      "name": "BC Hydro Industrial & Clean Grid",
+      "category": "power-grids-satellites-policy",
+      "jurisdiction": "BC",
+      "entry_type": [
+        "infrastructure-directory",
+        "dataset"
+      ],
+      "url": "https://www.bchydro.com/",
+      "summary": "Clean hydroelectric supply profile and large industrial connection processes across British Columbia.",
+      "coverage": {
+        "scope": "provincial-territorial"
+      },
+      "access": "free-open",
+      "status": "active",
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "eyeeh-ecosystem-importer",
+        "added_date": "2026-12-28"
+      },
+      "creators": [
+        "BC Hydro"
+      ],
+      "formats": [
+        "Utility Portal"
+      ],
+      "tags": [
+        "atlas",
+        "infrastructure",
+        "grid-satellite-policy"
+      ],
+      "notes": "Profil d'approvisionnement hydroélectrique propre et raccordements industriels en C.-B.",
+      "collection": "canada-digital-infrastructure",
+      "collection_name": "Canadian Digital Infrastructure, Telecom, Energy & Space",
+      "city": "",
+      "category_name": "Power Grids, Satellites & Spectrum Policy",
+      "dimension": "digital-infra-energy"
+    },
+    {
+      "id": "atlas-res-op-beacon",
+      "name": "Beacon Data Centers",
+      "category": "datacentre-cloud-directories",
+      "jurisdiction": "CA",
+      "entry_type": [
+        "infrastructure-directory",
+        "dataset"
+      ],
+      "url": "https://beacondatacenters.com/",
+      "summary": "Developer of gigascale energy-integrated AI campuses in Alberta (Heartland 800 MW & Indus 1,200 MW).",
+      "coverage": {
+        "scope": "canada-wide"
+      },
+      "access": "free-open",
+      "status": "active",
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "eyeeh-ecosystem-importer",
+        "added_date": "2026-12-28"
+      },
+      "creators": [
+        "Beacon AI"
+      ],
+      "formats": [
+        "Operator Site"
+      ],
+      "tags": [
+        "atlas",
+        "infrastructure",
+        "datacentre-directories"
+      ],
+      "notes": "Promoteur de campus IA gigawatts intégrés énergétiquement en Alberta (Heartland et Indus).",
+      "collection": "canada-digital-infrastructure",
+      "collection_name": "Canadian Digital Infrastructure, Telecom, Energy & Space",
+      "city": "",
+      "category_name": "Data Centres, Carrier Hotels & Cloud Regions",
+      "dimension": "digital-infra-energy"
+    },
+    {
+      "id": "atlas-res-cyber-gc-subsea",
+      "name": "Canadian Centre for Cyber Security — Infrastructure",
+      "category": "power-grids-satellites-policy",
+      "jurisdiction": "CA",
+      "entry_type": [
+        "infrastructure-directory",
+        "dataset"
+      ],
+      "url": "https://www.cyber.gc.ca/",
+      "summary": "Federal threat assessments and resilience guidance covering critical telecommunications and subsea infrastructure.",
+      "coverage": {
+        "scope": "canada-wide"
+      },
+      "access": "free-open",
+      "status": "active",
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "eyeeh-ecosystem-importer",
+        "added_date": "2026-12-28"
+      },
+      "creators": [
+        "CSE / Cyber Centre"
+      ],
+      "formats": [
+        "Advisories / Reports"
+      ],
+      "tags": [
+        "atlas",
+        "infrastructure",
+        "grid-satellite-policy"
+      ],
+      "notes": "Évaluations des menaces et guides de résilience fédéraux pour les télécoms et câbles sous-marins.",
+      "collection": "canada-digital-infrastructure",
+      "collection_name": "Canadian Digital Infrastructure, Telecom, Energy & Space",
+      "city": "",
+      "category_name": "Power Grids, Satellites & Spectrum Policy",
+      "dimension": "digital-infra-energy"
+    },
+    {
+      "id": "atlas-res-csa-satellites",
+      "name": "Canadian Space Agency — Satellites Portal",
+      "category": "power-grids-satellites-policy",
+      "jurisdiction": "CA",
+      "entry_type": [
+        "infrastructure-directory",
+        "dataset"
+      ],
+      "url": "https://www.asc-csa.gc.ca/eng/satellites/",
+      "summary": "Official overview of Canadian Earth observation, radar (RCM), scientific, and space-domain awareness satellite missions.",
+      "coverage": {
+        "scope": "canada-wide"
+      },
+      "access": "free-open",
+      "status": "active",
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "eyeeh-ecosystem-importer",
+        "added_date": "2026-12-28"
+      },
+      "creators": [
+        "CSA / ASC"
+      ],
+      "formats": [
+        "Gov. Portal"
+      ],
+      "tags": [
+        "atlas",
+        "infrastructure",
+        "grid-satellite-policy"
+      ],
+      "notes": "Présentation officielle des missions canadiennes d'observation de la Terre, radar (MCR) et sciences spatiales.",
+      "collection": "canada-digital-infrastructure",
+      "collection_name": "Canadian Digital Infrastructure, Telecom, Energy & Space",
+      "city": "",
+      "category_name": "Power Grids, Satellites & Spectrum Policy",
+      "dimension": "digital-infra-energy"
+    },
+    {
+      "id": "atlas-res-canarie-map",
+      "name": "CANARIE National R&E Network Map",
+      "category": "subsea-fibre-telecom-maps",
+      "jurisdiction": "CA",
+      "entry_type": [
+        "infrastructure-directory",
+        "dataset"
+      ],
+      "url": "https://www.canarie.ca/network/",
+      "summary": "Map and partner directory of Canada's ultra-high-speed optical backbone connecting universities, hospitals, and federal labs.",
+      "coverage": {
+        "scope": "canada-wide"
+      },
+      "access": "free-open",
+      "status": "active",
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "eyeeh-ecosystem-importer",
+        "added_date": "2026-12-28"
+      },
+      "creators": [
+        "CANARIE"
+      ],
+      "formats": [
+        "Network Map"
+      ],
+      "tags": [
+        "atlas",
+        "infrastructure",
+        "subsea-fibre-maps"
+      ],
+      "notes": "Carte et répertoire des partenaires de la dorsale optique de recherche reliant universités et laboratoires.",
+      "collection": "canada-digital-infrastructure",
+      "collection_name": "Canadian Digital Infrastructure, Telecom, Energy & Space",
+      "city": "",
+      "category_name": "Subsea Cables, Fibre & Telecom Maps",
+      "dimension": "digital-infra-energy"
+    },
+    {
+      "id": "atlas-res-op-csquare",
+      "name": "Centersquare (Csquare)",
+      "category": "datacentre-cloud-directories",
+      "jurisdiction": "CA",
+      "entry_type": [
+        "infrastructure-directory",
+        "dataset"
+      ],
+      "url": "https://www.csquare.com/",
+      "summary": "Enterprise and wholesale colocation operator running Mississauga YYZ1 and Markham YYZ2.",
+      "coverage": {
+        "scope": "canada-wide"
+      },
+      "access": "free-open",
+      "status": "active",
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "eyeeh-ecosystem-importer",
+        "added_date": "2026-12-28"
+      },
+      "creators": [
+        "Centersquare"
+      ],
+      "formats": [
+        "Operator Site"
+      ],
+      "tags": [
+        "atlas",
+        "infrastructure",
+        "datacentre-directories"
+      ],
+      "notes": "Opérateur de colocation corporative exploitant Mississauga YYZ1 et Markham YYZ2.",
+      "collection": "canada-digital-infrastructure",
+      "collection_name": "Canadian Digital Infrastructure, Telecom, Energy & Space",
+      "city": "",
+      "category_name": "Data Centres, Carrier Hotels & Cloud Regions",
+      "dimension": "digital-infra-energy"
+    },
+    {
+      "id": "atlas-res-cira-ixp",
+      "name": "CIRA Canadian Internet Exchange Resources",
+      "category": "peering-ixp-routing-telemetry",
+      "jurisdiction": "CA",
+      "entry_type": [
+        "infrastructure-directory",
+        "dataset"
+      ],
+      "url": "https://www.cira.ca/en/resources/",
+      "summary": "Canadian domain registry's IXP initiative, domestic routing resilience briefs, and Canadian Shield DNS telemetry.",
+      "coverage": {
+        "scope": "canada-wide"
+      },
+      "access": "free-open",
+      "status": "active",
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "search-snippet",
+        "confidence": "high",
+        "notes": "Automated probe returned HTTP 403 (Forbidden); official portal inherited from verified EyeEh/EyeEh-GovData catalog."
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "eyeeh-ecosystem-importer",
+        "added_date": "2026-12-28"
+      },
+      "creators": [
+        "CIRA"
+      ],
+      "formats": [
+        "Reports / Guides"
+      ],
+      "tags": [
+        "atlas",
+        "infrastructure",
+        "peering-routing-telemetry"
+      ],
+      "notes": "Initiative IXP de l'ACEI, analyses de résilience du routage domestique et télémétrie Bouclier canadien.",
+      "collection": "canada-digital-infrastructure",
+      "collection_name": "Canadian Digital Infrastructure, Telecom, Energy & Space",
+      "city": "",
+      "category_name": "Peering, IXPs & Routing Telemetry",
+      "dimension": "digital-infra-energy"
+    },
+    {
+      "id": "atlas-res-cf-radar-ca",
+      "name": "Cloudflare Radar — Canada",
+      "category": "peering-ixp-routing-telemetry",
+      "jurisdiction": "CA",
+      "entry_type": [
+        "infrastructure-directory",
+        "dataset"
+      ],
+      "url": "https://radar.cloudflare.com/ca",
+      "summary": "Aggregated national traffic, DNS, RPKI, BGP route-leak, and outage visibility across Canadian ASNs (CC BY-NC 4.0).",
+      "coverage": {
+        "scope": "global-with-canada"
+      },
+      "access": "free-open",
+      "status": "active",
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "search-snippet",
+        "confidence": "high",
+        "notes": "Automated probe returned HTTP 403 (Forbidden); official portal inherited from verified EyeEh/EyeEh-GovData catalog."
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "eyeeh-ecosystem-importer",
+        "added_date": "2026-12-28"
+      },
+      "creators": [
+        "Cloudflare"
+      ],
+      "formats": [
+        "Interactive / API"
+      ],
+      "tags": [
+        "atlas",
+        "infrastructure",
+        "peering-routing-telemetry"
+      ],
+      "notes": "Visibilité nationale sur le trafic, DNS, RPKI, fuites BGP et pannes au Canada (CC BY-NC 4.0).",
+      "collection": "canada-digital-infrastructure",
+      "collection_name": "Canadian Digital Infrastructure, Telecom, Energy & Space",
+      "city": "",
+      "category_name": "Peering, IXPs & Routing Telemetry",
+      "dimension": "digital-infra-energy"
+    },
+    {
+      "id": "atlas-res-op-cologix",
+      "name": "Cologix Canada",
+      "category": "datacentre-cloud-directories",
+      "jurisdiction": "CA",
+      "entry_type": [
+        "infrastructure-directory",
+        "dataset"
+      ],
+      "url": "https://cologix.com/",
+      "summary": "Major carrier-hotel and Scalelogix operator across Montréal (12 sites), Toronto (5), Vancouver (5), and Calgary (1).",
+      "coverage": {
+        "scope": "canada-wide"
+      },
+      "access": "free-open",
+      "status": "active",
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "eyeeh-ecosystem-importer",
+        "added_date": "2026-12-28"
+      },
+      "creators": [
+        "Cologix"
+      ],
+      "formats": [
+        "Operator Site"
+      ],
+      "tags": [
+        "atlas",
+        "infrastructure",
+        "datacentre-directories"
+      ],
+      "notes": "Grand opérateur d'hôtels de télécoms et Scalelogix à Montréal, Toronto, Vancouver et Calgary.",
+      "collection": "canada-digital-infrastructure",
+      "collection_name": "Canadian Digital Infrastructure, Telecom, Energy & Space",
+      "city": "",
+      "category_name": "Data Centres, Carrier Hotels & Cloud Regions",
+      "dimension": "digital-infra-energy"
+    },
+    {
+      "id": "atlas-res-op-compass",
+      "name": "Compass Datacenters",
+      "category": "datacentre-cloud-directories",
+      "jurisdiction": "CA",
+      "entry_type": [
+        "infrastructure-directory",
+        "dataset"
+      ],
+      "url": "https://www.compassdatacenters.com/",
+      "summary": "Modular dedicated hyperscale campus developer operating in Toronto (Etobicoke) and Montréal.",
+      "coverage": {
+        "scope": "canada-wide"
+      },
+      "access": "free-open",
+      "status": "active",
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "eyeeh-ecosystem-importer",
+        "added_date": "2026-12-28"
+      },
+      "creators": [
+        "Compass"
+      ],
+      "formats": [
+        "Operator Site"
+      ],
+      "tags": [
+        "atlas",
+        "infrastructure",
+        "datacentre-directories"
+      ],
+      "notes": "Promoteur de campus hyperscale modulaires dédiés à Toronto et Montréal.",
+      "collection": "canada-digital-infrastructure",
+      "collection_name": "Canadian Digital Infrastructure, Telecom, Energy & Space",
+      "city": "",
+      "category_name": "Data Centres, Carrier Hotels & Cloud Regions",
+      "dimension": "digital-infra-energy"
+    },
+    {
+      "id": "atlas-res-compute-atlas",
+      "name": "Compute Atlas",
+      "category": "datacentre-cloud-directories",
+      "jurisdiction": "CA",
+      "entry_type": [
+        "infrastructure-directory",
+        "dataset"
+      ],
+      "url": "https://compute-atlas.com/",
+      "summary": "AI compute and hyperscale cloud campus tracking across Ontario, Québec, and Alberta.",
+      "coverage": {
+        "scope": "canada-wide"
+      },
+      "access": "free-open",
+      "status": "active",
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "eyeeh-ecosystem-importer",
+        "added_date": "2026-12-28"
+      },
+      "creators": [
+        "Compute Atlas"
+      ],
+      "formats": [
+        "Map / Tracker"
+      ],
+      "tags": [
+        "atlas",
+        "infrastructure",
+        "datacentre-directories"
+      ],
+      "notes": "Suivi des infrastructures de calcul IA et des campus infonuagiques hyperscale au Canada.",
+      "collection": "canada-digital-infrastructure",
+      "collection_name": "Canadian Digital Infrastructure, Telecom, Energy & Space",
+      "city": "",
+      "category_name": "Data Centres, Carrier Hotels & Cloud Regions",
+      "dimension": "digital-infra-energy"
+    },
+    {
+      "id": "atlas-res-connected-coast",
+      "name": "Connected Coast Subsea Fibre Portal",
+      "category": "subsea-fibre-telecom-maps",
+      "jurisdiction": "CA",
+      "entry_type": [
+        "infrastructure-directory",
+        "dataset"
+      ],
+      "url": "https://connectedcoast.ca/",
+      "summary": "Public KMZ/GIS spatial maps and landing schedules for BC's ~3,400 km coastal and Vancouver Island subsea fibre network.",
+      "coverage": {
+        "scope": "canada-wide"
+      },
+      "access": "free-open",
+      "status": "active",
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "eyeeh-ecosystem-importer",
+        "added_date": "2026-12-28"
+      },
+      "creators": [
+        "CityWest / SRD"
+      ],
+      "formats": [
+        "Interactive Map / KMZ"
+      ],
+      "tags": [
+        "atlas",
+        "infrastructure",
+        "subsea-fibre-maps"
+      ],
+      "notes": "Cartes spatiales KMZ/SIG et calendrier d'atterrissement du réseau sous-marin côtier de la C.-B.",
+      "collection": "canada-digital-infrastructure",
+      "collection_name": "Canadian Digital Infrastructure, Telecom, Energy & Space",
+      "city": "",
+      "category_name": "Subsea Cables, Fibre & Telecom Maps",
+      "dimension": "digital-infra-energy"
+    },
+    {
+      "id": "atlas-res-crtc-broadband-fund",
+      "name": "CRTC Broadband Fund & Transport Tracker",
+      "category": "subsea-fibre-telecom-maps",
+      "jurisdiction": "CA",
+      "entry_type": [
+        "infrastructure-directory",
+        "dataset"
+      ],
+      "url": "https://crtc.gc.ca/eng/internet/internet.htm",
+      "summary": "Tracks federally funded rural and northern fibre backbone builds and wholesale transport obligations across Canada.",
+      "coverage": {
+        "scope": "canada-wide"
+      },
+      "access": "free-open",
+      "status": "active",
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "search-snippet",
+        "confidence": "high",
+        "notes": "Automated probe returned HTTP 403 (Forbidden); official portal inherited from verified EyeEh/EyeEh-GovData catalog."
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "eyeeh-ecosystem-importer",
+        "added_date": "2026-12-28"
+      },
+      "creators": [
+        "CRTC"
+      ],
+      "formats": [
+        "Policy / Project List"
+      ],
+      "tags": [
+        "atlas",
+        "infrastructure",
+        "subsea-fibre-maps"
+      ],
+      "notes": "Suit les projets de dorsales optiques rurales et nordiques financés et les obligations de transport de gros.",
+      "collection": "canada-digital-infrastructure",
+      "collection_name": "Canadian Digital Infrastructure, Telecom, Energy & Space",
+      "city": "",
+      "category_name": "Subsea Cables, Fibre & Telecom Maps",
+      "dimension": "digital-infra-energy"
+    },
+    {
+      "id": "atlas-res-dcm-ca",
+      "name": "Data Center Map — Canada",
+      "category": "datacentre-cloud-directories",
+      "jurisdiction": "CA",
+      "entry_type": [
+        "infrastructure-directory",
+        "dataset"
+      ],
+      "url": "https://www.datacentermap.com/canada/",
+      "summary": "Comprehensive crowdsourced directory of Canadian colocation, carrier hotel, and enterprise data centres by province and city.",
+      "coverage": {
+        "scope": "global-with-canada"
+      },
+      "access": "free-open",
+      "status": "active",
+      "last_verified": "2026-12-29",
+      "verification": {
+        "method": "search-snippet",
+        "confidence": "medium",
+        "notes": "Automated probe returned HTTP 429 (Too Many Requests); commercial directory inherited from EyeEh Atlas."
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "eyeeh-ecosystem-importer",
+        "added_date": "2026-12-28"
+      },
+      "creators": [
+        "Data Center Map"
+      ],
+      "formats": [
+        "Directory"
+      ],
+      "tags": [
+        "atlas",
+        "infrastructure",
+        "datacentre-directories"
+      ],
+      "notes": "Répertoire complet des centres de colocation et hôtels de télécoms canadiens par province et ville.",
+      "collection": "canada-digital-infrastructure",
+      "collection_name": "Canadian Digital Infrastructure, Telecom, Energy & Space",
+      "city": "",
+      "category_name": "Data Centres, Carrier Hotels & Cloud Regions",
+      "dimension": "digital-infra-energy"
+    },
+    {
+      "id": "atlas-res-datacenters-com",
+      "name": "Datacenters.com — Canada",
+      "category": "datacentre-cloud-directories",
+      "jurisdiction": "CA",
+      "entry_type": [
+        "infrastructure-directory",
+        "dataset"
+      ],
+      "url": "https://www.datacenters.com/locations/canada",
+      "summary": "Commercial marketplace and technical spec comparisons for Canadian colocation and interconnection facilities.",
+      "coverage": {
+        "scope": "canada-wide"
+      },
+      "access": "free-open",
+      "status": "active",
+      "last_verified": "2026-12-29",
+      "verification": {
+        "method": "search-snippet",
+        "confidence": "medium",
+        "notes": "Automated probe returned HTTP 429 (Too Many Requests); commercial directory inherited from EyeEh Atlas."
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "eyeeh-ecosystem-importer",
+        "added_date": "2026-12-28"
+      },
+      "creators": [
+        "Datacenters.com"
+      ],
+      "formats": [
+        "Directory"
+      ],
+      "tags": [
+        "atlas",
+        "infrastructure",
+        "datacentre-directories"
+      ],
+      "notes": "Place de marché et comparateur technique de colocation et d'interconnexion au Canada.",
+      "collection": "canada-digital-infrastructure",
+      "collection_name": "Canadian Digital Infrastructure, Telecom, Energy & Space",
+      "city": "",
+      "category_name": "Data Centres, Carrier Hotels & Cloud Regions",
+      "dimension": "digital-infra-energy"
+    },
+    {
+      "id": "atlas-res-dcatlas",
+      "name": "DC Atlas",
+      "category": "datacentre-cloud-directories",
+      "jurisdiction": "CA",
+      "entry_type": [
+        "infrastructure-directory",
+        "dataset"
+      ],
+      "url": "https://dcatlas.io/",
+      "summary": "Operator and facility discovery index covering global and Canadian colocation campuses.",
+      "coverage": {
+        "scope": "canada-wide"
+      },
+      "access": "free-open",
+      "status": "active",
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "eyeeh-ecosystem-importer",
+        "added_date": "2026-12-28"
+      },
+      "creators": [
+        "DC Atlas"
+      ],
+      "formats": [
+        "Directory"
+      ],
+      "tags": [
+        "atlas",
+        "infrastructure",
+        "datacentre-directories"
+      ],
+      "notes": "Index de découverte des opérateurs et centres de colocation canadiens et mondiaux.",
+      "collection": "canada-digital-infrastructure",
+      "collection_name": "Canadian Digital Infrastructure, Telecom, Energy & Space",
+      "city": "",
+      "category_name": "Data Centres, Carrier Hotels & Cloud Regions",
+      "dimension": "digital-infra-energy"
+    },
+    {
+      "id": "atlas-res-op-enovum",
+      "name": "Enovum Data Centers",
+      "category": "datacentre-cloud-directories",
+      "jurisdiction": "CA",
+      "entry_type": [
+        "infrastructure-directory",
+        "dataset"
+      ],
+      "url": "https://www.enovumdc.com/",
+      "summary": "Hydro-powered Montréal high-density GPU/AI colocation operator (MTL01–MTL03).",
+      "coverage": {
+        "scope": "canada-wide"
+      },
+      "access": "free-open",
+      "status": "active",
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "eyeeh-ecosystem-importer",
+        "added_date": "2026-12-28"
+      },
+      "creators": [
+        "Enovum"
+      ],
+      "formats": [
+        "Operator Site"
+      ],
+      "tags": [
+        "atlas",
+        "infrastructure",
+        "datacentre-directories"
+      ],
+      "notes": "Opérateur montréalais de colocation GPU/IA haute densité alimenté à l'hydroélectricité.",
+      "collection": "canada-digital-infrastructure",
+      "collection_name": "Canadian Digital Infrastructure, Telecom, Energy & Space",
+      "city": "",
+      "category_name": "Data Centres, Carrier Hotels & Cloud Regions",
+      "dimension": "digital-infra-energy"
+    },
+    {
+      "id": "atlas-res-op-equinix",
+      "name": "Equinix Canada",
+      "category": "datacentre-cloud-directories",
+      "jurisdiction": "CA",
+      "entry_type": [
+        "infrastructure-directory",
+        "dataset"
+      ],
+      "url": "https://www.equinix.com/data-centers/americas-colocation/canada-colocation",
+      "summary": "Global IBX operator with 16 Canadian sites across Toronto, Markham, Brampton, Montréal, Gatineau, Calgary, Vancouver, Kamloops, Winnipeg, and Saint John.",
+      "coverage": {
+        "scope": "canada-wide"
+      },
+      "access": "free-open",
+      "status": "active",
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "search-snippet",
+        "confidence": "high",
+        "notes": "Automated probe returned HTTP 403 (Forbidden); official portal inherited from verified EyeEh/EyeEh-GovData catalog."
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "eyeeh-ecosystem-importer",
+        "added_date": "2026-12-28"
+      },
+      "creators": [
+        "Equinix"
+      ],
+      "formats": [
+        "Operator Site"
+      ],
+      "tags": [
+        "atlas",
+        "infrastructure",
+        "datacentre-directories"
+      ],
+      "notes": "Opérateur IBX mondial comptant 16 sites canadiens dans 7 provinces.",
+      "collection": "canada-digital-infrastructure",
+      "collection_name": "Canadian Digital Infrastructure, Telecom, Energy & Space",
+      "city": "",
+      "category_name": "Data Centres, Carrier Hotels & Cloud Regions",
+      "dimension": "digital-infra-energy"
+    },
+    {
+      "id": "atlas-res-op-estruxture",
+      "name": "eStruxture Data Centers",
+      "category": "datacentre-cloud-directories",
+      "jurisdiction": "CA",
+      "entry_type": [
+        "infrastructure-directory",
+        "dataset"
+      ],
+      "url": "https://www.estruxture.com/",
+      "summary": "Largest Canadian-owned carrier-neutral operator with campuses across Montréal, Toronto, Barrie, Vancouver, and Calgary.",
+      "coverage": {
+        "scope": "canada-wide"
+      },
+      "access": "free-open",
+      "status": "active",
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "eyeeh-ecosystem-importer",
+        "added_date": "2026-12-28"
+      },
+      "creators": [
+        "eStruxture"
+      ],
+      "formats": [
+        "Operator Site"
+      ],
+      "tags": [
+        "atlas",
+        "infrastructure",
+        "datacentre-directories"
+      ],
+      "notes": "Plus grand opérateur neutre de propriété canadienne (Montréal, Toronto, Barrie, Vancouver, Calgary).",
+      "collection": "canada-digital-infrastructure",
+      "collection_name": "Canadian Digital Infrastructure, Telecom, Energy & Space",
+      "city": "",
+      "category_name": "Data Centres, Carrier Hotels & Cloud Regions",
+      "dimension": "digital-infra-energy"
+    },
+    {
+      "id": "eyeeh-canadian-network-health",
+      "name": "EyeEh Canadian Network, ISP & BGP Health Tracker",
+      "category": "peering-ixp-routing-telemetry",
+      "jurisdiction": "CA",
+      "entry_type": [
+        "web-app",
+        "infrastructure-directory",
+        "source-code"
+      ],
+      "url": "https://eyeeh.ca/network/",
+      "summary": "Dedicated Canadian network health tracker aggregating 40 ISP/infrastructure ASNs, 4 DoH .ca DNS/DNSSEC probes, PeeringDB Canadian IXPs, RIPE Atlas probes, and IODA outage telemetry.",
+      "coverage": {
+        "scope": "canada-wide"
+      },
+      "access": "free-open",
+      "status": "active",
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "other",
+        "added_by": "eyeeh-ecosystem-importer",
+        "added_date": "2026-12-28"
+      },
+      "creators": [
+        "Andrew Paolucci / TitanHold"
+      ],
+      "license": "Apache-2.0",
+      "tags": [
+        "eyeeh",
+        "canada",
+        "infrastructure"
+      ],
+      "open_source": true,
+      "repo_url": "https://github.com/TitanHold/EyeEh",
+      "collection": "canada-digital-infrastructure",
+      "collection_name": "Canadian Digital Infrastructure, Telecom, Energy & Space",
+      "city": "",
+      "category_name": "Peering, IXPs & Routing Telemetry",
+      "dimension": "digital-infra-energy"
+    },
+    {
+      "id": "eyeeh-digital-infra-atlas",
+      "name": "EyeEh Canadian Physical Digital Infrastructure Atlas",
+      "category": "datacentre-cloud-directories",
+      "jurisdiction": "CA",
+      "entry_type": [
+        "web-app",
+        "infrastructure-directory",
+        "source-code"
+      ],
+      "url": "https://eyeeh.ca/atlas/",
+      "summary": "Pure-static interactive atlas mapping 141 Canadian data centres, 48 physical network/fibre/cable systems, 40 satellites/constellations with NORAD TLE snapshots, 13 power grids, and 6 compute corridors.",
+      "coverage": {
+        "scope": "canada-wide"
+      },
+      "access": "free-open",
+      "status": "active",
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "other",
+        "added_by": "eyeeh-ecosystem-importer",
+        "added_date": "2026-12-28"
+      },
+      "creators": [
+        "Andrew Paolucci / TitanHold"
+      ],
+      "license": "Apache-2.0",
+      "tags": [
+        "eyeeh",
+        "canada",
+        "infrastructure"
+      ],
+      "open_source": true,
+      "repo_url": "https://github.com/TitanHold/EyeEh",
+      "collection": "canada-digital-infrastructure",
+      "collection_name": "Canadian Digital Infrastructure, Telecom, Energy & Space",
+      "city": "",
+      "category_name": "Data Centres, Carrier Hotels & Cloud Regions",
+      "dimension": "digital-infra-energy"
+    },
+    {
+      "id": "eyeeh-knowledgebase-hub",
+      "name": "EyeEh Regulated-Industry IT Knowledgebase",
+      "category": "power-grids-satellites-policy",
+      "jurisdiction": "CA",
+      "entry_type": [
+        "web-app",
+        "infrastructure-directory",
+        "source-code"
+      ],
+      "url": "https://eyeeh.ca/knowledge/",
+      "summary": "Seven Canadian regulated-industry IT playbooks (medical IT, financial services, public sector, legal/accounting, energy/utilities, telecom/MSP, education/research) plus registries and funding.",
+      "coverage": {
+        "scope": "canada-wide"
+      },
+      "access": "free-open",
+      "status": "active",
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "other",
+        "added_by": "eyeeh-ecosystem-importer",
+        "added_date": "2026-12-28"
+      },
+      "creators": [
+        "Andrew Paolucci / TitanHold"
+      ],
+      "license": "Apache-2.0",
+      "tags": [
+        "eyeeh",
+        "canada",
+        "infrastructure"
+      ],
+      "open_source": true,
+      "repo_url": "https://github.com/TitanHold/EyeEh",
+      "collection": "canada-digital-infrastructure",
+      "collection_name": "Canadian Digital Infrastructure, Telecom, Energy & Space",
+      "city": "",
+      "category_name": "Power Grids, Satellites & Spectrum Policy",
+      "dimension": "digital-infra-energy"
+    },
+    {
+      "id": "eyeeh-status-platform",
+      "name": "EyeEh — Canadian Service & Infrastructure Status Platform",
+      "category": "peering-ixp-routing-telemetry",
+      "jurisdiction": "CA",
+      "entry_type": [
+        "web-app",
+        "infrastructure-directory",
+        "source-code"
+      ],
+      "url": "https://eyeeh.ca/",
+      "summary": "Zero-cost public status platform monitoring 33 essential web services, 10 Canadian industry sector editions, all 13 provinces/territories, and 40 Canadian ISP & infrastructure ASNs.",
+      "coverage": {
+        "scope": "canada-wide"
+      },
+      "access": "free-open",
+      "status": "active",
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "other",
+        "added_by": "eyeeh-ecosystem-importer",
+        "added_date": "2026-12-28"
+      },
+      "creators": [
+        "Andrew Paolucci / TitanHold"
+      ],
+      "license": "Apache-2.0",
+      "tags": [
+        "eyeeh",
+        "canada",
+        "infrastructure"
+      ],
+      "open_source": true,
+      "repo_url": "https://github.com/TitanHold/EyeEh",
+      "collection": "canada-digital-infrastructure",
+      "collection_name": "Canadian Digital Infrastructure, Telecom, Energy & Space",
+      "city": "",
+      "category_name": "Peering, IXPs & Routing Telemetry",
+      "dimension": "digital-infra-energy"
+    },
+    {
+      "id": "atlas-res-ised-foreign-fss",
+      "name": "Foreign Satellites Approved for FSS in Canada",
+      "category": "power-grids-satellites-policy",
+      "jurisdiction": "CA",
+      "entry_type": [
+        "infrastructure-directory",
+        "dataset"
+      ],
+      "url": "https://ised-isde.canada.ca/site/spectrum-management-telecommunications/en/licences-and-certificates/list-foreign-satellites-approved-provide-fixed-satellite-services-fss-canada",
+      "summary": "Official CPC-2-6-04 list of foreign-licensed fixed-satellite service (FSS) satellites authorized to serve Canadian businesses.",
+      "coverage": {
+        "scope": "canada-wide"
+      },
+      "access": "free-open",
+      "status": "active",
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "eyeeh-ecosystem-importer",
+        "added_date": "2026-12-28"
+      },
+      "creators": [
+        "ISED Canada"
+      ],
+      "formats": [
+        "Gov. Registry"
+      ],
+      "tags": [
+        "atlas",
+        "infrastructure",
+        "grid-satellite-policy"
+      ],
+      "notes": "Liste officielle CPC-2-6-04 des satellites étrangers approuvés pour les services fixes (SFS) au Canada.",
+      "collection": "canada-digital-infrastructure",
+      "collection_name": "Canadian Digital Infrastructure, Telecom, Energy & Space",
+      "city": "",
+      "category_name": "Power Grids, Satellites & Spectrum Policy",
+      "dimension": "digital-infra-energy"
+    },
+    {
+      "id": "atlas-res-bgphe-ca",
+      "name": "Hurricane Electric BGP Toolkit (Canada)",
+      "category": "peering-ixp-routing-telemetry",
+      "jurisdiction": "CA",
+      "entry_type": [
+        "infrastructure-directory",
+        "dataset"
+      ],
+      "url": "https://bgp.he.net/country/CA",
+      "summary": "Link-only country-level BGP routing, peering, and prefix directory for Canadian Autonomous Systems (never scraped).",
+      "coverage": {
+        "scope": "global-with-canada"
+      },
+      "access": "free-open",
+      "status": "active",
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "eyeeh-ecosystem-importer",
+        "added_date": "2026-12-28"
+      },
+      "creators": [
+        "Hurricane Electric"
+      ],
+      "formats": [
+        "Link-Only Directory"
+      ],
+      "tags": [
+        "atlas",
+        "infrastructure",
+        "peering-routing-telemetry"
+      ],
+      "notes": "Répertoire BGP par pays en lien direct uniquement pour les systèmes autonomes canadiens.",
+      "collection": "canada-digital-infrastructure",
+      "collection_name": "Canadian Digital Infrastructure, Telecom, Energy & Space",
+      "city": "",
+      "category_name": "Peering, IXPs & Routing Telemetry",
+      "dimension": "digital-infra-energy"
+    },
+    {
+      "id": "atlas-res-op-hut8",
+      "name": "Hut 8",
+      "category": "datacentre-cloud-directories",
+      "jurisdiction": "CA",
+      "entry_type": [
+        "infrastructure-directory",
+        "dataset"
+      ],
+      "url": "https://www.hut8.com/",
+      "summary": "North American digital infrastructure and HPC operator with Canadian sites in Vaughan, Mississauga, and Kingston.",
+      "coverage": {
+        "scope": "canada-wide"
+      },
+      "access": "free-open",
+      "status": "active",
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "eyeeh-ecosystem-importer",
+        "added_date": "2026-12-28"
+      },
+      "creators": [
+        "Hut 8"
+      ],
+      "formats": [
+        "Operator Site"
+      ],
+      "tags": [
+        "atlas",
+        "infrastructure",
+        "datacentre-directories"
+      ],
+      "notes": "Opérateur d'infrastructure numérique et CHP présent à Vaughan, Mississauga et Kingston.",
+      "collection": "canada-digital-infrastructure",
+      "collection_name": "Canadian Digital Infrastructure, Telecom, Energy & Space",
+      "city": "",
+      "category_name": "Data Centres, Carrier Hotels & Cloud Regions",
+      "dimension": "digital-infra-energy"
+    },
+    {
+      "id": "atlas-res-hydro-quebec",
+      "name": "Hydro-Québec Electricity & Large Loads",
+      "category": "power-grids-satellites-policy",
+      "jurisdiction": "QC",
+      "entry_type": [
+        "infrastructure-directory",
+        "dataset"
+      ],
+      "url": "https://www.hydroquebec.com/",
+      "summary": "Provincial renewable hydro capacity, grid transparency, and large-load industrial/data centre allocation guidelines.",
+      "coverage": {
+        "scope": "provincial-territorial"
+      },
+      "access": "free-open",
+      "status": "active",
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "eyeeh-ecosystem-importer",
+        "added_date": "2026-12-28"
+      },
+      "creators": [
+        "Hydro-Québec"
+      ],
+      "formats": [
+        "Utility Portal"
+      ],
+      "tags": [
+        "atlas",
+        "infrastructure",
+        "grid-satellite-policy"
+      ],
+      "notes": "Capacité hydroélectrique provinciale et lignes directrices d'allocation aux grands centres de données.",
+      "collection": "canada-digital-infrastructure",
+      "collection_name": "Canadian Digital Infrastructure, Telecom, Energy & Space",
+      "city": "",
+      "category_name": "Power Grids, Satellites & Spectrum Policy",
+      "dimension": "digital-infra-energy"
+    },
+    {
+      "id": "atlas-res-ieso",
+      "name": "IESO — Ontario Power Data & Supply Mix",
+      "category": "power-grids-satellites-policy",
+      "jurisdiction": "ON",
+      "entry_type": [
+        "infrastructure-directory",
+        "dataset"
+      ],
+      "url": "https://www.ieso.ca/",
+      "summary": "Real-time Ontario generation mix, hourly demand reports, and Data Centre >50 MW connection planning.",
+      "coverage": {
+        "scope": "provincial-territorial"
+      },
+      "access": "free-open",
+      "status": "active",
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "eyeeh-ecosystem-importer",
+        "added_date": "2026-12-28"
+      },
+      "creators": [
+        "IESO"
+      ],
+      "formats": [
+        "Live Dashboard / CSV"
+      ],
+      "tags": [
+        "atlas",
+        "infrastructure",
+        "grid-satellite-policy"
+      ],
+      "notes": "Production électrique ontarienne en temps réel, demande horaire et planification des charges >50 MW.",
+      "collection": "canada-digital-infrastructure",
+      "collection_name": "Canadian Digital Infrastructure, Telecom, Energy & Space",
+      "city": "",
+      "category_name": "Power Grids, Satellites & Spectrum Policy",
+      "dimension": "digital-infra-energy"
+    },
+    {
+      "id": "atlas-res-ioda-ca",
+      "name": "IODA — Internet Outage Detection (Canada)",
+      "category": "peering-ixp-routing-telemetry",
+      "jurisdiction": "CA",
+      "entry_type": [
+        "infrastructure-directory",
+        "dataset"
+      ],
+      "url": "https://ioda.inetintel.cc.gatech.edu/country/CA",
+      "summary": "Macroscopic near-real-time outage detection combining BGP, active probing, and darknet telemetry across Canada.",
+      "coverage": {
+        "scope": "global-with-canada"
+      },
+      "access": "free-open",
+      "status": "active",
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "eyeeh-ecosystem-importer",
+        "added_date": "2026-12-28"
+      },
+      "creators": [
+        "Georgia Tech"
+      ],
+      "formats": [
+        "Interactive / API"
+      ],
+      "tags": [
+        "atlas",
+        "infrastructure",
+        "peering-routing-telemetry"
+      ],
+      "notes": "Détection macroscopique des pannes Internet au Canada (BGP, sondage actif et télescope réseau).",
+      "collection": "canada-digital-infrastructure",
+      "collection_name": "Canadian Digital Infrastructure, Telecom, Energy & Space",
+      "city": "",
+      "category_name": "Peering, IXPs & Routing Telemetry",
+      "dimension": "digital-infra-energy"
+    },
+    {
+      "id": "atlas-res-ised-sms-search",
+      "name": "ISED Spectrum Management System (SMS) Data Search",
+      "category": "power-grids-satellites-policy",
+      "jurisdiction": "CA",
+      "entry_type": [
+        "infrastructure-directory",
+        "dataset"
+      ],
+      "url": "https://ised-isde.canada.ca/site/spectrum-management-system/en/search-sms-data",
+      "summary": "Official ISED Canada search interface for Spectrum Management System (SMS) radio-frequency licence assignments, station locations, technical parameters, and telecommunications infrastructure records across Canada.",
+      "coverage": {
+        "scope": "canada-wide"
+      },
+      "access": "free-open",
+      "status": "active",
+      "last_verified": "2026-12-29",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "eyeeh-ecosystem-importer",
+        "added_date": "2026-12-29"
+      },
+      "creators": [
+        "ISED Canada"
+      ],
+      "formats": [
+        "Gov. Registry",
+        "CSV"
+      ],
+      "tags": [
+        "atlas",
+        "infrastructure",
+        "spectrum",
+        "grid-satellite-policy"
+      ],
+      "notes": "Recherche officielle dans le Système de gestion du spectre (SGS) d'ISDE pour les licences radio et données techniques au Canada.",
+      "collection": "canada-digital-infrastructure",
+      "collection_name": "Canadian Digital Infrastructure, Telecom, Energy & Space",
+      "city": "",
+      "category_name": "Power Grids, Satellites & Spectrum Policy",
+      "dimension": "digital-infra-energy"
+    },
+    {
+      "id": "atlas-res-mvfl",
+      "name": "Mackenzie Valley Fibre Link (MVFL)",
+      "category": "subsea-fibre-telecom-maps",
+      "jurisdiction": "CA",
+      "entry_type": [
+        "infrastructure-directory",
+        "dataset"
+      ],
+      "url": "https://mvfl.ca/",
+      "summary": "Official route overview and operational information for the ~1,200 km Arctic buried fibre backbone terminating in Inuvik.",
+      "coverage": {
+        "scope": "canada-wide"
+      },
+      "access": "free-open",
+      "status": "active",
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "eyeeh-ecosystem-importer",
+        "added_date": "2026-12-28"
+      },
+      "creators": [
+        "Gov. of NWT"
+      ],
+      "formats": [
+        "Project Portal"
+      ],
+      "tags": [
+        "atlas",
+        "infrastructure",
+        "subsea-fibre-maps"
+      ],
+      "notes": "Présentation du tracé et données opérationnelles du lien optique arctique de ~1 200 km vers Inuvik.",
+      "collection": "canada-digital-infrastructure",
+      "collection_name": "Canadian Digital Infrastructure, Telecom, Energy & Space",
+      "city": "",
+      "category_name": "Subsea Cables, Fibre & Telecom Maps",
+      "dimension": "digital-infra-energy"
+    },
+    {
+      "id": "atlas-res-nrcan-sat",
+      "name": "NRCan Satellite Station Facilities",
+      "category": "power-grids-satellites-policy",
+      "jurisdiction": "CA",
+      "entry_type": [
+        "infrastructure-directory",
+        "dataset"
+      ],
+      "url": "https://natural-resources.canada.ca/science-and-data/science-and-research/earth-observations/canada-centre-for-mapping-and-earth-observation/satellite-station-facilities",
+      "summary": "Official overview of Canada's three federal Earth-observation ground stations (Inuvik, Prince Albert, Gatineau).",
+      "coverage": {
+        "scope": "canada-wide"
+      },
+      "access": "free-open",
+      "status": "active",
+      "last_verified": "2026-12-29",
+      "verification": {
+        "method": "search-snippet",
+        "confidence": "medium",
+        "notes": "Automated probe returned AWS WAF HTTP 202 challenge (x-amzn-waf-action: challenge); official NRCan portal URL."
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "eyeeh-ecosystem-importer",
+        "added_date": "2026-12-28"
+      },
+      "creators": [
+        "Natural Resources Canada"
+      ],
+      "formats": [
+        "Government Portal"
+      ],
+      "tags": [
+        "atlas",
+        "infrastructure",
+        "grid-satellite-policy"
+      ],
+      "notes": "Présentation officielle des trois stations satellites fédérales (Inuvik, Prince Albert, Gatineau).",
+      "collection": "canada-digital-infrastructure",
+      "collection_name": "Canadian Digital Infrastructure, Telecom, Energy & Space",
+      "city": "",
+      "category_name": "Power Grids, Satellites & Spectrum Policy",
+      "dimension": "digital-infra-energy"
+    },
+    {
+      "id": "atlas-res-on-dc-tracker",
+      "name": "Ontario Data Centre Tracker",
+      "category": "datacentre-cloud-directories",
+      "jurisdiction": "ON",
+      "entry_type": [
+        "infrastructure-directory",
+        "dataset"
+      ],
+      "url": "https://ontariodatacentres.ca/",
+      "summary": "Independent tracker covering municipal planning, zoning applications, and active builds across Ontario.",
+      "coverage": {
+        "scope": "provincial-territorial"
+      },
+      "access": "free-open",
+      "status": "active",
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "eyeeh-ecosystem-importer",
+        "added_date": "2026-12-28"
+      },
+      "creators": [
+        "Ontario Data Centres"
+      ],
+      "formats": [
+        "Tracker"
+      ],
+      "tags": [
+        "atlas",
+        "infrastructure",
+        "datacentre-directories"
+      ],
+      "notes": "Plateforme indépendante suivant le zonage municipal, les permis et les chantiers en Ontario.",
+      "collection": "canada-digital-infrastructure",
+      "collection_name": "Canadian Digital Infrastructure, Telecom, Energy & Space",
+      "city": "",
+      "category_name": "Data Centres, Carrier Hotels & Cloud Regions",
+      "dimension": "digital-infra-energy"
+    },
+    {
+      "id": "atlas-res-pch-ixp",
+      "name": "Packet Clearing House (PCH) IXP Directory",
+      "category": "peering-ixp-routing-telemetry",
+      "jurisdiction": "CA",
+      "entry_type": [
+        "infrastructure-directory",
+        "dataset"
+      ],
+      "url": "https://www.pch.net/ixp/dir",
+      "summary": "Global operational IXP directory, historical routing tables, and sovereignty studies on domestic Canadian traffic routing.",
+      "coverage": {
+        "scope": "canada-wide"
+      },
+      "access": "free-open",
+      "status": "active",
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "eyeeh-ecosystem-importer",
+        "added_date": "2026-12-28"
+      },
+      "creators": [
+        "Packet Clearing House"
+      ],
+      "formats": [
+        "Directory / Datasets"
+      ],
+      "tags": [
+        "atlas",
+        "infrastructure",
+        "peering-routing-telemetry"
+      ],
+      "notes": "Répertoire mondial d'IXP, tables de routage historiques et études sur la souveraineté du trafic canadien.",
+      "collection": "canada-digital-infrastructure",
+      "collection_name": "Canadian Digital Infrastructure, Telecom, Energy & Space",
+      "city": "",
+      "category_name": "Peering, IXPs & Routing Telemetry",
+      "dimension": "digital-infra-energy"
+    },
+    {
+      "id": "atlas-res-peeringdb",
+      "name": "PeeringDB (Canada Facilities & IXPs)",
+      "category": "peering-ixp-routing-telemetry",
+      "jurisdiction": "CA",
+      "entry_type": [
+        "infrastructure-directory",
+        "dataset"
+      ],
+      "url": "https://www.peeringdb.com/",
+      "summary": "Authoritative community database of interconnection facilities, carrier hotels, ASNs, peering LANs, and IXP participant counts.",
+      "coverage": {
+        "scope": "global-with-canada"
+      },
+      "access": "free-open",
+      "status": "active",
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "eyeeh-ecosystem-importer",
+        "added_date": "2026-12-28"
+      },
+      "creators": [
+        "PeeringDB"
+      ],
+      "formats": [
+        "Web / REST API JSON"
+      ],
+      "tags": [
+        "atlas",
+        "infrastructure",
+        "peering-routing-telemetry"
+      ],
+      "notes": "Base communautaire de référence des installations d'interconnexion, hôtels de télécoms, ASN et IXP.",
+      "collection": "canada-digital-infrastructure",
+      "collection_name": "Canadian Digital Infrastructure, Telecom, Energy & Space",
+      "city": "",
+      "category_name": "Peering, IXPs & Routing Telemetry",
+      "dimension": "digital-infra-energy"
+    },
+    {
+      "id": "atlas-res-op-qscale",
+      "name": "QScale",
+      "category": "datacentre-cloud-directories",
+      "jurisdiction": "CA",
+      "entry_type": [
+        "infrastructure-directory",
+        "dataset"
+      ],
+      "url": "https://www.qscale.com/",
+      "summary": "Québec-based developer of the 142 MW liquid-cooled, hydro-powered Q01 AI campus in Lévis with waste-heat recovery.",
+      "coverage": {
+        "scope": "canada-wide"
+      },
+      "access": "free-open",
+      "status": "active",
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "eyeeh-ecosystem-importer",
+        "added_date": "2026-12-28"
+      },
+      "creators": [
+        "QScale"
+      ],
+      "formats": [
+        "Operator Site"
+      ],
+      "tags": [
+        "atlas",
+        "infrastructure",
+        "datacentre-directories"
+      ],
+      "notes": "Promoteur québécois du campus IA Q01 (142 MW, refroidissement liquide et récupération thermique) à Lévis.",
+      "collection": "canada-digital-infrastructure",
+      "collection_name": "Canadian Digital Infrastructure, Telecom, Energy & Space",
+      "city": "",
+      "category_name": "Data Centres, Carrier Hotels & Cloud Regions",
+      "dimension": "digital-infra-energy"
+    },
+    {
+      "id": "atlas-res-ripestat",
+      "name": "RIPEstat Data API",
+      "category": "peering-ixp-routing-telemetry",
+      "jurisdiction": "CA",
+      "entry_type": [
+        "infrastructure-directory",
+        "dataset"
+      ],
+      "url": "https://stat.ripe.net/",
+      "summary": "Open BGP routing, prefix visibility, ASN holder, and historical route announcement telemetry powering EyeEh's /network/ tracker.",
+      "coverage": {
+        "scope": "global-with-canada"
+      },
+      "access": "free-open",
+      "status": "active",
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "eyeeh-ecosystem-importer",
+        "added_date": "2026-12-28"
+      },
+      "creators": [
+        "RIPE NCC"
+      ],
+      "formats": [
+        "Web / REST API JSON"
+      ],
+      "tags": [
+        "atlas",
+        "infrastructure",
+        "peering-routing-telemetry"
+      ],
+      "notes": "Télémétrie BGP ouverte, visibilité des préfixes et annonces historiques alimentant /network/ sur EyeEh.",
+      "collection": "canada-digital-infrastructure",
+      "collection_name": "Canadian Digital Infrastructure, Telecom, Energy & Space",
+      "city": "",
+      "category_name": "Peering, IXPs & Routing Telemetry",
+      "dimension": "digital-infra-energy"
+    },
+    {
+      "id": "atlas-res-op-stack",
+      "name": "STACK Infrastructure",
+      "category": "datacentre-cloud-directories",
+      "jurisdiction": "CA",
+      "entry_type": [
+        "infrastructure-directory",
+        "dataset"
+      ],
+      "url": "https://www.stackinfra.com/",
+      "summary": "Wholesale and AI-ready hyperscale campus operator delivering the 56 MW TOR01 campus in Etobicoke.",
+      "coverage": {
+        "scope": "canada-wide"
+      },
+      "access": "free-open",
+      "status": "active",
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "eyeeh-ecosystem-importer",
+        "added_date": "2026-12-28"
+      },
+      "creators": [
+        "STACK"
+      ],
+      "formats": [
+        "Operator Site"
+      ],
+      "tags": [
+        "atlas",
+        "infrastructure",
+        "datacentre-directories"
+      ],
+      "notes": "Opérateur hyperscale livrant le campus TOR01 (56 MW) à Etobicoke (Toronto).",
+      "collection": "canada-digital-infrastructure",
+      "collection_name": "Canadian Digital Infrastructure, Telecom, Energy & Space",
+      "city": "",
+      "category_name": "Data Centres, Carrier Hotels & Cloud Regions",
+      "dimension": "digital-infra-energy"
+    },
+    {
+      "id": "atlas-res-telegeography-subsea",
+      "name": "Submarine Cable Map",
+      "category": "subsea-fibre-telecom-maps",
+      "jurisdiction": "CA",
+      "entry_type": [
+        "infrastructure-directory",
+        "dataset"
+      ],
+      "url": "https://www.submarinecablemap.com/",
+      "summary": "Industry-standard interactive global map and open JSON/GeoJSON dataset of active and planned subsea cable systems and landing stations.",
+      "coverage": {
+        "scope": "global-with-canada"
+      },
+      "access": "free-open",
+      "status": "active",
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "eyeeh-ecosystem-importer",
+        "added_date": "2026-12-28"
+      },
+      "creators": [
+        "TeleGeography"
+      ],
+      "formats": [
+        "Interactive Map / JSON"
+      ],
+      "tags": [
+        "atlas",
+        "infrastructure",
+        "subsea-fibre-maps"
+      ],
+      "notes": "Carte mondiale interactive et jeu de données JSON/GeoJSON de référence des câbles sous-marins actifs et prévus.",
+      "collection": "canada-digital-infrastructure",
+      "collection_name": "Canadian Digital Infrastructure, Telecom, Energy & Space",
+      "city": "",
+      "category_name": "Subsea Cables, Fibre & Telecom Maps",
+      "dimension": "digital-infra-energy"
+    },
+    {
+      "id": "atlas-res-submarine-networks",
+      "name": "Submarine Cable Networks",
+      "category": "subsea-fibre-telecom-maps",
+      "jurisdiction": "CA",
+      "entry_type": [
+        "infrastructure-directory",
+        "dataset"
+      ],
+      "url": "https://www.submarinenetworks.com/",
+      "summary": "Technical profiles and landing station details for EXA Express, EXA Atlantic, Greenland Connect, and North American subsea routes.",
+      "coverage": {
+        "scope": "canada-wide"
+      },
+      "access": "free-open",
+      "status": "active",
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "eyeeh-ecosystem-importer",
+        "added_date": "2026-12-28"
+      },
+      "creators": [
+        "Submarine Networks"
+      ],
+      "formats": [
+        "Reference Portal"
+      ],
+      "tags": [
+        "atlas",
+        "infrastructure",
+        "subsea-fibre-maps"
+      ],
+      "notes": "Fiches techniques et détails des stations d'atterrissement pour EXA Express, EXA Atlantic et Greenland Connect.",
+      "collection": "canada-digital-infrastructure",
+      "collection_name": "Canadian Digital Infrastructure, Telecom, Energy & Space",
+      "city": "",
+      "category_name": "Subsea Cables, Fibre & Telecom Maps",
+      "dimension": "digital-infra-energy"
+    },
+    {
+      "id": "atlas-res-op-telehouse",
+      "name": "Telehouse Canada",
+      "category": "datacentre-cloud-directories",
+      "jurisdiction": "CA",
+      "entry_type": [
+        "infrastructure-directory",
+        "dataset"
+      ],
+      "url": "https://www.telehouse.ca/",
+      "summary": "Downtown Toronto interconnection operator anchoring 151 Front St W, 250 Front St W, and 905 King St W.",
+      "coverage": {
+        "scope": "canada-wide"
+      },
+      "access": "free-open",
+      "status": "active",
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "eyeeh-ecosystem-importer",
+        "added_date": "2026-12-28"
+      },
+      "creators": [
+        "Telehouse Canada"
+      ],
+      "formats": [
+        "Operator Site"
+      ],
+      "tags": [
+        "atlas",
+        "infrastructure",
+        "datacentre-directories"
+      ],
+      "notes": "Opérateur d'interconnexion au centre-ville de Toronto (151 Front O., 250 Front O., 905 King O.).",
+      "collection": "canada-digital-infrastructure",
+      "collection_name": "Canadian Digital Infrastructure, Telecom, Energy & Space",
+      "city": "",
+      "category_name": "Data Centres, Carrier Hotels & Cloud Regions",
+      "dimension": "digital-infra-energy"
+    },
+    {
+      "id": "atlas-res-torix",
+      "name": "TorIX — Toronto Internet Exchange",
+      "category": "peering-ixp-routing-telemetry",
+      "jurisdiction": "CA",
+      "entry_type": [
+        "infrastructure-directory",
+        "dataset"
+      ],
+      "url": "https://www.torix.ca/",
+      "summary": "Canada's largest Internet Exchange Point at 151 Front St W & 45 Parliament St with live aggregate traffic and participant ASN lists.",
+      "coverage": {
+        "scope": "canada-wide"
+      },
+      "access": "free-open",
+      "status": "active",
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "eyeeh-ecosystem-importer",
+        "added_date": "2026-12-28"
+      },
+      "creators": [
+        "TorIX"
+      ],
+      "formats": [
+        "Stats / Member List"
+      ],
+      "tags": [
+        "atlas",
+        "infrastructure",
+        "peering-routing-telemetry"
+      ],
+      "notes": "Plus grand point d'échange Internet du Canada avec statistiques de trafic et liste des ASN participants.",
+      "collection": "canada-digital-infrastructure",
+      "collection_name": "Canadian Digital Infrastructure, Telecom, Energy & Space",
+      "city": "",
+      "category_name": "Peering, IXPs & Routing Telemetry",
+      "dimension": "digital-infra-energy"
+    },
+    {
+      "id": "atlas-res-op-udcs",
+      "name": "Urbacon Data Centre Solutions (UDCS)",
+      "category": "datacentre-cloud-directories",
+      "jurisdiction": "CA",
+      "entry_type": [
+        "infrastructure-directory",
+        "dataset"
+      ],
+      "url": "https://udcsdatacentres.com/",
+      "summary": "100% Canadian-owned developer/operator of Barker Business Park (DC1–DC6, Richmond Hill) and Toronto DC7.",
+      "coverage": {
+        "scope": "canada-wide"
+      },
+      "access": "free-open",
+      "status": "active",
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "eyeeh-ecosystem-importer",
+        "added_date": "2026-12-28"
+      },
+      "creators": [
+        "UDCS"
+      ],
+      "formats": [
+        "Operator Site"
+      ],
+      "tags": [
+        "atlas",
+        "infrastructure",
+        "datacentre-directories"
+      ],
+      "notes": "Promoteur et opérateur 100 % canadien du campus Barker Business Park (Richmond Hill) et Toronto DC7.",
+      "collection": "canada-digital-infrastructure",
+      "collection_name": "Canadian Digital Infrastructure, Telecom, Energy & Space",
+      "city": "",
+      "category_name": "Data Centres, Carrier Hotels & Cloud Regions",
+      "dimension": "digital-infra-energy"
+    },
+    {
+      "id": "atlas-res-op-vantage",
+      "name": "Vantage Data Centers",
+      "category": "datacentre-cloud-directories",
+      "jurisdiction": "CA",
+      "entry_type": [
+        "infrastructure-directory",
+        "dataset"
+      ],
+      "url": "https://vantage-dc.com/",
+      "summary": "Hyperscale campus operator with major hydro-powered campuses in Montréal (QC1/4/6) and Québec City (QC2).",
+      "coverage": {
+        "scope": "canada-wide"
+      },
+      "access": "free-open",
+      "status": "active",
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "eyeeh-ecosystem-importer",
+        "added_date": "2026-12-28"
+      },
+      "creators": [
+        "Vantage"
+      ],
+      "formats": [
+        "Operator Site"
+      ],
+      "tags": [
+        "atlas",
+        "infrastructure",
+        "datacentre-directories"
+      ],
+      "notes": "Opérateur hyperscale avec campus hydroélectriques majeurs à Montréal et Québec.",
+      "collection": "canada-digital-infrastructure",
+      "collection_name": "Canadian Digital Infrastructure, Telecom, Energy & Space",
+      "city": "",
+      "category_name": "Data Centres, Carrier Hotels & Cloud Regions",
+      "dimension": "digital-infra-energy"
+    },
+    {
+      "id": "atlas-res-op-whipcord",
+      "name": "Whipcord Edge",
+      "category": "datacentre-cloud-directories",
+      "jurisdiction": "CA",
+      "entry_type": [
+        "infrastructure-directory",
+        "dataset"
+      ],
+      "url": "https://www.whipcord.com/",
+      "summary": "100% Canadian-owned colocation and hybrid infrastructure operator across Alberta, Ontario, and BC.",
+      "coverage": {
+        "scope": "canada-wide"
+      },
+      "access": "free-open",
+      "status": "active",
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "eyeeh-ecosystem-importer",
+        "added_date": "2026-12-28"
+      },
+      "creators": [
+        "Whipcord Edge"
+      ],
+      "formats": [
+        "Operator Site"
+      ],
+      "tags": [
+        "atlas",
+        "infrastructure",
+        "datacentre-directories"
+      ],
+      "notes": "Opérateur canadien de colocation et d'infrastructure hybride en Alberta, Ontario et C.-B.",
+      "collection": "canada-digital-infrastructure",
+      "collection_name": "Canadian Digital Infrastructure, Telecom, Energy & Space",
+      "city": "",
+      "category_name": "Data Centres, Carrier Hotels & Cloud Regions",
+      "dimension": "digital-infra-energy"
+    },
+    {
+      "id": "atlas-res-op-whitefiber",
+      "name": "WhiteFiber",
+      "category": "datacentre-cloud-directories",
+      "jurisdiction": "CA",
+      "entry_type": [
+        "infrastructure-directory",
+        "dataset"
+      ],
+      "url": "https://www.whitefiber.com/",
+      "summary": "AI infrastructure and high-density colocation platform affiliated with Enovum's Canadian compute footprint.",
+      "coverage": {
+        "scope": "canada-wide"
+      },
+      "access": "free-open",
+      "status": "active",
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "eyeeh-ecosystem-importer",
+        "added_date": "2026-12-28"
+      },
+      "creators": [
+        "WhiteFiber"
+      ],
+      "formats": [
+        "Operator Site"
+      ],
+      "tags": [
+        "atlas",
+        "infrastructure",
+        "datacentre-directories"
+      ],
+      "notes": "Plateforme d'infrastructure IA et de colocation haute densité liée à l'empreinte canadienne d'Enovum.",
+      "collection": "canada-digital-infrastructure",
+      "collection_name": "Canadian Digital Infrastructure, Telecom, Energy & Space",
+      "city": "",
+      "category_name": "Data Centres, Carrier Hotels & Cloud Regions",
+      "dimension": "digital-infra-energy"
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+id: "atlas-res-bc-hydro"
+name: "BC Hydro Industrial & Clean Grid"
+category: "power-grids-satellites-policy"
+jurisdiction: "BC"
+entry_type:
+  - "infrastructure-directory"
+  - "dataset"
+url: "https://www.bchydro.com/"
+summary: "Clean hydroelectric supply profile and large industrial connection processes across British Columbia."
+coverage:
+  scope: "provincial-territorial"
+access: "free-open"
+status: "active"
+last_verified: "2026-12-28"
+verification:
+  method: "fetched-page"
+  confidence: "high"
+provenance:
+  discovered_via: "open-data-portal"
+  added_by: "eyeeh-ecosystem-importer"
+  added_date: "2026-12-28"
+creators:
+  - "BC Hydro"
+formats:
+  - "Utility Portal"
+tags:
+  - "atlas"
+  - "infrastructure"
+  - "grid-satellite-policy"
+notes: "Profil d'approvisionnement hydroélectrique propre et raccordements industriels en C.-B."

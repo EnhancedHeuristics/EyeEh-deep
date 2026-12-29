@@ -48,6 +48,30 @@
       "name_fr": "Médias ouverts, mondes virtuels et communauté",
       "description_en": "Scale Minecraft builds, city-builder maps, flight-sim scenery, indie virtual worlds, and publicly viewable physical scale models.",
       "description_fr": "Reconstructions Minecraft à l'échelle, cartes de simulateurs urbains et de vol, mondes virtuels indépendants et maquettes physiques."
+    },
+    {
+      "id": "government-open-data",
+      "order": 7,
+      "name_en": "Government Open Data, Statistics & Legislation",
+      "name_fr": "Données ouvertes gouvernementales, statistiques et législation",
+      "description_en": "Official Canadian federal, provincial, territorial, and municipal open-data portals, APIs, economic indicators, parliamentary bills, consolidated laws, recalls, and immigration datasets.",
+      "description_fr": "Portails officiels canadiens de données ouvertes fédéraux, provinciaux, territoriaux et municipaux, API, indicateurs économiques, projets de loi, lois codifiées, rappels et données d'immigration."
+    },
+    {
+      "id": "legal-registries-funding",
+      "order": 8,
+      "name_en": "Legal Intelligence, Corporate Registries & Public Funding",
+      "name_fr": "Veille juridique, registres d'entreprises et financement public",
+      "description_en": "Authoritative Canadian corporate registries, sector licensing regulators, court and privacy-tribunal intelligence feeds, federal and provincial grants, regional development agencies, and R&D tax credits.",
+      "description_fr": "Registres corporatifs officiels, organismes de réglementation sectoriels, flux des tribunaux et commissaires à la vie privée, subventions, agences de développement régional et crédits d'impôt R-D."
+    },
+    {
+      "id": "digital-infra-energy",
+      "order": 9,
+      "name_en": "Digital Infrastructure, Telecom, Energy & Space",
+      "name_fr": "Infrastructures numériques, télécoms, énergie et espace",
+      "description_en": "Subsea and long-haul fibre maps, internet exchange points (IXPs), routing telemetry, data-centre directories, provincial electricity grids, satellite orbital resources, and spectrum policy.",
+      "description_fr": "Cartes de câbles sous-marins et fibre longue distance, points d'échange Internet (IXP), télémétrie de routage, répertoires de centres de données, réseaux électriques, satellites et spectre."
     }
   ]
 }

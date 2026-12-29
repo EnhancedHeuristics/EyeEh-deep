@@ -1,0 +1,30 @@
+id: "atlas-res-hydro-quebec"
+name: "Hydro-Québec Electricity & Large Loads"
+category: "power-grids-satellites-policy"
+jurisdiction: "QC"
+entry_type:
+  - "infrastructure-directory"
+  - "dataset"
+url: "https://www.hydroquebec.com/"
+summary: "Provincial renewable hydro capacity, grid transparency, and large-load industrial/data centre allocation guidelines."
+coverage:
+  scope: "provincial-territorial"
+access: "free-open"
+status: "active"
+last_verified: "2026-12-28"
+verification:
+  method: "fetched-page"
+  confidence: "high"
+provenance:
+  discovered_via: "open-data-portal"
+  added_by: "eyeeh-ecosystem-importer"
+  added_date: "2026-12-28"
+creators:
+  - "Hydro-Québec"
+formats:
+  - "Utility Portal"
+tags:
+  - "atlas"
+  - "infrastructure"
+  - "grid-satellite-policy"
+notes: "Capacité hydroélectrique provinciale et lignes directrices d'allocation aux grands centres de données."

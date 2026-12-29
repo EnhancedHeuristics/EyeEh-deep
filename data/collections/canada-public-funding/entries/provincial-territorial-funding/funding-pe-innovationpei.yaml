@@ -1,0 +1,28 @@
+id: "funding-pe-innovationpei"
+name: "Innovation PEI (Ignition Startup Fund & Commercialization)"
+category: "provincial-territorial-funding"
+jurisdiction: "PE"
+entry_type:
+  - "funding-program"
+url: "https://www.innovationpei.com/"
+summary: "Innovation PEI (Non-Repayable Grant / Rebate, CAD 25K (Ignition) / up to CAD 250K+ (R&D / Commercialization / Export)): Island-wide innovation agency supporting startups, bioscience, IT, and export-focused SMEs."
+coverage:
+  scope: "provincial-territorial"
+access: "free-open"
+status: "active"
+last_verified: "2026-12-28"
+verification:
+  method: "fetched-page"
+  confidence: "high"
+provenance:
+  discovered_via: "open-data-portal"
+  added_by: "eyeeh-ecosystem-importer"
+  added_date: "2026-12-28"
+creators:
+  - "Innovation PEI"
+tags:
+  - "funding"
+  - "provincial"
+  - "pe-ca"
+  - "grant"
+notes: "Eligibility: Businesses and entrepreneurs headquartered or establishing operations in Prince Edward Island. Intake: Cohort calls (Ignition) & continuous officer intake"

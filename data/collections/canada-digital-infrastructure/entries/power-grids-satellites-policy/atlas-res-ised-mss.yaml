@@ -1,0 +1,30 @@
+id: "atlas-res-ised-mss"
+name: "Approved Mobile Satellite Service (MSS) Providers"
+category: "power-grids-satellites-policy"
+jurisdiction: "CA"
+entry_type:
+  - "infrastructure-directory"
+  - "dataset"
+url: "https://ised-isde.canada.ca/site/spectrum-management-telecommunications/en/licences-and-certificates/authorized-and-approved-mobile-satellite-service-providers"
+summary: "Official list of mobile satellite service operators (Iridium, Globalstar, TerreStar, Inmarsat/Viasat) authorized in Canada."
+coverage:
+  scope: "canada-wide"
+access: "free-open"
+status: "active"
+last_verified: "2026-12-28"
+verification:
+  method: "fetched-page"
+  confidence: "high"
+provenance:
+  discovered_via: "open-data-portal"
+  added_by: "eyeeh-ecosystem-importer"
+  added_date: "2026-12-28"
+creators:
+  - "ISED Canada"
+formats:
+  - "Gov. Registry"
+tags:
+  - "atlas"
+  - "infrastructure"
+  - "grid-satellite-policy"
+notes: "Liste officielle des fournisseurs de services mobiles par satellite (SMS) autorisés au Canada."

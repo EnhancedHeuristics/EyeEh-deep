@@ -66,7 +66,10 @@
           "civic-transit",
           "heritage-archives",
           "environment-climate",
-          "culture-community"
+          "culture-community",
+          "government-open-data",
+          "legal-registries-funding",
+          "digital-infra-energy"
         ]
       }
     },

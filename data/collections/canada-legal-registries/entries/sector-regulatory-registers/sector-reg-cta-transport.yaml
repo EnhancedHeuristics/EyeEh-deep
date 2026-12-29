@@ -1,0 +1,27 @@
+id: "sector-reg-cta-transport"
+name: "CTA Licensed Air Carriers & Railway Certificates"
+category: "sector-regulatory-registers"
+jurisdiction: "CA"
+entry_type:
+  - "registry"
+url: "https://otc-cta.gc.ca/"
+summary: "Statutory register by Canadian Transportation Agency (CTA) (logistics-supply-chain): Domestic and international air carrier licences and certificates of fitness for federally regulated railways."
+coverage:
+  scope: "canada-wide"
+access: "free-open"
+status: "active"
+last_verified: "2026-12-28"
+verification:
+  method: "fetched-page"
+  confidence: "high"
+provenance:
+  discovered_via: "open-data-portal"
+  added_by: "eyeeh-ecosystem-importer"
+  added_date: "2026-12-28"
+creators:
+  - "Canadian Transportation Agency (CTA)"
+tags:
+  - "regulator"
+  - "ca-ca"
+  - "logistics-supply-chain"
+notes: "Verify licence suspension status and tariff filings for commercial air cargo or passenger charters."

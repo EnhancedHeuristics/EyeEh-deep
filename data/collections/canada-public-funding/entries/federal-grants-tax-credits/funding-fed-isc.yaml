@@ -1,0 +1,29 @@
+id: "funding-fed-isc"
+name: "Innovative Solutions Canada (ISC)"
+category: "federal-grants-tax-credits"
+jurisdiction: "CA"
+entry_type:
+  - "funding-program"
+url: "https://ised-isde.canada.ca/site/innovative-solutions-canada/en"
+summary: "Federal R&D procurement program operated by ISED that funds Canadian small businesses through grants and contracts to develop, test, and prototype pre-commercial solutions for Government of Canada challenges."
+coverage:
+  scope: "canada-wide"
+access: "free-open"
+status: "active"
+last_verified: "2026-12-29"
+verification:
+  method: "fetched-page"
+  confidence: "high"
+provenance:
+  discovered_via: "open-data-portal"
+  added_by: "eyeeh-ecosystem-importer"
+  added_date: "2026-12-29"
+creators:
+  - "Innovation, Science and Economic Development Canada (ISED)"
+tags:
+  - "funding"
+  - "federal"
+  - "ca-ca"
+  - "procurement"
+  - "innovation"
+notes: "Includes Challenge and Testing streams enabling Canadian SMEs to sell early prototypes to federal departments."

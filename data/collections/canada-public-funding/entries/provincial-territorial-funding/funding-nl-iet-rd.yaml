@@ -1,0 +1,28 @@
+id: "funding-nl-iet-rd"
+name: "NL Innovation, Business Investment & 15% R&D Tax Credit"
+category: "provincial-territorial-funding"
+jurisdiction: "NL"
+entry_type:
+  - "funding-program"
+url: "https://www.gov.nl.ca/iet/"
+summary: "NL Industry, Energy and Technology (IET) (Grant / Equity / 15% Refundable Tax Credit, 15% refundable R&D tax credit + IBIC loans/grants): Provincial R&D, ocean-tech, energy, and digital-innovation grants paired with a 15% refundable R&D credit."
+coverage:
+  scope: "provincial-territorial"
+access: "free-open"
+status: "active"
+last_verified: "2026-12-28"
+verification:
+  method: "fetched-page"
+  confidence: "high"
+provenance:
+  discovered_via: "open-data-portal"
+  added_by: "eyeeh-ecosystem-importer"
+  added_date: "2026-12-28"
+creators:
+  - "NL Industry, Energy and Technology (IET)"
+tags:
+  - "funding"
+  - "provincial"
+  - "nl-ca"
+  - "tax-credit"
+notes: "Eligibility: Corporations and startups operating in Newfoundland and Labrador. Intake: Continuous IBIC/IET intake; annual tax return for R&D credit"

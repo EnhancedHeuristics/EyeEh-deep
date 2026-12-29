@@ -1,0 +1,28 @@
+id: "funding-bc-health-clean"
+name: "CleanBC Industry Fund & Michael Smith Health Research BC"
+category: "provincial-territorial-funding"
+jurisdiction: "BC"
+entry_type:
+  - "funding-program"
+url: "https://healthresearchbc.ca/"
+summary: "BC Ministry of Environment / Health Research BC (Sectoral Transition / Research Grant, Project-dependent decarbonization and clinical research grants): BC's targeted sectoral funds for industrial decarbonization and clinical/health-system research."
+coverage:
+  scope: "provincial-territorial"
+access: "free-open"
+status: "active"
+last_verified: "2026-12-28"
+verification:
+  method: "fetched-page"
+  confidence: "high"
+provenance:
+  discovered_via: "open-data-portal"
+  added_by: "eyeeh-ecosystem-importer"
+  added_date: "2026-12-28"
+creators:
+  - "BC Ministry of Environment / Health Research BC"
+tags:
+  - "funding"
+  - "provincial"
+  - "bc-ca"
+  - "grant"
+notes: "Eligibility: BC industrial emitters (CleanBC) or BC health researchers and health-system partners. Intake: Annual calls for proposals"

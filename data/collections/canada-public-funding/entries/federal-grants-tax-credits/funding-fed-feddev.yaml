@@ -1,0 +1,28 @@
+id: "funding-fed-feddev"
+name: "FedDev Ontario (Southern Ontario RDA)"
+category: "federal-grants-tax-credits"
+jurisdiction: "ON"
+entry_type:
+  - "funding-program"
+url: "https://feddev-ontario.canada.ca/en"
+summary: "Federal Economic Development Agency for Southern Ontario (Repayable / Ecosystem Contribution, CAD 125K–CAD 10M CAD (BSP / REGI / RAII streams)): Primary federal regional development agency supporting scaling businesses and clusters across Southern Ontario."
+coverage:
+  scope: "canada-wide"
+access: "free-open"
+status: "active"
+last_verified: "2026-12-28"
+verification:
+  method: "fetched-page"
+  confidence: "high"
+provenance:
+  discovered_via: "open-data-portal"
+  added_by: "eyeeh-ecosystem-importer"
+  added_date: "2026-12-28"
+creators:
+  - "Federal Economic Development Agency for Southern Ontario"
+tags:
+  - "funding"
+  - "federal"
+  - "on-ca"
+  - "repayable-contribution"
+notes: "Eligibility: SMEs and non-profit ecosystem organizations located in Southern Ontario. Intake: Continuous or periodic intakes (verify RAII/BSP portal)"

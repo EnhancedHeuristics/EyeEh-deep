@@ -1,0 +1,28 @@
+id: "funding-ns-tax-rd"
+name: "Nova Scotia R&D Tax Credit & Research Nova Scotia"
+category: "provincial-territorial-funding"
+jurisdiction: "NS"
+entry_type:
+  - "funding-program"
+url: "https://researchnovascotia.ca/"
+summary: "Government of Nova Scotia / Research Nova Scotia (15% Fully Refundable Tax Credit, 15% refundable R&D tax credit on qualifying NS SR&ED expenditures): Core Nova Scotia R&D tax credit complementing provincial health and ocean research grants."
+coverage:
+  scope: "provincial-territorial"
+access: "free-open"
+status: "active"
+last_verified: "2026-12-28"
+verification:
+  method: "fetched-page"
+  confidence: "high"
+provenance:
+  discovered_via: "open-data-portal"
+  added_by: "eyeeh-ecosystem-importer"
+  added_date: "2026-12-28"
+creators:
+  - "Government of Nova Scotia / Research Nova Scotia"
+tags:
+  - "funding"
+  - "provincial"
+  - "ns-ca"
+  - "tax-credit"
+notes: "Eligibility: Corporations with permanent establishment in Nova Scotia claiming eligible SR&ED. Intake: Annual corporate tax return (T2SCH340)"

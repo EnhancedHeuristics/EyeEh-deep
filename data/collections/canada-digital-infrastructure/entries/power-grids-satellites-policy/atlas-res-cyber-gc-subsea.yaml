@@ -1,0 +1,30 @@
+id: "atlas-res-cyber-gc-subsea"
+name: "Canadian Centre for Cyber Security — Infrastructure"
+category: "power-grids-satellites-policy"
+jurisdiction: "CA"
+entry_type:
+  - "infrastructure-directory"
+  - "dataset"
+url: "https://www.cyber.gc.ca/"
+summary: "Federal threat assessments and resilience guidance covering critical telecommunications and subsea infrastructure."
+coverage:
+  scope: "canada-wide"
+access: "free-open"
+status: "active"
+last_verified: "2026-12-28"
+verification:
+  method: "fetched-page"
+  confidence: "high"
+provenance:
+  discovered_via: "open-data-portal"
+  added_by: "eyeeh-ecosystem-importer"
+  added_date: "2026-12-28"
+creators:
+  - "CSE / Cyber Centre"
+formats:
+  - "Advisories / Reports"
+tags:
+  - "atlas"
+  - "infrastructure"
+  - "grid-satellite-policy"
+notes: "Évaluations des menaces et guides de résilience fédéraux pour les télécoms et câbles sous-marins."

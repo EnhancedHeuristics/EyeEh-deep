@@ -1,0 +1,27 @@
+id: "sector-reg-cbsa-brokers"
+name: "CBSA Licensed Customs Brokers"
+category: "sector-regulatory-registers"
+jurisdiction: "CA"
+entry_type:
+  - "registry"
+url: "https://www.cbsa-asfc.gc.ca/"
+summary: "Statutory register by Canada Border Services Agency (CBSA) (logistics-supply-chain): Licensed Canadian customs brokerage firms authorized to transact commercial import/export entries."
+coverage:
+  scope: "canada-wide"
+access: "free-open"
+status: "active"
+last_verified: "2026-12-28"
+verification:
+  method: "fetched-page"
+  confidence: "high"
+provenance:
+  discovered_via: "open-data-portal"
+  added_by: "eyeeh-ecosystem-importer"
+  added_date: "2026-12-28"
+creators:
+  - "Canada Border Services Agency (CBSA)"
+tags:
+  - "regulator"
+  - "ca-ca"
+  - "logistics-supply-chain"
+notes: "Verify active brokerage licence and CARM readiness prior to granting importer delegation."

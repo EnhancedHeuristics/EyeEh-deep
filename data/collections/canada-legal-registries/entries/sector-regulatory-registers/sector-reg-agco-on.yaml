@@ -1,0 +1,27 @@
+id: "sector-reg-agco-on"
+name: "AGCO Alcohol, Gaming & Cannabis Public Search"
+category: "sector-regulatory-registers"
+jurisdiction: "ON"
+entry_type:
+  - "registry"
+url: "https://www.agco.ca/"
+summary: "Statutory register by Alcohol and Gaming Commission of Ontario (AGCO) (retail-hospitality): Licensed hospitality venues, retail cannabis operators, horse racing, and regulated iGaming operators in Ontario."
+coverage:
+  scope: "provincial-territorial"
+access: "free-open"
+status: "active"
+last_verified: "2026-12-28"
+verification:
+  method: "fetched-page"
+  confidence: "high"
+provenance:
+  discovered_via: "open-data-portal"
+  added_by: "eyeeh-ecosystem-importer"
+  added_date: "2026-12-28"
+creators:
+  - "Alcohol and Gaming Commission of Ontario (AGCO)"
+tags:
+  - "regulator"
+  - "on-ca"
+  - "retail-hospitality"
+notes: "Check active status and regulatory suspension notices before onboarding Ontario hospitality or gaming clients."

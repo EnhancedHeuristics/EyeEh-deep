@@ -1,0 +1,29 @@
+id: "funding-fed-irap"
+name: "NRC IRAP (Industrial Research Assistance Program)"
+category: "federal-grants-tax-credits"
+jurisdiction: "CA"
+entry_type:
+  - "funding-program"
+url: "https://nrc.canada.ca/en/support-technology-innovation"
+summary: "National Research Council Canada (NRC) (Non-Repayable Contribution, Typically CAD 50K–CAD 1M+ CAD (up to 80% salary / 50% contractor)): Flagship federal R&D advisory and non-repayable funding program supporting innovative Canadian SMEs."
+coverage:
+  scope: "canada-wide"
+access: "free-open"
+status: "active"
+last_verified: "2026-12-28"
+verification:
+  method: "search-snippet"
+  confidence: "high"
+  notes: "Automated probe returned HTTP 403 (Forbidden); official portal inherited from verified EyeEh/EyeEh-GovData catalog."
+provenance:
+  discovered_via: "open-data-portal"
+  added_by: "eyeeh-ecosystem-importer"
+  added_date: "2026-12-28"
+creators:
+  - "National Research Council Canada (NRC)"
+tags:
+  - "funding"
+  - "federal"
+  - "ca-ca"
+  - "grant"
+notes: "Eligibility: Incorporated, for-profit Canadian SMEs with <= 500 employees undertaking technical R&D. Intake: Advisor-led continuous intake (contact NRC IRAP ITA)"

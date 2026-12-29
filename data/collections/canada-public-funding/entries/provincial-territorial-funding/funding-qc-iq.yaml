@@ -1,0 +1,28 @@
+id: "funding-qc-iq"
+name: "Investissement Québec (ESSOR & Impulsion PME)"
+category: "provincial-territorial-funding"
+jurisdiction: "QC"
+entry_type:
+  - "funding-program"
+url: "https://www.investquebec.com/"
+summary: "Investissement Québec (Loans, Equity & Non-Repayable Grants, Varies by stream (CAD 50K to multi-million)): Québec's primary financing and innovation agency delivering ESSOR, loan guarantees, and venture equity."
+coverage:
+  scope: "provincial-territorial"
+access: "free-open"
+status: "active"
+last_verified: "2026-12-28"
+verification:
+  method: "fetched-page"
+  confidence: "high"
+provenance:
+  discovered_via: "open-data-portal"
+  added_by: "eyeeh-ecosystem-importer"
+  added_date: "2026-12-28"
+creators:
+  - "Investissement Québec"
+tags:
+  - "funding"
+  - "provincial"
+  - "qc-ca"
+  - "co-investment"
+notes: "Eligibility: Québec-registered businesses investing in productivity, automation, digitization, or commercialization. Intake: Continuous advisor-led intake"

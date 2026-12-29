@@ -1,0 +1,30 @@
+id: "atlas-res-ioda-ca"
+name: "IODA — Internet Outage Detection (Canada)"
+category: "peering-ixp-routing-telemetry"
+jurisdiction: "CA"
+entry_type:
+  - "infrastructure-directory"
+  - "dataset"
+url: "https://ioda.inetintel.cc.gatech.edu/country/CA"
+summary: "Macroscopic near-real-time outage detection combining BGP, active probing, and darknet telemetry across Canada."
+coverage:
+  scope: "global-with-canada"
+access: "free-open"
+status: "active"
+last_verified: "2026-12-28"
+verification:
+  method: "fetched-page"
+  confidence: "high"
+provenance:
+  discovered_via: "open-data-portal"
+  added_by: "eyeeh-ecosystem-importer"
+  added_date: "2026-12-28"
+creators:
+  - "Georgia Tech"
+formats:
+  - "Interactive / API"
+tags:
+  - "atlas"
+  - "infrastructure"
+  - "peering-routing-telemetry"
+notes: "Détection macroscopique des pannes Internet au Canada (BGP, sondage actif et télescope réseau)."

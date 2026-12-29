@@ -1,0 +1,2787 @@
+{
+  "schema_version": 1,
+  "collection": {
+    "id": "canada-legal-registries",
+    "name": "Canadian Corporate Registries, Regulators & Legal Intelligence",
+    "name_fr": "Registres corporatifs, régulateurs et veille juridique du Canada",
+    "summary": "Official federal and provincial/territorial corporate registries, sectoral licensing registers, entity enrichment APIs, courts, privacy tribunals, and CanLII legal intelligence sources from EyeEh.",
+    "summary_fr": "Registres corporatifs fédéraux, provinciaux et territoriaux, registres sectoriels, API d'entités, tribunaux, commissaires à la vie privée et sources CanLII issus d'EyeEh.",
+    "jurisdiction": "CA",
+    "dimensions": [
+      "legal-registries-funding"
+    ],
+    "status": "active",
+    "coverage_scopes": [
+      "canada-wide",
+      "provincial-territorial",
+      "international-ca-linked"
+    ],
+    "imported_from": "https://github.com/TitanHold/EyeEh",
+    "maintainer": "TitanHold / EyeEh-deep",
+    "roadmap_doc": "docs/ROADMAP.md",
+    "created_date": "2026-12-28",
+    "tags": [
+      "registries",
+      "regulators",
+      "legal",
+      "courts",
+      "privacy"
+    ]
+  },
+  "categories": [
+    {
+      "id": "corporate-business-registries",
+      "name": "Corporate & Business Registries",
+      "name_fr": "Registres corporatifs et d'entreprises",
+      "short_name": "Business Registries",
+      "short_name_fr": "Registres d'entreprises",
+      "dimension": "legal-registries-funding",
+      "description": "Official federal and all 13 provincial/territorial corporate registries plus multi-jurisdiction search.",
+      "description_fr": "Registres officiels fédéral et des 13 provinces et territoires ainsi que la recherche multi-juridiction.",
+      "order": 1
+    },
+    {
+      "id": "sector-regulatory-registers",
+      "name": "Sector Licensing & Entity Registers",
+      "name_fr": "Registres sectoriels et sources d'entités",
+      "short_name": "Sector Regulators",
+      "short_name_fr": "Régulateurs sectoriels",
+      "dimension": "legal-registries-funding",
+      "description": "Statutory licensing registers covering finance, healthcare, telecom, energy, legal, accounting, and public procurement.",
+      "description_fr": "Registres statutaires couvrant finance, santé, télécoms, énergie, droit, comptabilité et marchés publics.",
+      "order": 2
+    },
+    {
+      "id": "courts-tribunals-legal-feeds",
+      "name": "Courts, Privacy Tribunals & Legal Feeds",
+      "name_fr": "Tribunaux, vie privée et flux juridiques",
+      "short_name": "Courts & Legal",
+      "short_name_fr": "Tribunaux et droit",
+      "dimension": "legal-registries-funding",
+      "description": "Official Canadian court decisions, privacy commissioner advisories, CanLII indexes, and metadata-only legal feeds.",
+      "description_fr": "Décisions officielles des tribunaux canadiens, avis des commissaires à la vie privée et flux CanLII.",
+      "order": 3
+    }
+  ],
+  "count": 68,
+  "entries": [
+    {
+      "id": "sector-reg-agco-on",
+      "name": "AGCO Alcohol, Gaming & Cannabis Public Search",
+      "category": "sector-regulatory-registers",
+      "jurisdiction": "ON",
+      "entry_type": [
+        "registry"
+      ],
+      "url": "https://www.agco.ca/",
+      "summary": "Statutory register by Alcohol and Gaming Commission of Ontario (AGCO) (retail-hospitality): Licensed hospitality venues, retail cannabis operators, horse racing, and regulated iGaming operators in Ontario.",
+      "coverage": {
+        "scope": "provincial-territorial"
+      },
+      "access": "free-open",
+      "status": "active",
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "eyeeh-ecosystem-importer",
+        "added_date": "2026-12-28"
+      },
+      "creators": [
+        "Alcohol and Gaming Commission of Ontario (AGCO)"
+      ],
+      "tags": [
+        "regulator",
+        "on-ca",
+        "retail-hospitality"
+      ],
+      "notes": "Check active status and regulatory suspension notices before onboarding Ontario hospitality or gaming clients.",
+      "collection": "canada-legal-registries",
+      "collection_name": "Canadian Corporate Registries, Regulators & Legal Intelligence",
+      "city": "",
+      "category_name": "Sector Licensing & Entity Registers",
+      "dimension": "legal-registries-funding"
+    },
+    {
+      "id": "corp-reg-ab-alberta",
+      "name": "Alberta Corporate Registry — Find Corporation Details",
+      "category": "corporate-business-registries",
+      "jurisdiction": "AB",
+      "entry_type": [
+        "registry"
+      ],
+      "url": "https://www.alberta.ca/find-corporation-details",
+      "summary": "Government of Alberta portal explaining how to obtain official corporate registry searches, certified current searches, and corporation profile records for Alberta corporations, non-profits, partnerships, and trade names.",
+      "coverage": {
+        "scope": "provincial-territorial"
+      },
+      "access": "paid-commercial",
+      "status": "active",
+      "last_verified": "2026-12-29",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "eyeeh-ecosystem-importer",
+        "added_date": "2026-12-29"
+      },
+      "creators": [
+        "Government of Alberta"
+      ],
+      "tags": [
+        "corporate-registry",
+        "ab-ca"
+      ],
+      "notes": "Official Alberta corporate search products are fulfilled via authorized Alberta registry agents; basic cross-Canada name lookup is free via Canada's Business Registries.",
+      "collection": "canada-legal-registries",
+      "collection_name": "Canadian Corporate Registries, Regulators & Legal Intelligence",
+      "city": "",
+      "category_name": "Corporate & Business Registries",
+      "dimension": "legal-registries-funding"
+    },
+    {
+      "id": "legal-src-canlii-abca",
+      "name": "Alberta Court of Appeal (CanLII)",
+      "category": "courts-tribunals-legal-feeds",
+      "jurisdiction": "AB",
+      "entry_type": [
+        "legal-feed"
+      ],
+      "url": "https://www.canlii.org/en/ab/abca/rss_new.xml",
+      "summary": "Canadian legal/court/tribunal feed (abca, rss) tracked metadata-only by EyeEh Intelligence. Attribution: CanLII metadata & link — Court of Appeal of Alberta (canlii.org)",
+      "coverage": {
+        "scope": "provincial-territorial"
+      },
+      "access": "free-open",
+      "status": "active",
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "eyeeh-ecosystem-importer",
+        "added_date": "2026-12-28"
+      },
+      "formats": [
+        "RSS"
+      ],
+      "tags": [
+        "legal-feed",
+        "courts",
+        "ab-ca"
+      ],
+      "collection": "canada-legal-registries",
+      "collection_name": "Canadian Corporate Registries, Regulators & Legal Intelligence",
+      "city": "",
+      "category_name": "Courts, Privacy Tribunals & Legal Feeds",
+      "dimension": "legal-registries-funding"
+    },
+    {
+      "id": "sector-reg-auc-alberta",
+      "name": "AUC Regulated Utilities & Market Participants",
+      "category": "sector-regulatory-registers",
+      "jurisdiction": "AB",
+      "entry_type": [
+        "registry"
+      ],
+      "url": "https://www.auc.ab.ca/",
+      "summary": "Statutory register by Alberta Utilities Commission (AUC) (energy-utilities): Electric and natural gas distribution, transmission, and generation operators regulated in Alberta.",
+      "coverage": {
+        "scope": "provincial-territorial"
+      },
+      "access": "free-open",
+      "status": "active",
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "eyeeh-ecosystem-importer",
+        "added_date": "2026-12-28"
+      },
+      "creators": [
+        "Alberta Utilities Commission (AUC)"
+      ],
+      "tags": [
+        "regulator",
+        "ab-ca",
+        "energy-utilities"
+      ],
+      "notes": "Cross-check facility approvals and compliance decisions for commercial energy projects.",
+      "collection": "canada-legal-registries",
+      "collection_name": "Canadian Corporate Registries, Regulators & Legal Intelligence",
+      "city": "",
+      "category_name": "Sector Licensing & Entity Registers",
+      "dimension": "legal-registries-funding"
+    },
+    {
+      "id": "entity-src-boc-rpaa",
+      "name": "Bank of Canada RPAA Payment Service Providers Registry",
+      "category": "sector-regulatory-registers",
+      "jurisdiction": "CA",
+      "entry_type": [
+        "registry",
+        "dataset"
+      ],
+      "url": "https://www.bankofcanada.ca/core-functions/retail-payments-supervision/psp-registry/",
+      "summary": "Bank of Canada public registry of payment service providers (PSPs) registered under the Retail Payment Activities Act (RPAA). Used as an entity registry and enrichment source in EyeEh Entity Impact Intelligence.",
+      "coverage": {
+        "scope": "canada-wide"
+      },
+      "access": "free-open",
+      "status": "active",
+      "last_verified": "2026-12-29",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "eyeeh-ecosystem-importer",
+        "added_date": "2026-12-28"
+      },
+      "creators": [
+        "Bank of Canada"
+      ],
+      "license": "Bank of Canada RPAA Public Registry",
+      "tags": [
+        "entity-source",
+        "regulator",
+        "ca-ca",
+        "financial-services"
+      ],
+      "collection": "canada-legal-registries",
+      "collection_name": "Canadian Corporate Registries, Regulators & Legal Intelligence",
+      "city": "",
+      "category_name": "Sector Licensing & Entity Registers",
+      "dimension": "legal-registries-funding"
+    },
+    {
+      "id": "legal-src-canlii-bcca",
+      "name": "BC Court of Appeal (CanLII)",
+      "category": "courts-tribunals-legal-feeds",
+      "jurisdiction": "BC",
+      "entry_type": [
+        "legal-feed"
+      ],
+      "url": "https://www.canlii.org/en/bc/bcca/rss_new.xml",
+      "summary": "Canadian legal/court/tribunal feed (bcca, rss) tracked metadata-only by EyeEh Intelligence. Attribution: CanLII metadata & link — Court of Appeal for British Columbia (canlii.org)",
+      "coverage": {
+        "scope": "provincial-territorial"
+      },
+      "access": "free-open",
+      "status": "active",
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "eyeeh-ecosystem-importer",
+        "added_date": "2026-12-28"
+      },
+      "formats": [
+        "RSS"
+      ],
+      "tags": [
+        "legal-feed",
+        "courts",
+        "bc-ca"
+      ],
+      "collection": "canada-legal-registries",
+      "collection_name": "Canadian Corporate Registries, Regulators & Legal Intelligence",
+      "city": "",
+      "category_name": "Courts, Privacy Tribunals & Legal Feeds",
+      "dimension": "legal-registries-funding"
+    },
+    {
+      "id": "corp-reg-bc-reg",
+      "name": "BC Registries and Online Services",
+      "category": "corporate-business-registries",
+      "jurisdiction": "BC",
+      "entry_type": [
+        "registry"
+      ],
+      "url": "https://www.bcregistry.gov.bc.ca/",
+      "summary": "British Columbia corporate registry operated by BC Ministry of Citizens' Services. Verifies: Incorporation number, legal status, registered/records office, directors, and extra-provincial registrations.",
+      "coverage": {
+        "scope": "provincial-territorial"
+      },
+      "access": "paid-commercial",
+      "status": "active",
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "eyeeh-ecosystem-importer",
+        "added_date": "2026-12-28"
+      },
+      "creators": [
+        "BC Ministry of Citizens' Services"
+      ],
+      "tags": [
+        "corporate-registry",
+        "bc-ca"
+      ],
+      "notes": "Free name lookup via Canada's Business Registries; detailed filings require a BC Registries account and statutory fee.",
+      "collection": "canada-legal-registries",
+      "collection_name": "Canadian Corporate Registries, Regulators & Legal Intelligence",
+      "city": "",
+      "category_name": "Corporate & Business Registries",
+      "dimension": "legal-registries-funding"
+    },
+    {
+      "id": "sector-reg-bcuc-bc",
+      "name": "BCUC Regulated Public Utilities",
+      "category": "sector-regulatory-registers",
+      "jurisdiction": "BC",
+      "entry_type": [
+        "registry"
+      ],
+      "url": "https://www.bcuc.com/",
+      "summary": "Statutory register by British Columbia Utilities Commission (BCUC) (energy-utilities): Regulated electric, gas, thermal energy, and piped-propane public utilities operating in British Columbia.",
+      "coverage": {
+        "scope": "provincial-territorial"
+      },
+      "access": "free-open",
+      "status": "active",
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "search-snippet",
+        "confidence": "high",
+        "notes": "Automated probe returned HTTP 403 (Forbidden); official portal inherited from verified EyeEh/EyeEh-GovData catalog."
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "eyeeh-ecosystem-importer",
+        "added_date": "2026-12-28"
+      },
+      "creators": [
+        "British Columbia Utilities Commission (BCUC)"
+      ],
+      "tags": [
+        "regulator",
+        "bc-ca",
+        "energy-utilities"
+      ],
+      "notes": "Check approved tariff schedules and exemption orders.",
+      "collection": "canada-legal-registries",
+      "collection_name": "Canadian Corporate Registries, Regulators & Legal Intelligence",
+      "city": "",
+      "category_name": "Sector Licensing & Entity Registers",
+      "dimension": "legal-registries-funding"
+    },
+    {
+      "id": "legal-src-canlii-qccai",
+      "name": "CAI Québec (via CanLII)",
+      "category": "courts-tribunals-legal-feeds",
+      "jurisdiction": "QC",
+      "entry_type": [
+        "legal-feed"
+      ],
+      "url": "https://www.canlii.org/fr/qc/qccai/rss_new.xml",
+      "summary": "Canadian legal/court/tribunal feed (qccai, rss) tracked metadata-only by EyeEh Intelligence. Attribution: CanLII metadata & link — Commission d'accès à l'information du Québec (canlii.org)",
+      "coverage": {
+        "scope": "provincial-territorial"
+      },
+      "access": "free-open",
+      "status": "active",
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "eyeeh-ecosystem-importer",
+        "added_date": "2026-12-28"
+      },
+      "formats": [
+        "RSS"
+      ],
+      "tags": [
+        "legal-feed",
+        "courts",
+        "qc-ca"
+      ],
+      "collection": "canada-legal-registries",
+      "collection_name": "Canadian Corporate Registries, Regulators & Legal Intelligence",
+      "city": "",
+      "category_name": "Courts, Privacy Tribunals & Legal Feeds",
+      "dimension": "legal-registries-funding"
+    },
+    {
+      "id": "sector-reg-cer-energy",
+      "name": "Canada Energy Regulator (CER) Regulated Companies",
+      "category": "sector-regulatory-registers",
+      "jurisdiction": "CA",
+      "entry_type": [
+        "registry"
+      ],
+      "url": "https://www.cer-rec.gc.ca/",
+      "summary": "Statutory register by Canada Energy Regulator (energy-utilities): Interprovincial and international pipelines, power lines, and offshore energy operations under federal jurisdiction.",
+      "coverage": {
+        "scope": "canada-wide"
+      },
+      "access": "free-open",
+      "status": "active",
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "eyeeh-ecosystem-importer",
+        "added_date": "2026-12-28"
+      },
+      "creators": [
+        "Canada Energy Regulator"
+      ],
+      "tags": [
+        "regulator",
+        "ca-ca",
+        "energy-utilities"
+      ],
+      "notes": "Verify pipeline/power-line authorization status and review compliance/safety notices.",
+      "collection": "canada-legal-registries",
+      "collection_name": "Canadian Corporate Registries, Regulators & Legal Intelligence",
+      "city": "",
+      "category_name": "Sector Licensing & Entity Registers",
+      "dimension": "legal-registries-funding"
+    },
+    {
+      "id": "sector-reg-infoway-aiscribe",
+      "name": "Canada Health Infoway AI Scribe Program",
+      "category": "sector-regulatory-registers",
+      "jurisdiction": "CA",
+      "entry_type": [
+        "registry"
+      ],
+      "url": "https://www.infoway-inforoute.ca/",
+      "summary": "Statutory register by Canada Health Infoway (healthcare): Pre-qualified ambient AI scribe vendors evaluated against Canadian privacy, security, and data-residency criteria.",
+      "coverage": {
+        "scope": "canada-wide"
+      },
+      "access": "free-open",
+      "status": "active",
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "eyeeh-ecosystem-importer",
+        "added_date": "2026-12-28"
+      },
+      "creators": [
+        "Canada Health Infoway"
+      ],
+      "tags": [
+        "regulator",
+        "ca-ca",
+        "healthcare"
+      ],
+      "notes": "Pair pre-qualification status with a written non-training contract, auto-purge rules, and express patient consent workflows.",
+      "collection": "canada-legal-registries",
+      "collection_name": "Canadian Corporate Registries, Regulators & Legal Intelligence",
+      "city": "",
+      "category_name": "Sector Licensing & Entity Registers",
+      "dimension": "legal-registries-funding"
+    },
+    {
+      "id": "sector-reg-canadabuys-proc",
+      "name": "CanadaBuys Federal Procurement & Contract History",
+      "category": "sector-regulatory-registers",
+      "jurisdiction": "CA",
+      "entry_type": [
+        "registry"
+      ],
+      "url": "https://canadabuys.canada.ca/",
+      "summary": "Statutory register by Public Services and Procurement Canada (PSPC) (public-sector): Open federal tenders, standing offers, supply arrangements, and awarded federal supplier contracts.",
+      "coverage": {
+        "scope": "canada-wide"
+      },
+      "access": "free-open",
+      "status": "active",
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "eyeeh-ecosystem-importer",
+        "added_date": "2026-12-28"
+      },
+      "creators": [
+        "Public Services and Procurement Canada (PSPC)"
+      ],
+      "tags": [
+        "regulator",
+        "ca-ca",
+        "public-sector"
+      ],
+      "notes": "Use historical contract awards to verify whether a GovTech vendor actively holds federal standing offers.",
+      "collection": "canada-legal-registries",
+      "collection_name": "Canadian Corporate Registries, Regulators & Legal Intelligence",
+      "city": "",
+      "category_name": "Sector Licensing & Entity Registers",
+      "dimension": "legal-registries-funding"
+    },
+    {
+      "id": "sector-reg-tc-aircraft",
+      "name": "Canadian Civil Aircraft Register",
+      "category": "sector-regulatory-registers",
+      "jurisdiction": "CA",
+      "entry_type": [
+        "registry"
+      ],
+      "url": "https://wwwapps.tc.gc.ca/saf-sec-sur/2/ccarcs-riacc/",
+      "summary": "Statutory register by Transport Canada (logistics-supply-chain): Registered commercial and private Canadian aircraft, mark registrations, and legal owners.",
+      "coverage": {
+        "scope": "canada-wide"
+      },
+      "access": "free-open",
+      "status": "active",
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "eyeeh-ecosystem-importer",
+        "added_date": "2026-12-28"
+      },
+      "creators": [
+        "Transport Canada"
+      ],
+      "tags": [
+        "regulator",
+        "ca-ca",
+        "logistics-supply-chain"
+      ],
+      "notes": "Confirm registration marks and owner match the contracting air operator.",
+      "collection": "canada-legal-registries",
+      "collection_name": "Canadian Corporate Registries, Regulators & Legal Intelligence",
+      "city": "",
+      "category_name": "Sector Licensing & Entity Registers",
+      "dimension": "legal-registries-funding"
+    },
+    {
+      "id": "sector-reg-csa-nrs",
+      "name": "Canadian Securities Administrators (CSA)",
+      "category": "sector-regulatory-registers",
+      "jurisdiction": "CA",
+      "entry_type": [
+        "registry"
+      ],
+      "url": "https://www.securities-administrators.ca/",
+      "summary": "Umbrella council of Canada's provincial and territorial securities regulators coordinating capital-markets rules, national registration search links, disciplined persons lists, and investor protection notices.",
+      "coverage": {
+        "scope": "canada-wide"
+      },
+      "access": "free-open",
+      "status": "active",
+      "last_verified": "2026-12-29",
+      "verification": {
+        "method": "search-snippet",
+        "confidence": "high",
+        "notes": "Automated probe returned HTTP 403 WAF; official Canadian securities regulator umbrella portal verified via live task-357 audit."
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "eyeeh-ecosystem-importer",
+        "added_date": "2026-12-29"
+      },
+      "creators": [
+        "Canadian Securities Administrators (CSA)"
+      ],
+      "tags": [
+        "regulator",
+        "securities",
+        "ca-ca",
+        "financial-services"
+      ],
+      "notes": "Provides links to the National Registration Search (NRS) and provincial securities commissions across all 13 provinces and territories.",
+      "collection": "canada-legal-registries",
+      "collection_name": "Canadian Corporate Registries, Regulators & Legal Intelligence",
+      "city": "",
+      "category_name": "Sector Licensing & Entity Registers",
+      "dimension": "legal-registries-funding"
+    },
+    {
+      "id": "sector-reg-cbsa-brokers",
+      "name": "CBSA Licensed Customs Brokers",
+      "category": "sector-regulatory-registers",
+      "jurisdiction": "CA",
+      "entry_type": [
+        "registry"
+      ],
+      "url": "https://www.cbsa-asfc.gc.ca/",
+      "summary": "Statutory register by Canada Border Services Agency (CBSA) (logistics-supply-chain): Licensed Canadian customs brokerage firms authorized to transact commercial import/export entries.",
+      "coverage": {
+        "scope": "canada-wide"
+      },
+      "access": "free-open",
+      "status": "active",
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "eyeeh-ecosystem-importer",
+        "added_date": "2026-12-28"
+      },
+      "creators": [
+        "Canada Border Services Agency (CBSA)"
+      ],
+      "tags": [
+        "regulator",
+        "ca-ca",
+        "logistics-supply-chain"
+      ],
+      "notes": "Verify active brokerage licence and CARM readiness prior to granting importer delegation.",
+      "collection": "canada-legal-registries",
+      "collection_name": "Canadian Corporate Registries, Regulators & Legal Intelligence",
+      "city": "",
+      "category_name": "Sector Licensing & Entity Registers",
+      "dimension": "legal-registries-funding"
+    },
+    {
+      "id": "sector-reg-cicc-immigration",
+      "name": "CICC Public Register of Licensed Immigration Consultants",
+      "category": "sector-regulatory-registers",
+      "jurisdiction": "CA",
+      "entry_type": [
+        "registry"
+      ],
+      "url": "https://college-ic.ca/",
+      "summary": "Statutory register by College of Immigration and Citizenship Consultants (CICC) (professional-services): Active Regulated Canadian Immigration Consultants (RCICs) authorized to represent clients before IRCC.",
+      "coverage": {
+        "scope": "canada-wide"
+      },
+      "access": "free-open",
+      "status": "active",
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "eyeeh-ecosystem-importer",
+        "added_date": "2026-12-28"
+      },
+      "creators": [
+        "College of Immigration and Citizenship Consultants (CICC)"
+      ],
+      "tags": [
+        "regulator",
+        "ca-ca",
+        "professional-services"
+      ],
+      "notes": "Only active 'Active' status licensees (or licensed lawyers/notaries) may charge fees for immigration representation.",
+      "collection": "canada-legal-registries",
+      "collection_name": "Canadian Corporate Registries, Regulators & Legal Intelligence",
+      "city": "",
+      "category_name": "Sector Licensing & Entity Registers",
+      "dimension": "legal-registries-funding"
+    },
+    {
+      "id": "sector-reg-cira-registrars",
+      "name": "CIRA Certified .ca Domain Registrars",
+      "category": "sector-regulatory-registers",
+      "jurisdiction": "CA",
+      "entry_type": [
+        "registry"
+      ],
+      "url": "https://www.cira.ca/",
+      "summary": "Statutory register by Canadian Internet Registration Authority (CIRA) (saas-digital-commerce): Accredited registrars authorized to register and manage .ca domains under Canadian Presence Requirements.",
+      "coverage": {
+        "scope": "canada-wide"
+      },
+      "access": "free-open",
+      "status": "active",
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "search-snippet",
+        "confidence": "high",
+        "notes": "Automated probe returned HTTP 403 (Forbidden); official portal inherited from verified EyeEh/EyeEh-GovData catalog."
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "eyeeh-ecosystem-importer",
+        "added_date": "2026-12-28"
+      },
+      "creators": [
+        "Canadian Internet Registration Authority (CIRA)"
+      ],
+      "tags": [
+        "regulator",
+        "ca-ca",
+        "saas-digital-commerce"
+      ],
+      "notes": "Check DNSSEC support and registry-lock options when selecting registrars for mission-critical Canadian SaaS domains.",
+      "collection": "canada-legal-registries",
+      "collection_name": "Canadian Corporate Registries, Regulators & Legal Intelligence",
+      "city": "",
+      "category_name": "Sector Licensing & Entity Registers",
+      "dimension": "legal-registries-funding"
+    },
+    {
+      "id": "sector-reg-ciro-advisor",
+      "name": "CIRO Dealer & AdvisorReport",
+      "category": "sector-regulatory-registers",
+      "jurisdiction": "CA",
+      "entry_type": [
+        "registry"
+      ],
+      "url": "https://www.ciro.ca/",
+      "summary": "Statutory register by Canadian Investment Regulatory Organization (CIRO) (financial-services): Investment dealer and mutual fund dealer member firms, plus individual advisor disciplinary histories.",
+      "coverage": {
+        "scope": "canada-wide"
+      },
+      "access": "free-open",
+      "status": "active",
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "search-snippet",
+        "confidence": "high",
+        "notes": "Automated probe returned HTTP 403 (Forbidden); official portal inherited from verified EyeEh/EyeEh-GovData catalog."
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "eyeeh-ecosystem-importer",
+        "added_date": "2026-12-28"
+      },
+      "creators": [
+        "Canadian Investment Regulatory Organization (CIRO)"
+      ],
+      "tags": [
+        "regulator",
+        "ca-ca",
+        "financial-services"
+      ],
+      "notes": "Confirm member firm status for investor-protection coverage (CIPF) before transferring funds.",
+      "collection": "canada-legal-registries",
+      "collection_name": "Canadian Corporate Registries, Regulators & Legal Intelligence",
+      "city": "",
+      "category_name": "Sector Licensing & Entity Registers",
+      "dimension": "legal-registries-funding"
+    },
+    {
+      "id": "corp-reg-pe-reg",
+      "name": "Corporate and Business Names Registry",
+      "category": "corporate-business-registries",
+      "jurisdiction": "PE",
+      "entry_type": [
+        "registry"
+      ],
+      "url": "https://www.princeedwardisland.ca/en/topic/corporate-and-business-names-registry",
+      "summary": "Prince Edward Island corporate registry operated by Government of Prince Edward Island. Verifies: Registered business names, PEI corporations, partnerships, and active status.",
+      "coverage": {
+        "scope": "provincial-territorial"
+      },
+      "access": "free-open",
+      "status": "active",
+      "last_verified": "2026-12-29",
+      "verification": {
+        "method": "search-snippet",
+        "confidence": "medium",
+        "notes": "Automated probe redirected to Radware bot-protection challenge (validate.perfdrive.com); official PEI registry URL verified."
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "eyeeh-ecosystem-importer",
+        "added_date": "2026-12-28"
+      },
+      "creators": [
+        "Government of Prince Edward Island"
+      ],
+      "tags": [
+        "corporate-registry",
+        "pe-ca"
+      ],
+      "notes": "Searchable online through PEI Consumer, Corporate and Insurance Division.",
+      "collection": "canada-legal-registries",
+      "collection_name": "Canadian Corporate Registries, Regulators & Legal Intelligence",
+      "city": "",
+      "category_name": "Corporate & Business Registries",
+      "dimension": "legal-registries-funding"
+    },
+    {
+      "id": "corp-reg-ca-federal",
+      "name": "Corporations Canada",
+      "category": "corporate-business-registries",
+      "jurisdiction": "CA",
+      "entry_type": [
+        "registry"
+      ],
+      "url": "https://ised-isde.canada.ca/site/corporations-canada/en",
+      "summary": "Federal corporate registry operated by Innovation, Science and Economic Development Canada (ISED). Administers incorporations, filings, and public corporation searches under the Canada Business Corporations Act (CBCA), Canada Not-for-profit Corporations Act, and Canada Cooperatives Act.",
+      "coverage": {
+        "scope": "canada-wide"
+      },
+      "access": "free-open",
+      "status": "active",
+      "last_verified": "2026-12-29",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "eyeeh-ecosystem-importer",
+        "added_date": "2026-12-29"
+      },
+      "creators": [
+        "Innovation, Science and Economic Development Canada (ISED)"
+      ],
+      "tags": [
+        "corporate-registry",
+        "federal",
+        "ca-ca"
+      ],
+      "notes": "Free online lookup of federal corporations, directors, registered offices, and filing history; complements the CBCA bulk enrichment feed.",
+      "collection": "canada-legal-registries",
+      "collection_name": "Canadian Corporate Registries, Regulators & Legal Intelligence",
+      "city": "",
+      "category_name": "Corporate & Business Registries",
+      "dimension": "legal-registries-funding"
+    },
+    {
+      "id": "entity-src-corporations-canada-cbca",
+      "name": "Corporations Canada (CBCA Active Corporations — opt-in enrichment)",
+      "category": "sector-regulatory-registers",
+      "jurisdiction": "CA",
+      "entry_type": [
+        "registry",
+        "dataset"
+      ],
+      "url": "https://ised-isde.canada.ca/cc/lgcy/fdrlCrpSrch.html",
+      "summary": "Canadian entity registry/enrichment source (ckan_csv_enrich, sector: other) used in EyeEh Entity Impact Intelligence.",
+      "coverage": {
+        "scope": "canada-wide"
+      },
+      "access": "free-open",
+      "status": "active",
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "eyeeh-ecosystem-importer",
+        "added_date": "2026-12-28"
+      },
+      "license": "Open Government Licence — Canada",
+      "tags": [
+        "entity-source",
+        "ca-ca",
+        "other"
+      ],
+      "collection": "canada-legal-registries",
+      "collection_name": "Canadian Corporate Registries, Regulators & Legal Intelligence",
+      "city": "",
+      "category_name": "Sector Licensing & Entity Registers",
+      "dimension": "legal-registries-funding"
+    },
+    {
+      "id": "sector-reg-cpa-bodies",
+      "name": "CPA Provincial & Territorial Member Directories",
+      "category": "sector-regulatory-registers",
+      "jurisdiction": "CA",
+      "entry_type": [
+        "registry"
+      ],
+      "url": "https://www.cpacanada.ca/",
+      "summary": "Statutory register by Chartered Professional Accountants of Canada (CPA Canada) (professional-services): Provincial CPA regulatory bodies verifying licensed public accountants, audit firms, and professional corporations.",
+      "coverage": {
+        "scope": "canada-wide"
+      },
+      "access": "free-open",
+      "status": "active",
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "search-snippet",
+        "confidence": "high",
+        "notes": "Automated probe returned HTTP 403 (Forbidden); official portal inherited from verified EyeEh/EyeEh-GovData catalog."
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "eyeeh-ecosystem-importer",
+        "added_date": "2026-12-28"
+      },
+      "creators": [
+        "Chartered Professional Accountants of Canada (CPA Canada)"
+      ],
+      "tags": [
+        "regulator",
+        "ca-ca",
+        "professional-services"
+      ],
+      "notes": "Confirm public-accounting licence scope specifically before engaging a firm for statutory audits.",
+      "collection": "canada-legal-registries",
+      "collection_name": "Canadian Corporate Registries, Regulators & Legal Intelligence",
+      "city": "",
+      "category_name": "Sector Licensing & Entity Registers",
+      "dimension": "legal-registries-funding"
+    },
+    {
+      "id": "sector-reg-cpso-register",
+      "name": "CPSO Public Doctor & Practice Register",
+      "category": "sector-regulatory-registers",
+      "jurisdiction": "ON",
+      "entry_type": [
+        "registry"
+      ],
+      "url": "https://doctors.cpso.on.ca/",
+      "summary": "Statutory register by College of Physicians and Surgeons of Ontario (CPSO) (healthcare): Licensed physicians, certificates of registration, practice restrictions, and discipline decisions in Ontario.",
+      "coverage": {
+        "scope": "provincial-territorial"
+      },
+      "access": "free-open",
+      "status": "active",
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "eyeeh-ecosystem-importer",
+        "added_date": "2026-12-28"
+      },
+      "creators": [
+        "College of Physicians and Surgeons of Ontario (CPSO)"
+      ],
+      "tags": [
+        "regulator",
+        "on-ca",
+        "healthcare"
+      ],
+      "notes": "Verify medical corporation authorization and active practice status without restrictions.",
+      "collection": "canada-legal-registries",
+      "collection_name": "Canadian Corporate Registries, Regulators & Legal Intelligence",
+      "city": "",
+      "category_name": "Sector Licensing & Entity Registers",
+      "dimension": "legal-registries-funding"
+    },
+    {
+      "id": "sector-reg-cra-charities",
+      "name": "CRA List of Charities & Qualified Donees",
+      "category": "sector-regulatory-registers",
+      "jurisdiction": "CA",
+      "entry_type": [
+        "registry"
+      ],
+      "url": "https://apps.cra-arc.gc.ca/ebci/hacc/srch/pub/dsplyBscSrch",
+      "summary": "Statutory register by Canada Revenue Agency (CRA) (public-sector): Registered charities, public/private foundations, revocation status, and annual T3010 financial filings.",
+      "coverage": {
+        "scope": "canada-wide"
+      },
+      "access": "free-open",
+      "status": "active",
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "eyeeh-ecosystem-importer",
+        "added_date": "2026-12-28"
+      },
+      "creators": [
+        "Canada Revenue Agency (CRA)"
+      ],
+      "tags": [
+        "regulator",
+        "ca-ca",
+        "public-sector"
+      ],
+      "notes": "Confirm active registration status (never revoked or annulled) before issuing donations or public-sector grants.",
+      "collection": "canada-legal-registries",
+      "collection_name": "Canadian Corporate Registries, Regulators & Legal Intelligence",
+      "city": "",
+      "category_name": "Sector Licensing & Entity Registers",
+      "dimension": "legal-registries-funding"
+    },
+    {
+      "id": "sector-reg-cta-transport",
+      "name": "CTA Licensed Air Carriers & Railway Certificates",
+      "category": "sector-regulatory-registers",
+      "jurisdiction": "CA",
+      "entry_type": [
+        "registry"
+      ],
+      "url": "https://otc-cta.gc.ca/",
+      "summary": "Statutory register by Canadian Transportation Agency (CTA) (logistics-supply-chain): Domestic and international air carrier licences and certificates of fitness for federally regulated railways.",
+      "coverage": {
+        "scope": "canada-wide"
+      },
+      "access": "free-open",
+      "status": "active",
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "eyeeh-ecosystem-importer",
+        "added_date": "2026-12-28"
+      },
+      "creators": [
+        "Canadian Transportation Agency (CTA)"
+      ],
+      "tags": [
+        "regulator",
+        "ca-ca",
+        "logistics-supply-chain"
+      ],
+      "notes": "Verify licence suspension status and tariff filings for commercial air cargo or passenger charters.",
+      "collection": "canada-legal-registries",
+      "collection_name": "Canadian Corporate Registries, Regulators & Legal Intelligence",
+      "city": "",
+      "category_name": "Sector Licensing & Entity Registers",
+      "dimension": "legal-registries-funding"
+    },
+    {
+      "id": "sector-reg-ircc-dli",
+      "name": "Designated Learning Institutions (DLI) List",
+      "category": "sector-regulatory-registers",
+      "jurisdiction": "CA",
+      "entry_type": [
+        "registry"
+      ],
+      "url": "https://www.canada.ca/en/immigration-refugees-citizenship/services/study-canada/study-permit/prepare/designated-learning-institutions-list.html",
+      "summary": "Statutory register by Immigration, Refugees and Citizenship Canada (IRCC) (education-research): Post-secondary institutions approved by provincial/territorial governments to host international students.",
+      "coverage": {
+        "scope": "canada-wide"
+      },
+      "access": "free-open",
+      "status": "active",
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "eyeeh-ecosystem-importer",
+        "added_date": "2026-12-28"
+      },
+      "creators": [
+        "Immigration, Refugees and Citizenship Canada (IRCC)"
+      ],
+      "tags": [
+        "regulator",
+        "ca-ca",
+        "education-research"
+      ],
+      "notes": "Confirm DLI number and PGWP eligibility where relevant to institutional verification.",
+      "collection": "canada-legal-registries",
+      "collection_name": "Canadian Corporate Registries, Regulators & Legal Intelligence",
+      "city": "",
+      "category_name": "Sector Licensing & Entity Registers",
+      "dimension": "legal-registries-funding"
+    },
+    {
+      "id": "sector-reg-cicic-edu",
+      "name": "Directory of Recognized Educational Institutions",
+      "category": "sector-regulatory-registers",
+      "jurisdiction": "CA",
+      "entry_type": [
+        "registry"
+      ],
+      "url": "https://www.cicic.ca/",
+      "summary": "Statutory register by Canadian Information Centre for International Credentials (CICIC) (education-research): Recognized Canadian universities, colleges, CEGEPs, and polytechnics authorized by provincial/territorial governments.",
+      "coverage": {
+        "scope": "canada-wide"
+      },
+      "access": "free-open",
+      "status": "active",
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "eyeeh-ecosystem-importer",
+        "added_date": "2026-12-28"
+      },
+      "creators": [
+        "Canadian Information Centre for International Credentials (CICIC)"
+      ],
+      "tags": [
+        "regulator",
+        "ca-ca",
+        "education-research"
+      ],
+      "notes": "Verify degree-granting recognition prior to academic partnerships, research sub-grants, or credential acceptance.",
+      "collection": "canada-legal-registries",
+      "collection_name": "Canadian Corporate Registries, Regulators & Legal Intelligence",
+      "city": "",
+      "category_name": "Sector Licensing & Entity Registers",
+      "dimension": "legal-registries-funding"
+    },
+    {
+      "id": "entity-src-donnees-qc-rena",
+      "name": "Données Québec — Registre des entreprises non admissibles aux contrats publics (RENA)",
+      "category": "sector-regulatory-registers",
+      "jurisdiction": "QC",
+      "entry_type": [
+        "registry",
+        "dataset"
+      ],
+      "url": "https://www.donneesquebec.ca/recherche/dataset/registre-des-entreprises-non-admissibles-aux-contrats-publics-rena",
+      "summary": "Open-data dataset on Données Québec publishing Québec's Register of Enterprises Ineligible for Public Contracts (RENA), listing firms barred from provincial and municipal public procurement.",
+      "coverage": {
+        "scope": "provincial-territorial"
+      },
+      "access": "free-open",
+      "status": "active",
+      "last_verified": "2026-12-29",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "eyeeh-ecosystem-importer",
+        "added_date": "2026-12-29"
+      },
+      "creators": [
+        "Secrétariat du Conseil du trésor du Québec",
+        "Données Québec"
+      ],
+      "tags": [
+        "entity-source",
+        "regulator",
+        "procurement",
+        "qc-ca"
+      ],
+      "notes": "Authoritative Québec public-contract debarment registry useful for vendor due diligence and entity risk enrichment.",
+      "collection": "canada-legal-registries",
+      "collection_name": "Canadian Corporate Registries, Regulators & Legal Intelligence",
+      "city": "",
+      "category_name": "Sector Licensing & Entity Registers",
+      "dimension": "legal-registries-funding"
+    },
+    {
+      "id": "sector-reg-hc-del",
+      "name": "Drug Establishment Licensing (DEL) & Inspection Database",
+      "category": "sector-regulatory-registers",
+      "jurisdiction": "CA",
+      "entry_type": [
+        "registry"
+      ],
+      "url": "https://www.canada.ca/en/health-canada/services/drugs-health-products/compliance-enforcement/establishment-licences.html",
+      "summary": "Statutory register by Health Canada (healthcare): Fabricators, packagers, labs, testers, distributors, importers, and wholesalers of human and veterinary drugs.",
+      "coverage": {
+        "scope": "canada-wide"
+      },
+      "access": "free-open",
+      "status": "active",
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "eyeeh-ecosystem-importer",
+        "added_date": "2026-12-28"
+      },
+      "creators": [
+        "Health Canada"
+      ],
+      "tags": [
+        "regulator",
+        "ca-ca",
+        "healthcare"
+      ],
+      "notes": "Confirm GMP compliance rating and authorized building activities before onboarding pharmaceutical suppliers.",
+      "collection": "canada-legal-registries",
+      "collection_name": "Canadian Corporate Registries, Regulators & Legal Intelligence",
+      "city": "",
+      "category_name": "Sector Licensing & Entity Registers",
+      "dimension": "legal-registries-funding"
+    },
+    {
+      "id": "eyeeh-knowledge-registries",
+      "name": "EyeEh Canadian Business Registries & Approved Operators Guide",
+      "category": "corporate-business-registries",
+      "jurisdiction": "CA",
+      "entry_type": [
+        "web-app",
+        "registry",
+        "document"
+      ],
+      "url": "https://eyeeh.ca/knowledge/registries/",
+      "summary": "Structured reference covering Canada's Business Registries, all 14 federal/provincial/territorial corporate registries, 32 sector licensing registers, and curated approved-operator snapshots.",
+      "coverage": {
+        "scope": "canada-wide"
+      },
+      "access": "free-open",
+      "status": "active",
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "other",
+        "added_by": "eyeeh-ecosystem-importer",
+        "added_date": "2026-12-28"
+      },
+      "creators": [
+        "Andrew Paolucci / TitanHold"
+      ],
+      "license": "Apache-2.0",
+      "tags": [
+        "eyeeh",
+        "registries",
+        "compliance",
+        "canada"
+      ],
+      "open_source": true,
+      "repo_url": "https://github.com/TitanHold/EyeEh",
+      "collection": "canada-legal-registries",
+      "collection_name": "Canadian Corporate Registries, Regulators & Legal Intelligence",
+      "city": "",
+      "category_name": "Corporate & Business Registries",
+      "dimension": "legal-registries-funding"
+    },
+    {
+      "id": "eyeeh-intelligence-hub",
+      "name": "EyeEh Entity Impact & Legal Litigation Intelligence Hub",
+      "category": "courts-tribunals-legal-feeds",
+      "jurisdiction": "CA",
+      "entry_type": [
+        "web-app",
+        "legal-feed",
+        "source-code"
+      ],
+      "url": "https://eyeeh.ca/intelligence/",
+      "summary": "Metadata-only Canadian entity impact and legal litigation monitor aggregating 13 registry/enrichment sources and 17 zero-key court, tribunal, CanLII, and LEGISinfo feeds.",
+      "coverage": {
+        "scope": "canada-wide"
+      },
+      "access": "free-open",
+      "status": "active",
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "other",
+        "added_by": "eyeeh-ecosystem-importer",
+        "added_date": "2026-12-28"
+      },
+      "creators": [
+        "Andrew Paolucci / TitanHold"
+      ],
+      "license": "Apache-2.0",
+      "tags": [
+        "eyeeh",
+        "intelligence",
+        "legal",
+        "registries",
+        "canlii"
+      ],
+      "open_source": true,
+      "repo_url": "https://github.com/TitanHold/EyeEh",
+      "collection": "canada-legal-registries",
+      "collection_name": "Canadian Corporate Registries, Regulators & Legal Intelligence",
+      "city": "",
+      "category_name": "Courts, Privacy Tribunals & Legal Feeds",
+      "dimension": "legal-registries-funding"
+    },
+    {
+      "id": "legal-src-canlii-fca",
+      "name": "Federal Court of Appeal (CanLII)",
+      "category": "courts-tribunals-legal-feeds",
+      "jurisdiction": "CA",
+      "entry_type": [
+        "legal-feed"
+      ],
+      "url": "https://www.canlii.org/en/ca/fca/rss_new.xml",
+      "summary": "Canadian legal/court/tribunal feed (fca, rss) tracked metadata-only by EyeEh Intelligence. Attribution: CanLII metadata & link — Federal Court of Appeal (canlii.org)",
+      "coverage": {
+        "scope": "canada-wide"
+      },
+      "access": "free-open",
+      "status": "active",
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "eyeeh-ecosystem-importer",
+        "added_date": "2026-12-28"
+      },
+      "formats": [
+        "RSS"
+      ],
+      "tags": [
+        "legal-feed",
+        "courts",
+        "ca-ca"
+      ],
+      "collection": "canada-legal-registries",
+      "collection_name": "Canadian Corporate Registries, Regulators & Legal Intelligence",
+      "city": "",
+      "category_name": "Courts, Privacy Tribunals & Legal Feeds",
+      "dimension": "legal-registries-funding"
+    },
+    {
+      "id": "legal-src-fct-decisions",
+      "name": "Federal Court of Canada",
+      "category": "courts-tribunals-legal-feeds",
+      "jurisdiction": "CA",
+      "entry_type": [
+        "legal-feed"
+      ],
+      "url": "https://decisions.fct-cf.gc.ca/fc-cf/decisions/en/rss.do",
+      "summary": "Canadian legal/court/tribunal feed (fc, rss) tracked metadata-only by EyeEh Intelligence. Attribution: Federal Court of Canada (decisions.fct-cf.gc.ca)",
+      "coverage": {
+        "scope": "canada-wide"
+      },
+      "access": "free-open",
+      "status": "active",
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "eyeeh-ecosystem-importer",
+        "added_date": "2026-12-28"
+      },
+      "formats": [
+        "RSS"
+      ],
+      "tags": [
+        "legal-feed",
+        "courts",
+        "ca-ca"
+      ],
+      "collection": "canada-legal-registries",
+      "collection_name": "Canadian Corporate Registries, Regulators & Legal Intelligence",
+      "city": "",
+      "category_name": "Courts, Privacy Tribunals & Legal Feeds",
+      "dimension": "legal-registries-funding"
+    },
+    {
+      "id": "sector-reg-flsc-law",
+      "name": "Federation of Law Societies — Provincial Lawyer Directories",
+      "category": "sector-regulatory-registers",
+      "jurisdiction": "CA",
+      "entry_type": [
+        "registry"
+      ],
+      "url": "https://flsc.ca/",
+      "summary": "Statutory register by Federation of Law Societies of Canada (14 member law societies) (professional-services): Gateway to every provincial and territorial law society public register for licensed lawyers, paralegals, and law firms.",
+      "coverage": {
+        "scope": "canada-wide"
+      },
+      "access": "free-open",
+      "status": "active",
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "eyeeh-ecosystem-importer",
+        "added_date": "2026-12-28"
+      },
+      "creators": [
+        "Federation of Law Societies of Canada (14 member law societies)"
+      ],
+      "tags": [
+        "regulator",
+        "ca-ca",
+        "professional-services"
+      ],
+      "notes": "Check trust-account status, practising insurance, and discipline history in the practitioner's home province/territory.",
+      "collection": "canada-legal-registries",
+      "collection_name": "Canadian Corporate Registries, Regulators & Legal Intelligence",
+      "city": "",
+      "category_name": "Sector Licensing & Entity Registers",
+      "dimension": "legal-registries-funding"
+    },
+    {
+      "id": "entity-src-first-epss",
+      "name": "FIRST EPSS Vulnerability Exploitation Probability",
+      "category": "sector-regulatory-registers",
+      "jurisdiction": "CA",
+      "entry_type": [
+        "registry",
+        "dataset"
+      ],
+      "url": "https://api.first.org/data/v1/epss",
+      "summary": "Canadian entity registry/enrichment source (first_epss, sector: all) used in EyeEh Entity Impact Intelligence.",
+      "coverage": {
+        "scope": "canada-wide"
+      },
+      "access": "free-open",
+      "status": "active",
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "eyeeh-ecosystem-importer",
+        "added_date": "2026-12-28"
+      },
+      "license": "FIRST EPSS Public API",
+      "tags": [
+        "entity-source",
+        "ca-ca",
+        "general"
+      ],
+      "collection": "canada-legal-registries",
+      "collection_name": "Canadian Corporate Registries, Regulators & Legal Intelligence",
+      "city": "",
+      "category_name": "Sector Licensing & Entity Registers",
+      "dimension": "legal-registries-funding"
+    },
+    {
+      "id": "corp-reg-nt-reg",
+      "name": "GNWT Corporate Registries",
+      "category": "corporate-business-registries",
+      "jurisdiction": "NT",
+      "entry_type": [
+        "registry"
+      ],
+      "url": "https://gnwt.ca/business-and-economy/business-licences-taxes-and-regulations/business-names-and-partnerships/corporate-registries-and-registry-search",
+      "summary": "Northwest Territories corporate registry operated by Department of Justice, Government of the Northwest Territories. Verifies: Territorial and extra-territorial corporations, business names, societies, and cooperative associations.",
+      "coverage": {
+        "scope": "provincial-territorial"
+      },
+      "access": "paid-commercial",
+      "status": "active",
+      "last_verified": "2026-12-29",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "eyeeh-ecosystem-importer",
+        "added_date": "2026-12-28"
+      },
+      "creators": [
+        "Department of Justice, Government of the Northwest Territories"
+      ],
+      "tags": [
+        "corporate-registry",
+        "nt-ca"
+      ],
+      "notes": "Official status searches and certificates processed by GNWT Legal Registries. Note: CROS online system was temporarily offline for security improvements as of Dec 2026; manual requests are handled via email, phone, mail, or in person.",
+      "collection": "canada-legal-registries",
+      "collection_name": "Canadian Corporate Registries, Regulators & Legal Intelligence",
+      "city": "",
+      "category_name": "Corporate & Business Registries",
+      "dimension": "legal-registries-funding"
+    },
+    {
+      "id": "corp-reg-sk-isc",
+      "name": "Information Services Corporation (ISC) — Saskatchewan Corporate Registry",
+      "category": "corporate-business-registries",
+      "jurisdiction": "SK",
+      "entry_type": [
+        "registry"
+      ],
+      "url": "https://www.isc.ca/",
+      "summary": "Official Saskatchewan registry operator delivering the Saskatchewan Corporate Registry, land titles, and personal property registry services on behalf of the Government of Saskatchewan.",
+      "coverage": {
+        "scope": "provincial-territorial"
+      },
+      "access": "paid-commercial",
+      "status": "active",
+      "last_verified": "2026-12-29",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "eyeeh-ecosystem-importer",
+        "added_date": "2026-12-29"
+      },
+      "creators": [
+        "Information Services Corporation (ISC)"
+      ],
+      "tags": [
+        "corporate-registry",
+        "sk-ca"
+      ],
+      "notes": "Official Saskatchewan entity filings and certified profile reports carry statutory fees; basic cross-Canada lookup is available via Canada's Business Registries.",
+      "collection": "canada-legal-registries",
+      "collection_name": "Canadian Corporate Registries, Regulators & Legal Intelligence",
+      "city": "",
+      "category_name": "Corporate & Business Registries",
+      "dimension": "legal-registries-funding"
+    },
+    {
+      "id": "legal-src-ipc-on-orders",
+      "name": "IPC Ontario (Orders)",
+      "category": "courts-tribunals-legal-feeds",
+      "jurisdiction": "ON",
+      "entry_type": [
+        "legal-feed"
+      ],
+      "url": "https://decisions.ipc.on.ca/ipc-cipvp/orders/en/rss.do",
+      "summary": "Canadian legal/court/tribunal feed (onipc-orders, rss) tracked metadata-only by EyeEh Intelligence. Attribution: Information and Privacy Commissioner of Ontario (decisions.ipc.on.ca)",
+      "coverage": {
+        "scope": "provincial-territorial"
+      },
+      "access": "free-open",
+      "status": "active",
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "eyeeh-ecosystem-importer",
+        "added_date": "2026-12-28"
+      },
+      "formats": [
+        "RSS"
+      ],
+      "tags": [
+        "legal-feed",
+        "courts",
+        "on-ca"
+      ],
+      "collection": "canada-legal-registries",
+      "collection_name": "Canadian Corporate Registries, Regulators & Legal Intelligence",
+      "city": "",
+      "category_name": "Courts, Privacy Tribunals & Legal Feeds",
+      "dimension": "legal-registries-funding"
+    },
+    {
+      "id": "legal-src-ipc-on-phipa",
+      "name": "IPC Ontario (PHIPA Decisions)",
+      "category": "courts-tribunals-legal-feeds",
+      "jurisdiction": "ON",
+      "entry_type": [
+        "legal-feed"
+      ],
+      "url": "https://decisions.ipc.on.ca/ipc-cipvp/phipa/en/rss.do",
+      "summary": "Canadian legal/court/tribunal feed (onipc-phipa, rss) tracked metadata-only by EyeEh Intelligence. Attribution: Information and Privacy Commissioner of Ontario (decisions.ipc.on.ca)",
+      "coverage": {
+        "scope": "provincial-territorial"
+      },
+      "access": "free-open",
+      "status": "active",
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "eyeeh-ecosystem-importer",
+        "added_date": "2026-12-28"
+      },
+      "formats": [
+        "RSS"
+      ],
+      "tags": [
+        "legal-feed",
+        "courts",
+        "on-ca"
+      ],
+      "collection": "canada-legal-registries",
+      "collection_name": "Canadian Corporate Registries, Regulators & Legal Intelligence",
+      "city": "",
+      "category_name": "Courts, Privacy Tribunals & Legal Feeds",
+      "dimension": "legal-registries-funding"
+    },
+    {
+      "id": "legal-src-ipc-on-privacy",
+      "name": "IPC Ontario (Privacy Decisions)",
+      "category": "courts-tribunals-legal-feeds",
+      "jurisdiction": "ON",
+      "entry_type": [
+        "legal-feed"
+      ],
+      "url": "https://decisions.ipc.on.ca/ipc-cipvp/privacy/en/rss.do",
+      "summary": "Canadian legal/court/tribunal feed (onipc-privacy, rss) tracked metadata-only by EyeEh Intelligence. Attribution: Information and Privacy Commissioner of Ontario (decisions.ipc.on.ca)",
+      "coverage": {
+        "scope": "provincial-territorial"
+      },
+      "access": "free-open",
+      "status": "active",
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "eyeeh-ecosystem-importer",
+        "added_date": "2026-12-28"
+      },
+      "formats": [
+        "RSS"
+      ],
+      "tags": [
+        "legal-feed",
+        "courts",
+        "on-ca"
+      ],
+      "collection": "canada-legal-registries",
+      "collection_name": "Canadian Corporate Registries, Regulators & Legal Intelligence",
+      "city": "",
+      "category_name": "Courts, Privacy Tribunals & Legal Feeds",
+      "dimension": "legal-registries-funding"
+    },
+    {
+      "id": "corp-reg-mb-co",
+      "name": "Manitoba Companies Office",
+      "category": "corporate-business-registries",
+      "jurisdiction": "MB",
+      "entry_type": [
+        "registry"
+      ],
+      "url": "https://companiesoffice.gov.mb.ca/",
+      "summary": "Manitoba corporate registry operated by Government of Manitoba. Verifies: Business name registrations, corporations, cooperatives, limited partnerships, and good-standing status.",
+      "coverage": {
+        "scope": "provincial-territorial"
+      },
+      "access": "paid-commercial",
+      "status": "active",
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "eyeeh-ecosystem-importer",
+        "added_date": "2026-12-28"
+      },
+      "creators": [
+        "Government of Manitoba"
+      ],
+      "tags": [
+        "corporate-registry",
+        "mb-ca"
+      ],
+      "notes": "Online account required for full profile extracts; basic summary appears in Canada's Business Registries.",
+      "collection": "canada-legal-registries",
+      "collection_name": "Canadian Corporate Registries, Regulators & Legal Intelligence",
+      "city": "",
+      "category_name": "Corporate & Business Registries",
+      "dimension": "legal-registries-funding"
+    },
+    {
+      "id": "sector-reg-hc-mdall",
+      "name": "Medical Devices Active Licence Listing (MDALL)",
+      "category": "sector-regulatory-registers",
+      "jurisdiction": "CA",
+      "entry_type": [
+        "registry"
+      ],
+      "url": "https://dhpp.hpfb-dgpsa.ca/medical-devices",
+      "related_urls": [
+        {
+          "label": "MDALL API Documentation",
+          "url": "https://health-products.canada.ca/api/documentation/mdall-documentation-en.html"
+        }
+      ],
+      "summary": "Statutory register by Health Canada (healthcare): Active Class II, III, and IV medical devices and Software as a Medical Device (SaMD) licensed for sale in Canada.",
+      "coverage": {
+        "scope": "canada-wide"
+      },
+      "access": "free-open",
+      "status": "active",
+      "last_verified": "2026-12-29",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "eyeeh-ecosystem-importer",
+        "added_date": "2026-12-28"
+      },
+      "creators": [
+        "Health Canada"
+      ],
+      "tags": [
+        "regulator",
+        "ca-ca",
+        "healthcare"
+      ],
+      "notes": "Match exact device identifier and manufacturer legal name when assessing AI diagnostic or imaging software. Legacy mdall-limh web lookup redirected to a Health Canada maintenance notice (construction.hres.ca) during the Dec 2026 audit.",
+      "collection": "canada-legal-registries",
+      "collection_name": "Canadian Corporate Registries, Regulators & Legal Intelligence",
+      "city": "",
+      "category_name": "Sector Licensing & Entity Registers",
+      "dimension": "legal-registries-funding"
+    },
+    {
+      "id": "sector-reg-fintrac-msb",
+      "name": "Money Services Business (MSB) Registry",
+      "category": "sector-regulatory-registers",
+      "jurisdiction": "CA",
+      "entry_type": [
+        "registry"
+      ],
+      "url": "https://fintrac-canafe.canada.ca/msb-esm/reg-eng",
+      "summary": "Statutory register by FINTRAC / CANAFE (financial-services): Foreign exchange dealers, money transmitters, virtual currency dealers, crowdfunding platforms, and cheque-cashing businesses.",
+      "coverage": {
+        "scope": "canada-wide"
+      },
+      "access": "free-open",
+      "status": "active",
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "eyeeh-ecosystem-importer",
+        "added_date": "2026-12-28"
+      },
+      "creators": [
+        "FINTRAC / CANAFE"
+      ],
+      "tags": [
+        "regulator",
+        "ca-ca",
+        "financial-services"
+      ],
+      "notes": "Verify MSB registration number, active expiry date, and permitted activities; check separate enforcement notices.",
+      "collection": "canada-legal-registries",
+      "collection_name": "Canadian Corporate Registries, Regulators & Legal Intelligence",
+      "city": "",
+      "category_name": "Sector Licensing & Entity Registers",
+      "dimension": "legal-registries-funding"
+    },
+    {
+      "id": "corp-reg-nu-reg",
+      "name": "Nunavut Legal Registries",
+      "category": "corporate-business-registries",
+      "jurisdiction": "NU",
+      "entry_type": [
+        "registry"
+      ],
+      "url": "https://www.gov.nu.ca/en/justice-and-law/legal-registries",
+      "summary": "Nunavut corporate registry operated by Department of Justice, Government of Nunavut. Verifies: Territorial and extra-territorial corporations, societies, and registered business names.",
+      "coverage": {
+        "scope": "provincial-territorial"
+      },
+      "access": "paid-commercial",
+      "status": "active",
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "search-snippet",
+        "confidence": "high",
+        "notes": "Automated probe returned HTTP 403 (Forbidden); official portal inherited from verified EyeEh/EyeEh-GovData catalog."
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "eyeeh-ecosystem-importer",
+        "added_date": "2026-12-28"
+      },
+      "creators": [
+        "Department of Justice, Government of Nunavut"
+      ],
+      "tags": [
+        "corporate-registry",
+        "nu-ca"
+      ],
+      "notes": "Public corporate searches are submitted directly to Nunavut Legal Registries by request form.",
+      "collection": "canada-legal-registries",
+      "collection_name": "Canadian Corporate Registries, Regulators & Legal Intelligence",
+      "city": "",
+      "category_name": "Corporate & Business Registries",
+      "dimension": "legal-registries-funding"
+    },
+    {
+      "id": "sector-reg-oeb-ontario",
+      "name": "OEB Licensed Electricity & Gas Utilities",
+      "category": "sector-regulatory-registers",
+      "jurisdiction": "ON",
+      "entry_type": [
+        "registry"
+      ],
+      "url": "https://www.oeb.ca/",
+      "summary": "Statutory register by Ontario Energy Board (OEB) (energy-utilities): Licensed electricity distributors, transmitters, generators, retailers, and natural gas marketers in Ontario.",
+      "coverage": {
+        "scope": "provincial-territorial"
+      },
+      "access": "free-open",
+      "status": "active",
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "eyeeh-ecosystem-importer",
+        "added_date": "2026-12-28"
+      },
+      "creators": [
+        "Ontario Energy Board (OEB)"
+      ],
+      "tags": [
+        "regulator",
+        "on-ca",
+        "energy-utilities"
+      ],
+      "notes": "Confirm active licence number before signing commercial energy retail or sub-metering contracts.",
+      "collection": "canada-legal-registries",
+      "collection_name": "Canadian Corporate Registries, Regulators & Legal Intelligence",
+      "city": "",
+      "category_name": "Sector Licensing & Entity Registers",
+      "dimension": "legal-registries-funding"
+    },
+    {
+      "id": "entity-src-osfi-frfi",
+      "name": "Office of the Superintendent of Financial Institutions (OSFI)",
+      "category": "sector-regulatory-registers",
+      "jurisdiction": "CA",
+      "entry_type": [
+        "registry"
+      ],
+      "url": "https://www.osfi-bsif.gc.ca/en",
+      "summary": "Official federal prudential regulator portal overseeing federally regulated financial institutions (FRFIs) and private pension plans in Canada, providing supervisory notices, regulatory guidance, and institutional oversight resources.",
+      "coverage": {
+        "scope": "canada-wide"
+      },
+      "access": "free-open",
+      "status": "active",
+      "last_verified": "2026-12-29",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "eyeeh-ecosystem-importer",
+        "added_date": "2026-12-29"
+      },
+      "creators": [
+        "Office of the Superintendent of Financial Institutions (OSFI)"
+      ],
+      "tags": [
+        "entity-source",
+        "regulator",
+        "ca-ca",
+        "financial-services"
+      ],
+      "notes": "Complements the specific Who We Regulate register with broader OSFI supervisory advisories, guidelines, and policy updates.",
+      "collection": "canada-legal-registries",
+      "collection_name": "Canadian Corporate Registries, Regulators & Legal Intelligence",
+      "city": "",
+      "category_name": "Sector Licensing & Entity Registers",
+      "dimension": "legal-registries-funding"
+    },
+    {
+      "id": "legal-src-oipc-ab",
+      "name": "OIPC Alberta",
+      "category": "courts-tribunals-legal-feeds",
+      "jurisdiction": "AB",
+      "entry_type": [
+        "legal-feed"
+      ],
+      "url": "https://oipc.ab.ca/feed/",
+      "summary": "Canadian legal/court/tribunal feed (abipc, rss) tracked metadata-only by EyeEh Intelligence. Attribution: OIPC Alberta (oipc.ab.ca)",
+      "coverage": {
+        "scope": "provincial-territorial"
+      },
+      "access": "free-open",
+      "status": "active",
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "eyeeh-ecosystem-importer",
+        "added_date": "2026-12-28"
+      },
+      "formats": [
+        "RSS"
+      ],
+      "tags": [
+        "legal-feed",
+        "courts",
+        "ab-ca"
+      ],
+      "collection": "canada-legal-registries",
+      "collection_name": "Canadian Corporate Registries, Regulators & Legal Intelligence",
+      "city": "",
+      "category_name": "Courts, Privacy Tribunals & Legal Feeds",
+      "dimension": "legal-registries-funding"
+    },
+    {
+      "id": "legal-src-oipc-bc",
+      "name": "OIPC British Columbia",
+      "category": "courts-tribunals-legal-feeds",
+      "jurisdiction": "BC",
+      "entry_type": [
+        "legal-feed"
+      ],
+      "url": "https://www.oipc.bc.ca/WhatsNew.xml",
+      "summary": "Canadian legal/court/tribunal feed (bcipc, rss) tracked metadata-only by EyeEh Intelligence. Attribution: OIPC British Columbia (oipc.bc.ca)",
+      "coverage": {
+        "scope": "provincial-territorial"
+      },
+      "access": "free-open",
+      "status": "active",
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "eyeeh-ecosystem-importer",
+        "added_date": "2026-12-28"
+      },
+      "formats": [
+        "RSS"
+      ],
+      "tags": [
+        "legal-feed",
+        "courts",
+        "bc-ca"
+      ],
+      "collection": "canada-legal-registries",
+      "collection_name": "Canadian Corporate Registries, Regulators & Legal Intelligence",
+      "city": "",
+      "category_name": "Courts, Privacy Tribunals & Legal Feeds",
+      "dimension": "legal-registries-funding"
+    },
+    {
+      "id": "corp-reg-on-obr",
+      "name": "Ontario Business Registry (OBR)",
+      "category": "corporate-business-registries",
+      "jurisdiction": "ON",
+      "entry_type": [
+        "registry"
+      ],
+      "url": "https://www.ontario.ca/page/ontario-business-registry",
+      "summary": "Ontario corporate registry operated by Ministry of Public and Business Service Delivery and Procurement. Verifies: Ontario Corporation Number (OCN), Business Identification Number (BIN), status, amalgamations, and extra-provincial licences.",
+      "coverage": {
+        "scope": "provincial-territorial"
+      },
+      "access": "free-open",
+      "status": "active",
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "eyeeh-ecosystem-importer",
+        "added_date": "2026-12-28"
+      },
+      "creators": [
+        "Ministry of Public and Business Service Delivery and Procurement"
+      ],
+      "tags": [
+        "corporate-registry",
+        "on-ca"
+      ],
+      "notes": "Free basic search online; official corporate profile reports carry a provincial fee.",
+      "collection": "canada-legal-registries",
+      "collection_name": "Canadian Corporate Registries, Regulators & Legal Intelligence",
+      "city": "",
+      "category_name": "Corporate & Business Registries",
+      "dimension": "legal-registries-funding"
+    },
+    {
+      "id": "legal-src-canlii-onca",
+      "name": "Ontario Court of Appeal (CanLII)",
+      "category": "courts-tribunals-legal-feeds",
+      "jurisdiction": "ON",
+      "entry_type": [
+        "legal-feed"
+      ],
+      "url": "https://www.canlii.org/en/on/onca/rss_new.xml",
+      "summary": "Canadian legal/court/tribunal feed (onca, rss) tracked metadata-only by EyeEh Intelligence. Attribution: CanLII metadata & link — Court of Appeal for Ontario (canlii.org)",
+      "coverage": {
+        "scope": "provincial-territorial"
+      },
+      "access": "free-open",
+      "status": "active",
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "eyeeh-ecosystem-importer",
+        "added_date": "2026-12-28"
+      },
+      "formats": [
+        "RSS"
+      ],
+      "tags": [
+        "legal-feed",
+        "courts",
+        "on-ca"
+      ],
+      "collection": "canada-legal-registries",
+      "collection_name": "Canadian Corporate Registries, Regulators & Legal Intelligence",
+      "city": "",
+      "category_name": "Courts, Privacy Tribunals & Legal Feeds",
+      "dimension": "legal-registries-funding"
+    },
+    {
+      "id": "legal-src-canlii-onsc",
+      "name": "Ontario Superior Court (CanLII)",
+      "category": "courts-tribunals-legal-feeds",
+      "jurisdiction": "ON",
+      "entry_type": [
+        "legal-feed"
+      ],
+      "url": "https://www.canlii.org/en/on/onsc/rss_new.xml",
+      "summary": "Canadian legal/court/tribunal feed (onsc, rss) tracked metadata-only by EyeEh Intelligence. Attribution: CanLII metadata & link — Superior Court of Justice of Ontario (canlii.org)",
+      "coverage": {
+        "scope": "provincial-territorial"
+      },
+      "access": "free-open",
+      "status": "active",
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "eyeeh-ecosystem-importer",
+        "added_date": "2026-12-28"
+      },
+      "formats": [
+        "RSS"
+      ],
+      "tags": [
+        "legal-feed",
+        "courts",
+        "on-ca"
+      ],
+      "collection": "canada-legal-registries",
+      "collection_name": "Canadian Corporate Registries, Regulators & Legal Intelligence",
+      "city": "",
+      "category_name": "Courts, Privacy Tribunals & Legal Feeds",
+      "dimension": "legal-registries-funding"
+    },
+    {
+      "id": "sector-reg-ontariomd-emr",
+      "name": "OntarioMD Certified EMR Offerings",
+      "category": "sector-regulatory-registers",
+      "jurisdiction": "ON",
+      "entry_type": [
+        "registry"
+      ],
+      "url": "https://www.ontariomd.ca/",
+      "summary": "Statutory register by OntarioMD (Ontario Health subsidiary) (healthcare): Electronic Medical Record products certified for provincial digital health integration (HRM, OLIS, eConsult, eReferral).",
+      "coverage": {
+        "scope": "provincial-territorial"
+      },
+      "access": "free-open",
+      "status": "active",
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "eyeeh-ecosystem-importer",
+        "added_date": "2026-12-28"
+      },
+      "creators": [
+        "OntarioMD (Ontario Health subsidiary)"
+      ],
+      "tags": [
+        "regulator",
+        "on-ca",
+        "healthcare"
+      ],
+      "notes": "EMR certification covers the vendor's central platform — clinics remain accountable for local devices, Wi-Fi, logins, and backups under PHIPA.",
+      "collection": "canada-legal-registries",
+      "collection_name": "Canadian Corporate Registries, Regulators & Legal Intelligence",
+      "city": "",
+      "category_name": "Sector Licensing & Entity Registers",
+      "dimension": "legal-registries-funding"
+    },
+    {
+      "id": "legal-src-opc-news",
+      "name": "OPC Canada (Newsroom & Findings)",
+      "category": "courts-tribunals-legal-feeds",
+      "jurisdiction": "CA",
+      "entry_type": [
+        "legal-feed"
+      ],
+      "url": "https://www.priv.gc.ca/en/rss/news/",
+      "summary": "Canadian legal/court/tribunal feed (opc, rss) tracked metadata-only by EyeEh Intelligence. Attribution: Office of the Privacy Commissioner of Canada (priv.gc.ca)",
+      "coverage": {
+        "scope": "canada-wide"
+      },
+      "access": "free-open",
+      "status": "active",
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "eyeeh-ecosystem-importer",
+        "added_date": "2026-12-28"
+      },
+      "formats": [
+        "RSS"
+      ],
+      "tags": [
+        "legal-feed",
+        "courts",
+        "ca-ca"
+      ],
+      "collection": "canada-legal-registries",
+      "collection_name": "Canadian Corporate Registries, Regulators & Legal Intelligence",
+      "city": "",
+      "category_name": "Courts, Privacy Tribunals & Legal Feeds",
+      "dimension": "legal-registries-funding"
+    },
+    {
+      "id": "legal-src-canlii-pcc",
+      "name": "OPC Canada Findings (via CanLII)",
+      "category": "courts-tribunals-legal-feeds",
+      "jurisdiction": "CA",
+      "entry_type": [
+        "legal-feed"
+      ],
+      "url": "https://www.canlii.org/en/ca/pcc/rss_new.xml",
+      "summary": "Canadian legal/court/tribunal feed (pcc, rss) tracked metadata-only by EyeEh Intelligence. Attribution: CanLII metadata & link — Office of the Privacy Commissioner of Canada (canlii.org)",
+      "coverage": {
+        "scope": "canada-wide"
+      },
+      "access": "free-open",
+      "status": "active",
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "eyeeh-ecosystem-importer",
+        "added_date": "2026-12-28"
+      },
+      "formats": [
+        "RSS"
+      ],
+      "tags": [
+        "legal-feed",
+        "courts",
+        "ca-ca"
+      ],
+      "collection": "canada-legal-registries",
+      "collection_name": "Canadian Corporate Registries, Regulators & Legal Intelligence",
+      "city": "",
+      "category_name": "Courts, Privacy Tribunals & Legal Feeds",
+      "dimension": "legal-registries-funding"
+    },
+    {
+      "id": "entity-src-open-canada-contracts",
+      "name": "Open Canada Proactive Disclosure — Contracts",
+      "category": "sector-regulatory-registers",
+      "jurisdiction": "CA",
+      "entry_type": [
+        "registry",
+        "dataset"
+      ],
+      "url": "https://search.open.canada.ca/contracts/",
+      "summary": "Canadian entity registry/enrichment source (open_canada_contracts_datastore, sector: all) used in EyeEh Entity Impact Intelligence.",
+      "coverage": {
+        "scope": "canada-wide"
+      },
+      "access": "free-open",
+      "status": "active",
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "eyeeh-ecosystem-importer",
+        "added_date": "2026-12-28"
+      },
+      "license": "Open Government Licence — Canada (Proactive Disclosure)",
+      "tags": [
+        "entity-source",
+        "ca-ca",
+        "general"
+      ],
+      "collection": "canada-legal-registries",
+      "collection_name": "Canadian Corporate Registries, Regulators & Legal Intelligence",
+      "city": "",
+      "category_name": "Sector Licensing & Entity Registers",
+      "dimension": "legal-registries-funding"
+    },
+    {
+      "id": "legal-src-parl-legisinfo",
+      "name": "Parliament of Canada (LEGISinfo Bills)",
+      "category": "courts-tribunals-legal-feeds",
+      "jurisdiction": "CA",
+      "entry_type": [
+        "legal-feed"
+      ],
+      "url": "https://www.parl.ca/legisinfo/en/bills/json",
+      "summary": "Canadian legal/court/tribunal feed (parl-ca, legisinfo_json) tracked metadata-only by EyeEh Intelligence. Attribution: Parliament of Canada — LEGISinfo (parl.ca)",
+      "coverage": {
+        "scope": "canada-wide"
+      },
+      "access": "free-open",
+      "status": "active",
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "eyeeh-ecosystem-importer",
+        "added_date": "2026-12-28"
+      },
+      "formats": [
+        "JSON"
+      ],
+      "tags": [
+        "legal-feed",
+        "courts",
+        "ca-ca"
+      ],
+      "collection": "canada-legal-registries",
+      "collection_name": "Canadian Corporate Registries, Regulators & Legal Intelligence",
+      "city": "",
+      "category_name": "Courts, Privacy Tribunals & Legal Feeds",
+      "dimension": "legal-registries-funding"
+    },
+    {
+      "id": "sector-reg-payments-canada",
+      "name": "Payments Canada Member Directory",
+      "category": "sector-regulatory-registers",
+      "jurisdiction": "CA",
+      "entry_type": [
+        "registry"
+      ],
+      "url": "https://www.payments.ca/",
+      "summary": "Statutory register by Payments Canada (financial-services): Direct and indirect clearing financial institutions participating in Lynx, ACSS, and national payment rails.",
+      "coverage": {
+        "scope": "canada-wide"
+      },
+      "access": "free-open",
+      "status": "active",
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "eyeeh-ecosystem-importer",
+        "added_date": "2026-12-28"
+      },
+      "creators": [
+        "Payments Canada"
+      ],
+      "tags": [
+        "regulator",
+        "ca-ca",
+        "financial-services"
+      ],
+      "notes": "Use to verify whether a fintech relies on a sponsoring member bank versus direct clearing participation.",
+      "collection": "canada-legal-registries",
+      "collection_name": "Canadian Corporate Registries, Regulators & Legal Intelligence",
+      "city": "",
+      "category_name": "Sector Licensing & Entity Registers",
+      "dimension": "legal-registries-funding"
+    },
+    {
+      "id": "sector-reg-opc-privacy",
+      "name": "Privacy Commissioner Guidance & Breach Decisions",
+      "category": "sector-regulatory-registers",
+      "jurisdiction": "CA",
+      "entry_type": [
+        "registry"
+      ],
+      "url": "https://www.priv.gc.ca/",
+      "summary": "Statutory register by Office of the Privacy Commissioner of Canada (OPC) (saas-digital-commerce): PIPEDA investigative findings, cross-border cloud accountability guidance, and mandatory breach reporting expectations.",
+      "coverage": {
+        "scope": "canada-wide"
+      },
+      "access": "free-open",
+      "status": "active",
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "eyeeh-ecosystem-importer",
+        "added_date": "2026-12-28"
+      },
+      "creators": [
+        "Office of the Privacy Commissioner of Canada (OPC)"
+      ],
+      "tags": [
+        "regulator",
+        "ca-ca",
+        "saas-digital-commerce"
+      ],
+      "notes": "Review public findings for prospective SaaS/cloud processors to surface historical privacy or safeguard lapses.",
+      "collection": "canada-legal-registries",
+      "collection_name": "Canadian Corporate Registries, Regulators & Legal Intelligence",
+      "city": "",
+      "category_name": "Sector Licensing & Entity Registers",
+      "dimension": "legal-registries-funding"
+    },
+    {
+      "id": "legal-src-canlii-qcca",
+      "name": "Quebec Court of Appeal (CanLII)",
+      "category": "courts-tribunals-legal-feeds",
+      "jurisdiction": "QC",
+      "entry_type": [
+        "legal-feed"
+      ],
+      "url": "https://www.canlii.org/en/qc/qcca/rss_new.xml",
+      "summary": "Canadian legal/court/tribunal feed (qcca, rss) tracked metadata-only by EyeEh Intelligence. Attribution: CanLII metadata & link — Court of Appeal of Quebec (canlii.org)",
+      "coverage": {
+        "scope": "provincial-territorial"
+      },
+      "access": "free-open",
+      "status": "active",
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "eyeeh-ecosystem-importer",
+        "added_date": "2026-12-28"
+      },
+      "formats": [
+        "RSS"
+      ],
+      "tags": [
+        "legal-feed",
+        "courts",
+        "qc-ca"
+      ],
+      "collection": "canada-legal-registries",
+      "collection_name": "Canadian Corporate Registries, Regulators & Legal Intelligence",
+      "city": "",
+      "category_name": "Courts, Privacy Tribunals & Legal Feeds",
+      "dimension": "legal-registries-funding"
+    },
+    {
+      "id": "corp-reg-qc-req",
+      "name": "Registraire des entreprises (REQ)",
+      "category": "corporate-business-registries",
+      "jurisdiction": "QC",
+      "entry_type": [
+        "registry"
+      ],
+      "url": "https://www.registreentreprises.gouv.qc.ca/",
+      "summary": "Québec corporate registry operated by Gouvernement du Québec. Verifies: Numéro d'entreprise du Québec (NEQ), legal form, declared activities (CAE), ultimate beneficiaries, directors, and establishments.",
+      "coverage": {
+        "scope": "provincial-territorial"
+      },
+      "access": "free-open",
+      "status": "active",
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "search-snippet",
+        "confidence": "high",
+        "notes": "Automated probe returned HTTP 403 (Forbidden); official portal inherited from verified EyeEh/EyeEh-GovData catalog."
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "eyeeh-ecosystem-importer",
+        "added_date": "2026-12-28"
+      },
+      "creators": [
+        "Gouvernement du Québec"
+      ],
+      "tags": [
+        "corporate-registry",
+        "qc-ca"
+      ],
+      "notes": "Free, rich public dossier including declared business activities and ultimate beneficial ownership disclosures.",
+      "collection": "canada-legal-registries",
+      "collection_name": "Canadian Corporate Registries, Regulators & Legal Intelligence",
+      "city": "",
+      "category_name": "Corporate & Business Registries",
+      "dimension": "legal-registries-funding"
+    },
+    {
+      "id": "corp-reg-nl-reg",
+      "name": "Registry of Companies",
+      "category": "corporate-business-registries",
+      "jurisdiction": "NL",
+      "entry_type": [
+        "registry"
+      ],
+      "url": "https://www.gov.nl.ca/dgsnl/registries/",
+      "summary": "Newfoundland and Labrador corporate registry operated by Digital Government and Service NL. Verifies: Company number, incorporation date, status, annual filing currency, and extra-provincial registrations.",
+      "coverage": {
+        "scope": "provincial-territorial"
+      },
+      "access": "paid-commercial",
+      "status": "active",
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "eyeeh-ecosystem-importer",
+        "added_date": "2026-12-28"
+      },
+      "creators": [
+        "Digital Government and Service NL"
+      ],
+      "tags": [
+        "corporate-registry",
+        "nl-ca"
+      ],
+      "notes": "Use CADO (Companies and Deeds Online) portal linked from Digital Government and Service NL.",
+      "collection": "canada-legal-registries",
+      "collection_name": "Canadian Corporate Registries, Regulators & Legal Intelligence",
+      "city": "",
+      "category_name": "Corporate & Business Registries",
+      "dimension": "legal-registries-funding"
+    },
+    {
+      "id": "corp-reg-ns-rjsc",
+      "name": "Registry of Joint Stock Companies (RJSC)",
+      "category": "corporate-business-registries",
+      "jurisdiction": "NS",
+      "entry_type": [
+        "registry"
+      ],
+      "url": "https://rjsc.novascotia.ca/",
+      "summary": "Nova Scotia corporate registry operated by Service Nova Scotia. Verifies: Registry ID, entity type, standing, directors/officers, and recognized agent.",
+      "coverage": {
+        "scope": "provincial-territorial"
+      },
+      "access": "free-open",
+      "status": "active",
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "search-snippet",
+        "confidence": "high",
+        "notes": "Automated probe returned HTTP 403 (Forbidden); official portal inherited from verified EyeEh/EyeEh-GovData catalog."
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "eyeeh-ecosystem-importer",
+        "added_date": "2026-12-28"
+      },
+      "creators": [
+        "Service Nova Scotia"
+      ],
+      "tags": [
+        "corporate-registry",
+        "ns-ca"
+      ],
+      "notes": "Free online lookup plus inclusion in Canada's Business Registries.",
+      "collection": "canada-legal-registries",
+      "collection_name": "Canadian Corporate Registries, Regulators & Legal Intelligence",
+      "city": "",
+      "category_name": "Corporate & Business Registries",
+      "dimension": "legal-registries-funding"
+    },
+    {
+      "id": "sector-reg-regie-energie-qc",
+      "name": "Régie de l'énergie — Regulated Carriers & Distributors",
+      "category": "sector-regulatory-registers",
+      "jurisdiction": "QC",
+      "entry_type": [
+        "registry"
+      ],
+      "url": "https://www.regie-energie.qc.ca/",
+      "summary": "Statutory register by Régie de l'énergie du Québec (energy-utilities): Electricity transmission/distribution (Hydro-Québec) and natural gas distribution oversight in Québec.",
+      "coverage": {
+        "scope": "provincial-territorial"
+      },
+      "access": "free-open",
+      "status": "active",
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "eyeeh-ecosystem-importer",
+        "added_date": "2026-12-28"
+      },
+      "creators": [
+        "Régie de l'énergie du Québec"
+      ],
+      "tags": [
+        "regulator",
+        "qc-ca",
+        "energy-utilities"
+      ],
+      "notes": "Consult approved rate schedules and reliability standards.",
+      "collection": "canada-legal-registries",
+      "collection_name": "Canadian Corporate Registries, Regulators & Legal Intelligence",
+      "city": "",
+      "category_name": "Sector Licensing & Entity Registers",
+      "dimension": "legal-registries-funding"
+    },
+    {
+      "id": "sector-reg-cfia-sfc",
+      "name": "Safe Food for Canadians (SFC) Licence Registry",
+      "category": "sector-regulatory-registers",
+      "jurisdiction": "CA",
+      "entry_type": [
+        "registry"
+      ],
+      "url": "https://inspection.canada.ca/",
+      "summary": "Statutory register by Canadian Food Inspection Agency (CFIA) (retail-hospitality): Federally licensed food importers, exporters, processors, and interprovincial distributors.",
+      "coverage": {
+        "scope": "canada-wide"
+      },
+      "access": "free-open",
+      "status": "active",
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "eyeeh-ecosystem-importer",
+        "added_date": "2026-12-28"
+      },
+      "creators": [
+        "Canadian Food Inspection Agency (CFIA)"
+      ],
+      "tags": [
+        "regulator",
+        "ca-ca",
+        "retail-hospitality"
+      ],
+      "notes": "Verify SFC licence number covers the exact food commodity and activity (import, manufacturing, or export).",
+      "collection": "canada-legal-registries",
+      "collection_name": "Canadian Corporate Registries, Regulators & Legal Intelligence",
+      "city": "",
+      "category_name": "Sector Licensing & Entity Registers",
+      "dimension": "legal-registries-funding"
+    },
+    {
+      "id": "corp-reg-nb-snb",
+      "name": "Service New Brunswick Corporate Registry",
+      "category": "corporate-business-registries",
+      "jurisdiction": "NB",
+      "entry_type": [
+        "registry"
+      ],
+      "url": "https://www.snb.ca/",
+      "summary": "New Brunswick corporate registry operated by Service New Brunswick (SNB). Verifies: Corporation reference number, active/dissolved status, registered office, and annual returns.",
+      "coverage": {
+        "scope": "provincial-territorial"
+      },
+      "access": "paid-commercial",
+      "status": "active",
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "eyeeh-ecosystem-importer",
+        "added_date": "2026-12-28"
+      },
+      "creators": [
+        "Service New Brunswick (SNB)"
+      ],
+      "tags": [
+        "corporate-registry",
+        "nb-ca"
+      ],
+      "notes": "Not yet in Canada's Business Registries multi-search; query SNB Corporate Affairs directly.",
+      "collection": "canada-legal-registries",
+      "collection_name": "Canadian Corporate Registries, Regulators & Legal Intelligence",
+      "city": "",
+      "category_name": "Corporate & Business Registries",
+      "dimension": "legal-registries-funding"
+    },
+    {
+      "id": "legal-src-scc-decisions",
+      "name": "Supreme Court of Canada",
+      "category": "courts-tribunals-legal-feeds",
+      "jurisdiction": "CA",
+      "entry_type": [
+        "legal-feed"
+      ],
+      "url": "https://decisions.scc-csc.ca/scc-csc/scc-csc/en/rss.do",
+      "summary": "Canadian legal/court/tribunal feed (csc-scc, rss) tracked metadata-only by EyeEh Intelligence. Attribution: Supreme Court of Canada (decisions.scc-csc.ca)",
+      "coverage": {
+        "scope": "canada-wide"
+      },
+      "access": "free-open",
+      "status": "active",
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "eyeeh-ecosystem-importer",
+        "added_date": "2026-12-28"
+      },
+      "formats": [
+        "RSS"
+      ],
+      "tags": [
+        "legal-feed",
+        "courts",
+        "ca-ca"
+      ],
+      "collection": "canada-legal-registries",
+      "collection_name": "Canadian Corporate Registries, Regulators & Legal Intelligence",
+      "city": "",
+      "category_name": "Courts, Privacy Tribunals & Legal Feeds",
+      "dimension": "legal-registries-funding"
+    },
+    {
+      "id": "sector-reg-osfi-regulated",
+      "name": "Who We Regulate — Financial Institutions & Pension Plans",
+      "category": "sector-regulatory-registers",
+      "jurisdiction": "CA",
+      "entry_type": [
+        "registry"
+      ],
+      "url": "https://www.osfi-bsif.gc.ca/en/supervision/who-we-regulate",
+      "summary": "Statutory register by Office of the Superintendent of Financial Institutions (OSFI) (financial-services): Federally regulated banks, foreign bank branches, trust & loan companies, life/P&C insurers, fraternal benefit societies, and private pension plans.",
+      "coverage": {
+        "scope": "canada-wide"
+      },
+      "access": "free-open",
+      "status": "active",
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "eyeeh-ecosystem-importer",
+        "added_date": "2026-12-28"
+      },
+      "creators": [
+        "Office of the Superintendent of Financial Institutions (OSFI)"
+      ],
+      "tags": [
+        "regulator",
+        "ca-ca",
+        "financial-services"
+      ],
+      "notes": "Confirm Schedule I/II/III bank or insurance classification and verify no active supervisory intervention notices.",
+      "collection": "canada-legal-registries",
+      "collection_name": "Canadian Corporate Registries, Regulators & Legal Intelligence",
+      "city": "",
+      "category_name": "Sector Licensing & Entity Registers",
+      "dimension": "legal-registries-funding"
+    },
+    {
+      "id": "corp-reg-yt-reg",
+      "name": "Yukon Corporate Affairs",
+      "category": "corporate-business-registries",
+      "jurisdiction": "YT",
+      "entry_type": [
+        "registry"
+      ],
+      "url": "https://yukon.ca/en/doing-business/corporate-affairs",
+      "summary": "Yukon corporate registry operated by Government of Yukon. Verifies: Corporations, societies, business names, partnerships, and extra-territorial registrations.",
+      "coverage": {
+        "scope": "provincial-territorial"
+      },
+      "access": "paid-commercial",
+      "status": "active",
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "search-snippet",
+        "confidence": "high",
+        "notes": "Automated probe returned HTTP 403 (Forbidden); official portal inherited from verified EyeEh/EyeEh-GovData catalog."
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "eyeeh-ecosystem-importer",
+        "added_date": "2026-12-28"
+      },
+      "creators": [
+        "Government of Yukon"
+      ],
+      "tags": [
+        "corporate-registry",
+        "yt-ca"
+      ],
+      "notes": "Request official corporate searches or certificates directly through Yukon Corporate Affairs.",
+      "collection": "canada-legal-registries",
+      "collection_name": "Canadian Corporate Registries, Regulators & Legal Intelligence",
+      "city": "",
+      "category_name": "Corporate & Business Registries",
+      "dimension": "legal-registries-funding"
+    }
+  ]
+}

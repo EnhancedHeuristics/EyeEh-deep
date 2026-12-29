@@ -1,0 +1,28 @@
+id: "funding-bc-inbc"
+name: "InBC Investment Corp."
+category: "provincial-territorial-funding"
+jurisdiction: "BC"
+entry_type:
+  - "funding-program"
+url: "https://www.inbcinvestment.ca/"
+summary: "InBC Investment Corp. (BC Crown) (Strategic Venture Equity, Multi-million Series A–growth equity checks (and VC fund investments)): CAD 500M provincial strategic investment fund anchoring high-growth businesses in British Columbia."
+coverage:
+  scope: "provincial-territorial"
+access: "free-open"
+status: "active"
+last_verified: "2026-12-28"
+verification:
+  method: "fetched-page"
+  confidence: "high"
+provenance:
+  discovered_via: "open-data-portal"
+  added_by: "eyeeh-ecosystem-importer"
+  added_date: "2026-12-28"
+creators:
+  - "InBC Investment Corp. (BC Crown)"
+tags:
+  - "funding"
+  - "provincial"
+  - "bc-ca"
+  - "co-investment"
+notes: "Eligibility: High-growth companies with significant BC presence aligning with climate, health, or inclusion goals. Intake: Continuous investment pipeline"

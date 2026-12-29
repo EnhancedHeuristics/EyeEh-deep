@@ -1,0 +1,29 @@
+id: "funding-fed-irap-ai-assist"
+name: "NRC IRAP — AI Assist"
+category: "federal-grants-tax-credits"
+jurisdiction: "CA"
+entry_type:
+  - "funding-program"
+url: "https://nrc.canada.ca/en/support-technology-innovation/ai-assist"
+summary: "National Research Council Canada (NRC) (Non-Repayable Contribution, Advisory & project-scoped SME AI adoption funding): Dedicated CAD 100M-envelope IRAP stream helping Canadian SMEs prototype, integrate, and scale AI solutions."
+coverage:
+  scope: "canada-wide"
+access: "free-open"
+status: "active"
+last_verified: "2026-12-28"
+verification:
+  method: "search-snippet"
+  confidence: "high"
+  notes: "Automated probe returned HTTP 403 (Forbidden); official portal inherited from verified EyeEh/EyeEh-GovData catalog."
+provenance:
+  discovered_via: "open-data-portal"
+  added_by: "eyeeh-ecosystem-importer"
+  added_date: "2026-12-28"
+creators:
+  - "National Research Council Canada (NRC)"
+tags:
+  - "funding"
+  - "federal"
+  - "ca-ca"
+  - "grant"
+notes: "Eligibility: Innovative Canadian SMEs working with an IRAP Industrial Technology Advisor to adopt or build AI. Intake: Advisor-led; confirm current envelope availability"

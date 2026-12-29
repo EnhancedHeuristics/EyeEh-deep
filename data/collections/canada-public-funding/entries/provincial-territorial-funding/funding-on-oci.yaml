@@ -1,0 +1,28 @@
+id: "funding-on-oci"
+name: "Ontario Centre of Innovation (OCI) Programs"
+category: "provincial-territorial-funding"
+jurisdiction: "ON"
+entry_type:
+  - "funding-program"
+url: "https://www.oc-innovation.ca/"
+summary: "Ontario Centre of Innovation (OCI) (Matching R&D / Commercialization Grant, CAD 25K–CAD 500K+ CAD (Collaborate 2 Commercialize, Critical Tech, LSIF, OVIN)): Ontario's flagship commercialization agency funding life sciences, critical technologies, AI, and mobility."
+coverage:
+  scope: "provincial-territorial"
+access: "free-open"
+status: "active"
+last_verified: "2026-12-28"
+verification:
+  method: "fetched-page"
+  confidence: "high"
+provenance:
+  discovered_via: "open-data-portal"
+  added_by: "eyeeh-ecosystem-importer"
+  added_date: "2026-12-28"
+creators:
+  - "Ontario Centre of Innovation (OCI)"
+tags:
+  - "funding"
+  - "provincial"
+  - "on-ca"
+  - "grant"
+notes: "Eligibility: Ontario-based SMEs, often partnered with Ontario universities, colleges, or hospitals. Intake: Stream-specific rolling and cohort deadlines"

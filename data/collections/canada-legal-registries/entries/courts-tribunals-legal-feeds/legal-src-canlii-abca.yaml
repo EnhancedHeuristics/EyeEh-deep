@@ -1,0 +1,26 @@
+id: "legal-src-canlii-abca"
+name: "Alberta Court of Appeal (CanLII)"
+category: "courts-tribunals-legal-feeds"
+jurisdiction: "AB"
+entry_type:
+  - "legal-feed"
+url: "https://www.canlii.org/en/ab/abca/rss_new.xml"
+summary: "Canadian legal/court/tribunal feed (abca, rss) tracked metadata-only by EyeEh Intelligence. Attribution: CanLII metadata & link — Court of Appeal of Alberta (canlii.org)"
+coverage:
+  scope: "provincial-territorial"
+access: "free-open"
+status: "active"
+last_verified: "2026-12-28"
+verification:
+  method: "fetched-page"
+  confidence: "high"
+provenance:
+  discovered_via: "open-data-portal"
+  added_by: "eyeeh-ecosystem-importer"
+  added_date: "2026-12-28"
+formats:
+  - "RSS"
+tags:
+  - "legal-feed"
+  - "courts"
+  - "ab-ca"

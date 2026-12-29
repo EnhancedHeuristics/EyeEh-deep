@@ -1,0 +1,33 @@
+id: "govdata-portal-ca-ourcommons"
+name: "House of Commons of Canada — Open Data & Parliamentary Records"
+category: "legislation-parliament-open-data"
+jurisdiction: "CA"
+entry_type:
+  - "open-data-portal"
+  - "dataset"
+url: "https://www.ourcommons.ca/en"
+summary: "Official website of the House of Commons of Canada providing parliamentary proceedings, Hansard debates, committee evidence, recorded votes, Members of Parliament directories, and downloadable structured datasets."
+coverage:
+  scope: "canada-wide"
+access: "free-open"
+status: "active"
+last_verified: "2026-12-29"
+verification:
+  method: "fetched-page"
+  confidence: "high"
+provenance:
+  discovered_via: "open-data-portal"
+  added_by: "eyeeh-ecosystem-importer"
+  added_date: "2026-12-29"
+creators:
+  - "House of Commons of Canada"
+formats:
+  - "HTML"
+  - "XML"
+  - "CSV"
+tags:
+  - "govdata"
+  - "federal"
+  - "ca-ca"
+  - "parliament"
+notes: "Complements Parliament of Canada LEGISinfo with debates, votes, committee records, and MP publication data."

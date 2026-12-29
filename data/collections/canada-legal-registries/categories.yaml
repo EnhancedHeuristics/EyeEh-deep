@@ -1,0 +1,28 @@
+categories:
+  - id: "corporate-business-registries"
+    name: "Corporate & Business Registries"
+    name_fr: "Registres corporatifs et d'entreprises"
+    short_name: "Business Registries"
+    short_name_fr: "Registres d'entreprises"
+    dimension: "legal-registries-funding"
+    description: "Official federal and all 13 provincial/territorial corporate registries plus multi-jurisdiction search."
+    description_fr: "Registres officiels fédéral et des 13 provinces et territoires ainsi que la recherche multi-juridiction."
+    order: 1
+  - id: "sector-regulatory-registers"
+    name: "Sector Licensing & Entity Registers"
+    name_fr: "Registres sectoriels et sources d'entités"
+    short_name: "Sector Regulators"
+    short_name_fr: "Régulateurs sectoriels"
+    dimension: "legal-registries-funding"
+    description: "Statutory licensing registers covering finance, healthcare, telecom, energy, legal, accounting, and public procurement."
+    description_fr: "Registres statutaires couvrant finance, santé, télécoms, énergie, droit, comptabilité et marchés publics."
+    order: 2
+  - id: "courts-tribunals-legal-feeds"
+    name: "Courts, Privacy Tribunals & Legal Feeds"
+    name_fr: "Tribunaux, vie privée et flux juridiques"
+    short_name: "Courts & Legal"
+    short_name_fr: "Tribunaux et droit"
+    dimension: "legal-registries-funding"
+    description: "Official Canadian court decisions, privacy commissioner advisories, CanLII indexes, and metadata-only legal feeds."
+    description_fr: "Décisions officielles des tribunaux canadiens, avis des commissaires à la vie privée et flux CanLII."
+    order: 3

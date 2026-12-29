@@ -9,12 +9,12 @@
     "col": 2
   },
   "counts": {
-    "collections": 1,
-    "entries": 32,
-    "free_open": 29,
+    "collections": 5,
+    "entries": 43,
+    "free_open": 39,
     "open_source": 6,
-    "high_confidence": 32,
-    "active_dimensions": 6
+    "high_confidence": 43,
+    "active_dimensions": 9
   },
   "collections": [
     {
@@ -30,11 +30,58 @@
     "3d-spatial",
     "civic-transit",
     "culture-community",
+    "digital-infra-energy",
     "environment-climate",
     "geospatial-maps",
-    "heritage-archives"
+    "government-open-data",
+    "heritage-archives",
+    "legal-registries-funding"
   ],
   "entries": [
+    {
+      "id": "atlas-res-aeso",
+      "name": "AESO — Alberta Grid & Connection Queue",
+      "category": "power-grids-satellites-policy",
+      "jurisdiction": "AB",
+      "entry_type": [
+        "infrastructure-directory",
+        "dataset"
+      ],
+      "url": "https://www.aeso.ca/",
+      "summary": "Current supply/demand dashboard, pool pricing, and Alberta's large-load connection queue metrics.",
+      "coverage": {
+        "scope": "provincial-territorial"
+      },
+      "access": "free-open",
+      "status": "active",
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "eyeeh-ecosystem-importer",
+        "added_date": "2026-12-28"
+      },
+      "creators": [
+        "AESO"
+      ],
+      "formats": [
+        "Live Dashboard / Reports"
+      ],
+      "tags": [
+        "atlas",
+        "infrastructure",
+        "grid-satellite-policy"
+      ],
+      "notes": "Tableau de bord offre/demande, prix et file d'attente de raccordement en Alberta.",
+      "collection": "canada-digital-infrastructure",
+      "collection_name": "Canadian Digital Infrastructure, Telecom, Energy & Space",
+      "city": "",
+      "category_name": "Power Grids, Satellites & Spectrum Policy",
+      "dimension": "digital-infra-energy"
+    },
     {
       "id": "ags-3d-property-modelling",
       "name": "AGS 3D Property Models of Alberta",
@@ -205,6 +252,84 @@
       "dimension": "culture-community"
     },
     {
+      "id": "corp-reg-ab-alberta",
+      "name": "Alberta Corporate Registry — Find Corporation Details",
+      "category": "corporate-business-registries",
+      "jurisdiction": "AB",
+      "entry_type": [
+        "registry"
+      ],
+      "url": "https://www.alberta.ca/find-corporation-details",
+      "summary": "Government of Alberta portal explaining how to obtain official corporate registry searches, certified current searches, and corporation profile records for Alberta corporations, non-profits, partnerships, and trade names.",
+      "coverage": {
+        "scope": "provincial-territorial"
+      },
+      "access": "paid-commercial",
+      "status": "active",
+      "last_verified": "2026-12-29",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "eyeeh-ecosystem-importer",
+        "added_date": "2026-12-29"
+      },
+      "creators": [
+        "Government of Alberta"
+      ],
+      "tags": [
+        "corporate-registry",
+        "ab-ca"
+      ],
+      "notes": "Official Alberta corporate search products are fulfilled via authorized Alberta registry agents; basic cross-Canada name lookup is free via Canada's Business Registries.",
+      "collection": "canada-legal-registries",
+      "collection_name": "Canadian Corporate Registries, Regulators & Legal Intelligence",
+      "city": "",
+      "category_name": "Corporate & Business Registries",
+      "dimension": "legal-registries-funding"
+    },
+    {
+      "id": "legal-src-canlii-abca",
+      "name": "Alberta Court of Appeal (CanLII)",
+      "category": "courts-tribunals-legal-feeds",
+      "jurisdiction": "AB",
+      "entry_type": [
+        "legal-feed"
+      ],
+      "url": "https://www.canlii.org/en/ab/abca/rss_new.xml",
+      "summary": "Canadian legal/court/tribunal feed (abca, rss) tracked metadata-only by EyeEh Intelligence. Attribution: CanLII metadata & link — Court of Appeal of Alberta (canlii.org)",
+      "coverage": {
+        "scope": "provincial-territorial"
+      },
+      "access": "free-open",
+      "status": "active",
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "eyeeh-ecosystem-importer",
+        "added_date": "2026-12-28"
+      },
+      "formats": [
+        "RSS"
+      ],
+      "tags": [
+        "legal-feed",
+        "courts",
+        "ab-ca"
+      ],
+      "collection": "canada-legal-registries",
+      "collection_name": "Canadian Corporate Registries, Regulators & Legal Intelligence",
+      "city": "",
+      "category_name": "Courts, Privacy Tribunals & Legal Feeds",
+      "dimension": "legal-registries-funding"
+    },
+    {
       "id": "alberta-flood-awareness-map",
       "name": "Alberta Flood Awareness Map Application",
       "category": "simulations",
@@ -335,6 +460,88 @@
       "dimension": "3d-spatial"
     },
     {
+      "id": "funding-ab-innovates",
+      "name": "Alberta Innovates (Vouchers, AICE, Digital Health & AI)",
+      "category": "provincial-territorial-funding",
+      "jurisdiction": "AB",
+      "entry_type": [
+        "funding-program"
+      ],
+      "url": "https://albertainnovates.ca/",
+      "summary": "Alberta Innovates (Non-Repayable Grant / Voucher, CAD 10K–CAD 100K (Vouchers) / CAD 200K–CAD 300K+ (AICE / Health / AI)): Alberta's provincial research and innovation corporation funding health AI, clean energy, and SME tech validation.",
+      "coverage": {
+        "scope": "provincial-territorial"
+      },
+      "access": "free-open",
+      "status": "active",
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "eyeeh-ecosystem-importer",
+        "added_date": "2026-12-28"
+      },
+      "creators": [
+        "Alberta Innovates"
+      ],
+      "tags": [
+        "funding",
+        "provincial",
+        "ab-ca",
+        "grant"
+      ],
+      "notes": "Eligibility: Alberta-based SMEs, researchers, and health-system innovators. Intake: Continuous rolling intake for core streams",
+      "collection": "canada-public-funding",
+      "collection_name": "Canadian Public Funding, Grants & R&D Tax Credits",
+      "city": "",
+      "category_name": "Provincial & Territorial Programs & Credits",
+      "dimension": "legal-registries-funding"
+    },
+    {
+      "id": "funding-ab-ieg",
+      "name": "Alberta Innovation Employment Grant (IEG)",
+      "category": "provincial-territorial-funding",
+      "jurisdiction": "AB",
+      "entry_type": [
+        "funding-program"
+      ],
+      "url": "https://www.alberta.ca/innovation-employment-grant",
+      "summary": "Alberta Treasury Board and Finance (Refundable R&D Grant (Tax Return), 8% on base R&D + 12% incremental (up to 20% effective on incremental spend, CAD 4M cap)): Generous refundable provincial grant encouraging SMEs to expand R&D spending and hiring in Alberta.",
+      "coverage": {
+        "scope": "provincial-territorial"
+      },
+      "access": "free-open",
+      "status": "active",
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "eyeeh-ecosystem-importer",
+        "added_date": "2026-12-28"
+      },
+      "creators": [
+        "Alberta Treasury Board and Finance"
+      ],
+      "tags": [
+        "funding",
+        "provincial",
+        "ab-ca",
+        "tax-credit"
+      ],
+      "notes": "Eligibility: Small/medium corporations performing eligible SR&ED work in Alberta. Intake: Annual Alberta AT1 corporate tax filing",
+      "collection": "canada-public-funding",
+      "collection_name": "Canadian Public Funding, Grants & R&D Tax Credits",
+      "city": "",
+      "category_name": "Provincial & Territorial Programs & Credits",
+      "dimension": "legal-registries-funding"
+    },
+    {
       "id": "alberta-lidar-finder",
       "name": "AlbertaLidar Discovery Tool",
       "category": "lidar-photogrammetry",
@@ -423,6 +630,46 @@
       "city": "Calgary",
       "category_name": "Official & Open Geospatial Data",
       "dimension": "geospatial-maps"
+    },
+    {
+      "id": "sector-reg-auc-alberta",
+      "name": "AUC Regulated Utilities & Market Participants",
+      "category": "sector-regulatory-registers",
+      "jurisdiction": "AB",
+      "entry_type": [
+        "registry"
+      ],
+      "url": "https://www.auc.ab.ca/",
+      "summary": "Statutory register by Alberta Utilities Commission (AUC) (energy-utilities): Electric and natural gas distribution, transmission, and generation operators regulated in Alberta.",
+      "coverage": {
+        "scope": "provincial-territorial"
+      },
+      "access": "free-open",
+      "status": "active",
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "eyeeh-ecosystem-importer",
+        "added_date": "2026-12-28"
+      },
+      "creators": [
+        "Alberta Utilities Commission (AUC)"
+      ],
+      "tags": [
+        "regulator",
+        "ab-ca",
+        "energy-utilities"
+      ],
+      "notes": "Cross-check facility approvals and compliance decisions for commercial energy projects.",
+      "collection": "canada-legal-registries",
+      "collection_name": "Canadian Corporate Registries, Regulators & Legal Intelligence",
+      "city": "",
+      "category_name": "Sector Licensing & Entity Registers",
+      "dimension": "legal-registries-funding"
     },
     {
       "id": "calgary-3d-dashboard-dilrajkingra",
@@ -1131,6 +1378,59 @@
       "dimension": "geospatial-maps"
     },
     {
+      "id": "govdata-portal-muni-edmonton",
+      "name": "City of Edmonton Open Data",
+      "category": "provincial-territorial-portals",
+      "jurisdiction": "AB",
+      "entry_type": [
+        "open-data-portal",
+        "dataset",
+        "api-tiles"
+      ],
+      "url": "https://data.edmonton.ca/",
+      "summary": "City of Edmonton Open Data (Données ouvertes de la Ville d'Edmonton) — official municipal open-data portal operated by City of Edmonton. Protocol: socrata_soda.",
+      "coverage": {
+        "scope": "municipal"
+      },
+      "access": "free-open",
+      "status": "active",
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "eyeeh-ecosystem-importer",
+        "added_date": "2026-12-28"
+      },
+      "creators": [
+        "City of Edmonton"
+      ],
+      "license": "OGL-Edmonton-1.0",
+      "formats": [
+        "JSON",
+        "CSV"
+      ],
+      "tags": [
+        "govdata",
+        "municipal",
+        "ab-ca",
+        "socrata-soda"
+      ],
+      "related_urls": [
+        {
+          "label": "socrata_soda Endpoint",
+          "url": "https://data.edmonton.ca/api/catalog/v1"
+        }
+      ],
+      "collection": "canada-govdata-portals",
+      "collection_name": "Canadian Open Government Data Portals & Flagship Datasets",
+      "city": "",
+      "category_name": "Provincial & Territorial Open-Data Portals",
+      "dimension": "government-open-data"
+    },
+    {
       "id": "calgary-3d-zoning-dashboard",
       "name": "Downtown Calgary 3D Zoning Map",
       "category": "interactive-web-maps",
@@ -1275,6 +1575,47 @@
       "dimension": "environment-climate"
     },
     {
+      "id": "funding-ab-era",
+      "name": "Emissions Reduction Alberta (ERA)",
+      "category": "provincial-territorial-funding",
+      "jurisdiction": "AB",
+      "entry_type": [
+        "funding-program"
+      ],
+      "url": "https://www.eralberta.ca/",
+      "summary": "Emissions Reduction Alberta (Non-Repayable Clean-Tech Contribution, CAD 250K–CAD 15M+ CAD per project): Province-backed fund accelerating commercial decarbonization, grid modernization, and industrial innovation.",
+      "coverage": {
+        "scope": "provincial-territorial"
+      },
+      "access": "free-open",
+      "status": "active",
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "eyeeh-ecosystem-importer",
+        "added_date": "2026-12-28"
+      },
+      "creators": [
+        "Emissions Reduction Alberta"
+      ],
+      "tags": [
+        "funding",
+        "provincial",
+        "ab-ca",
+        "grant"
+      ],
+      "notes": "Eligibility: Technology developers, utilities, and industrial operators deploying GHG-reducing tech in Alberta. Intake: Periodic competitive calls (TIER-funded)",
+      "collection": "canada-public-funding",
+      "collection_name": "Canadian Public Funding, Grants & R&D Tax Credits",
+      "city": "",
+      "category_name": "Provincial & Territorial Programs & Credits",
+      "dimension": "legal-registries-funding"
+    },
+    {
       "id": "ags-geological-framework",
       "name": "Geological Framework of Alberta (3D Subsurface Models)",
       "category": "geology-heritage-fossils",
@@ -1316,6 +1657,151 @@
       "city": "Calgary",
       "category_name": "Geology, Paleontology & Heritage 3D",
       "dimension": "heritage-archives"
+    },
+    {
+      "id": "legal-src-oipc-ab",
+      "name": "OIPC Alberta",
+      "category": "courts-tribunals-legal-feeds",
+      "jurisdiction": "AB",
+      "entry_type": [
+        "legal-feed"
+      ],
+      "url": "https://oipc.ab.ca/feed/",
+      "summary": "Canadian legal/court/tribunal feed (abipc, rss) tracked metadata-only by EyeEh Intelligence. Attribution: OIPC Alberta (oipc.ab.ca)",
+      "coverage": {
+        "scope": "provincial-territorial"
+      },
+      "access": "free-open",
+      "status": "active",
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "eyeeh-ecosystem-importer",
+        "added_date": "2026-12-28"
+      },
+      "formats": [
+        "RSS"
+      ],
+      "tags": [
+        "legal-feed",
+        "courts",
+        "ab-ca"
+      ],
+      "collection": "canada-legal-registries",
+      "collection_name": "Canadian Corporate Registries, Regulators & Legal Intelligence",
+      "city": "",
+      "category_name": "Courts, Privacy Tribunals & Legal Feeds",
+      "dimension": "legal-registries-funding"
+    },
+    {
+      "id": "govdata-portal-muni-calgary",
+      "name": "Open Calgary",
+      "category": "provincial-territorial-portals",
+      "jurisdiction": "AB",
+      "entry_type": [
+        "open-data-portal",
+        "dataset",
+        "api-tiles"
+      ],
+      "url": "https://data.calgary.ca/",
+      "summary": "Open Calgary (Données ouvertes de Calgary) — official municipal open-data portal operated by City of Calgary. Protocol: socrata_soda.",
+      "coverage": {
+        "scope": "municipal"
+      },
+      "access": "free-open",
+      "status": "active",
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "eyeeh-ecosystem-importer",
+        "added_date": "2026-12-28"
+      },
+      "creators": [
+        "City of Calgary"
+      ],
+      "license": "OGL-Calgary-1.0",
+      "formats": [
+        "JSON",
+        "CSV"
+      ],
+      "tags": [
+        "govdata",
+        "municipal",
+        "ab-ca",
+        "socrata-soda"
+      ],
+      "related_urls": [
+        {
+          "label": "socrata_soda Endpoint",
+          "url": "https://data.calgary.ca/api/catalog/v1"
+        }
+      ],
+      "collection": "canada-govdata-portals",
+      "collection_name": "Canadian Open Government Data Portals & Flagship Datasets",
+      "city": "",
+      "category_name": "Provincial & Territorial Open-Data Portals",
+      "dimension": "government-open-data"
+    },
+    {
+      "id": "govdata-portal-ab-open-gov",
+      "name": "Open Government Portal (Alberta)",
+      "category": "provincial-territorial-portals",
+      "jurisdiction": "AB",
+      "entry_type": [
+        "open-data-portal",
+        "dataset",
+        "api-tiles"
+      ],
+      "url": "https://open.alberta.ca/opendata",
+      "summary": "Open Government Portal (Alberta) (Portail du gouvernement ouvert (Alberta)) — official provincial open-data portal operated by Government of Alberta. Protocol: ckan_v3.",
+      "coverage": {
+        "scope": "provincial-territorial"
+      },
+      "access": "free-open",
+      "status": "active",
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "eyeeh-ecosystem-importer",
+        "added_date": "2026-12-28"
+      },
+      "creators": [
+        "Government of Alberta"
+      ],
+      "license": "OGL-Alberta-2.1",
+      "formats": [
+        "JSON",
+        "CSV"
+      ],
+      "tags": [
+        "govdata",
+        "provincial",
+        "ab-ca",
+        "ckan-v3"
+      ],
+      "related_urls": [
+        {
+          "label": "ckan_v3 Endpoint",
+          "url": "https://open.alberta.ca/api/3/action"
+        }
+      ],
+      "collection": "canada-govdata-portals",
+      "collection_name": "Canadian Open Government Data Portals & Flagship Datasets",
+      "city": "",
+      "category_name": "Provincial & Territorial Open-Data Portals",
+      "dimension": "government-open-data"
     },
     {
       "id": "royal-tyrrell-museum-sketchfab",

@@ -1,0 +1,30 @@
+id: "atlas-res-connected-coast"
+name: "Connected Coast Subsea Fibre Portal"
+category: "subsea-fibre-telecom-maps"
+jurisdiction: "CA"
+entry_type:
+  - "infrastructure-directory"
+  - "dataset"
+url: "https://connectedcoast.ca/"
+summary: "Public KMZ/GIS spatial maps and landing schedules for BC's ~3,400 km coastal and Vancouver Island subsea fibre network."
+coverage:
+  scope: "canada-wide"
+access: "free-open"
+status: "active"
+last_verified: "2026-12-28"
+verification:
+  method: "fetched-page"
+  confidence: "high"
+provenance:
+  discovered_via: "open-data-portal"
+  added_by: "eyeeh-ecosystem-importer"
+  added_date: "2026-12-28"
+creators:
+  - "CityWest / SRD"
+formats:
+  - "Interactive Map / KMZ"
+tags:
+  - "atlas"
+  - "infrastructure"
+  - "subsea-fibre-maps"
+notes: "Cartes spatiales KMZ/SIG et calendrier d'atterrissement du réseau sous-marin côtier de la C.-B."

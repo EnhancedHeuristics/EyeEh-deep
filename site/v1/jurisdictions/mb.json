@@ -9,12 +9,12 @@
     "col": 4
   },
   "counts": {
-    "collections": 1,
-    "entries": 25,
-    "free_open": 25,
+    "collections": 3,
+    "entries": 28,
+    "free_open": 27,
     "open_source": 3,
-    "high_confidence": 25,
-    "active_dimensions": 6
+    "high_confidence": 28,
+    "active_dimensions": 7
   },
   "collections": [
     {
@@ -32,7 +32,8 @@
     "culture-community",
     "environment-climate",
     "geospatial-maps",
-    "heritage-archives"
+    "heritage-archives",
+    "legal-registries-funding"
   ],
   "entries": [
     {
@@ -538,6 +539,45 @@
       "dimension": "environment-climate"
     },
     {
+      "id": "corp-reg-mb-co",
+      "name": "Manitoba Companies Office",
+      "category": "corporate-business-registries",
+      "jurisdiction": "MB",
+      "entry_type": [
+        "registry"
+      ],
+      "url": "https://companiesoffice.gov.mb.ca/",
+      "summary": "Manitoba corporate registry operated by Government of Manitoba. Verifies: Business name registrations, corporations, cooperatives, limited partnerships, and good-standing status.",
+      "coverage": {
+        "scope": "provincial-territorial"
+      },
+      "access": "paid-commercial",
+      "status": "active",
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "eyeeh-ecosystem-importer",
+        "added_date": "2026-12-28"
+      },
+      "creators": [
+        "Government of Manitoba"
+      ],
+      "tags": [
+        "corporate-registry",
+        "mb-ca"
+      ],
+      "notes": "Online account required for full profile extracts; basic summary appears in Canada's Business Registries.",
+      "collection": "canada-legal-registries",
+      "collection_name": "Canadian Corporate Registries, Regulators & Legal Intelligence",
+      "city": "",
+      "category_name": "Corporate & Business Registries",
+      "dimension": "legal-registries-funding"
+    },
+    {
       "id": "manitoba-flood-information",
       "name": "Manitoba Flood Information & Hydrologic Conditions",
       "category": "flood-hydrology-climate",
@@ -667,6 +707,47 @@
       "dimension": "geospatial-maps"
     },
     {
+      "id": "funding-mb-tax-rd",
+      "name": "Manitoba R&D Tax Credit & Small Business Venture Capital Credit",
+      "category": "provincial-territorial-funding",
+      "jurisdiction": "MB",
+      "entry_type": [
+        "funding-program"
+      ],
+      "url": "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/corporations/provincial-territorial-corporation-tax/manitoba-provincial-corporation-tax/manitoba-research-development-tax-credit.html",
+      "summary": "Government of Manitoba (Tax Credit (Partially Refundable), 15% R&D tax credit (50% refundable for in-house; 100% if eligible institute contract)): Provincial R&D incentive supporting corporate and university-partnered innovation in Manitoba.",
+      "coverage": {
+        "scope": "provincial-territorial"
+      },
+      "access": "free-open",
+      "status": "active",
+      "last_verified": "2026-12-29",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "eyeeh-ecosystem-importer",
+        "added_date": "2026-12-28"
+      },
+      "creators": [
+        "Government of Manitoba"
+      ],
+      "tags": [
+        "funding",
+        "provincial",
+        "mb-ca",
+        "tax-credit"
+      ],
+      "notes": "Eligibility: Corporations with permanent establishment in Manitoba conducting qualifying SR&ED. Intake: Annual corporate tax return (T2SCH380)",
+      "collection": "canada-public-funding",
+      "collection_name": "Canadian Public Funding, Grants & R&D Tax Credits",
+      "city": "",
+      "category_name": "Provincial & Territorial Programs & Credits",
+      "dimension": "legal-registries-funding"
+    },
+    {
       "id": "prairie-climate-centre",
       "name": "Prairie Climate Centre (University of Winnipeg)",
       "category": "flood-hydrology-climate",
@@ -757,6 +838,47 @@
       "city": "Winnipeg",
       "category_name": "Red River Flood, Hydrology & Climate",
       "dimension": "environment-climate"
+    },
+    {
+      "id": "funding-mb-researchmb",
+      "name": "Research Manitoba (Innovation Proof-of-Concept & Health)",
+      "category": "provincial-territorial-funding",
+      "jurisdiction": "MB",
+      "entry_type": [
+        "funding-program"
+      ],
+      "url": "https://researchmanitoba.ca/",
+      "summary": "Research Manitoba (Proof-of-Concept / Health Research Grant, Up to CAD 150K (IPoC) plus health/trainee awards): Manitoba's primary granting body for health research, biotech, and innovation proof-of-concept.",
+      "coverage": {
+        "scope": "provincial-territorial"
+      },
+      "access": "free-open",
+      "status": "active",
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "eyeeh-ecosystem-importer",
+        "added_date": "2026-12-28"
+      },
+      "creators": [
+        "Research Manitoba"
+      ],
+      "tags": [
+        "funding",
+        "provincial",
+        "mb-ca",
+        "grant"
+      ],
+      "notes": "Eligibility: Manitoba businesses, universities, and health researchers advancing applied innovation. Intake: Annual / semi-annual competitions",
+      "collection": "canada-public-funding",
+      "collection_name": "Canadian Public Funding, Grants & R&D Tax Credits",
+      "city": "",
+      "category_name": "Provincial & Territorial Programs & Credits",
+      "dimension": "legal-registries-funding"
     },
     {
       "id": "manitoba-museum",

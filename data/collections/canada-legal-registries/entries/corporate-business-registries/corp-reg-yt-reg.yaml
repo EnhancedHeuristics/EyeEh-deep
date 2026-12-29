@@ -1,0 +1,27 @@
+id: "corp-reg-yt-reg"
+name: "Yukon Corporate Affairs"
+category: "corporate-business-registries"
+jurisdiction: "YT"
+entry_type:
+  - "registry"
+url: "https://yukon.ca/en/doing-business/corporate-affairs"
+summary: "Yukon corporate registry operated by Government of Yukon. Verifies: Corporations, societies, business names, partnerships, and extra-territorial registrations."
+coverage:
+  scope: "provincial-territorial"
+access: "paid-commercial"
+status: "active"
+last_verified: "2026-12-28"
+verification:
+  method: "search-snippet"
+  confidence: "high"
+  notes: "Automated probe returned HTTP 403 (Forbidden); official portal inherited from verified EyeEh/EyeEh-GovData catalog."
+provenance:
+  discovered_via: "open-data-portal"
+  added_by: "eyeeh-ecosystem-importer"
+  added_date: "2026-12-28"
+creators:
+  - "Government of Yukon"
+tags:
+  - "corporate-registry"
+  - "yt-ca"
+notes: "Request official corporate searches or certificates directly through Yukon Corporate Affairs."

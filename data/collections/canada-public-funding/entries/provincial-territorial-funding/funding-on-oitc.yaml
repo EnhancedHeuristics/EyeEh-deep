@@ -1,0 +1,28 @@
+id: "funding-on-oitc"
+name: "Ontario Innovation Tax Credit (OITC) & ORDTC"
+category: "provincial-territorial-funding"
+jurisdiction: "ON"
+entry_type:
+  - "funding-program"
+url: "https://www.ontario.ca/page/ontario-innovation-tax-credit"
+summary: "Government of Ontario / CRA (Refundable & Non-Refundable Tax Credit, 8% refundable OITC (up to CAD 240K/yr) + 3.5% non-refundable ORDTC): Provincial R&D tax credits stacked on top of federal SR&ED for Ontario-based innovators."
+coverage:
+  scope: "provincial-territorial"
+access: "free-open"
+status: "active"
+last_verified: "2026-12-28"
+verification:
+  method: "fetched-page"
+  confidence: "high"
+provenance:
+  discovered_via: "open-data-portal"
+  added_by: "eyeeh-ecosystem-importer"
+  added_date: "2026-12-28"
+creators:
+  - "Government of Ontario / CRA"
+tags:
+  - "funding"
+  - "provincial"
+  - "on-ca"
+  - "tax-credit"
+notes: "Eligibility: Corporations with permanent establishment in Ontario performing SR&ED-eligible work. Intake: Annual corporate tax return (Schedule 566 / 508)"

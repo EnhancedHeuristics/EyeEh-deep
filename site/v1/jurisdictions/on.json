@@ -9,12 +9,12 @@
     "col": 5
   },
   "counts": {
-    "collections": 2,
-    "entries": 104,
-    "free_open": 71,
+    "collections": 6,
+    "entries": 124,
+    "free_open": 90,
     "open_source": 36,
-    "high_confidence": 87,
-    "active_dimensions": 6
+    "high_confidence": 107,
+    "active_dimensions": 9
   },
   "collections": [
     {
@@ -38,9 +38,12 @@
     "3d-spatial",
     "civic-transit",
     "culture-community",
+    "digital-infra-energy",
     "environment-climate",
     "geospatial-maps",
-    "heritage-archives"
+    "government-open-data",
+    "heritage-archives",
+    "legal-registries-funding"
   ],
   "entries": [
     {
@@ -146,6 +149,46 @@
       "city": "Toronto",
       "category_name": "Simulations & Analytical Models",
       "dimension": "environment-climate"
+    },
+    {
+      "id": "sector-reg-agco-on",
+      "name": "AGCO Alcohol, Gaming & Cannabis Public Search",
+      "category": "sector-regulatory-registers",
+      "jurisdiction": "ON",
+      "entry_type": [
+        "registry"
+      ],
+      "url": "https://www.agco.ca/",
+      "summary": "Statutory register by Alcohol and Gaming Commission of Ontario (AGCO) (retail-hospitality): Licensed hospitality venues, retail cannabis operators, horse racing, and regulated iGaming operators in Ontario.",
+      "coverage": {
+        "scope": "provincial-territorial"
+      },
+      "access": "free-open",
+      "status": "active",
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "eyeeh-ecosystem-importer",
+        "added_date": "2026-12-28"
+      },
+      "creators": [
+        "Alcohol and Gaming Commission of Ontario (AGCO)"
+      ],
+      "tags": [
+        "regulator",
+        "on-ca",
+        "retail-hospitality"
+      ],
+      "notes": "Check active status and regulatory suspension notices before onboarding Ontario hospitality or gaming clients.",
+      "collection": "canada-legal-registries",
+      "collection_name": "Canadian Corporate Registries, Regulators & Legal Intelligence",
+      "city": "",
+      "category_name": "Sector Licensing & Entity Registers",
+      "dimension": "legal-registries-funding"
     },
     {
       "id": "apple-maps-dce-toronto",
@@ -819,6 +862,59 @@
       "dimension": "geospatial-maps"
     },
     {
+      "id": "govdata-portal-muni-toronto",
+      "name": "City of Toronto Open Data",
+      "category": "provincial-territorial-portals",
+      "jurisdiction": "ON",
+      "entry_type": [
+        "open-data-portal",
+        "dataset",
+        "api-tiles"
+      ],
+      "url": "https://open.toronto.ca/",
+      "summary": "City of Toronto Open Data (Données ouvertes de la Ville de Toronto) — official municipal open-data portal operated by City of Toronto. Protocol: ckan_v3.",
+      "coverage": {
+        "scope": "municipal"
+      },
+      "access": "free-open",
+      "status": "active",
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "eyeeh-ecosystem-importer",
+        "added_date": "2026-12-28"
+      },
+      "creators": [
+        "City of Toronto"
+      ],
+      "license": "OGL-Toronto-1.0",
+      "formats": [
+        "JSON",
+        "CSV"
+      ],
+      "tags": [
+        "govdata",
+        "municipal",
+        "on-ca",
+        "ckan-v3"
+      ],
+      "related_urls": [
+        {
+          "label": "ckan_v3 Endpoint",
+          "url": "https://ckan0.cf.opendata.inter.prod-toronto.ca/api/3/action"
+        }
+      ],
+      "collection": "canada-govdata-portals",
+      "collection_name": "Canadian Open Government Data Portals & Flagship Datasets",
+      "city": "",
+      "category_name": "Provincial & Territorial Open-Data Portals",
+      "dimension": "government-open-data"
+    },
+    {
       "id": "city-of-toronto-web-map-services",
       "name": "City of Toronto Web Map Services (Hillshade & Orthoimagery)",
       "category": "official-open-data",
@@ -916,6 +1012,46 @@
       "jurisdiction": "ON",
       "category_name": "Regional Ontario Imagery & Open GIS (Outside Toronto)",
       "dimension": "geospatial-maps"
+    },
+    {
+      "id": "sector-reg-cpso-register",
+      "name": "CPSO Public Doctor & Practice Register",
+      "category": "sector-regulatory-registers",
+      "jurisdiction": "ON",
+      "entry_type": [
+        "registry"
+      ],
+      "url": "https://doctors.cpso.on.ca/",
+      "summary": "Statutory register by College of Physicians and Surgeons of Ontario (CPSO) (healthcare): Licensed physicians, certificates of registration, practice restrictions, and discipline decisions in Ontario.",
+      "coverage": {
+        "scope": "provincial-territorial"
+      },
+      "access": "free-open",
+      "status": "active",
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "eyeeh-ecosystem-importer",
+        "added_date": "2026-12-28"
+      },
+      "creators": [
+        "College of Physicians and Surgeons of Ontario (CPSO)"
+      ],
+      "tags": [
+        "regulator",
+        "on-ca",
+        "healthcare"
+      ],
+      "notes": "Verify medical corporation authorization and active practice status without restrictions.",
+      "collection": "canada-legal-registries",
+      "collection_name": "Canadian Corporate Registries, Regulators & Legal Intelligence",
+      "city": "",
+      "category_name": "Sector Licensing & Entity Registers",
+      "dimension": "legal-registries-funding"
     },
     {
       "id": "thangs-toronto-detailed-stl",
@@ -1344,6 +1480,88 @@
       "dimension": "3d-spatial"
     },
     {
+      "id": "funding-fed-feddev",
+      "name": "FedDev Ontario (Southern Ontario RDA)",
+      "category": "federal-grants-tax-credits",
+      "jurisdiction": "ON",
+      "entry_type": [
+        "funding-program"
+      ],
+      "url": "https://feddev-ontario.canada.ca/en",
+      "summary": "Federal Economic Development Agency for Southern Ontario (Repayable / Ecosystem Contribution, CAD 125K–CAD 10M CAD (BSP / REGI / RAII streams)): Primary federal regional development agency supporting scaling businesses and clusters across Southern Ontario.",
+      "coverage": {
+        "scope": "canada-wide"
+      },
+      "access": "free-open",
+      "status": "active",
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "eyeeh-ecosystem-importer",
+        "added_date": "2026-12-28"
+      },
+      "creators": [
+        "Federal Economic Development Agency for Southern Ontario"
+      ],
+      "tags": [
+        "funding",
+        "federal",
+        "on-ca",
+        "repayable-contribution"
+      ],
+      "notes": "Eligibility: SMEs and non-profit ecosystem organizations located in Southern Ontario. Intake: Continuous or periodic intakes (verify RAII/BSP portal)",
+      "collection": "canada-public-funding",
+      "collection_name": "Canadian Public Funding, Grants & R&D Tax Credits",
+      "city": "",
+      "category_name": "Federal Grants, Crown Capital & Tax Credits",
+      "dimension": "legal-registries-funding"
+    },
+    {
+      "id": "funding-fed-fednor",
+      "name": "FedNor (Northern Ontario RDA)",
+      "category": "federal-grants-tax-credits",
+      "jurisdiction": "ON",
+      "entry_type": [
+        "funding-program"
+      ],
+      "url": "https://fednor.canada.ca/en",
+      "summary": "Federal Economic Development Agency for Northern Ontario (Repayable / Non-Repayable Contribution, Project-dependent (REGI / NODP / RAII)): Federal development agency investing in diversification, connectivity, and commercialization across Northern Ontario.",
+      "coverage": {
+        "scope": "canada-wide"
+      },
+      "access": "free-open",
+      "status": "active",
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "eyeeh-ecosystem-importer",
+        "added_date": "2026-12-28"
+      },
+      "creators": [
+        "Federal Economic Development Agency for Northern Ontario"
+      ],
+      "tags": [
+        "funding",
+        "federal",
+        "on-ca",
+        "repayable-contribution"
+      ],
+      "notes": "Eligibility: Businesses, municipalities, Indigenous organizations, and non-profits in Northern Ontario. Intake: Continuous intake",
+      "collection": "canada-public-funding",
+      "collection_name": "Canadian Public Funding, Grants & R&D Tax Credits",
+      "city": "",
+      "category_name": "Federal Grants, Crown Capital & Tax Credits",
+      "dimension": "legal-registries-funding"
+    },
+    {
       "id": "flowto-nvidia-digital-twin",
       "name": "FlowTO (On-Device Traffic & Transit Digital Twin of Toronto)",
       "category": "digital-twins",
@@ -1751,6 +1969,208 @@
       "dimension": "3d-spatial"
     },
     {
+      "id": "atlas-res-ieso",
+      "name": "IESO — Ontario Power Data & Supply Mix",
+      "category": "power-grids-satellites-policy",
+      "jurisdiction": "ON",
+      "entry_type": [
+        "infrastructure-directory",
+        "dataset"
+      ],
+      "url": "https://www.ieso.ca/",
+      "summary": "Real-time Ontario generation mix, hourly demand reports, and Data Centre >50 MW connection planning.",
+      "coverage": {
+        "scope": "provincial-territorial"
+      },
+      "access": "free-open",
+      "status": "active",
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "eyeeh-ecosystem-importer",
+        "added_date": "2026-12-28"
+      },
+      "creators": [
+        "IESO"
+      ],
+      "formats": [
+        "Live Dashboard / CSV"
+      ],
+      "tags": [
+        "atlas",
+        "infrastructure",
+        "grid-satellite-policy"
+      ],
+      "notes": "Production électrique ontarienne en temps réel, demande horaire et planification des charges >50 MW.",
+      "collection": "canada-digital-infrastructure",
+      "collection_name": "Canadian Digital Infrastructure, Telecom, Energy & Space",
+      "city": "",
+      "category_name": "Power Grids, Satellites & Spectrum Policy",
+      "dimension": "digital-infra-energy"
+    },
+    {
+      "id": "funding-on-invest-ontario",
+      "name": "Invest Ontario Fund",
+      "category": "provincial-territorial-funding",
+      "jurisdiction": "ON",
+      "entry_type": [
+        "funding-program"
+      ],
+      "url": "https://www.investontario.ca/",
+      "summary": "Invest Ontario (Strategic Capital Grant / Loan, Large-scale strategic investments (CAD 2.5M+ capital / job-creation targets)): Province of Ontario investment attraction fund supporting major industrial, biomanufacturing, and tech expansions.",
+      "coverage": {
+        "scope": "provincial-territorial"
+      },
+      "access": "free-open",
+      "status": "active",
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "eyeeh-ecosystem-importer",
+        "added_date": "2026-12-28"
+      },
+      "creators": [
+        "Invest Ontario"
+      ],
+      "tags": [
+        "funding",
+        "provincial",
+        "on-ca",
+        "grant"
+      ],
+      "notes": "Eligibility: Domestic and global firms making major capital investments in advanced manufacturing, life sciences, or tech in Ontario. Intake: Case-managed continuous intake",
+      "collection": "canada-public-funding",
+      "collection_name": "Canadian Public Funding, Grants & R&D Tax Credits",
+      "city": "",
+      "category_name": "Provincial & Territorial Programs & Credits",
+      "dimension": "legal-registries-funding"
+    },
+    {
+      "id": "legal-src-ipc-on-orders",
+      "name": "IPC Ontario (Orders)",
+      "category": "courts-tribunals-legal-feeds",
+      "jurisdiction": "ON",
+      "entry_type": [
+        "legal-feed"
+      ],
+      "url": "https://decisions.ipc.on.ca/ipc-cipvp/orders/en/rss.do",
+      "summary": "Canadian legal/court/tribunal feed (onipc-orders, rss) tracked metadata-only by EyeEh Intelligence. Attribution: Information and Privacy Commissioner of Ontario (decisions.ipc.on.ca)",
+      "coverage": {
+        "scope": "provincial-territorial"
+      },
+      "access": "free-open",
+      "status": "active",
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "eyeeh-ecosystem-importer",
+        "added_date": "2026-12-28"
+      },
+      "formats": [
+        "RSS"
+      ],
+      "tags": [
+        "legal-feed",
+        "courts",
+        "on-ca"
+      ],
+      "collection": "canada-legal-registries",
+      "collection_name": "Canadian Corporate Registries, Regulators & Legal Intelligence",
+      "city": "",
+      "category_name": "Courts, Privacy Tribunals & Legal Feeds",
+      "dimension": "legal-registries-funding"
+    },
+    {
+      "id": "legal-src-ipc-on-phipa",
+      "name": "IPC Ontario (PHIPA Decisions)",
+      "category": "courts-tribunals-legal-feeds",
+      "jurisdiction": "ON",
+      "entry_type": [
+        "legal-feed"
+      ],
+      "url": "https://decisions.ipc.on.ca/ipc-cipvp/phipa/en/rss.do",
+      "summary": "Canadian legal/court/tribunal feed (onipc-phipa, rss) tracked metadata-only by EyeEh Intelligence. Attribution: Information and Privacy Commissioner of Ontario (decisions.ipc.on.ca)",
+      "coverage": {
+        "scope": "provincial-territorial"
+      },
+      "access": "free-open",
+      "status": "active",
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "eyeeh-ecosystem-importer",
+        "added_date": "2026-12-28"
+      },
+      "formats": [
+        "RSS"
+      ],
+      "tags": [
+        "legal-feed",
+        "courts",
+        "on-ca"
+      ],
+      "collection": "canada-legal-registries",
+      "collection_name": "Canadian Corporate Registries, Regulators & Legal Intelligence",
+      "city": "",
+      "category_name": "Courts, Privacy Tribunals & Legal Feeds",
+      "dimension": "legal-registries-funding"
+    },
+    {
+      "id": "legal-src-ipc-on-privacy",
+      "name": "IPC Ontario (Privacy Decisions)",
+      "category": "courts-tribunals-legal-feeds",
+      "jurisdiction": "ON",
+      "entry_type": [
+        "legal-feed"
+      ],
+      "url": "https://decisions.ipc.on.ca/ipc-cipvp/privacy/en/rss.do",
+      "summary": "Canadian legal/court/tribunal feed (onipc-privacy, rss) tracked metadata-only by EyeEh Intelligence. Attribution: Information and Privacy Commissioner of Ontario (decisions.ipc.on.ca)",
+      "coverage": {
+        "scope": "provincial-territorial"
+      },
+      "access": "free-open",
+      "status": "active",
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "eyeeh-ecosystem-importer",
+        "added_date": "2026-12-28"
+      },
+      "formats": [
+        "RSS"
+      ],
+      "tags": [
+        "legal-feed",
+        "courts",
+        "on-ca"
+      ],
+      "collection": "canada-legal-registries",
+      "collection_name": "Canadian Corporate Registries, Regulators & Legal Intelligence",
+      "city": "",
+      "category_name": "Courts, Privacy Tribunals & Legal Feeds",
+      "dimension": "legal-registries-funding"
+    },
+    {
       "id": "isometric-toronto",
       "name": "Isometric Toronto",
       "category": "interactive-web-maps",
@@ -2062,7 +2482,7 @@
       "related_urls": [
         {
           "label": "Dynamic Web Map",
-          "url": "http://inizicraft.net/torontomap/"
+          "url": "https://inizicraft.net/torontomap/"
         },
         {
           "label": "Community Subreddit (r/MCBuildingToronto)",
@@ -2293,6 +2713,126 @@
       "dimension": "civic-transit"
     },
     {
+      "id": "sector-reg-oeb-ontario",
+      "name": "OEB Licensed Electricity & Gas Utilities",
+      "category": "sector-regulatory-registers",
+      "jurisdiction": "ON",
+      "entry_type": [
+        "registry"
+      ],
+      "url": "https://www.oeb.ca/",
+      "summary": "Statutory register by Ontario Energy Board (OEB) (energy-utilities): Licensed electricity distributors, transmitters, generators, retailers, and natural gas marketers in Ontario.",
+      "coverage": {
+        "scope": "provincial-territorial"
+      },
+      "access": "free-open",
+      "status": "active",
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "eyeeh-ecosystem-importer",
+        "added_date": "2026-12-28"
+      },
+      "creators": [
+        "Ontario Energy Board (OEB)"
+      ],
+      "tags": [
+        "regulator",
+        "on-ca",
+        "energy-utilities"
+      ],
+      "notes": "Confirm active licence number before signing commercial energy retail or sub-metering contracts.",
+      "collection": "canada-legal-registries",
+      "collection_name": "Canadian Corporate Registries, Regulators & Legal Intelligence",
+      "city": "",
+      "category_name": "Sector Licensing & Entity Registers",
+      "dimension": "legal-registries-funding"
+    },
+    {
+      "id": "corp-reg-on-obr",
+      "name": "Ontario Business Registry (OBR)",
+      "category": "corporate-business-registries",
+      "jurisdiction": "ON",
+      "entry_type": [
+        "registry"
+      ],
+      "url": "https://www.ontario.ca/page/ontario-business-registry",
+      "summary": "Ontario corporate registry operated by Ministry of Public and Business Service Delivery and Procurement. Verifies: Ontario Corporation Number (OCN), Business Identification Number (BIN), status, amalgamations, and extra-provincial licences.",
+      "coverage": {
+        "scope": "provincial-territorial"
+      },
+      "access": "free-open",
+      "status": "active",
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "eyeeh-ecosystem-importer",
+        "added_date": "2026-12-28"
+      },
+      "creators": [
+        "Ministry of Public and Business Service Delivery and Procurement"
+      ],
+      "tags": [
+        "corporate-registry",
+        "on-ca"
+      ],
+      "notes": "Free basic search online; official corporate profile reports carry a provincial fee.",
+      "collection": "canada-legal-registries",
+      "collection_name": "Canadian Corporate Registries, Regulators & Legal Intelligence",
+      "city": "",
+      "category_name": "Corporate & Business Registries",
+      "dimension": "legal-registries-funding"
+    },
+    {
+      "id": "funding-on-oci",
+      "name": "Ontario Centre of Innovation (OCI) Programs",
+      "category": "provincial-territorial-funding",
+      "jurisdiction": "ON",
+      "entry_type": [
+        "funding-program"
+      ],
+      "url": "https://www.oc-innovation.ca/",
+      "summary": "Ontario Centre of Innovation (OCI) (Matching R&D / Commercialization Grant, CAD 25K–CAD 500K+ CAD (Collaborate 2 Commercialize, Critical Tech, LSIF, OVIN)): Ontario's flagship commercialization agency funding life sciences, critical technologies, AI, and mobility.",
+      "coverage": {
+        "scope": "provincial-territorial"
+      },
+      "access": "free-open",
+      "status": "active",
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "eyeeh-ecosystem-importer",
+        "added_date": "2026-12-28"
+      },
+      "creators": [
+        "Ontario Centre of Innovation (OCI)"
+      ],
+      "tags": [
+        "funding",
+        "provincial",
+        "on-ca",
+        "grant"
+      ],
+      "notes": "Eligibility: Ontario-based SMEs, often partnered with Ontario universities, colleges, or hospitals. Intake: Stream-specific rolling and cohort deadlines",
+      "collection": "canada-public-funding",
+      "collection_name": "Canadian Public Funding, Grants & R&D Tax Credits",
+      "city": "",
+      "category_name": "Provincial & Territorial Programs & Credits",
+      "dimension": "legal-registries-funding"
+    },
+    {
       "id": "ontario-classified-point-cloud",
       "name": "Ontario Classified Point Cloud (LiDAR-Derived)",
       "category": "official-open-data",
@@ -2335,6 +2875,142 @@
       "city": "Toronto",
       "category_name": "Official & Open Geospatial Data",
       "dimension": "geospatial-maps"
+    },
+    {
+      "id": "legal-src-canlii-onca",
+      "name": "Ontario Court of Appeal (CanLII)",
+      "category": "courts-tribunals-legal-feeds",
+      "jurisdiction": "ON",
+      "entry_type": [
+        "legal-feed"
+      ],
+      "url": "https://www.canlii.org/en/on/onca/rss_new.xml",
+      "summary": "Canadian legal/court/tribunal feed (onca, rss) tracked metadata-only by EyeEh Intelligence. Attribution: CanLII metadata & link — Court of Appeal for Ontario (canlii.org)",
+      "coverage": {
+        "scope": "provincial-territorial"
+      },
+      "access": "free-open",
+      "status": "active",
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "eyeeh-ecosystem-importer",
+        "added_date": "2026-12-28"
+      },
+      "formats": [
+        "RSS"
+      ],
+      "tags": [
+        "legal-feed",
+        "courts",
+        "on-ca"
+      ],
+      "collection": "canada-legal-registries",
+      "collection_name": "Canadian Corporate Registries, Regulators & Legal Intelligence",
+      "city": "",
+      "category_name": "Courts, Privacy Tribunals & Legal Feeds",
+      "dimension": "legal-registries-funding"
+    },
+    {
+      "id": "govdata-portal-on-data-catalogue",
+      "name": "Ontario Data Catalogue",
+      "category": "provincial-territorial-portals",
+      "jurisdiction": "ON",
+      "entry_type": [
+        "open-data-portal",
+        "dataset",
+        "api-tiles"
+      ],
+      "url": "https://data.ontario.ca/",
+      "summary": "Ontario Data Catalogue (Catalogue de données de l'Ontario) — official provincial open-data portal operated by Government of Ontario. Protocol: ckan_v3.",
+      "coverage": {
+        "scope": "provincial-territorial"
+      },
+      "access": "free-open",
+      "status": "active",
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "eyeeh-ecosystem-importer",
+        "added_date": "2026-12-28"
+      },
+      "creators": [
+        "Government of Ontario"
+      ],
+      "license": "OGL-Ontario-1.0",
+      "formats": [
+        "JSON",
+        "CSV"
+      ],
+      "tags": [
+        "govdata",
+        "provincial",
+        "on-ca",
+        "ckan-v3"
+      ],
+      "related_urls": [
+        {
+          "label": "ckan_v3 Endpoint",
+          "url": "https://data.ontario.ca/api/3/action"
+        }
+      ],
+      "collection": "canada-govdata-portals",
+      "collection_name": "Canadian Open Government Data Portals & Flagship Datasets",
+      "city": "",
+      "category_name": "Provincial & Territorial Open-Data Portals",
+      "dimension": "government-open-data"
+    },
+    {
+      "id": "atlas-res-on-dc-tracker",
+      "name": "Ontario Data Centre Tracker",
+      "category": "datacentre-cloud-directories",
+      "jurisdiction": "ON",
+      "entry_type": [
+        "infrastructure-directory",
+        "dataset"
+      ],
+      "url": "https://ontariodatacentres.ca/",
+      "summary": "Independent tracker covering municipal planning, zoning applications, and active builds across Ontario.",
+      "coverage": {
+        "scope": "provincial-territorial"
+      },
+      "access": "free-open",
+      "status": "active",
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "eyeeh-ecosystem-importer",
+        "added_date": "2026-12-28"
+      },
+      "creators": [
+        "Ontario Data Centres"
+      ],
+      "formats": [
+        "Tracker"
+      ],
+      "tags": [
+        "atlas",
+        "infrastructure",
+        "datacentre-directories"
+      ],
+      "notes": "Plateforme indépendante suivant le zonage municipal, les permis et les chantiers en Ontario.",
+      "collection": "canada-digital-infrastructure",
+      "collection_name": "Canadian Digital Infrastructure, Telecom, Energy & Space",
+      "city": "",
+      "category_name": "Data Centres, Carrier Hotels & Cloud Regions",
+      "dimension": "digital-infra-energy"
     },
     {
       "id": "ontario-lidar-dsm",
@@ -2473,6 +3149,127 @@
       "dimension": "geospatial-maps"
     },
     {
+      "id": "funding-on-oitc",
+      "name": "Ontario Innovation Tax Credit (OITC) & ORDTC",
+      "category": "provincial-territorial-funding",
+      "jurisdiction": "ON",
+      "entry_type": [
+        "funding-program"
+      ],
+      "url": "https://www.ontario.ca/page/ontario-innovation-tax-credit",
+      "summary": "Government of Ontario / CRA (Refundable & Non-Refundable Tax Credit, 8% refundable OITC (up to CAD 240K/yr) + 3.5% non-refundable ORDTC): Provincial R&D tax credits stacked on top of federal SR&ED for Ontario-based innovators.",
+      "coverage": {
+        "scope": "provincial-territorial"
+      },
+      "access": "free-open",
+      "status": "active",
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "eyeeh-ecosystem-importer",
+        "added_date": "2026-12-28"
+      },
+      "creators": [
+        "Government of Ontario / CRA"
+      ],
+      "tags": [
+        "funding",
+        "provincial",
+        "on-ca",
+        "tax-credit"
+      ],
+      "notes": "Eligibility: Corporations with permanent establishment in Ontario performing SR&ED-eligible work. Intake: Annual corporate tax return (Schedule 566 / 508)",
+      "collection": "canada-public-funding",
+      "collection_name": "Canadian Public Funding, Grants & R&D Tax Credits",
+      "city": "",
+      "category_name": "Provincial & Territorial Programs & Credits",
+      "dimension": "legal-registries-funding"
+    },
+    {
+      "id": "funding-on-rdp",
+      "name": "Ontario Regional Development Program (SWODF / EODF / NOHFC)",
+      "category": "provincial-territorial-funding",
+      "jurisdiction": "ON",
+      "entry_type": [
+        "funding-program"
+      ],
+      "url": "https://www.ontario.ca/page/regional-development-program",
+      "summary": "Ontario MEDJCT / NOHFC (Grant / Conditional Loan, 10%–50% of eligible capital/expansion costs (varies by region)): Regional Ontario capital grants accelerating business expansion, equipment upgrades, and rural job growth.",
+      "coverage": {
+        "scope": "provincial-territorial"
+      },
+      "access": "free-open",
+      "status": "active",
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "eyeeh-ecosystem-importer",
+        "added_date": "2026-12-28"
+      },
+      "creators": [
+        "Ontario MEDJCT / NOHFC"
+      ],
+      "tags": [
+        "funding",
+        "provincial",
+        "on-ca",
+        "grant"
+      ],
+      "notes": "Eligibility: Businesses investing in Southwestern, Eastern, or Northern Ontario regional growth and job creation. Intake: Scheduled application rounds (SWODF/EODF) / continuous (NOHFC)",
+      "collection": "canada-public-funding",
+      "collection_name": "Canadian Public Funding, Grants & R&D Tax Credits",
+      "city": "",
+      "category_name": "Provincial & Territorial Programs & Credits",
+      "dimension": "legal-registries-funding"
+    },
+    {
+      "id": "legal-src-canlii-onsc",
+      "name": "Ontario Superior Court (CanLII)",
+      "category": "courts-tribunals-legal-feeds",
+      "jurisdiction": "ON",
+      "entry_type": [
+        "legal-feed"
+      ],
+      "url": "https://www.canlii.org/en/on/onsc/rss_new.xml",
+      "summary": "Canadian legal/court/tribunal feed (onsc, rss) tracked metadata-only by EyeEh Intelligence. Attribution: CanLII metadata & link — Superior Court of Justice of Ontario (canlii.org)",
+      "coverage": {
+        "scope": "provincial-territorial"
+      },
+      "access": "free-open",
+      "status": "active",
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "eyeeh-ecosystem-importer",
+        "added_date": "2026-12-28"
+      },
+      "formats": [
+        "RSS"
+      ],
+      "tags": [
+        "legal-feed",
+        "courts",
+        "on-ca"
+      ],
+      "collection": "canada-legal-registries",
+      "collection_name": "Canadian Corporate Registries, Regulators & Legal Intelligence",
+      "city": "",
+      "category_name": "Courts, Privacy Tribunals & Legal Feeds",
+      "dimension": "legal-registries-funding"
+    },
+    {
       "id": "ontario-swoop-2025-index",
       "name": "Ontario SWOOP 2025 Orthophotography (1 km Index)",
       "category": "provincial-regional-gis",
@@ -2521,6 +3318,46 @@
       "dimension": "geospatial-maps"
     },
     {
+      "id": "sector-reg-ontariomd-emr",
+      "name": "OntarioMD Certified EMR Offerings",
+      "category": "sector-regulatory-registers",
+      "jurisdiction": "ON",
+      "entry_type": [
+        "registry"
+      ],
+      "url": "https://www.ontariomd.ca/",
+      "summary": "Statutory register by OntarioMD (Ontario Health subsidiary) (healthcare): Electronic Medical Record products certified for provincial digital health integration (HRM, OLIS, eConsult, eReferral).",
+      "coverage": {
+        "scope": "provincial-territorial"
+      },
+      "access": "free-open",
+      "status": "active",
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "eyeeh-ecosystem-importer",
+        "added_date": "2026-12-28"
+      },
+      "creators": [
+        "OntarioMD (Ontario Health subsidiary)"
+      ],
+      "tags": [
+        "regulator",
+        "on-ca",
+        "healthcare"
+      ],
+      "notes": "EMR certification covers the vendor's central platform — clinics remain accountable for local devices, Wi-Fi, logins, and backups under PHIPA.",
+      "collection": "canada-legal-registries",
+      "collection_name": "Canadian Corporate Registries, Regulators & Legal Intelligence",
+      "city": "",
+      "category_name": "Sector Licensing & Entity Registers",
+      "dimension": "legal-registries-funding"
+    },
+    {
       "id": "open-city-streets-toronto",
       "name": "Open City Streets — The 6ix (Toronto Edition)",
       "category": "games-virtual-worlds",
@@ -2534,9 +3371,9 @@
       "coverage": {
         "scope": "downtown-core"
       },
-      "access": "free-open",
+      "access": "free-account",
       "status": "active",
-      "last_verified": "2026-12-28",
+      "last_verified": "2026-12-29",
       "verification": {
         "method": "github-api",
         "confidence": "high"
@@ -2547,7 +3384,7 @@
         "added_date": "2026-12-28"
       },
       "repo_url": "https://github.com/rami-maalouf/open-city-streets",
-      "demo_url": "https://opencitystreets.com/toronto",
+      "demo_url": "https://playthe6ix.com/",
       "creators": [
         "Rami Maalouf & contributors"
       ],
@@ -2563,6 +3400,7 @@
         "multiplayer",
         "cn-tower"
       ],
+      "notes": "Free account sign-in is required to launch play sessions on playthe6ix.com.",
       "collection": "toronto-3d",
       "collection_name": "Toronto 3D Index",
       "jurisdiction": "ON",

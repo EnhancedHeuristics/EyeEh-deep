@@ -1,0 +1,27 @@
+id: "sector-reg-opc-privacy"
+name: "Privacy Commissioner Guidance & Breach Decisions"
+category: "sector-regulatory-registers"
+jurisdiction: "CA"
+entry_type:
+  - "registry"
+url: "https://www.priv.gc.ca/"
+summary: "Statutory register by Office of the Privacy Commissioner of Canada (OPC) (saas-digital-commerce): PIPEDA investigative findings, cross-border cloud accountability guidance, and mandatory breach reporting expectations."
+coverage:
+  scope: "canada-wide"
+access: "free-open"
+status: "active"
+last_verified: "2026-12-28"
+verification:
+  method: "fetched-page"
+  confidence: "high"
+provenance:
+  discovered_via: "open-data-portal"
+  added_by: "eyeeh-ecosystem-importer"
+  added_date: "2026-12-28"
+creators:
+  - "Office of the Privacy Commissioner of Canada (OPC)"
+tags:
+  - "regulator"
+  - "ca-ca"
+  - "saas-digital-commerce"
+notes: "Review public findings for prospective SaaS/cloud processors to surface historical privacy or safeguard lapses."

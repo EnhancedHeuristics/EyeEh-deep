@@ -1,0 +1,27 @@
+id: "sector-reg-auc-alberta"
+name: "AUC Regulated Utilities & Market Participants"
+category: "sector-regulatory-registers"
+jurisdiction: "AB"
+entry_type:
+  - "registry"
+url: "https://www.auc.ab.ca/"
+summary: "Statutory register by Alberta Utilities Commission (AUC) (energy-utilities): Electric and natural gas distribution, transmission, and generation operators regulated in Alberta."
+coverage:
+  scope: "provincial-territorial"
+access: "free-open"
+status: "active"
+last_verified: "2026-12-28"
+verification:
+  method: "fetched-page"
+  confidence: "high"
+provenance:
+  discovered_via: "open-data-portal"
+  added_by: "eyeeh-ecosystem-importer"
+  added_date: "2026-12-28"
+creators:
+  - "Alberta Utilities Commission (AUC)"
+tags:
+  - "regulator"
+  - "ab-ca"
+  - "energy-utilities"
+notes: "Cross-check facility approvals and compliance decisions for commercial energy projects."

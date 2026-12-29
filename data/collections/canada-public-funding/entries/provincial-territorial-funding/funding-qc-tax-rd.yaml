@@ -1,0 +1,28 @@
+id: "funding-qc-tax-rd"
+name: "Québec Refundable R&D & CDAE / CDAEIA Tax Credits"
+category: "provincial-territorial-funding"
+jurisdiction: "QC"
+entry_type:
+  - "funding-program"
+url: "https://www.revenuquebec.ca/en/citizens/tax-credits/tax-credits-for-scientific-research-and-experimental-development-rd/"
+summary: "Revenu Québec refundable tax-credit suite for scientific research and experimental development (R&D) and IT/digital innovation firms with an establishment in Québec, transitioning under Québec's 2025 R&D tax-credit reforms."
+coverage:
+  scope: "provincial-territorial"
+access: "free-open"
+status: "active"
+last_verified: "2026-12-29"
+verification:
+  method: "fetched-page"
+  confidence: "high"
+provenance:
+  discovered_via: "open-data-portal"
+  added_by: "eyeeh-ecosystem-importer"
+  added_date: "2026-12-28"
+creators:
+  - "Revenu Québec"
+tags:
+  - "funding"
+  - "provincial"
+  - "qc-ca"
+  - "tax-credit"
+notes: "Eligibility: Businesses with an establishment in Québec carrying out qualifying R&D or digital/AI activities. Intake: Annual CO-17 corporate tax return. Verify current post-March 2025 CRIC credit rates with Revenu Québec."

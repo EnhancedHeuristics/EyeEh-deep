@@ -1143,9 +1143,29 @@ def build_artifacts(repo_root: Path = REPO_ROOT) -> dict[str, str]:
         j_list = jur_entries.get(code, [])
         col_c, ent_c = counts_by_jur.get(code, (0, 0))
         if jur_cols:
+            col_ids_set = {c["meta"]["id"] for c in jur_cols}
+            cross_entries = [e for e in j_list if e["collection"] not in col_ids_set]
             inner = '<div class="card-grid-wide">' + "".join(
                 _render_collection_card(c, heading_tag="h3") for c in jur_cols
             ) + "</div>"
+            if cross_entries:
+                inner += (
+                    '<section class="section-block">'
+                    '<div class="section-header-row">'
+                    f'<h2>{_bi(f"Pan-Canadian Resources Tagged {code}", f"Ressources pancanadiennes associées ({code})")}</h2>'
+                    f'<p id="quick-filter-status" class="hint-line" aria-live="polite">{len(cross_entries)} resources</p>'
+                    "</div>"
+                    '<div class="field-group">'
+                    f'<label for="quick-filter-input">{_bi("Filter tagged resources", "Filtrer les ressources associées")}</label>'
+                    '<input id="quick-filter-input" type="search" placeholder="Filter by name, tag, regulator, portal...">'
+                    "</div>"
+                    '<section class="section-block card-grid-wide" data-filterable-cards="true">'
+                    + "".join(
+                        _render_entry_card(e, e.get("category_name", e.get("category", "")), show_collection=True)
+                        for e in cross_entries
+                    )
+                    + "</section></section>"
+                )
         elif j_list:
             inner = '<div class="card-grid-wide">' + "".join(
                 _render_entry_card(e, e.get("category_name", e.get("category", "")), show_collection=True)
@@ -1697,8 +1717,6 @@ def build_artifacts(repo_root: Path = REPO_ROOT) -> dict[str, str]:
         "\n"
         "/v1/schemas/*\n"
         "  Content-Type: application/json; charset=utf-8\n"
-        "  Access-Control-Allow-Origin: *\n"
-        "  Cross-Origin-Resource-Policy: cross-origin\n"
         "  ! Cache-Control\n"
         "  Cache-Control: public, max-age=3600, stale-while-revalidate=86400, stale-if-error=86400\n"
         "\n"

@@ -2,7 +2,7 @@
   "openapi": "3.1.0",
   "info": {
     "title": "EyeEh-deep Static Public API",
-    "version": "1.0.0+2026-12-28",
+    "version": "1.0.0+2026-12-29",
     "summary": "Pure-static JSON API, JSON Schemas, and Atom 1.0 feed for the EyeEh-deep open Canadian content repository.",
     "description": "All endpoints are pre-generated pure-static files served from Cloudflare Pages with Access-Control-Allow-Origin: *, Cross-Origin-Resource-Policy: cross-origin, and zero Worker invocations.",
     "contact": {
@@ -71,6 +71,10 @@
               "type": "string",
               "enum": [
                 "canada-open-deep",
+                "canada-legal-registries",
+                "canada-digital-infrastructure",
+                "canada-govdata-portals",
+                "canada-public-funding",
                 "alberta-calgary-edmonton-3d",
                 "bc-vancouver-3d",
                 "manitoba-winnipeg-3d",
@@ -123,7 +127,10 @@
                 "civic-transit",
                 "heritage-archives",
                 "environment-climate",
-                "culture-community"
+                "culture-community",
+                "government-open-data",
+                "legal-registries-funding",
+                "digital-infra-energy"
               ]
             }
           }

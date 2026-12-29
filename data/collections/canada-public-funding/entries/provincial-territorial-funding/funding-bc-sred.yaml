@@ -1,0 +1,28 @@
+id: "funding-bc-sred"
+name: "BC Scientific Research & Experimental Development Tax Credit"
+category: "provincial-territorial-funding"
+jurisdiction: "BC"
+entry_type:
+  - "funding-program"
+url: "https://www2.gov.bc.ca/gov/content/taxes/income-taxes/corporate/credits/scientific-research-development"
+summary: "Government of British Columbia / CRA (Refundable Tax Credit (CCPCs), 10% refundable (CCPCs, capped on enhanced base) / non-refundable otherwise): 10% provincial SR&ED credit stacking on top of federal R&D incentives for BC innovators."
+coverage:
+  scope: "provincial-territorial"
+access: "free-open"
+status: "active"
+last_verified: "2026-12-28"
+verification:
+  method: "fetched-page"
+  confidence: "high"
+provenance:
+  discovered_via: "open-data-portal"
+  added_by: "eyeeh-ecosystem-importer"
+  added_date: "2026-12-28"
+creators:
+  - "Government of British Columbia / CRA"
+tags:
+  - "funding"
+  - "provincial"
+  - "bc-ca"
+  - "tax-credit"
+notes: "Eligibility: Corporations with a permanent establishment in BC performing qualifying SR&ED work. Intake: Annual corporate tax return (T2SCH425)"

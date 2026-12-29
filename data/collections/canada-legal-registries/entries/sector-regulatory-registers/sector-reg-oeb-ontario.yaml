@@ -1,0 +1,27 @@
+id: "sector-reg-oeb-ontario"
+name: "OEB Licensed Electricity & Gas Utilities"
+category: "sector-regulatory-registers"
+jurisdiction: "ON"
+entry_type:
+  - "registry"
+url: "https://www.oeb.ca/"
+summary: "Statutory register by Ontario Energy Board (OEB) (energy-utilities): Licensed electricity distributors, transmitters, generators, retailers, and natural gas marketers in Ontario."
+coverage:
+  scope: "provincial-territorial"
+access: "free-open"
+status: "active"
+last_verified: "2026-12-28"
+verification:
+  method: "fetched-page"
+  confidence: "high"
+provenance:
+  discovered_via: "open-data-portal"
+  added_by: "eyeeh-ecosystem-importer"
+  added_date: "2026-12-28"
+creators:
+  - "Ontario Energy Board (OEB)"
+tags:
+  - "regulator"
+  - "on-ca"
+  - "energy-utilities"
+notes: "Confirm active licence number before signing commercial energy retail or sub-metering contracts."

@@ -1,0 +1,36 @@
+id: "govdata-portal-muni-toronto"
+name: "City of Toronto Open Data"
+category: "provincial-territorial-portals"
+jurisdiction: "ON"
+entry_type:
+  - "open-data-portal"
+  - "dataset"
+  - "api-tiles"
+url: "https://open.toronto.ca/"
+summary: "City of Toronto Open Data (Données ouvertes de la Ville de Toronto) — official municipal open-data portal operated by City of Toronto. Protocol: ckan_v3."
+coverage:
+  scope: "municipal"
+access: "free-open"
+status: "active"
+last_verified: "2026-12-28"
+verification:
+  method: "fetched-page"
+  confidence: "high"
+provenance:
+  discovered_via: "open-data-portal"
+  added_by: "eyeeh-ecosystem-importer"
+  added_date: "2026-12-28"
+creators:
+  - "City of Toronto"
+license: "OGL-Toronto-1.0"
+formats:
+  - "JSON"
+  - "CSV"
+tags:
+  - "govdata"
+  - "municipal"
+  - "on-ca"
+  - "ckan-v3"
+related_urls:
+  - label: "ckan_v3 Endpoint"
+    url: "https://ckan0.cf.opendata.inter.prod-toronto.ca/api/3/action"

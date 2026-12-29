@@ -1,0 +1,26 @@
+id: "corp-reg-ab-alberta"
+name: "Alberta Corporate Registry — Find Corporation Details"
+category: "corporate-business-registries"
+jurisdiction: "AB"
+entry_type:
+  - "registry"
+url: "https://www.alberta.ca/find-corporation-details"
+summary: "Government of Alberta portal explaining how to obtain official corporate registry searches, certified current searches, and corporation profile records for Alberta corporations, non-profits, partnerships, and trade names."
+coverage:
+  scope: "provincial-territorial"
+access: "paid-commercial"
+status: "active"
+last_verified: "2026-12-29"
+verification:
+  method: "fetched-page"
+  confidence: "high"
+provenance:
+  discovered_via: "open-data-portal"
+  added_by: "eyeeh-ecosystem-importer"
+  added_date: "2026-12-29"
+creators:
+  - "Government of Alberta"
+tags:
+  - "corporate-registry"
+  - "ab-ca"
+notes: "Official Alberta corporate search products are fulfilled via authorized Alberta registry agents; basic cross-Canada name lookup is free via Canada's Business Registries."

@@ -1,0 +1,31 @@
+id: "eyeeh-status-platform"
+name: "EyeEh — Canadian Service & Infrastructure Status Platform"
+category: "peering-ixp-routing-telemetry"
+jurisdiction: "CA"
+entry_type:
+  - "web-app"
+  - "infrastructure-directory"
+  - "source-code"
+url: "https://eyeeh.ca/"
+summary: "Zero-cost public status platform monitoring 33 essential web services, 10 Canadian industry sector editions, all 13 provinces/territories, and 40 Canadian ISP & infrastructure ASNs."
+coverage:
+  scope: "canada-wide"
+access: "free-open"
+status: "active"
+last_verified: "2026-12-28"
+verification:
+  method: "fetched-page"
+  confidence: "high"
+provenance:
+  discovered_via: "other"
+  added_by: "eyeeh-ecosystem-importer"
+  added_date: "2026-12-28"
+creators:
+  - "Andrew Paolucci / TitanHold"
+license: "Apache-2.0"
+tags:
+  - "eyeeh"
+  - "canada"
+  - "infrastructure"
+open_source: true
+repo_url: "https://github.com/TitanHold/EyeEh"

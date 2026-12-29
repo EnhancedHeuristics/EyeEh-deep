@@ -1,0 +1,30 @@
+id: "atlas-res-op-vantage"
+name: "Vantage Data Centers"
+category: "datacentre-cloud-directories"
+jurisdiction: "CA"
+entry_type:
+  - "infrastructure-directory"
+  - "dataset"
+url: "https://vantage-dc.com/"
+summary: "Hyperscale campus operator with major hydro-powered campuses in Montréal (QC1/4/6) and Québec City (QC2)."
+coverage:
+  scope: "canada-wide"
+access: "free-open"
+status: "active"
+last_verified: "2026-12-28"
+verification:
+  method: "fetched-page"
+  confidence: "high"
+provenance:
+  discovered_via: "open-data-portal"
+  added_by: "eyeeh-ecosystem-importer"
+  added_date: "2026-12-28"
+creators:
+  - "Vantage"
+formats:
+  - "Operator Site"
+tags:
+  - "atlas"
+  - "infrastructure"
+  - "datacentre-directories"
+notes: "Opérateur hyperscale avec campus hydroélectriques majeurs à Montréal et Québec."

@@ -1,0 +1,26 @@
+id: "legal-src-parl-legisinfo"
+name: "Parliament of Canada (LEGISinfo Bills)"
+category: "courts-tribunals-legal-feeds"
+jurisdiction: "CA"
+entry_type:
+  - "legal-feed"
+url: "https://www.parl.ca/legisinfo/en/bills/json"
+summary: "Canadian legal/court/tribunal feed (parl-ca, legisinfo_json) tracked metadata-only by EyeEh Intelligence. Attribution: Parliament of Canada — LEGISinfo (parl.ca)"
+coverage:
+  scope: "canada-wide"
+access: "free-open"
+status: "active"
+last_verified: "2026-12-28"
+verification:
+  method: "fetched-page"
+  confidence: "high"
+provenance:
+  discovered_via: "open-data-portal"
+  added_by: "eyeeh-ecosystem-importer"
+  added_date: "2026-12-28"
+formats:
+  - "JSON"
+tags:
+  - "legal-feed"
+  - "courts"
+  - "ca-ca"

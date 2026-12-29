@@ -1,0 +1,30 @@
+id: "atlas-res-op-5c"
+name: "5C Data Centers (5C Group)"
+category: "datacentre-cloud-directories"
+jurisdiction: "CA"
+entry_type:
+  - "infrastructure-directory"
+  - "dataset"
+url: "https://www.5c.ai/"
+summary: "High-density sovereign AI factory developer collaborating with Mila and Hypertec in Montréal."
+coverage:
+  scope: "canada-wide"
+access: "free-open"
+status: "active"
+last_verified: "2026-12-28"
+verification:
+  method: "fetched-page"
+  confidence: "high"
+provenance:
+  discovered_via: "open-data-portal"
+  added_by: "eyeeh-ecosystem-importer"
+  added_date: "2026-12-28"
+creators:
+  - "5C Group"
+formats:
+  - "Operator Site"
+tags:
+  - "atlas"
+  - "infrastructure"
+  - "datacentre-directories"
+notes: "Développeur d'usines IA souveraines haute densité collaborant avec Mila et Hypertec à Montréal."

@@ -1,0 +1,29 @@
+id: "funding-fed-raii"
+name: "Innovation Canada — Business Benefits & Program Finder"
+category: "federal-grants-tax-credits"
+jurisdiction: "CA"
+entry_type:
+  - "funding-program"
+  - "platform"
+url: "https://ised-isde.canada.ca/site/innovation-canada/en"
+summary: "Innovation, Science and Economic Development Canada (ISED) hub connecting Canadian businesses to federal and provincial grants, loans, tax credits, wage subsidies, and regional innovation programs."
+coverage:
+  scope: "canada-wide"
+access: "free-open"
+status: "active"
+last_verified: "2026-12-29"
+verification:
+  method: "fetched-page"
+  confidence: "high"
+provenance:
+  discovered_via: "open-data-portal"
+  added_by: "eyeeh-ecosystem-importer"
+  added_date: "2026-12-29"
+creators:
+  - "Innovation, Science and Economic Development Canada (ISED)"
+tags:
+  - "funding"
+  - "federal"
+  - "ca-ca"
+  - "innovation"
+notes: "Central federal gateway including the Business Benefits Finder and Accelerated Growth Service advisory pathways."

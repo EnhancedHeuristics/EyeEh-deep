@@ -1,0 +1,28 @@
+id: "funding-fed-sred"
+name: "SR&ED (Scientific Research & Experimental Development)"
+category: "federal-grants-tax-credits"
+jurisdiction: "CA"
+entry_type:
+  - "funding-program"
+url: "https://www.canada.ca/en/revenue-agency/services/scientific-research-experimental-development-tax-incentive-program.html"
+summary: "Canada Revenue Agency (CRA) (Tax Credit (Refundable for CCPCs), 35% refundable (enhanced CCPCs) / 15% non-refundable (general)): Canada's largest federal R&D incentive supporting eligible salaries, materials, and Canadian contractor costs."
+coverage:
+  scope: "canada-wide"
+access: "free-open"
+status: "active"
+last_verified: "2026-12-28"
+verification:
+  method: "fetched-page"
+  confidence: "high"
+provenance:
+  discovered_via: "open-data-portal"
+  added_by: "eyeeh-ecosystem-importer"
+  added_date: "2026-12-28"
+creators:
+  - "Canada Revenue Agency (CRA)"
+tags:
+  - "funding"
+  - "federal"
+  - "ca-ca"
+  - "tax-credit"
+notes: "Eligibility: Canadian businesses performing eligible technological advancement / experimental development in Canada. Intake: Annual corporate tax filing (Form T661, within 18 months of fiscal year-end)"

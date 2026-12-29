@@ -1,0 +1,26 @@
+id: "corp-reg-mb-co"
+name: "Manitoba Companies Office"
+category: "corporate-business-registries"
+jurisdiction: "MB"
+entry_type:
+  - "registry"
+url: "https://companiesoffice.gov.mb.ca/"
+summary: "Manitoba corporate registry operated by Government of Manitoba. Verifies: Business name registrations, corporations, cooperatives, limited partnerships, and good-standing status."
+coverage:
+  scope: "provincial-territorial"
+access: "paid-commercial"
+status: "active"
+last_verified: "2026-12-28"
+verification:
+  method: "fetched-page"
+  confidence: "high"
+provenance:
+  discovered_via: "open-data-portal"
+  added_by: "eyeeh-ecosystem-importer"
+  added_date: "2026-12-28"
+creators:
+  - "Government of Manitoba"
+tags:
+  - "corporate-registry"
+  - "mb-ca"
+notes: "Online account required for full profile extracts; basic summary appears in Canada's Business Registries."

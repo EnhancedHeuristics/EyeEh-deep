@@ -9,12 +9,12 @@
     "col": 3
   },
   "counts": {
-    "collections": 1,
-    "entries": 14,
-    "free_open": 14,
+    "collections": 4,
+    "entries": 17,
+    "free_open": 16,
     "open_source": 1,
-    "high_confidence": 14,
-    "active_dimensions": 6
+    "high_confidence": 17,
+    "active_dimensions": 8
   },
   "collections": [
     {
@@ -32,7 +32,9 @@
     "culture-community",
     "environment-climate",
     "geospatial-maps",
-    "heritage-archives"
+    "government-open-data",
+    "heritage-archives",
+    "legal-registries-funding"
   ],
   "entries": [
     {
@@ -263,8 +265,14 @@
         "archive",
         "document"
       ],
-      "url": "https://www.gov.nt.ca/ecc/en/services/climate-change",
-      "summary": "Legacy Environment and Climate Change portal preserving information on climate change impacts and the NWT Climate Change Strategic Framework.",
+      "url": "https://climatelibrary.ecc.gov.nt.ca/",
+      "related_urls": [
+        {
+          "label": "GNWT Environment and Energy Portal",
+          "url": "https://gnwt.ca/environment-and-energy"
+        }
+      ],
+      "summary": "NWT Climate Change Library preserving climate change impact documentation, research, and the NWT Climate Change Strategic Framework following retirement of the legacy ECC web subsite.",
       "creators": [
         "Government of the Northwest Territories — Environment and Climate Change"
       ],
@@ -273,7 +281,7 @@
         "area_notes": "Territory-wide climate strategy and impact documentation."
       },
       "access": "free-open",
-      "status": "static-snapshot",
+      "status": "active",
       "tags": [
         "nwt",
         "climate",
@@ -281,11 +289,11 @@
         "archive",
         "environment"
       ],
-      "last_verified": "2026-12-28",
+      "last_verified": "2026-12-29",
       "verification": {
         "method": "fetched-page",
         "confidence": "high",
-        "notes": "HTTP 200 confirmed directly; page displays banner noting the legacy ECC subsite is no longer updated and directing users to GNWT.ca."
+        "notes": "HTTP 200 confirmed on climatelibrary.ecc.gov.nt.ca and gnwt.ca/environment-and-energy; legacy www.gov.nt.ca/ecc/en/services/climate-change returned HTTP 504 during Dec 2026 audit."
       },
       "provenance": {
         "discovered_via": "web-search",
@@ -298,6 +306,45 @@
       "city": "Yellowknife",
       "category_name": "Wildfire, Water & Climate Portals",
       "dimension": "environment-climate"
+    },
+    {
+      "id": "corp-reg-nt-reg",
+      "name": "GNWT Corporate Registries",
+      "category": "corporate-business-registries",
+      "jurisdiction": "NT",
+      "entry_type": [
+        "registry"
+      ],
+      "url": "https://gnwt.ca/business-and-economy/business-licences-taxes-and-regulations/business-names-and-partnerships/corporate-registries-and-registry-search",
+      "summary": "Northwest Territories corporate registry operated by Department of Justice, Government of the Northwest Territories. Verifies: Territorial and extra-territorial corporations, business names, societies, and cooperative associations.",
+      "coverage": {
+        "scope": "provincial-territorial"
+      },
+      "access": "paid-commercial",
+      "status": "active",
+      "last_verified": "2026-12-29",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "eyeeh-ecosystem-importer",
+        "added_date": "2026-12-28"
+      },
+      "creators": [
+        "Department of Justice, Government of the Northwest Territories"
+      ],
+      "tags": [
+        "corporate-registry",
+        "nt-ca"
+      ],
+      "notes": "Official status searches and certificates processed by GNWT Legal Registries. Note: CROS online system was temporarily offline for security improvements as of Dec 2026; manual requests are handled via email, phone, mail, or in person.",
+      "collection": "canada-legal-registries",
+      "collection_name": "Canadian Corporate Registries, Regulators & Legal Intelligence",
+      "city": "",
+      "category_name": "Corporate & Business Registries",
+      "dimension": "legal-registries-funding"
     },
     {
       "id": "gnwt-open-data-portal",
@@ -433,6 +480,94 @@
       "dimension": "geospatial-maps"
     },
     {
+      "id": "funding-nt-bdic-seed",
+      "name": "NWT BDIC Financing & GNWT SEED Program",
+      "category": "provincial-territorial-funding",
+      "jurisdiction": "NT",
+      "entry_type": [
+        "funding-program"
+      ],
+      "url": "https://www.iti.gov.nt.ca/en/services/support-entrepreneurs-and-economic-development-seed",
+      "summary": "NWT BDIC / Industry, Tourism and Investment (GNWT) (Grant / Loan / Venture Investment, Up to CAD 15K–CAD 50K (SEED grants) / loans up to CAD 2M+ (BDIC)): Territorial grants, micro-grants, and commercial lending supporting NWT businesses.",
+      "coverage": {
+        "scope": "provincial-territorial"
+      },
+      "access": "free-open",
+      "status": "active",
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "eyeeh-ecosystem-importer",
+        "added_date": "2026-12-28"
+      },
+      "creators": [
+        "NWT BDIC / Industry, Tourism and Investment (GNWT)"
+      ],
+      "tags": [
+        "funding",
+        "provincial",
+        "nt-ca",
+        "grant"
+      ],
+      "notes": "Eligibility: Registered businesses, Indigenous development corporations, and entrepreneurs in the Northwest Territories. Intake: Annual fiscal-year intakes (SEED) & rolling (BDIC)",
+      "collection": "canada-public-funding",
+      "collection_name": "Canadian Public Funding, Grants & R&D Tax Credits",
+      "city": "",
+      "category_name": "Provincial & Territorial Programs & Credits",
+      "dimension": "legal-registries-funding"
+    },
+    {
+      "id": "govdata-portal-nt-geomatics",
+      "name": "NWT Centre for Geomatics",
+      "category": "provincial-territorial-portals",
+      "jurisdiction": "NT",
+      "entry_type": [
+        "open-data-portal",
+        "dataset",
+        "api-tiles"
+      ],
+      "url": "https://www.geomatics.gov.nt.ca/",
+      "summary": "NWT Centre for Geomatics (Centre de géomatique des TNO) — official territorial open-data portal operated by Government of the Northwest Territories. Protocol: arcgis_hub.",
+      "coverage": {
+        "scope": "provincial-territorial"
+      },
+      "access": "free-open",
+      "status": "active",
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "eyeeh-ecosystem-importer",
+        "added_date": "2026-12-28"
+      },
+      "creators": [
+        "Government of the Northwest Territories"
+      ],
+      "license": "OGL-NWT-1.0",
+      "formats": [
+        "XML",
+        "CSV"
+      ],
+      "tags": [
+        "govdata",
+        "territorial",
+        "nt-ca",
+        "arcgis-hub"
+      ],
+      "collection": "canada-govdata-portals",
+      "collection_name": "Canadian Open Government Data Portals & Flagship Datasets",
+      "city": "",
+      "category_name": "Provincial & Territorial Open-Data Portals",
+      "dimension": "government-open-data"
+    },
+    {
       "id": "nwt-centre-for-geomatics",
       "name": "NWT Centre for Geomatics",
       "category": "official-open-data",
@@ -443,8 +578,8 @@
       "url": "https://www.geomatics.gov.nt.ca/en",
       "related_urls": [
         {
-          "label": "GNWT ECC Geomatics Program Page",
-          "url": "https://www.gov.nt.ca/ecc/en/services/nwt-centre-geomatics"
+          "label": "GNWT Environment and Energy Portal",
+          "url": "https://gnwt.ca/environment-and-energy"
         }
       ],
       "summary": "Central Government of the Northwest Territories hub for geospatial services, remote sensing, web-mapping applications, and downloadable territorial spatial data.",
@@ -464,7 +599,7 @@
         "remote-sensing",
         "open-data"
       ],
-      "last_verified": "2026-12-28",
+      "last_verified": "2026-12-29",
       "verification": {
         "method": "fetched-page",
         "confidence": "high",

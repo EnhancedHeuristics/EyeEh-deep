@@ -9,12 +9,12 @@
     "col": 2
   },
   "counts": {
-    "collections": 1,
-    "entries": 16,
-    "free_open": 16,
+    "collections": 3,
+    "entries": 18,
+    "free_open": 17,
     "open_source": 0,
-    "high_confidence": 16,
-    "active_dimensions": 5
+    "high_confidence": 17,
+    "active_dimensions": 6
   },
   "collections": [
     {
@@ -31,7 +31,8 @@
     "civic-transit",
     "environment-climate",
     "geospatial-maps",
-    "heritage-archives"
+    "heritage-archives",
+    "legal-registries-funding"
   ],
   "entries": [
     {
@@ -495,6 +496,88 @@
       "dimension": "heritage-archives"
     },
     {
+      "id": "corp-reg-yt-reg",
+      "name": "Yukon Corporate Affairs",
+      "category": "corporate-business-registries",
+      "jurisdiction": "YT",
+      "entry_type": [
+        "registry"
+      ],
+      "url": "https://yukon.ca/en/doing-business/corporate-affairs",
+      "summary": "Yukon corporate registry operated by Government of Yukon. Verifies: Corporations, societies, business names, partnerships, and extra-territorial registrations.",
+      "coverage": {
+        "scope": "provincial-territorial"
+      },
+      "access": "paid-commercial",
+      "status": "active",
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "search-snippet",
+        "confidence": "high",
+        "notes": "Automated probe returned HTTP 403 (Forbidden); official portal inherited from verified EyeEh/EyeEh-GovData catalog."
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "eyeeh-ecosystem-importer",
+        "added_date": "2026-12-28"
+      },
+      "creators": [
+        "Government of Yukon"
+      ],
+      "tags": [
+        "corporate-registry",
+        "yt-ca"
+      ],
+      "notes": "Request official corporate searches or certificates directly through Yukon Corporate Affairs.",
+      "collection": "canada-legal-registries",
+      "collection_name": "Canadian Corporate Registries, Regulators & Legal Intelligence",
+      "city": "",
+      "category_name": "Corporate & Business Registries",
+      "dimension": "legal-registries-funding"
+    },
+    {
+      "id": "funding-yt-etf-rd",
+      "name": "Yukon Enterprise Trade Fund & 15% R&D Tax Credit",
+      "category": "provincial-territorial-funding",
+      "jurisdiction": "YT",
+      "entry_type": [
+        "funding-program"
+      ],
+      "url": "https://yukon.ca/en/doing-business/funding-and-supports-business",
+      "summary": "Yukon Economic Development (Grant / 15% Refundable Tax Credit, Up to CAD 75K/yr (ETF/RED) + 15% refundable Yukon R&D tax credit (20% with YukonU)): Territorial business growth, trade, and R&D incentives serving Yukon enterprises.",
+      "coverage": {
+        "scope": "provincial-territorial"
+      },
+      "access": "free-open",
+      "status": "active",
+      "last_verified": "2026-12-29",
+      "verification": {
+        "method": "search-snippet",
+        "confidence": "medium",
+        "notes": "Corrected slug to plural funding-and-supports-business; automated probe returned Cloudflare HTTP 403 WAF challenge."
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "eyeeh-ecosystem-importer",
+        "added_date": "2026-12-28"
+      },
+      "creators": [
+        "Yukon Economic Development"
+      ],
+      "tags": [
+        "funding",
+        "provincial",
+        "yt-ca",
+        "grant"
+      ],
+      "notes": "Eligibility: Yukon-registered businesses and organizations advancing trade, innovation, or community growth. Intake: Continuous intake (ETF); annual tax return for R&D credit",
+      "collection": "canada-public-funding",
+      "collection_name": "Canadian Public Funding, Grants & R&D Tax Credits",
+      "city": "",
+      "category_name": "Provincial & Territorial Programs & Credits",
+      "dimension": "legal-registries-funding"
+    },
+    {
       "id": "yukon-geological-survey-portal",
       "name": "Yukon Geological Survey Data Portal",
       "category": "interactive-web-maps",
@@ -696,11 +779,11 @@
         "water",
         "flood"
       ],
-      "last_verified": "2026-12-28",
+      "last_verified": "2026-12-29",
       "verification": {
-        "method": "search-snippet",
+        "method": "fetched-page",
         "confidence": "high",
-        "notes": "Canonical redirect target verified during HTTP probe; returned 403 WAF to automated client."
+        "notes": "HTTP 200 confirmed via curl.exe recheck during Dec 2026 audit."
       },
       "provenance": {
         "discovered_via": "web-search",

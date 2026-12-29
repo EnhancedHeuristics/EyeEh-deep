@@ -1,0 +1,30 @@
+id: "sector-reg-hc-mdall"
+name: "Medical Devices Active Licence Listing (MDALL)"
+category: "sector-regulatory-registers"
+jurisdiction: "CA"
+entry_type:
+  - "registry"
+url: "https://dhpp.hpfb-dgpsa.ca/medical-devices"
+related_urls:
+  - label: "MDALL API Documentation"
+    url: "https://health-products.canada.ca/api/documentation/mdall-documentation-en.html"
+summary: "Statutory register by Health Canada (healthcare): Active Class II, III, and IV medical devices and Software as a Medical Device (SaMD) licensed for sale in Canada."
+coverage:
+  scope: "canada-wide"
+access: "free-open"
+status: "active"
+last_verified: "2026-12-29"
+verification:
+  method: "fetched-page"
+  confidence: "high"
+provenance:
+  discovered_via: "open-data-portal"
+  added_by: "eyeeh-ecosystem-importer"
+  added_date: "2026-12-28"
+creators:
+  - "Health Canada"
+tags:
+  - "regulator"
+  - "ca-ca"
+  - "healthcare"
+notes: "Match exact device identifier and manufacturer legal name when assessing AI diagnostic or imaging software. Legacy mdall-limh web lookup redirected to a Health Canada maintenance notice (construction.hres.ca) during the Dec 2026 audit."

@@ -1,0 +1,30 @@
+id: "atlas-res-torix"
+name: "TorIX — Toronto Internet Exchange"
+category: "peering-ixp-routing-telemetry"
+jurisdiction: "CA"
+entry_type:
+  - "infrastructure-directory"
+  - "dataset"
+url: "https://www.torix.ca/"
+summary: "Canada's largest Internet Exchange Point at 151 Front St W & 45 Parliament St with live aggregate traffic and participant ASN lists."
+coverage:
+  scope: "canada-wide"
+access: "free-open"
+status: "active"
+last_verified: "2026-12-28"
+verification:
+  method: "fetched-page"
+  confidence: "high"
+provenance:
+  discovered_via: "open-data-portal"
+  added_by: "eyeeh-ecosystem-importer"
+  added_date: "2026-12-28"
+creators:
+  - "TorIX"
+formats:
+  - "Stats / Member List"
+tags:
+  - "atlas"
+  - "infrastructure"
+  - "peering-routing-telemetry"
+notes: "Plus grand point d'échange Internet du Canada avec statistiques de trafic et liste des ASN participants."

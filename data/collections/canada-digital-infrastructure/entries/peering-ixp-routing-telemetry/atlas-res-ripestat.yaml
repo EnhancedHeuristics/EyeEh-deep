@@ -1,0 +1,30 @@
+id: "atlas-res-ripestat"
+name: "RIPEstat Data API"
+category: "peering-ixp-routing-telemetry"
+jurisdiction: "CA"
+entry_type:
+  - "infrastructure-directory"
+  - "dataset"
+url: "https://stat.ripe.net/"
+summary: "Open BGP routing, prefix visibility, ASN holder, and historical route announcement telemetry powering EyeEh's /network/ tracker."
+coverage:
+  scope: "global-with-canada"
+access: "free-open"
+status: "active"
+last_verified: "2026-12-28"
+verification:
+  method: "fetched-page"
+  confidence: "high"
+provenance:
+  discovered_via: "open-data-portal"
+  added_by: "eyeeh-ecosystem-importer"
+  added_date: "2026-12-28"
+creators:
+  - "RIPE NCC"
+formats:
+  - "Web / REST API JSON"
+tags:
+  - "atlas"
+  - "infrastructure"
+  - "peering-routing-telemetry"
+notes: "Télémétrie BGP ouverte, visibilité des préfixes et annonces historiques alimentant /network/ sur EyeEh."

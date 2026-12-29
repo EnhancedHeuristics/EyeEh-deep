@@ -1,0 +1,28 @@
+id: "funding-nb-nbif-tax"
+name: "NBIF Research/Venture Funds & NB 15% R&D Tax Credit"
+category: "provincial-territorial-funding"
+jurisdiction: "NB"
+entry_type:
+  - "funding-program"
+url: "https://nbif.ca/"
+summary: "New Brunswick Innovation Foundation (NBIF) / NB Finance (Grant / Venture Equity / 15% Refundable Tax Credit, 15% fully refundable R&D tax credit; NBIF grants & seed VC): Combined innovation foundation grants, seed venture capital, and 15% refundable R&D tax credit in NB."
+coverage:
+  scope: "provincial-territorial"
+access: "free-open"
+status: "active"
+last_verified: "2026-12-28"
+verification:
+  method: "fetched-page"
+  confidence: "high"
+provenance:
+  discovered_via: "open-data-portal"
+  added_by: "eyeeh-ecosystem-importer"
+  added_date: "2026-12-28"
+creators:
+  - "New Brunswick Innovation Foundation (NBIF) / NB Finance"
+tags:
+  - "funding"
+  - "provincial"
+  - "nb-ca"
+  - "tax-credit"
+notes: "Eligibility: NB-based SR&ED claimants and innovative startups/researchers. Intake: Annual tax return; continuous NBIF intake"

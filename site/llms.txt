@@ -9,6 +9,10 @@
 - Catalog Index JSON: https://deep.eyeeh.ca/v1/catalog/index.json
 - All Entries JSON: https://deep.eyeeh.ca/v1/catalog/entries.json
 - Canada Federal & Pan-Canadian Open Geospatial (CA): https://deep.eyeeh.ca/v1/collections/canada-open-deep.json
+- Canadian Corporate Registries, Regulators & Legal Intelligence (CA): https://deep.eyeeh.ca/v1/collections/canada-legal-registries.json
+- Canadian Digital Infrastructure, Telecom, Energy & Space (CA): https://deep.eyeeh.ca/v1/collections/canada-digital-infrastructure.json
+- Canadian Open Government Data Portals & Flagship Datasets (CA): https://deep.eyeeh.ca/v1/collections/canada-govdata-portals.json
+- Canadian Public Funding, Grants & R&D Tax Credits (CA): https://deep.eyeeh.ca/v1/collections/canada-public-funding.json
 - Alberta, Calgary & Edmonton 3D Index (AB): https://deep.eyeeh.ca/v1/collections/alberta-calgary-edmonton-3d.json
 - BC & Vancouver 3D Index (BC): https://deep.eyeeh.ca/v1/collections/bc-vancouver-3d.json
 - Manitoba & Winnipeg 3D, Geospatial & Heritage Index (MB): https://deep.eyeeh.ca/v1/collections/manitoba-winnipeg-3d.json

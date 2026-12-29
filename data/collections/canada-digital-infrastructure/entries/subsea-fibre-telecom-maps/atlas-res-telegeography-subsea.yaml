@@ -1,0 +1,30 @@
+id: "atlas-res-telegeography-subsea"
+name: "Submarine Cable Map"
+category: "subsea-fibre-telecom-maps"
+jurisdiction: "CA"
+entry_type:
+  - "infrastructure-directory"
+  - "dataset"
+url: "https://www.submarinecablemap.com/"
+summary: "Industry-standard interactive global map and open JSON/GeoJSON dataset of active and planned subsea cable systems and landing stations."
+coverage:
+  scope: "global-with-canada"
+access: "free-open"
+status: "active"
+last_verified: "2026-12-28"
+verification:
+  method: "fetched-page"
+  confidence: "high"
+provenance:
+  discovered_via: "open-data-portal"
+  added_by: "eyeeh-ecosystem-importer"
+  added_date: "2026-12-28"
+creators:
+  - "TeleGeography"
+formats:
+  - "Interactive Map / JSON"
+tags:
+  - "atlas"
+  - "infrastructure"
+  - "subsea-fibre-maps"
+notes: "Carte mondiale interactive et jeu de données JSON/GeoJSON de référence des câbles sous-marins actifs et prévus."

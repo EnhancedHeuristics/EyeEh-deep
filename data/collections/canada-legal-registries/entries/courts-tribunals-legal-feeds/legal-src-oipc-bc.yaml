@@ -1,0 +1,26 @@
+id: "legal-src-oipc-bc"
+name: "OIPC British Columbia"
+category: "courts-tribunals-legal-feeds"
+jurisdiction: "BC"
+entry_type:
+  - "legal-feed"
+url: "https://www.oipc.bc.ca/WhatsNew.xml"
+summary: "Canadian legal/court/tribunal feed (bcipc, rss) tracked metadata-only by EyeEh Intelligence. Attribution: OIPC British Columbia (oipc.bc.ca)"
+coverage:
+  scope: "provincial-territorial"
+access: "free-open"
+status: "active"
+last_verified: "2026-12-28"
+verification:
+  method: "fetched-page"
+  confidence: "high"
+provenance:
+  discovered_via: "open-data-portal"
+  added_by: "eyeeh-ecosystem-importer"
+  added_date: "2026-12-28"
+formats:
+  - "RSS"
+tags:
+  - "legal-feed"
+  - "courts"
+  - "bc-ca"

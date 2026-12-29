@@ -333,8 +333,14 @@
         "archive",
         "document"
       ],
-      "url": "https://www.gov.nt.ca/ecc/en/services/climate-change",
-      "summary": "Legacy Environment and Climate Change portal preserving information on climate change impacts and the NWT Climate Change Strategic Framework.",
+      "url": "https://climatelibrary.ecc.gov.nt.ca/",
+      "related_urls": [
+        {
+          "label": "GNWT Environment and Energy Portal",
+          "url": "https://gnwt.ca/environment-and-energy"
+        }
+      ],
+      "summary": "NWT Climate Change Library preserving climate change impact documentation, research, and the NWT Climate Change Strategic Framework following retirement of the legacy ECC web subsite.",
       "creators": [
         "Government of the Northwest Territories — Environment and Climate Change"
       ],
@@ -343,7 +349,7 @@
         "area_notes": "Territory-wide climate strategy and impact documentation."
       },
       "access": "free-open",
-      "status": "static-snapshot",
+      "status": "active",
       "tags": [
         "nwt",
         "climate",
@@ -351,11 +357,11 @@
         "archive",
         "environment"
       ],
-      "last_verified": "2026-12-28",
+      "last_verified": "2026-12-29",
       "verification": {
         "method": "fetched-page",
         "confidence": "high",
-        "notes": "HTTP 200 confirmed directly; page displays banner noting the legacy ECC subsite is no longer updated and directing users to GNWT.ca."
+        "notes": "HTTP 200 confirmed on climatelibrary.ecc.gov.nt.ca and gnwt.ca/environment-and-energy; legacy www.gov.nt.ca/ecc/en/services/climate-change returned HTTP 504 during Dec 2026 audit."
       },
       "provenance": {
         "discovered_via": "web-search",
@@ -513,8 +519,8 @@
       "url": "https://www.geomatics.gov.nt.ca/en",
       "related_urls": [
         {
-          "label": "GNWT ECC Geomatics Program Page",
-          "url": "https://www.gov.nt.ca/ecc/en/services/nwt-centre-geomatics"
+          "label": "GNWT Environment and Energy Portal",
+          "url": "https://gnwt.ca/environment-and-energy"
         }
       ],
       "summary": "Central Government of the Northwest Territories hub for geospatial services, remote sensing, web-mapping applications, and downloadable territorial spatial data.",
@@ -534,7 +540,7 @@
         "remote-sensing",
         "open-data"
       ],
-      "last_verified": "2026-12-28",
+      "last_verified": "2026-12-29",
       "verification": {
         "method": "fetched-page",
         "confidence": "high",

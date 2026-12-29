@@ -1,0 +1,28 @@
+id: "funding-mb-researchmb"
+name: "Research Manitoba (Innovation Proof-of-Concept & Health)"
+category: "provincial-territorial-funding"
+jurisdiction: "MB"
+entry_type:
+  - "funding-program"
+url: "https://researchmanitoba.ca/"
+summary: "Research Manitoba (Proof-of-Concept / Health Research Grant, Up to CAD 150K (IPoC) plus health/trainee awards): Manitoba's primary granting body for health research, biotech, and innovation proof-of-concept."
+coverage:
+  scope: "provincial-territorial"
+access: "free-open"
+status: "active"
+last_verified: "2026-12-28"
+verification:
+  method: "fetched-page"
+  confidence: "high"
+provenance:
+  discovered_via: "open-data-portal"
+  added_by: "eyeeh-ecosystem-importer"
+  added_date: "2026-12-28"
+creators:
+  - "Research Manitoba"
+tags:
+  - "funding"
+  - "provincial"
+  - "mb-ca"
+  - "grant"
+notes: "Eligibility: Manitoba businesses, universities, and health researchers advancing applied innovation. Intake: Annual / semi-annual competitions"

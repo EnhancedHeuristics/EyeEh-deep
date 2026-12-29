@@ -1,0 +1,30 @@
+id: "atlas-res-mvfl"
+name: "Mackenzie Valley Fibre Link (MVFL)"
+category: "subsea-fibre-telecom-maps"
+jurisdiction: "CA"
+entry_type:
+  - "infrastructure-directory"
+  - "dataset"
+url: "https://mvfl.ca/"
+summary: "Official route overview and operational information for the ~1,200 km Arctic buried fibre backbone terminating in Inuvik."
+coverage:
+  scope: "canada-wide"
+access: "free-open"
+status: "active"
+last_verified: "2026-12-28"
+verification:
+  method: "fetched-page"
+  confidence: "high"
+provenance:
+  discovered_via: "open-data-portal"
+  added_by: "eyeeh-ecosystem-importer"
+  added_date: "2026-12-28"
+creators:
+  - "Gov. of NWT"
+formats:
+  - "Project Portal"
+tags:
+  - "atlas"
+  - "infrastructure"
+  - "subsea-fibre-maps"
+notes: "Présentation du tracé et données opérationnelles du lien optique arctique de ~1 200 km vers Inuvik."

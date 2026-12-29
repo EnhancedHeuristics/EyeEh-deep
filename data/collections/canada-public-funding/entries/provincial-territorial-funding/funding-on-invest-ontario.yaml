@@ -1,0 +1,28 @@
+id: "funding-on-invest-ontario"
+name: "Invest Ontario Fund"
+category: "provincial-territorial-funding"
+jurisdiction: "ON"
+entry_type:
+  - "funding-program"
+url: "https://www.investontario.ca/"
+summary: "Invest Ontario (Strategic Capital Grant / Loan, Large-scale strategic investments (CAD 2.5M+ capital / job-creation targets)): Province of Ontario investment attraction fund supporting major industrial, biomanufacturing, and tech expansions."
+coverage:
+  scope: "provincial-territorial"
+access: "free-open"
+status: "active"
+last_verified: "2026-12-28"
+verification:
+  method: "fetched-page"
+  confidence: "high"
+provenance:
+  discovered_via: "open-data-portal"
+  added_by: "eyeeh-ecosystem-importer"
+  added_date: "2026-12-28"
+creators:
+  - "Invest Ontario"
+tags:
+  - "funding"
+  - "provincial"
+  - "on-ca"
+  - "grant"
+notes: "Eligibility: Domestic and global firms making major capital investments in advanced manufacturing, life sciences, or tech in Ontario. Intake: Case-managed continuous intake"

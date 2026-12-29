@@ -1,0 +1,30 @@
+id: "atlas-res-peeringdb"
+name: "PeeringDB (Canada Facilities & IXPs)"
+category: "peering-ixp-routing-telemetry"
+jurisdiction: "CA"
+entry_type:
+  - "infrastructure-directory"
+  - "dataset"
+url: "https://www.peeringdb.com/"
+summary: "Authoritative community database of interconnection facilities, carrier hotels, ASNs, peering LANs, and IXP participant counts."
+coverage:
+  scope: "global-with-canada"
+access: "free-open"
+status: "active"
+last_verified: "2026-12-28"
+verification:
+  method: "fetched-page"
+  confidence: "high"
+provenance:
+  discovered_via: "open-data-portal"
+  added_by: "eyeeh-ecosystem-importer"
+  added_date: "2026-12-28"
+creators:
+  - "PeeringDB"
+formats:
+  - "Web / REST API JSON"
+tags:
+  - "atlas"
+  - "infrastructure"
+  - "peering-routing-telemetry"
+notes: "Base communautaire de référence des installations d'interconnexion, hôtels de télécoms, ASN et IXP."

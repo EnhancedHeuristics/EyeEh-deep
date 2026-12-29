@@ -1,0 +1,26 @@
+id: "corp-reg-nl-reg"
+name: "Registry of Companies"
+category: "corporate-business-registries"
+jurisdiction: "NL"
+entry_type:
+  - "registry"
+url: "https://www.gov.nl.ca/dgsnl/registries/"
+summary: "Newfoundland and Labrador corporate registry operated by Digital Government and Service NL. Verifies: Company number, incorporation date, status, annual filing currency, and extra-provincial registrations."
+coverage:
+  scope: "provincial-territorial"
+access: "paid-commercial"
+status: "active"
+last_verified: "2026-12-28"
+verification:
+  method: "fetched-page"
+  confidence: "high"
+provenance:
+  discovered_via: "open-data-portal"
+  added_by: "eyeeh-ecosystem-importer"
+  added_date: "2026-12-28"
+creators:
+  - "Digital Government and Service NL"
+tags:
+  - "corporate-registry"
+  - "nl-ca"
+notes: "Use CADO (Companies and Deeds Online) portal linked from Digital Government and Service NL."

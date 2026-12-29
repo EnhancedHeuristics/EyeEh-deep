@@ -1,0 +1,37 @@
+id: "govdata-portal-ca-ircc-opendata"
+name: "IRCC Open Government Immigration Data"
+category: "federal-portals-apis"
+jurisdiction: "CA"
+entry_type:
+  - "open-data-portal"
+  - "dataset"
+  - "api-tiles"
+url: "https://www.ircc.canada.ca/opendata-donneesouvertes/data/"
+summary: "IRCC Open Government Immigration Data (Données ouvertes en immigration d'IRCC) — official federal open-data portal operated by Immigration, Refugees and Citizenship Canada. Protocol: csv_tables."
+coverage:
+  scope: "canada-wide"
+access: "free-open"
+status: "active"
+last_verified: "2026-12-28"
+verification:
+  method: "search-snippet"
+  confidence: "high"
+  notes: "Automated probe returned HTTP 403 (Forbidden); official portal inherited from verified EyeEh/EyeEh-GovData catalog."
+provenance:
+  discovered_via: "open-data-portal"
+  added_by: "eyeeh-ecosystem-importer"
+  added_date: "2026-12-28"
+creators:
+  - "Immigration, Refugees and Citizenship Canada"
+license: "OGL-Canada-2.0"
+formats:
+  - "XML"
+  - "CSV"
+tags:
+  - "govdata"
+  - "federal"
+  - "ca-ca"
+  - "csv-tables"
+related_urls:
+  - label: "csv_tables Endpoint"
+    url: "https://www.ircc.canada.ca/opendata-donneesouvertes/data/ODP-Asylum-PT_OfficeType.csv"

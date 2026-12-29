@@ -1,0 +1,26 @@
+id: "legal-src-canlii-pcc"
+name: "OPC Canada Findings (via CanLII)"
+category: "courts-tribunals-legal-feeds"
+jurisdiction: "CA"
+entry_type:
+  - "legal-feed"
+url: "https://www.canlii.org/en/ca/pcc/rss_new.xml"
+summary: "Canadian legal/court/tribunal feed (pcc, rss) tracked metadata-only by EyeEh Intelligence. Attribution: CanLII metadata & link — Office of the Privacy Commissioner of Canada (canlii.org)"
+coverage:
+  scope: "canada-wide"
+access: "free-open"
+status: "active"
+last_verified: "2026-12-28"
+verification:
+  method: "fetched-page"
+  confidence: "high"
+provenance:
+  discovered_via: "open-data-portal"
+  added_by: "eyeeh-ecosystem-importer"
+  added_date: "2026-12-28"
+formats:
+  - "RSS"
+tags:
+  - "legal-feed"
+  - "courts"
+  - "ca-ca"

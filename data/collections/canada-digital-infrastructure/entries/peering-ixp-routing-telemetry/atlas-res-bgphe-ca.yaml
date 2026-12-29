@@ -1,0 +1,30 @@
+id: "atlas-res-bgphe-ca"
+name: "Hurricane Electric BGP Toolkit (Canada)"
+category: "peering-ixp-routing-telemetry"
+jurisdiction: "CA"
+entry_type:
+  - "infrastructure-directory"
+  - "dataset"
+url: "https://bgp.he.net/country/CA"
+summary: "Link-only country-level BGP routing, peering, and prefix directory for Canadian Autonomous Systems (never scraped)."
+coverage:
+  scope: "global-with-canada"
+access: "free-open"
+status: "active"
+last_verified: "2026-12-28"
+verification:
+  method: "fetched-page"
+  confidence: "high"
+provenance:
+  discovered_via: "open-data-portal"
+  added_by: "eyeeh-ecosystem-importer"
+  added_date: "2026-12-28"
+creators:
+  - "Hurricane Electric"
+formats:
+  - "Link-Only Directory"
+tags:
+  - "atlas"
+  - "infrastructure"
+  - "peering-routing-telemetry"
+notes: "Répertoire BGP par pays en lien direct uniquement pour les systèmes autonomes canadiens."

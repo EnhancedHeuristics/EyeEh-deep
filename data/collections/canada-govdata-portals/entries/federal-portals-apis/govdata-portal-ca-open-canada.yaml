@@ -1,0 +1,36 @@
+id: "govdata-portal-ca-open-canada"
+name: "Open Government Portal (Canada)"
+category: "federal-portals-apis"
+jurisdiction: "CA"
+entry_type:
+  - "open-data-portal"
+  - "dataset"
+  - "api-tiles"
+url: "https://open.canada.ca/en/open-data"
+summary: "Open Government Portal (Canada) (Portail du gouvernement ouvert (Canada)) — official federal open-data portal operated by Treasury Board of Canada Secretariat. Protocol: ckan_v3."
+coverage:
+  scope: "canada-wide"
+access: "free-open"
+status: "active"
+last_verified: "2026-12-28"
+verification:
+  method: "fetched-page"
+  confidence: "high"
+provenance:
+  discovered_via: "open-data-portal"
+  added_by: "eyeeh-ecosystem-importer"
+  added_date: "2026-12-28"
+creators:
+  - "Treasury Board of Canada Secretariat"
+license: "OGL-Canada-2.0"
+formats:
+  - "JSON"
+  - "CSV"
+tags:
+  - "govdata"
+  - "federal"
+  - "ca-ca"
+  - "ckan-v3"
+related_urls:
+  - label: "ckan_v3 Endpoint"
+    url: "https://open.canada.ca/data/api/3/action"

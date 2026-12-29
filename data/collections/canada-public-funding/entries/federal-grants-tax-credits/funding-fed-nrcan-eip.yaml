@@ -1,0 +1,29 @@
+id: "funding-fed-nrcan-eip"
+name: "NRCan Energy Innovation Program & SREPs"
+category: "federal-grants-tax-credits"
+jurisdiction: "CA"
+entry_type:
+  - "funding-program"
+url: "https://natural-resources.canada.ca/science-and-data/funding-partnerships/funding-opportunities/grants-incentives/energy-innovation-program/18876"
+summary: "Natural Resources Canada (NRCan) (Non-Repayable Contribution, Project-dependent (CAD 100K–CAD 15M+ CAD)): Federal energy R&D, smart-grid, storage, and renewable electricity deployment funding."
+coverage:
+  scope: "canada-wide"
+access: "free-open"
+status: "active"
+last_verified: "2026-12-29"
+verification:
+  method: "search-snippet"
+  confidence: "medium"
+  notes: "Automated probe returned AWS WAF HTTP 202 challenge (x-amzn-waf-action: challenge); official NRCan program URL."
+provenance:
+  discovered_via: "open-data-portal"
+  added_by: "eyeeh-ecosystem-importer"
+  added_date: "2026-12-28"
+creators:
+  - "Natural Resources Canada (NRCan)"
+tags:
+  - "funding"
+  - "federal"
+  - "ca-ca"
+  - "grant"
+notes: "Eligibility: Utilities, Indigenous communities, municipalities, industry, and academia advancing grid/clean energy. Intake: Targeted themed calls (check NRCan portal)"

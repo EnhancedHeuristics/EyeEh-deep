@@ -1,0 +1,28 @@
+id: "funding-bc-innovatebc"
+name: "Innovate BC (Ignite, Integrated Marketplace, ISI)"
+category: "provincial-territorial-funding"
+jurisdiction: "BC"
+entry_type:
+  - "funding-program"
+url: "https://www.innovatebc.ca/"
+summary: "Innovate BC (Non-Repayable Grant / Wage Subsidy, CAD 10K (ISI talent) up to CAD 300K (Ignite R&D) and pilot testbeds): Crown agency accelerating BC tech commercialization, industrial testbeds, and tech-talent hiring."
+coverage:
+  scope: "provincial-territorial"
+access: "free-open"
+status: "active"
+last_verified: "2026-12-28"
+verification:
+  method: "fetched-page"
+  confidence: "high"
+provenance:
+  discovered_via: "open-data-portal"
+  added_by: "eyeeh-ecosystem-importer"
+  added_date: "2026-12-28"
+creators:
+  - "Innovate BC"
+tags:
+  - "funding"
+  - "provincial"
+  - "bc-ca"
+  - "grant"
+notes: "Eligibility: BC-based tech companies and industry-academia R&D partnerships. Intake: Periodic intakes (Ignite/Marketplace) & rolling (ISI)"

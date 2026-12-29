@@ -1,8 +1,14 @@
 # Canada-Wide 14-Jurisdiction Roadmap & Deep Discovery Bounties
 
-EyeEh-deep covers all **14 Canadian jurisdictions** (`CA` federal + 10 provinces + 3 territories) across **6 thematic dimensions** (`3d-spatial`, `geospatial-maps`, `civic-transit`, `heritage-archives`, `environment-climate`, `culture-community`).
+EyeEh-deep covers all **14 Canadian jurisdictions** (`CA` federal + 10 provinces + 3 territories) across **9 thematic dimensions** (`3d-spatial`, `geospatial-maps`, `civic-transit`, `heritage-archives`, `environment-climate`, `culture-community`, `government-open-data`, `legal-registries-funding`, `digital-infra-energy`), including full ecosystem integration with **EyeEh** (`eyeeh.ca`) and **EyeEh GovData** (`govdata.eyeeh.ca`).
 
 ## Part A: Collection Portfolio Across Canada
+
+0. **Pan-Canadian Ecosystem Collections (`CA` + P/T tagged)**
+   - `canada-govdata-portals`: Official federal, provincial, territorial, and municipal open-data portals, APIs, economic indicators, legislative feeds, recalls, and immigration datasets (`govdata.eyeeh.ca`).
+   - `canada-legal-registries`: Federal & 13 P/T corporate registries, statutory sector regulators, entity enrichment sources, courts, privacy tribunals, and CanLII legal feeds (`eyeeh.ca/intelligence/` + `/knowledge/registries/`).
+   - `canada-public-funding`: Federal grants, Crown capital, 7 RDAs, provincial/territorial innovation programs, and R&D tax credits across all 14 jurisdictions (`eyeeh.ca/knowledge/funding/`).
+   - `canada-digital-infrastructure`: Subsea/long-haul fibre maps, IXPs, routing telemetry, data centres, power grids, satellites/TLEs, and spectrum policy (`eyeeh.ca/atlas/` + `/network/`).
 
 1. **Federal (`CA`) — `canada-open-deep`**
    - Natural Resources Canada (NRCan) HRDEM, CDEM, CanVec, ArcticDEM, Overture Maps, Open Government Canada spatial layers, Statistics Canada boundary files, Borealis Dataverse, and national open heritage archives.

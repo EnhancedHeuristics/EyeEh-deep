@@ -1,0 +1,37 @@
+id: "govdata-portal-ca-justice-laws"
+name: "Justice Laws Website (Consolidated Acts & Regulations)"
+category: "legislation-parliament-open-data"
+jurisdiction: "CA"
+entry_type:
+  - "open-data-portal"
+  - "dataset"
+  - "api-tiles"
+url: "https://laws-lois.justice.gc.ca/eng/"
+summary: "Justice Laws Website (Consolidated Acts & Regulations) (Site Web de la législation (Lois et règlements codifiés)) — official federal open-data portal operated by Department of Justice Canada. Protocol: xml_git."
+coverage:
+  scope: "canada-wide"
+access: "free-open"
+status: "active"
+last_verified: "2026-12-28"
+verification:
+  method: "search-snippet"
+  confidence: "high"
+  notes: "Automated probe returned HTTP 403 (Forbidden); official portal inherited from verified EyeEh/EyeEh-GovData catalog."
+provenance:
+  discovered_via: "open-data-portal"
+  added_by: "eyeeh-ecosystem-importer"
+  added_date: "2026-12-28"
+creators:
+  - "Department of Justice Canada"
+license: "SI-97-5-Federal-Law"
+formats:
+  - "XML"
+  - "CSV"
+tags:
+  - "govdata"
+  - "federal"
+  - "ca-ca"
+  - "xml-git"
+related_urls:
+  - label: "xml_git Endpoint"
+    url: "https://laws-lois.justice.gc.ca/eng/XML"
