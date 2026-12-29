@@ -124,20 +124,40 @@
     if (typeof raw !== "string") {
       return null;
     }
+    if (/[\x00-\x1f\x7f]/.test(raw)) {
+      return null;
+    }
     try {
-      var parsed = new URL(raw, window.location.origin);
-      if (parsed.protocol === "https:" || parsed.protocol === "http:") {
-        return parsed.href;
+      var parsed = new URL(raw.trim(), window.location.origin);
+      if (parsed.protocol !== "https:" && parsed.protocol !== "http:") {
+        return null;
       }
+      if (parsed.username || parsed.password) {
+        return null;
+      }
+      return parsed.href;
     } catch (_err) {
       return null;
     }
-    return null;
   }
 
+  var PLAIN_NUM_RE = /^-?\d+(?:\.\d+)?$/;
+
   function csvCell(value) {
-    var raw = value === undefined || value === null ? "" : String(value);
-    if (raw.length > 0 && "=+-@\t\r".indexOf(raw.charAt(0)) !== -1) {
+    if (value === undefined || value === null) {
+      return "";
+    }
+    if (typeof value === "number") {
+      return isFinite(value) ? String(value) : "";
+    }
+    var raw = String(value);
+    var leadTrim = raw.replace(/^\s+/, "");
+    var isFormulaRisk =
+      !PLAIN_NUM_RE.test(raw) &&
+      (raw.charAt(0) === "\t" ||
+        raw.charAt(0) === "\r" ||
+        (leadTrim.length > 0 && "=+-@".indexOf(leadTrim.charAt(0)) !== -1));
+    if (isFormulaRisk) {
       raw = "'" + raw;
     }
     if (raw.indexOf(",") !== -1 || raw.indexOf('"') !== -1 || raw.indexOf("\n") !== -1 || raw.indexOf("\r") !== -1) {
@@ -661,17 +681,17 @@
           }
           card.appendChild(badges);
 
-          var h3 = el("h3");
+          var heading = el("h2");
           var safeHref = safeHttpUrl(entry.url);
           if (safeHref) {
             var a = el("a", "", entry.name || entry.id);
             a.setAttribute("href", safeHref);
             a.setAttribute("rel", "noopener noreferrer");
-            h3.appendChild(a);
+            heading.appendChild(a);
           } else {
-            h3.textContent = entry.name || entry.id;
+            heading.textContent = entry.name || entry.id;
           }
-          card.appendChild(h3);
+          card.appendChild(heading);
 
           card.appendChild(el("p", "card-desc", entry.summary || ""));
 

@@ -11,6 +11,7 @@ We take the security of **EyeEh-deep** and all in-scope public endpoints serious
 - **Primary (Preferred):** [GitHub Private Vulnerability Reporting](https://github.com/TitanHold/EyeEh-deep/security/advisories/new)
 - **Secondary:** `security@titanhold.ca` — please include the 64-character SHA-256 commit hash or release tag, impact assessment, minimal reproduction steps, and any suggested fix.
 - **Direct Messaging:** `+1 (437) 332-1211` via Telegram ([`TitanHoldCA`](https://t.me/TitanHoldCA)) or Signal.
+- **RFC 9116 Discovery:** `https://deep.eyeeh.ca/.well-known/security.txt`
 
 ## Response & Disclosure
 

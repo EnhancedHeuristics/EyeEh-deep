@@ -19,7 +19,7 @@ Every human contributor, maintainer, and automated AI agent working on **EyeEh-d
    - Optional link checks (`scripts/validate.py --check-urls`) use HTTPS-preferred requests with `User-Agent: EyeEh-DeepLinkCheck/1.0 (+https://deep.eyeeh.ca)` and conservative timeouts; bot-block status codes are reported as warnings rather than bypassing protections.
 
 5. **`D5` — Zero-XSS Output Pipeline (`E7`/`G5` Parity):**
-   - Pure-static HTML with a single deferred `/assets/js/deep.js?v=1` module on interactive pages (`0` `<script>` tags on `404.html` and `region-unavailable/index.html`).
+   - Pure-static HTML with a single deferred `/assets/js/deep.js?v=5` module on interactive pages (`0` `<script>` tags on `404.html` and `region-unavailable/index.html`).
    - Zero inline `<script>`, `<style>`, `style=`, or `on*=` attributes.
    - JavaScript uses `textContent` / `createElement` exclusively — zero `innerHTML`, `outerHTML`, `insertAdjacentHTML`, `document.write`, `eval`, or `new Function`.
    - Strict CSP with zero `'unsafe-inline'`, `'unsafe-eval'`, or `'wasm-unsafe-eval'`.

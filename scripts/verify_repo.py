@@ -49,14 +49,26 @@ REQUIRED_ROOT_FILES = (
 )
 
 NO_SCRIPT_HTML = frozenset({"404.html", "region-unavailable/index.html"})
-EXPECTED_ASSET_VERSION = "4"
+EXPECTED_ASSET_VERSION = "5"
 ALLOWED_SCRIPT_SRC_RE = re.compile(rf"^/assets/js/deep\.js\?v={EXPECTED_ASSET_VERSION}$")
 INLINE_STYLE_TAG_RE = re.compile(r"<style(?:\s|>|/)", re.IGNORECASE)
 INLINE_STYLE_ATTR_RE = re.compile(r"<[a-zA-Z][^>]*\s+style\s*=", re.IGNORECASE)
 INLINE_EVENT_ATTR_RE = re.compile(r"<[a-zA-Z][^>]*\s+on[a-zA-Z]+\s*=", re.IGNORECASE)
-UNSAFE_SINKS = ("innerHTML", "outerHTML", "insertAdjacentHTML", "document.write")
+UNSAFE_SINKS = (
+    "innerHTML",
+    "outerHTML",
+    "insertAdjacentHTML",
+    "document.write",
+    "document.writeln",
+    "createContextualFragment",
+    "DOMParser",
+)
 EVAL_CALL_RE = re.compile(r"\beval\s*\(")
 NEW_FUNCTION_RE = re.compile(r"\bnew\s+Function\b")
+UNSAFE_SET_ATTR_RE = re.compile(
+    r"\b(?:setAttribute\s*\(\s*|setAttributeNS\s*\(\s*[^,\n]+,\s*)['\"](?:on[a-zA-Z]+|style)['\"]",
+    re.IGNORECASE,
+)
 S_MAXAGE_RE = re.compile(r"\bs-maxage=\d+", re.IGNORECASE)
 UUID_RE = re.compile(
     r"\b[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}\b",
@@ -106,6 +118,16 @@ class _ScriptTagCollector(HTMLParser):
                 self._in_script = False
             else:
                 self.unmatched_end_tags += 1
+
+
+class _HeadingCollector(HTMLParser):
+    def __init__(self) -> None:
+        super().__init__(convert_charrefs=True)
+        self.levels: list[int] = []
+
+    def handle_starttag(self, tag: str, attrs: list[tuple[str, str | None]]) -> None:
+        if tag.lower() in ("h1", "h2", "h3", "h4", "h5", "h6"):
+            self.levels.append(int(tag[1]))
 
 
 def _has_single_allowed_script(html: str) -> bool:
@@ -260,6 +282,16 @@ def verify_repo(repo_root: Path = REPO_ROOT) -> str:
             raise AssertionError(
                 f"site/{rel} must have exactly one deferred /assets/js/deep.js?v={EXPECTED_ASSET_VERSION} script tag (D5)"
             )
+        hc = _HeadingCollector()
+        hc.feed(html)
+        hc.close()
+        if not hc.levels or hc.levels[0] != 1:
+            raise AssertionError(f"site/{rel} must start with an <h1> heading (D6)")
+        for prev_lvl, next_lvl in zip(hc.levels, hc.levels[1:]):
+            if next_lvl > prev_lvl + 1:
+                raise AssertionError(
+                    f"Heading level skip h{prev_lvl}->h{next_lvl} in site/{rel} (D6)"
+                )
 
     js_text = (site_dir / "assets" / "js" / "deep.js").read_text(encoding="utf-8")
     for sink in UNSAFE_SINKS:
@@ -267,6 +299,8 @@ def verify_repo(repo_root: Path = REPO_ROOT) -> str:
             raise AssertionError(f"Unsafe DOM sink {sink!r} found in deep.js (D5)")
     if EVAL_CALL_RE.search(js_text) or NEW_FUNCTION_RE.search(js_text):
         raise AssertionError("Unsafe eval/Function found in deep.js (D5)")
+    if UNSAFE_SET_ATTR_RE.search(js_text):
+        raise AssertionError("Unsafe setAttribute(on*/style) found in deep.js (D5)")
 
     # 7. _headers CSP, route coverage & RFC 9111 checks
     headers_text = (site_dir / "_headers").read_text(encoding="utf-8")
@@ -289,6 +323,10 @@ def verify_repo(repo_root: Path = REPO_ROOT) -> str:
             raise AssertionError(f"Missing Access-Control-Allow-Origin: * on {cors_route} in site/_headers")
         if "Cross-Origin-Resource-Policy: cross-origin" not in lines:
             raise AssertionError(f"Missing Cross-Origin-Resource-Policy: cross-origin on {cors_route} in site/_headers")
+    for noscript_route in ("/404", "/404.html", "/region-unavailable/", "/region-unavailable/index.html"):
+        lines = header_blocks.get(noscript_route) or []
+        if not any("script-src 'none'" in ln for ln in lines):
+            raise AssertionError(f"Missing script-src 'none' CSP override on {noscript_route} in site/_headers (D5)")
 
     # 8. sitemap.xml & Atom feed checks
     sitemap_root = ET.fromstring((site_dir / "sitemap.xml").read_text(encoding="utf-8"))

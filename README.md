@@ -3,7 +3,7 @@
 > [!WARNING]
 > **Status: Alpha — Active Development.** `EyeEh-deep` (`https://deep.eyeeh.ca`) is a pure-static, Canada-only public repository for layered, multi-dimensional open content related to Canada. Collection #1 (`toronto-3d`) is imported from [`adpaolucci/toronto-3d-index`](https://github.com/adpaolucci/toronto-3d-index).
 
-**EyeEh-deep** organizes Canadian open content into modular, schema-validated **collections** — starting with the **Toronto 3D Index** (`84` resources across `11` categories) — with conflict-free one-YAML-per-entry pull-request workflows for both humans and AI research/coding agents.
+**EyeEh-deep** organizes Canadian open content into modular, schema-validated **collections** — `1,371` resources across `27` collections and `14/14` Canadian jurisdictions (starting with the **Toronto 3D Index**, `353` resources across `11` categories) — with conflict-free one-YAML-per-entry pull-request workflows for both humans and AI research/coding agents.
 
 - **Live Explorer (Canada-only):** [https://deep.eyeeh.ca](https://deep.eyeeh.ca)
 - **Static JSON API:** `https://deep.eyeeh.ca/v1/catalog/index.json` · `https://deep.eyeeh.ca/v1/catalog/entries.json`
@@ -58,9 +58,9 @@
 | Path | Description |
 | :--- | :--- |
 | [`AGENTS.md`](AGENTS.md) | Operating invariants `D1`–`D12` and contributor/AI-agent rules |
-| [`config/`](config/) | `jurisdictions.json` (`CA` + 13 P/Ts), `dimensions.json` (6 dimensions), `edge-plan.json` |
+| [`config/`](config/) | `jurisdictions.json` (`CA` + 13 P/Ts), `dimensions.json` (12 dimensions), `edge-plan.json` |
 | [`schema/`](schema/) | JSON Schema Draft 2020-12: `collection.schema.json` and `entry.schema.json` |
-| [`data/collections/`](data/collections/) | Modular collections (`toronto-3d/` with `collection.yaml`, `categories.yaml`, 84 `entries/`) |
+| [`data/collections/`](data/collections/) | Modular collections (`27` collections, `1,371` entries; `toronto-3d/` has `353` entries) |
 | [`docs/`](docs/) | `CATALOG.md`, `TAXONOMY.md`, `SCHEMA_REFERENCE.md`, `ROADMAP.md`, `PR_WORKFLOW.md`, `AI_RESEARCH_PLAYBOOK.md`, `SOCIAL_DISCOVERY_SOURCES.md` |
 | [`scripts/`](scripts/) | Zero-dependency validator, catalog generator, static site builder, invariant verifier, live smoke checker, and `scripts/lib/` |
 | [`tests/`](tests/) | Python `unittest` suite covering YAML parsing, schema/catalog checks, build determinism, and `D1`–`D12` invariants |

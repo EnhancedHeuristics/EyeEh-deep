@@ -218,6 +218,12 @@
     font-size: 1.05rem;
   }
 
+  .card-grid > .card > h2,
+  .card-grid-wide > .card > h2 {
+    margin: 0.3rem 0 0.4rem;
+    font-size: 1.05rem;
+  }
+
   code {
     font-family: var(--font-mono);
     font-size: 0.88em;
