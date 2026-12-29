@@ -22,6 +22,11 @@ jobs:
         with:
           python-version: "3.12"
 
+      - name: Set up Node.js
+        uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version: "24"
+
       - name: Validate collections, generated artifacts, and invariants
         run: |
           python3 scripts/validate.py
@@ -30,6 +35,9 @@ jobs:
           python3 scripts/verify_repo.py
           test ! -e site/_worker.js
           test ! -d site/functions
+
+      - name: Run frontend JS unit tests
+        run: node --test tests/js/deep.test.mjs
 
       - name: Run unit tests
         run: python3 -m unittest discover -s tests -v
