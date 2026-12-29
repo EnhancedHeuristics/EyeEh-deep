@@ -1,0 +1,31 @@
+id: geonb-lidar-download
+name: GeoNB LiDAR Point Cloud & DEM Download
+category: official-open-data
+entry_type:
+- dataset
+- point-cloud
+- web-app
+url: https://geonb.snb.ca/li/
+summary: Official Service New Brunswick interactive download application for airborne LiDAR elevation
+  tiles and point cloud datasets across New Brunswick.
+creators:
+- Service New Brunswick — GeoNB
+coverage:
+  scope: new-brunswick-provincial
+  area_notes: Tile-based provincial coverage including Fredericton, Moncton, and Saint John.
+access: free-open
+status: active
+tags:
+- lidar
+- dem
+- point-cloud
+- elevation
+- geonb
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+provenance:
+  discovered_via: open-data-portal
+  added_by: antigravity-agent
+  added_date: '2026-12-28'

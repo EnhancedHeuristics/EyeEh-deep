@@ -1,0 +1,29 @@
+id: ontario-drape-2024-index
+name: Ontario DRAPE 2024 Orthophotography (1 km Index)
+category: provincial-regional-gis
+city: Eastern Ontario
+entry_type:
+  - dataset
+url: https://geohub.lio.gov.on.ca/datasets/d49b109033394c3fb880061f78ec7e5b/about
+summary: Digital Raster Acquisition Project Eastern Ontario (DRAPE) 2024 tile index on Ontario GeoHub, supporting discovery of leaf-off aerial orthophotography covering Ottawa and Eastern Ontario municipalities.
+creators:
+  - Government of Ontario - Geospatial Ontario / LIO
+coverage:
+  scope: eastern-ontario
+access: free-open
+status: active
+tags:
+  - ontario
+  - drape
+  - orthophotography
+  - eastern-ontario
+  - geohub
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+  notes: Verified via Ontario GeoHub OGC Search API and HTTP 200 dataset page.
+provenance:
+  discovered_via: open-data-portal
+  added_by: col-national-on
+  added_date: '2026-12-28'

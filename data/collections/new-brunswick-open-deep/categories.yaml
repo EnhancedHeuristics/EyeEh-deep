@@ -1,0 +1,67 @@
+categories:
+- id: official-open-data
+  name: Official & Open Geospatial Data
+  name_fr: Données géospatiales ouvertes officielles
+  short_name: Open Data
+  short_name_fr: Données ouvertes
+  dimension: geospatial-maps
+  description: Provincial GeoNB spatial data infrastructure, LiDAR downloads, building footprints, and
+    municipal open data portals.
+  description_fr: Infrastructure spatiale provinciale GeoNB, téléchargements LiDAR, empreintes de bâtiments
+    et portails municipaux.
+  order: 1
+- id: interactive-web-maps
+  name: Interactive Map Viewers & Spatial Apps
+  name_fr: Visionneuses cartographiques interactives
+  short_name: Web Maps
+  short_name_fr: Cartes web
+  dimension: 3d-spatial
+  description: Browser-based provincial GIS explorers and ArcGIS Experience Builder spatial viewers across
+    New Brunswick.
+  description_fr: Explorateurs SIG provinciaux dans le navigateur et visionneuses spatiales ArcGIS au
+    Nouveau-Brunswick.
+  order: 2
+- id: civic-transit-infrastructure
+  name: Transit & Municipal Infrastructure
+  name_fr: Transport collectif et infrastructures municipales
+  short_name: Civic & Transit
+  short_name_fr: Transport et civique
+  dimension: civic-transit
+  description: Public transit route hubs, schedules, and civic mobility resources serving Fredericton
+    and Greater Moncton.
+  description_fr: Réseaux de transport collectif, horaires et services de mobilité civique à Fredericton
+    et dans le Grand Moncton.
+  order: 3
+- id: environment-coastal-flood
+  name: Coastal Erosion, Climate & Flood Services
+  name_fr: Érosion côtière, climat et zones inondables
+  short_name: Coastal & Flood
+  short_name_fr: Côtes et inondations
+  dimension: environment-climate
+  description: Provincial coastal erosion monitoring, coastal zone layers, municipal climate adaptation
+    plans, and flood preparedness hubs.
+  description_fr: Suivi provincial de l'érosion côtière, zones côtières, plans d'adaptation climatique
+    et information sur les crues.
+  order: 4
+- id: heritage-archives
+  name: Provincial Heritage & Archival Maps
+  name_fr: Patrimoine provincial et cartes d'archives
+  short_name: Heritage & Archives
+  short_name_fr: Patrimoine et archives
+  dimension: heritage-archives
+  description: Archival land grants, historical registers, and documentary heritage collections for New
+    Brunswick communities.
+  description_fr: Concessions de terres historiques, registres patrimoniaux et collections archivistiques
+    du Nouveau-Brunswick.
+  order: 5
+- id: academic-research-tools
+  name: Academic Geomatics & Open-Source Tools
+  name_fr: Géomatique universitaire et outils ouverts
+  short_name: Research & Code
+  short_name_fr: Recherche et code
+  dimension: geospatial-maps
+  description: University GIS data collections and open-source point cloud or spatial analysis repositories
+    focused on New Brunswick.
+  description_fr: Collections universitaires de données SIG et dépôts libres d'analyse de nuages de points
+    au Nouveau-Brunswick.
+  order: 6

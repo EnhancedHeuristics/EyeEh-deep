@@ -1,0 +1,31 @@
+id: wcs-yukon-spatial-data-tool
+name: WCS Canada Yukon Spatial Data Tool
+category: environment-climate-permafrost
+entry_type:
+- web-app
+- dataset
+url: https://ysdt.wcscanada-yukon.databasin.org/
+summary: Interactive Data Basin mapping tool created by Wildlife Conservation Society Canada to explore
+  ecological regions, conservation areas including Kluane, and traditional territories in Yukon.
+creators:
+- Wildlife Conservation Society Canada
+coverage:
+  scope: kluane-region
+  area_notes: Yukon ecological regions, conservation areas, and Kluane.
+access: free-open
+status: active
+tags:
+- yukon
+- kluane
+- conservation
+- ecology
+- gis
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+  notes: HTTP 200 confirmed directly on Data Basin app.
+provenance:
+  discovered_via: web-search
+  added_by: col-north-agent
+  added_date: '2026-12-28'

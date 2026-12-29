@@ -1,0 +1,38 @@
+id: ville-de-montreal-canopee-mnc
+name: Ville de Montréal — Modèle numérique de canopée (MNC)
+category: lidar-photogrammetry
+entry_type:
+- dataset
+url: https://www.donneesquebec.ca/recherche/dataset/vmtl-modele-numerique-de-canopee-mnc
+related_urls:
+- label: Canopée vector layer (Données Québec)
+  url: https://www.donneesquebec.ca/recherche/dataset/vmtl-canopee
+- label: Modèle numérique de surface (MNS)
+  url: https://www.donneesquebec.ca/recherche/dataset/vmtl-modele-numerique-de-surface-mns
+summary: Municipal digital canopy height model (MNC) raster dataset in GeoTIFF format representing tree and vegetation height across Montréal for urban forestry and heat-mitigation modeling.
+creators:
+- Ville de Montréal
+last_updated: "2025-02-28"
+coverage:
+  scope: montreal-island
+access: free-open
+status: active
+license: CC-BY-4.0
+formats:
+- GEOTIFF
+- PDF
+key_metrics: 34 resource files on Données Québec; metadata updated 2025-02-28.
+tags:
+- montreal
+- canopy
+- mnc
+- geotiff
+- lidar
+last_verified: "2026-12-28"
+verification:
+  method: fetched-page
+  confidence: high
+provenance:
+  discovered_via: open-data-portal
+  added_by: antigravity-agent
+  added_date: "2026-12-28"

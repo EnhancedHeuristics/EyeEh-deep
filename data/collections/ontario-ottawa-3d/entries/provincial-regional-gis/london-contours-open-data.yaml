@@ -1,0 +1,34 @@
+id: london-contours-open-data
+name: City of London - Topographic Contours
+category: provincial-regional-gis
+city: London
+entry_type:
+  - dataset
+url: https://opendata.london.ca/datasets/e94699181fda47828351025f4c90d006/about
+related_urls:
+  - label: City of London Open Data Portal
+    url: https://opendata.london.ca/
+summary: Topographic elevation contour vector layer published by the City of London, Ontario via its ArcGIS Hub open data portal for terrain mapping and surface modelling.
+creators:
+  - City of London, Ontario
+coverage:
+  scope: london-southwestern-on
+access: free-open
+status: active
+formats:
+  - MapServer
+tags:
+  - london-ontario
+  - contours
+  - elevation
+  - topography
+  - gis
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+  notes: Verified HTTP 200 on dataset page and portal.
+provenance:
+  discovered_via: open-data-portal
+  added_by: col-national-on
+  added_date: '2026-12-28'

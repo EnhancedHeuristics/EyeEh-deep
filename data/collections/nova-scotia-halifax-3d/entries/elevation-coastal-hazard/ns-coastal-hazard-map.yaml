@@ -1,0 +1,28 @@
+id: ns-coastal-hazard-map
+name: Nova Scotia Coastal Hazard Map
+category: elevation-coastal-hazard
+entry_type:
+- web-app
+- simulation
+url: https://nsgi.novascotia.ca/chm/
+summary: Official interactive mapping application hosted by Nova Scotia Geographic Information visualizing
+  present-day and projected coastal flood hazard scenarios.
+creators:
+- Government of Nova Scotia — NSGI
+coverage:
+  scope: nova-scotia-provincial
+access: free-open
+status: active
+tags:
+- coastal-hazard
+- flooding
+- sea-level-rise
+- nova-scotia
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+provenance:
+  discovered_via: open-data-portal
+  added_by: antigravity-agent
+  added_date: '2026-12-28'

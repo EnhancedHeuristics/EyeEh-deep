@@ -1,0 +1,26 @@
+id: quebec3d-lidar-viewer
+name: Québec 3D — Relief LiDAR du Québec en 3D
+category: interactive-web-maps
+entry_type:
+- web-app
+url: https://quebec3d.org/
+summary: Browser-based interactive 3D terrain explorer visualizing Québec's topography from official 1-metre resolution MRNF LiDAR surveys.
+coverage:
+  scope: quebec-provincial
+access: free-open
+status: active
+data_sources:
+- MRNF Québec LiDAR (1 m)
+tags:
+- quebec
+- lidar
+- 3d-terrain
+- viewer
+last_verified: "2026-12-28"
+verification:
+  method: fetched-page
+  confidence: high
+provenance:
+  discovered_via: web-search
+  added_by: antigravity-agent
+  added_date: "2026-12-28"

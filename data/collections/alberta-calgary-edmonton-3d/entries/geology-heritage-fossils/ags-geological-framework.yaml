@@ -1,0 +1,30 @@
+id: ags-geological-framework
+name: Geological Framework of Alberta (3D Subsurface Models)
+category: geology-heritage-fossils
+entry_type:
+- dataset
+- digital-twin
+url: https://ags.aer.ca/our-science/geological-framework
+summary: Provincial-scale 3D geological modeling program by the Alberta Geological Survey integrating
+  and analyzing subsurface rock formations, structural horizons, and geoscience data across Alberta.
+creators:
+- Alberta Geological Survey
+- Alberta Energy Regulator
+coverage:
+  scope: alberta-provincial
+access: free-open
+status: active
+tags:
+- geology
+- 3d-framework
+- subsurface
+- alberta
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+  notes: HTTP 200 verified at ags.aer.ca.
+provenance:
+  discovered_via: open-data-portal
+  added_by: antigravity-agent
+  added_date: '2026-12-28'

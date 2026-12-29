@@ -1,0 +1,42 @@
+id: overture-maps-buildings
+name: Overture Maps Foundation - Buildings Theme
+category: national-geospatial
+entry_type:
+  - dataset
+  - tool-library
+  - web-app
+url: https://docs.overturemaps.org/guides/buildings/
+repo_url: https://github.com/OvertureMaps/overturemaps-py
+demo_url: https://explore.overturemaps.org/
+related_urls:
+  - label: Overture Maps Data Repository
+    url: https://github.com/OvertureMaps/data
+summary: Cloud-native GeoParquet global buildings layer conflating OpenStreetMap and open footprint datasets with height and floor attributes, queryable by Canadian bounding box via DuckDB or the MIT-licensed Python CLI.
+creators:
+  - Overture Maps Foundation
+last_updated: '2026-12-22'
+coverage:
+  scope: global-with-canada
+access: free-open
+status: active
+license: MIT (CLI & data repo); ODbL / CDLA-Permissive-2.0 (data)
+open_source: true
+formats:
+  - GeoParquet
+  - GeoJSON
+key_metrics: 'overturemaps-py: 287 GitHub stars; data repo: 1,190 stars'
+tags:
+  - overture
+  - buildings
+  - geoparquet
+  - osm
+  - cli
+last_verified: '2026-12-28'
+verification:
+  method: github-api
+  confidence: high
+  notes: Verified docs, explorer, and GitHub API metadata for overturemaps-py and data.
+provenance:
+  discovered_via: github
+  added_by: col-national-on
+  added_date: '2026-12-28'

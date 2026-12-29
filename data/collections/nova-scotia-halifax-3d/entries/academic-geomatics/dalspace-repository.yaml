@@ -1,0 +1,28 @@
+id: dalspace-repository
+name: DalSpace Institutional Repository
+category: academic-geomatics
+entry_type:
+- archive
+- research-paper
+url: https://dal.scholaris.ca/
+summary: Open-access digital repository hosting Dalhousie University theses, research papers, spatial
+  studies, and institutional archives.
+creators:
+- Dalhousie University Libraries
+coverage:
+  scope: halifax-regional
+access: free-open
+status: active
+tags:
+- dalhousie
+- repository
+- research
+- open-access
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+provenance:
+  discovered_via: academic
+  added_by: antigravity-agent
+  added_date: '2026-12-28'

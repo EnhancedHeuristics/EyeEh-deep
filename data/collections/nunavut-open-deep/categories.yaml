@@ -1,0 +1,66 @@
+categories:
+- id: official-open-data
+  name: Official Planning, Lands & Geoscience
+  name_fr: Aménagement, terres et géosciences officiels
+  short_name: Open Data
+  short_name_fr: Données ouvertes
+  dimension: geospatial-maps
+  description: Territorial community planning and GIS layers, land-use planning registries, and Canada-Nunavut
+    geoscience data portals.
+  description_fr: Couches SIG et d'aménagement communautaire, registres d'aménagement du territoire et
+    portails géoscientifiques Canada-Nunavut.
+  order: 1
+- id: interactive-web-maps
+  name: Interactive Map Viewers & Marine Atlases
+  name_fr: Visionneuses cartographiques et atlas marins
+  short_name: Maps & Marine
+  short_name_fr: Cartes et marine
+  dimension: 3d-spatial
+  description: Interactive federal and research mapping viewers covering Nunavut land tenure, shipping
+    corridors, and culturally significant marine areas.
+  description_fr: Visionneuses cartographiques fédérales et de recherche couvrant la tenure foncière,
+    les corridors maritimes et les zones marines culturelles du Nunavut.
+  order: 2
+- id: civic-transit-infrastructure
+  name: Municipal & Civic Portals
+  name_fr: Portails municipaux et civiques
+  short_name: Civic Portals
+  short_name_fr: Portails civiques
+  dimension: civic-transit
+  description: City of Iqaluit municipal governance, planning, and public engagement portals.
+  description_fr: Portails municipaux de gouvernance, d'aménagement et de participation citoyenne de la
+    Ville d'Iqaluit.
+  order: 3
+- id: environment-climate-permafrost
+  name: Sea Ice, Permafrost & Climate Research
+  name_fr: Glace de mer, pergélisol et climat
+  short_name: Ice & Climate
+  short_name_fr: Glaces et climat
+  dimension: environment-climate
+  description: Community-based sea-ice monitoring, territorial permafrost databank, Arctic lake ecology,
+    and sea-ice snow field campaign datasets.
+  description_fr: Surveillance communautaire de la glace de mer, banque territoriale de pergélisol, écologie
+    des lacs arctiques et données de campagnes sur la neige marine.
+  order: 4
+- id: heritage-archives-place-names
+  name: Inuit Place Names & Cultural Atlases
+  name_fr: Toponymes inuits et atlas culturels
+  short_name: Heritage & Atlases
+  short_name_fr: Patrimoine et atlas
+  dimension: heritage-archives
+  description: Nunaliit-powered interactive atlases and heritage organizations preserving Inuit sea-ice
+    knowledge, traditional place names, and cultural memory across Nunavut.
+  description_fr: Atlas interactifs Nunaliit et organismes patrimoniaux préservant les savoirs inuits
+    sur la glace de mer, la toponymie traditionnelle et la mémoire culturelle au Nunavut.
+  order: 5
+- id: research-community-media
+  name: Community Knowledge Apps & Research
+  name_fr: Applications communautaires et recherche
+  short_name: Community & Research
+  short_name_fr: Communauté et recherche
+  dimension: culture-community
+  description: Indigenous-led knowledge platforms and territorial research licensing institutions supporting
+    Nunavut communities.
+  description_fr: Plateformes de savoirs autochtones et institutions territoriales de recherche appuyant
+    les communautés du Nunavut.
+  order: 6

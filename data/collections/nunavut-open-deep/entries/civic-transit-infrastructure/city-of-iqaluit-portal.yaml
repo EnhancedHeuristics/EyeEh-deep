@@ -1,0 +1,34 @@
+id: city-of-iqaluit-portal
+name: City of Iqaluit & Public Engagement Platform
+category: civic-transit-infrastructure
+entry_type:
+- platform
+- web-app
+url: https://iqaluit.ca/
+related_urls:
+- label: Iqaluit Citizen Engagement (plan.iqaluit.ca)
+  url: https://plan.iqaluit.ca/
+summary: Official municipal portal for Iqaluit, capital of Nunavut, paired with its dedicated citizen
+  engagement and planning consultation platform at plan.iqaluit.ca.
+creators:
+- City of Iqaluit
+coverage:
+  scope: city-of-iqaluit
+  area_notes: Municipal boundaries of Iqaluit, Nunavut.
+access: free-open
+status: active
+tags:
+- iqaluit
+- nunavut
+- municipal
+- planning
+- civic
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+  notes: HTTP 200 confirmed on both iqaluit.ca and plan.iqaluit.ca.
+provenance:
+  discovered_via: web-search
+  added_by: col-north-agent
+  added_date: '2026-12-28'

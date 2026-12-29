@@ -1,0 +1,30 @@
+id: city-of-winnipeg-open-data
+name: City of Winnipeg Open Data Portal
+category: official-open-data
+entry_type:
+  - platform
+  - dataset
+url: https://data.winnipeg.ca/
+summary: Official municipal open data portal for Winnipeg providing tabular and geospatial datasets across planning, water and waste, transit, assessments, parks, and civic infrastructure.
+creators:
+  - City of Winnipeg
+coverage:
+  scope: winnipeg-city
+access: free-open
+status: active
+tech_stack:
+  - Socrata
+tags:
+  - winnipeg
+  - open-data
+  - socrata
+  - municipal-gis
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+  notes: Verified HTTP 200 live portal and Socrata catalog API.
+provenance:
+  discovered_via: open-data-portal
+  added_by: col-prairies
+  added_date: '2026-12-28'

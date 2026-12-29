@@ -1,0 +1,31 @@
+id: nwt-water-stewardship
+name: NWT Water Stewardship Portal
+category: environment-climate-permafrost
+entry_type:
+- platform
+- document
+url: https://www.nwtwaterstewardship.ca/
+summary: Collaborative water stewardship portal tracking aquatic health, water quality monitoring, strategy
+  progress, and transboundary agreements including the Mackenzie River Basin.
+creators:
+- Government of the Northwest Territories — Water Stewardship Partners
+coverage:
+  scope: mackenzie-great-slave
+  area_notes: Mackenzie River Basin, Great Slave Lake, and NWT watersheds.
+access: free-open
+status: active
+tags:
+- nwt
+- water
+- mackenzie-river
+- hydrology
+- monitoring
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+  notes: HTTP 200 confirmed directly on bilingual EN/FR portal.
+provenance:
+  discovered_via: web-search
+  added_by: col-north-agent
+  added_date: '2026-12-28'

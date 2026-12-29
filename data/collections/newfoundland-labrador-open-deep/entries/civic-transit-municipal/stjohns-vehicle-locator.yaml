@@ -1,0 +1,29 @@
+id: stjohns-vehicle-locator
+name: City of St. John's Vehicle Locator (AVL)
+category: civic-transit-municipal
+entry_type:
+- web-app
+- digital-twin
+url: https://map.stjohns.ca/avl/
+summary: Live municipal automatic vehicle location (AVL) map tracking City of St. John's fleet vehicles
+  across road networks.
+creators:
+- City of St. John's
+coverage:
+  scope: st-johns
+access: free-open
+status: active
+tags:
+- st-johns
+- avl
+- real-time
+- fleet
+- map
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+provenance:
+  discovered_via: open-data-portal
+  added_by: antigravity-agent
+  added_date: '2026-12-28'

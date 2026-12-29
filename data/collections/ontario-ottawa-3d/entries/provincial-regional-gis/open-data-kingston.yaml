@@ -1,0 +1,33 @@
+id: open-data-kingston
+name: Open Data Kingston
+category: provincial-regional-gis
+city: Kingston
+entry_type:
+  - platform
+  - dataset
+url: https://opendatakingston.cityofkingston.ca/
+related_urls:
+  - label: Kingston Buildings Dataset
+    url: https://opendatakingston.cityofkingston.ca/datasets/4c2e77dc07614be39db165eeedcad584/about
+summary: City of Kingston's ArcGIS Hub open data portal publishing building footprints, UNESCO and heritage property boundaries, historic monuments, and municipal GIS layers.
+creators:
+  - City of Kingston
+coverage:
+  scope: kingston-frontenac
+access: free-open
+status: active
+tags:
+  - kingston
+  - open-data
+  - buildings
+  - heritage
+  - gis
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+  notes: Verified HTTP 200 on portal and Buildings dataset page.
+provenance:
+  discovered_via: open-data-portal
+  added_by: col-national-on
+  added_date: '2026-12-28'

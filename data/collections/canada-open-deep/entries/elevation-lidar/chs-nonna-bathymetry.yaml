@@ -1,0 +1,40 @@
+id: chs-nonna-bathymetry
+name: CHS Non-Navigational (NONNA) Bathymetric Data
+category: elevation-lidar
+entry_type:
+  - dataset
+url: https://open.canada.ca/data/en/dataset/d3881c4c-650d-4070-bf9b-1e00aabf0a1d
+related_urls:
+  - label: CHS NONNA Data Portal
+    url: https://data.chs-shc.ca/login
+summary: Canadian Hydrographic Service open bathymetric depth grids at 10 m and 100 m nominal resolutions for coastal science, terrain fusion, and marine research. Explicitly non-navigational.
+creators:
+  - Fisheries and Oceans Canada (CHS / DFO)
+last_updated: '2026-05-15'
+coverage:
+  scope: coastal-marine
+access: free-open
+status: active
+license: Open Government Licence - Canada
+formats:
+  - BAG
+  - CSAR
+  - GeoTIFF
+  - XYZ
+key_metrics: 10 m (NONNA-10) and 100 m (NONNA-100) resolutions
+tags:
+  - chs
+  - bathymetry
+  - nonna
+  - marine
+  - coastal
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+  notes: Verified via Open Canada CKAN API and HTTP 200 dataset page.
+provenance:
+  discovered_via: open-data-portal
+  added_by: col-national-on
+  added_date: '2026-12-28'
+notes: Strictly for non-navigational use; does not replace official nautical charts.

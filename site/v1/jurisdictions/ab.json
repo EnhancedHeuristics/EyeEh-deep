@@ -1,0 +1,1492 @@
+{
+  "schema_version": 1,
+  "jurisdiction": {
+    "code": "AB",
+    "name_en": "Alberta",
+    "name_fr": "Alberta",
+    "tier": "provincial",
+    "row": 2,
+    "col": 2
+  },
+  "counts": {
+    "collections": 1,
+    "entries": 32,
+    "free_open": 29,
+    "open_source": 6,
+    "high_confidence": 32,
+    "active_dimensions": 6
+  },
+  "collections": [
+    {
+      "id": "alberta-calgary-edmonton-3d",
+      "name": "Alberta, Calgary & Edmonton 3D Index",
+      "name_fr": "Index 3D de l'Alberta, Calgary et Edmonton",
+      "city": "Calgary",
+      "entry_count": 32,
+      "api_url": "https://deep.eyeeh.ca/v1/collections/alberta-calgary-edmonton-3d.json"
+    }
+  ],
+  "active_dimensions": [
+    "3d-spatial",
+    "civic-transit",
+    "culture-community",
+    "environment-climate",
+    "geospatial-maps",
+    "heritage-archives"
+  ],
+  "entries": [
+    {
+      "id": "ags-3d-property-modelling",
+      "name": "AGS 3D Property Models of Alberta",
+      "category": "geology-heritage-fossils",
+      "entry_type": [
+        "dataset",
+        "mesh-model"
+      ],
+      "url": "https://ags.aer.ca/our-science/geological-framework/3d-property-modelling",
+      "summary": "Three-dimensional geological property models continuously built and updated since 2015 under the Alberta Geological Survey Geological Framework Program.",
+      "creators": [
+        "Alberta Geological Survey"
+      ],
+      "year_published": 2015,
+      "coverage": {
+        "scope": "alberta-provincial"
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "geology",
+        "3d-model",
+        "ags",
+        "alberta"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "HTTP 200 verified at ags.aer.ca."
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "antigravity-agent",
+        "added_date": "2026-12-28"
+      },
+      "collection": "alberta-calgary-edmonton-3d",
+      "collection_name": "Alberta, Calgary & Edmonton 3D Index",
+      "jurisdiction": "AB",
+      "city": "Calgary",
+      "category_name": "Geology, Paleontology & Heritage 3D",
+      "dimension": "heritage-archives"
+    },
+    {
+      "id": "ags-dinosaur-provincial-park-campground-minecraft",
+      "name": "AGS Dinosaur Provincial Park Campground in Minecraft",
+      "category": "games-virtual-worlds",
+      "entry_type": [
+        "game-world",
+        "dataset"
+      ],
+      "url": "https://ags.aer.ca/public-geoscience/dinosaur-provincial-park-campground-minecraft",
+      "summary": "Interactive Minecraft world built by the Alberta Geological Survey bringing the Dinosaur Provincial Park campground and underlying badlands formations into block scale for exploring dinosaur bone beds.",
+      "creators": [
+        "Alberta Geological Survey"
+      ],
+      "coverage": {
+        "scope": "badlands-dinosaur-park"
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "minecraft",
+        "dinosaur-park",
+        "geology",
+        "alberta"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "HTTP 200 verified at ags.aer.ca."
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "antigravity-agent",
+        "added_date": "2026-12-28"
+      },
+      "collection": "alberta-calgary-edmonton-3d",
+      "collection_name": "Alberta, Calgary & Edmonton 3D Index",
+      "jurisdiction": "AB",
+      "city": "Calgary",
+      "category_name": "Games, Flight Sims & Virtual Worlds",
+      "dimension": "culture-community"
+    },
+    {
+      "id": "ags-dinosaur-provincial-park-region-minecraft",
+      "name": "AGS Dinosaur Provincial Park Region in Minecraft",
+      "category": "games-virtual-worlds",
+      "entry_type": [
+        "game-world",
+        "dataset"
+      ],
+      "url": "https://ags.aer.ca/public-geoscience/dinosaur-provincial-park-region-minecraft",
+      "summary": "Regional-scale Minecraft geological model of Dinosaur Provincial Park produced by the Alberta Geological Survey from near-surface 3D framework data.",
+      "creators": [
+        "Alberta Geological Survey"
+      ],
+      "coverage": {
+        "scope": "badlands-dinosaur-park"
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "minecraft",
+        "dinosaur-park",
+        "geology",
+        "badlands"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "HTTP 200 verified at ags.aer.ca."
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "antigravity-agent",
+        "added_date": "2026-12-28"
+      },
+      "collection": "alberta-calgary-edmonton-3d",
+      "collection_name": "Alberta, Calgary & Edmonton 3D Index",
+      "jurisdiction": "AB",
+      "city": "Calgary",
+      "category_name": "Games, Flight Sims & Virtual Worlds",
+      "dimension": "culture-community"
+    },
+    {
+      "id": "ags-peace-river-minecraft",
+      "name": "AGS Peace River in Minecraft (Solid Blocks)",
+      "category": "games-virtual-worlds",
+      "entry_type": [
+        "game-world",
+        "dataset"
+      ],
+      "url": "https://ags.aer.ca/public-geoscience/peace-river-minecraft-solid-blocks",
+      "summary": "Alberta Geological Survey Minecraft visualization translating regional Peace River geological layers and terrain into explorable solid blocks.",
+      "creators": [
+        "Alberta Geological Survey"
+      ],
+      "coverage": {
+        "scope": "alberta-provincial"
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "minecraft",
+        "peace-river",
+        "geology",
+        "alberta"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "HTTP 200 verified at ags.aer.ca."
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "antigravity-agent",
+        "added_date": "2026-12-28"
+      },
+      "collection": "alberta-calgary-edmonton-3d",
+      "collection_name": "Alberta, Calgary & Edmonton 3D Index",
+      "jurisdiction": "AB",
+      "city": "Calgary",
+      "category_name": "Games, Flight Sims & Virtual Worlds",
+      "dimension": "culture-community"
+    },
+    {
+      "id": "alberta-flood-awareness-map",
+      "name": "Alberta Flood Awareness Map Application",
+      "category": "simulations",
+      "entry_type": [
+        "web-app",
+        "simulation"
+      ],
+      "url": "https://floods.alberta.ca/",
+      "summary": "Official Government of Alberta interactive web application displaying flood hazard zones, floodways, flood fringes, and inundation extents for rivers and communities across the province.",
+      "creators": [
+        "Government of Alberta"
+      ],
+      "coverage": {
+        "scope": "alberta-provincial"
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "flood",
+        "alberta",
+        "hazard-map",
+        "hydrology"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "HTTP 200 verified at floods.alberta.ca."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "antigravity-agent",
+        "added_date": "2026-12-28"
+      },
+      "collection": "alberta-calgary-edmonton-3d",
+      "collection_name": "Alberta, Calgary & Edmonton 3D Index",
+      "jurisdiction": "AB",
+      "city": "Calgary",
+      "category_name": "Simulations & Hazard Models",
+      "dimension": "environment-climate"
+    },
+    {
+      "id": "alberta-flood-hazard-identification-program",
+      "name": "Alberta Flood Hazard Identification Program (FHIP)",
+      "category": "simulations",
+      "entry_type": [
+        "document",
+        "dataset"
+      ],
+      "url": "https://www.alberta.ca/flood-hazard-identification-program",
+      "summary": "Provincial program producing hydraulic river-flow studies, 1:100 design flood hazard maps, and flood inundation maps using high-accuracy LiDAR and DEM ground surveys.",
+      "creators": [
+        "Government of Alberta"
+      ],
+      "coverage": {
+        "scope": "alberta-provincial"
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "flood",
+        "fhip",
+        "alberta",
+        "lidar"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "HTTP 200 verified."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "antigravity-agent",
+        "added_date": "2026-12-28"
+      },
+      "collection": "alberta-calgary-edmonton-3d",
+      "collection_name": "Alberta, Calgary & Edmonton 3D Index",
+      "jurisdiction": "AB",
+      "city": "Calgary",
+      "category_name": "Simulations & Hazard Models",
+      "dimension": "environment-climate"
+    },
+    {
+      "id": "ags-3d-printing-files",
+      "name": "Alberta Geological Survey 3D Printing Files (STL)",
+      "category": "asset-models-3d-printing",
+      "entry_type": [
+        "3d-print",
+        "mesh-model"
+      ],
+      "url": "https://ags.aer.ca/public-geoscience/3d-printing-files",
+      "summary": "Free downloadable ZIP archives of STL-format 3D printing files from the Alberta Geological Survey depicting provincial geology and stratigraphy for educational and desktop printing.",
+      "creators": [
+        "Alberta Geological Survey"
+      ],
+      "coverage": {
+        "scope": "alberta-provincial"
+      },
+      "access": "free-open",
+      "status": "active",
+      "formats": [
+        "STL",
+        "ZIP"
+      ],
+      "tags": [
+        "3d-print",
+        "stl",
+        "geology",
+        "alberta"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "HTTP 200 verified at ags.aer.ca."
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "antigravity-agent",
+        "added_date": "2026-12-28"
+      },
+      "collection": "alberta-calgary-edmonton-3d",
+      "collection_name": "Alberta, Calgary & Edmonton 3D Index",
+      "jurisdiction": "AB",
+      "city": "Calgary",
+      "category_name": "Downloadable 3D Assets & Printable Models",
+      "dimension": "3d-spatial"
+    },
+    {
+      "id": "alberta-lidar-finder",
+      "name": "AlbertaLidar Discovery Tool",
+      "category": "lidar-photogrammetry",
+      "entry_type": [
+        "tool-library",
+        "source-code"
+      ],
+      "url": "https://github.com/HarleyCoops/AlbertaLidar",
+      "summary": "Open-source Python utility created to locate and discover LiDAR elevation datasets across Alberta.",
+      "creators": [
+        "HarleyCoops"
+      ],
+      "last_updated": "2026-12-18",
+      "coverage": {
+        "scope": "alberta-provincial"
+      },
+      "access": "free-open",
+      "status": "active",
+      "open_source": true,
+      "tech_stack": [
+        "Python"
+      ],
+      "key_metrics": "1 GitHub star; updated 2026-12-18",
+      "tags": [
+        "alberta",
+        "lidar",
+        "python"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "github-api",
+        "confidence": "high",
+        "notes": "Verified via GitHub API."
+      },
+      "provenance": {
+        "discovered_via": "github",
+        "added_by": "antigravity-agent",
+        "added_date": "2026-12-28"
+      },
+      "collection": "alberta-calgary-edmonton-3d",
+      "collection_name": "Alberta, Calgary & Edmonton 3D Index",
+      "jurisdiction": "AB",
+      "city": "Calgary",
+      "category_name": "LiDAR Tooling & Exploration",
+      "dimension": "geospatial-maps"
+    },
+    {
+      "id": "altalis-alberta-spatial-data",
+      "name": "AltaLIS Alberta Spatial Data Distribution Portal",
+      "category": "official-open-data",
+      "entry_type": [
+        "platform",
+        "dataset"
+      ],
+      "url": "https://www.altalis.com/",
+      "summary": "Authorized distribution agent for Government of Alberta foundational geospatial data, supplying provincial Digital Elevation Models, 1:20,000 terrain datasets, and LiDAR products.",
+      "creators": [
+        "AltaLIS",
+        "Government of Alberta"
+      ],
+      "coverage": {
+        "scope": "alberta-provincial"
+      },
+      "access": "freemium",
+      "status": "active",
+      "tags": [
+        "altalis",
+        "alberta",
+        "dem",
+        "lidar"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "HTTP 200 verified at altalis.com."
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "antigravity-agent",
+        "added_date": "2026-12-28"
+      },
+      "collection": "alberta-calgary-edmonton-3d",
+      "collection_name": "Alberta, Calgary & Edmonton 3D Index",
+      "jurisdiction": "AB",
+      "city": "Calgary",
+      "category_name": "Official & Open Geospatial Data",
+      "dimension": "geospatial-maps"
+    },
+    {
+      "id": "calgary-3d-dashboard-dilrajkingra",
+      "name": "Calgary 3D Downtown Building Dashboard",
+      "category": "interactive-web-maps",
+      "entry_type": [
+        "web-app",
+        "source-code"
+      ],
+      "url": "https://github.com/dilrajkingra/calgary-3d-dashboard",
+      "summary": "Full-stack 3D dashboard visualizing 310 downtown Calgary buildings using React, Three.js, and Flask, with natural-language querying, click inspection, and SQLite project persistence.",
+      "creators": [
+        "dilrajkingra"
+      ],
+      "last_updated": "2026-04-23",
+      "coverage": {
+        "scope": "downtown-calgary"
+      },
+      "access": "free-open",
+      "status": "active",
+      "open_source": true,
+      "tech_stack": [
+        "React",
+        "Three.js",
+        "Flask",
+        "Python",
+        "SQLite"
+      ],
+      "data_sources": [
+        "OpenStreetMap",
+        "City of Calgary Open Data"
+      ],
+      "key_metrics": "310 downtown Calgary buildings; 1 GitHub star",
+      "tags": [
+        "calgary",
+        "threejs",
+        "dashboard",
+        "llm"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "github-api",
+        "confidence": "high",
+        "notes": "Verified via GitHub API."
+      },
+      "provenance": {
+        "discovered_via": "github",
+        "added_by": "antigravity-agent",
+        "added_date": "2026-12-28"
+      },
+      "collection": "alberta-calgary-edmonton-3d",
+      "collection_name": "Alberta, Calgary & Edmonton 3D Index",
+      "jurisdiction": "AB",
+      "city": "Calgary",
+      "category_name": "Interactive 3D Web Maps & Viewers",
+      "dimension": "3d-spatial"
+    },
+    {
+      "id": "calgary-3d-hassanaliarshad110",
+      "name": "Calgary in 3D Interactive Explorer",
+      "category": "interactive-web-maps",
+      "entry_type": [
+        "web-app",
+        "source-code"
+      ],
+      "url": "https://github.com/hassanaliarshad110/calgary-3d",
+      "summary": "Interactive 3D flyover of Calgary allowing users to tap any building to inspect attributes from City of Calgary Open Data.",
+      "creators": [
+        "hassanaliarshad110"
+      ],
+      "last_updated": "2026-12-13",
+      "coverage": {
+        "scope": "city-of-calgary"
+      },
+      "access": "free-open",
+      "status": "active",
+      "open_source": true,
+      "tech_stack": [
+        "HTML",
+        "JavaScript"
+      ],
+      "data_sources": [
+        "City of Calgary Open Data"
+      ],
+      "tags": [
+        "calgary",
+        "web-3d",
+        "open-data"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "github-api",
+        "confidence": "high",
+        "notes": "Verified via GitHub API and README."
+      },
+      "provenance": {
+        "discovered_via": "github",
+        "added_by": "antigravity-agent",
+        "added_date": "2026-12-28"
+      },
+      "collection": "alberta-calgary-edmonton-3d",
+      "collection_name": "Alberta, Calgary & Edmonton 3D Index",
+      "jurisdiction": "AB",
+      "city": "Calgary",
+      "category_name": "Interactive 3D Web Maps & Viewers",
+      "dimension": "3d-spatial"
+    },
+    {
+      "id": "calgary-plus-15-bridges",
+      "name": "Calgary Plus 15 Bridges Dataset",
+      "category": "transit-plus15-infrastructure",
+      "entry_type": [
+        "dataset"
+      ],
+      "url": "https://data.calgary.ca/Transportation-Transit/Plus-15-Bridges/fu7z-c7ar",
+      "summary": "Authoritative City of Calgary dataset cataloging the elevated enclosed pedestrian bridges spanning streets across downtown Calgary's Plus 15 network.",
+      "creators": [
+        "City of Calgary"
+      ],
+      "last_updated": "2026-12-01",
+      "coverage": {
+        "scope": "downtown-calgary"
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "plus-15",
+        "bridges",
+        "calgary",
+        "downtown"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "Verified via Socrata view API and HTTP 200 page check."
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "antigravity-agent",
+        "added_date": "2026-12-28"
+      },
+      "collection": "alberta-calgary-edmonton-3d",
+      "collection_name": "Alberta, Calgary & Edmonton 3D Index",
+      "jurisdiction": "AB",
+      "city": "Calgary",
+      "category_name": "Transit, Plus 15 & Civic Infrastructure",
+      "dimension": "civic-transit"
+    },
+    {
+      "id": "calgary-plus-15-network",
+      "name": "Calgary Plus 15 Skywalk Network Dataset",
+      "category": "transit-plus15-infrastructure",
+      "entry_type": [
+        "dataset"
+      ],
+      "url": "https://data.calgary.ca/Transportation-Transit/Plus-15/3u3x-hrc7",
+      "related_urls": [
+        {
+          "label": "City of Calgary Plus 15 Guide",
+          "url": "https://www.calgary.ca/bike-walk-roll/plus-15-network.html"
+        }
+      ],
+      "summary": "Official geospatial dataset mapping Calgary's elevated, climate-controlled Plus 15 downtown pedestrian skywalk walkways.",
+      "creators": [
+        "City of Calgary"
+      ],
+      "last_updated": "2026-12-01",
+      "coverage": {
+        "scope": "downtown-calgary"
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "plus-15",
+        "skywalk",
+        "calgary",
+        "pedestrian"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "Verified via Socrata view API and HTTP 200 page check."
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "antigravity-agent",
+        "added_date": "2026-12-28"
+      },
+      "collection": "alberta-calgary-edmonton-3d",
+      "collection_name": "Alberta, Calgary & Edmonton 3D Index",
+      "jurisdiction": "AB",
+      "city": "Calgary",
+      "category_name": "Transit, Plus 15 & Civic Infrastructure",
+      "dimension": "civic-transit"
+    },
+    {
+      "id": "calgary-mc-minecraft-converter",
+      "name": "calgary-mc — Calgary 3D Buildings to Minecraft Schematics",
+      "category": "games-virtual-worlds",
+      "entry_type": [
+        "tool-library",
+        "game-world",
+        "source-code"
+      ],
+      "url": "https://github.com/gavmor/calgary-mc",
+      "summary": "MIT-licensed Python utility that fetches City of Calgary open 3D building data, extrudes each footprint to roof height at 1 block = 1 m, and exports Sponge Schematic v3 (.schem) files for WorldEdit.",
+      "creators": [
+        "gavmor"
+      ],
+      "last_updated": "2026-12-07",
+      "coverage": {
+        "scope": "city-of-calgary"
+      },
+      "access": "free-open",
+      "status": "active",
+      "license": "MIT",
+      "open_source": true,
+      "tech_stack": [
+        "Python"
+      ],
+      "formats": [
+        "SCHEM"
+      ],
+      "data_sources": [
+        "City of Calgary 3D Buildings"
+      ],
+      "tags": [
+        "calgary",
+        "minecraft",
+        "schematic",
+        "converter"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "github-api",
+        "confidence": "high",
+        "notes": "Verified via GitHub API and README."
+      },
+      "provenance": {
+        "discovered_via": "github",
+        "added_by": "antigravity-agent",
+        "added_date": "2026-12-28"
+      },
+      "collection": "alberta-calgary-edmonton-3d",
+      "collection_name": "Alberta, Calgary & Edmonton 3D Index",
+      "jurisdiction": "AB",
+      "city": "Calgary",
+      "category_name": "Games, Flight Sims & Virtual Worlds",
+      "dimension": "culture-community"
+    },
+    {
+      "id": "cities-skylines-calgary-s200",
+      "name": "Cities: Skylines — Calgary Siemens S200 LRV",
+      "category": "games-virtual-worlds",
+      "entry_type": [
+        "game-world"
+      ],
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=1179762647",
+      "summary": "Steam Workshop 3D transit asset modeling Calgary Transit's Siemens S200 CTrain light rail vehicle for Cities: Skylines.",
+      "creators": [
+        "Steam Workshop Creator"
+      ],
+      "coverage": {
+        "scope": "city-of-calgary"
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "cities-skylines",
+        "calgary",
+        "ctrain",
+        "transit"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "HTTP 200 verified; title Steam Workshop::Calgary Siemens S200 (Train)."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "antigravity-agent",
+        "added_date": "2026-12-28"
+      },
+      "collection": "alberta-calgary-edmonton-3d",
+      "collection_name": "Alberta, Calgary & Edmonton 3D Index",
+      "jurisdiction": "AB",
+      "city": "Calgary",
+      "category_name": "Games, Flight Sims & Virtual Worlds",
+      "dimension": "culture-community"
+    },
+    {
+      "id": "calgary-3d-buildings-citywide",
+      "name": "City of Calgary 3D Buildings — Citywide",
+      "category": "official-open-data",
+      "entry_type": [
+        "dataset",
+        "mesh-model"
+      ],
+      "url": "https://data.calgary.ca/Base-Maps/3D-Buildings-Citywide/cchr-krqg",
+      "summary": "Citywide LiDAR-derived 3D building dataset covering structures over 16 m² across Calgary (including homes, commercial towers, garages, and Plus 15 elements) modeled with best-fit roof planes.",
+      "creators": [
+        "City of Calgary"
+      ],
+      "last_updated": "2026-12-18",
+      "coverage": {
+        "scope": "city-of-calgary"
+      },
+      "access": "free-open",
+      "status": "active",
+      "formats": [
+        "FileGDB",
+        "CAD"
+      ],
+      "data_sources": [
+        "City of Calgary aerial LiDAR (2018, 2020 updates)"
+      ],
+      "key_metrics": "NAD83 Alberta 3TM 114W (EPSG:3776); roofs >= 16 m² and features >= 9 m²",
+      "tags": [
+        "calgary",
+        "3d-buildings",
+        "lidar",
+        "open-data"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "Verified via Socrata Catalog API and HTTP 200 page check."
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "antigravity-agent",
+        "added_date": "2026-12-28"
+      },
+      "collection": "alberta-calgary-edmonton-3d",
+      "collection_name": "Alberta, Calgary & Edmonton 3D Index",
+      "jurisdiction": "AB",
+      "city": "Calgary",
+      "category_name": "Official & Open Geospatial Data",
+      "dimension": "geospatial-maps"
+    },
+    {
+      "id": "calgary-dem-ascii-2m",
+      "name": "City of Calgary Digital Elevation Model (DEM) — ASCII 2m",
+      "category": "official-open-data",
+      "entry_type": [
+        "dataset"
+      ],
+      "url": "https://data.calgary.ca/Base-Maps/Digital-Elevation-Model-DEM-ASCII-2m/eink-tu9p",
+      "summary": "Bare-earth 2-metre resolution Digital Elevation Model of Calgary ground surface topography derived from aerial LiDAR for 3D spatial analysis, slope modeling, and terrain rendering.",
+      "creators": [
+        "City of Calgary"
+      ],
+      "last_updated": "2020-12-14",
+      "coverage": {
+        "scope": "city-of-calgary"
+      },
+      "access": "free-open",
+      "status": "active",
+      "formats": [
+        "ASCII"
+      ],
+      "data_sources": [
+        "City of Calgary aerial LiDAR"
+      ],
+      "key_metrics": "2 m bare-earth raster grid",
+      "tags": [
+        "calgary",
+        "dem",
+        "lidar",
+        "elevation"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "Verified via Socrata view API and HTTP 200 page check."
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "antigravity-agent",
+        "added_date": "2026-12-28"
+      },
+      "collection": "alberta-calgary-edmonton-3d",
+      "collection_name": "Alberta, Calgary & Edmonton 3D Index",
+      "jurisdiction": "AB",
+      "city": "Calgary",
+      "category_name": "Official & Open Geospatial Data",
+      "dimension": "geospatial-maps"
+    },
+    {
+      "id": "calgary-map-gallery",
+      "name": "City of Calgary Map Gallery",
+      "category": "interactive-web-maps",
+      "entry_type": [
+        "platform",
+        "web-app"
+      ],
+      "url": "https://mapgallery.calgary.ca/",
+      "summary": "Official City of Calgary interactive ArcGIS Hub map gallery hosting public municipal mapping applications across base maps, transit, planning, and civic infrastructure.",
+      "creators": [
+        "City of Calgary"
+      ],
+      "coverage": {
+        "scope": "city-of-calgary"
+      },
+      "access": "free-open",
+      "status": "active",
+      "tech_stack": [
+        "ArcGIS Hub"
+      ],
+      "tags": [
+        "calgary",
+        "arcgis",
+        "map-gallery"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "HTTP 200 verified at mapgallery.calgary.ca."
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "antigravity-agent",
+        "added_date": "2026-12-28"
+      },
+      "collection": "alberta-calgary-edmonton-3d",
+      "collection_name": "Alberta, Calgary & Edmonton 3D Index",
+      "jurisdiction": "AB",
+      "city": "Calgary",
+      "category_name": "Interactive 3D Web Maps & Viewers",
+      "dimension": "3d-spatial"
+    },
+    {
+      "id": "calgary-residential-solar-pv-potential",
+      "name": "City of Calgary Residential Solar PV Potential",
+      "category": "official-open-data",
+      "entry_type": [
+        "dataset"
+      ],
+      "url": "https://data.calgary.ca/Environment/Residential-Solar-Photovoltaic-PV-System-Potential/k85e-i265",
+      "summary": "LiDAR-informed municipal dataset estimating rooftop solar photovoltaic potential across Calgary residential properties.",
+      "creators": [
+        "City of Calgary"
+      ],
+      "last_updated": "2025-06-02",
+      "coverage": {
+        "scope": "city-of-calgary"
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "calgary",
+        "solar",
+        "rooftops",
+        "lidar"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "Verified via Socrata Catalog API and HTTP 200 page check."
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "antigravity-agent",
+        "added_date": "2026-12-28"
+      },
+      "collection": "alberta-calgary-edmonton-3d",
+      "collection_name": "Alberta, Calgary & Edmonton 3D Index",
+      "jurisdiction": "AB",
+      "city": "Calgary",
+      "category_name": "Official & Open Geospatial Data",
+      "dimension": "geospatial-maps"
+    },
+    {
+      "id": "edmonton-lidar-2019-bare-earth",
+      "name": "City of Edmonton 2019 LiDAR — Bare Earth",
+      "category": "official-open-data",
+      "city": "Edmonton",
+      "entry_type": [
+        "dataset",
+        "point-cloud"
+      ],
+      "url": "https://data.edmonton.ca/dataset/2019-Lidar-Bare-Earth/8tsc-dykz/about_data",
+      "summary": "Historical 2019 bare-earth LiDAR acquisition covering Edmonton corporate limits plus a 200 m buffer, supporting multi-year river-valley slope and flood modeling comparisons.",
+      "creators": [
+        "City of Edmonton"
+      ],
+      "year_published": 2019,
+      "last_updated": "2025-05-23",
+      "coverage": {
+        "scope": "edmonton-river-valley"
+      },
+      "access": "free-open",
+      "status": "static-snapshot",
+      "key_metrics": "816 km² coverage (Sept 4–13, 2019)",
+      "tags": [
+        "edmonton",
+        "lidar",
+        "2019",
+        "bare-earth"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "Verified via Socrata view API and HTTP 200 page check."
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "antigravity-agent",
+        "added_date": "2026-12-28"
+      },
+      "collection": "alberta-calgary-edmonton-3d",
+      "collection_name": "Alberta, Calgary & Edmonton 3D Index",
+      "jurisdiction": "AB",
+      "category_name": "Official & Open Geospatial Data",
+      "dimension": "geospatial-maps"
+    },
+    {
+      "id": "edmonton-lidar-2019-full-feature",
+      "name": "City of Edmonton 2019 LiDAR — Full Feature",
+      "category": "official-open-data",
+      "city": "Edmonton",
+      "entry_type": [
+        "dataset",
+        "point-cloud"
+      ],
+      "url": "https://data.edmonton.ca/dataset/2019-Lidar-Full-Feature/bf5f-8bzd",
+      "summary": "Historical 2019 full-feature aerial LiDAR point cloud covering Edmonton corporate limits plus a 200 m buffer, collected across 5 flight missions in September 2019.",
+      "creators": [
+        "City of Edmonton"
+      ],
+      "year_published": 2019,
+      "last_updated": "2025-05-23",
+      "coverage": {
+        "scope": "city-of-edmonton"
+      },
+      "access": "free-open",
+      "status": "static-snapshot",
+      "key_metrics": "816 km² coverage (Sept 4–13, 2019; 5 flight missions)",
+      "tags": [
+        "edmonton",
+        "lidar",
+        "2019",
+        "full-feature"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "Verified via Socrata view API and HTTP 200 page check."
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "antigravity-agent",
+        "added_date": "2026-12-28"
+      },
+      "collection": "alberta-calgary-edmonton-3d",
+      "collection_name": "Alberta, Calgary & Edmonton 3D Index",
+      "jurisdiction": "AB",
+      "category_name": "Official & Open Geospatial Data",
+      "dimension": "geospatial-maps"
+    },
+    {
+      "id": "edmonton-lidar-2025-bare-earth",
+      "name": "City of Edmonton 2025 LiDAR — Bare Earth",
+      "category": "official-open-data",
+      "city": "Edmonton",
+      "entry_type": [
+        "dataset",
+        "point-cloud"
+      ],
+      "url": "https://data.edmonton.ca/dataset/2025-Lidar-Bare-Earth/i85g-8mg6/about_data",
+      "summary": "Bare-earth ground-classified LiDAR dataset captured June 29–30, 2025 across Edmonton plus a 100 m buffer, ideal for high-resolution terrain and North Saskatchewan River Valley analysis.",
+      "creators": [
+        "City of Edmonton"
+      ],
+      "year_published": 2025,
+      "last_updated": "2026-06-12",
+      "coverage": {
+        "scope": "edmonton-river-valley"
+      },
+      "access": "free-open",
+      "status": "active",
+      "key_metrics": "859.6 km² coverage (municipal boundary + 100 m buffer)",
+      "tags": [
+        "edmonton",
+        "lidar",
+        "2025",
+        "bare-earth"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "Verified via Socrata view API and HTTP 200 page check."
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "antigravity-agent",
+        "added_date": "2026-12-28"
+      },
+      "collection": "alberta-calgary-edmonton-3d",
+      "collection_name": "Alberta, Calgary & Edmonton 3D Index",
+      "jurisdiction": "AB",
+      "category_name": "Official & Open Geospatial Data",
+      "dimension": "geospatial-maps"
+    },
+    {
+      "id": "edmonton-lidar-2025-full-feature",
+      "name": "City of Edmonton 2025 LiDAR — Full Feature",
+      "category": "official-open-data",
+      "city": "Edmonton",
+      "entry_type": [
+        "dataset",
+        "point-cloud"
+      ],
+      "url": "https://data.edmonton.ca/dataset/2025-Lidar-Full-Feature/sz3i-y5ze",
+      "summary": "Full-feature municipal LiDAR dataset captured June 29–30, 2025 across Edmonton plus a 100 m buffer under maximum foliage conditions for canopy, river valley, and building modeling.",
+      "creators": [
+        "City of Edmonton"
+      ],
+      "year_published": 2025,
+      "last_updated": "2026-06-12",
+      "coverage": {
+        "scope": "city-of-edmonton"
+      },
+      "access": "free-open",
+      "status": "active",
+      "key_metrics": "859.6 km² coverage; captured in 2 flight missions (June 2025)",
+      "tags": [
+        "edmonton",
+        "lidar",
+        "2025",
+        "full-feature"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "Verified via Socrata view API and HTTP 200 page check."
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "antigravity-agent",
+        "added_date": "2026-12-28"
+      },
+      "collection": "alberta-calgary-edmonton-3d",
+      "collection_name": "Alberta, Calgary & Edmonton 3D Index",
+      "jurisdiction": "AB",
+      "category_name": "Official & Open Geospatial Data",
+      "dimension": "geospatial-maps"
+    },
+    {
+      "id": "edmonton-3d-buildings",
+      "name": "City of Edmonton 3D Buildings",
+      "category": "official-open-data",
+      "city": "Edmonton",
+      "entry_type": [
+        "dataset",
+        "mesh-model"
+      ],
+      "url": "https://data.edmonton.ca/dataset/3D-Buildings/78sz-qcfr/about_data",
+      "summary": "Static 3D building vector model of Edmonton derived from 2019 municipal building rooflines and 2019 aerial LiDAR elevation data.",
+      "creators": [
+        "City of Edmonton"
+      ],
+      "year_published": 2019,
+      "last_updated": "2023-05-25",
+      "coverage": {
+        "scope": "city-of-edmonton"
+      },
+      "access": "free-open",
+      "status": "static-snapshot",
+      "data_sources": [
+        "City of Edmonton Rooflines 2019",
+        "City of Edmonton 2019 LiDAR"
+      ],
+      "tags": [
+        "edmonton",
+        "3d-buildings",
+        "lidar",
+        "open-data"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "Verified via Socrata view API and HTTP 200 page check."
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "antigravity-agent",
+        "added_date": "2026-12-28"
+      },
+      "collection": "alberta-calgary-edmonton-3d",
+      "collection_name": "Alberta, Calgary & Edmonton 3D Index",
+      "jurisdiction": "AB",
+      "category_name": "Official & Open Geospatial Data",
+      "dimension": "geospatial-maps"
+    },
+    {
+      "id": "calgary-3d-zoning-dashboard",
+      "name": "Downtown Calgary 3D Zoning Map",
+      "category": "interactive-web-maps",
+      "entry_type": [
+        "web-app",
+        "source-code"
+      ],
+      "url": "https://github.com/longboi1875/Calgary_3D_Dashboard",
+      "summary": "Open-source Python-backed 3D zoning dashboard exploring land-use parcels in downtown Calgary.",
+      "creators": [
+        "longboi1875"
+      ],
+      "last_updated": "2025-05-29",
+      "coverage": {
+        "scope": "downtown-calgary"
+      },
+      "access": "free-open",
+      "status": "active",
+      "open_source": true,
+      "tech_stack": [
+        "Python"
+      ],
+      "key_metrics": "1 GitHub star",
+      "tags": [
+        "calgary",
+        "zoning",
+        "dashboard"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "github-api",
+        "confidence": "high",
+        "notes": "Verified via GitHub API."
+      },
+      "provenance": {
+        "discovered_via": "github",
+        "added_by": "antigravity-agent",
+        "added_date": "2026-12-28"
+      },
+      "collection": "alberta-calgary-edmonton-3d",
+      "collection_name": "Alberta, Calgary & Edmonton 3D Index",
+      "jurisdiction": "AB",
+      "city": "Calgary",
+      "category_name": "Interactive 3D Web Maps & Viewers",
+      "dimension": "3d-spatial"
+    },
+    {
+      "id": "edmonton-3d-lidar-viewer",
+      "name": "Edmonton 3D LiDAR Viewer (CesiumJS)",
+      "category": "interactive-web-maps",
+      "city": "Edmonton",
+      "entry_type": [
+        "web-app",
+        "source-code"
+      ],
+      "url": "https://github.com/Tphambolio/edmonton-3d-lidar-viewer",
+      "demo_url": "https://tphambolio.github.io/edmonton-3d-lidar-viewer/",
+      "summary": "Interactive MIT-licensed 3D CesiumJS viewer for Edmonton combining terrain, building extrusion from the City's Open Data API, and LiDAR-derived tree canopy meshes.",
+      "creators": [
+        "Tphambolio"
+      ],
+      "last_updated": "2026-03-18",
+      "coverage": {
+        "scope": "city-of-edmonton"
+      },
+      "access": "free-open",
+      "status": "active",
+      "license": "MIT",
+      "open_source": true,
+      "tech_stack": [
+        "CesiumJS",
+        "JavaScript"
+      ],
+      "data_sources": [
+        "City of Edmonton Open Data API",
+        "City of Edmonton LiDAR"
+      ],
+      "tags": [
+        "edmonton",
+        "cesiumjs",
+        "lidar",
+        "canopy"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "github-api",
+        "confidence": "high",
+        "notes": "GitHub API and live demo HTTP 200 verified."
+      },
+      "provenance": {
+        "discovered_via": "github",
+        "added_by": "antigravity-agent",
+        "added_date": "2026-12-28"
+      },
+      "collection": "alberta-calgary-edmonton-3d",
+      "collection_name": "Alberta, Calgary & Edmonton 3D Index",
+      "jurisdiction": "AB",
+      "category_name": "Interactive 3D Web Maps & Viewers",
+      "dimension": "3d-spatial"
+    },
+    {
+      "id": "edmonton-flood-mitigation-strategy",
+      "name": "Edmonton City-Wide Flood Mitigation Strategy",
+      "category": "simulations",
+      "city": "Edmonton",
+      "entry_type": [
+        "web-app",
+        "simulation"
+      ],
+      "url": "https://data.edmonton.ca/stories/s/suej-ppxq",
+      "summary": "Official City of Edmonton Open Data story documenting municipal flood mitigation planning, terrain analysis, and stormwater resilience across Edmonton.",
+      "creators": [
+        "City of Edmonton"
+      ],
+      "last_updated": "2025-05-20",
+      "coverage": {
+        "scope": "city-of-edmonton"
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "edmonton",
+        "flood",
+        "stormwater",
+        "open-data"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "Verified via Socrata Catalog API and HTTP 200 page check."
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "antigravity-agent",
+        "added_date": "2026-12-28"
+      },
+      "collection": "alberta-calgary-edmonton-3d",
+      "collection_name": "Alberta, Calgary & Edmonton 3D Index",
+      "jurisdiction": "AB",
+      "category_name": "Simulations & Hazard Models",
+      "dimension": "environment-climate"
+    },
+    {
+      "id": "ags-geological-framework",
+      "name": "Geological Framework of Alberta (3D Subsurface Models)",
+      "category": "geology-heritage-fossils",
+      "entry_type": [
+        "dataset",
+        "digital-twin"
+      ],
+      "url": "https://ags.aer.ca/our-science/geological-framework",
+      "summary": "Provincial-scale 3D geological modeling program by the Alberta Geological Survey integrating and analyzing subsurface rock formations, structural horizons, and geoscience data across Alberta.",
+      "creators": [
+        "Alberta Geological Survey",
+        "Alberta Energy Regulator"
+      ],
+      "coverage": {
+        "scope": "alberta-provincial"
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "geology",
+        "3d-framework",
+        "subsurface",
+        "alberta"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "HTTP 200 verified at ags.aer.ca."
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "antigravity-agent",
+        "added_date": "2026-12-28"
+      },
+      "collection": "alberta-calgary-edmonton-3d",
+      "collection_name": "Alberta, Calgary & Edmonton 3D Index",
+      "jurisdiction": "AB",
+      "city": "Calgary",
+      "category_name": "Geology, Paleontology & Heritage 3D",
+      "dimension": "heritage-archives"
+    },
+    {
+      "id": "royal-tyrrell-museum-sketchfab",
+      "name": "Royal Tyrrell Museum of Palaeontology (Sketchfab)",
+      "category": "geology-heritage-fossils",
+      "city": "Drumheller",
+      "entry_type": [
+        "mesh-model",
+        "archive"
+      ],
+      "url": "https://sketchfab.com/royaltyrrell",
+      "summary": "Official Sketchfab collection of Canada's dinosaur museum in Alberta's badlands, publishing interactive 3D scans of fossil specimens and prehistoric material.",
+      "creators": [
+        "Royal Tyrrell Museum of Palaeontology"
+      ],
+      "coverage": {
+        "scope": "badlands-dinosaur-park"
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "dinosaurs",
+        "fossils",
+        "drumheller",
+        "sketchfab"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "HTTP 200 verified in initial check (subsequent 202 bot filter on Sketchfab)."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "antigravity-agent",
+        "added_date": "2026-12-28"
+      },
+      "collection": "alberta-calgary-edmonton-3d",
+      "collection_name": "Alberta, Calgary & Edmonton 3D Index",
+      "jurisdiction": "AB",
+      "category_name": "Geology, Paleontology & Heritage 3D",
+      "dimension": "heritage-archives"
+    },
+    {
+      "id": "ucalgary-seer-lab",
+      "name": "SEER Lab — Urban Digital Twins & XR (University of Calgary)",
+      "category": "digital-twins",
+      "entry_type": [
+        "digital-twin",
+        "platform",
+        "research-paper"
+      ],
+      "url": "https://seriousxr.ca/",
+      "summary": "University of Calgary research lab headed by Dr. Frank Maurer developing urban digital twins, immersive analytics, and cross-reality visualization systems.",
+      "creators": [
+        "University of Calgary",
+        "SEER Lab",
+        "Dr. Frank Maurer"
+      ],
+      "coverage": {
+        "scope": "city-of-calgary"
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "ucalgary",
+        "digital-twin",
+        "xr",
+        "immersive-analytics"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "HTTP 200 verified at seriousxr.ca."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "antigravity-agent",
+        "added_date": "2026-12-28"
+      },
+      "collection": "alberta-calgary-edmonton-3d",
+      "collection_name": "Alberta, Calgary & Edmonton 3D Index",
+      "jurisdiction": "AB",
+      "city": "Calgary",
+      "category_name": "Digital Twins & Research Labs",
+      "dimension": "3d-spatial"
+    },
+    {
+      "id": "sketchfab-calgary-tag",
+      "name": "Sketchfab Calgary 3D Models Gallery",
+      "category": "asset-models-3d-printing",
+      "entry_type": [
+        "mesh-model",
+        "platform"
+      ],
+      "url": "https://sketchfab.com/tags/calgary",
+      "summary": "Community-contributed gallery of interactive 3D models tagged Calgary, including downtown landmarks, venues, and urban architecture.",
+      "creators": [
+        "Sketchfab Community"
+      ],
+      "coverage": {
+        "scope": "city-of-calgary"
+      },
+      "access": "freemium",
+      "status": "active",
+      "tags": [
+        "sketchfab",
+        "3d-assets",
+        "calgary",
+        "landmarks"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "HTTP 200 verified at sketchfab.com/tags/calgary."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "antigravity-agent",
+        "added_date": "2026-12-28"
+      },
+      "collection": "alberta-calgary-edmonton-3d",
+      "collection_name": "Alberta, Calgary & Edmonton 3D Index",
+      "jurisdiction": "AB",
+      "city": "Calgary",
+      "category_name": "Downloadable 3D Assets & Printable Models",
+      "dimension": "3d-spatial"
+    },
+    {
+      "id": "calgary-model-railway-society",
+      "name": "The Calgary Model Railway Society (CMRS)",
+      "category": "physical-scale-models",
+      "entry_type": [
+        "physical-model",
+        "platform"
+      ],
+      "url": "https://www.calgarymodelrailway.ca/",
+      "summary": "Community organization connecting model railway clubs, layouts, and public miniature exhibitions across Calgary and southern Alberta.",
+      "creators": [
+        "Calgary Model Railway Society"
+      ],
+      "coverage": {
+        "scope": "city-of-calgary"
+      },
+      "access": "in-person-ticketed",
+      "status": "active",
+      "tags": [
+        "model-railway",
+        "calgary",
+        "miniatures",
+        "physical-model"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "HTTP 200 verified at calgarymodelrailway.ca."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "antigravity-agent",
+        "added_date": "2026-12-28"
+      },
+      "collection": "alberta-calgary-edmonton-3d",
+      "collection_name": "Alberta, Calgary & Edmonton 3D Index",
+      "jurisdiction": "AB",
+      "city": "Calgary",
+      "category_name": "Physical Scale Models & Clubs",
+      "dimension": "culture-community"
+    }
+  ]
+}

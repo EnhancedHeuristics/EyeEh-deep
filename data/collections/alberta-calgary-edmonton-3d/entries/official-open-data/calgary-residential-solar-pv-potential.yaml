@@ -1,0 +1,29 @@
+id: calgary-residential-solar-pv-potential
+name: City of Calgary Residential Solar PV Potential
+category: official-open-data
+entry_type:
+- dataset
+url: https://data.calgary.ca/Environment/Residential-Solar-Photovoltaic-PV-System-Potential/k85e-i265
+summary: LiDAR-informed municipal dataset estimating rooftop solar photovoltaic potential across Calgary
+  residential properties.
+creators:
+- City of Calgary
+last_updated: '2025-06-02'
+coverage:
+  scope: city-of-calgary
+access: free-open
+status: active
+tags:
+- calgary
+- solar
+- rooftops
+- lidar
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+  notes: Verified via Socrata Catalog API and HTTP 200 page check.
+provenance:
+  discovered_via: open-data-portal
+  added_by: antigravity-agent
+  added_date: '2026-12-28'

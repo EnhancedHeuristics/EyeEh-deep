@@ -1,0 +1,39 @@
+id: pgc-arcticdem
+name: ArcticDEM (Polar Geospatial Center)
+category: elevation-lidar
+entry_type:
+  - dataset
+  - api-tiles
+url: https://www.pgc.umn.edu/data/arcticdem/
+related_urls:
+  - label: AWS Open Data Registry
+    url: https://registry.opendata.aws/pgc-arcticdem/
+  - label: PGC Dynamic STAC API
+    url: https://stac.pgc.umn.edu/api/v1/
+summary: High-resolution, high-quality digital surface models of the Arctic produced from optical stereo imagery by the Polar Geospatial Center, covering all of Canada north of 60 degrees latitude via STAC and AWS.
+creators:
+  - Polar Geospatial Center, University of Minnesota
+coverage:
+  scope: arctic-northern
+  area_notes: Northern Canada including Yukon, NWT, Nunavut, and Arctic islands.
+access: free-open
+status: active
+formats:
+  - GeoTIFF
+  - COG
+  - STAC
+tags:
+  - arcticdem
+  - arctic
+  - dsm
+  - stac
+  - northern-canada
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+  notes: Verified HTTP 200 on PGC portal, AWS registry, and STAC API.
+provenance:
+  discovered_via: web-search
+  added_by: col-national-on
+  added_date: '2026-12-28'

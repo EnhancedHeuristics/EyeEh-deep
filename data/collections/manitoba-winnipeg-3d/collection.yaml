@@ -1,0 +1,30 @@
+id: manitoba-winnipeg-3d
+name: Manitoba & Winnipeg 3D, Geospatial & Heritage Index
+name_fr: Index 3D, géospatial et patrimonial du Manitoba et de Winnipeg
+summary: Curated, schema-validated index of Winnipeg 3D building heights, LiDAR point clouds, aerial photogrammetry, transit GTFS/APIs, walkways, Data MB, Brandon open government, Red River flood monitoring, Manitoba heritage archives, and civic media.
+summary_fr: Répertoire organisé et validé par schéma des modèles 3D de bâtiments de Winnipeg, nuages de points LiDAR, photogrammétrie aérienne, GTFS/API de transport, passerelles, Data MB, Brandon, suivi des crues de la rivière Rouge et patrimoine manitobain.
+jurisdiction: MB
+city: Winnipeg
+dimensions:
+  - 3d-spatial
+  - geospatial-maps
+  - civic-transit
+  - heritage-archives
+  - environment-climate
+  - culture-community
+status: active
+coverage_scopes:
+  - winnipeg-city
+  - brandon-city
+  - red-river-valley
+  - manitoba-provincial
+maintainer: TitanHold / EyeEh-deep
+roadmap_doc: docs/ROADMAP.md
+created_date: '2026-12-28'
+tags:
+  - manitoba
+  - winnipeg
+  - brandon
+  - 3d-models
+  - lidar
+  - red-river

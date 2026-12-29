@@ -1,0 +1,32 @@
+id: inuit-siku-atlas
+name: Inuit Siku Atlas (Atlas of Inuit Sea Ice Knowledge & Use)
+category: heritage-archives-place-names
+entry_type:
+- web-app
+- archive
+url: https://sikuatlas.ca/index.html
+summary: Interactive Nunaliit-built atlas documenting Inuit sea-ice knowledge, Inuktitut ice terminology,
+  travel routes, and oral histories across Baffin Island communities in Nunavut.
+creators:
+- Carleton University — GCRC
+- Inuit Community Partners
+coverage:
+  scope: baffin-qikiqtaaluk
+  area_notes: Baffin Island communities including Cape Dorset (Kinngait), Igloolik, and Pangnirtung.
+access: free-open
+status: active
+tags:
+- nunavut
+- siku
+- sea-ice
+- inuit
+- nunaliit
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+  notes: HTTP 200 confirmed directly; built with Nunaliit (requires JavaScript in browser).
+provenance:
+  discovered_via: web-search
+  added_by: col-north-agent
+  added_date: '2026-12-28'

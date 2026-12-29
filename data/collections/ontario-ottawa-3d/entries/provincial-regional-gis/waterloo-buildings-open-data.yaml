@@ -1,0 +1,34 @@
+id: waterloo-buildings-open-data
+name: City of Waterloo - Building Footprints
+category: provincial-regional-gis
+city: Waterloo
+entry_type:
+  - dataset
+url: https://data.waterloo.ca/datasets/f32d5f6f5fb54ced93ee47eb468bcc59/about
+related_urls:
+  - label: Region of Waterloo Open Data Portal
+    url: https://rowopendata-rmw.opendata.arcgis.com/
+summary: Municipal building footprint feature service published on the City of Waterloo Open Data portal, complemented by regional framework GIS layers from the Region of Waterloo.
+creators:
+  - City of Waterloo
+coverage:
+  scope: waterloo-region
+access: free-open
+status: active
+formats:
+  - FeatureServer
+tags:
+  - waterloo
+  - buildings
+  - footprints
+  - gis
+  - open-data
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+  notes: Verified HTTP 200 on Waterloo dataset page and Region of Waterloo portal.
+provenance:
+  discovered_via: open-data-portal
+  added_by: col-national-on
+  added_date: '2026-12-28'

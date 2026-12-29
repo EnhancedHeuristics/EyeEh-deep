@@ -1,0 +1,28 @@
+id: curbcut-spatial-insights
+name: Curbcut (Urban Spatial Insights Platform)
+category: interactive-web-maps
+entry_type:
+- platform
+- web-app
+url: https://curbcut.ca/
+summary: Montréal-born spatial analytics and interactive mapping platform originating from McGill University research that turns housing, demographic, transit, and urban-heat datasets into accessible maps.
+creators:
+- Curbcut (McGill University origin)
+coverage:
+  scope: montreal-island
+  area_notes: Strong Montréal and Québec urban indicator coverage alongside broader municipal studies.
+access: free-open
+status: active
+tags:
+- montreal
+- mcgill
+- spatial-analytics
+- urban-planning
+last_verified: "2026-12-28"
+verification:
+  method: fetched-page
+  confidence: high
+provenance:
+  discovered_via: web-search
+  added_by: antigravity-agent
+  added_date: "2026-12-28"

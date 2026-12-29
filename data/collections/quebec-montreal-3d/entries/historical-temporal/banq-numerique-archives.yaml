@@ -1,0 +1,28 @@
+id: banq-numerique-archives
+name: BAnQ numérique — Cartes, plans et archives patrimoniales
+category: historical-temporal
+entry_type:
+- archive
+- platform
+url: https://numerique.banq.qc.ca/
+summary: Digital heritage portal of Bibliothèque et Archives nationales du Québec (BAnQ) hosting digitized historical maps, fire-insurance plans, aerial photography, postcards, and archival records documenting Québec and Montréal.
+creators:
+- Bibliothèque et Archives nationales du Québec (BAnQ)
+coverage:
+  scope: quebec-provincial
+access: free-open
+status: active
+tags:
+- quebec
+- banq
+- archives
+- historical-maps
+- heritage
+last_verified: "2026-12-28"
+verification:
+  method: fetched-page
+  confidence: high
+provenance:
+  discovered_via: web-search
+  added_by: antigravity-agent
+  added_date: "2026-12-28"

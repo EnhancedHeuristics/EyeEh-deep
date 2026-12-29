@@ -1,0 +1,46 @@
+categories:
+  - id: provincial-municipal-gis
+    name: Provincial & Municipal Geospatial Data
+    name_fr: Données géospatiales provinciales et municipales
+    short_name: GIS & Open Data
+    short_name_fr: SIG et données
+    dimension: geospatial-maps
+    description: Authoritative Saskatchewan provincial hubs, geological atlases, and City of Regina and City of Saskatoon open data, LiDAR contours, and building footprint layers.
+    description_fr: Portails provinciaux officiels de la Saskatchewan, atlas géologiques et couches de données ouvertes, courbes LiDAR et empreintes de bâtiments de Regina et Saskatoon.
+    order: 1
+  - id: spatial-research-3d
+    name: Academic Spatial Research & 3D Labs
+    name_fr: Recherche spatiale universitaire et laboratoires 3D
+    short_name: Spatial & 3D Labs
+    short_name_fr: Labos spatiaux 3D
+    dimension: 3d-spatial
+    description: University of Saskatchewan geospatial intelligence, urban digital-twin research groups, and curated institutional research data collections.
+    description_fr: Groupes de recherche en intelligence géospatiale et jumeaux numériques urbains de l'Université de la Saskatchewan et dépôts de données scientifiques.
+    order: 2
+  - id: hydrology-flood-soils
+    name: Hydrology, Flood Mapping & Agricultural Soils
+    name_fr: Hydrologie, inondations et sols agricoles
+    short_name: Water & Soils
+    short_name_fr: Eau et sols
+    dimension: environment-climate
+    description: Water Security Agency spatial portals, provincial flood mapping programs, and Saskatchewan agricultural soil survey GIS maps.
+    description_fr: Portails spatiaux de la Water Security Agency, programmes provinciaux de cartographie des inondations et cartes SIG des sols agricoles de la Saskatchewan.
+    order: 3
+  - id: transit-civic-tech
+    name: Transit Feeds & Civic Tech
+    name_fr: Flux de transport collectif et technologie civique
+    short_name: Transit & Civic
+    short_name_fr: Transport et civique
+    dimension: civic-transit
+    description: Open GTFS transit schedule feeds, live bus map tools, and open-source civic mapping projects for Regina and Saskatoon.
+    description_fr: Flux horaires GTFS ouverts, cartes d'autobus en direct et projets cartographiques civiques libres pour Regina et Saskatoon.
+    order: 4
+  - id: heritage-archives
+    name: Provincial Heritage, Museums & Archives
+    name_fr: Patrimoine provincial, musées et archives
+    short_name: Heritage & Archives
+    short_name_fr: Patrimoine et archives
+    dimension: heritage-archives
+    description: Provincial archives, municipal heritage property registers, museum artifact collections, and university digital repositories documenting Saskatchewan history.
+    description_fr: Archives provinciales, registres municipaux des biens patrimoniaux, collections muséales et dépôts numériques universitaires documentant l'histoire de la Saskatchewan.
+    order: 5

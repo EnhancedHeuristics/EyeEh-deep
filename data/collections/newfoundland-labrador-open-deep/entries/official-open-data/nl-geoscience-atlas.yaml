@@ -1,0 +1,29 @@
+id: nl-geoscience-atlas
+name: Newfoundland and Labrador GeoScience Atlas
+category: official-open-data
+entry_type:
+- web-app
+- dataset
+url: https://geoatlas.gov.nl.ca/Default.htm
+summary: Interactive provincial geological mapping application maintained by the Geological Survey Division
+  for exploring geology, mineral, and geophysical datasets.
+creators:
+- Government of Newfoundland and Labrador — Geological Survey
+coverage:
+  scope: nl-provincial
+access: free-open
+status: active
+tags:
+- geoscience
+- geology
+- atlas
+- gis
+- newfoundland
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+provenance:
+  discovered_via: open-data-portal
+  added_by: antigravity-agent
+  added_date: '2026-12-28'

@@ -1,0 +1,31 @@
+id: ns-archives-historical-maps
+name: Nova Scotia Archives — Historical Maps
+category: heritage-museums-archives
+entry_type:
+- archive
+- platform
+url: https://archives.novascotia.ca/maps/
+related_urls:
+- label: Nova Scotia Archives Portal
+  url: https://archives.novascotia.ca/
+summary: Online archival collection of historical maps, township plans, and cartographic records documenting
+  Nova Scotia's communities and coastline.
+creators:
+- Nova Scotia Archives
+coverage:
+  scope: nova-scotia-provincial
+access: free-open
+status: active
+tags:
+- archives
+- historical-maps
+- heritage
+- nova-scotia
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+provenance:
+  discovered_via: web-search
+  added_by: antigravity-agent
+  added_date: '2026-12-28'

@@ -1,0 +1,27 @@
+id: cities-skylines-montreal-vanilla
+name: "Cities: Skylines — Montreal (Steam Workshop Map)"
+category: games-virtual-worlds
+entry_type:
+- game-world
+url: https://steamcommunity.com/sharedfiles/filedetails/?id=2832680794
+summary: "Community-built Cities: Skylines Steam Workshop map recreating the Island of Montréal, Mount Royal, and the St. Lawrence River topography for urban simulation and virtual city-building."
+creators:
+- Steam Workshop Community
+coverage:
+  scope: greater-montreal
+access: free-open
+status: active
+tags:
+- montreal
+- cities-skylines
+- steam-workshop
+- game-world
+last_verified: "2026-12-28"
+verification:
+  method: fetched-page
+  confidence: medium
+provenance:
+  discovered_via: web-search
+  added_by: antigravity-agent
+  added_date: "2026-12-28"
+notes: "Requires the base Cities: Skylines game on Steam."

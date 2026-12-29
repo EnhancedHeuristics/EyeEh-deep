@@ -1,0 +1,32 @@
+id: pei-gis-hosted-services
+name: PEI Hosted Geospatial Feature Services
+category: official-open-data
+entry_type:
+- api-tiles
+- dataset
+url: https://gis.princeedwardisland.ca/server/rest/services/Hosted/
+summary: Hosted ArcGIS REST feature services folder serving provincial datasets including 2020 forest
+  and environmental inventory layers.
+creators:
+- Government of Prince Edward Island
+coverage:
+  scope: pei-provincial
+access: free-open
+status: active
+formats:
+- ArcGIS REST
+- FeatureServer
+tags:
+- pei
+- featureserver
+- arcgis
+- efi2020
+- gis
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+provenance:
+  discovered_via: open-data-portal
+  added_by: antigravity-agent
+  added_date: '2026-12-28'

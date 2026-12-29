@@ -1,0 +1,31 @@
+id: yukon-snow-surveys-water-supply
+name: Yukon Snow Surveys & Water Supply Forecasts
+category: environment-climate-permafrost
+entry_type:
+- dataset
+- document
+url: https://yukon.ca/en/science-and-natural-resources/water/snow-surveys-and-water-supply-forecasts
+summary: Territorial hydrology program providing seasonal snowpack survey measurements, basin water supply
+  forecasts, and flood preparedness guidance across Yukon watersheds.
+creators:
+- Government of Yukon — Water Resources
+coverage:
+  scope: yukon-territorial
+  area_notes: Major Yukon watersheds and snow monitoring stations.
+access: free-open
+status: active
+tags:
+- yukon
+- hydrology
+- snow-survey
+- water
+- flood
+last_verified: '2026-12-28'
+verification:
+  method: search-snippet
+  confidence: high
+  notes: Canonical redirect target verified during HTTP probe; returned 403 WAF to automated client.
+provenance:
+  discovered_via: web-search
+  added_by: col-north-agent
+  added_date: '2026-12-28'

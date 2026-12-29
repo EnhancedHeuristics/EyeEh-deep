@@ -1,0 +1,31 @@
+id: yukon-wildfires-hub
+name: Yukon Wildfires Hub
+category: environment-climate-permafrost
+entry_type:
+- platform
+- web-app
+url: https://wildfires.service.yukon.ca/
+summary: Official ArcGIS Hub operated by Yukon Wildland Fire Management hosting active wildfire dashboards,
+  spatial applications, fire danger ratings, and seasonal wildfire information.
+creators:
+- Government of Yukon — Wildland Fire Management
+coverage:
+  scope: yukon-territorial
+  area_notes: Territory-wide wildfire monitoring and fire management zones.
+access: free-open
+status: active
+tags:
+- yukon
+- wildfire
+- emergency
+- arcgis
+- monitoring
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+  notes: HTTP 200 confirmed directly; displayed Off-Season Wildfires Hub title during December 2026 check.
+provenance:
+  discovered_via: web-search
+  added_by: col-north-agent
+  added_date: '2026-12-28'

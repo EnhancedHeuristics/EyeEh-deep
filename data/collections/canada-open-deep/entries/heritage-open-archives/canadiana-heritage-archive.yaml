@@ -1,0 +1,32 @@
+id: canadiana-heritage-archive
+name: Canadiana & Heritage Digitized Archives
+category: heritage-open-archives
+entry_type:
+  - archive
+  - platform
+url: https://www.canadiana.ca/
+related_urls:
+  - label: Heritage Collection (CRKN)
+    url: https://heritage.canadiana.ca/
+summary: Digitized early Canadian publications, historical periodicals, manuscripts, maps, and archival microfilm collections maintained by the Canadian Research Knowledge Network (CRKN) for open public research.
+creators:
+  - Canadian Research Knowledge Network (CRKN)
+coverage:
+  scope: pan-canadian
+access: free-open
+status: active
+tags:
+  - canadiana
+  - heritage
+  - archives
+  - maps
+  - digitized
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+  notes: Verified HTTP 200 on canadiana.ca and heritage.canadiana.ca.
+provenance:
+  discovered_via: web-search
+  added_by: col-national-on
+  added_date: '2026-12-28'

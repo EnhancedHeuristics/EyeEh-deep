@@ -1,0 +1,29 @@
+id: halifax-transit-hub
+name: Halifax Transit Routes, Schedules & Ferries
+category: civic-transit-mapping
+entry_type:
+- platform
+- document
+url: https://www.halifax.ca/transportation/halifax-transit
+summary: Official Halifax Transit portal covering regional bus routes, harbour ferry services, schedules,
+  and service alerts across HRM.
+creators:
+- Halifax Regional Municipality — Halifax Transit
+coverage:
+  scope: halifax-regional
+access: free-open
+status: active
+tags:
+- halifax
+- transit
+- ferry
+- bus
+- mobility
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+provenance:
+  discovered_via: web-search
+  added_by: antigravity-agent
+  added_date: '2026-12-28'

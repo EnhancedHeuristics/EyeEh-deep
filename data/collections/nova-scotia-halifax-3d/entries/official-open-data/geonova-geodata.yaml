@@ -1,0 +1,28 @@
+id: geonova-geodata
+name: GeoNOVA GeoData Catalogue
+category: official-open-data
+entry_type:
+- dataset
+- platform
+url: https://geonova.novascotia.ca/geodata
+summary: GeoNOVA catalogue page organizing downloadable provincial topographic, administrative, and elevation
+  data products for Nova Scotia.
+creators:
+- Government of Nova Scotia — GeoNOVA
+coverage:
+  scope: nova-scotia-provincial
+access: free-open
+status: active
+tags:
+- geonova
+- geodata
+- catalogue
+- nova-scotia
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+provenance:
+  discovered_via: open-data-portal
+  added_by: antigravity-agent
+  added_date: '2026-12-28'

@@ -1,0 +1,31 @@
+id: ville-de-montreal-arbres-publics
+name: Ville de Montréal — Arbres publics
+category: official-open-data
+entry_type:
+- dataset
+url: https://www.donneesquebec.ca/recherche/dataset/vmtl-arbres
+summary: Geolocated inventory of public street and park trees managed by the City of Montréal, widely combined with 3D building massing and canopy rasters for urban visualization and climate analysis.
+creators:
+- Ville de Montréal
+coverage:
+  scope: montreal-island
+access: free-open
+status: active
+license: CC-BY-4.0
+formats:
+- CSV
+- PDF
+key_metrics: 6 resource files on Données Québec.
+tags:
+- montreal
+- trees
+- urban-forestry
+- open-data
+last_verified: "2026-12-28"
+verification:
+  method: fetched-page
+  confidence: high
+provenance:
+  discovered_via: open-data-portal
+  added_by: antigravity-agent
+  added_date: "2026-12-28"

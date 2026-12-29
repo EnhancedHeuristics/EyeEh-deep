@@ -1,0 +1,30 @@
+id: nrcan-canada-flood-map-inventory
+name: Canada Flood Map Inventory (CFM)
+category: climate-hydrology
+entry_type:
+  - dataset
+url: https://open.canada.ca/data/en/dataset/a13a2575-5bda-4bfd-a9b1-5bd2dd583f09
+summary: Federal-provincial-territorial inventory compiled by Natural Resources Canada under FHIMP, cataloging completed flood hazard maps and studies across Canada with pointers to underlying regional map sources.
+creators:
+  - Natural Resources Canada (NRCan / FHIMP)
+last_updated: '2026-07-31'
+coverage:
+  scope: pan-canadian
+access: free-open
+status: active
+license: Open Government Licence - Canada
+tags:
+  - nrcan
+  - fhimp
+  - flood-mapping
+  - inventory
+  - hydrology
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+  notes: Verified via Open Canada CKAN API and HTTP 200 dataset page.
+provenance:
+  discovered_via: open-data-portal
+  added_by: col-national-on
+  added_date: '2026-12-28'

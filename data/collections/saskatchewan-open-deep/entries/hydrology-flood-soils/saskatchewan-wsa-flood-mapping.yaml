@@ -1,0 +1,29 @@
+id: saskatchewan-wsa-flood-mapping
+name: WSA Flood Mapping Program
+category: hydrology-flood-soils
+entry_type:
+  - platform
+  - document
+url: https://wsask.ca/irrigation-development/programs-and-funding/flood-mapping-program/
+summary: Provincial flood hazard identification and mapping program documenting flood risk studies and water-level planning across Saskatchewan communities.
+creators:
+  - Saskatchewan Water Security Agency
+coverage:
+  scope: saskatchewan-provincial
+access: free-open
+status: active
+tags:
+  - saskatchewan
+  - flooding
+  - flood-mapping
+  - hydrology
+  - resilience
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+  notes: Verified HTTP 200 redirect from /water-info/flood-mapping/ to the live flood mapping program page.
+provenance:
+  discovered_via: web-search
+  added_by: col-prairies
+  added_date: '2026-12-28'

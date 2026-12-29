@@ -1,0 +1,31 @@
+id: frdr-usask-research-data
+name: USask Research Data Collection (FRDR)
+category: spatial-research-3d
+city: Saskatoon
+entry_type:
+  - archive
+  - dataset
+url: https://www.frdr-dfdr.ca/repo/collection/usask
+summary: Curated institutional research dataset collection hosted on the Federated Research Data Repository for University of Saskatchewan researchers, spanning environmental, spatial, and hydrological datasets.
+creators:
+  - University of Saskatchewan Library
+  - FRDR-DFDR
+coverage:
+  scope: saskatchewan-provincial
+access: free-open
+status: active
+tags:
+  - usask
+  - research-data
+  - frdr
+  - open-science
+  - saskatchewan
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+  notes: Verified HTTP 200 collection landing page 'USask Research Data | FRDR-DFDR'.
+provenance:
+  discovered_via: academic
+  added_by: col-prairies
+  added_date: '2026-12-28'

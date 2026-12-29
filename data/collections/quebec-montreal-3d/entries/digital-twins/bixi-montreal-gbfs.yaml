@@ -1,0 +1,35 @@
+id: bixi-montreal-gbfs
+name: BIXI Montréal — État des stations en temps réel (GBFS)
+category: digital-twins
+entry_type:
+- dataset
+- api-tiles
+url: https://www.donneesquebec.ca/recherche/dataset/vmtl-bixi-etat-des-stations
+related_urls:
+- label: BIXI Open Data Portal
+  url: https://bixi.com/en/open-data/
+summary: Live General Bikeshare Feed Specification (GBFS) stream documenting real-time station locations, bike counts, and dock availability across BIXI Montréal.
+creators:
+- BIXI Montréal
+coverage:
+  scope: greater-montreal
+access: free-open
+status: active
+license: CC-BY-4.0
+formats:
+- GBFS
+- JSON
+tags:
+- montreal
+- bixi
+- gbfs
+- real-time
+- mobility
+last_verified: "2026-12-28"
+verification:
+  method: fetched-page
+  confidence: high
+provenance:
+  discovered_via: open-data-portal
+  added_by: antigravity-agent
+  added_date: "2026-12-28"

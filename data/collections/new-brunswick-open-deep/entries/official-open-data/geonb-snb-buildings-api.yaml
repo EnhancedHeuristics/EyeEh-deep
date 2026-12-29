@@ -1,0 +1,34 @@
+id: geonb-snb-buildings-api
+name: GeoNB SNB Buildings ArcGIS MapServer
+category: official-open-data
+entry_type:
+- api-tiles
+- dataset
+url: https://geonb.snb.ca/arcgis/rest/services/GeoNB_SNB_Buildings/MapServer
+related_urls:
+- label: GeoNB ArcGIS REST Services Root
+  url: https://geonb.snb.ca/arcgis/rest/services/
+summary: Public ArcGIS REST MapServer endpoint publishing Service New Brunswick building footprint layers
+  for integration into desktop GIS and web mapping tools.
+creators:
+- Service New Brunswick — GeoNB
+coverage:
+  scope: new-brunswick-provincial
+access: free-open
+status: active
+formats:
+- ArcGIS REST
+tags:
+- buildings
+- api
+- arcgis
+- rest
+- geonb
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+provenance:
+  discovered_via: open-data-portal
+  added_by: antigravity-agent
+  added_date: '2026-12-28'

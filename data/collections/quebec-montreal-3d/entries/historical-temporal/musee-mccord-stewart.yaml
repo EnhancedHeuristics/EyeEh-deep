@@ -1,0 +1,28 @@
+id: musee-mccord-stewart
+name: McCord Stewart Museum (Musée McCord Stewart)
+category: historical-temporal
+entry_type:
+- archive
+- platform
+url: https://www.musee-mccord-stewart.ca/en/
+summary: Montréal social history museum stewarding the Notman Photographic Archives, historical urban views, maps, and material culture collections documenting Montréal's built heritage across centuries.
+creators:
+- Musée McCord Stewart
+coverage:
+  scope: montreal-island
+access: free-open
+status: active
+tags:
+- montreal
+- museum
+- notman
+- photography
+- heritage
+last_verified: "2026-12-28"
+verification:
+  method: fetched-page
+  confidence: high
+provenance:
+  discovered_via: web-search
+  added_by: antigravity-agent
+  added_date: "2026-12-28"

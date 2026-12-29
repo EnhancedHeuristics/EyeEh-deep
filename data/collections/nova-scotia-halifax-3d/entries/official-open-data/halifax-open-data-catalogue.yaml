@@ -1,0 +1,35 @@
+id: halifax-open-data-catalogue
+name: Halifax Regional Municipality Open Data Catalogue
+category: official-open-data
+entry_type:
+- platform
+- dataset
+url: https://catalogue-hrm.opendata.arcgis.com/
+related_urls:
+- label: HRM Open Data Hub Page
+  url: https://data-hrm.hub.arcgis.com/pages/open-data-catalogue
+summary: Official ArcGIS Hub open data portal for Halifax Regional Municipality hosting municipal GIS
+  layers, transit data, planning boundaries, and contours.
+creators:
+- Halifax Regional Municipality
+coverage:
+  scope: halifax-regional
+  area_notes: Halifax Regional Municipality.
+access: free-open
+status: active
+tech_stack:
+- ArcGIS Hub
+tags:
+- halifax
+- hrm
+- municipal
+- open-data
+- arcgis
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+provenance:
+  discovered_via: open-data-portal
+  added_by: antigravity-agent
+  added_date: '2026-12-28'

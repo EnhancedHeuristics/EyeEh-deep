@@ -1,0 +1,28 @@
+id: cpaws-nl-special-marine-areas
+name: CPAWS-NL Special Marine Areas
+category: marine-ice-environment
+entry_type:
+- platform
+- document
+url: https://cpawsnl.org/campaigns/special-marine-areas-2/
+summary: Conservation initiative mapping and documenting ecologically significant coastal and marine sites
+  across Newfoundland and Labrador waters.
+creators:
+- CPAWS Newfoundland and Labrador
+coverage:
+  scope: nl-offshore-marine
+access: free-open
+status: active
+tags:
+- marine
+- conservation
+- coastal
+- newfoundland
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+provenance:
+  discovered_via: web-search
+  added_by: antigravity-agent
+  added_date: '2026-12-28'

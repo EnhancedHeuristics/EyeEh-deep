@@ -1,0 +1,30 @@
+id: geonb-coastal-erosion-api
+name: GeoNB Coastal Erosion Monitoring MapServer
+category: environment-coastal-flood
+entry_type:
+- api-tiles
+- dataset
+url: https://geonb.snb.ca/arcgis/rest/services/GeoNB_DEM_Coastal_Erosion/MapServer
+summary: Public GeoNB ArcGIS REST MapServer exposing New Brunswick coastal erosion measurement data and
+  shoreline displacement monitoring layers.
+creators:
+- Service New Brunswick — GeoNB
+coverage:
+  scope: coastal-bay-of-fundy-gulf
+access: free-open
+status: active
+formats:
+- ArcGIS REST
+tags:
+- coastal-erosion
+- shoreline
+- api
+- geonb
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+provenance:
+  discovered_via: open-data-portal
+  added_by: antigravity-agent
+  added_date: '2026-12-28'

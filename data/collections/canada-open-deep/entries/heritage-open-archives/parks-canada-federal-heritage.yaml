@@ -1,0 +1,33 @@
+id: parks-canada-federal-heritage
+name: Federal Heritage Designations
+category: heritage-open-archives
+entry_type:
+  - dataset
+  - archive
+url: https://open.canada.ca/data/en/dataset/49d5ba7d-d860-40d9-9183-892979e4acbe
+related_urls:
+  - label: Parks Canada Culture & Designations
+    url: https://parks.canada.ca/culture/designation
+summary: Open dataset of national historic sites, heritage buildings, and cultural designations administered by Parks Canada across all provinces and territories, supporting heritage mapping and spatial inventories.
+creators:
+  - Parks Canada
+last_updated: '2026-10-04'
+coverage:
+  scope: pan-canadian
+access: free-open
+status: active
+license: Open Government Licence - Canada
+tags:
+  - parks-canada
+  - heritage
+  - historic-sites
+  - open-data
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+  notes: Verified via Open Canada CKAN API and HTTP 200 on Parks Canada designation page.
+provenance:
+  discovered_via: open-data-portal
+  added_by: col-national-on
+  added_date: '2026-12-28'

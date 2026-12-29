@@ -1,0 +1,32 @@
+id: ville-de-gatineau-zones-inondables
+name: Ville de Gatineau — Zones inondables normé v1
+category: official-open-data
+city: Gatineau
+entry_type:
+- dataset
+url: https://www.donneesquebec.ca/recherche/dataset/vgat-zones-inondables-norme-v1
+summary: Standardized GeoJSON flood-zone layer published by the City of Gatineau supporting municipal risk mapping, shoreline planning, and hydrological modeling along the Ottawa and Gatineau rivers.
+creators:
+- Ville de Gatineau
+last_updated: "2025-04-24"
+coverage:
+  scope: gatineau
+access: free-open
+status: active
+license: CC-BY-4.0
+formats:
+- GEOJSON
+key_metrics: 1 GeoJSON resource file on Données Québec; metadata updated 2025-04-24.
+tags:
+- gatineau
+- floodplain
+- hydrology
+- open-data
+last_verified: "2026-12-28"
+verification:
+  method: fetched-page
+  confidence: high
+provenance:
+  discovered_via: open-data-portal
+  added_by: antigravity-agent
+  added_date: "2026-12-28"

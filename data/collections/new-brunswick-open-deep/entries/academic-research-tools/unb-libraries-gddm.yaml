@@ -1,0 +1,30 @@
+id: unb-libraries-gddm
+name: UNB Libraries Government Documents, Data & Maps/GIS
+category: academic-research-tools
+entry_type:
+- archive
+- platform
+url: https://lib.unb.ca/gddm
+summary: University of New Brunswick Libraries hub providing access to cartographic collections, GIS datasets,
+  government documents, and spatial research support.
+creators:
+- University of New Brunswick Libraries
+coverage:
+  scope: fredericton
+  area_notes: Fredericton campus supporting Atlantic and NB spatial research.
+access: free-open
+status: active
+tags:
+- unb
+- gis
+- maps
+- academic
+- library
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+provenance:
+  discovered_via: academic
+  added_by: antigravity-agent
+  added_date: '2026-12-28'

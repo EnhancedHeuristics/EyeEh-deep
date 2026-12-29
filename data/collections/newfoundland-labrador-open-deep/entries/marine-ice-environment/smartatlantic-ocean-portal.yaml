@@ -1,0 +1,32 @@
+id: smartatlantic-ocean-portal
+name: SmartAtlantic Alliance Marine Observation Portal
+category: marine-ice-environment
+entry_type:
+- platform
+- dataset
+- web-app
+url: https://www.smartatlantic.ca/
+summary: Real-time marine observation alliance portal co-led by the Fisheries and Marine Institute of
+  Memorial University providing coastal buoy, wave, wind, and weather feeds.
+creators:
+- SmartAtlantic Alliance
+- Memorial University Marine Institute
+coverage:
+  scope: nl-offshore-marine
+  area_notes: Newfoundland and Labrador coastal bays plus partner Atlantic stations.
+access: free-open
+status: active
+tags:
+- smartatlantic
+- marine
+- buoys
+- waves
+- ocean
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+provenance:
+  discovered_via: academic
+  added_by: antigravity-agent
+  added_date: '2026-12-28'

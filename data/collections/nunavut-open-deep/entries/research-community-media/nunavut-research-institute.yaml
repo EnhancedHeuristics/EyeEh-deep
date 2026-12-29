@@ -1,0 +1,31 @@
+id: nunavut-research-institute
+name: Nunavut Research Institute (NRI)
+category: research-community-media
+entry_type:
+- platform
+- archive
+url: https://www.nri.nu.ca/
+summary: Division of Nunavut Arctic College administering territorial scientific research licensing, laboratories,
+  and community-oriented research support across Nunavut.
+creators:
+- Nunavut Arctic College — Nunavut Research Institute
+coverage:
+  scope: nunavut-territorial
+  area_notes: Territory-wide research licensing and regional laboratories in Iqaluit.
+access: free-open
+status: active
+tags:
+- nunavut
+- research
+- licensing
+- science
+- arctic
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+  notes: HTTP 200 confirmed directly on nri.nu.ca.
+provenance:
+  discovered_via: web-search
+  added_by: col-north-agent
+  added_date: '2026-12-28'

@@ -1,0 +1,37 @@
+id: donnees-quebec-portal
+name: Données Québec (Portail des données ouvertes du Québec)
+category: official-open-data
+entry_type:
+- platform
+- dataset
+url: https://www.donneesquebec.ca/
+summary: Official provincial open data catalogue aggregating geospatial, LiDAR, environmental, transit, and municipal datasets published by Government of Québec ministries and partner cities across Québec.
+creators:
+- Gouvernement du Québec — Partenariat Données Québec
+coverage:
+  scope: quebec-provincial
+  area_notes: Province-wide portal covering ministries, Crown bodies, transit agencies, and major Québec municipalities.
+access: free-open
+status: active
+tech_stack:
+- CKAN
+formats:
+- CKAN API
+- GeoJSON
+- GPKG
+- SHP
+- CSV
+tags:
+- open-data
+- portal
+- quebec
+- ckan
+- geospatial
+last_verified: "2026-12-28"
+verification:
+  method: fetched-page
+  confidence: high
+provenance:
+  discovered_via: open-data-portal
+  added_by: antigravity-agent
+  added_date: "2026-12-28"

@@ -1,0 +1,36 @@
+id: pedal-ottawa-3d
+name: Pedal Ottawa 3D
+category: community-sims-games
+city: Ottawa
+entry_type:
+  - web-app
+  - simulation
+  - source-code
+url: https://etienne-lefebvre.github.io/pedal-ottawa-3d/
+repo_url: https://github.com/Etienne-Lefebvre/pedal-ottawa-3d
+summary: MIT-licensed browser-based 3D bike ride simulation through central Ottawa rendered at 1:1 scale over real terrain relief.
+creators:
+  - Etienne Lefebvre
+coverage:
+  scope: city-of-ottawa
+access: free-open
+status: active
+license: MIT
+open_source: true
+tech_stack:
+  - JavaScript
+tags:
+  - ottawa
+  - 3d
+  - simulation
+  - cycling
+  - relief
+last_verified: '2026-12-28'
+verification:
+  method: github-api
+  confidence: high
+  notes: Verified via gh api and HTTP 200 on both live demo and GitHub repo.
+provenance:
+  discovered_via: github
+  added_by: col-national-on
+  added_date: '2026-12-28'

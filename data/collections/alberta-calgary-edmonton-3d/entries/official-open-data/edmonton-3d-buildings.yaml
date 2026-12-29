@@ -1,0 +1,35 @@
+id: edmonton-3d-buildings
+name: City of Edmonton 3D Buildings
+category: official-open-data
+city: Edmonton
+entry_type:
+- dataset
+- mesh-model
+url: https://data.edmonton.ca/dataset/3D-Buildings/78sz-qcfr/about_data
+summary: Static 3D building vector model of Edmonton derived from 2019 municipal building rooflines and
+  2019 aerial LiDAR elevation data.
+creators:
+- City of Edmonton
+year_published: 2019
+last_updated: '2023-05-25'
+coverage:
+  scope: city-of-edmonton
+access: free-open
+status: static-snapshot
+data_sources:
+- City of Edmonton Rooflines 2019
+- City of Edmonton 2019 LiDAR
+tags:
+- edmonton
+- 3d-buildings
+- lidar
+- open-data
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+  notes: Verified via Socrata view API and HTTP 200 page check.
+provenance:
+  discovered_via: open-data-portal
+  added_by: antigravity-agent
+  added_date: '2026-12-28'

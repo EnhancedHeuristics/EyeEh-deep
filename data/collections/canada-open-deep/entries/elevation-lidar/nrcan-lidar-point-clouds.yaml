@@ -1,0 +1,35 @@
+id: nrcan-lidar-point-clouds
+name: LiDAR Point Clouds - CanElevation Series
+category: elevation-lidar
+entry_type:
+  - dataset
+  - point-cloud
+url: https://open.canada.ca/data/en/dataset/7069387e-9986-4297-9f55-0288e9676947
+summary: National collection of airborne LiDAR 3D point clouds acquired across Canada by NRCan and partner agencies, published in compressed LAZ and Cloud Optimized Point Cloud (COPC) formats under CGVD2013.
+creators:
+  - Natural Resources Canada (NRCan / CCMEO)
+last_updated: '2026-11-26'
+coverage:
+  scope: pan-canadian
+access: free-open
+status: active
+license: Open Government Licence - Canada
+formats:
+  - LAZ
+  - COPC
+tags:
+  - nrcan
+  - lidar
+  - point-cloud
+  - copc
+  - laz
+  - canelevation
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+  notes: Verified via Open Canada CKAN API and HTTP 200 dataset page.
+provenance:
+  discovered_via: open-data-portal
+  added_by: col-national-on
+  added_date: '2026-12-28'

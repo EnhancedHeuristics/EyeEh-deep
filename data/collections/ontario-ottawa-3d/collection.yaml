@@ -1,0 +1,38 @@
+id: ontario-ottawa-3d
+name: Ottawa-Gatineau & Regional Ontario 3D Index
+name_fr: Index 3D d'Ottawa-Gatineau et des régions de l'Ontario
+summary: Curated index of 3D building datasets, LiDAR-derived layers, digital twins, orthophotography indices, transit feeds, heritage districts, watershed flood portals, and interactive 3D experiences across Ottawa-Gatineau and regional Ontario outside Toronto.
+summary_fr: Répertoire organisé de bâtiments 3D, couches dérivées du LiDAR, jumeaux numériques, index orthophotographiques, données de transport collectif, secteurs patrimoniaux, portails d'inondation et expériences 3D à Ottawa-Gatineau et dans les régions de l'Ontario hors Toronto.
+jurisdiction: 'ON'
+city: Ottawa
+dimensions:
+  - 3d-spatial
+  - geospatial-maps
+  - civic-transit
+  - heritage-archives
+  - environment-climate
+  - culture-community
+status: active
+coverage_scopes:
+  - ottawa-gatineau-ncr
+  - city-of-ottawa
+  - parliament-precinct
+  - eastern-ontario
+  - waterloo-region
+  - hamilton-niagara
+  - kingston-frontenac
+  - london-southwestern-on
+  - ontario-provincial
+maintainer: TitanHold / EyeEh-deep
+roadmap_doc: docs/ROADMAP.md
+created_date: '2026-12-28'
+tags:
+  - ottawa
+  - gatineau
+  - ontario
+  - ncr
+  - 3d-models
+  - waterloo
+  - hamilton
+  - kingston
+  - london

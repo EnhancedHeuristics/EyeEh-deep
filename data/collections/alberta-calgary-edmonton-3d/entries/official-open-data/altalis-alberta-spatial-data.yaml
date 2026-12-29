@@ -1,0 +1,30 @@
+id: altalis-alberta-spatial-data
+name: AltaLIS Alberta Spatial Data Distribution Portal
+category: official-open-data
+entry_type:
+- platform
+- dataset
+url: https://www.altalis.com/
+summary: Authorized distribution agent for Government of Alberta foundational geospatial data, supplying
+  provincial Digital Elevation Models, 1:20,000 terrain datasets, and LiDAR products.
+creators:
+- AltaLIS
+- Government of Alberta
+coverage:
+  scope: alberta-provincial
+access: freemium
+status: active
+tags:
+- altalis
+- alberta
+- dem
+- lidar
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+  notes: HTTP 200 verified at altalis.com.
+provenance:
+  discovered_via: open-data-portal
+  added_by: antigravity-agent
+  added_date: '2026-12-28'

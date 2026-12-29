@@ -1,0 +1,33 @@
+id: nrcan-canvec-series
+name: Topographic Data of Canada - CanVec Series
+category: national-geospatial
+entry_type:
+  - dataset
+url: https://open.canada.ca/data/en/dataset/8ba2aa2a-7bb9-4448-b4d7-f164409fe056
+related_urls:
+  - label: NRCan CanVec FTP Directory
+    url: https://ftp.maps.canada.ca/pub/nrcan_rncan/vector/canvec/
+summary: Multi-scale vector topographic reference series covering hydrography, transport, elevation contours, administrative boundaries, and toponymy across all of Canada.
+creators:
+  - Natural Resources Canada (NRCan)
+last_updated: '2025-12-22'
+coverage:
+  scope: pan-canadian
+access: free-open
+status: active
+license: Open Government Licence - Canada
+tags:
+  - nrcan
+  - canvec
+  - topographic
+  - vector
+  - hydrography
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+  notes: Verified via Open Canada CKAN API and HTTP 200 FTP index.
+provenance:
+  discovered_via: open-data-portal
+  added_by: col-national-on
+  added_date: '2026-12-28'

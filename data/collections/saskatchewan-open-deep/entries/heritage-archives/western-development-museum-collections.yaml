@@ -1,0 +1,30 @@
+id: western-development-museum-collections
+name: Western Development Museum Online Collection
+category: heritage-archives
+city: Saskatoon
+entry_type:
+  - archive
+  - platform
+url: https://wdm.ca/discover/collections/
+summary: Searchable online artifact, photograph, and library collections portal operated by the Western Development Museum covering Saskatchewan's social, agricultural, and industrial history.
+creators:
+  - Western Development Museum
+coverage:
+  scope: saskatchewan-provincial
+access: free-open
+status: active
+tags:
+  - saskatchewan
+  - saskatoon
+  - museum
+  - heritage
+  - collections
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+  notes: Verified HTTP 200 redirect from /collections/ to /discover/collections/.
+provenance:
+  discovered_via: web-search
+  added_by: col-prairies
+  added_date: '2026-12-28'

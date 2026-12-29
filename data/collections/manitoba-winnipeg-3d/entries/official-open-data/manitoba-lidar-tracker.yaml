@@ -1,0 +1,30 @@
+id: manitoba-lidar-tracker
+name: Manitoba LiDAR Tracker
+category: official-open-data
+entry_type:
+  - dataset
+url: https://open.canada.ca/data/en/dataset/aeed0ae4-f7bb-5f1f-8c31-545f69f554b8
+summary: Official provincial index tracking footprints and metadata of areas across Manitoba where government LiDAR elevation data has been acquired.
+creators:
+  - Government of Manitoba
+last_updated: '2026-12-02'
+coverage:
+  scope: manitoba-provincial
+access: free-open
+status: active
+license: OpenMB Information and Data Use License
+tags:
+  - manitoba
+  - lidar
+  - elevation
+  - tracker
+  - open-data
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+  notes: Verified HTTP 200 HTML page and CKAN API package_show metadata (modified 2026-12-02).
+provenance:
+  discovered_via: open-data-portal
+  added_by: col-prairies
+  added_date: '2026-12-28'

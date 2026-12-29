@@ -1,0 +1,32 @@
+id: gnwt-atlas-map-viewer
+name: GNWT ATLAS Interactive Map Viewer
+category: interactive-web-maps
+entry_type:
+- web-app
+- platform
+url: https://www.maps.geomatics.gov.nt.ca/HTML5Viewer_Prod/index.html?viewer=ATLAS
+summary: Administration of the Territorial Lands Act System (ATLAS) web-mapping viewer displaying land
+  parcels, Commissioner's and Territorial lands, imagery, and active resource interests across NWT.
+creators:
+- Government of the Northwest Territories — Centre for Geomatics
+coverage:
+  scope: nwt-territorial
+  area_notes: Territory-wide land administration, parcels, and topographic layers.
+access: free-open
+status: active
+tags:
+- nwt
+- atlas
+- web-map
+- parcels
+- land-administration
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+  notes: HTTP 200 confirmed via Windows SChannel curl (HTML5 viewer; Python urllib lacked intermediate
+    CA cert).
+provenance:
+  discovered_via: web-search
+  added_by: col-north-agent
+  added_date: '2026-12-28'

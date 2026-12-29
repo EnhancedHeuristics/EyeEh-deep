@@ -1,0 +1,722 @@
+{
+  "schema_version": 1,
+  "collection": {
+    "id": "pei-open-deep",
+    "name": "Prince Edward Island Open & Coastal Index",
+    "name_fr": "Index ouvert et côtier de l'Île-du-Prince-Édouard",
+    "summary": "Curated index of Prince Edward Island Open Data, provincial ArcGIS REST services, CHRIS climate hazard and flood risk mapping, UPEI climate adaptation programs, Charlottetown GIS and T3 Transit, Confederation Bridge, historical maps, and open-source PEI tools.",
+    "summary_fr": "Répertoire des données ouvertes de l'Île-du-Prince-Édouard, services REST ArcGIS provinciaux, système CHRIS d'aléas climatiques, programmes d'adaptation UPEI, cartes de Charlottetown, transport T3, pont de la Confédération, cartes historiques et outils libres.",
+    "jurisdiction": "PE",
+    "city": "Charlottetown",
+    "dimensions": [
+      "geospatial-maps",
+      "civic-transit",
+      "heritage-archives",
+      "environment-climate"
+    ],
+    "status": "active",
+    "coverage_scopes": [
+      "pei-provincial",
+      "charlottetown",
+      "northumberland-strait"
+    ],
+    "maintainer": "TitanHold / EyeEh-deep",
+    "roadmap_doc": "docs/ROADMAP.md",
+    "created_date": "2026-12-28",
+    "tags": [
+      "pei",
+      "charlottetown",
+      "coastal-erosion",
+      "chris",
+      "upei",
+      "open-data"
+    ]
+  },
+  "categories": [
+    {
+      "id": "official-open-data",
+      "name": "Official & Open Geospatial Data",
+      "name_fr": "Données géospatiales ouvertes officielles",
+      "short_name": "Open Data",
+      "short_name_fr": "Données ouvertes",
+      "dimension": "geospatial-maps",
+      "description": "PEI Open Data portal and provincial ArcGIS REST geospatial feature services.",
+      "description_fr": "Portail de données ouvertes de l'Î.-P.-É. et services géospatiaux REST ArcGIS provinciaux.",
+      "order": 1
+    },
+    {
+      "id": "coastal-climate-risk",
+      "name": "Coastal Erosion, Watersheds & Climate Risk",
+      "name_fr": "Érosion côtière, bassins versants et risques climatiques",
+      "short_name": "Climate & Coastal",
+      "short_name_fr": "Climat et côtes",
+      "dimension": "environment-climate",
+      "description": "Climate hazard and flood risk mapping systems, watershed feature layers, and UPEI climate adaptation programs.",
+      "description_fr": "Systèmes de cartographie des aléas climatiques et inondations, bassins versants et programmes d'adaptation UPEI.",
+      "order": 2
+    },
+    {
+      "id": "civic-transit-infrastructure",
+      "name": "Municipal Maps, Transit & Crossing Infrastructure",
+      "name_fr": "Cartes municipales, transport et pont de la Confédération",
+      "short_name": "Civic & Transit",
+      "short_name_fr": "Transport et civique",
+      "dimension": "civic-transit",
+      "description": "City of Charlottetown maps, island-wide T3 Transit routes, and the Confederation Bridge crossing portal.",
+      "description_fr": "Cartes de la Ville de Charlottetown, réseau T3 Transit et portail du pont de la Confédération.",
+      "order": 3
+    },
+    {
+      "id": "academic-community-tools",
+      "name": "Open-Source Civic & Geospatial Repositories",
+      "name_fr": "Dépôts ouverts civiques et géospatiaux",
+      "short_name": "Open-Source Tools",
+      "short_name_fr": "Outils ouverts",
+      "dimension": "geospatial-maps",
+      "description": "Community open-source GitHub tools for downloading PEI GIS data, monitoring energy, and archiving planning maps.",
+      "description_fr": "Outils communautaires libres sur GitHub pour les données SIG, l'énergie et la cartographie urbaine à l'Î.-P.-É.",
+      "order": 4
+    },
+    {
+      "id": "heritage-landmarks",
+      "name": "Historical Cartography & Archives",
+      "name_fr": "Cartographie historique et archives",
+      "short_name": "Historical Maps",
+      "short_name_fr": "Cartes historiques",
+      "dimension": "heritage-archives",
+      "description": "Digitized historical maps, atlases, and archival cartographic collections documenting Prince Edward Island.",
+      "description_fr": "Cartes historiques numérisées, atlas et collections cartographiques documentant l'Île-du-Prince-Édouard.",
+      "order": 5
+    }
+  ],
+  "count": 14,
+  "entries": [
+    {
+      "id": "charlottetown-zoning-archive",
+      "name": "charlottetown-zoning (Planning Maps Archive)",
+      "category": "academic-community-tools",
+      "entry_type": [
+        "source-code",
+        "archive"
+      ],
+      "url": "https://github.com/reinvented/charlottetown-zoning",
+      "summary": "Historical open-source GitHub repository archiving zoning maps and planning resources for the City of Charlottetown.",
+      "creators": [
+        "reinvented"
+      ],
+      "last_updated": "2013-04-10",
+      "coverage": {
+        "scope": "charlottetown"
+      },
+      "access": "free-open",
+      "status": "static-snapshot",
+      "open_source": true,
+      "tech_stack": [
+        "JavaScript"
+      ],
+      "tags": [
+        "charlottetown",
+        "zoning",
+        "planning",
+        "archive"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "github-api",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "github",
+        "added_by": "antigravity-agent",
+        "added_date": "2026-12-28"
+      },
+      "collection": "pei-open-deep",
+      "collection_name": "Prince Edward Island Open & Coastal Index",
+      "jurisdiction": "PE",
+      "city": "Charlottetown",
+      "category_name": "Open-Source Civic & Geospatial Repositories",
+      "dimension": "geospatial-maps"
+    },
+    {
+      "id": "chris-pei-climate-hazard",
+      "name": "CHRIS — PEI Climate Hazard & Risk Information System",
+      "category": "coastal-climate-risk",
+      "entry_type": [
+        "web-app",
+        "simulation",
+        "platform"
+      ],
+      "url": "https://chris.peiclimate.ca/",
+      "related_urls": [
+        {
+          "label": "PEI Climate Portal",
+          "url": "https://www.peiclimate.ca/"
+        }
+      ],
+      "summary": "Interactive web-based climate hazard and risk mapping portal developed for Prince Edward Island visualizing coastal and inland flood hazards and erosion trends.",
+      "creators": [
+        "Government of Prince Edward Island",
+        "University of Prince Edward Island"
+      ],
+      "coverage": {
+        "scope": "pei-provincial"
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "pei",
+        "chris",
+        "coastal-erosion",
+        "flooding",
+        "climate"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "antigravity-agent",
+        "added_date": "2026-12-28"
+      },
+      "collection": "pei-open-deep",
+      "collection_name": "Prince Edward Island Open & Coastal Index",
+      "jurisdiction": "PE",
+      "city": "Charlottetown",
+      "category_name": "Coastal Erosion, Watersheds & Climate Risk",
+      "dimension": "environment-climate"
+    },
+    {
+      "id": "charlottetown-maps-gis",
+      "name": "City of Charlottetown Maps & GIS Portal",
+      "category": "civic-transit-infrastructure",
+      "entry_type": [
+        "web-app",
+        "platform"
+      ],
+      "url": "https://www.charlottetown.ca/resident_services/maps",
+      "summary": "Official City of Charlottetown directory of municipal maps covering zoning, property, transit, and civic services.",
+      "creators": [
+        "City of Charlottetown"
+      ],
+      "coverage": {
+        "scope": "charlottetown"
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "charlottetown",
+        "municipal",
+        "maps",
+        "gis"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "antigravity-agent",
+        "added_date": "2026-12-28"
+      },
+      "collection": "pei-open-deep",
+      "collection_name": "Prince Edward Island Open & Coastal Index",
+      "jurisdiction": "PE",
+      "city": "Charlottetown",
+      "category_name": "Municipal Maps, Transit & Crossing Infrastructure",
+      "dimension": "civic-transit"
+    },
+    {
+      "id": "confederation-bridge",
+      "name": "Confederation Bridge Portal",
+      "category": "civic-transit-infrastructure",
+      "entry_type": [
+        "platform",
+        "web-app"
+      ],
+      "url": "https://www.confederationbridge.com/",
+      "summary": "Official portal for the Confederation Bridge crossing linking Prince Edward Island and New Brunswick across the Abegweit Passage with live crossing advisories.",
+      "creators": [
+        "Strait Crossing Bridge Limited"
+      ],
+      "coverage": {
+        "scope": "northumberland-strait",
+        "area_notes": "Abegweit Passage between Borden-Carleton (PE) and Cape Jourimain (NB)."
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "confederation-bridge",
+        "infrastructure",
+        "crossing",
+        "pei"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "antigravity-agent",
+        "added_date": "2026-12-28"
+      },
+      "collection": "pei-open-deep",
+      "collection_name": "Prince Edward Island Open & Coastal Index",
+      "jurisdiction": "PE",
+      "city": "Charlottetown",
+      "category_name": "Municipal Maps, Transit & Crossing Infrastructure",
+      "dimension": "civic-transit"
+    },
+    {
+      "id": "island-imagined-upei",
+      "name": "IslandImagined — Historic Maps of PEI",
+      "category": "heritage-landmarks",
+      "entry_type": [
+        "archive",
+        "platform"
+      ],
+      "url": "https://www.islandimagined.ca/",
+      "summary": "UPEI Robertson Library digital map collection providing public access to digitized historical maps, charts, atlases, and plans of Prince Edward Island.",
+      "creators": [
+        "University of Prince Edward Island — Robertson Library"
+      ],
+      "coverage": {
+        "scope": "pei-provincial"
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "pei",
+        "upei",
+        "historical-maps",
+        "archives",
+        "atlas"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "search-snippet",
+        "confidence": "medium",
+        "notes": "Automated HTTP check returned 403 (bot protection); verified via web search references from upei.ca."
+      },
+      "provenance": {
+        "discovered_via": "academic",
+        "added_by": "antigravity-agent",
+        "added_date": "2026-12-28"
+      },
+      "notes": "Automated link checks may receive HTTP 403 due to bot protection; open directly in a web browser.",
+      "collection": "pei-open-deep",
+      "collection_name": "Prince Edward Island Open & Coastal Index",
+      "jurisdiction": "PE",
+      "city": "Charlottetown",
+      "category_name": "Historical Cartography & Archives",
+      "dimension": "heritage-archives"
+    },
+    {
+      "id": "pei-gis-hosted-services",
+      "name": "PEI Hosted Geospatial Feature Services",
+      "category": "official-open-data",
+      "entry_type": [
+        "api-tiles",
+        "dataset"
+      ],
+      "url": "https://gis.princeedwardisland.ca/server/rest/services/Hosted/",
+      "summary": "Hosted ArcGIS REST feature services folder serving provincial datasets including 2020 forest and environmental inventory layers.",
+      "creators": [
+        "Government of Prince Edward Island"
+      ],
+      "coverage": {
+        "scope": "pei-provincial"
+      },
+      "access": "free-open",
+      "status": "active",
+      "formats": [
+        "ArcGIS REST",
+        "FeatureServer"
+      ],
+      "tags": [
+        "pei",
+        "featureserver",
+        "arcgis",
+        "efi2020",
+        "gis"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "antigravity-agent",
+        "added_date": "2026-12-28"
+      },
+      "collection": "pei-open-deep",
+      "collection_name": "Prince Edward Island Open & Coastal Index",
+      "jurisdiction": "PE",
+      "city": "Charlottetown",
+      "category_name": "Official & Open Geospatial Data",
+      "dimension": "geospatial-maps"
+    },
+    {
+      "id": "pei-gis-rest-services",
+      "name": "PEI Provincial GIS ArcGIS REST Services",
+      "category": "official-open-data",
+      "entry_type": [
+        "api-tiles",
+        "dataset"
+      ],
+      "url": "https://gis.princeedwardisland.ca/server/rest/services/",
+      "summary": "Public ArcGIS REST services directory hosted by the Government of Prince Edward Island providing programmatic access to provincial mapping layers.",
+      "creators": [
+        "Government of Prince Edward Island"
+      ],
+      "coverage": {
+        "scope": "pei-provincial"
+      },
+      "access": "free-open",
+      "status": "active",
+      "formats": [
+        "ArcGIS REST"
+      ],
+      "tags": [
+        "pei",
+        "arcgis",
+        "rest",
+        "api",
+        "gis"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "antigravity-agent",
+        "added_date": "2026-12-28"
+      },
+      "collection": "pei-open-deep",
+      "collection_name": "Prince Edward Island Open & Coastal Index",
+      "jurisdiction": "PE",
+      "city": "Charlottetown",
+      "category_name": "Official & Open Geospatial Data",
+      "dimension": "geospatial-maps"
+    },
+    {
+      "id": "pei-watersheds-2020-api",
+      "name": "PEI Watersheds 2020 FeatureServer",
+      "category": "coastal-climate-risk",
+      "entry_type": [
+        "api-tiles",
+        "dataset"
+      ],
+      "url": "https://services9.arcgis.com/zow9Ot3ujGSyJI3C/arcgis/rest/services/Watersheds2020/FeatureServer",
+      "summary": "ArcGIS FeatureServer publishing 2020 watershed boundary geometry indexed by the Prince Edward Island Open Data Hub.",
+      "creators": [
+        "Government of Prince Edward Island"
+      ],
+      "coverage": {
+        "scope": "pei-provincial"
+      },
+      "access": "free-open",
+      "status": "active",
+      "formats": [
+        "FeatureServer",
+        "ArcGIS REST"
+      ],
+      "tags": [
+        "pei",
+        "watersheds",
+        "hydrology",
+        "api",
+        "arcgis"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "antigravity-agent",
+        "added_date": "2026-12-28"
+      },
+      "collection": "pei-open-deep",
+      "collection_name": "Prince Edward Island Open & Coastal Index",
+      "jurisdiction": "PE",
+      "city": "Charlottetown",
+      "category_name": "Coastal Erosion, Watersheds & Climate Risk",
+      "dimension": "environment-climate"
+    },
+    {
+      "id": "pei-energy-monitor",
+      "name": "pei-energy (PEI Energy Generation & Demand Code)",
+      "category": "academic-community-tools",
+      "entry_type": [
+        "source-code",
+        "tool-library"
+      ],
+      "url": "https://github.com/reinvented/pei-energy",
+      "summary": "Open-source PHP code repository for monitoring and distributing electricity generation and demand data for Prince Edward Island.",
+      "creators": [
+        "reinvented"
+      ],
+      "last_updated": "2017-10-25",
+      "coverage": {
+        "scope": "pei-provincial"
+      },
+      "access": "free-open",
+      "status": "active",
+      "open_source": true,
+      "tech_stack": [
+        "PHP"
+      ],
+      "key_metrics": "9 GitHub stars as of 2026-12-28.",
+      "tags": [
+        "pei",
+        "energy",
+        "civic-tech",
+        "php"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "github-api",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "github",
+        "added_by": "antigravity-agent",
+        "added_date": "2026-12-28"
+      },
+      "collection": "pei-open-deep",
+      "collection_name": "Prince Edward Island Open & Coastal Index",
+      "jurisdiction": "PE",
+      "city": "Charlottetown",
+      "category_name": "Open-Source Civic & Geospatial Repositories",
+      "dimension": "geospatial-maps"
+    },
+    {
+      "id": "pei-gis-grabber",
+      "name": "pei-gis-grabber (PEI Open GIS Downloader)",
+      "category": "academic-community-tools",
+      "entry_type": [
+        "source-code",
+        "tool-library"
+      ],
+      "url": "https://github.com/reinvented/pei-gis-grabber",
+      "summary": "Open-source PHP utility designed to automatically download free GIS datasets published for Prince Edward Island.",
+      "creators": [
+        "reinvented"
+      ],
+      "last_updated": "2019-05-05",
+      "coverage": {
+        "scope": "pei-provincial"
+      },
+      "access": "free-open",
+      "status": "active",
+      "open_source": true,
+      "tech_stack": [
+        "PHP"
+      ],
+      "key_metrics": "3 GitHub stars as of 2026-12-28.",
+      "tags": [
+        "pei",
+        "gis",
+        "downloader",
+        "php",
+        "open-data"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "github-api",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "github",
+        "added_by": "antigravity-agent",
+        "added_date": "2026-12-28"
+      },
+      "collection": "pei-open-deep",
+      "collection_name": "Prince Edward Island Open & Coastal Index",
+      "jurisdiction": "PE",
+      "city": "Charlottetown",
+      "category_name": "Open-Source Civic & Geospatial Repositories",
+      "dimension": "geospatial-maps"
+    },
+    {
+      "id": "pei-schools-map",
+      "name": "pei-schools (Map of Schools on PEI)",
+      "category": "academic-community-tools",
+      "entry_type": [
+        "source-code",
+        "dataset"
+      ],
+      "url": "https://github.com/reinvented/pei-schools",
+      "summary": "Open-source repository hosting mapping resources for schools across Prince Edward Island.",
+      "creators": [
+        "reinvented"
+      ],
+      "last_updated": "2011-10-11",
+      "coverage": {
+        "scope": "pei-provincial"
+      },
+      "access": "free-open",
+      "status": "active",
+      "open_source": true,
+      "key_metrics": "3 GitHub stars as of 2026-12-28.",
+      "tags": [
+        "pei",
+        "schools",
+        "map",
+        "open-data"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "github-api",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "github",
+        "added_by": "antigravity-agent",
+        "added_date": "2026-12-28"
+      },
+      "collection": "pei-open-deep",
+      "collection_name": "Prince Edward Island Open & Coastal Index",
+      "jurisdiction": "PE",
+      "city": "Charlottetown",
+      "category_name": "Open-Source Civic & Geospatial Repositories",
+      "dimension": "geospatial-maps"
+    },
+    {
+      "id": "pei-open-data-portal",
+      "name": "Prince Edward Island Open Data Portal",
+      "category": "official-open-data",
+      "entry_type": [
+        "platform",
+        "dataset"
+      ],
+      "url": "https://data.princeedwardisland.ca/",
+      "summary": "Official ArcGIS Hub open data portal for the Government of Prince Edward Island publishing provincial geospatial layers, environmental records, and civic datasets.",
+      "creators": [
+        "Government of Prince Edward Island"
+      ],
+      "coverage": {
+        "scope": "pei-provincial"
+      },
+      "access": "free-open",
+      "status": "active",
+      "tech_stack": [
+        "ArcGIS Hub"
+      ],
+      "tags": [
+        "pei",
+        "open-data",
+        "arcgis",
+        "provincial"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "antigravity-agent",
+        "added_date": "2026-12-28"
+      },
+      "collection": "pei-open-deep",
+      "collection_name": "Prince Edward Island Open & Coastal Index",
+      "jurisdiction": "PE",
+      "city": "Charlottetown",
+      "category_name": "Official & Open Geospatial Data",
+      "dimension": "geospatial-maps"
+    },
+    {
+      "id": "t3-transit-pei",
+      "name": "T3 Transit (Prince Edward Island Public Transit)",
+      "category": "civic-transit-infrastructure",
+      "entry_type": [
+        "platform",
+        "web-app"
+      ],
+      "url": "https://www.t3transit.ca/",
+      "summary": "Public transit operator portal serving Charlottetown, Summerside, and rural Prince Edward Island routes with schedules and route information.",
+      "creators": [
+        "T3 Transit"
+      ],
+      "coverage": {
+        "scope": "pei-provincial"
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "pei",
+        "transit",
+        "charlottetown",
+        "summerside",
+        "bus"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "antigravity-agent",
+        "added_date": "2026-12-28"
+      },
+      "collection": "pei-open-deep",
+      "collection_name": "Prince Edward Island Open & Coastal Index",
+      "jurisdiction": "PE",
+      "city": "Charlottetown",
+      "category_name": "Municipal Maps, Transit & Crossing Infrastructure",
+      "dimension": "civic-transit"
+    },
+    {
+      "id": "upei-applied-climate-adaptation",
+      "name": "UPEI Applied Climate Change & Adaptation",
+      "category": "coastal-climate-risk",
+      "entry_type": [
+        "platform",
+        "document"
+      ],
+      "url": "https://www.upei.ca/programs/applied-climate-change-and-adaptation",
+      "summary": "University of Prince Edward Island program page connected with coastal erosion monitoring, drone mapping, and climate resilience research on PEI.",
+      "creators": [
+        "University of Prince Edward Island"
+      ],
+      "coverage": {
+        "scope": "pei-provincial"
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "upei",
+        "climate-adaptation",
+        "coastal",
+        "academic",
+        "pei"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "academic",
+        "added_by": "antigravity-agent",
+        "added_date": "2026-12-28"
+      },
+      "collection": "pei-open-deep",
+      "collection_name": "Prince Edward Island Open & Coastal Index",
+      "jurisdiction": "PE",
+      "city": "Charlottetown",
+      "category_name": "Coastal Erosion, Watersheds & Climate Risk",
+      "dimension": "environment-climate"
+    }
+  ]
+}

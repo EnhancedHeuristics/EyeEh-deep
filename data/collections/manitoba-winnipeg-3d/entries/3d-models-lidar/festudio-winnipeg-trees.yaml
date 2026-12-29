@@ -1,0 +1,35 @@
+id: festudio-winnipeg-trees
+name: Winnipeg Individual Tree Canopy Data (Future Elements Studio)
+category: 3d-models-lidar
+entry_type:
+  - dataset
+  - point-cloud
+url: https://festudio.ca/research/trees
+summary: High-resolution urban forest inventory delineating individual tree crowns across Winnipeg from aerial laser scanning, including tree height, crown size, canopy density, and neighbourhood attributes.
+creators:
+  - Yuhao Lu
+  - Zach Pankratz
+  - Future Elements Studio — University of Manitoba
+last_updated: '2024-10'
+coverage:
+  scope: winnipeg-city
+access: free-open
+status: active
+data_sources:
+  - City of Winnipeg aerial laser scans
+key_metrics: Over 1.4 million mapped individual trees; 231 MB compressed archive (~2 GB unzipped).
+tags:
+  - winnipeg
+  - urban-forestry
+  - lidar
+  - canopy
+  - umanitoba
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+  notes: Verified HTTP 200 research page at festudio.ca/research/trees.
+provenance:
+  discovered_via: academic
+  added_by: col-prairies
+  added_date: '2026-12-28'

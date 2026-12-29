@@ -1,0 +1,32 @@
+id: ontario-swoop-2025-index
+name: Ontario SWOOP 2025 Orthophotography (1 km Index)
+category: provincial-regional-gis
+city: Southwestern Ontario
+entry_type:
+  - dataset
+url: https://geohub.lio.gov.on.ca/datasets/2235d025068245148dd7b5a5956e4f53/about
+related_urls:
+  - label: SWOOP 2020 - 1 km Index
+    url: https://geohub.lio.gov.on.ca/datasets/7d485abcd5fd4949b1d7aff7024b1f50/about
+summary: South Western Ontario Orthophotography Project (SWOOP) 2025 1 km tile index on Ontario GeoHub, enabling discovery of high-resolution leaf-off imagery across Southwestern Ontario outside the GTA.
+creators:
+  - Government of Ontario - Geospatial Ontario / LIO
+coverage:
+  scope: london-southwestern-on
+access: free-open
+status: active
+tags:
+  - ontario
+  - swoop
+  - orthophotography
+  - southwestern-ontario
+  - geohub
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+  notes: Verified via Ontario GeoHub OGC Search API and HTTP 200 on 2025 and 2020 pages.
+provenance:
+  discovered_via: open-data-portal
+  added_by: col-national-on
+  added_date: '2026-12-28'

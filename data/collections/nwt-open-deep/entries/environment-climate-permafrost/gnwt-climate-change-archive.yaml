@@ -1,0 +1,32 @@
+id: gnwt-climate-change-archive
+name: GNWT Climate Change Legacy Portal (ECC)
+category: environment-climate-permafrost
+entry_type:
+- archive
+- document
+url: https://www.gov.nt.ca/ecc/en/services/climate-change
+summary: Legacy Environment and Climate Change portal preserving information on climate change impacts
+  and the NWT Climate Change Strategic Framework.
+creators:
+- Government of the Northwest Territories — Environment and Climate Change
+coverage:
+  scope: nwt-territorial
+  area_notes: Territory-wide climate strategy and impact documentation.
+access: free-open
+status: static-snapshot
+tags:
+- nwt
+- climate
+- adaptation
+- archive
+- environment
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+  notes: HTTP 200 confirmed directly; page displays banner noting the legacy ECC subsite is no longer
+    updated and directing users to GNWT.ca.
+provenance:
+  discovered_via: web-search
+  added_by: col-north-agent
+  added_date: '2026-12-28'

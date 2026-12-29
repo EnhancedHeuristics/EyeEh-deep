@@ -1,0 +1,32 @@
+id: heritage-nl-property-search
+name: Heritage NL Property Search (Provincial Register)
+category: heritage-digital-archives
+entry_type:
+- archive
+- dataset
+- web-app
+url: https://heritagenl.ca/discover/heritage-property-search/
+related_urls:
+- label: Heritage NL Home
+  url: https://heritagenl.ca/
+summary: Searchable provincial register of historic places and registered heritage structures across Avalon,
+  Central, Western, and Labrador regions.
+creators:
+- Heritage Foundation of Newfoundland and Labrador
+coverage:
+  scope: nl-provincial
+access: free-open
+status: active
+tags:
+- heritage
+- historic-places
+- register
+- newfoundland
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+provenance:
+  discovered_via: web-search
+  added_by: antigravity-agent
+  added_date: '2026-12-28'

@@ -1,0 +1,35 @@
+id: ville-de-laval-referentiel-batiment
+name: Ville de Laval — Référentiel de bâtiment
+category: official-open-data
+city: Laval
+entry_type:
+- dataset
+url: https://www.donneesquebec.ca/recherche/dataset/referentiel-de-batiment
+summary: Authoritative municipal building reference layer published by the City of Laval across CSV, GeoJSON, KML, and Shapefile formats for urban planning, GIS workflows, and 3D extrusion.
+creators:
+- Ville de Laval
+last_updated: "2026-12-07"
+coverage:
+  scope: laval
+access: free-open
+status: active
+license: CC-BY-4.0
+formats:
+- CSV
+- GEOJSON
+- KML
+- SHP
+key_metrics: 4 resource files on Données Québec; metadata updated 2026-12-07.
+tags:
+- laval
+- buildings
+- geospatial
+- open-data
+last_verified: "2026-12-28"
+verification:
+  method: fetched-page
+  confidence: high
+provenance:
+  discovered_via: open-data-portal
+  added_by: antigravity-agent
+  added_date: "2026-12-28"

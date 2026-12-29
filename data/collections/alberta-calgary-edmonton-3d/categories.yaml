@@ -1,0 +1,103 @@
+# Category definitions for the alberta-calgary-edmonton-3d collection.
+# Each entry YAML lives at: data/collections/alberta-calgary-edmonton-3d/entries/<category_id>/<entry_id>.yaml
+
+categories:
+  - id: official-open-data
+    name: Official & Open Geospatial Data
+    name_fr: Données géospatiales ouvertes officielles
+    short_name: Open Data
+    short_name_fr: Données ouvertes
+    dimension: geospatial-maps
+    description: Authoritative municipal and provincial 3D buildings, LiDAR point clouds, DEMs, and base-mapping portals for Calgary, Edmonton, and Alberta.
+    description_fr: Bâtiments 3D officiels, nuages de points LiDAR, MNE et portails cartographiques de base pour Calgary, Edmonton et l'Alberta.
+    order: 1
+
+  - id: interactive-web-maps
+    name: Interactive 3D Web Maps & Viewers
+    name_fr: Cartes et visionneuses web 3D interactives
+    short_name: Web Maps
+    short_name_fr: Cartes web
+    dimension: 3d-spatial
+    description: Browser-based 3D explorers, CesiumJS LiDAR viewers, and municipal 3D dashboards for Calgary and Edmonton.
+    description_fr: Explorateurs 3D dans le navigateur, visionneuses LiDAR CesiumJS et tableaux de bord 3D municipaux pour Calgary et Edmonton.
+    order: 2
+
+  - id: digital-twins
+    name: Digital Twins & Research Labs
+    name_fr: Jumeaux numériques et laboratoires de recherche
+    short_name: Digital Twins
+    short_name_fr: Jumeaux numériques
+    dimension: 3d-spatial
+    description: Academic and municipal digital twin initiatives integrating transit, urban infrastructure, and extended-reality spatial analytics in Alberta.
+    description_fr: Initiatives universitaires et municipales de jumeaux numériques intégrant transport, infrastructures urbaines et réalité étendue en Alberta.
+    order: 3
+
+  - id: simulations
+    name: Simulations & Hazard Models
+    name_fr: Simulations et modèles de risques
+    short_name: Simulations
+    short_name_fr: Simulations
+    dimension: environment-climate
+    description: Official flood hazard, inundation, and hydraulic terrain modeling programs across Alberta's rivers and lakes.
+    description_fr: Programmes officiels de cartographie des risques d'inondation, d'inondation historique et de modélisation hydraulique en Alberta.
+    order: 4
+
+  - id: lidar-photogrammetry
+    name: LiDAR Tooling & Exploration
+    name_fr: Outils et exploration LiDAR
+    short_name: LiDAR Tools
+    short_name_fr: Outils LiDAR
+    dimension: geospatial-maps
+    description: Open-source tools and explorers for discovering and analyzing Alberta LiDAR elevation datasets.
+    description_fr: Outils libres et explorateurs pour découvrir et analyser les jeux de données d'élévation LiDAR de l'Alberta.
+    order: 5
+
+  - id: transit-plus15-infrastructure
+    name: Transit, Plus 15 & Civic Infrastructure
+    name_fr: Transport, réseau Plus 15 et infrastructures civiques
+    short_name: Plus 15 & Transit
+    short_name_fr: Plus 15 et transport
+    dimension: civic-transit
+    description: Elevated downtown Plus 15 skywalk datasets, bridge layers, and civic mobility infrastructure in Calgary and Edmonton.
+    description_fr: Jeux de données des passerelles surélevées Plus 15 du centre-ville, couches de ponts et infrastructures civiques à Calgary et Edmonton.
+    order: 6
+
+  - id: geology-heritage-fossils
+    name: Geology, Paleontology & Heritage 3D
+    name_fr: Géologie, paléontologie et patrimoine 3D
+    short_name: Geology & Fossils
+    short_name_fr: Géologie et fossiles
+    dimension: heritage-archives
+    description: Provincial subsurface 3D geological frameworks, Dinosaur Provincial Park models, and Royal Tyrrell Museum 3D fossil collections.
+    description_fr: Cadres géologiques souterrains provinciaux en 3D, modèles du parc provincial Dinosaur et collections de fossiles 3D du musée Royal Tyrrell.
+    order: 7
+
+  - id: asset-models-3d-printing
+    name: Downloadable 3D Assets & Printable Models
+    name_fr: Actifs 3D téléchargeables et modèles imprimables
+    short_name: Assets & 3D Print
+    short_name_fr: Actifs et impression 3D
+    dimension: 3d-spatial
+    description: STL, 3MF, and Sketchfab models of Calgary, Edmonton, Banff mountain terrain, and Alberta geological formations.
+    description_fr: Modèles STL, 3MF et Sketchfab de Calgary, Edmonton, des montagnes de Banff et des formations géologiques de l'Alberta.
+    order: 8
+
+  - id: games-virtual-worlds
+    name: Games, Flight Sims & Virtual Worlds
+    name_fr: Jeux, simulateurs de vol et mondes virtuels
+    short_name: Games & Sims
+    short_name_fr: Jeux et simulateurs
+    dimension: culture-community
+    description: "Minecraft converters, Cities: Skylines skyscraper and transit assets, and Microsoft Flight Simulator add-ons covering Calgary and Edmonton."
+    description_fr: "Convertisseurs Minecraft, actifs de gratte-ciel et de transport Cities: Skylines, et scènes Microsoft Flight Simulator pour Calgary et Edmonton."
+    order: 9
+
+  - id: physical-scale-models
+    name: Physical Scale Models & Clubs
+    name_fr: Maquettes physiques à l'échelle et clubs
+    short_name: Physical Models
+    short_name_fr: Maquettes physiques
+    dimension: culture-community
+    description: Model railway societies and physical scale-modeling exhibitions preserving Western Canadian railway and architectural heritage.
+    description_fr: Sociétés de modélisme ferroviaire et expositions de maquettes physiques préservant le patrimoine ferroviaire et architectural de l'Ouest canadien.
+    order: 10

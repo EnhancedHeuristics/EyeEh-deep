@@ -1,0 +1,36 @@
+id: melccfp-bdzi-zones-inondables
+name: MELCCFP — Base de données des zones à risque d'inondation (BDZI)
+category: simulations
+entry_type:
+- dataset
+url: https://www.donneesquebec.ca/recherche/dataset/base-de-donnees-des-zones-inondables
+summary: Authoritative provincial flood-risk zone database (BDZI) published by Québec's Ministry of the Environment in FGDB, GeoPackage, SQLite, and Esri REST formats for floodplain modeling and municipal planning.
+creators:
+- MELCCFP — Gouvernement du Québec
+last_updated: "2026-12-17"
+coverage:
+  scope: quebec-provincial
+access: free-open
+status: active
+license: CC-BY-4.0
+formats:
+- ESRIREST
+- FGDB
+- GPKG
+- SQLITE
+- PDF
+key_metrics: 7 resource files on Données Québec; metadata updated 2026-12-17.
+tags:
+- quebec
+- floodplain
+- bdzi
+- hydrology
+- climate
+last_verified: "2026-12-28"
+verification:
+  method: fetched-page
+  confidence: high
+provenance:
+  discovered_via: open-data-portal
+  added_by: antigravity-agent
+  added_date: "2026-12-28"

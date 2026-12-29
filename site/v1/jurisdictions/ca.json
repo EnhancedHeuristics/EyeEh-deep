@@ -1,0 +1,1542 @@
+{
+  "schema_version": 1,
+  "jurisdiction": {
+    "code": "CA",
+    "name_en": "Canada (Federal)",
+    "name_fr": "Canada (Fédéral)",
+    "tier": "federal",
+    "row": 1,
+    "col": 1
+  },
+  "counts": {
+    "collections": 1,
+    "entries": 31,
+    "free_open": 31,
+    "open_source": 5,
+    "high_confidence": 31,
+    "active_dimensions": 6
+  },
+  "collections": [
+    {
+      "id": "canada-open-deep",
+      "name": "Canada Federal & Pan-Canadian Open Geospatial",
+      "name_fr": "Données géospatiales ouvertes fédérales et pancanadiennes",
+      "city": "",
+      "entry_count": 31,
+      "api_url": "https://deep.eyeeh.ca/v1/collections/canada-open-deep.json"
+    }
+  ],
+  "active_dimensions": [
+    "3d-spatial",
+    "civic-transit",
+    "culture-community",
+    "environment-climate",
+    "geospatial-maps",
+    "heritage-archives"
+  ],
+  "entries": [
+    {
+      "id": "archives-canada-portal",
+      "name": "Archives Canada",
+      "category": "heritage-open-archives",
+      "entry_type": [
+        "archive",
+        "platform"
+      ],
+      "url": "https://archivescanada.ca/",
+      "summary": "National gateway managed by the Canadian Council of Archives connecting researchers to archival descriptions, historical maps, photographs, and community fonds held across Canadian archival institutions.",
+      "creators": [
+        "Canadian Council of Archives"
+      ],
+      "coverage": {
+        "scope": "pan-canadian"
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "archives",
+        "heritage",
+        "canada",
+        "fonds",
+        "finding-aid"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "Verified HTTP 200 via direct GET check."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "col-national-on",
+        "added_date": "2026-12-28"
+      },
+      "collection": "canada-open-deep",
+      "collection_name": "Canada Federal & Pan-Canadian Open Geospatial",
+      "jurisdiction": "CA",
+      "city": "",
+      "category_name": "Federal Heritage, Museums & Digitized Archives",
+      "dimension": "heritage-archives"
+    },
+    {
+      "id": "pgc-arcticdem",
+      "name": "ArcticDEM (Polar Geospatial Center)",
+      "category": "elevation-lidar",
+      "entry_type": [
+        "dataset",
+        "api-tiles"
+      ],
+      "url": "https://www.pgc.umn.edu/data/arcticdem/",
+      "related_urls": [
+        {
+          "label": "AWS Open Data Registry",
+          "url": "https://registry.opendata.aws/pgc-arcticdem/"
+        },
+        {
+          "label": "PGC Dynamic STAC API",
+          "url": "https://stac.pgc.umn.edu/api/v1/"
+        }
+      ],
+      "summary": "High-resolution, high-quality digital surface models of the Arctic produced from optical stereo imagery by the Polar Geospatial Center, covering all of Canada north of 60 degrees latitude via STAC and AWS.",
+      "creators": [
+        "Polar Geospatial Center, University of Minnesota"
+      ],
+      "coverage": {
+        "scope": "arctic-northern",
+        "area_notes": "Northern Canada including Yukon, NWT, Nunavut, and Arctic islands."
+      },
+      "access": "free-open",
+      "status": "active",
+      "formats": [
+        "GeoTIFF",
+        "COG",
+        "STAC"
+      ],
+      "tags": [
+        "arcticdem",
+        "arctic",
+        "dsm",
+        "stac",
+        "northern-canada"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "Verified HTTP 200 on PGC portal, AWS registry, and STAC API."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "col-national-on",
+        "added_date": "2026-12-28"
+      },
+      "collection": "canada-open-deep",
+      "collection_name": "Canada Federal & Pan-Canadian Open Geospatial",
+      "jurisdiction": "CA",
+      "city": "",
+      "category_name": "National Elevation, LiDAR & Bathymetry",
+      "dimension": "geospatial-maps"
+    },
+    {
+      "id": "nrcan-automatically-extracted-buildings",
+      "name": "Automatically Extracted Buildings",
+      "category": "national-geospatial",
+      "entry_type": [
+        "dataset"
+      ],
+      "url": "https://open.canada.ca/data/en/dataset/7a5cda52-c7df-427f-9ced-26f19a8a64d6",
+      "summary": "Vector dataset from Natural Resources Canada providing polygonal building footprints extracted from airborne LiDAR and high-resolution optical imagery, offered by acquisition source and as a deduplicated optimized layer.",
+      "creators": [
+        "Natural Resources Canada (NRCan)"
+      ],
+      "last_updated": "2026-09-04",
+      "coverage": {
+        "scope": "pan-canadian"
+      },
+      "access": "free-open",
+      "status": "active",
+      "license": "Open Government Licence - Canada",
+      "tags": [
+        "nrcan",
+        "buildings",
+        "footprints",
+        "lidar",
+        "vector"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "Verified via Open Canada CKAN API and HTTP 200 dataset page."
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "col-national-on",
+        "added_date": "2026-12-28"
+      },
+      "collection": "canada-open-deep",
+      "collection_name": "Canada Federal & Pan-Canadian Open Geospatial",
+      "jurisdiction": "CA",
+      "city": "",
+      "category_name": "National Vector, Building & Base Map Layers",
+      "dimension": "geospatial-maps"
+    },
+    {
+      "id": "borealis-dataverse",
+      "name": "Borealis: The Canadian Dataverse Repository",
+      "category": "open-media-research",
+      "entry_type": [
+        "platform",
+        "dataset",
+        "archive"
+      ],
+      "url": "https://borealisdata.ca/",
+      "summary": "Bilingual multidisciplinary research data repository supported by Canadian university libraries and the Digital Research Alliance of Canada, hosting open GIS datasets, historical maps, and spatial research outputs with DOIs.",
+      "creators": [
+        "Scholars Portal & Digital Research Alliance of Canada"
+      ],
+      "coverage": {
+        "scope": "pan-canadian"
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "borealis",
+        "dataverse",
+        "research-data",
+        "geospatial",
+        "doi"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "Verified HTTP 200 via direct GET check."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "col-national-on",
+        "added_date": "2026-12-28"
+      },
+      "collection": "canada-open-deep",
+      "collection_name": "Canada Federal & Pan-Canadian Open Geospatial",
+      "jurisdiction": "CA",
+      "city": "",
+      "category_name": "Open Research Repositories & National Media",
+      "dimension": "culture-community"
+    },
+    {
+      "id": "nrcan-canada-flood-map-inventory",
+      "name": "Canada Flood Map Inventory (CFM)",
+      "category": "climate-hydrology",
+      "entry_type": [
+        "dataset"
+      ],
+      "url": "https://open.canada.ca/data/en/dataset/a13a2575-5bda-4bfd-a9b1-5bd2dd583f09",
+      "summary": "Federal-provincial-territorial inventory compiled by Natural Resources Canada under FHIMP, cataloging completed flood hazard maps and studies across Canada with pointers to underlying regional map sources.",
+      "creators": [
+        "Natural Resources Canada (NRCan / FHIMP)"
+      ],
+      "last_updated": "2026-07-31",
+      "coverage": {
+        "scope": "pan-canadian"
+      },
+      "access": "free-open",
+      "status": "active",
+      "license": "Open Government Licence - Canada",
+      "tags": [
+        "nrcan",
+        "fhimp",
+        "flood-mapping",
+        "inventory",
+        "hydrology"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "Verified via Open Canada CKAN API and HTTP 200 dataset page."
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "col-national-on",
+        "added_date": "2026-12-28"
+      },
+      "collection": "canada-open-deep",
+      "collection_name": "Canada Federal & Pan-Canadian Open Geospatial",
+      "jurisdiction": "CA",
+      "city": "",
+      "category_name": "Climate, Weather, Flood & Hydrology Data",
+      "dimension": "environment-climate"
+    },
+    {
+      "id": "nrcan-cdem-legacy",
+      "name": "Canadian Digital Elevation Model (CDEM), 1945-2011",
+      "category": "elevation-lidar",
+      "entry_type": [
+        "dataset",
+        "archive"
+      ],
+      "url": "https://open.canada.ca/data/en/dataset/7f245e4d-76c2-4caa-951a-45d1d2051333",
+      "summary": "Legacy national digital elevation model compiled by Natural Resources Canada from 1945-2011 source mapping. Retained as an open historical reference alongside the newer MRDEM and HRDEM CanElevation products.",
+      "creators": [
+        "Natural Resources Canada (NRCan)"
+      ],
+      "year_published": "1945-2011",
+      "coverage": {
+        "scope": "pan-canadian"
+      },
+      "access": "free-open",
+      "status": "static-snapshot",
+      "license": "Open Government Licence - Canada",
+      "formats": [
+        "GeoTIFF"
+      ],
+      "tags": [
+        "nrcan",
+        "cdem",
+        "elevation",
+        "legacy",
+        "geotiff"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "Verified HTTP 200 via direct GET check."
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "col-national-on",
+        "added_date": "2026-12-28"
+      },
+      "collection": "canada-open-deep",
+      "collection_name": "Canada Federal & Pan-Canadian Open Geospatial",
+      "jurisdiction": "CA",
+      "city": "",
+      "category_name": "National Elevation, LiDAR & Bathymetry",
+      "dimension": "geospatial-maps"
+    },
+    {
+      "id": "nrcan-canadian-geographical-names",
+      "name": "Canadian Geographical Names (CGN)",
+      "category": "national-geospatial",
+      "entry_type": [
+        "dataset"
+      ],
+      "url": "https://open.canada.ca/data/en/dataset/e27c6eba-3c5d-4051-9db2-082dc6411c2c",
+      "summary": "Authoritative national database of official geographical and place names, populated places, administrative areas, and terrain features approved by the Geographical Names Board of Canada.",
+      "creators": [
+        "Natural Resources Canada (GNBC / CCMEO)"
+      ],
+      "coverage": {
+        "scope": "pan-canadian"
+      },
+      "access": "free-open",
+      "status": "active",
+      "license": "Open Government Licence - Canada",
+      "formats": [
+        "CSV",
+        "Shapefile",
+        "KML"
+      ],
+      "tags": [
+        "nrcan",
+        "cgndb",
+        "toponymy",
+        "place-names",
+        "vector"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "Verified HTTP 200 via direct GET check."
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "col-national-on",
+        "added_date": "2026-12-28"
+      },
+      "collection": "canada-open-deep",
+      "collection_name": "Canada Federal & Pan-Canadian Open Geospatial",
+      "jurisdiction": "CA",
+      "city": "",
+      "category_name": "National Vector, Building & Base Map Layers",
+      "dimension": "geospatial-maps"
+    },
+    {
+      "id": "canadian-museum-of-history-collections",
+      "name": "Canadian Museum of History - Search Collections",
+      "category": "heritage-open-archives",
+      "entry_type": [
+        "archive",
+        "platform"
+      ],
+      "url": "https://www.historymuseum.ca/collections/",
+      "summary": "Online public catalog of artifacts, archival documents, photographs, sound recordings, and moving images from the Canadian Museum of History's national holdings.",
+      "creators": [
+        "Canadian Museum of History"
+      ],
+      "coverage": {
+        "scope": "pan-canadian"
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "museum",
+        "history",
+        "collections",
+        "archive",
+        "heritage"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "Verified HTTP 200 via direct GET check."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "col-national-on",
+        "added_date": "2026-12-28"
+      },
+      "collection": "canada-open-deep",
+      "collection_name": "Canada Federal & Pan-Canadian Open Geospatial",
+      "jurisdiction": "CA",
+      "city": "",
+      "category_name": "Federal Heritage, Museums & Digitized Archives",
+      "dimension": "heritage-archives"
+    },
+    {
+      "id": "canadiana-heritage-archive",
+      "name": "Canadiana & Heritage Digitized Archives",
+      "category": "heritage-open-archives",
+      "entry_type": [
+        "archive",
+        "platform"
+      ],
+      "url": "https://www.canadiana.ca/",
+      "related_urls": [
+        {
+          "label": "Heritage Collection (CRKN)",
+          "url": "https://heritage.canadiana.ca/"
+        }
+      ],
+      "summary": "Digitized early Canadian publications, historical periodicals, manuscripts, maps, and archival microfilm collections maintained by the Canadian Research Knowledge Network (CRKN) for open public research.",
+      "creators": [
+        "Canadian Research Knowledge Network (CRKN)"
+      ],
+      "coverage": {
+        "scope": "pan-canadian"
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "canadiana",
+        "heritage",
+        "archives",
+        "maps",
+        "digitized"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "Verified HTTP 200 on canadiana.ca and heritage.canadiana.ca."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "col-national-on",
+        "added_date": "2026-12-28"
+      },
+      "collection": "canada-open-deep",
+      "collection_name": "Canada Federal & Pan-Canadian Open Geospatial",
+      "jurisdiction": "CA",
+      "city": "",
+      "category_name": "Federal Heritage, Museums & Digitized Archives",
+      "dimension": "heritage-archives"
+    },
+    {
+      "id": "chs-nonna-bathymetry",
+      "name": "CHS Non-Navigational (NONNA) Bathymetric Data",
+      "category": "elevation-lidar",
+      "entry_type": [
+        "dataset"
+      ],
+      "url": "https://open.canada.ca/data/en/dataset/d3881c4c-650d-4070-bf9b-1e00aabf0a1d",
+      "related_urls": [
+        {
+          "label": "CHS NONNA Data Portal",
+          "url": "https://data.chs-shc.ca/login"
+        }
+      ],
+      "summary": "Canadian Hydrographic Service open bathymetric depth grids at 10 m and 100 m nominal resolutions for coastal science, terrain fusion, and marine research. Explicitly non-navigational.",
+      "creators": [
+        "Fisheries and Oceans Canada (CHS / DFO)"
+      ],
+      "last_updated": "2026-05-15",
+      "coverage": {
+        "scope": "coastal-marine"
+      },
+      "access": "free-open",
+      "status": "active",
+      "license": "Open Government Licence - Canada",
+      "formats": [
+        "BAG",
+        "CSAR",
+        "GeoTIFF",
+        "XYZ"
+      ],
+      "key_metrics": "10 m (NONNA-10) and 100 m (NONNA-100) resolutions",
+      "tags": [
+        "chs",
+        "bathymetry",
+        "nonna",
+        "marine",
+        "coastal"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "Verified via Open Canada CKAN API and HTTP 200 dataset page."
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "col-national-on",
+        "added_date": "2026-12-28"
+      },
+      "notes": "Strictly for non-navigational use; does not replace official nautical charts.",
+      "collection": "canada-open-deep",
+      "collection_name": "Canada Federal & Pan-Canadian Open Geospatial",
+      "jurisdiction": "CA",
+      "city": "",
+      "category_name": "National Elevation, LiDAR & Bathymetry",
+      "dimension": "geospatial-maps"
+    },
+    {
+      "id": "climate-atlas-canada",
+      "name": "Climate Atlas of Canada",
+      "category": "climate-hydrology",
+      "entry_type": [
+        "web-app",
+        "platform"
+      ],
+      "url": "https://climateatlas.ca/",
+      "summary": "Interactive mapping and storytelling platform combining downscaled climate model projections with regional data visualizations across Canadian municipalities, watersheds, and Indigenous communities.",
+      "creators": [
+        "Prairie Climate Centre, University of Winnipeg"
+      ],
+      "coverage": {
+        "scope": "pan-canadian"
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "climate",
+        "atlas",
+        "interactive-map",
+        "projections",
+        "canada"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "Verified HTTP 200 via direct GET check."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "col-national-on",
+        "added_date": "2026-12-28"
+      },
+      "collection": "canada-open-deep",
+      "collection_name": "Canada Federal & Pan-Canadian Open Geospatial",
+      "jurisdiction": "CA",
+      "city": "",
+      "category_name": "Climate, Weather, Flood & Hydrology Data",
+      "dimension": "environment-climate"
+    },
+    {
+      "id": "climatedata-ca",
+      "name": "ClimateData.ca",
+      "category": "climate-hydrology",
+      "entry_type": [
+        "web-app",
+        "platform",
+        "dataset"
+      ],
+      "url": "https://climatedata.ca/",
+      "repo_url": "https://github.com/ECCC-CCCS/geomet-climate",
+      "summary": "Bilingual portal developed by the Canadian Centre for Climate Services and regional climate partners providing high-resolution historical climate observations and downscaled future projections with custom downloads.",
+      "creators": [
+        "Canadian Centre for Climate Services (ECCC) & Regional Partners"
+      ],
+      "last_updated": "2026-12-16",
+      "coverage": {
+        "scope": "pan-canadian"
+      },
+      "access": "free-open",
+      "status": "active",
+      "license": "GPL-3.0 (geomet-climate service)",
+      "open_source": true,
+      "key_metrics": "geomet-climate: 21 GitHub stars",
+      "tags": [
+        "climate",
+        "projections",
+        "cccs",
+        "eccc",
+        "open-data"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "Verified HTTP 200 on climatedata.ca and GitHub API for geomet-climate."
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "col-national-on",
+        "added_date": "2026-12-28"
+      },
+      "collection": "canada-open-deep",
+      "collection_name": "Canada Federal & Pan-Canadian Open Geospatial",
+      "jurisdiction": "CA",
+      "city": "",
+      "category_name": "Climate, Weather, Flood & Hydrology Data",
+      "dimension": "environment-climate"
+    },
+    {
+      "id": "digital-museums-canada",
+      "name": "Digital Museums Canada",
+      "category": "heritage-open-archives",
+      "entry_type": [
+        "platform",
+        "archive"
+      ],
+      "url": "https://www.digitalmuseums.ca/",
+      "summary": "Online investment program managed by the Canadian Museum of History showcasing bilingual digital exhibitions, community stories, and heritage projects produced with museums and heritage organizations across Canada.",
+      "creators": [
+        "Canadian Museum of History"
+      ],
+      "coverage": {
+        "scope": "pan-canadian"
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "digital-museums",
+        "heritage",
+        "exhibitions",
+        "bilingual"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "Verified HTTP 200 via direct GET check."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "col-national-on",
+        "added_date": "2026-12-28"
+      },
+      "collection": "canada-open-deep",
+      "collection_name": "Canada Federal & Pan-Canadian Open Geospatial",
+      "jurisdiction": "CA",
+      "city": "",
+      "category_name": "Federal Heritage, Museums & Digitized Archives",
+      "dimension": "heritage-archives"
+    },
+    {
+      "id": "parks-canada-federal-heritage",
+      "name": "Federal Heritage Designations",
+      "category": "heritage-open-archives",
+      "entry_type": [
+        "dataset",
+        "archive"
+      ],
+      "url": "https://open.canada.ca/data/en/dataset/49d5ba7d-d860-40d9-9183-892979e4acbe",
+      "related_urls": [
+        {
+          "label": "Parks Canada Culture & Designations",
+          "url": "https://parks.canada.ca/culture/designation"
+        }
+      ],
+      "summary": "Open dataset of national historic sites, heritage buildings, and cultural designations administered by Parks Canada across all provinces and territories, supporting heritage mapping and spatial inventories.",
+      "creators": [
+        "Parks Canada"
+      ],
+      "last_updated": "2026-10-04",
+      "coverage": {
+        "scope": "pan-canadian"
+      },
+      "access": "free-open",
+      "status": "active",
+      "license": "Open Government Licence - Canada",
+      "tags": [
+        "parks-canada",
+        "heritage",
+        "historic-sites",
+        "open-data"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "Verified via Open Canada CKAN API and HTTP 200 on Parks Canada designation page."
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "col-national-on",
+        "added_date": "2026-12-28"
+      },
+      "collection": "canada-open-deep",
+      "collection_name": "Canada Federal & Pan-Canadian Open Geospatial",
+      "jurisdiction": "CA",
+      "city": "",
+      "category_name": "Federal Heritage, Museums & Digitized Archives",
+      "dimension": "heritage-archives"
+    },
+    {
+      "id": "frdr-canada-repository",
+      "name": "Federated Research Data Repository (FRDR-DFDR)",
+      "category": "open-media-research",
+      "entry_type": [
+        "platform",
+        "dataset",
+        "archive"
+      ],
+      "url": "https://www.frdr-dfdr.ca/repo/",
+      "summary": "National bilingual repository for large-scale Canadian research datasets such as LiDAR archives, satellite imagery, and spatial modelling outputs, supporting persistent DOIs and public downloads.",
+      "creators": [
+        "Digital Research Alliance of Canada"
+      ],
+      "coverage": {
+        "scope": "pan-canadian"
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "frdr",
+        "research-data",
+        "large-datasets",
+        "open-science"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "Verified HTTP 200 via direct GET check."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "col-national-on",
+        "added_date": "2026-12-28"
+      },
+      "collection": "canada-open-deep",
+      "collection_name": "Canada Federal & Pan-Canadian Open Geospatial",
+      "jurisdiction": "CA",
+      "city": "",
+      "category_name": "Open Research Repositories & National Media",
+      "dimension": "culture-community"
+    },
+    {
+      "id": "geo-ca-discovery-platform",
+      "name": "GEO.ca Discovery Platform & Map Browser",
+      "category": "spatial-platforms-tools",
+      "entry_type": [
+        "platform",
+        "web-app"
+      ],
+      "url": "https://geo.ca/",
+      "demo_url": "https://app.geo.ca/en-ca/map-browser",
+      "summary": "Collaborative federal, provincial, and territorial platform serving as Canada's unified hub for discovering, filtering, and visualizing open geospatial datasets through an interactive map browser.",
+      "creators": [
+        "Natural Resources Canada (CCMEO) & FPT Partners"
+      ],
+      "coverage": {
+        "scope": "pan-canadian"
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "geo-ca",
+        "discovery",
+        "map-browser",
+        "cgdi",
+        "open-data"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "Verified HTTP 200 on geo.ca and app.geo.ca map browser."
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "col-national-on",
+        "added_date": "2026-12-28"
+      },
+      "collection": "canada-open-deep",
+      "collection_name": "Canada Federal & Pan-Canadian Open Geospatial",
+      "jurisdiction": "CA",
+      "city": "",
+      "category_name": "Open Spatial Platforms & Viewer Toolkits",
+      "dimension": "3d-spatial"
+    },
+    {
+      "id": "cgp-geoview",
+      "name": "GeoView - Canadian Geospatial Platform Viewer",
+      "category": "spatial-platforms-tools",
+      "entry_type": [
+        "source-code",
+        "tool-library"
+      ],
+      "url": "https://github.com/Canadian-Geospatial-Platform/geoview",
+      "summary": "Open-source bilingual web mapping viewer powering the Canadian Geospatial Platform (GEO.ca), supporting OGC web services, vector layers, and accessible map embedding.",
+      "creators": [
+        "Canadian Geospatial Platform / NRCan"
+      ],
+      "last_updated": "2026-12-28",
+      "coverage": {
+        "scope": "pan-canadian"
+      },
+      "access": "free-open",
+      "status": "active",
+      "open_source": true,
+      "key_metrics": "38 GitHub stars",
+      "tags": [
+        "geoview",
+        "web-mapping",
+        "ogc",
+        "bilingual",
+        "nrcan"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "github-api",
+        "confidence": "high",
+        "notes": "Verified via gh api and HTTP 200 repo page."
+      },
+      "provenance": {
+        "discovered_via": "github",
+        "added_by": "col-national-on",
+        "added_date": "2026-12-28"
+      },
+      "collection": "canada-open-deep",
+      "collection_name": "Canada Federal & Pan-Canadian Open Geospatial",
+      "jurisdiction": "CA",
+      "city": "",
+      "category_name": "Open Spatial Platforms & Viewer Toolkits",
+      "dimension": "3d-spatial"
+    },
+    {
+      "id": "nrcan-hrdem-canelevation",
+      "name": "High Resolution Digital Elevation Model (HRDEM) - CanElevation Series",
+      "category": "elevation-lidar",
+      "entry_type": [
+        "dataset",
+        "api-tiles"
+      ],
+      "url": "https://open.canada.ca/data/en/dataset/957782bf-847c-4644-a757-e383c0057995",
+      "related_urls": [
+        {
+          "label": "CCMEO STAC API",
+          "url": "https://datacube.services.geo.ca/stac/api/"
+        },
+        {
+          "label": "AWS Open Data Registry (CanElevation)",
+          "url": "https://registry.opendata.aws/canelevation-dem/"
+        }
+      ],
+      "summary": "Natural Resources Canada's flagship high-resolution DTM and DSM elevation dataset under the CanElevation Series, derived from airborne LiDAR and optical stereo imagery across priority areas of Canada.",
+      "creators": [
+        "Natural Resources Canada (NRCan / CCMEO)"
+      ],
+      "last_updated": "2026-10-26",
+      "coverage": {
+        "scope": "pan-canadian",
+        "area_notes": "Targeted urban, flood-risk, and Arctic regions across Canada."
+      },
+      "access": "free-open",
+      "status": "active",
+      "license": "Open Government Licence - Canada",
+      "formats": [
+        "GeoTIFF",
+        "COG",
+        "STAC"
+      ],
+      "tags": [
+        "nrcan",
+        "hrdem",
+        "canelevation",
+        "lidar",
+        "dtm",
+        "dsm"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "Verified via Open Canada CKAN API and HTTP 200 dataset page."
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "col-national-on",
+        "added_date": "2026-12-28"
+      },
+      "collection": "canada-open-deep",
+      "collection_name": "Canada Federal & Pan-Canadian Open Geospatial",
+      "jurisdiction": "CA",
+      "city": "",
+      "category_name": "National Elevation, LiDAR & Bathymetry",
+      "dimension": "geospatial-maps"
+    },
+    {
+      "id": "nrcan-hrdem-mosaic",
+      "name": "High Resolution Digital Elevation Model Mosaic (HRDEM Mosaic) - CanElevation Series",
+      "category": "elevation-lidar",
+      "entry_type": [
+        "dataset",
+        "api-tiles"
+      ],
+      "url": "https://open.canada.ca/data/en/dataset/0fe65119-e96e-4a57-8bfe-9d9245fba06b",
+      "summary": "Seamless mosaic product assembling the most recent HRDEM airborne LiDAR and stereo-imagery elevation datasets into continuous 1 m and 2 m DTM and DSM collections accessible through STAC and cloud-optimized streaming.",
+      "creators": [
+        "Natural Resources Canada (NRCan / CCMEO)"
+      ],
+      "last_updated": "2026-11-12",
+      "coverage": {
+        "scope": "pan-canadian"
+      },
+      "access": "free-open",
+      "status": "active",
+      "license": "Open Government Licence - Canada",
+      "formats": [
+        "COG",
+        "STAC",
+        "VRT"
+      ],
+      "tags": [
+        "nrcan",
+        "hrdem",
+        "mosaic",
+        "elevation",
+        "cog"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "Verified via Open Canada CKAN API and HTTP 200 dataset page."
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "col-national-on",
+        "added_date": "2026-12-28"
+      },
+      "collection": "canada-open-deep",
+      "collection_name": "Canada Federal & Pan-Canadian Open Geospatial",
+      "jurisdiction": "CA",
+      "city": "",
+      "category_name": "National Elevation, LiDAR & Bathymetry",
+      "dimension": "geospatial-maps"
+    },
+    {
+      "id": "nrcan-historical-flood-events",
+      "name": "Historical Flood Events (HFE)",
+      "category": "climate-hydrology",
+      "entry_type": [
+        "dataset"
+      ],
+      "url": "https://open.canada.ca/data/en/dataset/fe83a604-aa5a-4e46-903c-685f8b0cc33c",
+      "summary": "Open geospatial inventory of documented historical flood events across Canada maintained by Natural Resources Canada to support flood risk assessment, mapping validation, and climate adaptation research.",
+      "creators": [
+        "Natural Resources Canada (NRCan / FHIMP)"
+      ],
+      "last_updated": "2026-11-20",
+      "coverage": {
+        "scope": "pan-canadian"
+      },
+      "access": "free-open",
+      "status": "active",
+      "license": "Open Government Licence - Canada",
+      "tags": [
+        "nrcan",
+        "floods",
+        "historical",
+        "hydrology",
+        "fhimp"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "Verified via Open Canada CKAN API and HTTP 200 dataset page."
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "col-national-on",
+        "added_date": "2026-12-28"
+      },
+      "collection": "canada-open-deep",
+      "collection_name": "Canada Federal & Pan-Canadian Open Geospatial",
+      "jurisdiction": "CA",
+      "city": "",
+      "category_name": "Climate, Weather, Flood & Hydrology Data",
+      "dimension": "environment-climate"
+    },
+    {
+      "id": "nrcan-lidar-point-clouds",
+      "name": "LiDAR Point Clouds - CanElevation Series",
+      "category": "elevation-lidar",
+      "entry_type": [
+        "dataset",
+        "point-cloud"
+      ],
+      "url": "https://open.canada.ca/data/en/dataset/7069387e-9986-4297-9f55-0288e9676947",
+      "summary": "National collection of airborne LiDAR 3D point clouds acquired across Canada by NRCan and partner agencies, published in compressed LAZ and Cloud Optimized Point Cloud (COPC) formats under CGVD2013.",
+      "creators": [
+        "Natural Resources Canada (NRCan / CCMEO)"
+      ],
+      "last_updated": "2026-11-26",
+      "coverage": {
+        "scope": "pan-canadian"
+      },
+      "access": "free-open",
+      "status": "active",
+      "license": "Open Government Licence - Canada",
+      "formats": [
+        "LAZ",
+        "COPC"
+      ],
+      "tags": [
+        "nrcan",
+        "lidar",
+        "point-cloud",
+        "copc",
+        "laz",
+        "canelevation"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "Verified via Open Canada CKAN API and HTTP 200 dataset page."
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "col-national-on",
+        "added_date": "2026-12-28"
+      },
+      "collection": "canada-open-deep",
+      "collection_name": "Canada Federal & Pan-Canadian Open Geospatial",
+      "jurisdiction": "CA",
+      "city": "",
+      "category_name": "National Elevation, LiDAR & Bathymetry",
+      "dimension": "geospatial-maps"
+    },
+    {
+      "id": "lunaris-research-discovery",
+      "name": "Lunaris - Canadian Research Data Discovery",
+      "category": "open-media-research",
+      "entry_type": [
+        "platform",
+        "web-app"
+      ],
+      "url": "https://www.lunaris.ca/",
+      "summary": "Bilingual national research data discovery portal aggregating metadata from Canadian academic and public repositories with both keyword and map-based geospatial search.",
+      "creators": [
+        "Digital Research Alliance of Canada"
+      ],
+      "coverage": {
+        "scope": "pan-canadian"
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "lunaris",
+        "discovery",
+        "geospatial-search",
+        "open-science"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "Verified HTTP 200 via direct GET check."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "col-national-on",
+        "added_date": "2026-12-28"
+      },
+      "collection": "canada-open-deep",
+      "collection_name": "Canada Federal & Pan-Canadian Open Geospatial",
+      "jurisdiction": "CA",
+      "city": "",
+      "category_name": "Open Research Repositories & National Media",
+      "dimension": "culture-community"
+    },
+    {
+      "id": "nrcan-mrdem-canelevation",
+      "name": "Medium Resolution Digital Elevation Model (MRDEM) - CanElevation Series",
+      "category": "elevation-lidar",
+      "entry_type": [
+        "dataset",
+        "api-tiles"
+      ],
+      "url": "https://open.canada.ca/data/en/dataset/18752265-bda3-498c-a4ba-9dfe68cb98da",
+      "summary": "Nationwide 30-metre resolution DTM and DSM replacing the legacy CDEM. Integrates Copernicus DEM (TanDEM-X) data with resampled HRDEM LiDAR coverage referenced to CGVD2013.",
+      "creators": [
+        "Natural Resources Canada (NRCan / CCMEO)"
+      ],
+      "last_updated": "2026-07-16",
+      "coverage": {
+        "scope": "pan-canadian",
+        "area_notes": "Full Canadian landmass plus cross-border watersheds."
+      },
+      "access": "free-open",
+      "status": "active",
+      "license": "Open Government Licence - Canada",
+      "formats": [
+        "COG",
+        "STAC",
+        "WMS",
+        "VRT"
+      ],
+      "key_metrics": "30 m spatial resolution, CGVD2013 vertical datum",
+      "tags": [
+        "nrcan",
+        "mrdem",
+        "canelevation",
+        "elevation",
+        "cgvd2013"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "Verified via Open Canada CKAN API and HTTP 200 dataset page."
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "col-national-on",
+        "added_date": "2026-12-28"
+      },
+      "collection": "canada-open-deep",
+      "collection_name": "Canada Federal & Pan-Canadian Open Geospatial",
+      "jurisdiction": "CA",
+      "city": "",
+      "category_name": "National Elevation, LiDAR & Bathymetry",
+      "dimension": "geospatial-maps"
+    },
+    {
+      "id": "eccc-msc-geomet-api",
+      "name": "MSC GeoMet OGC API (Environment and Climate Change Canada)",
+      "category": "climate-hydrology",
+      "entry_type": [
+        "api-tiles",
+        "platform"
+      ],
+      "url": "https://api.weather.gc.ca/",
+      "repo_url": "https://github.com/ECCC-MSC/geomet-data-registry",
+      "summary": "Meteorological Service of Canada OGC API providing open, standards-based access to real-time weather observations, alerts, radar, hydrometric stations, and historical climate datasets across Canada.",
+      "creators": [
+        "Environment and Climate Change Canada (MSC)"
+      ],
+      "coverage": {
+        "scope": "pan-canadian"
+      },
+      "access": "free-open",
+      "status": "active",
+      "license": "Open Government Licence - Canada",
+      "open_source": true,
+      "formats": [
+        "GeoJSON",
+        "JSON",
+        "OGC API",
+        "WMS"
+      ],
+      "key_metrics": "geomet-data-registry: 13 GitHub stars",
+      "tags": [
+        "eccc",
+        "geomet",
+        "ogc-api",
+        "weather",
+        "hydrometric"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "Verified HTTP 200 on api.weather.gc.ca and GitHub API."
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "col-national-on",
+        "added_date": "2026-12-28"
+      },
+      "collection": "canada-open-deep",
+      "collection_name": "Canada Federal & Pan-Canadian Open Geospatial",
+      "jurisdiction": "CA",
+      "city": "",
+      "category_name": "Climate, Weather, Flood & Hydrology Data",
+      "dimension": "environment-climate"
+    },
+    {
+      "id": "nfb-archives",
+      "name": "National Film Board of Canada (NFB) Archives",
+      "category": "open-media-research",
+      "entry_type": [
+        "archive",
+        "platform",
+        "video-timelapse"
+      ],
+      "url": "https://archives.nfb.ca/",
+      "related_urls": [
+        {
+          "label": "NFB Online Film Collection",
+          "url": "https://www.nfb.ca/"
+        }
+      ],
+      "summary": "Archival footage and photography discovery portal of the National Film Board of Canada covering Canadian documentary, urban, and cultural history. Companion streaming catalog at nfb.ca offers free online viewing.",
+      "creators": [
+        "National Film Board of Canada (NFB / ONF)"
+      ],
+      "coverage": {
+        "scope": "pan-canadian"
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "nfb",
+        "onf",
+        "film-archive",
+        "documentary",
+        "media"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "Verified HTTP 200 on archives.nfb.ca and nfb.ca."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "col-national-on",
+        "added_date": "2026-12-28"
+      },
+      "collection": "canada-open-deep",
+      "collection_name": "Canada Federal & Pan-Canadian Open Geospatial",
+      "jurisdiction": "CA",
+      "city": "",
+      "category_name": "Open Research Repositories & National Media",
+      "dimension": "culture-community"
+    },
+    {
+      "id": "nrcan-national-railway-network",
+      "name": "National Railway Network (NRWN) - GeoBase Series",
+      "category": "transit-infrastructure",
+      "entry_type": [
+        "dataset"
+      ],
+      "url": "https://open.canada.ca/data/en/dataset/ac26807e-a1e8-49fa-87bf-451175a859b8",
+      "summary": "Federal GeoBase vector dataset describing Canada's rail infrastructure, including track segments, crossings, stations, junctions, operators, and subdivision identifiers.",
+      "creators": [
+        "Natural Resources Canada (NRCan)"
+      ],
+      "last_updated": "2021-05-19",
+      "coverage": {
+        "scope": "pan-canadian"
+      },
+      "access": "free-open",
+      "status": "active",
+      "license": "Open Government Licence - Canada",
+      "tags": [
+        "nrwn",
+        "geobase",
+        "railway",
+        "nrcan",
+        "infrastructure"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "Verified via Open Canada CKAN API and HTTP 200 dataset page."
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "col-national-on",
+        "added_date": "2026-12-28"
+      },
+      "collection": "canada-open-deep",
+      "collection_name": "Canada Federal & Pan-Canadian Open Geospatial",
+      "jurisdiction": "CA",
+      "city": "",
+      "category_name": "National Transport & Infrastructure Networks",
+      "dimension": "civic-transit"
+    },
+    {
+      "id": "nrcan-national-road-network",
+      "name": "National Road Network (NRN) - GeoBase Series",
+      "category": "transit-infrastructure",
+      "entry_type": [
+        "dataset"
+      ],
+      "url": "https://open.canada.ca/data/en/dataset/3d282116-e556-400c-9306-ca1a3cada77f",
+      "related_urls": [
+        {
+          "label": "StatCan EGP Canadian Road Network",
+          "url": "https://github.com/StatCan/egp-crn"
+        }
+      ],
+      "summary": "Seamless geospatial vector dataset of Canadian road segments, ferry connections, junctions, street names, address ranges, and road classes distributed across thirteen provincial and territorial packages.",
+      "creators": [
+        "Statistics Canada & FPT Partners"
+      ],
+      "coverage": {
+        "scope": "pan-canadian"
+      },
+      "access": "free-open",
+      "status": "active",
+      "license": "Open Government Licence - Canada",
+      "tags": [
+        "nrn",
+        "geobase",
+        "roads",
+        "statcan",
+        "routing"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "Verified HTTP 200 on Open Canada dataset page and StatCan GitHub repo."
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "col-national-on",
+        "added_date": "2026-12-28"
+      },
+      "collection": "canada-open-deep",
+      "collection_name": "Canada Federal & Pan-Canadian Open Geospatial",
+      "jurisdiction": "CA",
+      "city": "",
+      "category_name": "National Transport & Infrastructure Networks",
+      "dimension": "civic-transit"
+    },
+    {
+      "id": "overture-maps-buildings",
+      "name": "Overture Maps Foundation - Buildings Theme",
+      "category": "national-geospatial",
+      "entry_type": [
+        "dataset",
+        "tool-library",
+        "web-app"
+      ],
+      "url": "https://docs.overturemaps.org/guides/buildings/",
+      "repo_url": "https://github.com/OvertureMaps/overturemaps-py",
+      "demo_url": "https://explore.overturemaps.org/",
+      "related_urls": [
+        {
+          "label": "Overture Maps Data Repository",
+          "url": "https://github.com/OvertureMaps/data"
+        }
+      ],
+      "summary": "Cloud-native GeoParquet global buildings layer conflating OpenStreetMap and open footprint datasets with height and floor attributes, queryable by Canadian bounding box via DuckDB or the MIT-licensed Python CLI.",
+      "creators": [
+        "Overture Maps Foundation"
+      ],
+      "last_updated": "2026-12-22",
+      "coverage": {
+        "scope": "global-with-canada"
+      },
+      "access": "free-open",
+      "status": "active",
+      "license": "MIT (CLI & data repo); ODbL / CDLA-Permissive-2.0 (data)",
+      "open_source": true,
+      "formats": [
+        "GeoParquet",
+        "GeoJSON"
+      ],
+      "key_metrics": "overturemaps-py: 287 GitHub stars; data repo: 1,190 stars",
+      "tags": [
+        "overture",
+        "buildings",
+        "geoparquet",
+        "osm",
+        "cli"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "github-api",
+        "confidence": "high",
+        "notes": "Verified docs, explorer, and GitHub API metadata for overturemaps-py and data."
+      },
+      "provenance": {
+        "discovered_via": "github",
+        "added_by": "col-national-on",
+        "added_date": "2026-12-28"
+      },
+      "collection": "canada-open-deep",
+      "collection_name": "Canada Federal & Pan-Canadian Open Geospatial",
+      "jurisdiction": "CA",
+      "city": "",
+      "category_name": "National Vector, Building & Base Map Layers",
+      "dimension": "geospatial-maps"
+    },
+    {
+      "id": "ramp-fgpv-viewer",
+      "name": "RAMP / Federal Geospatial Platform Visualiser (FGPV)",
+      "category": "spatial-platforms-tools",
+      "entry_type": [
+        "source-code",
+        "tool-library"
+      ],
+      "url": "https://github.com/fgpv-vpgf/fgpv-vpgf",
+      "summary": "Reusable Accessible Mapping Platform (RAMP), a JavaScript web mapping viewer built by Government of Canada contributors for responsive, WCAG 2.0 AA compliant federal map applications.",
+      "creators": [
+        "Government of Canada / FGPV-VPGF Contributors"
+      ],
+      "last_updated": "2026-12-05",
+      "coverage": {
+        "scope": "pan-canadian"
+      },
+      "access": "free-open",
+      "status": "active",
+      "open_source": true,
+      "key_metrics": "47 GitHub stars",
+      "tags": [
+        "ramp",
+        "fgpv",
+        "web-mapping",
+        "accessibility",
+        "javascript"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "github-api",
+        "confidence": "high",
+        "notes": "Verified via gh api and HTTP 200 repo page."
+      },
+      "provenance": {
+        "discovered_via": "github",
+        "added_by": "col-national-on",
+        "added_date": "2026-12-28"
+      },
+      "collection": "canada-open-deep",
+      "collection_name": "Canada Federal & Pan-Canadian Open Geospatial",
+      "jurisdiction": "CA",
+      "city": "",
+      "category_name": "Open Spatial Platforms & Viewer Toolkits",
+      "dimension": "3d-spatial"
+    },
+    {
+      "id": "statcan-open-database-buildings",
+      "name": "The Open Database of Buildings (ODB)",
+      "category": "national-geospatial",
+      "entry_type": [
+        "dataset"
+      ],
+      "url": "https://open.canada.ca/data/en/dataset/40e37a0f-1393-4e91-bd00-334dceb26e34",
+      "related_urls": [
+        {
+          "label": "Statistics Canada LODE Databases",
+          "url": "https://www.statcan.gc.ca/en/lode/databases"
+        }
+      ],
+      "summary": "Harmonized national repository compiled by Statistics Canada's Linkable Open Data Environment (LODE), aggregating municipal, regional, provincial, and federal building footprint datasets across Canada.",
+      "creators": [
+        "Statistics Canada"
+      ],
+      "last_updated": "2026-12-17",
+      "coverage": {
+        "scope": "pan-canadian"
+      },
+      "access": "free-open",
+      "status": "active",
+      "license": "Open Government Licence - Canada",
+      "formats": [
+        "GeoPackage"
+      ],
+      "tags": [
+        "statcan",
+        "odb",
+        "lode",
+        "buildings",
+        "footprints"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "Verified via Open Canada CKAN API and HTTP 200 dataset page."
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "col-national-on",
+        "added_date": "2026-12-28"
+      },
+      "collection": "canada-open-deep",
+      "collection_name": "Canada Federal & Pan-Canadian Open Geospatial",
+      "jurisdiction": "CA",
+      "city": "",
+      "category_name": "National Vector, Building & Base Map Layers",
+      "dimension": "geospatial-maps"
+    },
+    {
+      "id": "nrcan-canvec-series",
+      "name": "Topographic Data of Canada - CanVec Series",
+      "category": "national-geospatial",
+      "entry_type": [
+        "dataset"
+      ],
+      "url": "https://open.canada.ca/data/en/dataset/8ba2aa2a-7bb9-4448-b4d7-f164409fe056",
+      "related_urls": [
+        {
+          "label": "NRCan CanVec FTP Directory",
+          "url": "https://ftp.maps.canada.ca/pub/nrcan_rncan/vector/canvec/"
+        }
+      ],
+      "summary": "Multi-scale vector topographic reference series covering hydrography, transport, elevation contours, administrative boundaries, and toponymy across all of Canada.",
+      "creators": [
+        "Natural Resources Canada (NRCan)"
+      ],
+      "last_updated": "2025-12-22",
+      "coverage": {
+        "scope": "pan-canadian"
+      },
+      "access": "free-open",
+      "status": "active",
+      "license": "Open Government Licence - Canada",
+      "tags": [
+        "nrcan",
+        "canvec",
+        "topographic",
+        "vector",
+        "hydrography"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "Verified via Open Canada CKAN API and HTTP 200 FTP index."
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "col-national-on",
+        "added_date": "2026-12-28"
+      },
+      "collection": "canada-open-deep",
+      "collection_name": "Canada Federal & Pan-Canadian Open Geospatial",
+      "jurisdiction": "CA",
+      "city": "",
+      "category_name": "National Vector, Building & Base Map Layers",
+      "dimension": "geospatial-maps"
+    }
+  ]
+}

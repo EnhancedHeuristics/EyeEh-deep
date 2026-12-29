@@ -1,0 +1,34 @@
+id: ville-de-montreal-mnt
+name: Ville de Montréal — Modèle numérique de terrain (MNT)
+category: official-open-data
+entry_type:
+- dataset
+url: https://www.donneesquebec.ca/recherche/dataset/vmtl-modele-numerique-de-terrain-mnt
+summary: Official digital terrain model (MNT) for the City of Montréal representing bare-earth ground elevation in DXF, GML, and XML formats to serve as the topographic base for 3D city models.
+creators:
+- Ville de Montréal
+last_updated: "2026-11-12"
+coverage:
+  scope: montreal-island
+access: free-open
+status: active
+license: CC-BY-4.0
+formats:
+- DXF
+- GML
+- XML
+key_metrics: 69 resource files on Données Québec; metadata updated 2026-11-12.
+tags:
+- montreal
+- dtm
+- mnt
+- elevation
+- terrain
+last_verified: "2026-12-28"
+verification:
+  method: fetched-page
+  confidence: high
+provenance:
+  discovered_via: open-data-portal
+  added_by: antigravity-agent
+  added_date: "2026-12-28"

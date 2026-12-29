@@ -1,0 +1,31 @@
+id: pwnhc-heritage-centre
+name: Prince of Wales Northern Heritage Centre (PWNHC)
+category: heritage-archives-place-names
+entry_type:
+- archive
+- platform
+url: https://www.pwnhc.ca/en
+summary: Official portal of the territorial museum in Yellowknife providing online exhibits, museum collections,
+  objects showcase, and educational resources documenting NWT cultures and landscapes.
+creators:
+- Prince of Wales Northern Heritage Centre
+coverage:
+  scope: nwt-territorial
+  area_notes: Territory-wide museum collections housed in Yellowknife.
+access: free-open
+status: active
+tags:
+- nwt
+- yellowknife
+- museum
+- heritage
+- exhibits
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+  notes: HTTP 200 confirmed via Windows SChannel curl (Python urllib lacked intermediate CA cert).
+provenance:
+  discovered_via: web-search
+  added_by: col-north-agent
+  added_date: '2026-12-28'

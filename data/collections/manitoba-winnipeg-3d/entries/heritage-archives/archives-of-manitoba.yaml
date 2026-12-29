@@ -1,0 +1,28 @@
+id: archives-of-manitoba
+name: Archives of Manitoba
+category: heritage-archives
+entry_type:
+  - archive
+  - platform
+url: https://www.gov.mb.ca/chc/archives/
+summary: Official provincial archives preserving Manitoba government records, private papers, historical photographs, and archival maps.
+creators:
+  - Government of Manitoba — Archives of Manitoba
+coverage:
+  scope: manitoba-provincial
+access: free-open
+status: active
+tags:
+  - manitoba
+  - archives
+  - heritage
+  - history
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+  notes: Verified HTTP 200 live provincial archives landing page.
+provenance:
+  discovered_via: web-search
+  added_by: col-prairies
+  added_date: '2026-12-28'

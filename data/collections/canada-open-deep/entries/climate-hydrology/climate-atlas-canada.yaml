@@ -1,0 +1,29 @@
+id: climate-atlas-canada
+name: Climate Atlas of Canada
+category: climate-hydrology
+entry_type:
+  - web-app
+  - platform
+url: https://climateatlas.ca/
+summary: Interactive mapping and storytelling platform combining downscaled climate model projections with regional data visualizations across Canadian municipalities, watersheds, and Indigenous communities.
+creators:
+  - Prairie Climate Centre, University of Winnipeg
+coverage:
+  scope: pan-canadian
+access: free-open
+status: active
+tags:
+  - climate
+  - atlas
+  - interactive-map
+  - projections
+  - canada
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+  notes: Verified HTTP 200 via direct GET check.
+provenance:
+  discovered_via: web-search
+  added_by: col-national-on
+  added_date: '2026-12-28'

@@ -1,0 +1,103 @@
+# Category definitions for the bc-vancouver-3d collection.
+# Each entry YAML lives at: data/collections/bc-vancouver-3d/entries/<category_id>/<entry_id>.yaml
+
+categories:
+  - id: official-open-data
+    name: Official & Open Geospatial Data
+    name_fr: Données géospatiales ouvertes officielles
+    short_name: Open Data
+    short_name_fr: Données ouvertes
+    dimension: geospatial-maps
+    description: Authoritative municipal, regional, campus, and provincial 3D datasets, LiDAR, DEMs, DSMs, and building footprints across Vancouver, Metro Vancouver, and British Columbia.
+    description_fr: Jeux de données 3D officiels municipaux, régionaux, universitaires et provinciaux (LiDAR, MNE, MNS et empreintes de bâtiments) à Vancouver, dans le Grand Vancouver et en Colombie-Britannique.
+    order: 1
+
+  - id: interactive-web-maps
+    name: Interactive 3D Web Maps & Viewers
+    name_fr: Cartes et visionneuses web 3D interactives
+    short_name: Web Maps
+    short_name_fr: Cartes web
+    dimension: 3d-spatial
+    description: Browser-based 3D city explorers, zoning and building-height visualizations, and municipal 3D development viewers in British Columbia.
+    description_fr: Explorateurs urbains 3D dans le navigateur, visualisations de zonage et de hauteurs, et visionneuses municipales de projets 3D en Colombie-Britannique.
+    order: 2
+
+  - id: digital-twins
+    name: Digital Twins & Real-Time Platforms
+    name_fr: Jumeaux numériques et plateformes en temps réel
+    short_name: Digital Twins
+    short_name_fr: Jumeaux numériques
+    dimension: 3d-spatial
+    description: Operational infrastructure and community digital twins covering Vancouver International Airport (YVR), Burnaby, and Metro Vancouver.
+    description_fr: Jumeaux numériques opérationnels et communautaires couvrant l'aéroport international de Vancouver (YVR), Burnaby et le Grand Vancouver.
+    order: 3
+
+  - id: simulations
+    name: Simulations & Hazard Models
+    name_fr: Simulations et modèles de risques
+    short_name: Simulations
+    short_name_fr: Simulations
+    dimension: environment-climate
+    description: Coastal flood, sea-level rise, floodplain, wildfire-severity, and seismic-resilience models grounded in British Columbia spatial data.
+    description_fr: Modèles d'inondation côtière, d'élévation du niveau de la mer, de plaines inondables, de sévérité des feux de forêt et de résilience sismique en Colombie-Britannique.
+    order: 4
+
+  - id: lidar-photogrammetry
+    name: LiDAR Tooling, Point Clouds & Research
+    name_fr: Outils LiDAR, nuages de points et recherche
+    short_name: LiDAR & Research
+    short_name_fr: LiDAR et recherche
+    dimension: geospatial-maps
+    description: Open-source downloaders, QGIS plugins, sample point clouds, and academic spatial-interface labs supporting BC LiDAR and 3D research.
+    description_fr: Téléchargeurs libres, extensions QGIS, nuages de points d'exemple et laboratoires universitaires soutenant la recherche LiDAR et 3D en Colombie-Britannique.
+    order: 5
+
+  - id: transit-infrastructure
+    name: Transit & Corridor Infrastructure
+    name_fr: Transport collectif et corridors
+    short_name: Transit & Civic
+    short_name_fr: Transport et civique
+    dimension: civic-transit
+    description: TransLink GTFS feeds, rapid transit GIS layers, SkyTrain real-time trackers, and derived spatial transit datasets for Metro Vancouver.
+    description_fr: Flux GTFS TransLink, couches SIG de transport rapide, suivis SkyTrain en temps réel et jeux spatiaux dérivés pour le Grand Vancouver.
+    order: 6
+
+  - id: historical-heritage
+    name: Historical & Heritage 3D Projects
+    name_fr: Projets 3D historiques et patrimoniaux
+    short_name: Heritage
+    short_name_fr: Patrimoine
+    dimension: heritage-archives
+    description: Historical zoning evolution, coastal archives, and heritage 3D preservation initiatives in British Columbia.
+    description_fr: Évolution historique du zonage, archives côtières et initiatives de préservation patrimoniale en 3D en Colombie-Britannique.
+    order: 7
+
+  - id: asset-models-3d-printing
+    name: Downloadable 3D Assets & Printable Models
+    name_fr: Actifs 3D téléchargeables et modèles imprimables
+    short_name: Assets & 3D Print
+    short_name_fr: Actifs et impression 3D
+    dimension: 3d-spatial
+    description: STL, 3MF, and Sketchfab models of Vancouver skylines, waterfronts, and BC landmarks for rendering or 3D printing.
+    description_fr: Modèles STL, 3MF et Sketchfab de la ligne d'horizon, du front de mer de Vancouver et des sites emblématiques de la C.-B.
+    order: 8
+
+  - id: games-virtual-worlds
+    name: Games, Flight Sims & Virtual Worlds
+    name_fr: Jeux, simulateurs de vol et mondes virtuels
+    short_name: Games & Sims
+    short_name_fr: Jeux et simulateurs
+    dimension: culture-community
+    description: "Cities: Skylines maps, Microsoft Flight Simulator scenery enhancements, and virtual-world builds set in Vancouver and British Columbia."
+    description_fr: "Cartes Cities: Skylines, scènes Microsoft Flight Simulator et mondes virtuels situés à Vancouver et en Colombie-Britannique."
+    order: 9
+
+  - id: physical-scale-models
+    name: Physical Scale Models & Exhibitions
+    name_fr: Maquettes physiques à l'échelle et expositions
+    short_name: Physical Models
+    short_name_fr: Maquettes physiques
+    dimension: culture-community
+    description: Publicly viewable physical miniature dioramas and model railway exhibitions showcasing British Columbia landscapes and urban history.
+    description_fr: Dioramas miniatures physiques et expositions ferroviaires accessibles au public présentant les paysages et l'histoire urbaine de la C.-B.
+    order: 10

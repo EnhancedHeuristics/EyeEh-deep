@@ -1,0 +1,45 @@
+id: montreal3d-org
+name: Montréal 3D (Walkable & Drivable Browser Map)
+category: interactive-web-maps
+entry_type:
+- web-app
+- source-code
+url: https://montreal3d.org/
+repo_url: https://github.com/peich-technologies/montreal-3d
+summary: Open-source 3D map of Montréal designed to be explored on foot, by bike, or by car in the browser, combining City of Montréal open data, Government of Québec layers, STM data, OpenStreetMap, and Mapillary imagery.
+creators:
+- peich-technologies (Xavier and contributors)
+year_published: 2026
+last_updated: "2026-12-28"
+coverage:
+  scope: montreal-island
+  area_notes: Whole island navigable; Villeray and La Petite-Patrie modeled in high street-level detail.
+access: free-open
+status: active
+license: MIT
+open_source: true
+tech_stack:
+- Next.js
+- Three.js
+- Python
+data_sources:
+- Ville de Montréal Open Data
+- Gouvernement du Québec
+- STM
+- OpenStreetMap
+- Mapillary
+key_metrics: MIT-licensed code; map bundle ~160 MB; home drawings CC BY-SA 4.0.
+tags:
+- montreal
+- 3d-map
+- threejs
+- open-source
+- villeray
+last_verified: "2026-12-28"
+verification:
+  method: github-api
+  confidence: high
+provenance:
+  discovered_via: github
+  added_by: antigravity-agent
+  added_date: "2026-12-28"

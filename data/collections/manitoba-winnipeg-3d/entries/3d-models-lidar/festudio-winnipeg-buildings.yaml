@@ -1,0 +1,40 @@
+id: festudio-winnipeg-buildings
+name: Winnipeg Individual Building Data (Future Elements Studio)
+category: 3d-models-lidar
+entry_type:
+  - dataset
+  - web-app
+url: https://festudio.ca/research/buildings
+summary: Open university dataset mapping individual Winnipeg buildings with LiDAR-derived height estimates, construction age, property assessment value, and neighbourhood name, accompanied by interactive light and dark web maps.
+creators:
+  - Matthew Glowacki
+  - Zach Pankratz
+  - Yuhao Lu
+  - Future Elements Studio — University of Manitoba
+last_updated: '2024-12'
+coverage:
+  scope: winnipeg-city
+access: free-open
+status: active
+formats:
+  - Shapefile (.shp)
+  - Web Map
+data_sources:
+  - City of Winnipeg ALS/LiDAR
+  - 2024 city assessment data
+key_metrics: Over 240,000 mapped buildings; ~57 MB shapefile download.
+tags:
+  - winnipeg
+  - 3d-buildings
+  - lidar
+  - umanitoba
+  - urban-modeling
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+  notes: Verified HTTP 200 research page at festudio.ca/research/buildings.
+provenance:
+  discovered_via: academic
+  added_by: col-prairies
+  added_date: '2026-12-28'

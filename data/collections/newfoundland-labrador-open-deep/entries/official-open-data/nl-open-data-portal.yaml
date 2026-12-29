@@ -1,0 +1,31 @@
+id: nl-open-data-portal
+name: Open Data Newfoundland and Labrador
+category: official-open-data
+entry_type:
+- platform
+- dataset
+url: https://opendata.gov.nl.ca/
+related_urls:
+- label: Open Data NL Licence
+  url: https://opendata.gov.nl.ca/licence
+summary: Official provincial open data portal publishing machine-readable tabular and spatial datasets
+  for Newfoundland and Labrador.
+creators:
+- Government of Newfoundland and Labrador
+coverage:
+  scope: nl-provincial
+access: free-open
+status: active
+tags:
+- newfoundland
+- labrador
+- open-data
+- provincial
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+provenance:
+  discovered_via: open-data-portal
+  added_by: antigravity-agent
+  added_date: '2026-12-28'

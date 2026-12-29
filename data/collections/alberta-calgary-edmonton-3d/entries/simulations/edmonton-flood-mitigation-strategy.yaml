@@ -1,0 +1,31 @@
+id: edmonton-flood-mitigation-strategy
+name: Edmonton City-Wide Flood Mitigation Strategy
+category: simulations
+city: Edmonton
+entry_type:
+- web-app
+- simulation
+url: https://data.edmonton.ca/stories/s/suej-ppxq
+summary: Official City of Edmonton Open Data story documenting municipal flood mitigation planning, terrain
+  analysis, and stormwater resilience across Edmonton.
+creators:
+- City of Edmonton
+last_updated: '2025-05-20'
+coverage:
+  scope: city-of-edmonton
+access: free-open
+status: active
+tags:
+- edmonton
+- flood
+- stormwater
+- open-data
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+  notes: Verified via Socrata Catalog API and HTTP 200 page check.
+provenance:
+  discovered_via: open-data-portal
+  added_by: antigravity-agent
+  added_date: '2026-12-28'

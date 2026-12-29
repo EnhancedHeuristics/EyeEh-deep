@@ -1,0 +1,1135 @@
+{
+  "schema_version": 1,
+  "collection": {
+    "id": "saskatchewan-open-deep",
+    "name": "Saskatchewan Open Geospatial & Heritage Index",
+    "name_fr": "Index géospatial et patrimonial ouvert de la Saskatchewan",
+    "summary": "Curated, schema-validated index of Saskatchewan open geospatial portals, Regina and Saskatoon GIS/LiDAR/GTFS layers, hydrology and flood mapping, agricultural soils, university research labs, and provincial heritage archives.",
+    "summary_fr": "Répertoire organisé et validé par schéma des portails géospatiaux ouverts de la Saskatchewan, couches SIG/LiDAR/GTFS de Regina et Saskatoon, hydrologie et cartographie des inondations, sols agricoles, laboratoires universitaires et archives patrimoniales.",
+    "jurisdiction": "SK",
+    "city": "Regina",
+    "dimensions": [
+      "3d-spatial",
+      "geospatial-maps",
+      "civic-transit",
+      "heritage-archives",
+      "environment-climate"
+    ],
+    "status": "active",
+    "coverage_scopes": [
+      "regina-city",
+      "saskatoon-city",
+      "saskatchewan-provincial",
+      "prairie-basin"
+    ],
+    "maintainer": "TitanHold / EyeEh-deep",
+    "roadmap_doc": "docs/ROADMAP.md",
+    "created_date": "2026-12-28",
+    "tags": [
+      "saskatchewan",
+      "regina",
+      "saskatoon",
+      "geospatial",
+      "hydrology",
+      "heritage"
+    ]
+  },
+  "categories": [
+    {
+      "id": "provincial-municipal-gis",
+      "name": "Provincial & Municipal Geospatial Data",
+      "name_fr": "Données géospatiales provinciales et municipales",
+      "short_name": "GIS & Open Data",
+      "short_name_fr": "SIG et données",
+      "dimension": "geospatial-maps",
+      "description": "Authoritative Saskatchewan provincial hubs, geological atlases, and City of Regina and City of Saskatoon open data, LiDAR contours, and building footprint layers.",
+      "description_fr": "Portails provinciaux officiels de la Saskatchewan, atlas géologiques et couches de données ouvertes, courbes LiDAR et empreintes de bâtiments de Regina et Saskatoon.",
+      "order": 1
+    },
+    {
+      "id": "spatial-research-3d",
+      "name": "Academic Spatial Research & 3D Labs",
+      "name_fr": "Recherche spatiale universitaire et laboratoires 3D",
+      "short_name": "Spatial & 3D Labs",
+      "short_name_fr": "Labos spatiaux 3D",
+      "dimension": "3d-spatial",
+      "description": "University of Saskatchewan geospatial intelligence, urban digital-twin research groups, and curated institutional research data collections.",
+      "description_fr": "Groupes de recherche en intelligence géospatiale et jumeaux numériques urbains de l'Université de la Saskatchewan et dépôts de données scientifiques.",
+      "order": 2
+    },
+    {
+      "id": "hydrology-flood-soils",
+      "name": "Hydrology, Flood Mapping & Agricultural Soils",
+      "name_fr": "Hydrologie, inondations et sols agricoles",
+      "short_name": "Water & Soils",
+      "short_name_fr": "Eau et sols",
+      "dimension": "environment-climate",
+      "description": "Water Security Agency spatial portals, provincial flood mapping programs, and Saskatchewan agricultural soil survey GIS maps.",
+      "description_fr": "Portails spatiaux de la Water Security Agency, programmes provinciaux de cartographie des inondations et cartes SIG des sols agricoles de la Saskatchewan.",
+      "order": 3
+    },
+    {
+      "id": "transit-civic-tech",
+      "name": "Transit Feeds & Civic Tech",
+      "name_fr": "Flux de transport collectif et technologie civique",
+      "short_name": "Transit & Civic",
+      "short_name_fr": "Transport et civique",
+      "dimension": "civic-transit",
+      "description": "Open GTFS transit schedule feeds, live bus map tools, and open-source civic mapping projects for Regina and Saskatoon.",
+      "description_fr": "Flux horaires GTFS ouverts, cartes d'autobus en direct et projets cartographiques civiques libres pour Regina et Saskatoon.",
+      "order": 4
+    },
+    {
+      "id": "heritage-archives",
+      "name": "Provincial Heritage, Museums & Archives",
+      "name_fr": "Patrimoine provincial, musées et archives",
+      "short_name": "Heritage & Archives",
+      "short_name_fr": "Patrimoine et archives",
+      "dimension": "heritage-archives",
+      "description": "Provincial archives, municipal heritage property registers, museum artifact collections, and university digital repositories documenting Saskatchewan history.",
+      "description_fr": "Archives provinciales, registres municipaux des biens patrimoniaux, collections muséales et dépôts numériques universitaires documentant l'histoire de la Saskatchewan.",
+      "order": 5
+    }
+  ],
+  "count": 22,
+  "entries": [
+    {
+      "id": "buskatoon-live-bus-map",
+      "name": "Buskatoon — Live Bus Map for Saskatoon",
+      "category": "transit-civic-tech",
+      "city": "Saskatoon",
+      "entry_type": [
+        "source-code",
+        "web-app"
+      ],
+      "url": "https://github.com/paigeruten/buskatoon",
+      "repo_url": "https://github.com/paigeruten/buskatoon",
+      "summary": "Open-source live bus map web application built for Saskatoon Transit riders.",
+      "creators": [
+        "paigeruten"
+      ],
+      "last_updated": "2026-09-29",
+      "coverage": {
+        "scope": "saskatoon-city"
+      },
+      "access": "free-open",
+      "status": "active",
+      "license": "MIT",
+      "open_source": true,
+      "tech_stack": [
+        "HTML"
+      ],
+      "key_metrics": "6 GitHub stars; last pushed 2026-09-29.",
+      "tags": [
+        "saskatoon",
+        "transit",
+        "live-map",
+        "open-source"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "github-api",
+        "confidence": "high",
+        "notes": "Verified via GitHub API: MIT license, 6 stars, pushed 2026-09-29T06:27:08Z."
+      },
+      "provenance": {
+        "discovered_via": "github",
+        "added_by": "col-prairies",
+        "added_date": "2026-12-28"
+      },
+      "collection": "saskatchewan-open-deep",
+      "collection_name": "Saskatchewan Open Geospatial & Heritage Index",
+      "jurisdiction": "SK",
+      "category_name": "Transit Feeds & Civic Tech",
+      "dimension": "civic-transit"
+    },
+    {
+      "id": "regina-lidar-contours-2016",
+      "name": "City of Regina 1-Meter LiDAR Contours (2016)",
+      "category": "provincial-municipal-gis",
+      "entry_type": [
+        "dataset",
+        "api-tiles"
+      ],
+      "url": "https://opengis.regina.ca/arcgis/rest/services/OpenData/Contours/MapServer",
+      "summary": "One-meter topographic contour MapServer layer for the City of Regina generated from aerial LiDAR point data captured in 2016.",
+      "creators": [
+        "City of Regina"
+      ],
+      "coverage": {
+        "scope": "regina-city",
+        "area_notes": "City of Regina municipal boundary."
+      },
+      "access": "free-open",
+      "status": "active",
+      "tech_stack": [
+        "ArcGIS Server"
+      ],
+      "formats": [
+        "MapServer",
+        "GeoServices REST"
+      ],
+      "data_sources": [
+        "2016 aerial LiDAR point data"
+      ],
+      "key_metrics": "1 m contour interval derived from 2016 LiDAR capture.",
+      "tags": [
+        "regina",
+        "lidar",
+        "contours",
+        "elevation",
+        "topography"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "Verified HTTP 200 on MapServer HTML page and ?f=json metadata describing 2016 LiDAR one-meter contours."
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "col-prairies",
+        "added_date": "2026-12-28"
+      },
+      "collection": "saskatchewan-open-deep",
+      "collection_name": "Saskatchewan Open Geospatial & Heritage Index",
+      "jurisdiction": "SK",
+      "city": "Regina",
+      "category_name": "Provincial & Municipal Geospatial Data",
+      "dimension": "geospatial-maps"
+    },
+    {
+      "id": "regina-building-footprints",
+      "name": "City of Regina Building Footprints",
+      "category": "provincial-municipal-gis",
+      "entry_type": [
+        "dataset",
+        "api-tiles"
+      ],
+      "url": "https://opengis.regina.ca/arcgis/rest/services/OpenData/BuildingFootprint/MapServer",
+      "summary": "Authoritative municipal building footprint polygon MapServer published by the City of Regina for civic planning, basemaps, and 3D extrusion workflows.",
+      "creators": [
+        "City of Regina"
+      ],
+      "coverage": {
+        "scope": "regina-city"
+      },
+      "access": "free-open",
+      "status": "active",
+      "tech_stack": [
+        "ArcGIS Server"
+      ],
+      "formats": [
+        "MapServer",
+        "GeoServices REST"
+      ],
+      "tags": [
+        "regina",
+        "buildings",
+        "footprints",
+        "gis"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "Verified HTTP 200 on MapServer HTML page and ?f=json returning layer BUILDING FOOTPRINT."
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "col-prairies",
+        "added_date": "2026-12-28"
+      },
+      "collection": "saskatchewan-open-deep",
+      "collection_name": "Saskatchewan Open Geospatial & Heritage Index",
+      "jurisdiction": "SK",
+      "city": "Regina",
+      "category_name": "Provincial & Municipal Geospatial Data",
+      "dimension": "geospatial-maps"
+    },
+    {
+      "id": "regina-heritage-property-register",
+      "name": "City of Regina Heritage Property Register",
+      "category": "heritage-archives",
+      "entry_type": [
+        "dataset",
+        "api-tiles"
+      ],
+      "url": "https://opengis.regina.ca/arcgis/rest/services/OpenData/HeritagePropertyRegister/MapServer",
+      "summary": "Municipal ArcGIS MapServer indexing designated heritage properties and heritage inventory properties across Regina.",
+      "creators": [
+        "City of Regina"
+      ],
+      "coverage": {
+        "scope": "regina-city"
+      },
+      "access": "free-open",
+      "status": "active",
+      "tech_stack": [
+        "ArcGIS Server"
+      ],
+      "formats": [
+        "MapServer",
+        "GeoServices REST"
+      ],
+      "tags": [
+        "regina",
+        "heritage",
+        "architecture",
+        "gis"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "Verified HTTP 200 on MapServer HTML page and ?f=json returning layers Heritage Designated Property and Heritage Inventory Property."
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "col-prairies",
+        "added_date": "2026-12-28"
+      },
+      "collection": "saskatchewan-open-deep",
+      "collection_name": "Saskatchewan Open Geospatial & Heritage Index",
+      "jurisdiction": "SK",
+      "city": "Regina",
+      "category_name": "Provincial Heritage, Museums & Archives",
+      "dimension": "heritage-archives"
+    },
+    {
+      "id": "city-of-regina-open-data",
+      "name": "City of Regina Open Data Program",
+      "category": "provincial-municipal-gis",
+      "entry_type": [
+        "platform",
+        "dataset"
+      ],
+      "url": "https://www.regina.ca/city-government/open-data/",
+      "related_urls": [
+        {
+          "label": "Regina OpenData ArcGIS REST Services",
+          "url": "https://opengis.regina.ca/arcgis/rest/services/OpenData"
+        }
+      ],
+      "summary": "Official Open Government and Open Data hub for the City of Regina, backed by an ArcGIS REST directory publishing municipal parcels, zoning, roads, sewers, pathways, and transit layers.",
+      "creators": [
+        "City of Regina"
+      ],
+      "coverage": {
+        "scope": "regina-city"
+      },
+      "access": "free-open",
+      "status": "active",
+      "tech_stack": [
+        "ArcGIS Server"
+      ],
+      "key_metrics": "25 published OpenData MapServer services observed in the REST directory.",
+      "tags": [
+        "regina",
+        "open-data",
+        "arcgis",
+        "municipal-gis"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "Verified HTTP 200 on main portal and OpenData ArcGIS REST JSON listing 25 MapServer services."
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "col-prairies",
+        "added_date": "2026-12-28"
+      },
+      "collection": "saskatchewan-open-deep",
+      "collection_name": "Saskatchewan Open Geospatial & Heritage Index",
+      "jurisdiction": "SK",
+      "city": "Regina",
+      "category_name": "Provincial & Municipal Geospatial Data",
+      "dimension": "geospatial-maps"
+    },
+    {
+      "id": "city-of-saskatoon-interactive-maps",
+      "name": "City of Saskatoon Interactive Maps",
+      "category": "provincial-municipal-gis",
+      "city": "Saskatoon",
+      "entry_type": [
+        "web-app",
+        "platform"
+      ],
+      "url": "https://www.saskatoon.ca/interactive-maps",
+      "summary": "Directory of municipal interactive web maps for Saskatoon covering construction, snow clearing, road restrictions, waste collection, zoning, and neighbourhood services.",
+      "creators": [
+        "City of Saskatoon"
+      ],
+      "coverage": {
+        "scope": "saskatoon-city"
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "saskatoon",
+        "interactive-maps",
+        "zoning",
+        "civic-services"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "Verified HTTP 200 redirect from /maps to /interactive-maps."
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "col-prairies",
+        "added_date": "2026-12-28"
+      },
+      "collection": "saskatchewan-open-deep",
+      "collection_name": "Saskatchewan Open Geospatial & Heritage Index",
+      "jurisdiction": "SK",
+      "category_name": "Provincial & Municipal Geospatial Data",
+      "dimension": "geospatial-maps"
+    },
+    {
+      "id": "city-of-saskatoon-open-data-hub",
+      "name": "City of Saskatoon Open Data Hub",
+      "category": "provincial-municipal-gis",
+      "city": "Saskatoon",
+      "entry_type": [
+        "platform",
+        "dataset"
+      ],
+      "url": "https://open-saskatoon.opendata.arcgis.com/",
+      "summary": "Official ArcGIS Hub open data portal for the City of Saskatoon providing downloadable municipal datasets in CSV, KML, GeoJSON, GeoTIFF, and WMS/WFS spatial service formats.",
+      "creators": [
+        "City of Saskatoon"
+      ],
+      "coverage": {
+        "scope": "saskatoon-city"
+      },
+      "access": "free-open",
+      "status": "active",
+      "tech_stack": [
+        "ArcGIS Hub"
+      ],
+      "formats": [
+        "CSV",
+        "KML",
+        "GeoJSON",
+        "GeoTIFF",
+        "WMS",
+        "WFS"
+      ],
+      "tags": [
+        "saskatoon",
+        "open-data",
+        "arcgis-hub",
+        "gis"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "Verified HTTP 200 ArcGIS Hub portal response."
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "col-prairies",
+        "added_date": "2026-12-28"
+      },
+      "collection": "saskatchewan-open-deep",
+      "collection_name": "Saskatchewan Open Geospatial & Heritage Index",
+      "jurisdiction": "SK",
+      "category_name": "Provincial & Municipal Geospatial Data",
+      "dimension": "geospatial-maps"
+    },
+    {
+      "id": "saskatchewan-geohub",
+      "name": "Government of Saskatchewan GeoHub",
+      "category": "provincial-municipal-gis",
+      "entry_type": [
+        "platform",
+        "dataset"
+      ],
+      "url": "https://geohub.saskatchewan.ca/",
+      "summary": "Centralized provincial spatial data portal operated by the Provincial Office of Geomatics Coordination, offering GIS datasets, interactive web maps, and ministry story maps across Saskatchewan.",
+      "creators": [
+        "Government of Saskatchewan — Provincial Office of Geomatics Coordination"
+      ],
+      "coverage": {
+        "scope": "saskatchewan-provincial"
+      },
+      "access": "free-open",
+      "status": "active",
+      "tech_stack": [
+        "ArcGIS Hub"
+      ],
+      "tags": [
+        "saskatchewan",
+        "geohub",
+        "geomatics",
+        "open-data",
+        "gis"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "Verified HTTP 200 title 'Government of Saskatchewan' and meta description 'Provincial Office of Geomatics Coordination Hub Site'."
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "col-prairies",
+        "added_date": "2026-12-28"
+      },
+      "collection": "saskatchewan-open-deep",
+      "collection_name": "Saskatchewan Open Geospatial & Heritage Index",
+      "jurisdiction": "SK",
+      "city": "Regina",
+      "category_name": "Provincial & Municipal Geospatial Data",
+      "dimension": "geospatial-maps"
+    },
+    {
+      "id": "habisask-viewer",
+      "name": "HABISask Interactive Biodiversity & Land Viewer",
+      "category": "provincial-municipal-gis",
+      "entry_type": [
+        "web-app"
+      ],
+      "url": "https://gisappl.saskatchewan.ca/Html5Ext/index.html?viewer=habisask",
+      "summary": "Provincial HTML5 web mapping viewer supporting hunting, angling, biodiversity screening, and environmental land-use exploration across Saskatchewan.",
+      "creators": [
+        "Government of Saskatchewan"
+      ],
+      "coverage": {
+        "scope": "saskatchewan-provincial"
+      },
+      "access": "free-open",
+      "status": "active",
+      "tech_stack": [
+        "Geocortex HTML5 Viewer"
+      ],
+      "tags": [
+        "saskatchewan",
+        "biodiversity",
+        "environment",
+        "web-map"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "Verified HTTP 200 Geocortex Viewer for HTML5 page."
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "col-prairies",
+        "added_date": "2026-12-28"
+      },
+      "collection": "saskatchewan-open-deep",
+      "collection_name": "Saskatchewan Open Geospatial & Heritage Index",
+      "jurisdiction": "SK",
+      "city": "Regina",
+      "category_name": "Provincial & Municipal Geospatial Data",
+      "dimension": "geospatial-maps"
+    },
+    {
+      "id": "hackregina-techmap",
+      "name": "HackRegina Tech Map",
+      "category": "transit-civic-tech",
+      "entry_type": [
+        "source-code",
+        "web-app"
+      ],
+      "url": "https://github.com/HackRegina/techmap",
+      "repo_url": "https://github.com/HackRegina/techmap",
+      "summary": "Open-source civic map cataloging Regina technology companies and the software stacks they use.",
+      "creators": [
+        "HackRegina"
+      ],
+      "last_updated": "2023-01-04",
+      "coverage": {
+        "scope": "regina-city"
+      },
+      "access": "free-open",
+      "status": "active",
+      "license": "MIT",
+      "open_source": true,
+      "tech_stack": [
+        "TypeScript"
+      ],
+      "key_metrics": "6 GitHub stars; last pushed 2023-01-04.",
+      "tags": [
+        "regina",
+        "civic-tech",
+        "map",
+        "open-source"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "github-api",
+        "confidence": "high",
+        "notes": "Verified via GitHub API: MIT license, 6 stars, pushed 2023-01-04T01:21:29Z."
+      },
+      "provenance": {
+        "discovered_via": "github",
+        "added_by": "col-prairies",
+        "added_date": "2026-12-28"
+      },
+      "collection": "saskatchewan-open-deep",
+      "collection_name": "Saskatchewan Open Geospatial & Heritage Index",
+      "jurisdiction": "SK",
+      "city": "Regina",
+      "category_name": "Transit Feeds & Civic Tech",
+      "dimension": "civic-transit"
+    },
+    {
+      "id": "provincial-archives-of-saskatchewan",
+      "name": "Provincial Archives of Saskatchewan",
+      "category": "heritage-archives",
+      "entry_type": [
+        "archive",
+        "platform"
+      ],
+      "url": "https://www.saskarchives.com/",
+      "summary": "Official provincial archival repository preserving historical government records, maps, photographs, homestead files, and documentary heritage documenting Saskatchewan history.",
+      "creators": [
+        "Provincial Archives of Saskatchewan"
+      ],
+      "coverage": {
+        "scope": "saskatchewan-provincial"
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "saskatchewan",
+        "archives",
+        "heritage",
+        "historical-maps"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "Verified HTTP 200 live home page."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "col-prairies",
+        "added_date": "2026-12-28"
+      },
+      "collection": "saskatchewan-open-deep",
+      "collection_name": "Saskatchewan Open Geospatial & Heritage Index",
+      "jurisdiction": "SK",
+      "city": "Regina",
+      "category_name": "Provincial Heritage, Museums & Archives",
+      "dimension": "heritage-archives"
+    },
+    {
+      "id": "regina-transit-gtfs",
+      "name": "Regina Transit GTFS Schedule Feed",
+      "category": "transit-civic-tech",
+      "entry_type": [
+        "dataset"
+      ],
+      "url": "https://opengis.regina.ca/reginagtfs/google_transit.zip",
+      "related_urls": [
+        {
+          "label": "City of Regina Transit",
+          "url": "https://www.regina.ca/transportation-roads-parking/transit/"
+        }
+      ],
+      "summary": "Official static General Transit Feed Specification (GTFS) schedule archive published by the City of Regina containing routes, stops, trips, and timetables for municipal bus transit.",
+      "creators": [
+        "City of Regina — Regina Transit"
+      ],
+      "coverage": {
+        "scope": "regina-city"
+      },
+      "access": "free-open",
+      "status": "active",
+      "formats": [
+        "GTFS",
+        "ZIP",
+        "CSV"
+      ],
+      "key_metrics": "Observed 1,366,365-byte zip archive during verification.",
+      "tags": [
+        "regina",
+        "transit",
+        "gtfs",
+        "open-data"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "Verified HTTP 200 HEAD response (application/x-zip-compressed, 1,366,365 bytes)."
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "col-prairies",
+        "added_date": "2026-12-28"
+      },
+      "collection": "saskatchewan-open-deep",
+      "collection_name": "Saskatchewan Open Geospatial & Heritage Index",
+      "jurisdiction": "SK",
+      "city": "Regina",
+      "category_name": "Transit Feeds & Civic Tech",
+      "dimension": "civic-transit"
+    },
+    {
+      "id": "royal-saskatchewan-museum",
+      "name": "Royal Saskatchewan Museum",
+      "category": "heritage-archives",
+      "entry_type": [
+        "archive",
+        "platform"
+      ],
+      "url": "https://royalsaskmuseum.ca/",
+      "summary": "Saskatchewan's provincial natural history and cultural heritage museum in Regina, featuring paleontology collections including Scotty the Tyrannosaurus rex and Indigenous cultural exhibits.",
+      "creators": [
+        "Royal Saskatchewan Museum",
+        "Government of Saskatchewan"
+      ],
+      "coverage": {
+        "scope": "saskatchewan-provincial"
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "saskatchewan",
+        "regina",
+        "museum",
+        "paleontology",
+        "heritage"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "Verified HTTP 200 live home page."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "col-prairies",
+        "added_date": "2026-12-28"
+      },
+      "collection": "saskatchewan-open-deep",
+      "collection_name": "Saskatchewan Open Geospatial & Heritage Index",
+      "jurisdiction": "SK",
+      "city": "Regina",
+      "category_name": "Provincial Heritage, Museums & Archives",
+      "dimension": "heritage-archives"
+    },
+    {
+      "id": "saskatchewan-mining-petroleum-geoatlas",
+      "name": "Saskatchewan Mining and Petroleum GeoAtlas",
+      "category": "provincial-municipal-gis",
+      "entry_type": [
+        "web-app",
+        "platform"
+      ],
+      "url": "https://gisappl.saskatchewan.ca/GeoAtlas/",
+      "summary": "Interactive provincial web mapping application providing bedrock geology, mineral exploration, petroleum, and geoscientific layers maintained for Saskatchewan.",
+      "creators": [
+        "Government of Saskatchewan — Saskatchewan Geological Survey"
+      ],
+      "coverage": {
+        "scope": "saskatchewan-provincial"
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "saskatchewan",
+        "geology",
+        "geoatlas",
+        "minerals",
+        "gis"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "Verified HTTP 200 redirect from /GeoAtlas to /GeoAtlas/."
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "col-prairies",
+        "added_date": "2026-12-28"
+      },
+      "collection": "saskatchewan-open-deep",
+      "collection_name": "Saskatchewan Open Geospatial & Heritage Index",
+      "jurisdiction": "SK",
+      "city": "Regina",
+      "category_name": "Provincial & Municipal Geospatial Data",
+      "dimension": "geospatial-maps"
+    },
+    {
+      "id": "saskatchewan-soil-information-system",
+      "name": "Saskatchewan Soil Information System (SKSIS)",
+      "category": "hydrology-flood-soils",
+      "entry_type": [
+        "web-app",
+        "dataset"
+      ],
+      "url": "https://sksis.ca/",
+      "related_urls": [
+        {
+          "label": "Soils of Saskatchewan",
+          "url": "https://soilsofsask.ca/"
+        }
+      ],
+      "summary": "Interactive web-based agricultural GIS map exploring Saskatchewan soil zones, texture, salinity, agricultural capability, topography, and soil survey records.",
+      "creators": [
+        "University of Saskatchewan",
+        "SKSIS contributors"
+      ],
+      "coverage": {
+        "scope": "saskatchewan-provincial"
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "saskatchewan",
+        "agriculture",
+        "soils",
+        "gis",
+        "web-map"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "Verified HTTP 200 on both sksis.ca and companion site soilsofsask.ca."
+      },
+      "provenance": {
+        "discovered_via": "academic",
+        "added_by": "col-prairies",
+        "added_date": "2026-12-28"
+      },
+      "collection": "saskatchewan-open-deep",
+      "collection_name": "Saskatchewan Open Geospatial & Heritage Index",
+      "jurisdiction": "SK",
+      "city": "Regina",
+      "category_name": "Hydrology, Flood Mapping & Agricultural Soils",
+      "dimension": "environment-climate"
+    },
+    {
+      "id": "saskatchewan-wsa-geohub",
+      "name": "Saskatchewan Water Security Agency (WSA) GeoHub",
+      "category": "hydrology-flood-soils",
+      "entry_type": [
+        "platform",
+        "dataset"
+      ],
+      "url": "https://geohub-wsask.hub.arcgis.com/",
+      "summary": "Dedicated ArcGIS Hub geospatial portal of the Saskatchewan Water Security Agency for discovering and downloading provincial water, drainage, hydrometric, dam, and groundwater spatial datasets.",
+      "creators": [
+        "Saskatchewan Water Security Agency"
+      ],
+      "coverage": {
+        "scope": "saskatchewan-provincial"
+      },
+      "access": "free-open",
+      "status": "active",
+      "tech_stack": [
+        "ArcGIS Hub"
+      ],
+      "tags": [
+        "saskatchewan",
+        "hydrology",
+        "water",
+        "wsa",
+        "gis"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "Verified HTTP 200 live portal title 'WSA GeoHub'."
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "col-prairies",
+        "added_date": "2026-12-28"
+      },
+      "collection": "saskatchewan-open-deep",
+      "collection_name": "Saskatchewan Open Geospatial & Heritage Index",
+      "jurisdiction": "SK",
+      "city": "Regina",
+      "category_name": "Hydrology, Flood Mapping & Agricultural Soils",
+      "dimension": "environment-climate"
+    },
+    {
+      "id": "saskatoon-transit-gtfs",
+      "name": "Saskatoon Transit GTFS Schedule Feed",
+      "category": "transit-civic-tech",
+      "city": "Saskatoon",
+      "entry_type": [
+        "dataset"
+      ],
+      "url": "https://apps5.saskatoon.ca/data/gtfs/google_transit.zip",
+      "related_urls": [
+        {
+          "label": "Saskatoon Transit Home",
+          "url": "https://saskatoontransit.ca/"
+        }
+      ],
+      "summary": "Official static General Transit Feed Specification (GTFS) archive for Saskatoon Transit supporting trip planners, spatial accessibility analysis, and civic transit visualization.",
+      "creators": [
+        "City of Saskatoon — Saskatoon Transit"
+      ],
+      "coverage": {
+        "scope": "saskatoon-city"
+      },
+      "access": "free-open",
+      "status": "active",
+      "formats": [
+        "GTFS",
+        "ZIP",
+        "CSV"
+      ],
+      "key_metrics": "Observed 1,181,030-byte zip archive during verification.",
+      "tags": [
+        "saskatoon",
+        "transit",
+        "gtfs",
+        "open-data"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "Verified HTTP 200 HEAD response (application/x-zip-compressed, 1,181,030 bytes)."
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "col-prairies",
+        "added_date": "2026-12-28"
+      },
+      "collection": "saskatchewan-open-deep",
+      "collection_name": "Saskatchewan Open Geospatial & Heritage Index",
+      "jurisdiction": "SK",
+      "category_name": "Transit Feeds & Civic Tech",
+      "dimension": "civic-transit"
+    },
+    {
+      "id": "uregina-ourspace-repository",
+      "name": "University of Regina oURspace Repository",
+      "category": "heritage-archives",
+      "entry_type": [
+        "archive",
+        "research-paper"
+      ],
+      "url": "https://uregina.scholaris.ca/",
+      "summary": "Open institutional digital repository preserving University of Regina theses, research publications, historical reports, and scholarly collections.",
+      "creators": [
+        "University of Regina Library"
+      ],
+      "coverage": {
+        "scope": "saskatchewan-provincial"
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "uregina",
+        "regina",
+        "repository",
+        "open-access",
+        "archives"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "Verified HTTP 200 redirect from ourspace.uregina.ca to uregina.scholaris.ca."
+      },
+      "provenance": {
+        "discovered_via": "academic",
+        "added_by": "col-prairies",
+        "added_date": "2026-12-28"
+      },
+      "collection": "saskatchewan-open-deep",
+      "collection_name": "Saskatchewan Open Geospatial & Heritage Index",
+      "jurisdiction": "SK",
+      "city": "Regina",
+      "category_name": "Provincial Heritage, Museums & Archives",
+      "dimension": "heritage-archives"
+    },
+    {
+      "id": "usask-gig-cities-lab",
+      "name": "USask Geospatial Intelligence for Green Cities (GIG-Cities) Lab",
+      "category": "spatial-research-3d",
+      "city": "Saskatoon",
+      "entry_type": [
+        "platform",
+        "research-paper"
+      ],
+      "url": "https://research-groups.usask.ca/gig-cities-lab/",
+      "summary": "Research group within the School of Environment and Sustainability at the University of Saskatchewan studying urban sustainability, GeoAI, remote sensing, LiDAR, and climate-resilient urban digital twins.",
+      "creators": [
+        "University of Saskatchewan — School of Environment and Sustainability (SENS)"
+      ],
+      "coverage": {
+        "scope": "saskatoon-city"
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "usask",
+        "saskatoon",
+        "geoai",
+        "lidar",
+        "digital-twins",
+        "climate"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "Verified HTTP 200 live lab home page at research-groups.usask.ca."
+      },
+      "provenance": {
+        "discovered_via": "academic",
+        "added_by": "col-prairies",
+        "added_date": "2026-12-28"
+      },
+      "collection": "saskatchewan-open-deep",
+      "collection_name": "Saskatchewan Open Geospatial & Heritage Index",
+      "jurisdiction": "SK",
+      "category_name": "Academic Spatial Research & 3D Labs",
+      "dimension": "3d-spatial"
+    },
+    {
+      "id": "frdr-usask-research-data",
+      "name": "USask Research Data Collection (FRDR)",
+      "category": "spatial-research-3d",
+      "city": "Saskatoon",
+      "entry_type": [
+        "archive",
+        "dataset"
+      ],
+      "url": "https://www.frdr-dfdr.ca/repo/collection/usask",
+      "summary": "Curated institutional research dataset collection hosted on the Federated Research Data Repository for University of Saskatchewan researchers, spanning environmental, spatial, and hydrological datasets.",
+      "creators": [
+        "University of Saskatchewan Library",
+        "FRDR-DFDR"
+      ],
+      "coverage": {
+        "scope": "saskatchewan-provincial"
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "usask",
+        "research-data",
+        "frdr",
+        "open-science",
+        "saskatchewan"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "Verified HTTP 200 collection landing page 'USask Research Data | FRDR-DFDR'."
+      },
+      "provenance": {
+        "discovered_via": "academic",
+        "added_by": "col-prairies",
+        "added_date": "2026-12-28"
+      },
+      "collection": "saskatchewan-open-deep",
+      "collection_name": "Saskatchewan Open Geospatial & Heritage Index",
+      "jurisdiction": "SK",
+      "category_name": "Academic Spatial Research & 3D Labs",
+      "dimension": "3d-spatial"
+    },
+    {
+      "id": "western-development-museum-collections",
+      "name": "Western Development Museum Online Collection",
+      "category": "heritage-archives",
+      "city": "Saskatoon",
+      "entry_type": [
+        "archive",
+        "platform"
+      ],
+      "url": "https://wdm.ca/discover/collections/",
+      "summary": "Searchable online artifact, photograph, and library collections portal operated by the Western Development Museum covering Saskatchewan's social, agricultural, and industrial history.",
+      "creators": [
+        "Western Development Museum"
+      ],
+      "coverage": {
+        "scope": "saskatchewan-provincial"
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "saskatchewan",
+        "saskatoon",
+        "museum",
+        "heritage",
+        "collections"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "Verified HTTP 200 redirect from /collections/ to /discover/collections/."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "col-prairies",
+        "added_date": "2026-12-28"
+      },
+      "collection": "saskatchewan-open-deep",
+      "collection_name": "Saskatchewan Open Geospatial & Heritage Index",
+      "jurisdiction": "SK",
+      "category_name": "Provincial Heritage, Museums & Archives",
+      "dimension": "heritage-archives"
+    },
+    {
+      "id": "saskatchewan-wsa-flood-mapping",
+      "name": "WSA Flood Mapping Program",
+      "category": "hydrology-flood-soils",
+      "entry_type": [
+        "platform",
+        "document"
+      ],
+      "url": "https://wsask.ca/irrigation-development/programs-and-funding/flood-mapping-program/",
+      "summary": "Provincial flood hazard identification and mapping program documenting flood risk studies and water-level planning across Saskatchewan communities.",
+      "creators": [
+        "Saskatchewan Water Security Agency"
+      ],
+      "coverage": {
+        "scope": "saskatchewan-provincial"
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "saskatchewan",
+        "flooding",
+        "flood-mapping",
+        "hydrology",
+        "resilience"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "Verified HTTP 200 redirect from /water-info/flood-mapping/ to the live flood mapping program page."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "col-prairies",
+        "added_date": "2026-12-28"
+      },
+      "collection": "saskatchewan-open-deep",
+      "collection_name": "Saskatchewan Open Geospatial & Heritage Index",
+      "jurisdiction": "SK",
+      "city": "Regina",
+      "category_name": "Hydrology, Flood Mapping & Agricultural Soils",
+      "dimension": "environment-climate"
+    }
+  ]
+}

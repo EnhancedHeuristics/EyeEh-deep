@@ -1,0 +1,1473 @@
+{
+  "schema_version": 1,
+  "collection": {
+    "id": "bc-vancouver-3d",
+    "name": "BC & Vancouver 3D Index",
+    "name_fr": "Index 3D de la C.-B. et de Vancouver",
+    "summary": "Curated, schema-validated index of 3D models, LiDAR point clouds, digital twins, transit datasets, hazard simulations, heritage reconstructions, printable miniatures, and virtual worlds across Vancouver, Metro Vancouver, Victoria, Kelowna, and British Columbia.",
+    "summary_fr": "Répertoire organisé et validé par schéma de modèles 3D, nuages de points LiDAR, jumeaux numériques, données de transport, simulations de risques, reconstitutions patrimoniales, miniatures imprimables et mondes virtuels à Vancouver, dans le Grand Vancouver, à Victoria, Kelowna et en Colombie-Britannique.",
+    "jurisdiction": "BC",
+    "city": "Vancouver",
+    "dimensions": [
+      "3d-spatial",
+      "geospatial-maps",
+      "civic-transit",
+      "heritage-archives",
+      "environment-climate",
+      "culture-community"
+    ],
+    "status": "active",
+    "coverage_scopes": [
+      "city-of-vancouver",
+      "downtown-core",
+      "ubc-point-grey",
+      "metro-vancouver",
+      "lower-mainland",
+      "fraser-valley",
+      "victoria-crd",
+      "kelowna-okanagan",
+      "bc-provincial",
+      "landmark-site"
+    ],
+    "maintainer": "TitanHold / EyeEh-deep",
+    "created_date": "2026-12-28",
+    "tags": [
+      "vancouver",
+      "british-columbia",
+      "3d-models",
+      "lidar",
+      "digital-twins",
+      "geospatial"
+    ]
+  },
+  "categories": [
+    {
+      "id": "official-open-data",
+      "name": "Official & Open Geospatial Data",
+      "name_fr": "Données géospatiales ouvertes officielles",
+      "short_name": "Open Data",
+      "short_name_fr": "Données ouvertes",
+      "dimension": "geospatial-maps",
+      "description": "Authoritative municipal, regional, campus, and provincial 3D datasets, LiDAR, DEMs, DSMs, and building footprints across Vancouver, Metro Vancouver, and British Columbia.",
+      "description_fr": "Jeux de données 3D officiels municipaux, régionaux, universitaires et provinciaux (LiDAR, MNE, MNS et empreintes de bâtiments) à Vancouver, dans le Grand Vancouver et en Colombie-Britannique.",
+      "order": 1
+    },
+    {
+      "id": "interactive-web-maps",
+      "name": "Interactive 3D Web Maps & Viewers",
+      "name_fr": "Cartes et visionneuses web 3D interactives",
+      "short_name": "Web Maps",
+      "short_name_fr": "Cartes web",
+      "dimension": "3d-spatial",
+      "description": "Browser-based 3D city explorers, zoning and building-height visualizations, and municipal 3D development viewers in British Columbia.",
+      "description_fr": "Explorateurs urbains 3D dans le navigateur, visualisations de zonage et de hauteurs, et visionneuses municipales de projets 3D en Colombie-Britannique.",
+      "order": 2
+    },
+    {
+      "id": "digital-twins",
+      "name": "Digital Twins & Real-Time Platforms",
+      "name_fr": "Jumeaux numériques et plateformes en temps réel",
+      "short_name": "Digital Twins",
+      "short_name_fr": "Jumeaux numériques",
+      "dimension": "3d-spatial",
+      "description": "Operational infrastructure and community digital twins covering Vancouver International Airport (YVR), Burnaby, and Metro Vancouver.",
+      "description_fr": "Jumeaux numériques opérationnels et communautaires couvrant l'aéroport international de Vancouver (YVR), Burnaby et le Grand Vancouver.",
+      "order": 3
+    },
+    {
+      "id": "simulations",
+      "name": "Simulations & Hazard Models",
+      "name_fr": "Simulations et modèles de risques",
+      "short_name": "Simulations",
+      "short_name_fr": "Simulations",
+      "dimension": "environment-climate",
+      "description": "Coastal flood, sea-level rise, floodplain, wildfire-severity, and seismic-resilience models grounded in British Columbia spatial data.",
+      "description_fr": "Modèles d'inondation côtière, d'élévation du niveau de la mer, de plaines inondables, de sévérité des feux de forêt et de résilience sismique en Colombie-Britannique.",
+      "order": 4
+    },
+    {
+      "id": "lidar-photogrammetry",
+      "name": "LiDAR Tooling, Point Clouds & Research",
+      "name_fr": "Outils LiDAR, nuages de points et recherche",
+      "short_name": "LiDAR & Research",
+      "short_name_fr": "LiDAR et recherche",
+      "dimension": "geospatial-maps",
+      "description": "Open-source downloaders, QGIS plugins, sample point clouds, and academic spatial-interface labs supporting BC LiDAR and 3D research.",
+      "description_fr": "Téléchargeurs libres, extensions QGIS, nuages de points d'exemple et laboratoires universitaires soutenant la recherche LiDAR et 3D en Colombie-Britannique.",
+      "order": 5
+    },
+    {
+      "id": "transit-infrastructure",
+      "name": "Transit & Corridor Infrastructure",
+      "name_fr": "Transport collectif et corridors",
+      "short_name": "Transit & Civic",
+      "short_name_fr": "Transport et civique",
+      "dimension": "civic-transit",
+      "description": "TransLink GTFS feeds, rapid transit GIS layers, SkyTrain real-time trackers, and derived spatial transit datasets for Metro Vancouver.",
+      "description_fr": "Flux GTFS TransLink, couches SIG de transport rapide, suivis SkyTrain en temps réel et jeux spatiaux dérivés pour le Grand Vancouver.",
+      "order": 6
+    },
+    {
+      "id": "historical-heritage",
+      "name": "Historical & Heritage 3D Projects",
+      "name_fr": "Projets 3D historiques et patrimoniaux",
+      "short_name": "Heritage",
+      "short_name_fr": "Patrimoine",
+      "dimension": "heritage-archives",
+      "description": "Historical zoning evolution, coastal archives, and heritage 3D preservation initiatives in British Columbia.",
+      "description_fr": "Évolution historique du zonage, archives côtières et initiatives de préservation patrimoniale en 3D en Colombie-Britannique.",
+      "order": 7
+    },
+    {
+      "id": "asset-models-3d-printing",
+      "name": "Downloadable 3D Assets & Printable Models",
+      "name_fr": "Actifs 3D téléchargeables et modèles imprimables",
+      "short_name": "Assets & 3D Print",
+      "short_name_fr": "Actifs et impression 3D",
+      "dimension": "3d-spatial",
+      "description": "STL, 3MF, and Sketchfab models of Vancouver skylines, waterfronts, and BC landmarks for rendering or 3D printing.",
+      "description_fr": "Modèles STL, 3MF et Sketchfab de la ligne d'horizon, du front de mer de Vancouver et des sites emblématiques de la C.-B.",
+      "order": 8
+    },
+    {
+      "id": "games-virtual-worlds",
+      "name": "Games, Flight Sims & Virtual Worlds",
+      "name_fr": "Jeux, simulateurs de vol et mondes virtuels",
+      "short_name": "Games & Sims",
+      "short_name_fr": "Jeux et simulateurs",
+      "dimension": "culture-community",
+      "description": "Cities: Skylines maps, Microsoft Flight Simulator scenery enhancements, and virtual-world builds set in Vancouver and British Columbia.",
+      "description_fr": "Cartes Cities: Skylines, scènes Microsoft Flight Simulator et mondes virtuels situés à Vancouver et en Colombie-Britannique.",
+      "order": 9
+    },
+    {
+      "id": "physical-scale-models",
+      "name": "Physical Scale Models & Exhibitions",
+      "name_fr": "Maquettes physiques à l'échelle et expositions",
+      "short_name": "Physical Models",
+      "short_name_fr": "Maquettes physiques",
+      "dimension": "culture-community",
+      "description": "Publicly viewable physical miniature dioramas and model railway exhibitions showcasing British Columbia landscapes and urban history.",
+      "description_fr": "Dioramas miniatures physiques et expositions ferroviaires accessibles au public présentant les paysages et l'histoire urbaine de la C.-B.",
+      "order": 10
+    }
+  ],
+  "count": 28,
+  "entries": [
+    {
+      "id": "fatiando-bc-lidar-trail-islands",
+      "name": "BC Trail Islands LiDAR Point Cloud Sample",
+      "category": "lidar-photogrammetry",
+      "entry_type": [
+        "point-cloud",
+        "dataset",
+        "source-code"
+      ],
+      "url": "https://github.com/fatiando-data/british-columbia-lidar",
+      "summary": "Compact sample LiDAR point-cloud dataset covering the Trail Islands north of Vancouver, packaged with Jupyter notebooks for reproducible geospatial testing and tutorials.",
+      "creators": [
+        "Fatiando a Terra"
+      ],
+      "last_updated": "2022-01-20",
+      "coverage": {
+        "scope": "lower-mainland"
+      },
+      "access": "free-open",
+      "status": "static-snapshot",
+      "open_source": true,
+      "tech_stack": [
+        "Jupyter Notebook"
+      ],
+      "tags": [
+        "lidar",
+        "point-cloud",
+        "sample-data",
+        "bc"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "github-api",
+        "confidence": "high",
+        "notes": "Verified via GitHub API."
+      },
+      "provenance": {
+        "discovered_via": "github",
+        "added_by": "antigravity-agent",
+        "added_date": "2026-12-28"
+      },
+      "collection": "bc-vancouver-3d",
+      "collection_name": "BC & Vancouver 3D Index",
+      "jurisdiction": "BC",
+      "city": "Vancouver",
+      "category_name": "LiDAR Tooling, Point Clouds & Research",
+      "dimension": "geospatial-maps"
+    },
+    {
+      "id": "wildfire-lidar-severity-bc",
+      "name": "BC Wildfire Pre-Fire LiDAR Structure & Burn Severity",
+      "category": "simulations",
+      "entry_type": [
+        "research-paper",
+        "source-code"
+      ],
+      "url": "https://github.com/seidumohammed/wildfire-lidar-severity",
+      "summary": "Geospatial modeling repository evaluating how pre-fire forest vertical structure from GEDI LiDAR, terrain, and NDVI correlate with burn severity (dNBR) for British Columbia wildfire K61884 (2021).",
+      "creators": [
+        "seidumohammed"
+      ],
+      "last_updated": "2026-12-05",
+      "coverage": {
+        "scope": "bc-provincial"
+      },
+      "access": "free-open",
+      "status": "research-prototype",
+      "open_source": true,
+      "tech_stack": [
+        "Python",
+        "XGBoost"
+      ],
+      "data_sources": [
+        "GEDI LiDAR"
+      ],
+      "key_metrics": "Preliminary results: 5,848 samples; 2 km spatial block validation; R² 0.15 to 0.22",
+      "tags": [
+        "wildfire",
+        "lidar",
+        "gedi",
+        "british-columbia"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "github-api",
+        "confidence": "high",
+        "notes": "Verified via GitHub API and README excerpt."
+      },
+      "provenance": {
+        "discovered_via": "github",
+        "added_by": "antigravity-agent",
+        "added_date": "2026-12-28"
+      },
+      "collection": "bc-vancouver-3d",
+      "collection_name": "BC & Vancouver 3D Index",
+      "jurisdiction": "BC",
+      "city": "Vancouver",
+      "category_name": "Simulations & Hazard Models",
+      "dimension": "environment-climate"
+    },
+    {
+      "id": "burnaby-digital-twin",
+      "name": "Burnaby Digital Twin Research Platform",
+      "category": "digital-twins",
+      "city": "Burnaby",
+      "entry_type": [
+        "digital-twin",
+        "platform",
+        "research-paper"
+      ],
+      "url": "https://burnabydigitaltwin.ca/",
+      "summary": "Applied AI research platform in British Columbia exploring community digital twins, explainable AI, geospatial intelligence, scenario simulation, and decision support using real-world Burnaby data.",
+      "creators": [
+        "Burnaby Digital Twin"
+      ],
+      "coverage": {
+        "scope": "metro-vancouver"
+      },
+      "access": "free-open",
+      "status": "research-prototype",
+      "tags": [
+        "digital-twin",
+        "burnaby",
+        "ai",
+        "simulation"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "HTTP 200 verified; meta description and page content checked."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "antigravity-agent",
+        "added_date": "2026-12-28"
+      },
+      "collection": "bc-vancouver-3d",
+      "collection_name": "BC & Vancouver 3D Index",
+      "jurisdiction": "BC",
+      "category_name": "Digital Twins & Real-Time Platforms",
+      "dimension": "3d-spatial"
+    },
+    {
+      "id": "cities-skylines-vancouver-map",
+      "name": "Cities: Skylines — Vancouver, BC, Canada (V2)",
+      "category": "games-virtual-worlds",
+      "entry_type": [
+        "game-world"
+      ],
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=416784906",
+      "summary": "Popular Steam Workshop map recreating Vancouver's coastlines, Burrard Inlet, Fraser River arms, and Lower Mainland terrain for Cities: Skylines.",
+      "creators": [
+        "rdnazar"
+      ],
+      "coverage": {
+        "scope": "lower-mainland"
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "cities-skylines",
+        "steam-workshop",
+        "vancouver",
+        "heightmap"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "HTTP 200 verified; title Steam Workshop::Vancouver, BC, Canada (V2)."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "antigravity-agent",
+        "added_date": "2026-12-28"
+      },
+      "collection": "bc-vancouver-3d",
+      "collection_name": "BC & Vancouver 3D Index",
+      "jurisdiction": "BC",
+      "city": "Vancouver",
+      "category_name": "Games, Flight Sims & Virtual Worlds",
+      "dimension": "culture-community"
+    },
+    {
+      "id": "burnaby-open-data-portal",
+      "name": "City of Burnaby Open Data Portal",
+      "category": "official-open-data",
+      "city": "Burnaby",
+      "entry_type": [
+        "platform",
+        "dataset",
+        "point-cloud"
+      ],
+      "url": "https://data.burnaby.ca/",
+      "summary": "Official Open Data portal for the City of Burnaby hosting geospatial layers alongside its 2022 LiDAR point cloud (~30 points/m²), 0.5 m Digital Surface Model (DSM), and bare-earth DEM.",
+      "creators": [
+        "City of Burnaby"
+      ],
+      "coverage": {
+        "scope": "metro-vancouver",
+        "area_notes": "City of Burnaby, BC (CGVD28 vertical datum)."
+      },
+      "access": "free-open",
+      "status": "active",
+      "tech_stack": [
+        "ArcGIS Hub"
+      ],
+      "formats": [
+        "LAS",
+        "DSM",
+        "DEM"
+      ],
+      "tags": [
+        "burnaby",
+        "lidar",
+        "dsm",
+        "open-data"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "HTTP 200 verified at data.burnaby.ca."
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "antigravity-agent",
+        "added_date": "2026-12-28"
+      },
+      "collection": "bc-vancouver-3d",
+      "collection_name": "BC & Vancouver 3D Index",
+      "jurisdiction": "BC",
+      "category_name": "Official & Open Geospatial Data",
+      "dimension": "geospatial-maps"
+    },
+    {
+      "id": "city-of-vancouver-building-footprints",
+      "name": "City of Vancouver Building Footprints 2015",
+      "category": "official-open-data",
+      "entry_type": [
+        "dataset"
+      ],
+      "url": "https://opendata.vancouver.ca/explore/assets/building-footprints-2015/",
+      "summary": "Municipal 2D vector dataset of generalized exterior outlines for main buildings and large accessory structures across Vancouver, commonly paired with 2018 and 2022 LiDAR to extrude 3D building models.",
+      "creators": [
+        "City of Vancouver"
+      ],
+      "year_published": 2015,
+      "last_updated": "2026-12-17",
+      "coverage": {
+        "scope": "city-of-vancouver"
+      },
+      "access": "free-open",
+      "status": "active",
+      "license": "Open Government Licence - Vancouver",
+      "formats": [
+        "GeoJSON",
+        "SHP",
+        "CSV"
+      ],
+      "key_metrics": "154,124 building footprint records",
+      "tags": [
+        "buildings",
+        "footprints",
+        "gis",
+        "vancouver"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "Verified via City of Vancouver Open Data v2.1 API and HTTP 200 page check."
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "antigravity-agent",
+        "added_date": "2026-12-28"
+      },
+      "collection": "bc-vancouver-3d",
+      "collection_name": "BC & Vancouver 3D Index",
+      "jurisdiction": "BC",
+      "city": "Vancouver",
+      "category_name": "Official & Open Geospatial Data",
+      "dimension": "geospatial-maps"
+    },
+    {
+      "id": "city-of-vancouver-lidar-2018",
+      "name": "City of Vancouver LiDAR 2018",
+      "category": "official-open-data",
+      "entry_type": [
+        "dataset",
+        "point-cloud"
+      ],
+      "url": "https://opendata.vancouver.ca/explore/assets/lidar-2018/",
+      "summary": "Historical aerial LiDAR 3D point cloud acquired in August 2018 across the City of Vancouver and UBC Endowment Lands, useful as a baseline for multi-year building and canopy change analysis.",
+      "creators": [
+        "City of Vancouver"
+      ],
+      "year_published": 2018,
+      "last_updated": "2019-11-20",
+      "coverage": {
+        "scope": "city-of-vancouver"
+      },
+      "access": "free-open",
+      "status": "active",
+      "license": "Open Government Licence - Vancouver",
+      "formats": [
+        "LAS",
+        "ZIP"
+      ],
+      "key_metrics": "181 tiled records; ~30 points/m² density",
+      "tags": [
+        "lidar",
+        "point-cloud",
+        "vancouver",
+        "baseline"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "Verified via City of Vancouver Open Data v2.1 API and HTTP 200 page check."
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "antigravity-agent",
+        "added_date": "2026-12-28"
+      },
+      "collection": "bc-vancouver-3d",
+      "collection_name": "BC & Vancouver 3D Index",
+      "jurisdiction": "BC",
+      "city": "Vancouver",
+      "category_name": "Official & Open Geospatial Data",
+      "dimension": "geospatial-maps"
+    },
+    {
+      "id": "city-of-vancouver-lidar-2022",
+      "name": "City of Vancouver LiDAR 2022",
+      "category": "official-open-data",
+      "entry_type": [
+        "dataset",
+        "point-cloud"
+      ],
+      "url": "https://opendata.vancouver.ca/explore/assets/lidar-2022/",
+      "summary": "Classified aerial LiDAR 3D point cloud covering the City of Vancouver and UBC Endowment Lands, acquired in September 2022. Points are tiled in grid cells and classified into bare earth, vegetation, water, buildings, and other structures.",
+      "creators": [
+        "City of Vancouver"
+      ],
+      "year_published": 2022,
+      "last_updated": "2023-04-18",
+      "coverage": {
+        "scope": "city-of-vancouver",
+        "area_notes": "Covers Vancouver and UBC Endowment Lands (approx. 134 km²)."
+      },
+      "access": "free-open",
+      "status": "active",
+      "license": "Open Government Licence - Vancouver",
+      "formats": [
+        "LAS",
+        "ZIP"
+      ],
+      "key_metrics": "181 tiled records; ~49 points/m² mean density; 0.081 m vertical accuracy (95% confidence)",
+      "tags": [
+        "lidar",
+        "point-cloud",
+        "vancouver",
+        "open-data"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "Verified via City of Vancouver Open Data v2.1 API and HTTP 200 page check."
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "antigravity-agent",
+        "added_date": "2026-12-28"
+      },
+      "collection": "bc-vancouver-3d",
+      "collection_name": "BC & Vancouver 3D Index",
+      "jurisdiction": "BC",
+      "city": "Vancouver",
+      "category_name": "Official & Open Geospatial Data",
+      "dimension": "geospatial-maps"
+    },
+    {
+      "id": "city-of-vancouver-rapid-transit-lines",
+      "name": "City of Vancouver Rapid Transit Lines",
+      "category": "transit-infrastructure",
+      "entry_type": [
+        "dataset"
+      ],
+      "url": "https://opendata.vancouver.ca/explore/assets/rapid-transit-lines/",
+      "summary": "Authoritative vector dataset of SkyTrain rapid transit corridors within the City of Vancouver boundary, ready for integration into 3D urban and corridor visualizations.",
+      "creators": [
+        "City of Vancouver"
+      ],
+      "year_published": 2020,
+      "last_updated": "2020-11-19",
+      "coverage": {
+        "scope": "city-of-vancouver"
+      },
+      "access": "free-open",
+      "status": "active",
+      "license": "Open Government Licence - Vancouver",
+      "formats": [
+        "GeoJSON",
+        "SHP",
+        "CSV"
+      ],
+      "key_metrics": "3 rapid transit line records",
+      "tags": [
+        "skytrain",
+        "transit",
+        "vancouver",
+        "gis"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "Verified via City of Vancouver Open Data v2.1 API and HTTP 200 page check."
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "antigravity-agent",
+        "added_date": "2026-12-28"
+      },
+      "collection": "bc-vancouver-3d",
+      "collection_name": "BC & Vancouver 3D Index",
+      "jurisdiction": "BC",
+      "city": "Vancouver",
+      "category_name": "Transit & Corridor Infrastructure",
+      "dimension": "civic-transit"
+    },
+    {
+      "id": "city-of-victoria-open-data",
+      "name": "City of Victoria Open Data Portal",
+      "category": "official-open-data",
+      "city": "Victoria",
+      "entry_type": [
+        "platform",
+        "dataset"
+      ],
+      "url": "https://opendata.victoria.ca/",
+      "summary": "Municipal open data portal for Victoria, BC offering geospatial layers including tree canopy, orthoimagery, property parcels, and urban infrastructure for Vancouver Island 3D mapping.",
+      "creators": [
+        "City of Victoria"
+      ],
+      "coverage": {
+        "scope": "victoria-crd"
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "victoria",
+        "vancouver-island",
+        "gis",
+        "open-data"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "HTTP 200 verified at opendata.victoria.ca."
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "antigravity-agent",
+        "added_date": "2026-12-28"
+      },
+      "collection": "bc-vancouver-3d",
+      "collection_name": "BC & Vancouver 3D Index",
+      "jurisdiction": "BC",
+      "category_name": "Official & Open Geospatial Data",
+      "dimension": "geospatial-maps"
+    },
+    {
+      "id": "cranbrook-granville-island-model-railway",
+      "name": "Cranbrook History Centre O-Gauge Model Railway (ex-Granville Island)",
+      "category": "physical-scale-models",
+      "city": "Cranbrook",
+      "entry_type": [
+        "physical-model"
+      ],
+      "url": "https://www.cranbrookhistorycentre.com/exhibit/model-railway/",
+      "summary": "World-class floor-to-ceiling O-gauge model railway diorama originally built for Vancouver's former Granville Island Museum and relocated to the Cranbrook History Centre, depicting British Columbia CPR and CNR landscapes.",
+      "creators": [
+        "Cranbrook History Centre",
+        "John Keith-King",
+        "Warren Jones"
+      ],
+      "coverage": {
+        "scope": "bc-provincial",
+        "area_notes": "Originally built in Vancouver (Granville Island); permanently exhibited in Cranbrook, BC."
+      },
+      "access": "in-person-ticketed",
+      "status": "active",
+      "key_metrics": "Over 80 ft long multi-level layout; approx. 6,000 handcrafted model trees",
+      "tags": [
+        "model-railway",
+        "diorama",
+        "granville-island",
+        "physical-model"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "HTTP 200 verified at cranbrookhistorycentre.com/exhibit/model-railway/."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "antigravity-agent",
+        "added_date": "2026-12-28"
+      },
+      "collection": "bc-vancouver-3d",
+      "collection_name": "BC & Vancouver 3D Index",
+      "jurisdiction": "BC",
+      "category_name": "Physical Scale Models & Exhibitions",
+      "dimension": "culture-community"
+    },
+    {
+      "id": "lidarbc-open-portal",
+      "name": "LidarBC Open LiDAR Data Portal",
+      "category": "official-open-data",
+      "entry_type": [
+        "platform",
+        "dataset",
+        "point-cloud"
+      ],
+      "url": "https://lidar.gov.bc.ca/",
+      "summary": "Province of British Columbia interactive portal managed by GeoBC for discovering and downloading open-access LAZ LiDAR point clouds and derived elevation models across BC.",
+      "creators": [
+        "GeoBC",
+        "Government of British Columbia"
+      ],
+      "coverage": {
+        "scope": "bc-provincial"
+      },
+      "access": "free-open",
+      "status": "active",
+      "license": "Open Government Licence - British Columbia",
+      "formats": [
+        "LAZ",
+        "DEM",
+        "DSM"
+      ],
+      "tags": [
+        "lidar",
+        "british-columbia",
+        "geobc",
+        "elevation"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "HTTP 200 verified at lidar.gov.bc.ca."
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "antigravity-agent",
+        "added_date": "2026-12-28"
+      },
+      "collection": "bc-vancouver-3d",
+      "collection_name": "BC & Vancouver 3D Index",
+      "jurisdiction": "BC",
+      "city": "Vancouver",
+      "category_name": "Official & Open Geospatial Data",
+      "dimension": "geospatial-maps"
+    },
+    {
+      "id": "lower-mainland-flood-management-strategy",
+      "name": "Lower Mainland Flood Management Strategy",
+      "category": "simulations",
+      "entry_type": [
+        "simulation",
+        "document"
+      ],
+      "url": "https://www.fraserbasin.bc.ca/bc-wide-work/watersheds-water-resources/lower-mainland-flood-management-strategy/",
+      "summary": "Regional initiative coordinated by the Fraser Basin Council to reduce risks from Fraser River and coastal flooding, incorporating 2D flood modeling, climate projections, and sea-level rise scenarios.",
+      "creators": [
+        "Fraser Basin Council"
+      ],
+      "coverage": {
+        "scope": "lower-mainland"
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "flood",
+        "sea-level-rise",
+        "fraser-river",
+        "climate"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "HTTP 200 verified after redirect from fraserbasin.ca/water_flood.html."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "antigravity-agent",
+        "added_date": "2026-12-28"
+      },
+      "collection": "bc-vancouver-3d",
+      "collection_name": "BC & Vancouver 3D Index",
+      "jurisdiction": "BC",
+      "city": "Vancouver",
+      "category_name": "Simulations & Hazard Models",
+      "dimension": "environment-climate"
+    },
+    {
+      "id": "metro-vancouver-open-data-portal",
+      "name": "Metro Vancouver Open Data Portal",
+      "category": "official-open-data",
+      "entry_type": [
+        "platform",
+        "dataset"
+      ],
+      "url": "https://open-data-portal-metrovancouver.hub.arcgis.com/",
+      "summary": "Regional ArcGIS Hub portal distributing Metro Vancouver geospatial datasets including regional LiDAR acquisitions, bare-earth elevation layers, land cover, and tree canopy inventories.",
+      "creators": [
+        "Metro Vancouver"
+      ],
+      "coverage": {
+        "scope": "metro-vancouver"
+      },
+      "access": "free-open",
+      "status": "active",
+      "tech_stack": [
+        "ArcGIS Hub"
+      ],
+      "tags": [
+        "metro-vancouver",
+        "lidar",
+        "open-data",
+        "arcgis"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "HTTP 200 verified."
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "antigravity-agent",
+        "added_date": "2026-12-28"
+      },
+      "collection": "bc-vancouver-3d",
+      "collection_name": "BC & Vancouver 3D Index",
+      "jurisdiction": "BC",
+      "city": "Vancouver",
+      "category_name": "Official & Open Geospatial Data",
+      "dimension": "geospatial-maps"
+    },
+    {
+      "id": "mountainmath-zoning-map",
+      "name": "Metro Vancouver Zoning Map (MountainMath)",
+      "category": "interactive-web-maps",
+      "entry_type": [
+        "web-app",
+        "dataset"
+      ],
+      "url": "https://mountainmath.ca/zoning_map",
+      "summary": "Interactive harmonized parcel-level zoning map covering 21 municipalities in Metro Vancouver, developed by MountainMath in partnership with UBC researchers to visualize land-use and density rules.",
+      "creators": [
+        "MountainMath",
+        "Jens von Bergmann"
+      ],
+      "coverage": {
+        "scope": "metro-vancouver"
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "zoning",
+        "metro-vancouver",
+        "housing",
+        "web-map"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "HTTP 200 verified at mountainmath.ca/zoning_map."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "antigravity-agent",
+        "added_date": "2026-12-28"
+      },
+      "collection": "bc-vancouver-3d",
+      "collection_name": "BC & Vancouver 3D Index",
+      "jurisdiction": "BC",
+      "city": "Vancouver",
+      "category_name": "Interactive 3D Web Maps & Viewers",
+      "dimension": "3d-spatial"
+    },
+    {
+      "id": "open-data-surrey",
+      "name": "Open Data Surrey",
+      "category": "official-open-data",
+      "city": "Surrey",
+      "entry_type": [
+        "platform",
+        "dataset"
+      ],
+      "url": "https://opendatasurrey.ca/",
+      "summary": "City of Surrey open data portal providing public spatial datasets such as building footprints, parcels, elevation contours, and municipal infrastructure across Surrey.",
+      "creators": [
+        "City of Surrey"
+      ],
+      "coverage": {
+        "scope": "metro-vancouver"
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "surrey",
+        "metro-vancouver",
+        "gis",
+        "open-data"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "HTTP 200 verified at opendatasurrey.ca."
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "antigravity-agent",
+        "added_date": "2026-12-28"
+      },
+      "collection": "bc-vancouver-3d",
+      "collection_name": "BC & Vancouver 3D Index",
+      "jurisdiction": "BC",
+      "category_name": "Official & Open Geospatial Data",
+      "dimension": "geospatial-maps"
+    },
+    {
+      "id": "open-kelowna-portal",
+      "name": "Open Kelowna Geospatial & Open Data Portal",
+      "category": "official-open-data",
+      "city": "Kelowna",
+      "entry_type": [
+        "platform",
+        "dataset"
+      ],
+      "url": "https://opendata.kelowna.ca/",
+      "summary": "City of Kelowna open data hub providing authoritative municipal GIS layers including building outlines, contours, watercourses, and infrastructure supporting Okanagan 3D modeling.",
+      "creators": [
+        "City of Kelowna"
+      ],
+      "coverage": {
+        "scope": "kelowna-okanagan"
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "kelowna",
+        "okanagan",
+        "gis",
+        "open-data"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "HTTP 200 verified at opendata.kelowna.ca."
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "antigravity-agent",
+        "added_date": "2026-12-28"
+      },
+      "collection": "bc-vancouver-3d",
+      "collection_name": "BC & Vancouver 3D Index",
+      "jurisdiction": "BC",
+      "category_name": "Official & Open Geospatial Data",
+      "dimension": "geospatial-maps"
+    },
+    {
+      "id": "qgis-bc-lidar-portal-plugin",
+      "name": "QGIS BC LiDAR Portal Plugin",
+      "category": "lidar-photogrammetry",
+      "entry_type": [
+        "tool-library",
+        "source-code"
+      ],
+      "url": "https://github.com/spencerfloyd/QGIS_BC_LiDAR_Portal_Plugin",
+      "summary": "Apache-2.0 licensed Python plugin scripts for QGIS that enable batch downloading of LiDAR products directly from the British Columbia LiDAR Portal (LidarBC).",
+      "creators": [
+        "spencerfloyd"
+      ],
+      "last_updated": "2026-05-28",
+      "coverage": {
+        "scope": "bc-provincial"
+      },
+      "access": "free-open",
+      "status": "active",
+      "license": "Apache-2.0",
+      "open_source": true,
+      "tech_stack": [
+        "Python",
+        "QGIS"
+      ],
+      "data_sources": [
+        "LidarBC"
+      ],
+      "tags": [
+        "qgis",
+        "lidarbc",
+        "plugin",
+        "british-columbia"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "github-api",
+        "confidence": "high",
+        "notes": "Verified via GitHub API."
+      },
+      "provenance": {
+        "discovered_via": "github",
+        "added_by": "antigravity-agent",
+        "added_date": "2026-12-28"
+      },
+      "collection": "bc-vancouver-3d",
+      "collection_name": "BC & Vancouver 3D Index",
+      "jurisdiction": "BC",
+      "city": "Vancouver",
+      "category_name": "LiDAR Tooling, Point Clouds & Research",
+      "dimension": "geospatial-maps"
+    },
+    {
+      "id": "sfu-spatial-interface-research-lab",
+      "name": "SFU Spatial Interface Research Lab (SirLab)",
+      "category": "lidar-photogrammetry",
+      "city": "Burnaby",
+      "entry_type": [
+        "platform",
+        "research-paper"
+      ],
+      "url": "https://www.spatialinterfaceresearchlab.org/",
+      "summary": "Multidisciplinary research lab in Simon Fraser University's Department of Geography led by Dr. Nick Hedley, studying 3D geospatial visualization, AR/VR/MR spatial interfaces, coastal dynamics, and hazard risk communication.",
+      "creators": [
+        "Simon Fraser University",
+        "Dr. Nick Hedley"
+      ],
+      "coverage": {
+        "scope": "metro-vancouver"
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "sfu",
+        "giscience",
+        "xr",
+        "hazard-visualization"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "HTTP 200 verified; SFU Geography affiliation confirmed via sfu.ca search."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "antigravity-agent",
+        "added_date": "2026-12-28"
+      },
+      "collection": "bc-vancouver-3d",
+      "collection_name": "BC & Vancouver 3D Index",
+      "jurisdiction": "BC",
+      "category_name": "LiDAR Tooling, Point Clouds & Research",
+      "dimension": "geospatial-maps"
+    },
+    {
+      "id": "sketchfab-vancouver-tag",
+      "name": "Sketchfab Vancouver 3D Models Gallery",
+      "category": "asset-models-3d-printing",
+      "entry_type": [
+        "mesh-model",
+        "platform"
+      ],
+      "url": "https://sketchfab.com/tags/vancouver",
+      "summary": "Community-contributed gallery of downloadable and browser-viewable 3D models tagged Vancouver, featuring local arenas, buildings, landmarks, and stylized cityscapes.",
+      "creators": [
+        "Sketchfab Community"
+      ],
+      "coverage": {
+        "scope": "city-of-vancouver"
+      },
+      "access": "freemium",
+      "status": "active",
+      "tags": [
+        "sketchfab",
+        "3d-assets",
+        "vancouver",
+        "landmarks"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "HTTP 200 verified at sketchfab.com/tags/vancouver."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "antigravity-agent",
+        "added_date": "2026-12-28"
+      },
+      "collection": "bc-vancouver-3d",
+      "collection_name": "BC & Vancouver 3D Index",
+      "jurisdiction": "BC",
+      "city": "Vancouver",
+      "category_name": "Downloadable 3D Assets & Printable Models",
+      "dimension": "3d-spatial"
+    },
+    {
+      "id": "transittrack-skytrain",
+      "name": "TransitTrack Real-Time SkyTrain Map",
+      "category": "transit-infrastructure",
+      "entry_type": [
+        "web-app",
+        "source-code"
+      ],
+      "url": "https://github.com/nasreti/TransitTrack",
+      "summary": "Open-source real-time SkyTrain arrival tracker and interactive web map for TransLink lines and stations, built with React, Vite, and Leaflet.",
+      "creators": [
+        "nasreti"
+      ],
+      "last_updated": "2026-04-06",
+      "coverage": {
+        "scope": "metro-vancouver"
+      },
+      "access": "free-open",
+      "status": "active",
+      "open_source": true,
+      "tech_stack": [
+        "React",
+        "Vite",
+        "Leaflet",
+        "JavaScript"
+      ],
+      "data_sources": [
+        "TransLink"
+      ],
+      "key_metrics": "1 GitHub star",
+      "tags": [
+        "skytrain",
+        "real-time",
+        "translink",
+        "leaflet"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "github-api",
+        "confidence": "high",
+        "notes": "Verified via GitHub API."
+      },
+      "provenance": {
+        "discovered_via": "github",
+        "added_by": "antigravity-agent",
+        "added_date": "2026-12-28"
+      },
+      "collection": "bc-vancouver-3d",
+      "collection_name": "BC & Vancouver 3D Index",
+      "jurisdiction": "BC",
+      "city": "Vancouver",
+      "category_name": "Transit & Corridor Infrastructure",
+      "dimension": "civic-transit"
+    },
+    {
+      "id": "translink-derived-datasets",
+      "name": "TransLink Derived Spatial Datasets",
+      "category": "transit-infrastructure",
+      "entry_type": [
+        "dataset",
+        "source-code"
+      ],
+      "url": "https://github.com/carsonyl/translink-derived-datasets",
+      "summary": "Open repository publishing processed datasets derived from TransLink Open APIs and GTFS feeds, including route shapes and stop locations in developer-friendly formats.",
+      "creators": [
+        "carsonyl"
+      ],
+      "last_updated": "2026-12-26",
+      "coverage": {
+        "scope": "metro-vancouver"
+      },
+      "access": "free-open",
+      "status": "active",
+      "open_source": true,
+      "tech_stack": [
+        "Python"
+      ],
+      "data_sources": [
+        "TransLink GTFS",
+        "TransLink Open API"
+      ],
+      "key_metrics": "5 GitHub stars; updated 2026-12-26",
+      "tags": [
+        "translink",
+        "gtfs",
+        "geojson",
+        "vancouver"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "github-api",
+        "confidence": "high",
+        "notes": "Verified via GitHub API."
+      },
+      "provenance": {
+        "discovered_via": "github",
+        "added_by": "antigravity-agent",
+        "added_date": "2026-12-28"
+      },
+      "collection": "bc-vancouver-3d",
+      "collection_name": "BC & Vancouver 3D Index",
+      "jurisdiction": "BC",
+      "city": "Vancouver",
+      "category_name": "Transit & Corridor Infrastructure",
+      "dimension": "civic-transit"
+    },
+    {
+      "id": "translink-gtfs-open-data",
+      "name": "TransLink GTFS Static Open Data",
+      "category": "transit-infrastructure",
+      "entry_type": [
+        "dataset"
+      ],
+      "url": "https://www.translink.ca/about-us/doing-business-with-translink/app-developer-resources/gtfs/gtfs-data",
+      "summary": "Official Metro Vancouver transit authority portal distributing weekly General Transit Feed Specification (GTFS) static data for SkyTrain, SeaBus, West Coast Express, and bus networks.",
+      "creators": [
+        "TransLink"
+      ],
+      "coverage": {
+        "scope": "metro-vancouver"
+      },
+      "access": "free-open",
+      "status": "active",
+      "formats": [
+        "GTFS",
+        "CSV",
+        "ZIP"
+      ],
+      "tags": [
+        "translink",
+        "gtfs",
+        "skytrain",
+        "transit"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "HTTP 200 verified at translink.ca."
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "antigravity-agent",
+        "added_date": "2026-12-28"
+      },
+      "collection": "bc-vancouver-3d",
+      "collection_name": "BC & Vancouver 3D Index",
+      "jurisdiction": "BC",
+      "city": "Vancouver",
+      "category_name": "Transit & Corridor Infrastructure",
+      "dimension": "civic-transit"
+    },
+    {
+      "id": "translink-spatial-data",
+      "name": "TransLink Spatial Data (GIS from GTFS)",
+      "category": "transit-infrastructure",
+      "entry_type": [
+        "dataset",
+        "source-code"
+      ],
+      "url": "https://github.com/ohenryu/TransLink-Spatial-Data",
+      "summary": "GPL-3.0 licensed public repository providing GIS spatial datasets generated from TransLink GTFS feeds for Metro Vancouver transit mapping and analysis.",
+      "creators": [
+        "ohenryu"
+      ],
+      "last_updated": "2022-07-28",
+      "coverage": {
+        "scope": "metro-vancouver"
+      },
+      "access": "free-open",
+      "status": "active",
+      "license": "GPL-3.0",
+      "open_source": true,
+      "tech_stack": [
+        "Python"
+      ],
+      "data_sources": [
+        "TransLink GTFS"
+      ],
+      "key_metrics": "4 GitHub stars",
+      "tags": [
+        "translink",
+        "gis",
+        "gtfs",
+        "metro-vancouver"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "github-api",
+        "confidence": "high",
+        "notes": "Verified via GitHub API."
+      },
+      "provenance": {
+        "discovered_via": "github",
+        "added_by": "antigravity-agent",
+        "added_date": "2026-12-28"
+      },
+      "collection": "bc-vancouver-3d",
+      "collection_name": "BC & Vancouver 3D Index",
+      "jurisdiction": "BC",
+      "city": "Vancouver",
+      "category_name": "Transit & Corridor Infrastructure",
+      "dimension": "civic-transit"
+    },
+    {
+      "id": "ubc-geospatial-opendata",
+      "name": "UBC Geospatial Open Data",
+      "category": "official-open-data",
+      "entry_type": [
+        "dataset",
+        "source-code"
+      ],
+      "url": "https://github.com/UBCGeodata/ubc-geospatial-opendata",
+      "summary": "University of British Columbia open geospatial data repository containing operational and wayfinding layers for the UBC Vancouver campus, including building footprints, addresses, and landscape features.",
+      "creators": [
+        "UBC Geodata"
+      ],
+      "last_updated": "2026-08-04",
+      "coverage": {
+        "scope": "ubc-point-grey"
+      },
+      "access": "free-open",
+      "status": "active",
+      "open_source": true,
+      "key_metrics": "17 GitHub stars; updated 2026-08-04",
+      "tags": [
+        "ubc",
+        "campus",
+        "geospatial",
+        "open-data"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "github-api",
+        "confidence": "high",
+        "notes": "Verified via GitHub API repos/UBCGeodata/ubc-geospatial-opendata."
+      },
+      "provenance": {
+        "discovered_via": "github",
+        "added_by": "antigravity-agent",
+        "added_date": "2026-12-28"
+      },
+      "collection": "bc-vancouver-3d",
+      "collection_name": "BC & Vancouver 3D Index",
+      "jurisdiction": "BC",
+      "city": "Vancouver",
+      "category_name": "Official & Open Geospatial Data",
+      "dimension": "geospatial-maps"
+    },
+    {
+      "id": "vancouver-3d-explorer",
+      "name": "Vancouver & Metropolitan Vancouver 3D Explorer",
+      "category": "interactive-web-maps",
+      "entry_type": [
+        "web-app",
+        "source-code"
+      ],
+      "url": "https://github.com/hvndal/vancouver-3d-explorer",
+      "summary": "Real-time interactive 3D map and landmark explorer of Vancouver and Metropolitan Vancouver, British Columbia, built with Three.js and Vite.",
+      "creators": [
+        "hvndal"
+      ],
+      "last_updated": "2026-09-23",
+      "coverage": {
+        "scope": "metro-vancouver"
+      },
+      "access": "free-open",
+      "status": "active",
+      "open_source": true,
+      "tech_stack": [
+        "Three.js",
+        "Vite",
+        "JavaScript"
+      ],
+      "tags": [
+        "threejs",
+        "vancouver",
+        "web-3d",
+        "landmarks"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "github-api",
+        "confidence": "high",
+        "notes": "Verified via GitHub API and README."
+      },
+      "provenance": {
+        "discovered_via": "github",
+        "added_by": "antigravity-agent",
+        "added_date": "2026-12-28"
+      },
+      "collection": "bc-vancouver-3d",
+      "collection_name": "BC & Vancouver 3D Index",
+      "jurisdiction": "BC",
+      "city": "Vancouver",
+      "category_name": "Interactive 3D Web Maps & Viewers",
+      "dimension": "3d-spatial"
+    },
+    {
+      "id": "mountainmath-home-values-map",
+      "name": "Vancouver Home Values Map (MountainMath)",
+      "category": "interactive-web-maps",
+      "entry_type": [
+        "web-app"
+      ],
+      "url": "https://mountainmath.ca/map/values/",
+      "summary": "Interactive spatial visualization by MountainMath mapping Vancouver property assessment values and land-versus-building relationships using municipal open data.",
+      "creators": [
+        "MountainMath",
+        "Jens von Bergmann"
+      ],
+      "coverage": {
+        "scope": "city-of-vancouver"
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "property",
+        "vancouver",
+        "assessment",
+        "web-map"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "HTTP 200 verified at mountainmath.ca/map/values/."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "antigravity-agent",
+        "added_date": "2026-12-28"
+      },
+      "collection": "bc-vancouver-3d",
+      "collection_name": "BC & Vancouver 3D Index",
+      "jurisdiction": "BC",
+      "city": "Vancouver",
+      "category_name": "Interactive 3D Web Maps & Viewers",
+      "dimension": "3d-spatial"
+    },
+    {
+      "id": "vancouver-lidar-downloader",
+      "name": "Vancouver LiDAR Downloader",
+      "category": "lidar-photogrammetry",
+      "entry_type": [
+        "tool-library",
+        "source-code"
+      ],
+      "url": "https://github.com/geospatialize/VancouverLidarDownloader",
+      "summary": "Open-source Python utility for automating downloads of City of Vancouver open LiDAR point-cloud tiles.",
+      "creators": [
+        "geospatialize"
+      ],
+      "last_updated": "2024-04-08",
+      "coverage": {
+        "scope": "city-of-vancouver"
+      },
+      "access": "free-open",
+      "status": "active",
+      "open_source": true,
+      "tech_stack": [
+        "Python"
+      ],
+      "data_sources": [
+        "City of Vancouver Open Data LiDAR"
+      ],
+      "tags": [
+        "lidar",
+        "python",
+        "downloader",
+        "vancouver"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "github-api",
+        "confidence": "high",
+        "notes": "Verified via GitHub API."
+      },
+      "provenance": {
+        "discovered_via": "github",
+        "added_by": "antigravity-agent",
+        "added_date": "2026-12-28"
+      },
+      "collection": "bc-vancouver-3d",
+      "collection_name": "BC & Vancouver 3D Index",
+      "jurisdiction": "BC",
+      "city": "Vancouver",
+      "category_name": "LiDAR Tooling, Point Clouds & Research",
+      "dimension": "geospatial-maps"
+    }
+  ]
+}

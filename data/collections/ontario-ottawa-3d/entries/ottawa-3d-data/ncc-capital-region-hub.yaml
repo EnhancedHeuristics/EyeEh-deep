@@ -1,0 +1,35 @@
+id: ncc-capital-region-hub
+name: National Capital Commission (NCC) Open Data Hub
+category: ottawa-3d-data
+city: Ottawa-Gatineau
+entry_type:
+  - platform
+  - dataset
+url: https://ccn-hub-ncc-ccn.hub.arcgis.com/
+related_urls:
+  - label: National Capital Commission
+    url: https://ncc-ccn.gc.ca/
+  - label: NCC Capital Core Boundary (2025)
+    url: https://ccn-hub-ncc-ccn.hub.arcgis.com/datasets/a161bd94334b486e88b8c05e76e68272/about
+summary: Bilingual ArcGIS Hub portal of the National Capital Commission hosting spatial data across Ottawa and Gatineau, including core boundaries, urban land designations, ecosystem services, and trail networks.
+creators:
+  - National Capital Commission (NCC / CCN)
+coverage:
+  scope: ottawa-gatineau-ncr
+access: free-open
+status: active
+tags:
+  - ncc
+  - ccn
+  - ottawa-gatineau
+  - ncr
+  - open-data
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+  notes: Verified HTTP 200 on CCN Hub and Capital Core Boundary dataset page.
+provenance:
+  discovered_via: open-data-portal
+  added_by: col-national-on
+  added_date: '2026-12-28'

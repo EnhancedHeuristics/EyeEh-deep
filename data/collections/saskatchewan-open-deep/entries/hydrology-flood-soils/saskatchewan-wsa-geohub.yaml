@@ -1,0 +1,31 @@
+id: saskatchewan-wsa-geohub
+name: Saskatchewan Water Security Agency (WSA) GeoHub
+category: hydrology-flood-soils
+entry_type:
+  - platform
+  - dataset
+url: https://geohub-wsask.hub.arcgis.com/
+summary: Dedicated ArcGIS Hub geospatial portal of the Saskatchewan Water Security Agency for discovering and downloading provincial water, drainage, hydrometric, dam, and groundwater spatial datasets.
+creators:
+  - Saskatchewan Water Security Agency
+coverage:
+  scope: saskatchewan-provincial
+access: free-open
+status: active
+tech_stack:
+  - ArcGIS Hub
+tags:
+  - saskatchewan
+  - hydrology
+  - water
+  - wsa
+  - gis
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+  notes: Verified HTTP 200 live portal title 'WSA GeoHub'.
+provenance:
+  discovered_via: open-data-portal
+  added_by: col-prairies
+  added_date: '2026-12-28'

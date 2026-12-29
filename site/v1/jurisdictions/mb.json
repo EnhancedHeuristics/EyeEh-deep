@@ -1,0 +1,1200 @@
+{
+  "schema_version": 1,
+  "jurisdiction": {
+    "code": "MB",
+    "name_en": "Manitoba",
+    "name_fr": "Manitoba",
+    "tier": "provincial",
+    "row": 2,
+    "col": 4
+  },
+  "counts": {
+    "collections": 1,
+    "entries": 25,
+    "free_open": 25,
+    "open_source": 3,
+    "high_confidence": 25,
+    "active_dimensions": 6
+  },
+  "collections": [
+    {
+      "id": "manitoba-winnipeg-3d",
+      "name": "Manitoba & Winnipeg 3D, Geospatial & Heritage Index",
+      "name_fr": "Index 3D, géospatial et patrimonial du Manitoba et de Winnipeg",
+      "city": "Winnipeg",
+      "entry_count": 25,
+      "api_url": "https://deep.eyeeh.ca/v1/collections/manitoba-winnipeg-3d.json"
+    }
+  ],
+  "active_dimensions": [
+    "3d-spatial",
+    "civic-transit",
+    "culture-community",
+    "environment-climate",
+    "geospatial-maps",
+    "heritage-archives"
+  ],
+  "entries": [
+    {
+      "id": "festudio-aerial-photogrammetry",
+      "name": "Aerial Photogrammetry Point Cloud Time Series (Future Elements Studio)",
+      "category": "3d-models-lidar",
+      "entry_type": [
+        "dataset",
+        "point-cloud"
+      ],
+      "url": "https://festudio.ca/research/pointcloud",
+      "summary": "Open multi-date aerial photogrammetry archive from the University of Manitoba releasing dense georeferenced 3D point clouds and derived Digital Surface Model (DSM) rasters in EPSG:32614.",
+      "creators": [
+        "Bayan Shaeri",
+        "Yuhao Lu",
+        "Future Elements Studio — University of Manitoba"
+      ],
+      "last_updated": "2025",
+      "coverage": {
+        "scope": "winnipeg-city"
+      },
+      "access": "free-open",
+      "status": "active",
+      "formats": [
+        "LAS (.las)",
+        "GeoTIFF (.geotiff)"
+      ],
+      "key_metrics": "~140 GB open data archive processed from over 3 TB of imagery (EPSG:32614).",
+      "tags": [
+        "winnipeg",
+        "photogrammetry",
+        "point-cloud",
+        "dsm",
+        "umanitoba"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "Verified HTTP 200 research page at festudio.ca/research/pointcloud."
+      },
+      "provenance": {
+        "discovered_via": "academic",
+        "added_by": "col-prairies",
+        "added_date": "2026-12-28"
+      },
+      "collection": "manitoba-winnipeg-3d",
+      "collection_name": "Manitoba & Winnipeg 3D, Geospatial & Heritage Index",
+      "jurisdiction": "MB",
+      "city": "Winnipeg",
+      "category_name": "3D City Models, Point Clouds & Canopy",
+      "dimension": "3d-spatial"
+    },
+    {
+      "id": "archives-of-manitoba",
+      "name": "Archives of Manitoba",
+      "category": "heritage-archives",
+      "entry_type": [
+        "archive",
+        "platform"
+      ],
+      "url": "https://www.gov.mb.ca/chc/archives/",
+      "summary": "Official provincial archives preserving Manitoba government records, private papers, historical photographs, and archival maps.",
+      "creators": [
+        "Government of Manitoba — Archives of Manitoba"
+      ],
+      "coverage": {
+        "scope": "manitoba-provincial"
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "manitoba",
+        "archives",
+        "heritage",
+        "history"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "Verified HTTP 200 live provincial archives landing page."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "col-prairies",
+        "added_date": "2026-12-28"
+      },
+      "collection": "manitoba-winnipeg-3d",
+      "collection_name": "Manitoba & Winnipeg 3D, Geospatial & Heritage Index",
+      "jurisdiction": "MB",
+      "city": "Winnipeg",
+      "category_name": "Historical Sites & Open Archives",
+      "dimension": "heritage-archives"
+    },
+    {
+      "id": "canwin-datahub-umanitoba",
+      "name": "CanWIN Data Hub (University of Manitoba)",
+      "category": "flood-hydrology-climate",
+      "entry_type": [
+        "platform",
+        "dataset",
+        "archive"
+      ],
+      "url": "https://canwin-datahub.ad.umanitoba.ca/data/dataset",
+      "summary": "Canadian Watershed Information Network research data hub hosted at the University of Manitoba, publishing freshwater, meteorological, and Lake Winnipeg and Red River watershed datasets.",
+      "creators": [
+        "University of Manitoba — CanWIN"
+      ],
+      "coverage": {
+        "scope": "red-river-valley"
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "manitoba",
+        "umanitoba",
+        "lake-winnipeg",
+        "watershed",
+        "hydrology"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "Verified HTTP 200 research outputs catalogue at canwin-datahub.ad.umanitoba.ca."
+      },
+      "provenance": {
+        "discovered_via": "academic",
+        "added_by": "col-prairies",
+        "added_date": "2026-12-28"
+      },
+      "collection": "manitoba-winnipeg-3d",
+      "collection_name": "Manitoba & Winnipeg 3D, Geospatial & Heritage Index",
+      "jurisdiction": "MB",
+      "city": "Winnipeg",
+      "category_name": "Red River Flood, Hydrology & Climate",
+      "dimension": "environment-climate"
+    },
+    {
+      "id": "city-of-brandon-open-gov",
+      "name": "City of Brandon Open Government Portal",
+      "category": "official-open-data",
+      "city": "Brandon",
+      "entry_type": [
+        "platform",
+        "dataset"
+      ],
+      "url": "https://opengov.brandon.ca/",
+      "summary": "Official open government and open data portal for Brandon, Manitoba, organizing civic datasets across governance, finance, parks, and infrastructure alongside operational web maps.",
+      "creators": [
+        "City of Brandon"
+      ],
+      "coverage": {
+        "scope": "brandon-city"
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "brandon",
+        "manitoba",
+        "open-data",
+        "municipal-gis"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "Verified HTTP 200 live portal 'Open Gov' (City of Brandon Open Government)."
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "col-prairies",
+        "added_date": "2026-12-28"
+      },
+      "collection": "manitoba-winnipeg-3d",
+      "collection_name": "Manitoba & Winnipeg 3D, Geospatial & Heritage Index",
+      "jurisdiction": "MB",
+      "category_name": "Official & Municipal Open Geospatial Data",
+      "dimension": "geospatial-maps"
+    },
+    {
+      "id": "winnipeg-historical-resources",
+      "name": "City of Winnipeg Historical Resources Dataset",
+      "category": "heritage-archives",
+      "entry_type": [
+        "dataset"
+      ],
+      "url": "https://data.winnipeg.ca/City-Planning/Historical-Resources/ptpx-kgiu",
+      "summary": "Municipal open dataset cataloging designated and inventory historic properties and buildings in Winnipeg (past, present, and future).",
+      "creators": [
+        "City of Winnipeg — City Planning"
+      ],
+      "last_updated": "2026-12-28",
+      "coverage": {
+        "scope": "winnipeg-city"
+      },
+      "access": "free-open",
+      "status": "active",
+      "license": "Canada Open Government Licence",
+      "tech_stack": [
+        "Socrata"
+      ],
+      "tags": [
+        "winnipeg",
+        "heritage",
+        "historic-buildings",
+        "open-data"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "Verified HTTP 200 page and Socrata metadata API for dataset ptpx-kgiu."
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "col-prairies",
+        "added_date": "2026-12-28"
+      },
+      "collection": "manitoba-winnipeg-3d",
+      "collection_name": "Manitoba & Winnipeg 3D, Geospatial & Heritage Index",
+      "jurisdiction": "MB",
+      "city": "Winnipeg",
+      "category_name": "Historical Sites & Open Archives",
+      "dimension": "heritage-archives"
+    },
+    {
+      "id": "city-of-winnipeg-open-data",
+      "name": "City of Winnipeg Open Data Portal",
+      "category": "official-open-data",
+      "entry_type": [
+        "platform",
+        "dataset"
+      ],
+      "url": "https://data.winnipeg.ca/",
+      "summary": "Official municipal open data portal for Winnipeg providing tabular and geospatial datasets across planning, water and waste, transit, assessments, parks, and civic infrastructure.",
+      "creators": [
+        "City of Winnipeg"
+      ],
+      "coverage": {
+        "scope": "winnipeg-city"
+      },
+      "access": "free-open",
+      "status": "active",
+      "tech_stack": [
+        "Socrata"
+      ],
+      "tags": [
+        "winnipeg",
+        "open-data",
+        "socrata",
+        "municipal-gis"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "Verified HTTP 200 live portal and Socrata catalog API."
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "col-prairies",
+        "added_date": "2026-12-28"
+      },
+      "collection": "manitoba-winnipeg-3d",
+      "collection_name": "Manitoba & Winnipeg 3D, Geospatial & Heritage Index",
+      "jurisdiction": "MB",
+      "city": "Winnipeg",
+      "category_name": "Official & Municipal Open Geospatial Data",
+      "dimension": "geospatial-maps"
+    },
+    {
+      "id": "winnipeg-walkways-network",
+      "name": "City of Winnipeg Walkways Network",
+      "category": "transit-walkways",
+      "entry_type": [
+        "dataset",
+        "web-app"
+      ],
+      "url": "https://data.winnipeg.ca/City-Planning/Walkways/jdeq-xf3y",
+      "related_urls": [
+        {
+          "label": "Map of Walkways",
+          "url": "https://data.winnipeg.ca/City-Planning/Map-of-Walkways/riit-xhfe"
+        }
+      ],
+      "summary": "Geospatial dataset and interactive map of the municipal walkway network in Winnipeg including surface material and walkway width attributes where available.",
+      "creators": [
+        "City of Winnipeg — City Planning"
+      ],
+      "last_updated": "2026-12-28",
+      "coverage": {
+        "scope": "winnipeg-city"
+      },
+      "access": "free-open",
+      "status": "active",
+      "license": "Canada Open Government Licence",
+      "tech_stack": [
+        "Socrata"
+      ],
+      "tags": [
+        "winnipeg",
+        "walkways",
+        "pedestrian",
+        "active-transportation"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "Verified HTTP 200 on both Walkways (jdeq-xf3y) and Map of Walkways (riit-xhfe)."
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "col-prairies",
+        "added_date": "2026-12-28"
+      },
+      "collection": "manitoba-winnipeg-3d",
+      "collection_name": "Manitoba & Winnipeg 3D, Geospatial & Heritage Index",
+      "jurisdiction": "MB",
+      "city": "Winnipeg",
+      "category_name": "Transit, GTFS, Walkways & Civic Tech",
+      "dimension": "civic-transit"
+    },
+    {
+      "id": "winnipeg-wwd-lidar",
+      "name": "City of Winnipeg Water and Waste LiDAR Index",
+      "category": "official-open-data",
+      "entry_type": [
+        "dataset",
+        "point-cloud"
+      ],
+      "url": "https://data.winnipeg.ca/Water-and-Waste/Water-and-Waste-LiDAR/g634-qskh",
+      "summary": "Index dataset for aerial LiDAR point-cloud files created by the City of Winnipeg Water and Waste department, cataloging 1 km × 1 km tiles with location, elevation, and surface classification.",
+      "creators": [
+        "City of Winnipeg — Water and Waste Department"
+      ],
+      "last_updated": "2022-11-16",
+      "coverage": {
+        "scope": "winnipeg-city"
+      },
+      "access": "free-open",
+      "status": "active",
+      "license": "Canada Open Government Licence",
+      "tech_stack": [
+        "Socrata"
+      ],
+      "key_metrics": "Indexed into 1 km × 1 km tile files covering Winnipeg.",
+      "tags": [
+        "winnipeg",
+        "lidar",
+        "point-cloud",
+        "elevation",
+        "open-data"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "Verified HTTP 200 page and Socrata views API for dataset g634-qskh."
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "col-prairies",
+        "added_date": "2026-12-28"
+      },
+      "collection": "manitoba-winnipeg-3d",
+      "collection_name": "Manitoba & Winnipeg 3D, Geospatial & Heritage Index",
+      "jurisdiction": "MB",
+      "city": "Winnipeg",
+      "category_name": "Official & Municipal Open Geospatial Data",
+      "dimension": "geospatial-maps"
+    },
+    {
+      "id": "data-mb-geoportal",
+      "name": "Data MB — Province of Manitoba Open Geospatial Portal",
+      "category": "official-open-data",
+      "entry_type": [
+        "platform",
+        "dataset"
+      ],
+      "url": "https://geoportal.gov.mb.ca/",
+      "summary": "Official provincial geospatial open data portal for Manitoba hosting downloadable maps, boundaries, natural-resource layers, and environmental datasets.",
+      "creators": [
+        "Government of Manitoba"
+      ],
+      "coverage": {
+        "scope": "manitoba-provincial"
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "manitoba",
+        "data-mb",
+        "geoportal",
+        "open-data",
+        "gis"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "Verified HTTP 200 title 'Data MB' at geoportal.gov.mb.ca."
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "col-prairies",
+        "added_date": "2026-12-28"
+      },
+      "collection": "manitoba-winnipeg-3d",
+      "collection_name": "Manitoba & Winnipeg 3D, Geospatial & Heritage Index",
+      "jurisdiction": "MB",
+      "city": "Winnipeg",
+      "category_name": "Official & Municipal Open Geospatial Data",
+      "dimension": "geospatial-maps"
+    },
+    {
+      "id": "heritage-winnipeg",
+      "name": "Heritage Winnipeg",
+      "category": "heritage-archives",
+      "entry_type": [
+        "platform",
+        "archive"
+      ],
+      "url": "https://heritagewinnipeg.com/",
+      "summary": "Winnipeg heritage conservation organization publishing architectural preservation resources, historic building profiles, and local history guides.",
+      "creators": [
+        "Heritage Winnipeg"
+      ],
+      "coverage": {
+        "scope": "winnipeg-city"
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "winnipeg",
+        "heritage",
+        "architecture",
+        "preservation"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "Verified HTTP 200 live home page."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "col-prairies",
+        "added_date": "2026-12-28"
+      },
+      "collection": "manitoba-winnipeg-3d",
+      "collection_name": "Manitoba & Winnipeg 3D, Geospatial & Heritage Index",
+      "jurisdiction": "MB",
+      "city": "Winnipeg",
+      "category_name": "Historical Sites & Open Archives",
+      "dimension": "heritage-archives"
+    },
+    {
+      "id": "winnipeg-james-avenue-river-levels",
+      "name": "James Avenue River Levels (Daily Record)",
+      "category": "flood-hydrology-climate",
+      "entry_type": [
+        "dataset"
+      ],
+      "url": "https://data.winnipeg.ca/Water-and-Waste/James-Avenue-River-Levels/q8w3-jhjb",
+      "summary": "Long-running daily 7 a.m. CST record of Red River water elevations in Winnipeg measured in James Avenue datum feet.",
+      "creators": [
+        "City of Winnipeg — Water and Waste Department"
+      ],
+      "last_updated": "2026-12-28",
+      "coverage": {
+        "scope": "winnipeg-city"
+      },
+      "access": "free-open",
+      "status": "active",
+      "tech_stack": [
+        "Socrata"
+      ],
+      "tags": [
+        "winnipeg",
+        "james-avenue",
+        "red-river",
+        "flood-record"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "Verified HTTP 200 page and Socrata metadata API for dataset q8w3-jhjb."
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "col-prairies",
+        "added_date": "2026-12-28"
+      },
+      "collection": "manitoba-winnipeg-3d",
+      "collection_name": "Manitoba & Winnipeg 3D, Geospatial & Heritage Index",
+      "jurisdiction": "MB",
+      "city": "Winnipeg",
+      "category_name": "Red River Flood, Hydrology & Climate",
+      "dimension": "environment-climate"
+    },
+    {
+      "id": "manitoba-flood-information",
+      "name": "Manitoba Flood Information & Hydrologic Conditions",
+      "category": "flood-hydrology-climate",
+      "entry_type": [
+        "platform"
+      ],
+      "url": "https://www.manitoba.ca/floodinfo/",
+      "summary": "Official Province of Manitoba portal publishing water information, spring flood outlooks, hydrologic reports, and river flood conditions across Manitoba basins.",
+      "creators": [
+        "Province of Manitoba — Transportation and Infrastructure"
+      ],
+      "coverage": {
+        "scope": "manitoba-provincial"
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "manitoba",
+        "flooding",
+        "red-river",
+        "hydrology",
+        "forecasts"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "Verified HTTP 200 live page redirected from manitoba.ca/floodinfo."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "col-prairies",
+        "added_date": "2026-12-28"
+      },
+      "collection": "manitoba-winnipeg-3d",
+      "collection_name": "Manitoba & Winnipeg 3D, Geospatial & Heritage Index",
+      "jurisdiction": "MB",
+      "city": "Winnipeg",
+      "category_name": "Red River Flood, Hydrology & Climate",
+      "dimension": "environment-climate"
+    },
+    {
+      "id": "mhs-historic-sites-map",
+      "name": "Manitoba Historical Society — Historic Sites Interactive Map",
+      "category": "heritage-archives",
+      "entry_type": [
+        "web-app",
+        "archive"
+      ],
+      "url": "https://www.mhs.mb.ca/docs/sites/index.shtml",
+      "summary": "Searchable, interactive map and directory of historic buildings, markers, museums, and heritage locations documented across Manitoba by the Manitoba Historical Society.",
+      "creators": [
+        "Manitoba Historical Society"
+      ],
+      "coverage": {
+        "scope": "manitoba-provincial"
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "manitoba",
+        "historic-sites",
+        "interactive-map",
+        "heritage",
+        "architecture"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "Verified HTTP 200 title 'MHS Archives: Historic Sites of Manitoba'."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "col-prairies",
+        "added_date": "2026-12-28"
+      },
+      "collection": "manitoba-winnipeg-3d",
+      "collection_name": "Manitoba & Winnipeg 3D, Geospatial & Heritage Index",
+      "jurisdiction": "MB",
+      "city": "Winnipeg",
+      "category_name": "Historical Sites & Open Archives",
+      "dimension": "heritage-archives"
+    },
+    {
+      "id": "manitoba-lidar-tracker",
+      "name": "Manitoba LiDAR Tracker",
+      "category": "official-open-data",
+      "entry_type": [
+        "dataset"
+      ],
+      "url": "https://open.canada.ca/data/en/dataset/aeed0ae4-f7bb-5f1f-8c31-545f69f554b8",
+      "summary": "Official provincial index tracking footprints and metadata of areas across Manitoba where government LiDAR elevation data has been acquired.",
+      "creators": [
+        "Government of Manitoba"
+      ],
+      "last_updated": "2026-12-02",
+      "coverage": {
+        "scope": "manitoba-provincial"
+      },
+      "access": "free-open",
+      "status": "active",
+      "license": "OpenMB Information and Data Use License",
+      "tags": [
+        "manitoba",
+        "lidar",
+        "elevation",
+        "tracker",
+        "open-data"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "Verified HTTP 200 HTML page and CKAN API package_show metadata (modified 2026-12-02)."
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "col-prairies",
+        "added_date": "2026-12-28"
+      },
+      "collection": "manitoba-winnipeg-3d",
+      "collection_name": "Manitoba & Winnipeg 3D, Geospatial & Heritage Index",
+      "jurisdiction": "MB",
+      "city": "Winnipeg",
+      "category_name": "Official & Municipal Open Geospatial Data",
+      "dimension": "geospatial-maps"
+    },
+    {
+      "id": "prairie-climate-centre",
+      "name": "Prairie Climate Centre (University of Winnipeg)",
+      "category": "flood-hydrology-climate",
+      "entry_type": [
+        "platform"
+      ],
+      "url": "https://prairieclimatecentre.ca/",
+      "summary": "University of Winnipeg-based climate adaptation, storytelling, and resilience hub supporting community planning and climate communication across Manitoba and the Canadian Prairies.",
+      "creators": [
+        "Prairie Climate Centre — University of Winnipeg"
+      ],
+      "coverage": {
+        "scope": "manitoba-provincial"
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "manitoba",
+        "winnipeg",
+        "climate",
+        "adaptation",
+        "uwinnipeg"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "Verified HTTP 200 live home page."
+      },
+      "provenance": {
+        "discovered_via": "academic",
+        "added_by": "col-prairies",
+        "added_date": "2026-12-28"
+      },
+      "collection": "manitoba-winnipeg-3d",
+      "collection_name": "Manitoba & Winnipeg 3D, Geospatial & Heritage Index",
+      "jurisdiction": "MB",
+      "city": "Winnipeg",
+      "category_name": "Red River Flood, Hydrology & Climate",
+      "dimension": "environment-climate"
+    },
+    {
+      "id": "red-river-flood-susceptibility-r",
+      "name": "Red River Valley Flood Susceptibility Mapping in R",
+      "category": "flood-hydrology-climate",
+      "entry_type": [
+        "source-code",
+        "simulation"
+      ],
+      "url": "https://github.com/blairscriven/Flood_Susceptibility_R",
+      "repo_url": "https://github.com/blairscriven/Flood_Susceptibility_R",
+      "summary": "Open-source R workflow demonstrating machine-learning flood susceptibility mapping (CART, SVM, and GBM) using the 2011 Red River Valley flood in Manitoba as a case study.",
+      "creators": [
+        "blairscriven"
+      ],
+      "last_updated": "2021-10-29",
+      "coverage": {
+        "scope": "red-river-valley"
+      },
+      "access": "free-open",
+      "status": "active",
+      "open_source": true,
+      "tech_stack": [
+        "R"
+      ],
+      "key_metrics": "7 GitHub stars; last pushed 2021-10-29.",
+      "tags": [
+        "manitoba",
+        "red-river",
+        "flood-modeling",
+        "machine-learning",
+        "r"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "github-api",
+        "confidence": "high",
+        "notes": "Verified via GitHub API: 7 stars, pushed 2021-10-29T15:58:15Z, no SPDX license declared."
+      },
+      "provenance": {
+        "discovered_via": "github",
+        "added_by": "col-prairies",
+        "added_date": "2026-12-28"
+      },
+      "collection": "manitoba-winnipeg-3d",
+      "collection_name": "Manitoba & Winnipeg 3D, Geospatial & Heritage Index",
+      "jurisdiction": "MB",
+      "city": "Winnipeg",
+      "category_name": "Red River Flood, Hydrology & Climate",
+      "dimension": "environment-climate"
+    },
+    {
+      "id": "manitoba-museum",
+      "name": "The Manitoba Museum",
+      "category": "culture-community-media",
+      "entry_type": [
+        "platform"
+      ],
+      "url": "https://manitobamuseum.ca/",
+      "summary": "Provincial museum of history, nature, and science in downtown Winnipeg featuring regional galleries, planetarium programming, and public collections.",
+      "creators": [
+        "The Manitoba Museum"
+      ],
+      "coverage": {
+        "scope": "manitoba-provincial"
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "manitoba",
+        "winnipeg",
+        "museum",
+        "culture",
+        "history"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "Verified HTTP 200 live home page."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "col-prairies",
+        "added_date": "2026-12-28"
+      },
+      "collection": "manitoba-winnipeg-3d",
+      "collection_name": "Manitoba & Winnipeg 3D, Geospatial & Heritage Index",
+      "jurisdiction": "MB",
+      "city": "Winnipeg",
+      "category_name": "Civic Media, Museums & Community Projects",
+      "dimension": "culture-community"
+    },
+    {
+      "id": "winnipeg-election-open-democracy",
+      "name": "Winnipeg Election (Open Democracy Manitoba)",
+      "category": "transit-walkways",
+      "entry_type": [
+        "source-code",
+        "platform"
+      ],
+      "url": "https://github.com/OpenDemocracyManitoba/winnipegelection",
+      "repo_url": "https://github.com/OpenDemocracyManitoba/winnipegelection",
+      "summary": "Citizen-built open-source civic election information resource documenting municipal elections in Winnipeg.",
+      "creators": [
+        "Open Democracy Manitoba"
+      ],
+      "last_updated": "2018-06-09",
+      "coverage": {
+        "scope": "winnipeg-city"
+      },
+      "access": "free-open",
+      "status": "active",
+      "license": "Unlicense",
+      "open_source": true,
+      "tech_stack": [
+        "Ruby"
+      ],
+      "key_metrics": "15 GitHub stars; last pushed 2018-06-09.",
+      "tags": [
+        "winnipeg",
+        "civic-tech",
+        "elections",
+        "open-source"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "github-api",
+        "confidence": "high",
+        "notes": "Verified via GitHub API: Unlicense, 15 stars, pushed 2018-06-09T22:48:20Z."
+      },
+      "provenance": {
+        "discovered_via": "github",
+        "added_by": "col-prairies",
+        "added_date": "2026-12-28"
+      },
+      "collection": "manitoba-winnipeg-3d",
+      "collection_name": "Manitoba & Winnipeg 3D, Geospatial & Heritage Index",
+      "jurisdiction": "MB",
+      "city": "Winnipeg",
+      "category_name": "Transit, GTFS, Walkways & Civic Tech",
+      "dimension": "civic-transit"
+    },
+    {
+      "id": "festudio-winnipeg-buildings",
+      "name": "Winnipeg Individual Building Data (Future Elements Studio)",
+      "category": "3d-models-lidar",
+      "entry_type": [
+        "dataset",
+        "web-app"
+      ],
+      "url": "https://festudio.ca/research/buildings",
+      "summary": "Open university dataset mapping individual Winnipeg buildings with LiDAR-derived height estimates, construction age, property assessment value, and neighbourhood name, accompanied by interactive light and dark web maps.",
+      "creators": [
+        "Matthew Glowacki",
+        "Zach Pankratz",
+        "Yuhao Lu",
+        "Future Elements Studio — University of Manitoba"
+      ],
+      "last_updated": "2024-12",
+      "coverage": {
+        "scope": "winnipeg-city"
+      },
+      "access": "free-open",
+      "status": "active",
+      "formats": [
+        "Shapefile (.shp)",
+        "Web Map"
+      ],
+      "data_sources": [
+        "City of Winnipeg ALS/LiDAR",
+        "2024 city assessment data"
+      ],
+      "key_metrics": "Over 240,000 mapped buildings; ~57 MB shapefile download.",
+      "tags": [
+        "winnipeg",
+        "3d-buildings",
+        "lidar",
+        "umanitoba",
+        "urban-modeling"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "Verified HTTP 200 research page at festudio.ca/research/buildings."
+      },
+      "provenance": {
+        "discovered_via": "academic",
+        "added_by": "col-prairies",
+        "added_date": "2026-12-28"
+      },
+      "collection": "manitoba-winnipeg-3d",
+      "collection_name": "Manitoba & Winnipeg 3D, Geospatial & Heritage Index",
+      "jurisdiction": "MB",
+      "city": "Winnipeg",
+      "category_name": "3D City Models, Point Clouds & Canopy",
+      "dimension": "3d-spatial"
+    },
+    {
+      "id": "festudio-winnipeg-trees",
+      "name": "Winnipeg Individual Tree Canopy Data (Future Elements Studio)",
+      "category": "3d-models-lidar",
+      "entry_type": [
+        "dataset",
+        "point-cloud"
+      ],
+      "url": "https://festudio.ca/research/trees",
+      "summary": "High-resolution urban forest inventory delineating individual tree crowns across Winnipeg from aerial laser scanning, including tree height, crown size, canopy density, and neighbourhood attributes.",
+      "creators": [
+        "Yuhao Lu",
+        "Zach Pankratz",
+        "Future Elements Studio — University of Manitoba"
+      ],
+      "last_updated": "2024-10",
+      "coverage": {
+        "scope": "winnipeg-city"
+      },
+      "access": "free-open",
+      "status": "active",
+      "data_sources": [
+        "City of Winnipeg aerial laser scans"
+      ],
+      "key_metrics": "Over 1.4 million mapped individual trees; 231 MB compressed archive (~2 GB unzipped).",
+      "tags": [
+        "winnipeg",
+        "urban-forestry",
+        "lidar",
+        "canopy",
+        "umanitoba"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "Verified HTTP 200 research page at festudio.ca/research/trees."
+      },
+      "provenance": {
+        "discovered_via": "academic",
+        "added_by": "col-prairies",
+        "added_date": "2026-12-28"
+      },
+      "collection": "manitoba-winnipeg-3d",
+      "collection_name": "Manitoba & Winnipeg 3D, Geospatial & Heritage Index",
+      "jurisdiction": "MB",
+      "city": "Winnipeg",
+      "category_name": "3D City Models, Point Clouds & Canopy",
+      "dimension": "3d-spatial"
+    },
+    {
+      "id": "winnipeg-river-water-levels",
+      "name": "Winnipeg River Water Levels (Red & Assiniboine)",
+      "category": "flood-hydrology-climate",
+      "entry_type": [
+        "dataset"
+      ],
+      "url": "https://data.winnipeg.ca/Water-and-Waste/River-Water-Levels/tgrf-v2zc",
+      "summary": "City of Winnipeg open dataset tracking water levels on the Assiniboine and Red Rivers at monitoring stations across Winnipeg in James Avenue Datum feet, geodetic feet, and geodetic metres.",
+      "creators": [
+        "City of Winnipeg — Water and Waste Department"
+      ],
+      "last_updated": "2026-12-29",
+      "coverage": {
+        "scope": "winnipeg-city"
+      },
+      "access": "free-open",
+      "status": "active",
+      "license": "Canada Open Government Licence",
+      "tech_stack": [
+        "Socrata"
+      ],
+      "tags": [
+        "winnipeg",
+        "red-river",
+        "assiniboine-river",
+        "hydrology",
+        "flooding"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "Verified HTTP 200 page and Socrata metadata API for dataset tgrf-v2zc."
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "col-prairies",
+        "added_date": "2026-12-28"
+      },
+      "collection": "manitoba-winnipeg-3d",
+      "collection_name": "Manitoba & Winnipeg 3D, Geospatial & Heritage Index",
+      "jurisdiction": "MB",
+      "city": "Winnipeg",
+      "category_name": "Red River Flood, Hydrology & Climate",
+      "dimension": "environment-climate"
+    },
+    {
+      "id": "winnipeg-transit-gtfs",
+      "name": "Winnipeg Transit GTFS Schedule Feed",
+      "category": "transit-walkways",
+      "entry_type": [
+        "dataset"
+      ],
+      "url": "https://gtfs.winnipegtransit.com/google_transit.zip",
+      "related_urls": [
+        {
+          "label": "City of Winnipeg Transit",
+          "url": "https://www.winnipeg.ca/services-programs/transportation-roads-parking/transit"
+        }
+      ],
+      "summary": "Official static General Transit Feed Specification (GTFS) schedule archive for Winnipeg Transit routes, stops, shapes, and timetables.",
+      "creators": [
+        "City of Winnipeg — Winnipeg Transit"
+      ],
+      "coverage": {
+        "scope": "winnipeg-city"
+      },
+      "access": "free-open",
+      "status": "active",
+      "formats": [
+        "GTFS",
+        "ZIP",
+        "CSV"
+      ],
+      "key_metrics": "Observed 4,458,749-byte zip archive during verification.",
+      "tags": [
+        "winnipeg",
+        "transit",
+        "gtfs",
+        "open-data"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "Verified HTTP 200 HEAD response (application/zip, 4,458,749 bytes)."
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "col-prairies",
+        "added_date": "2026-12-28"
+      },
+      "collection": "manitoba-winnipeg-3d",
+      "collection_name": "Manitoba & Winnipeg 3D, Geospatial & Heritage Index",
+      "jurisdiction": "MB",
+      "city": "Winnipeg",
+      "category_name": "Transit, GTFS, Walkways & Civic Tech",
+      "dimension": "civic-transit"
+    },
+    {
+      "id": "winnipeg-transit-on-time-performance",
+      "name": "Winnipeg Transit On-Time Performance Data",
+      "category": "transit-walkways",
+      "entry_type": [
+        "dataset"
+      ],
+      "url": "https://data.winnipeg.ca/Transit/Recent-Transit-On-Time-Performance-Data/gp3k-am4u",
+      "summary": "Open GPS telemetry dataset recording scheduled versus actual stop departure times across Winnipeg Transit buses for schedule reliability analysis.",
+      "creators": [
+        "City of Winnipeg — Winnipeg Transit"
+      ],
+      "last_updated": "2026-12-28",
+      "coverage": {
+        "scope": "winnipeg-city"
+      },
+      "access": "free-open",
+      "status": "active",
+      "license": "Canada Open Government Licence",
+      "tech_stack": [
+        "Socrata"
+      ],
+      "tags": [
+        "winnipeg",
+        "transit",
+        "gps",
+        "open-data"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "Verified HTTP 200 page and Socrata metadata API for dataset gp3k-am4u."
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "col-prairies",
+        "added_date": "2026-12-28"
+      },
+      "collection": "manitoba-winnipeg-3d",
+      "collection_name": "Manitoba & Winnipeg 3D, Geospatial & Heritage Index",
+      "jurisdiction": "MB",
+      "city": "Winnipeg",
+      "category_name": "Transit, GTFS, Walkways & Civic Tech",
+      "dimension": "civic-transit"
+    },
+    {
+      "id": "winnipeg-transit-api",
+      "name": "Winnipeg Transit Open Data Web Service (API)",
+      "category": "transit-walkways",
+      "entry_type": [
+        "platform",
+        "api-tiles"
+      ],
+      "url": "https://api.winnipegtransit.com/",
+      "summary": "Official developer API portal providing real-time stop schedules, route information, trip planning, and service advisories for Winnipeg Transit.",
+      "creators": [
+        "City of Winnipeg — Winnipeg Transit"
+      ],
+      "coverage": {
+        "scope": "winnipeg-city"
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "winnipeg",
+        "transit",
+        "api",
+        "real-time",
+        "civic-tech"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "Verified HTTP 200 title 'Open Data Web Service'."
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "col-prairies",
+        "added_date": "2026-12-28"
+      },
+      "collection": "manitoba-winnipeg-3d",
+      "collection_name": "Manitoba & Winnipeg 3D, Geospatial & Heritage Index",
+      "jurisdiction": "MB",
+      "city": "Winnipeg",
+      "category_name": "Transit, GTFS, Walkways & Civic Tech",
+      "dimension": "civic-transit"
+    },
+    {
+      "id": "wpg-weatherchan",
+      "name": "wpg-weatherchan — 1990s Winnipeg Cable Weather Channel",
+      "category": "culture-community-media",
+      "entry_type": [
+        "source-code",
+        "simulation"
+      ],
+      "url": "https://github.com/probnot/wpg-weatherchan",
+      "repo_url": "https://github.com/probnot/wpg-weatherchan",
+      "summary": "Open-source Python recreation of the classic retro Winnipeg cable television weather channel broadcast into the 1990s.",
+      "creators": [
+        "probnot"
+      ],
+      "last_updated": "2024-02-15",
+      "coverage": {
+        "scope": "winnipeg-city"
+      },
+      "access": "free-open",
+      "status": "active",
+      "license": "MIT",
+      "open_source": true,
+      "tech_stack": [
+        "Python"
+      ],
+      "key_metrics": "144 GitHub stars; last pushed 2024-02-15.",
+      "tags": [
+        "winnipeg",
+        "weather",
+        "retro",
+        "media",
+        "open-source"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "github-api",
+        "confidence": "high",
+        "notes": "Verified via GitHub API: MIT license, 144 stars, pushed 2024-02-15T23:35:04Z."
+      },
+      "provenance": {
+        "discovered_via": "github",
+        "added_by": "col-prairies",
+        "added_date": "2026-12-28"
+      },
+      "collection": "manitoba-winnipeg-3d",
+      "collection_name": "Manitoba & Winnipeg 3D, Geospatial & Heritage Index",
+      "jurisdiction": "MB",
+      "city": "Winnipeg",
+      "category_name": "Civic Media, Museums & Community Projects",
+      "dimension": "culture-community"
+    }
+  ]
+}

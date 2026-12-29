@@ -1,0 +1,28 @@
+id: lunaris-research-discovery
+name: Lunaris - Canadian Research Data Discovery
+category: open-media-research
+entry_type:
+  - platform
+  - web-app
+url: https://www.lunaris.ca/
+summary: Bilingual national research data discovery portal aggregating metadata from Canadian academic and public repositories with both keyword and map-based geospatial search.
+creators:
+  - Digital Research Alliance of Canada
+coverage:
+  scope: pan-canadian
+access: free-open
+status: active
+tags:
+  - lunaris
+  - discovery
+  - geospatial-search
+  - open-science
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+  notes: Verified HTTP 200 via direct GET check.
+provenance:
+  discovered_via: web-search
+  added_by: col-national-on
+  added_date: '2026-12-28'

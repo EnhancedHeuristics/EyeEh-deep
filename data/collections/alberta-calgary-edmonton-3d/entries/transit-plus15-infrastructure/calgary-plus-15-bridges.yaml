@@ -1,0 +1,29 @@
+id: calgary-plus-15-bridges
+name: Calgary Plus 15 Bridges Dataset
+category: transit-plus15-infrastructure
+entry_type:
+- dataset
+url: https://data.calgary.ca/Transportation-Transit/Plus-15-Bridges/fu7z-c7ar
+summary: Authoritative City of Calgary dataset cataloging the elevated enclosed pedestrian bridges spanning
+  streets across downtown Calgary's Plus 15 network.
+creators:
+- City of Calgary
+last_updated: '2026-12-01'
+coverage:
+  scope: downtown-calgary
+access: free-open
+status: active
+tags:
+- plus-15
+- bridges
+- calgary
+- downtown
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+  notes: Verified via Socrata view API and HTTP 200 page check.
+provenance:
+  discovered_via: open-data-portal
+  added_by: antigravity-agent
+  added_date: '2026-12-28'

@@ -1,0 +1,36 @@
+id: festudio-aerial-photogrammetry
+name: Aerial Photogrammetry Point Cloud Time Series (Future Elements Studio)
+category: 3d-models-lidar
+entry_type:
+  - dataset
+  - point-cloud
+url: https://festudio.ca/research/pointcloud
+summary: Open multi-date aerial photogrammetry archive from the University of Manitoba releasing dense georeferenced 3D point clouds and derived Digital Surface Model (DSM) rasters in EPSG:32614.
+creators:
+  - Bayan Shaeri
+  - Yuhao Lu
+  - Future Elements Studio — University of Manitoba
+last_updated: '2025'
+coverage:
+  scope: winnipeg-city
+access: free-open
+status: active
+formats:
+  - LAS (.las)
+  - GeoTIFF (.geotiff)
+key_metrics: ~140 GB open data archive processed from over 3 TB of imagery (EPSG:32614).
+tags:
+  - winnipeg
+  - photogrammetry
+  - point-cloud
+  - dsm
+  - umanitoba
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+  notes: Verified HTTP 200 research page at festudio.ca/research/pointcloud.
+provenance:
+  discovered_via: academic
+  added_by: col-prairies
+  added_date: '2026-12-28'

@@ -1,0 +1,29 @@
+id: saskatchewan-mining-petroleum-geoatlas
+name: Saskatchewan Mining and Petroleum GeoAtlas
+category: provincial-municipal-gis
+entry_type:
+  - web-app
+  - platform
+url: https://gisappl.saskatchewan.ca/GeoAtlas/
+summary: Interactive provincial web mapping application providing bedrock geology, mineral exploration, petroleum, and geoscientific layers maintained for Saskatchewan.
+creators:
+  - Government of Saskatchewan — Saskatchewan Geological Survey
+coverage:
+  scope: saskatchewan-provincial
+access: free-open
+status: active
+tags:
+  - saskatchewan
+  - geology
+  - geoatlas
+  - minerals
+  - gis
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+  notes: Verified HTTP 200 redirect from /GeoAtlas to /GeoAtlas/.
+provenance:
+  discovered_via: open-data-portal
+  added_by: col-prairies
+  added_date: '2026-12-28'

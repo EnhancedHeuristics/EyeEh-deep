@@ -1,0 +1,31 @@
+id: 511-yukon
+name: 511 Yukon Live Highway & Traffic Map
+category: civic-transit-infrastructure
+entry_type:
+- web-app
+- platform
+url: https://511yukon.ca/
+summary: Real-time territorial traveller information map providing live highway conditions, traffic cameras,
+  incidents, construction updates, and road advisories across Yukon.
+creators:
+- Government of Yukon — Highways and Public Works
+coverage:
+  scope: highway-corridor
+  area_notes: All Yukon territorial highways and major northern road corridors.
+access: free-open
+status: active
+tags:
+- yukon
+- highways
+- traffic
+- cameras
+- real-time
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+  notes: HTTP 200 confirmed directly; interactive map requires JavaScript in browser.
+provenance:
+  discovered_via: web-search
+  added_by: col-north-agent
+  added_date: '2026-12-28'

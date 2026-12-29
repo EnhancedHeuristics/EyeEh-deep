@@ -1,0 +1,36 @@
+id: saskatoon-transit-gtfs
+name: Saskatoon Transit GTFS Schedule Feed
+category: transit-civic-tech
+city: Saskatoon
+entry_type:
+  - dataset
+url: https://apps5.saskatoon.ca/data/gtfs/google_transit.zip
+related_urls:
+  - label: Saskatoon Transit Home
+    url: https://saskatoontransit.ca/
+summary: Official static General Transit Feed Specification (GTFS) archive for Saskatoon Transit supporting trip planners, spatial accessibility analysis, and civic transit visualization.
+creators:
+  - City of Saskatoon — Saskatoon Transit
+coverage:
+  scope: saskatoon-city
+access: free-open
+status: active
+formats:
+  - GTFS
+  - ZIP
+  - CSV
+key_metrics: Observed 1,181,030-byte zip archive during verification.
+tags:
+  - saskatoon
+  - transit
+  - gtfs
+  - open-data
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+  notes: Verified HTTP 200 HEAD response (application/x-zip-compressed, 1,181,030 bytes).
+provenance:
+  discovered_via: open-data-portal
+  added_by: col-prairies
+  added_date: '2026-12-28'

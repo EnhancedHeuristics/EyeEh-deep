@@ -1,0 +1,40 @@
+id: mrnf-produits-derives-lidar
+name: MRNF — Produits dérivés de base du LiDAR (MNT, canopée, pente, courbes)
+category: lidar-photogrammetry
+entry_type:
+- dataset
+url: https://www.donneesquebec.ca/recherche/dataset/produits-derives-de-base-du-lidar
+related_urls:
+- label: Regional Hydro-Coherent DTM (MRNF)
+  url: https://www.donneesquebec.ca/recherche/dataset/modeles-numerique-de-terrain-hydro-coherents-a-l-echelle-regionale
+summary: Core provincial raster products derived from Québec's airborne LiDAR program, including digital terrain models (MNT), canopy height models (MHC), slope layers, and elevation contours.
+creators:
+- Ministère des Ressources naturelles et des Forêts (MRNF)
+last_updated: "2026-11-30"
+coverage:
+  scope: quebec-provincial
+access: free-open
+status: active
+license: CC-BY-4.0
+formats:
+- GEOJSON
+- CSV
+- LYR
+- HTML
+- PDF
+key_metrics: 21 resource files on Données Québec; metadata updated 2026-11-30.
+tags:
+- quebec
+- lidar
+- mnt
+- canopy
+- contours
+- mrnf
+last_verified: "2026-12-28"
+verification:
+  method: fetched-page
+  confidence: high
+provenance:
+  discovered_via: open-data-portal
+  added_by: antigravity-agent
+  added_date: "2026-12-28"

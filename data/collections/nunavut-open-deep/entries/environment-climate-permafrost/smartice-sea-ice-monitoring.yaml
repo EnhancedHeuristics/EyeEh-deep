@@ -1,0 +1,31 @@
+id: smartice-sea-ice-monitoring
+name: SmartICE Sea-Ice Monitoring & Community Maps
+category: environment-climate-permafrost
+entry_type:
+- platform
+- web-app
+url: https://smartice.org/
+summary: Social enterprise combining Inuit knowledge and sea-ice thickness monitoring technology to co-produce
+  community sea-ice maps and safe-travel decision support across northern communities.
+creators:
+- SmartICE
+coverage:
+  scope: nunavut-marine
+  area_notes: Arctic and sub-Arctic sea-ice monitoring communities including Nunavut hamlets.
+access: free-open
+status: active
+tags:
+- nunavut
+- sea-ice
+- community
+- monitoring
+- safety
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+  notes: HTTP 200 confirmed directly on smartice.org.
+provenance:
+  discovered_via: web-search
+  added_by: col-north-agent
+  added_date: '2026-12-28'

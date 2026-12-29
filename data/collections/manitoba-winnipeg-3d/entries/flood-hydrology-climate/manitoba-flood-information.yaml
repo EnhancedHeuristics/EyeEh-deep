@@ -1,0 +1,28 @@
+id: manitoba-flood-information
+name: Manitoba Flood Information & Hydrologic Conditions
+category: flood-hydrology-climate
+entry_type:
+  - platform
+url: https://www.manitoba.ca/floodinfo/
+summary: Official Province of Manitoba portal publishing water information, spring flood outlooks, hydrologic reports, and river flood conditions across Manitoba basins.
+creators:
+  - Province of Manitoba — Transportation and Infrastructure
+coverage:
+  scope: manitoba-provincial
+access: free-open
+status: active
+tags:
+  - manitoba
+  - flooding
+  - red-river
+  - hydrology
+  - forecasts
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+  notes: Verified HTTP 200 live page redirected from manitoba.ca/floodinfo.
+provenance:
+  discovered_via: web-search
+  added_by: col-prairies
+  added_date: '2026-12-28'

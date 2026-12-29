@@ -1,0 +1,28 @@
+id: heritage-winnipeg
+name: Heritage Winnipeg
+category: heritage-archives
+entry_type:
+  - platform
+  - archive
+url: https://heritagewinnipeg.com/
+summary: Winnipeg heritage conservation organization publishing architectural preservation resources, historic building profiles, and local history guides.
+creators:
+  - Heritage Winnipeg
+coverage:
+  scope: winnipeg-city
+access: free-open
+status: active
+tags:
+  - winnipeg
+  - heritage
+  - architecture
+  - preservation
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+  notes: Verified HTTP 200 live home page.
+provenance:
+  discovered_via: web-search
+  added_by: col-prairies
+  added_date: '2026-12-28'

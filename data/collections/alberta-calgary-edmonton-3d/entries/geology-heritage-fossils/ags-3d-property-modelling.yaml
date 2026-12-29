@@ -1,0 +1,30 @@
+id: ags-3d-property-modelling
+name: AGS 3D Property Models of Alberta
+category: geology-heritage-fossils
+entry_type:
+- dataset
+- mesh-model
+url: https://ags.aer.ca/our-science/geological-framework/3d-property-modelling
+summary: Three-dimensional geological property models continuously built and updated since 2015 under
+  the Alberta Geological Survey Geological Framework Program.
+creators:
+- Alberta Geological Survey
+year_published: 2015
+coverage:
+  scope: alberta-provincial
+access: free-open
+status: active
+tags:
+- geology
+- 3d-model
+- ags
+- alberta
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+  notes: HTTP 200 verified at ags.aer.ca.
+provenance:
+  discovered_via: open-data-portal
+  added_by: antigravity-agent
+  added_date: '2026-12-28'

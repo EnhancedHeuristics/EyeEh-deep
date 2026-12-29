@@ -1,0 +1,33 @@
+id: carleton-cims-lab
+name: Carleton Immersive Media Studio (CIMS)
+category: digital-twins-viewers
+city: Ottawa
+entry_type:
+  - platform
+  - research-paper
+  - digital-twin
+url: https://cims.carleton.ca/
+repo_url: https://github.com/cimslab
+summary: Carleton University research lab specializing in digital twin development, heritage BIM, laser scanning, and photogrammetry across Canada's Parliamentary Precinct and the National Capital Region.
+creators:
+  - Carleton Immersive Media Studio (CIMS), Carleton University
+coverage:
+  scope: ottawa-gatineau-ncr
+access: free-open
+status: active
+tags:
+  - cims
+  - carleton
+  - digital-twin
+  - bim
+  - heritage
+  - ottawa
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+  notes: Verified HTTP 200 on cims.carleton.ca and github.com/cimslab.
+provenance:
+  discovered_via: academic
+  added_by: col-national-on
+  added_date: '2026-12-28'

@@ -1,0 +1,37 @@
+id: city-of-ottawa-3d-buildings-lod1
+name: City of Ottawa - 3D Buildings LOD1
+category: ottawa-3d-data
+city: Ottawa
+entry_type:
+  - dataset
+  - digital-twin
+  - mesh-model
+url: https://open.ottawa.ca/datasets/ottawa::3d-buildings-lod1/about
+summary: Official simplified Level of Detail 1 (LOD1) 3D building dataset covering structures across Ottawa with ground footprints exceeding 10 square metres, generated from footprint envelopes and LiDAR-derived heights.
+creators:
+  - City of Ottawa
+coverage:
+  scope: city-of-ottawa
+access: free-open
+status: active
+formats:
+  - FeatureServer
+  - Shapefile
+  - GeoJSON
+  - CSV
+  - KML
+tags:
+  - ottawa
+  - 3d-buildings
+  - lod1
+  - lidar
+  - digital-twin
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+  notes: Verified HTTP 200 on Open Ottawa dataset page.
+provenance:
+  discovered_via: open-data-portal
+  added_by: col-national-on
+  added_date: '2026-12-28'

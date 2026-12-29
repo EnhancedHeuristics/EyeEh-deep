@@ -1,0 +1,3089 @@
+{
+  "schema_version": 1,
+  "dimension": {
+    "id": "environment-climate",
+    "order": 5,
+    "name_en": "Environment, Hydrology & Climate Models",
+    "name_fr": "Environnement, hydrologie et climat",
+    "description_en": "Floodplain, solar, shadow, wind, thermal, mobility, and urban-systems analytical simulations grounded in Canadian data.",
+    "description_fr": "Simulations analytiques de zones inondables, d'ensoleillement, d'ombre, de vent, de chaleur, de mobilité et de systèmes urbains."
+  },
+  "count": 65,
+  "collections": [
+    "alberta-calgary-edmonton-3d",
+    "bc-vancouver-3d",
+    "canada-open-deep",
+    "manitoba-winnipeg-3d",
+    "new-brunswick-open-deep",
+    "newfoundland-labrador-open-deep",
+    "nova-scotia-halifax-3d",
+    "nunavut-open-deep",
+    "nwt-open-deep",
+    "ontario-ottawa-3d",
+    "pei-open-deep",
+    "quebec-montreal-3d",
+    "saskatchewan-open-deep",
+    "toronto-3d",
+    "yukon-open-deep"
+  ],
+  "jurisdictions": [
+    "AB",
+    "BC",
+    "CA",
+    "MB",
+    "NB",
+    "NL",
+    "NS",
+    "NT",
+    "NU",
+    "ON",
+    "PE",
+    "QC",
+    "SK",
+    "YT"
+  ],
+  "entries": [
+    {
+      "id": "6ixthsense-toronto",
+      "name": "6ixth Sense (3D Construction & Traffic Impact Analyzer)",
+      "category": "simulations",
+      "entry_type": [
+        "web-app",
+        "simulation",
+        "source-code"
+      ],
+      "url": "https://github.com/abishanB/6ixthSense",
+      "summary": "Hackathon-winning 3D downtown Toronto planning tool allowing users to place custom buildings or footprints, toggle road closures, recompute traffic volume/delay impacts, and generate AI construction regulation reports.",
+      "coverage": {
+        "scope": "downtown-core"
+      },
+      "access": "source-build-only",
+      "status": "research-prototype",
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "github-api",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "github",
+        "added_by": "antigravity-agent",
+        "added_date": "2026-12-28"
+      },
+      "creators": [
+        "abishanB et al."
+      ],
+      "year_published": 2026,
+      "last_updated": "2026-05-11",
+      "related_urls": [
+        {
+          "label": "Devpost Showcase",
+          "url": "https://devpost.com/software/urbaninsights-vwfeth"
+        }
+      ],
+      "open_source": true,
+      "key_metrics": "Google Developer Groups McMaster Hackathon Winner; 2 GitHub stars.",
+      "tags": [
+        "urban-planning",
+        "traffic",
+        "road-closures",
+        "hackathon"
+      ],
+      "collection": "toronto-3d",
+      "collection_name": "Toronto 3D Index",
+      "jurisdiction": "ON",
+      "city": "Toronto",
+      "category_name": "Simulations & Analytical Models",
+      "dimension": "environment-climate"
+    },
+    {
+      "id": "accessibilite-transport-montreal",
+      "name": "Accessibilité au transport collectif à Montréal (STM GTFS Analysis)",
+      "category": "simulations",
+      "entry_type": [
+        "simulation",
+        "source-code"
+      ],
+      "url": "https://github.com/hishamboulifa/accessibilite-transport-montreal",
+      "summary": "Open analytical workflow evaluating morning-peak public transit accessibility in Montréal using Python, PostGIS, QGIS, and official STM GTFS schedule data.",
+      "creators": [
+        "hishamboulifa"
+      ],
+      "year_published": 2026,
+      "last_updated": "2026-12-28",
+      "coverage": {
+        "scope": "montreal-island"
+      },
+      "access": "free-open",
+      "status": "active",
+      "open_source": true,
+      "tech_stack": [
+        "Python",
+        "PostGIS",
+        "QGIS"
+      ],
+      "data_sources": [
+        "STM GTFS"
+      ],
+      "tags": [
+        "montreal",
+        "transit",
+        "gtfs",
+        "postgis",
+        "accessibility"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "github-api",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "github",
+        "added_by": "antigravity-agent",
+        "added_date": "2026-12-28"
+      },
+      "notes": "No explicit SPDX license detected via GitHub API.",
+      "collection": "quebec-montreal-3d",
+      "collection_name": "Québec & Montréal 3D Index",
+      "jurisdiction": "QC",
+      "city": "Montréal",
+      "category_name": "Climate, Flood & Analytical Simulations",
+      "dimension": "environment-climate"
+    },
+    {
+      "id": "alberta-flood-awareness-map",
+      "name": "Alberta Flood Awareness Map Application",
+      "category": "simulations",
+      "entry_type": [
+        "web-app",
+        "simulation"
+      ],
+      "url": "https://floods.alberta.ca/",
+      "summary": "Official Government of Alberta interactive web application displaying flood hazard zones, floodways, flood fringes, and inundation extents for rivers and communities across the province.",
+      "creators": [
+        "Government of Alberta"
+      ],
+      "coverage": {
+        "scope": "alberta-provincial"
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "flood",
+        "alberta",
+        "hazard-map",
+        "hydrology"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "HTTP 200 verified at floods.alberta.ca."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "antigravity-agent",
+        "added_date": "2026-12-28"
+      },
+      "collection": "alberta-calgary-edmonton-3d",
+      "collection_name": "Alberta, Calgary & Edmonton 3D Index",
+      "jurisdiction": "AB",
+      "city": "Calgary",
+      "category_name": "Simulations & Hazard Models",
+      "dimension": "environment-climate"
+    },
+    {
+      "id": "alberta-flood-hazard-identification-program",
+      "name": "Alberta Flood Hazard Identification Program (FHIP)",
+      "category": "simulations",
+      "entry_type": [
+        "document",
+        "dataset"
+      ],
+      "url": "https://www.alberta.ca/flood-hazard-identification-program",
+      "summary": "Provincial program producing hydraulic river-flow studies, 1:100 design flood hazard maps, and flood inundation maps using high-accuracy LiDAR and DEM ground surveys.",
+      "creators": [
+        "Government of Alberta"
+      ],
+      "coverage": {
+        "scope": "alberta-provincial"
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "flood",
+        "fhip",
+        "alberta",
+        "lidar"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "HTTP 200 verified."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "antigravity-agent",
+        "added_date": "2026-12-28"
+      },
+      "collection": "alberta-calgary-edmonton-3d",
+      "collection_name": "Alberta, Calgary & Edmonton 3D Index",
+      "jurisdiction": "AB",
+      "city": "Calgary",
+      "category_name": "Simulations & Hazard Models",
+      "dimension": "environment-climate"
+    },
+    {
+      "id": "wildfire-lidar-severity-bc",
+      "name": "BC Wildfire Pre-Fire LiDAR Structure & Burn Severity",
+      "category": "simulations",
+      "entry_type": [
+        "research-paper",
+        "source-code"
+      ],
+      "url": "https://github.com/seidumohammed/wildfire-lidar-severity",
+      "summary": "Geospatial modeling repository evaluating how pre-fire forest vertical structure from GEDI LiDAR, terrain, and NDVI correlate with burn severity (dNBR) for British Columbia wildfire K61884 (2021).",
+      "creators": [
+        "seidumohammed"
+      ],
+      "last_updated": "2026-12-05",
+      "coverage": {
+        "scope": "bc-provincial"
+      },
+      "access": "free-open",
+      "status": "research-prototype",
+      "open_source": true,
+      "tech_stack": [
+        "Python",
+        "XGBoost"
+      ],
+      "data_sources": [
+        "GEDI LiDAR"
+      ],
+      "key_metrics": "Preliminary results: 5,848 samples; 2 km spatial block validation; R² 0.15 to 0.22",
+      "tags": [
+        "wildfire",
+        "lidar",
+        "gedi",
+        "british-columbia"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "github-api",
+        "confidence": "high",
+        "notes": "Verified via GitHub API and README excerpt."
+      },
+      "provenance": {
+        "discovered_via": "github",
+        "added_by": "antigravity-agent",
+        "added_date": "2026-12-28"
+      },
+      "collection": "bc-vancouver-3d",
+      "collection_name": "BC & Vancouver 3D Index",
+      "jurisdiction": "BC",
+      "city": "Vancouver",
+      "category_name": "Simulations & Hazard Models",
+      "dimension": "environment-climate"
+    },
+    {
+      "id": "nrcan-canada-flood-map-inventory",
+      "name": "Canada Flood Map Inventory (CFM)",
+      "category": "climate-hydrology",
+      "entry_type": [
+        "dataset"
+      ],
+      "url": "https://open.canada.ca/data/en/dataset/a13a2575-5bda-4bfd-a9b1-5bd2dd583f09",
+      "summary": "Federal-provincial-territorial inventory compiled by Natural Resources Canada under FHIMP, cataloging completed flood hazard maps and studies across Canada with pointers to underlying regional map sources.",
+      "creators": [
+        "Natural Resources Canada (NRCan / FHIMP)"
+      ],
+      "last_updated": "2026-07-31",
+      "coverage": {
+        "scope": "pan-canadian"
+      },
+      "access": "free-open",
+      "status": "active",
+      "license": "Open Government Licence - Canada",
+      "tags": [
+        "nrcan",
+        "fhimp",
+        "flood-mapping",
+        "inventory",
+        "hydrology"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "Verified via Open Canada CKAN API and HTTP 200 dataset page."
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "col-national-on",
+        "added_date": "2026-12-28"
+      },
+      "collection": "canada-open-deep",
+      "collection_name": "Canada Federal & Pan-Canadian Open Geospatial",
+      "jurisdiction": "CA",
+      "city": "",
+      "category_name": "Climate, Weather, Flood & Hydrology Data",
+      "dimension": "environment-climate"
+    },
+    {
+      "id": "canwin-datahub-umanitoba",
+      "name": "CanWIN Data Hub (University of Manitoba)",
+      "category": "flood-hydrology-climate",
+      "entry_type": [
+        "platform",
+        "dataset",
+        "archive"
+      ],
+      "url": "https://canwin-datahub.ad.umanitoba.ca/data/dataset",
+      "summary": "Canadian Watershed Information Network research data hub hosted at the University of Manitoba, publishing freshwater, meteorological, and Lake Winnipeg and Red River watershed datasets.",
+      "creators": [
+        "University of Manitoba — CanWIN"
+      ],
+      "coverage": {
+        "scope": "red-river-valley"
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "manitoba",
+        "umanitoba",
+        "lake-winnipeg",
+        "watershed",
+        "hydrology"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "Verified HTTP 200 research outputs catalogue at canwin-datahub.ad.umanitoba.ca."
+      },
+      "provenance": {
+        "discovered_via": "academic",
+        "added_by": "col-prairies",
+        "added_date": "2026-12-28"
+      },
+      "collection": "manitoba-winnipeg-3d",
+      "collection_name": "Manitoba & Winnipeg 3D, Geospatial & Heritage Index",
+      "jurisdiction": "MB",
+      "city": "Winnipeg",
+      "category_name": "Red River Flood, Hydrology & Climate",
+      "dimension": "environment-climate"
+    },
+    {
+      "id": "chris-pei-climate-hazard",
+      "name": "CHRIS — PEI Climate Hazard & Risk Information System",
+      "category": "coastal-climate-risk",
+      "entry_type": [
+        "web-app",
+        "simulation",
+        "platform"
+      ],
+      "url": "https://chris.peiclimate.ca/",
+      "related_urls": [
+        {
+          "label": "PEI Climate Portal",
+          "url": "https://www.peiclimate.ca/"
+        }
+      ],
+      "summary": "Interactive web-based climate hazard and risk mapping portal developed for Prince Edward Island visualizing coastal and inland flood hazards and erosion trends.",
+      "creators": [
+        "Government of Prince Edward Island",
+        "University of Prince Edward Island"
+      ],
+      "coverage": {
+        "scope": "pei-provincial"
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "pei",
+        "chris",
+        "coastal-erosion",
+        "flooding",
+        "climate"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "antigravity-agent",
+        "added_date": "2026-12-28"
+      },
+      "collection": "pei-open-deep",
+      "collection_name": "Prince Edward Island Open & Coastal Index",
+      "jurisdiction": "PE",
+      "city": "Charlottetown",
+      "category_name": "Coastal Erosion, Watersheds & Climate Risk",
+      "dimension": "environment-climate"
+    },
+    {
+      "id": "cioos-atlantic",
+      "name": "CIOOS Atlantic Ocean Observing System",
+      "category": "ocean-marine-observing",
+      "entry_type": [
+        "platform",
+        "dataset"
+      ],
+      "url": "https://cioosatlantic.ca/",
+      "summary": "Regional Atlantic Canada node of the Canadian Integrated Ocean Observing System providing open access to marine, buoy, and oceanographic datasets.",
+      "creators": [
+        "CIOOS Atlantic"
+      ],
+      "coverage": {
+        "scope": "atlantic-region",
+        "area_notes": "Atlantic Canada coastal and offshore waters."
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "ocean",
+        "marine",
+        "buoys",
+        "atlantic",
+        "open-data"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "academic",
+        "added_by": "antigravity-agent",
+        "added_date": "2026-12-28"
+      },
+      "collection": "nova-scotia-halifax-3d",
+      "collection_name": "Nova Scotia & Halifax 3D & Open Data Index",
+      "jurisdiction": "NS",
+      "city": "Halifax",
+      "category_name": "Ocean Forecasting & Marine Observing",
+      "dimension": "environment-climate"
+    },
+    {
+      "id": "fredericton-flooding-hub",
+      "name": "City of Fredericton Flooding & Preparedness Hub",
+      "category": "environment-coastal-flood",
+      "entry_type": [
+        "platform",
+        "document"
+      ],
+      "url": "https://www.fredericton.ca/flooding",
+      "summary": "Official municipal flooding information hub covering river level monitoring guidance, mitigation resources, and seasonal preparedness for Fredericton.",
+      "creators": [
+        "City of Fredericton"
+      ],
+      "coverage": {
+        "scope": "fredericton",
+        "area_notes": "Wolastoq / Saint John River corridor through Fredericton."
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "fredericton",
+        "flooding",
+        "preparedness",
+        "river"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "antigravity-agent",
+        "added_date": "2026-12-28"
+      },
+      "collection": "new-brunswick-open-deep",
+      "collection_name": "New Brunswick Open & Geospatial Index",
+      "jurisdiction": "NB",
+      "city": "Fredericton",
+      "category_name": "Coastal Erosion, Climate & Flood Services",
+      "dimension": "environment-climate"
+    },
+    {
+      "id": "climate-atlas-canada",
+      "name": "Climate Atlas of Canada",
+      "category": "climate-hydrology",
+      "entry_type": [
+        "web-app",
+        "platform"
+      ],
+      "url": "https://climateatlas.ca/",
+      "summary": "Interactive mapping and storytelling platform combining downscaled climate model projections with regional data visualizations across Canadian municipalities, watersheds, and Indigenous communities.",
+      "creators": [
+        "Prairie Climate Centre, University of Winnipeg"
+      ],
+      "coverage": {
+        "scope": "pan-canadian"
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "climate",
+        "atlas",
+        "interactive-map",
+        "projections",
+        "canada"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "Verified HTTP 200 via direct GET check."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "col-national-on",
+        "added_date": "2026-12-28"
+      },
+      "collection": "canada-open-deep",
+      "collection_name": "Canada Federal & Pan-Canadian Open Geospatial",
+      "jurisdiction": "CA",
+      "city": "",
+      "category_name": "Climate, Weather, Flood & Hydrology Data",
+      "dimension": "environment-climate"
+    },
+    {
+      "id": "climatedata-ca",
+      "name": "ClimateData.ca",
+      "category": "climate-hydrology",
+      "entry_type": [
+        "web-app",
+        "platform",
+        "dataset"
+      ],
+      "url": "https://climatedata.ca/",
+      "repo_url": "https://github.com/ECCC-CCCS/geomet-climate",
+      "summary": "Bilingual portal developed by the Canadian Centre for Climate Services and regional climate partners providing high-resolution historical climate observations and downscaled future projections with custom downloads.",
+      "creators": [
+        "Canadian Centre for Climate Services (ECCC) & Regional Partners"
+      ],
+      "last_updated": "2026-12-16",
+      "coverage": {
+        "scope": "pan-canadian"
+      },
+      "access": "free-open",
+      "status": "active",
+      "license": "GPL-3.0 (geomet-climate service)",
+      "open_source": true,
+      "key_metrics": "geomet-climate: 21 GitHub stars",
+      "tags": [
+        "climate",
+        "projections",
+        "cccs",
+        "eccc",
+        "open-data"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "Verified HTTP 200 on climatedata.ca and GitHub API for geomet-climate."
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "col-national-on",
+        "added_date": "2026-12-28"
+      },
+      "collection": "canada-open-deep",
+      "collection_name": "Canada Federal & Pan-Canadian Open Geospatial",
+      "jurisdiction": "CA",
+      "city": "",
+      "category_name": "Climate, Weather, Flood & Hydrology Data",
+      "dimension": "environment-climate"
+    },
+    {
+      "id": "cpaws-nl-special-marine-areas",
+      "name": "CPAWS-NL Special Marine Areas",
+      "category": "marine-ice-environment",
+      "entry_type": [
+        "platform",
+        "document"
+      ],
+      "url": "https://cpawsnl.org/campaigns/special-marine-areas-2/",
+      "summary": "Conservation initiative mapping and documenting ecologically significant coastal and marine sites across Newfoundland and Labrador waters.",
+      "creators": [
+        "CPAWS Newfoundland and Labrador"
+      ],
+      "coverage": {
+        "scope": "nl-offshore-marine"
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "marine",
+        "conservation",
+        "coastal",
+        "newfoundland"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "antigravity-agent",
+        "added_date": "2026-12-28"
+      },
+      "collection": "newfoundland-labrador-open-deep",
+      "collection_name": "Newfoundland & Labrador Open & Marine Index",
+      "jurisdiction": "NL",
+      "city": "St. John's",
+      "category_name": "Marine Observing, Water & Coastal Conservation",
+      "dimension": "environment-climate"
+    },
+    {
+      "id": "dalcoast-hfx-forecast",
+      "name": "DalCoast-HFX Coastal Ocean Forecast System",
+      "category": "ocean-marine-observing",
+      "entry_type": [
+        "simulation",
+        "web-app",
+        "research-paper"
+      ],
+      "url": "https://extrememarine.ocean.dal.ca/dalcoast/",
+      "summary": "Prototype operational coastal ocean forecast system developed at Dalhousie University modelling physical ocean conditions in Halifax Harbour and surrounding waters.",
+      "creators": [
+        "Dalhousie University — Department of Oceanography"
+      ],
+      "coverage": {
+        "scope": "halifax-harbour",
+        "area_notes": "Halifax Harbour and adjacent Scotian Shelf approaches."
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "ocean",
+        "forecast",
+        "halifax-harbour",
+        "dalhousie",
+        "simulation"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "academic",
+        "added_by": "antigravity-agent",
+        "added_date": "2026-12-28"
+      },
+      "collection": "nova-scotia-halifax-3d",
+      "collection_name": "Nova Scotia & Halifax 3D & Open Data Index",
+      "jurisdiction": "NS",
+      "city": "Halifax",
+      "category_name": "Ocean Forecasting & Marine Observing",
+      "dimension": "environment-climate"
+    },
+    {
+      "id": "eccc-eureka-2014-snow-sea-ice",
+      "name": "ECCC 2014 Snow on Sea Ice Campaign (Eureka, Nunavut)",
+      "category": "environment-climate-permafrost",
+      "entry_type": [
+        "dataset",
+        "source-code"
+      ],
+      "url": "https://github.com/kingjml/ECCC-Eureka-2014-Snow-on-Sea-Ice-Campaign",
+      "summary": "Open field dataset containing snow depth, snow density, sea-ice thickness, and freeboard measurements collected on first-year sea ice near Eureka, Nunavut during March-April 2014 alongside NASA Operation IceBridge.",
+      "creators": [
+        "Environment and Climate Change Canada",
+        "kingjml"
+      ],
+      "year_published": 2014,
+      "last_updated": "2017-07-06",
+      "coverage": {
+        "scope": "eureka-high-arctic",
+        "area_notes": "First-year sea ice near Eureka, Ellesmere Island, Nunavut."
+      },
+      "access": "free-open",
+      "status": "static-snapshot",
+      "open_source": true,
+      "tags": [
+        "nunavut",
+        "eureka",
+        "sea-ice",
+        "snow",
+        "dataset"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "github-api",
+        "confidence": "high",
+        "notes": "Verified via GitHub API (README, DOI badge, pushed_at=2017-07-06, 5 stars, no SPDX license declared)."
+      },
+      "provenance": {
+        "discovered_via": "github",
+        "added_by": "col-north-agent",
+        "added_date": "2026-12-28"
+      },
+      "collection": "nunavut-open-deep",
+      "collection_name": "Nunavut Open Geospatial, Ice & Heritage Index",
+      "jurisdiction": "NU",
+      "city": "Iqaluit",
+      "category_name": "Sea Ice, Permafrost & Climate Research",
+      "dimension": "environment-climate"
+    },
+    {
+      "id": "edmonton-flood-mitigation-strategy",
+      "name": "Edmonton City-Wide Flood Mitigation Strategy",
+      "category": "simulations",
+      "city": "Edmonton",
+      "entry_type": [
+        "web-app",
+        "simulation"
+      ],
+      "url": "https://data.edmonton.ca/stories/s/suej-ppxq",
+      "summary": "Official City of Edmonton Open Data story documenting municipal flood mitigation planning, terrain analysis, and stormwater resilience across Edmonton.",
+      "creators": [
+        "City of Edmonton"
+      ],
+      "last_updated": "2025-05-20",
+      "coverage": {
+        "scope": "city-of-edmonton"
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "edmonton",
+        "flood",
+        "stormwater",
+        "open-data"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "Verified via Socrata Catalog API and HTTP 200 page check."
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "antigravity-agent",
+        "added_date": "2026-12-28"
+      },
+      "collection": "alberta-calgary-edmonton-3d",
+      "collection_name": "Alberta, Calgary & Edmonton 3D Index",
+      "jurisdiction": "AB",
+      "category_name": "Simulations & Hazard Models",
+      "dimension": "environment-climate"
+    },
+    {
+      "id": "arcticecology-iqaluit-lakes",
+      "name": "Environmental Change in Two Urban Arctic Lakes (Iqaluit)",
+      "category": "environment-climate-permafrost",
+      "entry_type": [
+        "dataset",
+        "source-code",
+        "research-paper"
+      ],
+      "url": "https://github.com/arcticecology/iqaluit",
+      "summary": "Open-source research repository documenting environmental change observed in two urban Arctic lakes in Iqaluit, Nunavut, from researchers at Dalhousie University, UNB, and York University.",
+      "creators": [
+        "Dalhousie University",
+        "University of New Brunswick",
+        "York University"
+      ],
+      "last_updated": "2024-05-02",
+      "coverage": {
+        "scope": "city-of-iqaluit",
+        "area_notes": "Two urban Arctic lakes in Iqaluit, Nunavut."
+      },
+      "access": "free-open",
+      "status": "static-snapshot",
+      "license": "GPL-3.0",
+      "open_source": true,
+      "tags": [
+        "iqaluit",
+        "nunavut",
+        "lakes",
+        "ecology",
+        "github"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "github-api",
+        "confidence": "high",
+        "notes": "Verified via GitHub API (README, GPL-3.0 license, pushed_at=2024-05-02)."
+      },
+      "provenance": {
+        "discovered_via": "github",
+        "added_by": "col-north-agent",
+        "added_date": "2026-12-28"
+      },
+      "collection": "nunavut-open-deep",
+      "collection_name": "Nunavut Open Geospatial, Ice & Heritage Index",
+      "jurisdiction": "NU",
+      "city": "Iqaluit",
+      "category_name": "Sea Ice, Permafrost & Climate Research",
+      "dimension": "environment-climate"
+    },
+    {
+      "id": "envisioning-climate-futures",
+      "name": "Envisioning Climate Futures (U of T Flood Modeling)",
+      "category": "simulations",
+      "entry_type": [
+        "simulation",
+        "research-paper"
+      ],
+      "url": "https://web.cs.toronto.edu/news-events/news/envisioning-climate-futures",
+      "summary": "Interdisciplinary University of Toronto & OCAD research project converting hydraulic flood models into 3D visualizations comparing climate action vs inaction, including the reconstructed Don River mouth / Port Lands in Toronto and Little Etobicoke Creek.",
+      "coverage": {
+        "scope": "waterfront-portlands",
+        "area_notes": "Port Lands / Don River mouth in Toronto and Little Etobicoke Creek in Mississauga."
+      },
+      "access": "academic-request",
+      "status": "active",
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "academic",
+        "added_by": "antigravity-agent",
+        "added_date": "2026-12-28"
+      },
+      "creators": [
+        "Ron Baecker",
+        "Fanny Chevalier",
+        "Steve Engels",
+        "Karan Singh",
+        "John Danahy",
+        "U of T / OCAD"
+      ],
+      "year_published": 2026,
+      "last_updated": "2026-04-21",
+      "tags": [
+        "flood-modeling",
+        "climate",
+        "port-lands",
+        "don-river",
+        "visualization"
+      ],
+      "collection": "toronto-3d",
+      "collection_name": "Toronto 3D Index",
+      "jurisdiction": "ON",
+      "city": "Toronto",
+      "category_name": "Simulations & Analytical Models",
+      "dimension": "environment-climate"
+    },
+    {
+      "id": "tmu-flood-resilience-map",
+      "name": "Explore Flood Resilience in Toronto (TMU Spatial)",
+      "category": "simulations",
+      "entry_type": [
+        "web-app",
+        "research-paper"
+      ],
+      "url": "https://spatial.blog.torontomu.ca/2024/11/26/explore-flood-resilience-in-toronto-an-interactive-mapping-tool/",
+      "summary": "Interactive ArcGIS Experience Builder tool combining Topographic Wetness Index (TWI), greenspaces, and stormwater infrastructure to visualize urban flooding susceptibility and natural absorption zones in Toronto.",
+      "coverage": {
+        "scope": "city-of-toronto"
+      },
+      "access": "free-open",
+      "status": "static-snapshot",
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "search-snippet",
+        "confidence": "medium"
+      },
+      "provenance": {
+        "discovered_via": "academic",
+        "added_by": "antigravity-agent",
+        "added_date": "2026-12-28"
+      },
+      "creators": [
+        "Toronto Metropolitan University — Spatial Analysis"
+      ],
+      "year_published": 2024,
+      "last_updated": "2024-11-26",
+      "tech_stack": [
+        "ArcGIS Experience Builder"
+      ],
+      "tags": [
+        "flooding",
+        "stormwater",
+        "twi",
+        "resilience",
+        "academic"
+      ],
+      "collection": "toronto-3d",
+      "collection_name": "Toronto 3D Index",
+      "jurisdiction": "ON",
+      "city": "Toronto",
+      "category_name": "Simulations & Analytical Models",
+      "dimension": "environment-climate"
+    },
+    {
+      "id": "geonb-climate-adaptation-api",
+      "name": "GeoNB Climate Change Adaptation Plans MapServer",
+      "category": "environment-coastal-flood",
+      "entry_type": [
+        "api-tiles",
+        "dataset"
+      ],
+      "url": "https://geonb.snb.ca/arcgis/rest/services/GeoNB_ELG_Climate_Change_Adaptation_Plans/MapServer",
+      "summary": "Provincial ArcGIS REST MapServer mapping regional and municipal climate change adaptation plans across New Brunswick.",
+      "creators": [
+        "Government of New Brunswick — ELG",
+        "Service New Brunswick — GeoNB"
+      ],
+      "coverage": {
+        "scope": "new-brunswick-provincial"
+      },
+      "access": "free-open",
+      "status": "active",
+      "formats": [
+        "ArcGIS REST"
+      ],
+      "tags": [
+        "climate-adaptation",
+        "resilience",
+        "api",
+        "geonb"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "antigravity-agent",
+        "added_date": "2026-12-28"
+      },
+      "collection": "new-brunswick-open-deep",
+      "collection_name": "New Brunswick Open & Geospatial Index",
+      "jurisdiction": "NB",
+      "city": "Fredericton",
+      "category_name": "Coastal Erosion, Climate & Flood Services",
+      "dimension": "environment-climate"
+    },
+    {
+      "id": "geonb-coastal-erosion-api",
+      "name": "GeoNB Coastal Erosion Monitoring MapServer",
+      "category": "environment-coastal-flood",
+      "entry_type": [
+        "api-tiles",
+        "dataset"
+      ],
+      "url": "https://geonb.snb.ca/arcgis/rest/services/GeoNB_DEM_Coastal_Erosion/MapServer",
+      "summary": "Public GeoNB ArcGIS REST MapServer exposing New Brunswick coastal erosion measurement data and shoreline displacement monitoring layers.",
+      "creators": [
+        "Service New Brunswick — GeoNB"
+      ],
+      "coverage": {
+        "scope": "coastal-bay-of-fundy-gulf"
+      },
+      "access": "free-open",
+      "status": "active",
+      "formats": [
+        "ArcGIS REST"
+      ],
+      "tags": [
+        "coastal-erosion",
+        "shoreline",
+        "api",
+        "geonb"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "antigravity-agent",
+        "added_date": "2026-12-28"
+      },
+      "collection": "new-brunswick-open-deep",
+      "collection_name": "New Brunswick Open & Geospatial Index",
+      "jurisdiction": "NB",
+      "city": "Fredericton",
+      "category_name": "Coastal Erosion, Climate & Flood Services",
+      "dimension": "environment-climate"
+    },
+    {
+      "id": "geonb-coastal-zones-api",
+      "name": "GeoNB Coastal Zones MapServer",
+      "category": "environment-coastal-flood",
+      "entry_type": [
+        "api-tiles",
+        "dataset"
+      ],
+      "url": "https://geonb.snb.ca/arcgis/rest/services/GeoNB_ELG_CoastalZones/MapServer",
+      "summary": "Provincial ArcGIS REST MapServer providing New Brunswick Department of Environment and Local Government coastal zone delineation layers.",
+      "creators": [
+        "Government of New Brunswick — ELG",
+        "Service New Brunswick — GeoNB"
+      ],
+      "coverage": {
+        "scope": "coastal-bay-of-fundy-gulf"
+      },
+      "access": "free-open",
+      "status": "active",
+      "formats": [
+        "ArcGIS REST"
+      ],
+      "tags": [
+        "coastal-zones",
+        "environment",
+        "api",
+        "geonb"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "antigravity-agent",
+        "added_date": "2026-12-28"
+      },
+      "collection": "new-brunswick-open-deep",
+      "collection_name": "New Brunswick Open & Geospatial Index",
+      "jurisdiction": "NB",
+      "city": "Fredericton",
+      "category_name": "Coastal Erosion, Climate & Flood Services",
+      "dimension": "environment-climate"
+    },
+    {
+      "id": "gnwt-climate-change-archive",
+      "name": "GNWT Climate Change Legacy Portal (ECC)",
+      "category": "environment-climate-permafrost",
+      "entry_type": [
+        "archive",
+        "document"
+      ],
+      "url": "https://www.gov.nt.ca/ecc/en/services/climate-change",
+      "summary": "Legacy Environment and Climate Change portal preserving information on climate change impacts and the NWT Climate Change Strategic Framework.",
+      "creators": [
+        "Government of the Northwest Territories — Environment and Climate Change"
+      ],
+      "coverage": {
+        "scope": "nwt-territorial",
+        "area_notes": "Territory-wide climate strategy and impact documentation."
+      },
+      "access": "free-open",
+      "status": "static-snapshot",
+      "tags": [
+        "nwt",
+        "climate",
+        "adaptation",
+        "archive",
+        "environment"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "HTTP 200 confirmed directly; page displays banner noting the legacy ECC subsite is no longer updated and directing users to GNWT.ca."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "col-north-agent",
+        "added_date": "2026-12-28"
+      },
+      "collection": "nwt-open-deep",
+      "collection_name": "Northwest Territories Open Geospatial & Heritage Index",
+      "jurisdiction": "NT",
+      "city": "Yellowknife",
+      "category_name": "Wildfire, Water & Climate Portals",
+      "dimension": "environment-climate"
+    },
+    {
+      "id": "grca-grin-flood-data",
+      "name": "Grand River Conservation Authority (GRCA) - GRIN Open Data",
+      "category": "watershed-flood-models",
+      "city": "Grand River Watershed",
+      "entry_type": [
+        "platform",
+        "dataset"
+      ],
+      "url": "https://data.grandriver.ca/",
+      "summary": "Grand River Information Network (GRIN) open geospatial catalogue providing regulatory floodplains, flood zones, and watershed datasets covering Waterloo Region, Kitchener, Guelph, and Brantford.",
+      "creators": [
+        "Grand River Conservation Authority (GRCA)"
+      ],
+      "coverage": {
+        "scope": "waterloo-region"
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "grca",
+        "grin",
+        "floodplain",
+        "waterloo",
+        "hydrology"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "Verified HTTP 200 on data.grandriver.ca."
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "col-national-on",
+        "added_date": "2026-12-28"
+      },
+      "collection": "ontario-ottawa-3d",
+      "collection_name": "Ottawa-Gatineau & Regional Ontario 3D Index",
+      "jurisdiction": "ON",
+      "category_name": "Conservation Authority & Flood Hazard Mapping",
+      "dimension": "environment-climate"
+    },
+    {
+      "id": "nrcan-historical-flood-events",
+      "name": "Historical Flood Events (HFE)",
+      "category": "climate-hydrology",
+      "entry_type": [
+        "dataset"
+      ],
+      "url": "https://open.canada.ca/data/en/dataset/fe83a604-aa5a-4e46-903c-685f8b0cc33c",
+      "summary": "Open geospatial inventory of documented historical flood events across Canada maintained by Natural Resources Canada to support flood risk assessment, mapping validation, and climate adaptation research.",
+      "creators": [
+        "Natural Resources Canada (NRCan / FHIMP)"
+      ],
+      "last_updated": "2026-11-20",
+      "coverage": {
+        "scope": "pan-canadian"
+      },
+      "access": "free-open",
+      "status": "active",
+      "license": "Open Government Licence - Canada",
+      "tags": [
+        "nrcan",
+        "floods",
+        "historical",
+        "hydrology",
+        "fhimp"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "Verified via Open Canada CKAN API and HTTP 200 dataset page."
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "col-national-on",
+        "added_date": "2026-12-28"
+      },
+      "collection": "canada-open-deep",
+      "collection_name": "Canada Federal & Pan-Canadian Open Geospatial",
+      "jurisdiction": "CA",
+      "city": "",
+      "category_name": "Climate, Weather, Flood & Hydrology Data",
+      "dimension": "environment-climate"
+    },
+    {
+      "id": "inspq-ilots-de-chaleur-urbains",
+      "name": "INSPQ — Îlots de chaleur et de fraîcheur urbains (2020–2022)",
+      "category": "simulations",
+      "entry_type": [
+        "dataset"
+      ],
+      "url": "https://www.donneesquebec.ca/recherche/dataset/ilots-de-chaleur-fraicheur-urbains-et-ecarts-de-temperature-relatifs-2020-2022",
+      "summary": "Provincial urban heat- and cool-island mapping dataset by the Institut national de santé publique du Québec (INSPQ) detailing relative surface temperature anomalies and intensity indices across Québec urban areas.",
+      "creators": [
+        "Institut national de santé publique du Québec (INSPQ)"
+      ],
+      "year_published": "2020-2022",
+      "last_updated": "2026-07-24",
+      "coverage": {
+        "scope": "quebec-provincial"
+      },
+      "access": "free-open",
+      "status": "active",
+      "license": "CC-BY-4.0",
+      "formats": [
+        "GEOTIFF",
+        "GPKG",
+        "SHP",
+        "HTML",
+        "PDF"
+      ],
+      "key_metrics": "17 resource files on Données Québec; metadata updated 2026-07-24.",
+      "tags": [
+        "quebec",
+        "inspq",
+        "urban-heat",
+        "climate",
+        "public-health"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "antigravity-agent",
+        "added_date": "2026-12-28"
+      },
+      "collection": "quebec-montreal-3d",
+      "collection_name": "Québec & Montréal 3D Index",
+      "jurisdiction": "QC",
+      "city": "Montréal",
+      "category_name": "Climate, Flood & Analytical Simulations",
+      "dimension": "environment-climate"
+    },
+    {
+      "id": "winnipeg-james-avenue-river-levels",
+      "name": "James Avenue River Levels (Daily Record)",
+      "category": "flood-hydrology-climate",
+      "entry_type": [
+        "dataset"
+      ],
+      "url": "https://data.winnipeg.ca/Water-and-Waste/James-Avenue-River-Levels/q8w3-jhjb",
+      "summary": "Long-running daily 7 a.m. CST record of Red River water elevations in Winnipeg measured in James Avenue datum feet.",
+      "creators": [
+        "City of Winnipeg — Water and Waste Department"
+      ],
+      "last_updated": "2026-12-28",
+      "coverage": {
+        "scope": "winnipeg-city"
+      },
+      "access": "free-open",
+      "status": "active",
+      "tech_stack": [
+        "Socrata"
+      ],
+      "tags": [
+        "winnipeg",
+        "james-avenue",
+        "red-river",
+        "flood-record"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "Verified HTTP 200 page and Socrata metadata API for dataset q8w3-jhjb."
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "col-prairies",
+        "added_date": "2026-12-28"
+      },
+      "collection": "manitoba-winnipeg-3d",
+      "collection_name": "Manitoba & Winnipeg 3D, Geospatial & Heritage Index",
+      "jurisdiction": "MB",
+      "city": "Winnipeg",
+      "category_name": "Red River Flood, Hydrology & Climate",
+      "dimension": "environment-climate"
+    },
+    {
+      "id": "yukon-cryospheric-glacier-lab",
+      "name": "Laboratory for Cryospheric Research (Glacier & Permafrost Data)",
+      "category": "environment-climate-permafrost",
+      "entry_type": [
+        "dataset",
+        "research-paper"
+      ],
+      "url": "https://cryospheric.org/",
+      "summary": "University of Ottawa research group portal sharing publications, meteorological data, and field monitoring records from cryospheric studies including the Kaskawulsh Glacier region in Kluane.",
+      "creators": [
+        "University of Ottawa — Laboratory for Cryospheric Research"
+      ],
+      "coverage": {
+        "scope": "kluane-region",
+        "area_notes": "Kluane National Park / Kaskawulsh Glacier and northern cryospheric research sites."
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "yukon",
+        "glaciers",
+        "kluane",
+        "cryosphere",
+        "research"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "HTTP 200 confirmed directly on cryospheric.org."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "col-north-agent",
+        "added_date": "2026-12-28"
+      },
+      "collection": "yukon-open-deep",
+      "collection_name": "Yukon Open Geospatial & Heritage Index",
+      "jurisdiction": "YT",
+      "city": "Whitehorse",
+      "category_name": "Permafrost, Wildfires, Glaciers & Water",
+      "dimension": "environment-climate"
+    },
+    {
+      "id": "lower-mainland-flood-management-strategy",
+      "name": "Lower Mainland Flood Management Strategy",
+      "category": "simulations",
+      "entry_type": [
+        "simulation",
+        "document"
+      ],
+      "url": "https://www.fraserbasin.bc.ca/bc-wide-work/watersheds-water-resources/lower-mainland-flood-management-strategy/",
+      "summary": "Regional initiative coordinated by the Fraser Basin Council to reduce risks from Fraser River and coastal flooding, incorporating 2D flood modeling, climate projections, and sea-level rise scenarios.",
+      "creators": [
+        "Fraser Basin Council"
+      ],
+      "coverage": {
+        "scope": "lower-mainland"
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "flood",
+        "sea-level-rise",
+        "fraser-river",
+        "climate"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "HTTP 200 verified after redirect from fraserbasin.ca/water_flood.html."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "antigravity-agent",
+        "added_date": "2026-12-28"
+      },
+      "collection": "bc-vancouver-3d",
+      "collection_name": "BC & Vancouver 3D Index",
+      "jurisdiction": "BC",
+      "city": "Vancouver",
+      "category_name": "Simulations & Hazard Models",
+      "dimension": "environment-climate"
+    },
+    {
+      "id": "luxterra-quebec-solar-lidar",
+      "name": "LuxTerra — Québec Solar Potential & LiDAR Shadow Simulator",
+      "category": "simulations",
+      "entry_type": [
+        "simulation",
+        "source-code",
+        "tool-library"
+      ],
+      "url": "https://github.com/cancub/LuxTerra",
+      "summary": "GPU-accelerated solar potential, bare-earth terrain shadow, and tree-canopy occlusion simulator for Québec modeling plots up to 100,000 m² at 1-metre resolution using CuPy ray-marching and DTM/DSM layers.",
+      "creators": [
+        "cancub"
+      ],
+      "year_published": 2026,
+      "last_updated": "2026-12-20",
+      "coverage": {
+        "scope": "quebec-provincial"
+      },
+      "access": "free-open",
+      "status": "active",
+      "open_source": true,
+      "tech_stack": [
+        "Python",
+        "CuPy",
+        "NumPy",
+        "WebGL"
+      ],
+      "data_sources": [
+        "Québec LiDAR DTM & DSM"
+      ],
+      "key_metrics": "Models plots up to 100,000 m² at 1 m spatial resolution with Beer-Lambert canopy attenuation.",
+      "tags": [
+        "quebec",
+        "solar",
+        "shadow",
+        "lidar",
+        "simulation"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "github-api",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "github",
+        "added_by": "antigravity-agent",
+        "added_date": "2026-12-28"
+      },
+      "notes": "No explicit SPDX license detected via GitHub API; verify repository terms before redistribution.",
+      "collection": "quebec-montreal-3d",
+      "collection_name": "Québec & Montréal 3D Index",
+      "jurisdiction": "QC",
+      "city": "Montréal",
+      "category_name": "Climate, Flood & Analytical Simulations",
+      "dimension": "environment-climate"
+    },
+    {
+      "id": "manitoba-flood-information",
+      "name": "Manitoba Flood Information & Hydrologic Conditions",
+      "category": "flood-hydrology-climate",
+      "entry_type": [
+        "platform"
+      ],
+      "url": "https://www.manitoba.ca/floodinfo/",
+      "summary": "Official Province of Manitoba portal publishing water information, spring flood outlooks, hydrologic reports, and river flood conditions across Manitoba basins.",
+      "creators": [
+        "Province of Manitoba — Transportation and Infrastructure"
+      ],
+      "coverage": {
+        "scope": "manitoba-provincial"
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "manitoba",
+        "flooding",
+        "red-river",
+        "hydrology",
+        "forecasts"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "Verified HTTP 200 live page redirected from manitoba.ca/floodinfo."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "col-prairies",
+        "added_date": "2026-12-28"
+      },
+      "collection": "manitoba-winnipeg-3d",
+      "collection_name": "Manitoba & Winnipeg 3D, Geospatial & Heritage Index",
+      "jurisdiction": "MB",
+      "city": "Winnipeg",
+      "category_name": "Red River Flood, Hydrology & Climate",
+      "dimension": "environment-climate"
+    },
+    {
+      "id": "matsim-greater-toronto",
+      "name": "MATSim Greater Toronto Area Scenario",
+      "category": "simulations",
+      "entry_type": [
+        "simulation",
+        "research-paper"
+      ],
+      "url": "https://matsim.org/gallery/toronto/",
+      "summary": "Agent-based regional transportation simulation of the Greater Toronto Area combining a converted EMME/2 road network with travel demand from UTTRI's TASHA household agent scheduling model and public transit integration.",
+      "coverage": {
+        "scope": "gta-gtha"
+      },
+      "access": "academic-request",
+      "status": "static-snapshot",
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "academic",
+        "added_by": "antigravity-agent",
+        "added_date": "2026-12-28"
+      },
+      "creators": [
+        "MATSim Community",
+        "UTTRI (University of Toronto)"
+      ],
+      "year_published": 2008,
+      "related_urls": [
+        {
+          "label": "UTTRI Research Reports",
+          "url": "https://uttri.utoronto.ca/research/research-reports/"
+        }
+      ],
+      "tech_stack": [
+        "MATSim",
+        "EMME/2",
+        "TASHA"
+      ],
+      "tags": [
+        "agent-based",
+        "transport",
+        "gtamodel",
+        "tasha",
+        "academic"
+      ],
+      "collection": "toronto-3d",
+      "collection_name": "Toronto 3D Index",
+      "jurisdiction": "ON",
+      "city": "Toronto",
+      "category_name": "Simulations & Analytical Models",
+      "dimension": "environment-climate"
+    },
+    {
+      "id": "melccfp-bdzi-zones-inondables",
+      "name": "MELCCFP — Base de données des zones à risque d'inondation (BDZI)",
+      "category": "simulations",
+      "entry_type": [
+        "dataset"
+      ],
+      "url": "https://www.donneesquebec.ca/recherche/dataset/base-de-donnees-des-zones-inondables",
+      "summary": "Authoritative provincial flood-risk zone database (BDZI) published by Québec's Ministry of the Environment in FGDB, GeoPackage, SQLite, and Esri REST formats for floodplain modeling and municipal planning.",
+      "creators": [
+        "MELCCFP — Gouvernement du Québec"
+      ],
+      "last_updated": "2026-12-17",
+      "coverage": {
+        "scope": "quebec-provincial"
+      },
+      "access": "free-open",
+      "status": "active",
+      "license": "CC-BY-4.0",
+      "formats": [
+        "ESRIREST",
+        "FGDB",
+        "GPKG",
+        "SQLITE",
+        "PDF"
+      ],
+      "key_metrics": "7 resource files on Données Québec; metadata updated 2026-12-17.",
+      "tags": [
+        "quebec",
+        "floodplain",
+        "bdzi",
+        "hydrology",
+        "climate"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "antigravity-agent",
+        "added_date": "2026-12-28"
+      },
+      "collection": "quebec-montreal-3d",
+      "collection_name": "Québec & Montréal 3D Index",
+      "jurisdiction": "QC",
+      "city": "Montréal",
+      "category_name": "Climate, Flood & Analytical Simulations",
+      "dimension": "environment-climate"
+    },
+    {
+      "id": "eccc-msc-geomet-api",
+      "name": "MSC GeoMet OGC API (Environment and Climate Change Canada)",
+      "category": "climate-hydrology",
+      "entry_type": [
+        "api-tiles",
+        "platform"
+      ],
+      "url": "https://api.weather.gc.ca/",
+      "repo_url": "https://github.com/ECCC-MSC/geomet-data-registry",
+      "summary": "Meteorological Service of Canada OGC API providing open, standards-based access to real-time weather observations, alerts, radar, hydrometric stations, and historical climate datasets across Canada.",
+      "creators": [
+        "Environment and Climate Change Canada (MSC)"
+      ],
+      "coverage": {
+        "scope": "pan-canadian"
+      },
+      "access": "free-open",
+      "status": "active",
+      "license": "Open Government Licence - Canada",
+      "open_source": true,
+      "formats": [
+        "GeoJSON",
+        "JSON",
+        "OGC API",
+        "WMS"
+      ],
+      "key_metrics": "geomet-data-registry: 13 GitHub stars",
+      "tags": [
+        "eccc",
+        "geomet",
+        "ogc-api",
+        "weather",
+        "hydrometric"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "Verified HTTP 200 on api.weather.gc.ca and GitHub API."
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "col-national-on",
+        "added_date": "2026-12-28"
+      },
+      "collection": "canada-open-deep",
+      "collection_name": "Canada Federal & Pan-Canadian Open Geospatial",
+      "jurisdiction": "CA",
+      "city": "",
+      "category_name": "Climate, Weather, Flood & Hydrology Data",
+      "dimension": "environment-climate"
+    },
+    {
+      "id": "nl-water-resources-portal",
+      "name": "Newfoundland and Labrador Water Resources Portal",
+      "category": "marine-ice-environment",
+      "entry_type": [
+        "web-app",
+        "dataset",
+        "platform"
+      ],
+      "url": "https://maps.gov.nl.ca/water/",
+      "summary": "Provincial interactive mapping portal providing hydrological monitoring, water quality, groundwater, and flood-related spatial layers for NL.",
+      "creators": [
+        "Government of Newfoundland and Labrador"
+      ],
+      "coverage": {
+        "scope": "nl-provincial"
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "water",
+        "hydrology",
+        "environment",
+        "gis",
+        "newfoundland"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "antigravity-agent",
+        "added_date": "2026-12-28"
+      },
+      "collection": "newfoundland-labrador-open-deep",
+      "collection_name": "Newfoundland & Labrador Open & Marine Index",
+      "jurisdiction": "NL",
+      "city": "St. John's",
+      "category_name": "Marine Observing, Water & Coastal Conservation",
+      "dimension": "environment-climate"
+    },
+    {
+      "id": "ns-coastal-hazard-map",
+      "name": "Nova Scotia Coastal Hazard Map",
+      "category": "elevation-coastal-hazard",
+      "entry_type": [
+        "web-app",
+        "simulation"
+      ],
+      "url": "https://nsgi.novascotia.ca/chm/",
+      "summary": "Official interactive mapping application hosted by Nova Scotia Geographic Information visualizing present-day and projected coastal flood hazard scenarios.",
+      "creators": [
+        "Government of Nova Scotia — NSGI"
+      ],
+      "coverage": {
+        "scope": "nova-scotia-provincial"
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "coastal-hazard",
+        "flooding",
+        "sea-level-rise",
+        "nova-scotia"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "antigravity-agent",
+        "added_date": "2026-12-28"
+      },
+      "collection": "nova-scotia-halifax-3d",
+      "collection_name": "Nova Scotia & Halifax 3D & Open Data Index",
+      "jurisdiction": "NS",
+      "city": "Halifax",
+      "category_name": "LiDAR, Elevation & Coastal Hazard Mapping",
+      "dimension": "environment-climate"
+    },
+    {
+      "id": "floodadapt-ns",
+      "name": "NSFM Flood Adapt NS",
+      "category": "elevation-coastal-hazard",
+      "entry_type": [
+        "platform",
+        "document"
+      ],
+      "url": "https://floodadaptns.ca/",
+      "summary": "Nova Scotia Federation of Municipalities hub aggregating municipal flood-adaptation guidance, coastal mapping links, and resilience planning resources.",
+      "creators": [
+        "Nova Scotia Federation of Municipalities"
+      ],
+      "coverage": {
+        "scope": "nova-scotia-provincial"
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "flooding",
+        "adaptation",
+        "municipal",
+        "resilience"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "antigravity-agent",
+        "added_date": "2026-12-28"
+      },
+      "collection": "nova-scotia-halifax-3d",
+      "collection_name": "Nova Scotia & Halifax 3D & Open Data Index",
+      "jurisdiction": "NS",
+      "city": "Halifax",
+      "category_name": "LiDAR, Elevation & Coastal Hazard Mapping",
+      "dimension": "environment-climate"
+    },
+    {
+      "id": "geonova-elevation-explorer",
+      "name": "NSGI DataLocator — Elevation Explorer",
+      "category": "elevation-coastal-hazard",
+      "entry_type": [
+        "web-app",
+        "dataset",
+        "point-cloud"
+      ],
+      "url": "https://nsgi.novascotia.ca/datalocator/elevation/",
+      "summary": "Interactive provincial elevation and airborne LiDAR discovery tool enabling users to locate and download elevation products across Nova Scotia.",
+      "creators": [
+        "Government of Nova Scotia — NSGI / GeoNOVA"
+      ],
+      "coverage": {
+        "scope": "nova-scotia-provincial"
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "lidar",
+        "elevation",
+        "dem",
+        "datalocator",
+        "nova-scotia"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "antigravity-agent",
+        "added_date": "2026-12-28"
+      },
+      "collection": "nova-scotia-halifax-3d",
+      "collection_name": "Nova Scotia & Halifax 3D & Open Data Index",
+      "jurisdiction": "NS",
+      "city": "Halifax",
+      "category_name": "LiDAR, Elevation & Coastal Hazard Mapping",
+      "dimension": "environment-climate"
+    },
+    {
+      "id": "nunavut-climate-change-secretariat",
+      "name": "Nunavut Climate Change Secretariat & Permafrost Databank",
+      "category": "environment-climate-permafrost",
+      "entry_type": [
+        "platform",
+        "dataset"
+      ],
+      "url": "https://climatechangenunavut.ca/",
+      "summary": "Official Government of Nunavut Climate Change Secretariat portal providing adaptation and mitigation resources, impacts information, and access to the Nunavut Permafrost Databank.",
+      "creators": [
+        "Government of Nunavut — Climate Change Secretariat"
+      ],
+      "coverage": {
+        "scope": "nunavut-territorial",
+        "area_notes": "Territory-wide climate adaptation and permafrost monitoring."
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "nunavut",
+        "climate",
+        "permafrost",
+        "adaptation",
+        "databank"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "HTTP 200 confirmed directly with Nunavut Permafrost Databank listed in main navigation."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "col-north-agent",
+        "added_date": "2026-12-28"
+      },
+      "collection": "nunavut-open-deep",
+      "collection_name": "Nunavut Open Geospatial, Ice & Heritage Index",
+      "jurisdiction": "NU",
+      "city": "Iqaluit",
+      "category_name": "Sea Ice, Permafrost & Climate Research",
+      "dimension": "environment-climate"
+    },
+    {
+      "id": "nwt-water-stewardship",
+      "name": "NWT Water Stewardship Portal",
+      "category": "environment-climate-permafrost",
+      "entry_type": [
+        "platform",
+        "document"
+      ],
+      "url": "https://www.nwtwaterstewardship.ca/",
+      "summary": "Collaborative water stewardship portal tracking aquatic health, water quality monitoring, strategy progress, and transboundary agreements including the Mackenzie River Basin.",
+      "creators": [
+        "Government of the Northwest Territories — Water Stewardship Partners"
+      ],
+      "coverage": {
+        "scope": "mackenzie-great-slave",
+        "area_notes": "Mackenzie River Basin, Great Slave Lake, and NWT watersheds."
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "nwt",
+        "water",
+        "mackenzie-river",
+        "hydrology",
+        "monitoring"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "HTTP 200 confirmed directly on bilingual EN/FR portal."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "col-north-agent",
+        "added_date": "2026-12-28"
+      },
+      "collection": "nwt-open-deep",
+      "collection_name": "Northwest Territories Open Geospatial & Heritage Index",
+      "jurisdiction": "NT",
+      "city": "Yellowknife",
+      "category_name": "Wildfire, Water & Climate Portals",
+      "dimension": "environment-climate"
+    },
+    {
+      "id": "nwt-wildfire-update",
+      "name": "NWT Wildfire Update & Fire Data Portal",
+      "category": "environment-climate-permafrost",
+      "entry_type": [
+        "web-app",
+        "platform"
+      ],
+      "url": "https://www.gov.nt.ca/ecc/services/wildfire-update/en/firedata",
+      "summary": "Official GNWT Environment and Climate Change portal reporting active wildfire conditions, danger levels, and seasonal fire updates across Northwest Territories regions.",
+      "creators": [
+        "Government of the Northwest Territories — Environment and Climate Change"
+      ],
+      "coverage": {
+        "scope": "nwt-territorial",
+        "area_notes": "Territory-wide wildfire monitoring regions."
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "nwt",
+        "wildfire",
+        "emergency",
+        "monitoring",
+        "environment"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "HTTP 200 confirmed directly on ECC firedata page."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "col-north-agent",
+        "added_date": "2026-12-28"
+      },
+      "collection": "nwt-open-deep",
+      "collection_name": "Northwest Territories Open Geospatial & Heritage Index",
+      "jurisdiction": "NT",
+      "city": "Yellowknife",
+      "category_name": "Wildfire, Water & Climate Portals",
+      "dimension": "environment-climate"
+    },
+    {
+      "id": "ouranos-portraits-climatiques",
+      "name": "Ouranos — Portraits climatiques",
+      "category": "simulations",
+      "entry_type": [
+        "web-app",
+        "simulation",
+        "dataset"
+      ],
+      "url": "https://portraits.ouranos.ca/",
+      "related_urls": [
+        {
+          "label": "Ouranos Main Site",
+          "url": "https://www.ouranos.ca/fr"
+        }
+      ],
+      "summary": "Interactive regional climate projection portal created by Ouranos allowing researchers and municipalities to visualize and download historical climate baselines and future projections across Québec.",
+      "creators": [
+        "Ouranos"
+      ],
+      "coverage": {
+        "scope": "quebec-provincial"
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "quebec",
+        "ouranos",
+        "climate",
+        "projections",
+        "simulation"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "antigravity-agent",
+        "added_date": "2026-12-28"
+      },
+      "collection": "quebec-montreal-3d",
+      "collection_name": "Québec & Montréal 3D Index",
+      "jurisdiction": "QC",
+      "city": "Montréal",
+      "category_name": "Climate, Flood & Analytical Simulations",
+      "dimension": "environment-climate"
+    },
+    {
+      "id": "pei-watersheds-2020-api",
+      "name": "PEI Watersheds 2020 FeatureServer",
+      "category": "coastal-climate-risk",
+      "entry_type": [
+        "api-tiles",
+        "dataset"
+      ],
+      "url": "https://services9.arcgis.com/zow9Ot3ujGSyJI3C/arcgis/rest/services/Watersheds2020/FeatureServer",
+      "summary": "ArcGIS FeatureServer publishing 2020 watershed boundary geometry indexed by the Prince Edward Island Open Data Hub.",
+      "creators": [
+        "Government of Prince Edward Island"
+      ],
+      "coverage": {
+        "scope": "pei-provincial"
+      },
+      "access": "free-open",
+      "status": "active",
+      "formats": [
+        "FeatureServer",
+        "ArcGIS REST"
+      ],
+      "tags": [
+        "pei",
+        "watersheds",
+        "hydrology",
+        "api",
+        "arcgis"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "antigravity-agent",
+        "added_date": "2026-12-28"
+      },
+      "collection": "pei-open-deep",
+      "collection_name": "Prince Edward Island Open & Coastal Index",
+      "jurisdiction": "PE",
+      "city": "Charlottetown",
+      "category_name": "Coastal Erosion, Watersheds & Climate Risk",
+      "dimension": "environment-climate"
+    },
+    {
+      "id": "prairie-climate-centre",
+      "name": "Prairie Climate Centre (University of Winnipeg)",
+      "category": "flood-hydrology-climate",
+      "entry_type": [
+        "platform"
+      ],
+      "url": "https://prairieclimatecentre.ca/",
+      "summary": "University of Winnipeg-based climate adaptation, storytelling, and resilience hub supporting community planning and climate communication across Manitoba and the Canadian Prairies.",
+      "creators": [
+        "Prairie Climate Centre — University of Winnipeg"
+      ],
+      "coverage": {
+        "scope": "manitoba-provincial"
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "manitoba",
+        "winnipeg",
+        "climate",
+        "adaptation",
+        "uwinnipeg"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "Verified HTTP 200 live home page."
+      },
+      "provenance": {
+        "discovered_via": "academic",
+        "added_by": "col-prairies",
+        "added_date": "2026-12-28"
+      },
+      "collection": "manitoba-winnipeg-3d",
+      "collection_name": "Manitoba & Winnipeg 3D, Geospatial & Heritage Index",
+      "jurisdiction": "MB",
+      "city": "Winnipeg",
+      "category_name": "Red River Flood, Hydrology & Climate",
+      "dimension": "environment-climate"
+    },
+    {
+      "id": "red-river-flood-susceptibility-r",
+      "name": "Red River Valley Flood Susceptibility Mapping in R",
+      "category": "flood-hydrology-climate",
+      "entry_type": [
+        "source-code",
+        "simulation"
+      ],
+      "url": "https://github.com/blairscriven/Flood_Susceptibility_R",
+      "repo_url": "https://github.com/blairscriven/Flood_Susceptibility_R",
+      "summary": "Open-source R workflow demonstrating machine-learning flood susceptibility mapping (CART, SVM, and GBM) using the 2011 Red River Valley flood in Manitoba as a case study.",
+      "creators": [
+        "blairscriven"
+      ],
+      "last_updated": "2021-10-29",
+      "coverage": {
+        "scope": "red-river-valley"
+      },
+      "access": "free-open",
+      "status": "active",
+      "open_source": true,
+      "tech_stack": [
+        "R"
+      ],
+      "key_metrics": "7 GitHub stars; last pushed 2021-10-29.",
+      "tags": [
+        "manitoba",
+        "red-river",
+        "flood-modeling",
+        "machine-learning",
+        "r"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "github-api",
+        "confidence": "high",
+        "notes": "Verified via GitHub API: 7 stars, pushed 2021-10-29T15:58:15Z, no SPDX license declared."
+      },
+      "provenance": {
+        "discovered_via": "github",
+        "added_by": "col-prairies",
+        "added_date": "2026-12-28"
+      },
+      "collection": "manitoba-winnipeg-3d",
+      "collection_name": "Manitoba & Winnipeg 3D, Geospatial & Heritage Index",
+      "jurisdiction": "MB",
+      "city": "Winnipeg",
+      "category_name": "Red River Flood, Hydrology & Climate",
+      "dimension": "environment-climate"
+    },
+    {
+      "id": "rvca-gis-flood-geoportal",
+      "name": "Rideau Valley Conservation Authority (RVCA) GIS & Flood Portal",
+      "category": "watershed-flood-models",
+      "city": "Rideau Valley",
+      "entry_type": [
+        "web-app",
+        "platform",
+        "dataset"
+      ],
+      "url": "https://gis.rvca.ca/",
+      "related_urls": [
+        {
+          "label": "Rideau Valley Conservation Authority",
+          "url": "https://www.rvca.ca/"
+        }
+      ],
+      "summary": "Interactive GIS portal and open spatial services covering the Rideau Valley watershed around Ottawa, including flood-risk layers, regulated boundaries, and hazard mapping.",
+      "creators": [
+        "Rideau Valley Conservation Authority (RVCA)"
+      ],
+      "coverage": {
+        "scope": "eastern-ontario"
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "rvca",
+        "floodplain",
+        "watershed",
+        "eastern-ontario",
+        "gis"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "Verified HTTP 200 on gis.rvca.ca and rvca.ca."
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "col-national-on",
+        "added_date": "2026-12-28"
+      },
+      "collection": "ontario-ottawa-3d",
+      "collection_name": "Ottawa-Gatineau & Regional Ontario 3D Index",
+      "jurisdiction": "ON",
+      "category_name": "Conservation Authority & Flood Hazard Mapping",
+      "dimension": "environment-climate"
+    },
+    {
+      "id": "saskatchewan-soil-information-system",
+      "name": "Saskatchewan Soil Information System (SKSIS)",
+      "category": "hydrology-flood-soils",
+      "entry_type": [
+        "web-app",
+        "dataset"
+      ],
+      "url": "https://sksis.ca/",
+      "related_urls": [
+        {
+          "label": "Soils of Saskatchewan",
+          "url": "https://soilsofsask.ca/"
+        }
+      ],
+      "summary": "Interactive web-based agricultural GIS map exploring Saskatchewan soil zones, texture, salinity, agricultural capability, topography, and soil survey records.",
+      "creators": [
+        "University of Saskatchewan",
+        "SKSIS contributors"
+      ],
+      "coverage": {
+        "scope": "saskatchewan-provincial"
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "saskatchewan",
+        "agriculture",
+        "soils",
+        "gis",
+        "web-map"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "Verified HTTP 200 on both sksis.ca and companion site soilsofsask.ca."
+      },
+      "provenance": {
+        "discovered_via": "academic",
+        "added_by": "col-prairies",
+        "added_date": "2026-12-28"
+      },
+      "collection": "saskatchewan-open-deep",
+      "collection_name": "Saskatchewan Open Geospatial & Heritage Index",
+      "jurisdiction": "SK",
+      "city": "Regina",
+      "category_name": "Hydrology, Flood Mapping & Agricultural Soils",
+      "dimension": "environment-climate"
+    },
+    {
+      "id": "saskatchewan-wsa-geohub",
+      "name": "Saskatchewan Water Security Agency (WSA) GeoHub",
+      "category": "hydrology-flood-soils",
+      "entry_type": [
+        "platform",
+        "dataset"
+      ],
+      "url": "https://geohub-wsask.hub.arcgis.com/",
+      "summary": "Dedicated ArcGIS Hub geospatial portal of the Saskatchewan Water Security Agency for discovering and downloading provincial water, drainage, hydrometric, dam, and groundwater spatial datasets.",
+      "creators": [
+        "Saskatchewan Water Security Agency"
+      ],
+      "coverage": {
+        "scope": "saskatchewan-provincial"
+      },
+      "access": "free-open",
+      "status": "active",
+      "tech_stack": [
+        "ArcGIS Hub"
+      ],
+      "tags": [
+        "saskatchewan",
+        "hydrology",
+        "water",
+        "wsa",
+        "gis"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "Verified HTTP 200 live portal title 'WSA GeoHub'."
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "col-prairies",
+        "added_date": "2026-12-28"
+      },
+      "collection": "saskatchewan-open-deep",
+      "collection_name": "Saskatchewan Open Geospatial & Heritage Index",
+      "jurisdiction": "SK",
+      "city": "Regina",
+      "category_name": "Hydrology, Flood Mapping & Agricultural Soils",
+      "dimension": "environment-climate"
+    },
+    {
+      "id": "shadowmap-global",
+      "name": "Shadowmap (3D Sun & Shadow Simulator)",
+      "category": "simulations",
+      "entry_type": [
+        "web-app",
+        "simulation",
+        "platform"
+      ],
+      "url": "https://shadowmap.org/",
+      "summary": "Global interactive 3D sunlight, shadow, and solar irradiance simulation platform covering Toronto and supporting custom IFC/3D model uploads for urban design and solar studies.",
+      "coverage": {
+        "scope": "global-with-toronto"
+      },
+      "access": "freemium",
+      "status": "active",
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "search-snippet",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "antigravity-agent",
+        "added_date": "2026-12-28"
+      },
+      "creators": [
+        "Shadowmap"
+      ],
+      "tags": [
+        "sunlight",
+        "shadows",
+        "solar-irradiance",
+        "ifc"
+      ],
+      "collection": "toronto-3d",
+      "collection_name": "Toronto 3D Index",
+      "jurisdiction": "ON",
+      "city": "Toronto",
+      "category_name": "Simulations & Analytical Models",
+      "dimension": "environment-climate"
+    },
+    {
+      "id": "smartatlantic-ocean-portal",
+      "name": "SmartAtlantic Alliance Marine Observation Portal",
+      "category": "marine-ice-environment",
+      "entry_type": [
+        "platform",
+        "dataset",
+        "web-app"
+      ],
+      "url": "https://www.smartatlantic.ca/",
+      "summary": "Real-time marine observation alliance portal co-led by the Fisheries and Marine Institute of Memorial University providing coastal buoy, wave, wind, and weather feeds.",
+      "creators": [
+        "SmartAtlantic Alliance",
+        "Memorial University Marine Institute"
+      ],
+      "coverage": {
+        "scope": "nl-offshore-marine",
+        "area_notes": "Newfoundland and Labrador coastal bays plus partner Atlantic stations."
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "smartatlantic",
+        "marine",
+        "buoys",
+        "waves",
+        "ocean"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "academic",
+        "added_by": "antigravity-agent",
+        "added_date": "2026-12-28"
+      },
+      "collection": "newfoundland-labrador-open-deep",
+      "collection_name": "Newfoundland & Labrador Open & Marine Index",
+      "jurisdiction": "NL",
+      "city": "St. John's",
+      "category_name": "Marine Observing, Water & Coastal Conservation",
+      "dimension": "environment-climate"
+    },
+    {
+      "id": "smartice-sea-ice-monitoring",
+      "name": "SmartICE Sea-Ice Monitoring & Community Maps",
+      "category": "environment-climate-permafrost",
+      "entry_type": [
+        "platform",
+        "web-app"
+      ],
+      "url": "https://smartice.org/",
+      "summary": "Social enterprise combining Inuit knowledge and sea-ice thickness monitoring technology to co-produce community sea-ice maps and safe-travel decision support across northern communities.",
+      "creators": [
+        "SmartICE"
+      ],
+      "coverage": {
+        "scope": "nunavut-marine",
+        "area_notes": "Arctic and sub-Arctic sea-ice monitoring communities including Nunavut hamlets."
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "nunavut",
+        "sea-ice",
+        "community",
+        "monitoring",
+        "safety"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "HTTP 200 confirmed directly on smartice.org."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "col-north-agent",
+        "added_date": "2026-12-28"
+      },
+      "collection": "nunavut-open-deep",
+      "collection_name": "Nunavut Open Geospatial, Ice & Heritage Index",
+      "jurisdiction": "NU",
+      "city": "Iqaluit",
+      "category_name": "Sea Ice, Permafrost & Climate Research",
+      "dimension": "environment-climate"
+    },
+    {
+      "id": "sidewalklabs-sumo-web3d",
+      "name": "SUMO-Web3D (Sidewalk Labs)",
+      "category": "simulations",
+      "entry_type": [
+        "simulation",
+        "source-code"
+      ],
+      "url": "https://github.com/sidewalklabs/sumo-web3d",
+      "summary": "Archived Sidewalk Labs open-source tool providing real-time Three.js 3D browser visualization for any Eclipse SUMO traffic microsimulation via TraCI and WebSockets; historically influential Toronto urban-tech tooling.",
+      "coverage": {
+        "scope": "global-with-toronto"
+      },
+      "access": "free-open",
+      "status": "archived",
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "github-api",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "github",
+        "added_by": "antigravity-agent",
+        "added_date": "2026-12-28"
+      },
+      "creators": [
+        "Sidewalk Labs"
+      ],
+      "year_published": 2018,
+      "last_updated": "2023-01-25",
+      "license": "EPL-2.0",
+      "open_source": true,
+      "tech_stack": [
+        "Eclipse SUMO",
+        "TraCI",
+        "Python",
+        "TypeScript",
+        "React",
+        "Three.js"
+      ],
+      "key_metrics": "192 GitHub stars as of Dec 2026.",
+      "tags": [
+        "sumo",
+        "traffic",
+        "sidewalk-labs",
+        "threejs",
+        "visualization"
+      ],
+      "collection": "toronto-3d",
+      "collection_name": "Toronto 3D Index",
+      "jurisdiction": "ON",
+      "city": "Toronto",
+      "category_name": "Simulations & Analytical Models",
+      "dimension": "environment-climate"
+    },
+    {
+      "id": "suplex-3d-multiplex",
+      "name": "Suplex (3D Pre-Approved Multiplex Checker)",
+      "category": "simulations",
+      "entry_type": [
+        "web-app",
+        "simulation"
+      ],
+      "url": "https://devpost.com/software/suplex",
+      "summary": "Checks any Toronto residential address against Zoning By-law 569-2013 and the City's four free pre-approved multiplex designs (released Oct 2026), building the street and proposed multiplex on the lot in 3D via Three.js / react-three-fiber.",
+      "coverage": {
+        "scope": "city-of-toronto"
+      },
+      "access": "free-open",
+      "status": "research-prototype",
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "search-snippet",
+        "confidence": "high",
+        "notes": "Featured in City of Toronto Open Data Gallery; hackathon prototype seeking permanent public hosting per Devpost page."
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "antigravity-agent",
+        "added_date": "2026-12-28"
+      },
+      "creators": [
+        "Andrew Li",
+        "Yuvi Jain",
+        "Jayden Chen",
+        "Simone Tam"
+      ],
+      "year_published": 2026,
+      "last_updated": "2026-10-17",
+      "tech_stack": [
+        "Python",
+        "Shapely",
+        "GeoPandas",
+        "FastAPI",
+        "React",
+        "Three.js",
+        "MapLibre GL",
+        "TimescaleDB"
+      ],
+      "data_sources": [
+        "City of Toronto 3D Massing",
+        "Property Boundaries",
+        "Zoning By-law",
+        "Building Permits"
+      ],
+      "key_metrics": "Screened 495,456 Toronto lots (421,204 house lots); <50 ms per address check.",
+      "tags": [
+        "zoning",
+        "multiplex",
+        "housing",
+        "threejs",
+        "civic-tech"
+      ],
+      "collection": "toronto-3d",
+      "collection_name": "Toronto 3D Index",
+      "jurisdiction": "ON",
+      "city": "Toronto",
+      "category_name": "Simulations & Analytical Models",
+      "dimension": "environment-climate"
+    },
+    {
+      "id": "toronto-bike-pulse",
+      "name": "Toronto Bike Pulse",
+      "category": "simulations",
+      "entry_type": [
+        "web-app",
+        "simulation",
+        "source-code"
+      ],
+      "url": "https://blairz.ca/pulse/",
+      "summary": "Animated spatial visualization showing every Bike Share Toronto station filling and emptying throughout a typical week of 2025.",
+      "coverage": {
+        "scope": "city-of-toronto"
+      },
+      "access": "free-open",
+      "status": "active",
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "github-api",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "github",
+        "added_by": "antigravity-agent",
+        "added_date": "2026-12-28"
+      },
+      "creators": [
+        "Blair Zasitko"
+      ],
+      "repo_url": "https://github.com/datumsOG/toronto-bike-pulse",
+      "year_published": 2026,
+      "last_updated": "2026-10-13",
+      "license": "MIT",
+      "open_source": true,
+      "data_sources": [
+        "Bike Share Toronto"
+      ],
+      "tags": [
+        "bike-share",
+        "cycling",
+        "mobility",
+        "time-series"
+      ],
+      "collection": "toronto-3d",
+      "collection_name": "Toronto 3D Index",
+      "jurisdiction": "ON",
+      "city": "Toronto",
+      "category_name": "Simulations & Analytical Models",
+      "dimension": "environment-climate"
+    },
+    {
+      "id": "toronto-shadow-mapper",
+      "name": "Toronto Shadow Mapper (158 Neighbourhoods)",
+      "category": "simulations",
+      "entry_type": [
+        "web-app",
+        "simulation",
+        "source-code"
+      ],
+      "url": "https://github.com/prashkan/city-shade-mapper",
+      "summary": "Client-side deck.gl web app animating how building and tree-canopy shadows sweep across any of Toronto's 158 official neighbourhoods throughout the day using pybdshadow and Meta/WRI canopy rasters.",
+      "coverage": {
+        "scope": "city-of-toronto"
+      },
+      "access": "source-build-only",
+      "status": "active",
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "github-api",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "github",
+        "added_by": "antigravity-agent",
+        "added_date": "2026-12-28"
+      },
+      "creators": [
+        "prashkan"
+      ],
+      "year_published": 2026,
+      "last_updated": "2026-07-01",
+      "open_source": true,
+      "tech_stack": [
+        "deck.gl",
+        "pybdshadow",
+        "Python"
+      ],
+      "data_sources": [
+        "City of Toronto neighbourhood boundaries",
+        "Meta/WRI tree canopy raster"
+      ],
+      "key_metrics": "Covers all 158 official City of Toronto neighbourhoods (default: Fort York–Liberty Village).",
+      "tags": [
+        "shadows",
+        "shade",
+        "deckgl",
+        "tree-canopy",
+        "neighbourhoods"
+      ],
+      "notes": "Forked from prashkan/city-shade-router (Chennai pilot), keeping the shadow engine while replacing routing with animated shade playback.",
+      "collection": "toronto-3d",
+      "collection_name": "Toronto 3D Index",
+      "jurisdiction": "ON",
+      "city": "Toronto",
+      "category_name": "Simulations & Analytical Models",
+      "dimension": "environment-climate"
+    },
+    {
+      "id": "toronto-sumo-networks",
+      "name": "TorontoSUMONetworks",
+      "category": "simulations",
+      "entry_type": [
+        "simulation",
+        "source-code",
+        "dataset"
+      ],
+      "url": "https://github.com/Jahandad-Baloch/TorontoSUMONetworks",
+      "summary": "Open-source Eclipse SUMO traffic simulation framework for Toronto (2024 Toronto Open Data Award Student Winner), converting municipal Centreline, traffic counts, and GTFS transit feeds into configurable multimodal networks for MARL and signal-control research.",
+      "coverage": {
+        "scope": "city-of-toronto"
+      },
+      "access": "free-open",
+      "status": "active",
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "github-api",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "github",
+        "added_by": "antigravity-agent",
+        "added_date": "2026-12-28"
+      },
+      "creators": [
+        "Jahandad Baloch"
+      ],
+      "year_published": 2024,
+      "last_updated": "2026-09-18",
+      "license": "MIT",
+      "open_source": true,
+      "tech_stack": [
+        "Python",
+        "Eclipse SUMO"
+      ],
+      "data_sources": [
+        "City of Toronto Centreline (TCL)",
+        "Traffic Volumes",
+        "TTC GTFS"
+      ],
+      "key_metrics": "2024 Toronto Open Data Award winner (Student Category); 5 GitHub stars as of Dec 2026.",
+      "tags": [
+        "sumo",
+        "traffic",
+        "signal-control",
+        "marl",
+        "award-winner"
+      ],
+      "collection": "toronto-3d",
+      "collection_name": "Toronto 3D Index",
+      "jurisdiction": "ON",
+      "city": "Toronto",
+      "category_name": "Simulations & Analytical Models",
+      "dimension": "environment-climate"
+    },
+    {
+      "id": "tosts-sumo-scenario",
+      "name": "ToSTS (Toronto SUMO Traffic Scenario)",
+      "category": "simulations",
+      "entry_type": [
+        "simulation",
+        "source-code",
+        "dataset"
+      ],
+      "url": "https://github.com/d-hasan/ToSTS",
+      "summary": "Open GitHub repository providing a ready-to-adapt SUMO traffic simulation scenario for Toronto.",
+      "coverage": {
+        "scope": "city-of-toronto"
+      },
+      "access": "free-open",
+      "status": "static-snapshot",
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "github-api",
+        "confidence": "medium"
+      },
+      "provenance": {
+        "discovered_via": "github",
+        "added_by": "antigravity-agent",
+        "added_date": "2026-12-28"
+      },
+      "creators": [
+        "d-hasan"
+      ],
+      "last_updated": "2020-11-16",
+      "open_source": true,
+      "tech_stack": [
+        "Eclipse SUMO"
+      ],
+      "tags": [
+        "sumo",
+        "traffic",
+        "scenario"
+      ],
+      "collection": "toronto-3d",
+      "collection_name": "Toronto 3D Index",
+      "jurisdiction": "ON",
+      "city": "Toronto",
+      "category_name": "Simulations & Analytical Models",
+      "dimension": "environment-climate"
+    },
+    {
+      "id": "upei-applied-climate-adaptation",
+      "name": "UPEI Applied Climate Change & Adaptation",
+      "category": "coastal-climate-risk",
+      "entry_type": [
+        "platform",
+        "document"
+      ],
+      "url": "https://www.upei.ca/programs/applied-climate-change-and-adaptation",
+      "summary": "University of Prince Edward Island program page connected with coastal erosion monitoring, drone mapping, and climate resilience research on PEI.",
+      "creators": [
+        "University of Prince Edward Island"
+      ],
+      "coverage": {
+        "scope": "pei-provincial"
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "upei",
+        "climate-adaptation",
+        "coastal",
+        "academic",
+        "pei"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "academic",
+        "added_by": "antigravity-agent",
+        "added_date": "2026-12-28"
+      },
+      "collection": "pei-open-deep",
+      "collection_name": "Prince Edward Island Open & Coastal Index",
+      "jurisdiction": "PE",
+      "city": "Charlottetown",
+      "category_name": "Coastal Erosion, Watersheds & Climate Risk",
+      "dimension": "environment-climate"
+    },
+    {
+      "id": "ville-de-montreal-ilots-de-chaleur",
+      "name": "Ville de Montréal — Îlots de chaleur",
+      "category": "simulations",
+      "entry_type": [
+        "dataset"
+      ],
+      "url": "https://www.donneesquebec.ca/recherche/dataset/vmtl-ilots-de-chaleur",
+      "related_urls": [
+        {
+          "label": "Ville de Montréal Open Data Portal",
+          "url": "https://donnees.montreal.ca/dataset/ilots-de-chaleur"
+        }
+      ],
+      "summary": "Municipal urban heat-island dataset mapping surface temperature anomaly polygons and thermal imagery layers used to guide greening priorities under Montréal's Plan climat 2020–2030.",
+      "creators": [
+        "Ville de Montréal"
+      ],
+      "last_updated": "2026-12-10",
+      "coverage": {
+        "scope": "montreal-island"
+      },
+      "access": "free-open",
+      "status": "active",
+      "license": "CC-BY-4.0",
+      "formats": [
+        "GEOJSON",
+        "GEOTIFF",
+        "SHP"
+      ],
+      "key_metrics": "18 resource files on Données Québec; metadata updated 2026-12-10.",
+      "tags": [
+        "montreal",
+        "urban-heat",
+        "climate",
+        "thermal"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "antigravity-agent",
+        "added_date": "2026-12-28"
+      },
+      "collection": "quebec-montreal-3d",
+      "collection_name": "Québec & Montréal 3D Index",
+      "jurisdiction": "QC",
+      "city": "Montréal",
+      "category_name": "Climate, Flood & Analytical Simulations",
+      "dimension": "environment-climate"
+    },
+    {
+      "id": "wcs-yukon-spatial-data-tool",
+      "name": "WCS Canada Yukon Spatial Data Tool",
+      "category": "environment-climate-permafrost",
+      "entry_type": [
+        "web-app",
+        "dataset"
+      ],
+      "url": "https://ysdt.wcscanada-yukon.databasin.org/",
+      "summary": "Interactive Data Basin mapping tool created by Wildlife Conservation Society Canada to explore ecological regions, conservation areas including Kluane, and traditional territories in Yukon.",
+      "creators": [
+        "Wildlife Conservation Society Canada"
+      ],
+      "coverage": {
+        "scope": "kluane-region",
+        "area_notes": "Yukon ecological regions, conservation areas, and Kluane."
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "yukon",
+        "kluane",
+        "conservation",
+        "ecology",
+        "gis"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "HTTP 200 confirmed directly on Data Basin app."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "col-north-agent",
+        "added_date": "2026-12-28"
+      },
+      "collection": "yukon-open-deep",
+      "collection_name": "Yukon Open Geospatial & Heritage Index",
+      "jurisdiction": "YT",
+      "city": "Whitehorse",
+      "category_name": "Permafrost, Wildfires, Glaciers & Water",
+      "dimension": "environment-climate"
+    },
+    {
+      "id": "winnipeg-river-water-levels",
+      "name": "Winnipeg River Water Levels (Red & Assiniboine)",
+      "category": "flood-hydrology-climate",
+      "entry_type": [
+        "dataset"
+      ],
+      "url": "https://data.winnipeg.ca/Water-and-Waste/River-Water-Levels/tgrf-v2zc",
+      "summary": "City of Winnipeg open dataset tracking water levels on the Assiniboine and Red Rivers at monitoring stations across Winnipeg in James Avenue Datum feet, geodetic feet, and geodetic metres.",
+      "creators": [
+        "City of Winnipeg — Water and Waste Department"
+      ],
+      "last_updated": "2026-12-29",
+      "coverage": {
+        "scope": "winnipeg-city"
+      },
+      "access": "free-open",
+      "status": "active",
+      "license": "Canada Open Government Licence",
+      "tech_stack": [
+        "Socrata"
+      ],
+      "tags": [
+        "winnipeg",
+        "red-river",
+        "assiniboine-river",
+        "hydrology",
+        "flooding"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "Verified HTTP 200 page and Socrata metadata API for dataset tgrf-v2zc."
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "col-prairies",
+        "added_date": "2026-12-28"
+      },
+      "collection": "manitoba-winnipeg-3d",
+      "collection_name": "Manitoba & Winnipeg 3D, Geospatial & Heritage Index",
+      "jurisdiction": "MB",
+      "city": "Winnipeg",
+      "category_name": "Red River Flood, Hydrology & Climate",
+      "dimension": "environment-climate"
+    },
+    {
+      "id": "saskatchewan-wsa-flood-mapping",
+      "name": "WSA Flood Mapping Program",
+      "category": "hydrology-flood-soils",
+      "entry_type": [
+        "platform",
+        "document"
+      ],
+      "url": "https://wsask.ca/irrigation-development/programs-and-funding/flood-mapping-program/",
+      "summary": "Provincial flood hazard identification and mapping program documenting flood risk studies and water-level planning across Saskatchewan communities.",
+      "creators": [
+        "Saskatchewan Water Security Agency"
+      ],
+      "coverage": {
+        "scope": "saskatchewan-provincial"
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "saskatchewan",
+        "flooding",
+        "flood-mapping",
+        "hydrology",
+        "resilience"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "Verified HTTP 200 redirect from /water-info/flood-mapping/ to the live flood mapping program page."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "col-prairies",
+        "added_date": "2026-12-28"
+      },
+      "collection": "saskatchewan-open-deep",
+      "collection_name": "Saskatchewan Open Geospatial & Heritage Index",
+      "jurisdiction": "SK",
+      "city": "Regina",
+      "category_name": "Hydrology, Flood Mapping & Agricultural Soils",
+      "dimension": "environment-climate"
+    },
+    {
+      "id": "yukon-permafrost-data",
+      "name": "Yukon Permafrost Data & Geotechnical Portal",
+      "category": "environment-climate-permafrost",
+      "entry_type": [
+        "dataset",
+        "web-app"
+      ],
+      "url": "https://yukon.ca/en/science-and-natural-resources/geology/access-yukon-permafrost-data",
+      "summary": "Official Government of Yukon entry point for the Yukon Permafrost Database, ground temperature records, geotechnical borehole reports, and permafrost probability modelling.",
+      "creators": [
+        "Yukon Geological Survey"
+      ],
+      "coverage": {
+        "scope": "yukon-territorial",
+        "area_notes": "Territory-wide permafrost monitoring sites and community hazard studies."
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "yukon",
+        "permafrost",
+        "climate",
+        "geotechnical",
+        "database"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "search-snippet",
+        "confidence": "high",
+        "notes": "Official yukon.ca URL confirmed in search results; automated HTTP GET returned 403 WAF."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "col-north-agent",
+        "added_date": "2026-12-28"
+      },
+      "collection": "yukon-open-deep",
+      "collection_name": "Yukon Open Geospatial & Heritage Index",
+      "jurisdiction": "YT",
+      "city": "Whitehorse",
+      "category_name": "Permafrost, Wildfires, Glaciers & Water",
+      "dimension": "environment-climate"
+    },
+    {
+      "id": "yukon-snow-surveys-water-supply",
+      "name": "Yukon Snow Surveys & Water Supply Forecasts",
+      "category": "environment-climate-permafrost",
+      "entry_type": [
+        "dataset",
+        "document"
+      ],
+      "url": "https://yukon.ca/en/science-and-natural-resources/water/snow-surveys-and-water-supply-forecasts",
+      "summary": "Territorial hydrology program providing seasonal snowpack survey measurements, basin water supply forecasts, and flood preparedness guidance across Yukon watersheds.",
+      "creators": [
+        "Government of Yukon — Water Resources"
+      ],
+      "coverage": {
+        "scope": "yukon-territorial",
+        "area_notes": "Major Yukon watersheds and snow monitoring stations."
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "yukon",
+        "hydrology",
+        "snow-survey",
+        "water",
+        "flood"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "search-snippet",
+        "confidence": "high",
+        "notes": "Canonical redirect target verified during HTTP probe; returned 403 WAF to automated client."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "col-north-agent",
+        "added_date": "2026-12-28"
+      },
+      "collection": "yukon-open-deep",
+      "collection_name": "Yukon Open Geospatial & Heritage Index",
+      "jurisdiction": "YT",
+      "city": "Whitehorse",
+      "category_name": "Permafrost, Wildfires, Glaciers & Water",
+      "dimension": "environment-climate"
+    },
+    {
+      "id": "yukon-wildfires-hub",
+      "name": "Yukon Wildfires Hub",
+      "category": "environment-climate-permafrost",
+      "entry_type": [
+        "platform",
+        "web-app"
+      ],
+      "url": "https://wildfires.service.yukon.ca/",
+      "summary": "Official ArcGIS Hub operated by Yukon Wildland Fire Management hosting active wildfire dashboards, spatial applications, fire danger ratings, and seasonal wildfire information.",
+      "creators": [
+        "Government of Yukon — Wildland Fire Management"
+      ],
+      "coverage": {
+        "scope": "yukon-territorial",
+        "area_notes": "Territory-wide wildfire monitoring and fire management zones."
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "yukon",
+        "wildfire",
+        "emergency",
+        "arcgis",
+        "monitoring"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "HTTP 200 confirmed directly; displayed Off-Season Wildfires Hub title during December 2026 check."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "col-north-agent",
+        "added_date": "2026-12-28"
+      },
+      "collection": "yukon-open-deep",
+      "collection_name": "Yukon Open Geospatial & Heritage Index",
+      "jurisdiction": "YT",
+      "city": "Whitehorse",
+      "category_name": "Permafrost, Wildfires, Glaciers & Water",
+      "dimension": "environment-climate"
+    }
+  ]
+}

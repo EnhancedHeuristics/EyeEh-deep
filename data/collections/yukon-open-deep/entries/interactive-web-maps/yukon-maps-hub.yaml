@@ -1,0 +1,31 @@
+id: yukon-maps-hub
+name: Government of Yukon ArcGIS Maps Hub
+category: interactive-web-maps
+entry_type:
+- platform
+- web-app
+url: https://yukon.maps.arcgis.com/home/index.html
+summary: Government of Yukon ArcGIS Online portal hosting interactive web maps, story maps, thematic layers,
+  and public geospatial applications across territory departments.
+creators:
+- Government of Yukon
+coverage:
+  scope: yukon-territorial
+  area_notes: Territory-wide web mapping services and departmental dashboards.
+access: free-open
+status: active
+tags:
+- yukon
+- arcgis
+- web-maps
+- gis
+- portal
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+  notes: HTTP 200 confirmed directly on ArcGIS Online portal home.
+provenance:
+  discovered_via: web-search
+  added_by: col-north-agent
+  added_date: '2026-12-28'

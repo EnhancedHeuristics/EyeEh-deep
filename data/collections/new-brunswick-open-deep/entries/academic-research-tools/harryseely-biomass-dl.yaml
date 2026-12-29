@@ -1,0 +1,36 @@
+id: harryseely-biomass-dl
+name: Biomass-DL (New Brunswick Point Cloud Biomass Estimation)
+category: academic-research-tools
+entry_type:
+- source-code
+- point-cloud
+- research-paper
+url: https://github.com/harryseely/Biomass-DL
+summary: Open-source Python repository applying point cloud deep learning to estimate forest aboveground
+  biomass using spatial data in New Brunswick, Canada.
+creators:
+- harryseely
+last_updated: '2024-02-23'
+coverage:
+  scope: new-brunswick-provincial
+access: free-open
+status: active
+license: MIT License
+open_source: true
+tech_stack:
+- Python
+key_metrics: 11 GitHub stars as of 2026-12-28.
+tags:
+- point-cloud
+- lidar
+- forestry
+- deep-learning
+- python
+last_verified: '2026-12-28'
+verification:
+  method: github-api
+  confidence: high
+provenance:
+  discovered_via: github
+  added_by: antigravity-agent
+  added_date: '2026-12-28'

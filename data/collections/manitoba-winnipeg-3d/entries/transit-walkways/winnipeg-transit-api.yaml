@@ -1,0 +1,29 @@
+id: winnipeg-transit-api
+name: Winnipeg Transit Open Data Web Service (API)
+category: transit-walkways
+entry_type:
+  - platform
+  - api-tiles
+url: https://api.winnipegtransit.com/
+summary: Official developer API portal providing real-time stop schedules, route information, trip planning, and service advisories for Winnipeg Transit.
+creators:
+  - City of Winnipeg — Winnipeg Transit
+coverage:
+  scope: winnipeg-city
+access: free-open
+status: active
+tags:
+  - winnipeg
+  - transit
+  - api
+  - real-time
+  - civic-tech
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+  notes: Verified HTTP 200 title 'Open Data Web Service'.
+provenance:
+  discovered_via: open-data-portal
+  added_by: col-prairies
+  added_date: '2026-12-28'

@@ -1,0 +1,29 @@
+id: calgary-model-railway-society
+name: The Calgary Model Railway Society (CMRS)
+category: physical-scale-models
+entry_type:
+- physical-model
+- platform
+url: https://www.calgarymodelrailway.ca/
+summary: Community organization connecting model railway clubs, layouts, and public miniature exhibitions
+  across Calgary and southern Alberta.
+creators:
+- Calgary Model Railway Society
+coverage:
+  scope: city-of-calgary
+access: in-person-ticketed
+status: active
+tags:
+- model-railway
+- calgary
+- miniatures
+- physical-model
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+  notes: HTTP 200 verified at calgarymodelrailway.ca.
+provenance:
+  discovered_via: web-search
+  added_by: antigravity-agent
+  added_date: '2026-12-28'

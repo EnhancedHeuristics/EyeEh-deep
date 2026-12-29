@@ -1,0 +1,28 @@
+id: fredericton-transit
+name: Fredericton Transit Service Hub
+category: civic-transit-infrastructure
+entry_type:
+- platform
+- document
+url: https://www.fredericton.ca/resident-services/fredericton-transit
+summary: Official City of Fredericton public transit portal providing bus route maps, schedules, fare
+  information, and service updates.
+creators:
+- City of Fredericton — Fredericton Transit
+coverage:
+  scope: fredericton
+access: free-open
+status: active
+tags:
+- fredericton
+- transit
+- bus
+- mobility
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+provenance:
+  discovered_via: web-search
+  added_by: antigravity-agent
+  added_date: '2026-12-28'

@@ -1,0 +1,37 @@
+id: inspq-ilots-de-chaleur-urbains
+name: INSPQ — Îlots de chaleur et de fraîcheur urbains (2020–2022)
+category: simulations
+entry_type:
+- dataset
+url: https://www.donneesquebec.ca/recherche/dataset/ilots-de-chaleur-fraicheur-urbains-et-ecarts-de-temperature-relatifs-2020-2022
+summary: Provincial urban heat- and cool-island mapping dataset by the Institut national de santé publique du Québec (INSPQ) detailing relative surface temperature anomalies and intensity indices across Québec urban areas.
+creators:
+- Institut national de santé publique du Québec (INSPQ)
+year_published: "2020-2022"
+last_updated: "2026-07-24"
+coverage:
+  scope: quebec-provincial
+access: free-open
+status: active
+license: CC-BY-4.0
+formats:
+- GEOTIFF
+- GPKG
+- SHP
+- HTML
+- PDF
+key_metrics: 17 resource files on Données Québec; metadata updated 2026-07-24.
+tags:
+- quebec
+- inspq
+- urban-heat
+- climate
+- public-health
+last_verified: "2026-12-28"
+verification:
+  method: fetched-page
+  confidence: high
+provenance:
+  discovered_via: open-data-portal
+  added_by: antigravity-agent
+  added_date: "2026-12-28"

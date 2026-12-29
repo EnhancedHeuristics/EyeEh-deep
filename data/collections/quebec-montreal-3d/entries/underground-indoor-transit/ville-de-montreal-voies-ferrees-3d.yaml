@@ -1,0 +1,33 @@
+id: ville-de-montreal-voies-ferrees-3d
+name: Ville de Montréal — Voies ferrées 3D
+category: underground-indoor-transit
+entry_type:
+- dataset
+url: https://www.donneesquebec.ca/recherche/dataset/vmtl-voies-ferrees-3d
+summary: Official 3D railway line geometry layer for the City of Montréal published in GeoPackage and Shapefile formats supporting rail corridor modeling and urban digital twins.
+creators:
+- Ville de Montréal
+last_updated: "2026-08-27"
+coverage:
+  scope: montreal-island
+access: free-open
+status: active
+license: CC-BY-4.0
+formats:
+- GPKG
+- SHP
+key_metrics: 2 resource files on Données Québec; metadata updated 2026-08-27.
+tags:
+- montreal
+- rail
+- 3d
+- open-data
+- transit
+last_verified: "2026-12-28"
+verification:
+  method: fetched-page
+  confidence: high
+provenance:
+  discovered_via: open-data-portal
+  added_by: antigravity-agent
+  added_date: "2026-12-28"

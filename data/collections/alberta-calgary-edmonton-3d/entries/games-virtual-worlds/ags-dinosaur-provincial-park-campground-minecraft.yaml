@@ -1,0 +1,29 @@
+id: ags-dinosaur-provincial-park-campground-minecraft
+name: AGS Dinosaur Provincial Park Campground in Minecraft
+category: games-virtual-worlds
+entry_type:
+- game-world
+- dataset
+url: https://ags.aer.ca/public-geoscience/dinosaur-provincial-park-campground-minecraft
+summary: Interactive Minecraft world built by the Alberta Geological Survey bringing the Dinosaur Provincial
+  Park campground and underlying badlands formations into block scale for exploring dinosaur bone beds.
+creators:
+- Alberta Geological Survey
+coverage:
+  scope: badlands-dinosaur-park
+access: free-open
+status: active
+tags:
+- minecraft
+- dinosaur-park
+- geology
+- alberta
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+  notes: HTTP 200 verified at ags.aer.ca.
+provenance:
+  discovered_via: open-data-portal
+  added_by: antigravity-agent
+  added_date: '2026-12-28'

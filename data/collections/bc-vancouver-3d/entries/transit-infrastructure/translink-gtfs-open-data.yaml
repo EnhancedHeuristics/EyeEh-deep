@@ -1,0 +1,32 @@
+id: translink-gtfs-open-data
+name: TransLink GTFS Static Open Data
+category: transit-infrastructure
+entry_type:
+- dataset
+url: https://www.translink.ca/about-us/doing-business-with-translink/app-developer-resources/gtfs/gtfs-data
+summary: Official Metro Vancouver transit authority portal distributing weekly General Transit Feed Specification
+  (GTFS) static data for SkyTrain, SeaBus, West Coast Express, and bus networks.
+creators:
+- TransLink
+coverage:
+  scope: metro-vancouver
+access: free-open
+status: active
+formats:
+- GTFS
+- CSV
+- ZIP
+tags:
+- translink
+- gtfs
+- skytrain
+- transit
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+  notes: HTTP 200 verified at translink.ca.
+provenance:
+  discovered_via: open-data-portal
+  added_by: antigravity-agent
+  added_date: '2026-12-28'

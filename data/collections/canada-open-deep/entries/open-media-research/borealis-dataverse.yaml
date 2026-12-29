@@ -1,0 +1,30 @@
+id: borealis-dataverse
+name: 'Borealis: The Canadian Dataverse Repository'
+category: open-media-research
+entry_type:
+  - platform
+  - dataset
+  - archive
+url: https://borealisdata.ca/
+summary: Bilingual multidisciplinary research data repository supported by Canadian university libraries and the Digital Research Alliance of Canada, hosting open GIS datasets, historical maps, and spatial research outputs with DOIs.
+creators:
+  - Scholars Portal & Digital Research Alliance of Canada
+coverage:
+  scope: pan-canadian
+access: free-open
+status: active
+tags:
+  - borealis
+  - dataverse
+  - research-data
+  - geospatial
+  - doi
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+  notes: Verified HTTP 200 via direct GET check.
+provenance:
+  discovered_via: web-search
+  added_by: col-national-on
+  added_date: '2026-12-28'

@@ -1,0 +1,34 @@
+id: nsgi-elevation-rest
+name: NSGI Elevation ArcGIS REST Services
+category: official-open-data
+entry_type:
+- api-tiles
+- dataset
+url: https://nsgiwa.novascotia.ca/arcgis/rest/services/ELEV/
+related_urls:
+- label: NSGI REST Services Root
+  url: https://nsgiwa.novascotia.ca/arcgis/rest/services/
+summary: Public ArcGIS REST services folder hosted by Nova Scotia Geographic Information serving elevation
+  map and raster layers for GIS clients.
+creators:
+- Government of Nova Scotia — NSGI
+coverage:
+  scope: nova-scotia-provincial
+access: free-open
+status: active
+formats:
+- ArcGIS REST
+tags:
+- elevation
+- arcgis
+- rest
+- api
+- nsgi
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+provenance:
+  discovered_via: open-data-portal
+  added_by: antigravity-agent
+  added_date: '2026-12-28'

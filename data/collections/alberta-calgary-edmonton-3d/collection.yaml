@@ -1,0 +1,33 @@
+id: alberta-calgary-edmonton-3d
+name: Alberta, Calgary & Edmonton 3D Index
+name_fr: Index 3D de l'Alberta, Calgary et Edmonton
+summary: Curated, schema-validated index of 3D building models, LiDAR datasets, Plus 15 skywalk layers, geological and paleontological 3D assets, flood hazard maps, printable miniatures, and virtual worlds across Calgary, Edmonton, Banff, Dinosaur Provincial Park, and Alberta.
+summary_fr: Répertoire organisé et validé par schéma de modèles de bâtiments 3D, jeux LiDAR, couches du réseau Plus 15, actifs géologiques et paléontologiques 3D, cartes de zones inondables, miniatures imprimables et mondes virtuels à Calgary, Edmonton, Banff, au parc provincial Dinosaur et en Alberta.
+jurisdiction: 'AB'
+city: Calgary
+dimensions:
+  - 3d-spatial
+  - geospatial-maps
+  - civic-transit
+  - heritage-archives
+  - environment-climate
+  - culture-community
+status: active
+coverage_scopes:
+  - city-of-calgary
+  - downtown-calgary
+  - city-of-edmonton
+  - edmonton-river-valley
+  - banff-jasper-rockies
+  - badlands-dinosaur-park
+  - alberta-provincial
+  - landmark-site
+maintainer: TitanHold / EyeEh-deep
+created_date: '2026-12-28'
+tags:
+  - alberta
+  - calgary
+  - edmonton
+  - 3d-models
+  - lidar
+  - geology

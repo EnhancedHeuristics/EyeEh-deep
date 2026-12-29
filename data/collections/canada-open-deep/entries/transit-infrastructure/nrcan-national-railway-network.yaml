@@ -1,0 +1,30 @@
+id: nrcan-national-railway-network
+name: National Railway Network (NRWN) - GeoBase Series
+category: transit-infrastructure
+entry_type:
+  - dataset
+url: https://open.canada.ca/data/en/dataset/ac26807e-a1e8-49fa-87bf-451175a859b8
+summary: Federal GeoBase vector dataset describing Canada's rail infrastructure, including track segments, crossings, stations, junctions, operators, and subdivision identifiers.
+creators:
+  - Natural Resources Canada (NRCan)
+last_updated: '2021-05-19'
+coverage:
+  scope: pan-canadian
+access: free-open
+status: active
+license: Open Government Licence - Canada
+tags:
+  - nrwn
+  - geobase
+  - railway
+  - nrcan
+  - infrastructure
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+  notes: Verified via Open Canada CKAN API and HTTP 200 dataset page.
+provenance:
+  discovered_via: open-data-portal
+  added_by: col-national-on
+  added_date: '2026-12-28'

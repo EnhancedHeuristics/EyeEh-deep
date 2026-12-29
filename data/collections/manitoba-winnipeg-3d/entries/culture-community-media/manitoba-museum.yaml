@@ -1,0 +1,28 @@
+id: manitoba-museum
+name: The Manitoba Museum
+category: culture-community-media
+entry_type:
+  - platform
+url: https://manitobamuseum.ca/
+summary: Provincial museum of history, nature, and science in downtown Winnipeg featuring regional galleries, planetarium programming, and public collections.
+creators:
+  - The Manitoba Museum
+coverage:
+  scope: manitoba-provincial
+access: free-open
+status: active
+tags:
+  - manitoba
+  - winnipeg
+  - museum
+  - culture
+  - history
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+  notes: Verified HTTP 200 live home page.
+provenance:
+  discovered_via: web-search
+  added_by: col-prairies
+  added_date: '2026-12-28'

@@ -1,0 +1,34 @@
+id: ville-de-quebec-empreintes-batiments
+name: Ville de Québec — Empreintes des bâtiments
+category: official-open-data
+city: Québec
+entry_type:
+- dataset
+url: https://www.donneesquebec.ca/recherche/dataset/empreintes-des-batiments
+summary: Official vector building footprints for the City of Québec in CSV, GeoJSON, and Shapefile formats, commonly extruded with provincial MRNF LiDAR elevation layers to generate 3D city scenes.
+creators:
+- Ville de Québec
+last_updated: "2026-12-06"
+coverage:
+  scope: quebec-city
+access: free-open
+status: active
+license: CC-BY-4.0
+formats:
+- CSV
+- GEOJSON
+- SHP
+key_metrics: 3 resource files on Données Québec; metadata updated 2026-12-06.
+tags:
+- quebec-city
+- buildings
+- footprints
+- open-data
+last_verified: "2026-12-28"
+verification:
+  method: fetched-page
+  confidence: high
+provenance:
+  discovered_via: open-data-portal
+  added_by: antigravity-agent
+  added_date: "2026-12-28"

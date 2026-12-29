@@ -1,0 +1,33 @@
+id: nrcan-canadian-geographical-names
+name: Canadian Geographical Names (CGN)
+category: national-geospatial
+entry_type:
+  - dataset
+url: https://open.canada.ca/data/en/dataset/e27c6eba-3c5d-4051-9db2-082dc6411c2c
+summary: Authoritative national database of official geographical and place names, populated places, administrative areas, and terrain features approved by the Geographical Names Board of Canada.
+creators:
+  - Natural Resources Canada (GNBC / CCMEO)
+coverage:
+  scope: pan-canadian
+access: free-open
+status: active
+license: Open Government Licence - Canada
+formats:
+  - CSV
+  - Shapefile
+  - KML
+tags:
+  - nrcan
+  - cgndb
+  - toponymy
+  - place-names
+  - vector
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+  notes: Verified HTTP 200 via direct GET check.
+provenance:
+  discovered_via: open-data-portal
+  added_by: col-national-on
+  added_date: '2026-12-28'

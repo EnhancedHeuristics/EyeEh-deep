@@ -1,0 +1,31 @@
+id: burnaby-digital-twin
+name: Burnaby Digital Twin Research Platform
+category: digital-twins
+city: Burnaby
+entry_type:
+- digital-twin
+- platform
+- research-paper
+url: https://burnabydigitaltwin.ca/
+summary: Applied AI research platform in British Columbia exploring community digital twins, explainable
+  AI, geospatial intelligence, scenario simulation, and decision support using real-world Burnaby data.
+creators:
+- Burnaby Digital Twin
+coverage:
+  scope: metro-vancouver
+access: free-open
+status: research-prototype
+tags:
+- digital-twin
+- burnaby
+- ai
+- simulation
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+  notes: HTTP 200 verified; meta description and page content checked.
+provenance:
+  discovered_via: web-search
+  added_by: antigravity-agent
+  added_date: '2026-12-28'

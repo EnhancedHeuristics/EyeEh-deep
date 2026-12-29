@@ -1,0 +1,33 @@
+id: arctic-corridors-research-project
+name: Arctic Corridors Research Project
+category: interactive-web-maps
+entry_type:
+- web-app
+- dataset
+- research-paper
+url: https://www.arcticcorridors.ca/
+summary: Research portal hosting interactive maps, shipping trend visualizations, culturally significant
+  marine areas, downloadable maps and charts, and translated community reports across the Canadian Arctic.
+creators:
+- Arctic Corridors Research Project
+coverage:
+  scope: nunavut-marine
+  area_notes: Northern shipping corridors and coastal Inuit communities in Nunavut.
+access: free-open
+status: active
+tags:
+- nunavut
+- marine
+- shipping
+- corridors
+- interactive-map
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+  notes: HTTP 200 confirmed directly with Interactive Maps, Download Maps & Charts, and Translated Community
+    Reports.
+provenance:
+  discovered_via: web-search
+  added_by: col-north-agent
+  added_date: '2026-12-28'

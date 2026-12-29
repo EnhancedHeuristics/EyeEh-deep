@@ -280,6 +280,10 @@
     margin-block-start: 2rem;
   }
 
+  .section-block-tight {
+    margin-block-start: 1rem;
+  }
+
   .section-header-row {
     display: flex;
     flex-wrap: wrap;
@@ -287,6 +291,12 @@
     align-items: center;
     gap: 0.75rem;
     margin-block-end: 0.75rem;
+  }
+
+  .banner-actions-inline {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.45rem;
   }
 
   .kpi-strip {
@@ -404,11 +414,11 @@
     display: inline-flex;
     align-items: center;
     min-block-size: 32px;
-    padding: 0.32rem 0.65rem;
+    padding: 0.28rem 0.52rem;
     border-radius: var(--radius-sm);
     color: var(--fg-secondary);
     text-decoration: none;
-    font-size: 0.9rem;
+    font-size: 0.86rem;
     font-weight: 500;
   }
 
@@ -584,6 +594,12 @@
     color: var(--ok-fg);
   }
 
+  .badge-col {
+    background: var(--surface);
+    border-color: var(--border-strong);
+    color: var(--fg);
+  }
+
   .meta-grid {
     display: grid;
     grid-template-columns: repeat(2, minmax(0, 1fr));
@@ -713,6 +729,54 @@
   .btn-secondary:hover:not(:disabled) {
     background: var(--surface-hover);
     color: var(--fg);
+  }
+
+  .btn:disabled {
+    opacity: 0.55;
+    cursor: not-allowed;
+  }
+
+  .explorer-toolbar {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0.65rem 1rem;
+    margin-block-start: 0.75rem;
+  }
+
+  .explorer-toolbar .hint-line {
+    margin: 0;
+  }
+
+  .export-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.45rem;
+  }
+
+  .pagination-bar {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: center;
+    gap: 0.65rem;
+    margin-block-start: 1.25rem;
+  }
+
+  .data-table th.num-col,
+  .data-table td.num-col {
+    text-align: end;
+    font-variant-numeric: tabular-nums;
+    white-space: nowrap;
+  }
+
+  .data-table tfoot th,
+  .data-table tfoot td {
+    background: var(--surface-subtle);
+    font-weight: 700;
+    border-block-start: 2px solid var(--border-strong);
+    border-block-end: none;
   }
 
   /* Canada 14-Jurisdiction Tile Cartogram */

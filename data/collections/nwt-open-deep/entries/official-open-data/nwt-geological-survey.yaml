@@ -1,0 +1,31 @@
+id: nwt-geological-survey
+name: Northwest Territories Geological Survey (NTGS)
+category: official-open-data
+entry_type:
+- platform
+- dataset
+url: https://www.nwtgeoscience.ca/
+summary: Authoritative territorial geoscience portal providing geological maps, mineral exploration assessment
+  reports, surficial geology, and northern permafrost research publications.
+creators:
+- Northwest Territories Geological Survey
+coverage:
+  scope: nwt-territorial
+  area_notes: Territory-wide geology, mineral resources, and permafrost science.
+access: free-open
+status: active
+tags:
+- nwt
+- geology
+- permafrost
+- geoscience
+- maps
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+  notes: HTTP 200 confirmed directly on NTGS portal.
+provenance:
+  discovered_via: web-search
+  added_by: col-north-agent
+  added_date: '2026-12-28'

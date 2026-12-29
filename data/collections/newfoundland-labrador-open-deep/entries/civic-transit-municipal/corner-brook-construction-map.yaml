@@ -1,0 +1,28 @@
+id: corner-brook-construction-map
+name: City of Corner Brook Construction Map
+category: civic-transit-municipal
+city: Corner Brook
+entry_type:
+- web-app
+url: https://www.cornerbrook.com/construction-map/
+summary: Official City of Corner Brook municipal map showing active infrastructure, street, and construction
+  project locations.
+creators:
+- City of Corner Brook
+coverage:
+  scope: corner-brook
+access: free-open
+status: active
+tags:
+- corner-brook
+- construction
+- infrastructure
+- map
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+provenance:
+  discovered_via: web-search
+  added_by: antigravity-agent
+  added_date: '2026-12-28'

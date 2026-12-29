@@ -1,0 +1,31 @@
+id: pei-open-deep
+name: Prince Edward Island Open & Coastal Index
+name_fr: Index ouvert et côtier de l'Île-du-Prince-Édouard
+summary: Curated index of Prince Edward Island Open Data, provincial ArcGIS REST services, CHRIS climate
+  hazard and flood risk mapping, UPEI climate adaptation programs, Charlottetown GIS and T3 Transit, Confederation
+  Bridge, historical maps, and open-source PEI tools.
+summary_fr: Répertoire des données ouvertes de l'Île-du-Prince-Édouard, services REST ArcGIS provinciaux,
+  système CHRIS d'aléas climatiques, programmes d'adaptation UPEI, cartes de Charlottetown, transport
+  T3, pont de la Confédération, cartes historiques et outils libres.
+jurisdiction: PE
+city: Charlottetown
+dimensions:
+- geospatial-maps
+- civic-transit
+- heritage-archives
+- environment-climate
+status: active
+coverage_scopes:
+- pei-provincial
+- charlottetown
+- northumberland-strait
+maintainer: TitanHold / EyeEh-deep
+roadmap_doc: docs/ROADMAP.md
+created_date: '2026-12-28'
+tags:
+- pei
+- charlottetown
+- coastal-erosion
+- chris
+- upei
+- open-data

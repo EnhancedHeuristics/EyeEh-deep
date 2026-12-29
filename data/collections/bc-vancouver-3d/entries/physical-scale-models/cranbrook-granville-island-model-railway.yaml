@@ -1,0 +1,34 @@
+id: cranbrook-granville-island-model-railway
+name: Cranbrook History Centre O-Gauge Model Railway (ex-Granville Island)
+category: physical-scale-models
+city: Cranbrook
+entry_type:
+- physical-model
+url: https://www.cranbrookhistorycentre.com/exhibit/model-railway/
+summary: World-class floor-to-ceiling O-gauge model railway diorama originally built for Vancouver's former
+  Granville Island Museum and relocated to the Cranbrook History Centre, depicting British Columbia CPR
+  and CNR landscapes.
+creators:
+- Cranbrook History Centre
+- John Keith-King
+- Warren Jones
+coverage:
+  scope: bc-provincial
+  area_notes: Originally built in Vancouver (Granville Island); permanently exhibited in Cranbrook, BC.
+access: in-person-ticketed
+status: active
+key_metrics: Over 80 ft long multi-level layout; approx. 6,000 handcrafted model trees
+tags:
+- model-railway
+- diorama
+- granville-island
+- physical-model
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+  notes: HTTP 200 verified at cranbrookhistorycentre.com/exhibit/model-railway/.
+provenance:
+  discovered_via: web-search
+  added_by: antigravity-agent
+  added_date: '2026-12-28'

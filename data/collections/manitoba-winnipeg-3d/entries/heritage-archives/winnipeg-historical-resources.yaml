@@ -1,0 +1,31 @@
+id: winnipeg-historical-resources
+name: City of Winnipeg Historical Resources Dataset
+category: heritage-archives
+entry_type:
+  - dataset
+url: https://data.winnipeg.ca/City-Planning/Historical-Resources/ptpx-kgiu
+summary: Municipal open dataset cataloging designated and inventory historic properties and buildings in Winnipeg (past, present, and future).
+creators:
+  - City of Winnipeg — City Planning
+last_updated: '2026-12-28'
+coverage:
+  scope: winnipeg-city
+access: free-open
+status: active
+license: Canada Open Government Licence
+tech_stack:
+  - Socrata
+tags:
+  - winnipeg
+  - heritage
+  - historic-buildings
+  - open-data
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+  notes: Verified HTTP 200 page and Socrata metadata API for dataset ptpx-kgiu.
+provenance:
+  discovered_via: open-data-portal
+  added_by: col-prairies
+  added_date: '2026-12-28'

@@ -1,0 +1,31 @@
+id: yukon-permafrost-data
+name: Yukon Permafrost Data & Geotechnical Portal
+category: environment-climate-permafrost
+entry_type:
+- dataset
+- web-app
+url: https://yukon.ca/en/science-and-natural-resources/geology/access-yukon-permafrost-data
+summary: Official Government of Yukon entry point for the Yukon Permafrost Database, ground temperature
+  records, geotechnical borehole reports, and permafrost probability modelling.
+creators:
+- Yukon Geological Survey
+coverage:
+  scope: yukon-territorial
+  area_notes: Territory-wide permafrost monitoring sites and community hazard studies.
+access: free-open
+status: active
+tags:
+- yukon
+- permafrost
+- climate
+- geotechnical
+- database
+last_verified: '2026-12-28'
+verification:
+  method: search-snippet
+  confidence: high
+  notes: Official yukon.ca URL confirmed in search results; automated HTTP GET returned 403 WAF.
+provenance:
+  discovered_via: web-search
+  added_by: col-north-agent
+  added_date: '2026-12-28'

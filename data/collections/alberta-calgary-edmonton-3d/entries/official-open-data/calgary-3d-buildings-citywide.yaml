@@ -1,0 +1,36 @@
+id: calgary-3d-buildings-citywide
+name: City of Calgary 3D Buildings — Citywide
+category: official-open-data
+entry_type:
+- dataset
+- mesh-model
+url: https://data.calgary.ca/Base-Maps/3D-Buildings-Citywide/cchr-krqg
+summary: Citywide LiDAR-derived 3D building dataset covering structures over 16 m² across Calgary (including
+  homes, commercial towers, garages, and Plus 15 elements) modeled with best-fit roof planes.
+creators:
+- City of Calgary
+last_updated: '2026-12-18'
+coverage:
+  scope: city-of-calgary
+access: free-open
+status: active
+formats:
+- FileGDB
+- CAD
+data_sources:
+- City of Calgary aerial LiDAR (2018, 2020 updates)
+key_metrics: NAD83 Alberta 3TM 114W (EPSG:3776); roofs >= 16 m² and features >= 9 m²
+tags:
+- calgary
+- 3d-buildings
+- lidar
+- open-data
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+  notes: Verified via Socrata Catalog API and HTTP 200 page check.
+provenance:
+  discovered_via: open-data-portal
+  added_by: antigravity-agent
+  added_date: '2026-12-28'

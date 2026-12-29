@@ -1,0 +1,35 @@
+id: newfoundland-labrador-open-deep
+name: Newfoundland & Labrador Open & Marine Index
+name_fr: Index ouvert et marin de Terre-Neuve-et-Labrador
+summary: Curated index of Open Data Newfoundland and Labrador, the GeoScience Atlas, Water Resources Portal,
+  St. John's and Corner Brook municipal GIS maps, SmartAtlantic marine observing, Iceberg Finder, Memorial
+  University digital archives, Heritage NL registers, and The Rooms.
+summary_fr: Répertoire des données ouvertes de Terre-Neuve-et-Labrador, l'Atlas géoscientifique, le portail
+  des ressources en eau, les cartes municipales de St. John's et Corner Brook, SmartAtlantic, Iceberg
+  Finder, les archives numériques MUN, Heritage NL et The Rooms.
+jurisdiction: NL
+city: St. John's
+dimensions:
+- geospatial-maps
+- civic-transit
+- heritage-archives
+- environment-climate
+- culture-community
+status: active
+coverage_scopes:
+- nl-provincial
+- st-johns
+- corner-brook
+- gros-morne
+- nl-offshore-marine
+maintainer: TitanHold / EyeEh-deep
+roadmap_doc: docs/ROADMAP.md
+created_date: '2026-12-28'
+tags:
+- newfoundland
+- labrador
+- st-johns
+- corner-brook
+- marine
+- icebergs
+- open-data

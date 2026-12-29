@@ -1,0 +1,29 @@
+id: confederation-bridge
+name: Confederation Bridge Portal
+category: civic-transit-infrastructure
+entry_type:
+- platform
+- web-app
+url: https://www.confederationbridge.com/
+summary: Official portal for the Confederation Bridge crossing linking Prince Edward Island and New Brunswick
+  across the Abegweit Passage with live crossing advisories.
+creators:
+- Strait Crossing Bridge Limited
+coverage:
+  scope: northumberland-strait
+  area_notes: Abegweit Passage between Borden-Carleton (PE) and Cape Jourimain (NB).
+access: free-open
+status: active
+tags:
+- confederation-bridge
+- infrastructure
+- crossing
+- pei
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+provenance:
+  discovered_via: web-search
+  added_by: antigravity-agent
+  added_date: '2026-12-28'

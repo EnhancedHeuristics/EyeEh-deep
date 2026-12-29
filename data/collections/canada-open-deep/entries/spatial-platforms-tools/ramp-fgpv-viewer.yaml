@@ -1,0 +1,32 @@
+id: ramp-fgpv-viewer
+name: RAMP / Federal Geospatial Platform Visualiser (FGPV)
+category: spatial-platforms-tools
+entry_type:
+  - source-code
+  - tool-library
+url: https://github.com/fgpv-vpgf/fgpv-vpgf
+summary: Reusable Accessible Mapping Platform (RAMP), a JavaScript web mapping viewer built by Government of Canada contributors for responsive, WCAG 2.0 AA compliant federal map applications.
+creators:
+  - Government of Canada / FGPV-VPGF Contributors
+last_updated: '2026-12-05'
+coverage:
+  scope: pan-canadian
+access: free-open
+status: active
+open_source: true
+key_metrics: 47 GitHub stars
+tags:
+  - ramp
+  - fgpv
+  - web-mapping
+  - accessibility
+  - javascript
+last_verified: '2026-12-28'
+verification:
+  method: github-api
+  confidence: high
+  notes: Verified via gh api and HTTP 200 repo page.
+provenance:
+  discovered_via: github
+  added_by: col-national-on
+  added_date: '2026-12-28'

@@ -1,0 +1,33 @@
+id: pei-energy-monitor
+name: pei-energy (PEI Energy Generation & Demand Code)
+category: academic-community-tools
+entry_type:
+- source-code
+- tool-library
+url: https://github.com/reinvented/pei-energy
+summary: Open-source PHP code repository for monitoring and distributing electricity generation and demand
+  data for Prince Edward Island.
+creators:
+- reinvented
+last_updated: '2017-10-25'
+coverage:
+  scope: pei-provincial
+access: free-open
+status: active
+open_source: true
+tech_stack:
+- PHP
+key_metrics: 9 GitHub stars as of 2026-12-28.
+tags:
+- pei
+- energy
+- civic-tech
+- php
+last_verified: '2026-12-28'
+verification:
+  method: github-api
+  confidence: high
+provenance:
+  discovered_via: github
+  added_by: antigravity-agent
+  added_date: '2026-12-28'

@@ -1,0 +1,31 @@
+id: fredericton-open-data
+name: City of Fredericton Open Data Portal
+category: official-open-data
+entry_type:
+- platform
+- dataset
+url: https://data-fredericton.opendata.arcgis.com/
+summary: Official ArcGIS Hub open data portal for the City of Fredericton offering municipal GIS layers,
+  planning boundaries, infrastructure datasets, and public web apps.
+creators:
+- City of Fredericton
+coverage:
+  scope: fredericton
+  area_notes: City of Fredericton municipal boundary.
+access: free-open
+status: active
+tech_stack:
+- ArcGIS Hub
+tags:
+- fredericton
+- municipal
+- open-data
+- arcgis
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+provenance:
+  discovered_via: open-data-portal
+  added_by: antigravity-agent
+  added_date: '2026-12-28'

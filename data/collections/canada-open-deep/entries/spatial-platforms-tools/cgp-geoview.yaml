@@ -1,0 +1,32 @@
+id: cgp-geoview
+name: GeoView - Canadian Geospatial Platform Viewer
+category: spatial-platforms-tools
+entry_type:
+  - source-code
+  - tool-library
+url: https://github.com/Canadian-Geospatial-Platform/geoview
+summary: Open-source bilingual web mapping viewer powering the Canadian Geospatial Platform (GEO.ca), supporting OGC web services, vector layers, and accessible map embedding.
+creators:
+  - Canadian Geospatial Platform / NRCan
+last_updated: '2026-12-28'
+coverage:
+  scope: pan-canadian
+access: free-open
+status: active
+open_source: true
+key_metrics: 38 GitHub stars
+tags:
+  - geoview
+  - web-mapping
+  - ogc
+  - bilingual
+  - nrcan
+last_verified: '2026-12-28'
+verification:
+  method: github-api
+  confidence: high
+  notes: Verified via gh api and HTTP 200 repo page.
+provenance:
+  discovered_via: github
+  added_by: col-national-on
+  added_date: '2026-12-28'

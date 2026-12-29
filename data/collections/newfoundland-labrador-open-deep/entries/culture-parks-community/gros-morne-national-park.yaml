@@ -1,0 +1,30 @@
+id: gros-morne-national-park
+name: Gros Morne National Park
+category: culture-parks-community
+city: Rocky Harbour
+entry_type:
+- platform
+- document
+url: https://parks.canada.ca/pn-np/nl/grosmorne
+summary: Official Parks Canada portal for Gros Morne National Park, a UNESCO World Heritage Site on Newfoundland's
+  west coast featuring geology, coastal trails, and visitor maps.
+creators:
+- Parks Canada
+coverage:
+  scope: gros-morne
+access: free-open
+status: active
+tags:
+- gros-morne
+- unesco
+- parks
+- geology
+- newfoundland
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+provenance:
+  discovered_via: web-search
+  added_by: antigravity-agent
+  added_date: '2026-12-28'

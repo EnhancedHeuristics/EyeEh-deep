@@ -1,0 +1,37 @@
+id: arcticecology-iqaluit-lakes
+name: Environmental Change in Two Urban Arctic Lakes (Iqaluit)
+category: environment-climate-permafrost
+entry_type:
+- dataset
+- source-code
+- research-paper
+url: https://github.com/arcticecology/iqaluit
+summary: Open-source research repository documenting environmental change observed in two urban Arctic
+  lakes in Iqaluit, Nunavut, from researchers at Dalhousie University, UNB, and York University.
+creators:
+- Dalhousie University
+- University of New Brunswick
+- York University
+last_updated: '2024-05-02'
+coverage:
+  scope: city-of-iqaluit
+  area_notes: Two urban Arctic lakes in Iqaluit, Nunavut.
+access: free-open
+status: static-snapshot
+license: GPL-3.0
+open_source: true
+tags:
+- iqaluit
+- nunavut
+- lakes
+- ecology
+- github
+last_verified: '2026-12-28'
+verification:
+  method: github-api
+  confidence: high
+  notes: Verified via GitHub API (README, GPL-3.0 license, pushed_at=2024-05-02).
+provenance:
+  discovered_via: github
+  added_by: col-north-agent
+  added_date: '2026-12-28'

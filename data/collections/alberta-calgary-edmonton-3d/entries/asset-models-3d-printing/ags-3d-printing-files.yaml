@@ -1,0 +1,32 @@
+id: ags-3d-printing-files
+name: Alberta Geological Survey 3D Printing Files (STL)
+category: asset-models-3d-printing
+entry_type:
+- 3d-print
+- mesh-model
+url: https://ags.aer.ca/public-geoscience/3d-printing-files
+summary: Free downloadable ZIP archives of STL-format 3D printing files from the Alberta Geological Survey
+  depicting provincial geology and stratigraphy for educational and desktop printing.
+creators:
+- Alberta Geological Survey
+coverage:
+  scope: alberta-provincial
+access: free-open
+status: active
+formats:
+- STL
+- ZIP
+tags:
+- 3d-print
+- stl
+- geology
+- alberta
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+  notes: HTTP 200 verified at ags.aer.ca.
+provenance:
+  discovered_via: open-data-portal
+  added_by: antigravity-agent
+  added_date: '2026-12-28'

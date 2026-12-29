@@ -1,0 +1,34 @@
+id: city-of-regina-open-data
+name: City of Regina Open Data Program
+category: provincial-municipal-gis
+entry_type:
+  - platform
+  - dataset
+url: https://www.regina.ca/city-government/open-data/
+related_urls:
+  - label: Regina OpenData ArcGIS REST Services
+    url: https://opengis.regina.ca/arcgis/rest/services/OpenData
+summary: Official Open Government and Open Data hub for the City of Regina, backed by an ArcGIS REST directory publishing municipal parcels, zoning, roads, sewers, pathways, and transit layers.
+creators:
+  - City of Regina
+coverage:
+  scope: regina-city
+access: free-open
+status: active
+tech_stack:
+  - ArcGIS Server
+key_metrics: 25 published OpenData MapServer services observed in the REST directory.
+tags:
+  - regina
+  - open-data
+  - arcgis
+  - municipal-gis
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+  notes: Verified HTTP 200 on main portal and OpenData ArcGIS REST JSON listing 25 MapServer services.
+provenance:
+  discovered_via: open-data-portal
+  added_by: col-prairies
+  added_date: '2026-12-28'

@@ -1,0 +1,28 @@
+id: fredericton-historic-places
+name: City of Fredericton Local Historic Places Register
+category: heritage-archives
+entry_type:
+- archive
+- document
+url: https://www.fredericton.ca/business-development/heritage/local-historic-places-register
+summary: Official municipal register documenting designated local historic places, architectural heritage
+  sites, and preservation context in Fredericton.
+creators:
+- City of Fredericton
+coverage:
+  scope: fredericton
+access: free-open
+status: active
+tags:
+- fredericton
+- heritage
+- historic-places
+- register
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+provenance:
+  discovered_via: web-search
+  added_by: antigravity-agent
+  added_date: '2026-12-28'

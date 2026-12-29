@@ -1,0 +1,35 @@
+id: winnipeg-walkways-network
+name: City of Winnipeg Walkways Network
+category: transit-walkways
+entry_type:
+  - dataset
+  - web-app
+url: https://data.winnipeg.ca/City-Planning/Walkways/jdeq-xf3y
+related_urls:
+  - label: Map of Walkways
+    url: https://data.winnipeg.ca/City-Planning/Map-of-Walkways/riit-xhfe
+summary: Geospatial dataset and interactive map of the municipal walkway network in Winnipeg including surface material and walkway width attributes where available.
+creators:
+  - City of Winnipeg — City Planning
+last_updated: '2026-12-28'
+coverage:
+  scope: winnipeg-city
+access: free-open
+status: active
+license: Canada Open Government Licence
+tech_stack:
+  - Socrata
+tags:
+  - winnipeg
+  - walkways
+  - pedestrian
+  - active-transportation
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+  notes: Verified HTTP 200 on both Walkways (jdeq-xf3y) and Map of Walkways (riit-xhfe).
+provenance:
+  discovered_via: open-data-portal
+  added_by: col-prairies
+  added_date: '2026-12-28'

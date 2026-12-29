@@ -1,0 +1,36 @@
+id: yukon-elevation-data
+name: Government of Yukon Elevation Data Directory (DTM/DSM)
+category: official-open-data
+entry_type:
+- dataset
+- archive
+url: https://map-data.service.yukon.ca/Elevation/
+summary: Direct download directory providing Yukon Digital Terrain Models (DTMs), Digital Surface Models
+  (DSMs), Canadian Digital Elevation Model (CDEM) extracts, and GMTED elevation products.
+creators:
+- Government of Yukon — Geomatics Yukon
+coverage:
+  scope: yukon-territorial
+  area_notes: Territory-wide elevation grids and regional high-resolution terrain products.
+access: free-open
+status: active
+formats:
+- DTM
+- DSM
+- CDEM
+key_metrics: Directory timestamps confirmed through March 2026 for DTMs.
+tags:
+- yukon
+- elevation
+- dem
+- dtm
+- dsm
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+  notes: HTTP 200 directory listing confirmed directly.
+provenance:
+  discovered_via: web-search
+  added_by: col-north-agent
+  added_date: '2026-12-28'

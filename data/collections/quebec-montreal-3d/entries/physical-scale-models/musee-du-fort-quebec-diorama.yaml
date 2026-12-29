@@ -1,0 +1,28 @@
+id: musee-du-fort-quebec-diorama
+name: Musée du Fort — Historic Québec City Scale Diorama
+category: physical-scale-models
+city: Québec
+entry_type:
+- physical-model
+url: https://museedufort.com/en/
+summary: Permanent physical scale diorama and sound-and-light exhibition in Old Québec presenting the topography, fortifications, and military history of Québec City opposite the Château Frontenac.
+creators:
+- Musée du Fort
+coverage:
+  scope: quebec-city
+access: in-person-ticketed
+status: active
+tags:
+- quebec-city
+- diorama
+- physical-model
+- old-quebec
+- museum
+last_verified: "2026-12-28"
+verification:
+  method: fetched-page
+  confidence: high
+provenance:
+  discovered_via: web-search
+  added_by: antigravity-agent
+  added_date: "2026-12-28"

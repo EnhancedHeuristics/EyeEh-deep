@@ -1,0 +1,762 @@
+{
+  "schema_version": 1,
+  "jurisdiction": {
+    "code": "YT",
+    "name_en": "Yukon",
+    "name_fr": "Yukon",
+    "tier": "territorial",
+    "row": 1,
+    "col": 2
+  },
+  "counts": {
+    "collections": 1,
+    "entries": 16,
+    "free_open": 16,
+    "open_source": 0,
+    "high_confidence": 16,
+    "active_dimensions": 5
+  },
+  "collections": [
+    {
+      "id": "yukon-open-deep",
+      "name": "Yukon Open Geospatial & Heritage Index",
+      "name_fr": "Index géospatial et patrimonial ouvert du Yukon",
+      "city": "Whitehorse",
+      "entry_count": 16,
+      "api_url": "https://deep.eyeeh.ca/v1/collections/yukon-open-deep.json"
+    }
+  ],
+  "active_dimensions": [
+    "3d-spatial",
+    "civic-transit",
+    "environment-climate",
+    "geospatial-maps",
+    "heritage-archives"
+  ],
+  "entries": [
+    {
+      "id": "511-yukon",
+      "name": "511 Yukon Live Highway & Traffic Map",
+      "category": "civic-transit-infrastructure",
+      "entry_type": [
+        "web-app",
+        "platform"
+      ],
+      "url": "https://511yukon.ca/",
+      "summary": "Real-time territorial traveller information map providing live highway conditions, traffic cameras, incidents, construction updates, and road advisories across Yukon.",
+      "creators": [
+        "Government of Yukon — Highways and Public Works"
+      ],
+      "coverage": {
+        "scope": "highway-corridor",
+        "area_notes": "All Yukon territorial highways and major northern road corridors."
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "yukon",
+        "highways",
+        "traffic",
+        "cameras",
+        "real-time"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "HTTP 200 confirmed directly; interactive map requires JavaScript in browser."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "col-north-agent",
+        "added_date": "2026-12-28"
+      },
+      "collection": "yukon-open-deep",
+      "collection_name": "Yukon Open Geospatial & Heritage Index",
+      "jurisdiction": "YT",
+      "city": "Whitehorse",
+      "category_name": "Transit, Highways & Civic Infrastructure",
+      "dimension": "civic-transit"
+    },
+    {
+      "id": "city-of-whitehorse-open-data",
+      "name": "City of Whitehorse Open Data & GIS Portal",
+      "category": "official-open-data",
+      "entry_type": [
+        "platform",
+        "dataset"
+      ],
+      "url": "https://data.whitehorse.ca/",
+      "related_urls": [
+        {
+          "label": "City of Whitehorse GIS Maps",
+          "url": "https://gisext.whitehorse.ca/"
+        }
+      ],
+      "summary": "Municipal open data portal maintained by the City of Whitehorse linking residents and researchers to civic spatial datasets and the city's web GIS mapping portal.",
+      "creators": [
+        "City of Whitehorse"
+      ],
+      "coverage": {
+        "scope": "city-of-whitehorse",
+        "area_notes": "Municipal boundaries of Whitehorse, Yukon."
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "whitehorse",
+        "yukon",
+        "open-data",
+        "municipal",
+        "gis"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "HTTP 200 confirmed on data.whitehorse.ca; note that gisext.whitehorse.ca displayed a scheduled maintenance page during check."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "col-north-agent",
+        "added_date": "2026-12-28"
+      },
+      "collection": "yukon-open-deep",
+      "collection_name": "Yukon Open Geospatial & Heritage Index",
+      "jurisdiction": "YT",
+      "city": "Whitehorse",
+      "category_name": "Official & Open Geospatial Data",
+      "dimension": "geospatial-maps"
+    },
+    {
+      "id": "city-of-whitehorse-transit",
+      "name": "City of Whitehorse Transit Routes & Information",
+      "category": "civic-transit-infrastructure",
+      "entry_type": [
+        "platform",
+        "document"
+      ],
+      "url": "https://www.whitehorse.ca/living-in-whitehorse/transit/",
+      "summary": "Official municipal transit hub publishing route schedules, service updates, and rider resources for public bus service across Whitehorse neighbourhoods.",
+      "creators": [
+        "City of Whitehorse"
+      ],
+      "coverage": {
+        "scope": "city-of-whitehorse",
+        "area_notes": "City of Whitehorse public transit network."
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "whitehorse",
+        "yukon",
+        "transit",
+        "bus",
+        "municipal"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "HTTP 200 confirmed directly on official Whitehorse transit page."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "col-north-agent",
+        "added_date": "2026-12-28"
+      },
+      "collection": "yukon-open-deep",
+      "collection_name": "Yukon Open Geospatial & Heritage Index",
+      "jurisdiction": "YT",
+      "city": "Whitehorse",
+      "category_name": "Transit, Highways & Civic Infrastructure",
+      "dimension": "civic-transit"
+    },
+    {
+      "id": "geoyukon-data-repository",
+      "name": "GeoYukon Open Spatial Data Repository",
+      "category": "official-open-data",
+      "entry_type": [
+        "dataset",
+        "archive"
+      ],
+      "url": "https://map-data.service.yukon.ca/GeoYukon/",
+      "related_urls": [
+        {
+          "label": "GeoYukon Portal Guide (yukon.ca)",
+          "url": "https://yukon.ca/geoyukon"
+        }
+      ],
+      "summary": "Direct HTTP directory exposing Government of Yukon GeoYukon spatial data packages grouped by theme, including Administrative Boundaries, Base, Biological, Biophysical, and Cultural layers.",
+      "creators": [
+        "Government of Yukon — Geomatics Yukon"
+      ],
+      "coverage": {
+        "scope": "yukon-territorial",
+        "area_notes": "Territory-wide spatial datasets across Yukon."
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "yukon",
+        "geoyukon",
+        "gis",
+        "open-data",
+        "spatial"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "HTTP 200 directory listing confirmed with updates through November 2025."
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "col-north-agent",
+        "added_date": "2026-12-28"
+      },
+      "notes": "The companion portal guide at yukon.ca/geoyukon returned HTTP 403 to automated requests due to WAF filtering.",
+      "collection": "yukon-open-deep",
+      "collection_name": "Yukon Open Geospatial & Heritage Index",
+      "jurisdiction": "YT",
+      "city": "Whitehorse",
+      "category_name": "Official & Open Geospatial Data",
+      "dimension": "geospatial-maps"
+    },
+    {
+      "id": "yukon-maps-hub",
+      "name": "Government of Yukon ArcGIS Maps Hub",
+      "category": "interactive-web-maps",
+      "entry_type": [
+        "platform",
+        "web-app"
+      ],
+      "url": "https://yukon.maps.arcgis.com/home/index.html",
+      "summary": "Government of Yukon ArcGIS Online portal hosting interactive web maps, story maps, thematic layers, and public geospatial applications across territory departments.",
+      "creators": [
+        "Government of Yukon"
+      ],
+      "coverage": {
+        "scope": "yukon-territorial",
+        "area_notes": "Territory-wide web mapping services and departmental dashboards."
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "yukon",
+        "arcgis",
+        "web-maps",
+        "gis",
+        "portal"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "HTTP 200 confirmed directly on ArcGIS Online portal home."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "col-north-agent",
+        "added_date": "2026-12-28"
+      },
+      "collection": "yukon-open-deep",
+      "collection_name": "Yukon Open Geospatial & Heritage Index",
+      "jurisdiction": "YT",
+      "city": "Whitehorse",
+      "category_name": "Interactive Maps, Hubs & Geoscience",
+      "dimension": "3d-spatial"
+    },
+    {
+      "id": "yukon-elevation-data",
+      "name": "Government of Yukon Elevation Data Directory (DTM/DSM)",
+      "category": "official-open-data",
+      "entry_type": [
+        "dataset",
+        "archive"
+      ],
+      "url": "https://map-data.service.yukon.ca/Elevation/",
+      "summary": "Direct download directory providing Yukon Digital Terrain Models (DTMs), Digital Surface Models (DSMs), Canadian Digital Elevation Model (CDEM) extracts, and GMTED elevation products.",
+      "creators": [
+        "Government of Yukon — Geomatics Yukon"
+      ],
+      "coverage": {
+        "scope": "yukon-territorial",
+        "area_notes": "Territory-wide elevation grids and regional high-resolution terrain products."
+      },
+      "access": "free-open",
+      "status": "active",
+      "formats": [
+        "DTM",
+        "DSM",
+        "CDEM"
+      ],
+      "key_metrics": "Directory timestamps confirmed through March 2026 for DTMs.",
+      "tags": [
+        "yukon",
+        "elevation",
+        "dem",
+        "dtm",
+        "dsm"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "HTTP 200 directory listing confirmed directly."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "col-north-agent",
+        "added_date": "2026-12-28"
+      },
+      "collection": "yukon-open-deep",
+      "collection_name": "Yukon Open Geospatial & Heritage Index",
+      "jurisdiction": "YT",
+      "city": "Whitehorse",
+      "category_name": "Official & Open Geospatial Data",
+      "dimension": "geospatial-maps"
+    },
+    {
+      "id": "yukon-lidar-repository",
+      "name": "Government of Yukon LiDAR Data Repository",
+      "category": "official-open-data",
+      "entry_type": [
+        "dataset",
+        "point-cloud"
+      ],
+      "url": "https://map-data.service.yukon.ca/Lidar/",
+      "summary": "Public directory hosting Government of Yukon airborne LiDAR collections organized by community and highway corridor, including Alaska Highway, Atlin Road, Beaver Creek, and Brooks Brook.",
+      "creators": [
+        "Government of Yukon — Geomatics Yukon"
+      ],
+      "coverage": {
+        "scope": "highway-corridor",
+        "area_notes": "Selected Yukon communities, watersheds, and highway corridors."
+      },
+      "access": "free-open",
+      "status": "active",
+      "key_metrics": "Active directory listing with folder timestamps spanning 2020 through July 2026.",
+      "tags": [
+        "yukon",
+        "lidar",
+        "point-cloud",
+        "elevation",
+        "corridors"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "HTTP 200 directory listing confirmed directly."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "col-north-agent",
+        "added_date": "2026-12-28"
+      },
+      "collection": "yukon-open-deep",
+      "collection_name": "Yukon Open Geospatial & Heritage Index",
+      "jurisdiction": "YT",
+      "city": "Whitehorse",
+      "category_name": "Official & Open Geospatial Data",
+      "dimension": "geospatial-maps"
+    },
+    {
+      "id": "yukon-cryospheric-glacier-lab",
+      "name": "Laboratory for Cryospheric Research (Glacier & Permafrost Data)",
+      "category": "environment-climate-permafrost",
+      "entry_type": [
+        "dataset",
+        "research-paper"
+      ],
+      "url": "https://cryospheric.org/",
+      "summary": "University of Ottawa research group portal sharing publications, meteorological data, and field monitoring records from cryospheric studies including the Kaskawulsh Glacier region in Kluane.",
+      "creators": [
+        "University of Ottawa — Laboratory for Cryospheric Research"
+      ],
+      "coverage": {
+        "scope": "kluane-region",
+        "area_notes": "Kluane National Park / Kaskawulsh Glacier and northern cryospheric research sites."
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "yukon",
+        "glaciers",
+        "kluane",
+        "cryosphere",
+        "research"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "HTTP 200 confirmed directly on cryospheric.org."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "col-north-agent",
+        "added_date": "2026-12-28"
+      },
+      "collection": "yukon-open-deep",
+      "collection_name": "Yukon Open Geospatial & Heritage Index",
+      "jurisdiction": "YT",
+      "city": "Whitehorse",
+      "category_name": "Permafrost, Wildfires, Glaciers & Water",
+      "dimension": "environment-climate"
+    },
+    {
+      "id": "wcs-yukon-spatial-data-tool",
+      "name": "WCS Canada Yukon Spatial Data Tool",
+      "category": "environment-climate-permafrost",
+      "entry_type": [
+        "web-app",
+        "dataset"
+      ],
+      "url": "https://ysdt.wcscanada-yukon.databasin.org/",
+      "summary": "Interactive Data Basin mapping tool created by Wildlife Conservation Society Canada to explore ecological regions, conservation areas including Kluane, and traditional territories in Yukon.",
+      "creators": [
+        "Wildlife Conservation Society Canada"
+      ],
+      "coverage": {
+        "scope": "kluane-region",
+        "area_notes": "Yukon ecological regions, conservation areas, and Kluane."
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "yukon",
+        "kluane",
+        "conservation",
+        "ecology",
+        "gis"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "HTTP 200 confirmed directly on Data Basin app."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "col-north-agent",
+        "added_date": "2026-12-28"
+      },
+      "collection": "yukon-open-deep",
+      "collection_name": "Yukon Open Geospatial & Heritage Index",
+      "jurisdiction": "YT",
+      "city": "Whitehorse",
+      "category_name": "Permafrost, Wildfires, Glaciers & Water",
+      "dimension": "environment-climate"
+    },
+    {
+      "id": "yukon-archives-portal",
+      "name": "Yukon Archives Online Collections",
+      "category": "heritage-archives-place-names",
+      "entry_type": [
+        "archive",
+        "platform"
+      ],
+      "url": "https://www.yukonarchives.ca/",
+      "summary": "Territorial archival repository preserving historical photographs, manuscripts, government records, oral histories, and cartographic collections documenting Yukon's past.",
+      "creators": [
+        "Government of Yukon — Yukon Archives"
+      ],
+      "coverage": {
+        "scope": "yukon-territorial",
+        "area_notes": "Territory-wide archival collections located in Whitehorse."
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "yukon",
+        "archives",
+        "heritage",
+        "history",
+        "maps"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "search-snippet",
+        "confidence": "high",
+        "notes": "Official domain confirmed across search results; automated HTTP GET returned 403 WAF."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "col-north-agent",
+        "added_date": "2026-12-28"
+      },
+      "collection": "yukon-open-deep",
+      "collection_name": "Yukon Open Geospatial & Heritage Index",
+      "jurisdiction": "YT",
+      "city": "Whitehorse",
+      "category_name": "Heritage Registers & Archives",
+      "dimension": "heritage-archives"
+    },
+    {
+      "id": "yukon-geological-survey-portal",
+      "name": "Yukon Geological Survey Data Portal",
+      "category": "interactive-web-maps",
+      "entry_type": [
+        "platform",
+        "dataset"
+      ],
+      "url": "https://data.geology.gov.yk.ca/",
+      "summary": "Geoscience database and publication repository maintained by the Yukon Geological Survey covering bedrock and surficial geology, MINFILE mineral occurrences, assessment reports, and drill core records.",
+      "creators": [
+        "Yukon Geological Survey"
+      ],
+      "coverage": {
+        "scope": "yukon-territorial",
+        "area_notes": "Territory-wide geology, mineral resources, and terrain science."
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "yukon",
+        "geology",
+        "geoscience",
+        "minerals",
+        "maps"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "search-snippet",
+        "confidence": "high",
+        "notes": "Official YGS domain confirmed across search results; automated HTTP GET returned 403 WAF."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "col-north-agent",
+        "added_date": "2026-12-28"
+      },
+      "collection": "yukon-open-deep",
+      "collection_name": "Yukon Open Geospatial & Heritage Index",
+      "jurisdiction": "YT",
+      "city": "Whitehorse",
+      "category_name": "Interactive Maps, Hubs & Geoscience",
+      "dimension": "3d-spatial"
+    },
+    {
+      "id": "yukon-open-government-portal",
+      "name": "Yukon Open Government Portal",
+      "category": "official-open-data",
+      "entry_type": [
+        "platform",
+        "dataset"
+      ],
+      "url": "https://open.yukon.ca/",
+      "summary": "Central Government of Yukon open data and open information portal distributing machine-readable datasets, publications, and geospatial records under the Open Government Licence - Yukon.",
+      "creators": [
+        "Government of Yukon"
+      ],
+      "coverage": {
+        "scope": "yukon-territorial",
+        "area_notes": "Territory-wide datasets across all Yukon government departments."
+      },
+      "access": "free-open",
+      "status": "active",
+      "license": "Open Government Licence – Yukon",
+      "tags": [
+        "yukon",
+        "open-data",
+        "government",
+        "portal"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "search-snippet",
+        "confidence": "high",
+        "notes": "Official portal confirmed across multiple search results; automated HTTP GET returned 403 WAF."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "col-north-agent",
+        "added_date": "2026-12-28"
+      },
+      "collection": "yukon-open-deep",
+      "collection_name": "Yukon Open Geospatial & Heritage Index",
+      "jurisdiction": "YT",
+      "city": "Whitehorse",
+      "category_name": "Official & Open Geospatial Data",
+      "dimension": "geospatial-maps"
+    },
+    {
+      "id": "yukon-permafrost-data",
+      "name": "Yukon Permafrost Data & Geotechnical Portal",
+      "category": "environment-climate-permafrost",
+      "entry_type": [
+        "dataset",
+        "web-app"
+      ],
+      "url": "https://yukon.ca/en/science-and-natural-resources/geology/access-yukon-permafrost-data",
+      "summary": "Official Government of Yukon entry point for the Yukon Permafrost Database, ground temperature records, geotechnical borehole reports, and permafrost probability modelling.",
+      "creators": [
+        "Yukon Geological Survey"
+      ],
+      "coverage": {
+        "scope": "yukon-territorial",
+        "area_notes": "Territory-wide permafrost monitoring sites and community hazard studies."
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "yukon",
+        "permafrost",
+        "climate",
+        "geotechnical",
+        "database"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "search-snippet",
+        "confidence": "high",
+        "notes": "Official yukon.ca URL confirmed in search results; automated HTTP GET returned 403 WAF."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "col-north-agent",
+        "added_date": "2026-12-28"
+      },
+      "collection": "yukon-open-deep",
+      "collection_name": "Yukon Open Geospatial & Heritage Index",
+      "jurisdiction": "YT",
+      "city": "Whitehorse",
+      "category_name": "Permafrost, Wildfires, Glaciers & Water",
+      "dimension": "environment-climate"
+    },
+    {
+      "id": "yukon-register-historic-places",
+      "name": "Yukon Register of Historic Places",
+      "category": "heritage-archives-place-names",
+      "entry_type": [
+        "web-app",
+        "archive"
+      ],
+      "url": "https://yukonhistoricplaces.ca/",
+      "summary": "Interactive searchable register and map of designated municipal, territorial, and national historic sites across Yukon, featuring offline download support and site documentation.",
+      "creators": [
+        "Government of Yukon — Historic Sites"
+      ],
+      "coverage": {
+        "scope": "yukon-territorial",
+        "area_notes": "Designated historic sites across Yukon communities and wilderness corridors."
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "yukon",
+        "heritage",
+        "historic-sites",
+        "map",
+        "archive"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "HTTP 200 confirmed directly with interactive Map, List, Search, and offline download navigation."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "col-north-agent",
+        "added_date": "2026-12-28"
+      },
+      "collection": "yukon-open-deep",
+      "collection_name": "Yukon Open Geospatial & Heritage Index",
+      "jurisdiction": "YT",
+      "city": "Whitehorse",
+      "category_name": "Heritage Registers & Archives",
+      "dimension": "heritage-archives"
+    },
+    {
+      "id": "yukon-snow-surveys-water-supply",
+      "name": "Yukon Snow Surveys & Water Supply Forecasts",
+      "category": "environment-climate-permafrost",
+      "entry_type": [
+        "dataset",
+        "document"
+      ],
+      "url": "https://yukon.ca/en/science-and-natural-resources/water/snow-surveys-and-water-supply-forecasts",
+      "summary": "Territorial hydrology program providing seasonal snowpack survey measurements, basin water supply forecasts, and flood preparedness guidance across Yukon watersheds.",
+      "creators": [
+        "Government of Yukon — Water Resources"
+      ],
+      "coverage": {
+        "scope": "yukon-territorial",
+        "area_notes": "Major Yukon watersheds and snow monitoring stations."
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "yukon",
+        "hydrology",
+        "snow-survey",
+        "water",
+        "flood"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "search-snippet",
+        "confidence": "high",
+        "notes": "Canonical redirect target verified during HTTP probe; returned 403 WAF to automated client."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "col-north-agent",
+        "added_date": "2026-12-28"
+      },
+      "collection": "yukon-open-deep",
+      "collection_name": "Yukon Open Geospatial & Heritage Index",
+      "jurisdiction": "YT",
+      "city": "Whitehorse",
+      "category_name": "Permafrost, Wildfires, Glaciers & Water",
+      "dimension": "environment-climate"
+    },
+    {
+      "id": "yukon-wildfires-hub",
+      "name": "Yukon Wildfires Hub",
+      "category": "environment-climate-permafrost",
+      "entry_type": [
+        "platform",
+        "web-app"
+      ],
+      "url": "https://wildfires.service.yukon.ca/",
+      "summary": "Official ArcGIS Hub operated by Yukon Wildland Fire Management hosting active wildfire dashboards, spatial applications, fire danger ratings, and seasonal wildfire information.",
+      "creators": [
+        "Government of Yukon — Wildland Fire Management"
+      ],
+      "coverage": {
+        "scope": "yukon-territorial",
+        "area_notes": "Territory-wide wildfire monitoring and fire management zones."
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "yukon",
+        "wildfire",
+        "emergency",
+        "arcgis",
+        "monitoring"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "HTTP 200 confirmed directly; displayed Off-Season Wildfires Hub title during December 2026 check."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "col-north-agent",
+        "added_date": "2026-12-28"
+      },
+      "collection": "yukon-open-deep",
+      "collection_name": "Yukon Open Geospatial & Heritage Index",
+      "jurisdiction": "YT",
+      "city": "Whitehorse",
+      "category_name": "Permafrost, Wildfires, Glaciers & Water",
+      "dimension": "environment-climate"
+    }
+  ]
+}

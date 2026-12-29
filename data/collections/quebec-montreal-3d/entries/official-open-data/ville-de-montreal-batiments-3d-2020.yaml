@@ -1,0 +1,40 @@
+id: ville-de-montreal-batiments-3d-2020
+name: Ville de Montréal — Bâtiments 3D 2020 (Maquette LOD2 avec textures)
+category: official-open-data
+entry_type:
+- dataset
+- mesh-model
+url: https://www.donneesquebec.ca/recherche/dataset/vmtl-batiments-3d-2020-maquette-lod2-avec-textures
+related_urls:
+- label: Ville de Montréal Open Data Portal
+  url: https://donnees.montreal.ca/dataset/batiments-3d-2020-maquette-lod2-avec-textures
+summary: Official textured LOD2 3D building model of Montréal from 2020 aerial imagery, published in CityGML, Rhino 3DM, and AutoCAD DWG formats for urban planning, architecture, and visualization.
+creators:
+- Ville de Montréal
+year_published: 2020
+last_updated: "2026-05-04"
+coverage:
+  scope: montreal-island
+  area_notes: 17 downloadable resource files organized by sector.
+access: free-open
+status: active
+license: CC-BY-4.0
+formats:
+- 3DM
+- DWG
+- GML
+key_metrics: 17 resource files on Données Québec; metadata updated 2026-05-04.
+tags:
+- montreal
+- 3d-buildings
+- lod2
+- citygml
+- maquette
+last_verified: "2026-12-28"
+verification:
+  method: fetched-page
+  confidence: high
+provenance:
+  discovered_via: open-data-portal
+  added_by: antigravity-agent
+  added_date: "2026-12-28"

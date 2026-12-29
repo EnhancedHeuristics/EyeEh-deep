@@ -1,0 +1,31 @@
+id: yukon-open-government-portal
+name: Yukon Open Government Portal
+category: official-open-data
+entry_type:
+- platform
+- dataset
+url: https://open.yukon.ca/
+summary: Central Government of Yukon open data and open information portal distributing machine-readable
+  datasets, publications, and geospatial records under the Open Government Licence - Yukon.
+creators:
+- Government of Yukon
+coverage:
+  scope: yukon-territorial
+  area_notes: Territory-wide datasets across all Yukon government departments.
+access: free-open
+status: active
+license: Open Government Licence – Yukon
+tags:
+- yukon
+- open-data
+- government
+- portal
+last_verified: '2026-12-28'
+verification:
+  method: search-snippet
+  confidence: high
+  notes: Official portal confirmed across multiple search results; automated HTTP GET returned 403 WAF.
+provenance:
+  discovered_via: web-search
+  added_by: col-north-agent
+  added_date: '2026-12-28'

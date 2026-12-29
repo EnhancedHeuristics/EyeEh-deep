@@ -1,0 +1,33 @@
+id: nrcan-cdem-legacy
+name: Canadian Digital Elevation Model (CDEM), 1945-2011
+category: elevation-lidar
+entry_type:
+  - dataset
+  - archive
+url: https://open.canada.ca/data/en/dataset/7f245e4d-76c2-4caa-951a-45d1d2051333
+summary: Legacy national digital elevation model compiled by Natural Resources Canada from 1945-2011 source mapping. Retained as an open historical reference alongside the newer MRDEM and HRDEM CanElevation products.
+creators:
+  - Natural Resources Canada (NRCan)
+year_published: 1945-2011
+coverage:
+  scope: pan-canadian
+access: free-open
+status: static-snapshot
+license: Open Government Licence - Canada
+formats:
+  - GeoTIFF
+tags:
+  - nrcan
+  - cdem
+  - elevation
+  - legacy
+  - geotiff
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+  notes: Verified HTTP 200 via direct GET check.
+provenance:
+  discovered_via: open-data-portal
+  added_by: col-national-on
+  added_date: '2026-12-28'

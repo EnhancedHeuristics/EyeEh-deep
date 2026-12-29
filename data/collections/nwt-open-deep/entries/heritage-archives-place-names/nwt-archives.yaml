@@ -1,0 +1,32 @@
+id: nwt-archives
+name: Northwest Territories Archives
+category: heritage-archives-place-names
+entry_type:
+- archive
+- platform
+url: https://www.pwnhc.ca/en/nwt-archives
+summary: Territorial archival repository hosted by the Prince of Wales Northern Heritage Centre preserving
+  historical documents, photographs, maps, and audiovisual records of the NWT.
+creators:
+- Prince of Wales Northern Heritage Centre — NWT Archives
+coverage:
+  scope: nwt-territorial
+  area_notes: Territory-wide archival holdings accessible through Yellowknife.
+access: free-open
+status: active
+tags:
+- nwt
+- archives
+- history
+- maps
+- heritage
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+  notes: HTTP 200 confirmed via Windows SChannel curl; nwtarchives.ca redirects directly to this canonical
+    URL.
+provenance:
+  discovered_via: web-search
+  added_by: col-north-agent
+  added_date: '2026-12-28'

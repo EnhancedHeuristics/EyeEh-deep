@@ -1,0 +1,29 @@
+id: saskatchewan-open-deep
+name: Saskatchewan Open Geospatial & Heritage Index
+name_fr: Index géospatial et patrimonial ouvert de la Saskatchewan
+summary: Curated, schema-validated index of Saskatchewan open geospatial portals, Regina and Saskatoon GIS/LiDAR/GTFS layers, hydrology and flood mapping, agricultural soils, university research labs, and provincial heritage archives.
+summary_fr: Répertoire organisé et validé par schéma des portails géospatiaux ouverts de la Saskatchewan, couches SIG/LiDAR/GTFS de Regina et Saskatoon, hydrologie et cartographie des inondations, sols agricoles, laboratoires universitaires et archives patrimoniales.
+jurisdiction: SK
+city: Regina
+dimensions:
+  - 3d-spatial
+  - geospatial-maps
+  - civic-transit
+  - heritage-archives
+  - environment-climate
+status: active
+coverage_scopes:
+  - regina-city
+  - saskatoon-city
+  - saskatchewan-provincial
+  - prairie-basin
+maintainer: TitanHold / EyeEh-deep
+roadmap_doc: docs/ROADMAP.md
+created_date: '2026-12-28'
+tags:
+  - saskatchewan
+  - regina
+  - saskatoon
+  - geospatial
+  - hydrology
+  - heritage

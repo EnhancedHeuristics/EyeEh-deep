@@ -1,0 +1,31 @@
+id: city-of-yellowknife-open-data
+name: City of Yellowknife Open Data Portal
+category: official-open-data
+entry_type:
+- platform
+- dataset
+url: https://amgis.yellowknife.ca/portal/apps/sites/#/open-data
+summary: Municipal spatial open data hub managed by the City of Yellowknife Asset Management and GIS division,
+  sharing civic datasets for planning, utilities, roads, and boundaries.
+creators:
+- City of Yellowknife — AMGIS
+coverage:
+  scope: city-of-yellowknife
+  area_notes: Municipal boundaries of Yellowknife, NWT.
+access: free-open
+status: active
+tags:
+- yellowknife
+- nwt
+- open-data
+- gis
+- municipal
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+  notes: HTTP 200 confirmed directly on ArcGIS Hub SPA.
+provenance:
+  discovered_via: open-data-portal
+  added_by: col-north-agent
+  added_date: '2026-12-28'

@@ -6,15 +6,18 @@ from __future__ import annotations
 import argparse
 from dataclasses import dataclass
 import json
+from pathlib import Path
 import sys
 import urllib.error
 import urllib.request
 import xml.etree.ElementTree as ET
 
+REPO_ROOT = Path(__file__).resolve().parents[1]
 DEFAULT_SITE = "https://deep.eyeeh.ca"
 DEFAULT_EYEEH = "https://eyeeh.ca"
 DEFAULT_GOVDATA = "https://govdata.eyeeh.ca"
 UA = "EyeEh-DeepVerify/1.0 (+https://deep.eyeeh.ca)"
+FALLBACK_JUR_CODES = ("ca", "yt", "nt", "nu", "nl", "bc", "ab", "sk", "mb", "on", "qc", "pe", "nb", "ns")
 
 
 @dataclass(frozen=True)
@@ -25,32 +28,60 @@ class Probe:
     check: str
 
 
+def _load_jur_codes(repo_root: Path = REPO_ROOT) -> list[str]:
+    cfg_path = repo_root / "config" / "jurisdictions.json"
+    if cfg_path.is_file():
+        data = json.loads(cfg_path.read_text(encoding="utf-8"))
+        return [j["code"].lower() for j in data["jurisdictions"]]
+    return list(FALLBACK_JUR_CODES)
+
+
 def build_probes(
     site: str = DEFAULT_SITE,
     eyeeh: str = DEFAULT_EYEEH,
     govdata: str = DEFAULT_GOVDATA,
 ) -> list[Probe]:
-    return [
+    probes = [
         Probe("deep_home", f"{site}/", 200, "html_csp"),
         Probe("deep_explore", f"{site}/explore/", 200, "html_csp"),
         Probe("deep_collections", f"{site}/collections/", 200, "html_csp"),
-        Probe("deep_toronto_3d", f"{site}/collections/toronto-3d/", 200, "html_csp"),
-        Probe("deep_jur_on", f"{site}/jurisdictions/on/", 200, "html_csp"),
-        Probe("deep_api_docs", f"{site}/api/", 200, "html_csp"),
-        Probe("deep_contribute", f"{site}/contribute/", 200, "html_csp"),
-        Probe("deep_about", f"{site}/about/", 200, "html_csp"),
-        Probe("deep_region_notice", f"{site}/region-unavailable/", 200, "status_only"),
-        Probe("deep_catalog_index", f"{site}/v1/catalog/index.json", 200, "api_json"),
-        Probe("deep_entries_json", f"{site}/v1/catalog/entries.json", 200, "status_only"),
-        Probe("deep_toronto_json", f"{site}/v1/collections/toronto-3d.json", 200, "status_only"),
-        Probe("deep_entry_schema", f"{site}/v1/schemas/entry.schema.json", 200, "status_only"),
-        Probe("deep_updates_atom", f"{site}/feeds/updates.xml", 200, "atom_xml"),
-        Probe("deep_robots", f"{site}/robots.txt", 200, "status_only"),
-        Probe("deep_sitemap", f"{site}/sitemap.xml", 200, "status_only"),
-        Probe("deep_security_txt", f"{site}/.well-known/security.txt", 200, "status_only"),
-        Probe("eyeeh_regression_home", f"{eyeeh}/", 200, "status_only"),
-        Probe("govdata_regression_home", f"{govdata}/", 200, "status_only"),
+        Probe("deep_dimensions", f"{site}/dimensions/", 200, "html_csp"),
+        Probe("deep_compare", f"{site}/compare/", 200, "html_csp"),
+        Probe("deep_jurisdictions", f"{site}/jurisdictions/", 200, "html_csp"),
     ]
+    for code in _load_jur_codes():
+        probes.append(Probe(f"deep_jur_{code}", f"{site}/jurisdictions/{code}/", 200, "html_csp"))
+    probes.extend(
+        [
+            Probe("deep_api_docs", f"{site}/api/", 200, "html_csp"),
+            Probe("deep_contribute", f"{site}/contribute/", 200, "html_csp"),
+            Probe("deep_about", f"{site}/about/", 200, "html_csp"),
+            Probe("deep_region_notice", f"{site}/region-unavailable/", 200, "status_only"),
+            Probe("deep_openapi", f"{site}/v1/openapi.json", 200, "openapi_json"),
+            Probe("deep_catalog_index", f"{site}/v1/catalog/index.json", 200, "api_json"),
+            Probe("deep_entries_json", f"{site}/v1/catalog/entries.json", 200, "api_headers"),
+            Probe("deep_toronto_json", f"{site}/v1/collections/toronto-3d.json", 200, "api_headers"),
+            Probe("deep_entry_schema", f"{site}/v1/schemas/entry.schema.json", 200, "api_headers"),
+            Probe("deep_updates_atom", f"{site}/feeds/updates.xml", 200, "atom_xml"),
+            Probe("deep_robots", f"{site}/robots.txt", 200, "status_only"),
+            Probe("deep_sitemap", f"{site}/sitemap.xml", 200, "status_only"),
+            Probe("deep_security_txt", f"{site}/.well-known/security.txt", 200, "status_only"),
+            Probe("eyeeh_regression_home", f"{eyeeh}/", 200, "status_only"),
+            Probe("govdata_regression_home", f"{govdata}/", 200, "status_only"),
+        ]
+    )
+    return probes
+
+
+def _check_api_headers(headers: dict[str, str]) -> str | None:
+    cc = headers.get("cache-control", "")
+    if "s-maxage" in cc.lower():
+        return f"forbidden s-maxage in Cache-Control: {cc!r}"
+    if headers.get("access-control-allow-origin") != "*":
+        return "missing Access-Control-Allow-Origin: *"
+    if headers.get("cross-origin-resource-policy") != "cross-origin":
+        return "missing Cross-Origin-Resource-Policy: cross-origin"
+    return None
 
 
 def _run_probe(probe: Probe, timeout: float = 12.0) -> tuple[bool, str]:
@@ -85,18 +116,29 @@ def _run_probe(probe: Probe, timeout: float = 12.0) -> tuple[bool, str]:
         text = body.decode("utf-8", errors="replace")
         if "/cdn-cgi/l/email-protection" in text:
             return False, "Cloudflare email-obfuscation injected"
+    elif probe.check == "api_headers":
+        err_msg = _check_api_headers(headers)
+        if err_msg:
+            return False, err_msg
+    elif probe.check == "openapi_json":
+        err_msg = _check_api_headers(headers)
+        if err_msg:
+            return False, err_msg
+        data = json.loads(body.decode("utf-8"))
+        if data.get("openapi") != "3.1.0":
+            return False, f"expected OpenAPI 3.1.0, got {data.get('openapi')!r}"
+        return True, f"HTTP 200 openapi=3.1.0 paths={len(data.get('paths') or {})}"
     elif probe.check == "api_json":
-        cc = headers.get("cache-control", "")
-        if "s-maxage" in cc.lower():
-            return False, f"forbidden s-maxage in Cache-Control: {cc!r}"
-        if headers.get("access-control-allow-origin") != "*":
-            return False, "missing Access-Control-Allow-Origin: *"
-        if headers.get("cross-origin-resource-policy") != "cross-origin":
-            return False, "missing Cross-Origin-Resource-Policy: cross-origin"
+        err_msg = _check_api_headers(headers)
+        if err_msg:
+            return False, err_msg
         data = json.loads(body.decode("utf-8"))
         counts = data.get("counts") or {}
         return True, f"HTTP 200 collections={counts.get('collections')} entries={counts.get('entries')}"
     elif probe.check == "atom_xml":
+        err_msg = _check_api_headers(headers)
+        if err_msg:
+            return False, err_msg
         ET.fromstring(body.decode("utf-8"))
 
     return True, f"HTTP {status}"

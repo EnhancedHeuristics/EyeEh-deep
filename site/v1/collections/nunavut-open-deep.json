@@ -1,0 +1,834 @@
+{
+  "schema_version": 1,
+  "collection": {
+    "id": "nunavut-open-deep",
+    "name": "Nunavut Open Geospatial, Ice & Heritage Index",
+    "name_fr": "Index géospatial, des glaces et patrimonial ouvert du Nunavut",
+    "summary": "Curated, schema-validated index of Government of Nunavut Community Services planning and GIS data, Nunavut Planning Commission, CNGO geoscience, CIRNAC Nunavut Map Viewer, Inuit Siku Atlas, SIKU app, SmartICE, Inuit Place Names Atlas, Arctic Corridors, and Nunavut research repositories.",
+    "summary_fr": "Répertoire organisé et validé par schéma des données SIG et d'aménagement du Nunavut, de la Commission d'aménagement du Nunavut, des géosciences CNGO, de la visionneuse du Nunavut, de l'Atlas Inuit Siku, de SIKU, SmartICE, des toponymes inuits, d'Arctic Corridors et de la recherche au Nunavut.",
+    "jurisdiction": "NU",
+    "city": "Iqaluit",
+    "dimensions": [
+      "3d-spatial",
+      "geospatial-maps",
+      "civic-transit",
+      "heritage-archives",
+      "environment-climate",
+      "culture-community"
+    ],
+    "status": "active",
+    "coverage_scopes": [
+      "city-of-iqaluit",
+      "nunavut-territorial",
+      "baffin-qikiqtaaluk",
+      "nunavut-marine",
+      "eureka-high-arctic"
+    ],
+    "maintainer": "TitanHold / EyeEh-deep",
+    "roadmap_doc": "docs/ROADMAP.md",
+    "created_date": "2026-12-28",
+    "tags": [
+      "nunavut",
+      "iqaluit",
+      "inuit",
+      "sea-ice",
+      "geoscience",
+      "heritage"
+    ]
+  },
+  "categories": [
+    {
+      "id": "official-open-data",
+      "name": "Official Planning, Lands & Geoscience",
+      "name_fr": "Aménagement, terres et géosciences officiels",
+      "short_name": "Open Data",
+      "short_name_fr": "Données ouvertes",
+      "dimension": "geospatial-maps",
+      "description": "Territorial community planning and GIS layers, land-use planning registries, and Canada-Nunavut geoscience data portals.",
+      "description_fr": "Couches SIG et d'aménagement communautaire, registres d'aménagement du territoire et portails géoscientifiques Canada-Nunavut.",
+      "order": 1
+    },
+    {
+      "id": "interactive-web-maps",
+      "name": "Interactive Map Viewers & Marine Atlases",
+      "name_fr": "Visionneuses cartographiques et atlas marins",
+      "short_name": "Maps & Marine",
+      "short_name_fr": "Cartes et marine",
+      "dimension": "3d-spatial",
+      "description": "Interactive federal and research mapping viewers covering Nunavut land tenure, shipping corridors, and culturally significant marine areas.",
+      "description_fr": "Visionneuses cartographiques fédérales et de recherche couvrant la tenure foncière, les corridors maritimes et les zones marines culturelles du Nunavut.",
+      "order": 2
+    },
+    {
+      "id": "civic-transit-infrastructure",
+      "name": "Municipal & Civic Portals",
+      "name_fr": "Portails municipaux et civiques",
+      "short_name": "Civic Portals",
+      "short_name_fr": "Portails civiques",
+      "dimension": "civic-transit",
+      "description": "City of Iqaluit municipal governance, planning, and public engagement portals.",
+      "description_fr": "Portails municipaux de gouvernance, d'aménagement et de participation citoyenne de la Ville d'Iqaluit.",
+      "order": 3
+    },
+    {
+      "id": "environment-climate-permafrost",
+      "name": "Sea Ice, Permafrost & Climate Research",
+      "name_fr": "Glace de mer, pergélisol et climat",
+      "short_name": "Ice & Climate",
+      "short_name_fr": "Glaces et climat",
+      "dimension": "environment-climate",
+      "description": "Community-based sea-ice monitoring, territorial permafrost databank, Arctic lake ecology, and sea-ice snow field campaign datasets.",
+      "description_fr": "Surveillance communautaire de la glace de mer, banque territoriale de pergélisol, écologie des lacs arctiques et données de campagnes sur la neige marine.",
+      "order": 4
+    },
+    {
+      "id": "heritage-archives-place-names",
+      "name": "Inuit Place Names & Cultural Atlases",
+      "name_fr": "Toponymes inuits et atlas culturels",
+      "short_name": "Heritage & Atlases",
+      "short_name_fr": "Patrimoine et atlas",
+      "dimension": "heritage-archives",
+      "description": "Nunaliit-powered interactive atlases and heritage organizations preserving Inuit sea-ice knowledge, traditional place names, and cultural memory across Nunavut.",
+      "description_fr": "Atlas interactifs Nunaliit et organismes patrimoniaux préservant les savoirs inuits sur la glace de mer, la toponymie traditionnelle et la mémoire culturelle au Nunavut.",
+      "order": 5
+    },
+    {
+      "id": "research-community-media",
+      "name": "Community Knowledge Apps & Research",
+      "name_fr": "Applications communautaires et recherche",
+      "short_name": "Community & Research",
+      "short_name_fr": "Communauté et recherche",
+      "dimension": "culture-community",
+      "description": "Indigenous-led knowledge platforms and territorial research licensing institutions supporting Nunavut communities.",
+      "description_fr": "Plateformes de savoirs autochtones et institutions territoriales de recherche appuyant les communautés du Nunavut.",
+      "order": 6
+    }
+  ],
+  "count": 16,
+  "entries": [
+    {
+      "id": "arctic-corridors-research-project",
+      "name": "Arctic Corridors Research Project",
+      "category": "interactive-web-maps",
+      "entry_type": [
+        "web-app",
+        "dataset",
+        "research-paper"
+      ],
+      "url": "https://www.arcticcorridors.ca/",
+      "summary": "Research portal hosting interactive maps, shipping trend visualizations, culturally significant marine areas, downloadable maps and charts, and translated community reports across the Canadian Arctic.",
+      "creators": [
+        "Arctic Corridors Research Project"
+      ],
+      "coverage": {
+        "scope": "nunavut-marine",
+        "area_notes": "Northern shipping corridors and coastal Inuit communities in Nunavut."
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "nunavut",
+        "marine",
+        "shipping",
+        "corridors",
+        "interactive-map"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "HTTP 200 confirmed directly with Interactive Maps, Download Maps & Charts, and Translated Community Reports."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "col-north-agent",
+        "added_date": "2026-12-28"
+      },
+      "collection": "nunavut-open-deep",
+      "collection_name": "Nunavut Open Geospatial, Ice & Heritage Index",
+      "jurisdiction": "NU",
+      "city": "Iqaluit",
+      "category_name": "Interactive Map Viewers & Marine Atlases",
+      "dimension": "3d-spatial"
+    },
+    {
+      "id": "canada-nunavut-geoscience-office",
+      "name": "Canada-Nunavut Geoscience Office (CNGO)",
+      "category": "official-open-data",
+      "entry_type": [
+        "platform",
+        "archive"
+      ],
+      "url": "https://cngo-bgcn.ca/",
+      "summary": "Joint partnership office of the Government of Canada, Government of Nunavut, and Nunavut Tunngavik Incorporated delivering geoscience research, open-file maps, and public earth-science publications.",
+      "creators": [
+        "Canada-Nunavut Geoscience Office",
+        "Nunavut Tunngavik Incorporated"
+      ],
+      "coverage": {
+        "scope": "nunavut-territorial",
+        "area_notes": "Nunavut bedrock and surficial geoscience programs."
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "nunavut",
+        "cngo",
+        "geoscience",
+        "publications",
+        "partnership"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "HTTP 200 confirmed directly on cngo-bgcn.ca."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "col-north-agent",
+        "added_date": "2026-12-28"
+      },
+      "collection": "nunavut-open-deep",
+      "collection_name": "Nunavut Open Geospatial, Ice & Heritage Index",
+      "jurisdiction": "NU",
+      "city": "Iqaluit",
+      "category_name": "Official Planning, Lands & Geoscience",
+      "dimension": "geospatial-maps"
+    },
+    {
+      "id": "city-of-iqaluit-portal",
+      "name": "City of Iqaluit & Public Engagement Platform",
+      "category": "civic-transit-infrastructure",
+      "entry_type": [
+        "platform",
+        "web-app"
+      ],
+      "url": "https://iqaluit.ca/",
+      "related_urls": [
+        {
+          "label": "Iqaluit Citizen Engagement (plan.iqaluit.ca)",
+          "url": "https://plan.iqaluit.ca/"
+        }
+      ],
+      "summary": "Official municipal portal for Iqaluit, capital of Nunavut, paired with its dedicated citizen engagement and planning consultation platform at plan.iqaluit.ca.",
+      "creators": [
+        "City of Iqaluit"
+      ],
+      "coverage": {
+        "scope": "city-of-iqaluit",
+        "area_notes": "Municipal boundaries of Iqaluit, Nunavut."
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "iqaluit",
+        "nunavut",
+        "municipal",
+        "planning",
+        "civic"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "HTTP 200 confirmed on both iqaluit.ca and plan.iqaluit.ca."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "col-north-agent",
+        "added_date": "2026-12-28"
+      },
+      "collection": "nunavut-open-deep",
+      "collection_name": "Nunavut Open Geospatial, Ice & Heritage Index",
+      "jurisdiction": "NU",
+      "city": "Iqaluit",
+      "category_name": "Municipal & Civic Portals",
+      "dimension": "civic-transit"
+    },
+    {
+      "id": "eccc-eureka-2014-snow-sea-ice",
+      "name": "ECCC 2014 Snow on Sea Ice Campaign (Eureka, Nunavut)",
+      "category": "environment-climate-permafrost",
+      "entry_type": [
+        "dataset",
+        "source-code"
+      ],
+      "url": "https://github.com/kingjml/ECCC-Eureka-2014-Snow-on-Sea-Ice-Campaign",
+      "summary": "Open field dataset containing snow depth, snow density, sea-ice thickness, and freeboard measurements collected on first-year sea ice near Eureka, Nunavut during March-April 2014 alongside NASA Operation IceBridge.",
+      "creators": [
+        "Environment and Climate Change Canada",
+        "kingjml"
+      ],
+      "year_published": 2014,
+      "last_updated": "2017-07-06",
+      "coverage": {
+        "scope": "eureka-high-arctic",
+        "area_notes": "First-year sea ice near Eureka, Ellesmere Island, Nunavut."
+      },
+      "access": "free-open",
+      "status": "static-snapshot",
+      "open_source": true,
+      "tags": [
+        "nunavut",
+        "eureka",
+        "sea-ice",
+        "snow",
+        "dataset"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "github-api",
+        "confidence": "high",
+        "notes": "Verified via GitHub API (README, DOI badge, pushed_at=2017-07-06, 5 stars, no SPDX license declared)."
+      },
+      "provenance": {
+        "discovered_via": "github",
+        "added_by": "col-north-agent",
+        "added_date": "2026-12-28"
+      },
+      "collection": "nunavut-open-deep",
+      "collection_name": "Nunavut Open Geospatial, Ice & Heritage Index",
+      "jurisdiction": "NU",
+      "city": "Iqaluit",
+      "category_name": "Sea Ice, Permafrost & Climate Research",
+      "dimension": "environment-climate"
+    },
+    {
+      "id": "arcticecology-iqaluit-lakes",
+      "name": "Environmental Change in Two Urban Arctic Lakes (Iqaluit)",
+      "category": "environment-climate-permafrost",
+      "entry_type": [
+        "dataset",
+        "source-code",
+        "research-paper"
+      ],
+      "url": "https://github.com/arcticecology/iqaluit",
+      "summary": "Open-source research repository documenting environmental change observed in two urban Arctic lakes in Iqaluit, Nunavut, from researchers at Dalhousie University, UNB, and York University.",
+      "creators": [
+        "Dalhousie University",
+        "University of New Brunswick",
+        "York University"
+      ],
+      "last_updated": "2024-05-02",
+      "coverage": {
+        "scope": "city-of-iqaluit",
+        "area_notes": "Two urban Arctic lakes in Iqaluit, Nunavut."
+      },
+      "access": "free-open",
+      "status": "static-snapshot",
+      "license": "GPL-3.0",
+      "open_source": true,
+      "tags": [
+        "iqaluit",
+        "nunavut",
+        "lakes",
+        "ecology",
+        "github"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "github-api",
+        "confidence": "high",
+        "notes": "Verified via GitHub API (README, GPL-3.0 license, pushed_at=2024-05-02)."
+      },
+      "provenance": {
+        "discovered_via": "github",
+        "added_by": "col-north-agent",
+        "added_date": "2026-12-28"
+      },
+      "collection": "nunavut-open-deep",
+      "collection_name": "Nunavut Open Geospatial, Ice & Heritage Index",
+      "jurisdiction": "NU",
+      "city": "Iqaluit",
+      "category_name": "Sea Ice, Permafrost & Climate Research",
+      "dimension": "environment-climate"
+    },
+    {
+      "id": "nunavut-cs-pals-gis",
+      "name": "Government of Nunavut Community Services Planning & Lands (CS-PALS)",
+      "category": "official-open-data",
+      "entry_type": [
+        "dataset",
+        "platform"
+      ],
+      "url": "https://cs-pals.ca/",
+      "summary": "Multilingual (English, French, Inuktitut, Inuinnaqtun) Government of Nunavut Department of Community Services portal offering community planning, land administration, and downloadable GIS data and mapping.",
+      "creators": [
+        "Government of Nunavut — Department of Community Services"
+      ],
+      "coverage": {
+        "scope": "nunavut-territorial",
+        "area_notes": "All Nunavut municipalities and community planning areas."
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "nunavut",
+        "planning",
+        "gis",
+        "lands",
+        "inuktitut"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "HTTP 200 confirmed directly on multilingual CS Planning & Lands portal."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "col-north-agent",
+        "added_date": "2026-12-28"
+      },
+      "collection": "nunavut-open-deep",
+      "collection_name": "Nunavut Open Geospatial, Ice & Heritage Index",
+      "jurisdiction": "NU",
+      "city": "Iqaluit",
+      "category_name": "Official Planning, Lands & Geoscience",
+      "dimension": "geospatial-maps"
+    },
+    {
+      "id": "inuit-heritage-trust",
+      "name": "Inuit Heritage Trust (IHTI)",
+      "category": "heritage-archives-place-names",
+      "entry_type": [
+        "platform",
+        "archive"
+      ],
+      "url": "https://www.ihti.ca/",
+      "summary": "Non-profit Inuit heritage organization stewarding traditional place-names documentation, archaeology, cultural heritage protection, and archival programs under the Nunavut Agreement.",
+      "creators": [
+        "Inuit Heritage Trust"
+      ],
+      "coverage": {
+        "scope": "nunavut-territorial",
+        "area_notes": "Territory-wide Inuit heritage and traditional place names in Nunavut."
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "nunavut",
+        "inuit",
+        "heritage",
+        "place-names",
+        "archaeology"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "HTTP 200 confirmed directly on ihti.ca."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "col-north-agent",
+        "added_date": "2026-12-28"
+      },
+      "collection": "nunavut-open-deep",
+      "collection_name": "Nunavut Open Geospatial, Ice & Heritage Index",
+      "jurisdiction": "NU",
+      "city": "Iqaluit",
+      "category_name": "Inuit Place Names & Cultural Atlases",
+      "dimension": "heritage-archives"
+    },
+    {
+      "id": "inuit-place-names-atlas",
+      "name": "Inuit Place Names Atlas (InuitPlaces)",
+      "category": "heritage-archives-place-names",
+      "entry_type": [
+        "web-app",
+        "archive"
+      ],
+      "url": "https://inuitplaces.org/index.html",
+      "summary": "Interactive Nunaliit-built cultural atlas preserving and mapping traditional Inuit place names, geographical knowledge, and landscape heritage across Inuit Nunangat.",
+      "creators": [
+        "Inuit Heritage Trust",
+        "Carleton University — GCRC"
+      ],
+      "coverage": {
+        "scope": "nunavut-territorial",
+        "area_notes": "Traditional place names across Inuit Nunangat including Nunavut."
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "nunavut",
+        "toponyms",
+        "place-names",
+        "inuit",
+        "nunaliit"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "HTTP 200 confirmed directly; built with Nunaliit (requires JavaScript in browser)."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "col-north-agent",
+        "added_date": "2026-12-28"
+      },
+      "collection": "nunavut-open-deep",
+      "collection_name": "Nunavut Open Geospatial, Ice & Heritage Index",
+      "jurisdiction": "NU",
+      "city": "Iqaluit",
+      "category_name": "Inuit Place Names & Cultural Atlases",
+      "dimension": "heritage-archives"
+    },
+    {
+      "id": "inuit-siku-atlas",
+      "name": "Inuit Siku Atlas (Atlas of Inuit Sea Ice Knowledge & Use)",
+      "category": "heritage-archives-place-names",
+      "entry_type": [
+        "web-app",
+        "archive"
+      ],
+      "url": "https://sikuatlas.ca/index.html",
+      "summary": "Interactive Nunaliit-built atlas documenting Inuit sea-ice knowledge, Inuktitut ice terminology, travel routes, and oral histories across Baffin Island communities in Nunavut.",
+      "creators": [
+        "Carleton University — GCRC",
+        "Inuit Community Partners"
+      ],
+      "coverage": {
+        "scope": "baffin-qikiqtaaluk",
+        "area_notes": "Baffin Island communities including Cape Dorset (Kinngait), Igloolik, and Pangnirtung."
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "nunavut",
+        "siku",
+        "sea-ice",
+        "inuit",
+        "nunaliit"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "HTTP 200 confirmed directly; built with Nunaliit (requires JavaScript in browser)."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "col-north-agent",
+        "added_date": "2026-12-28"
+      },
+      "collection": "nunavut-open-deep",
+      "collection_name": "Nunavut Open Geospatial, Ice & Heritage Index",
+      "jurisdiction": "NU",
+      "city": "Iqaluit",
+      "category_name": "Inuit Place Names & Cultural Atlases",
+      "dimension": "heritage-archives"
+    },
+    {
+      "id": "nunavut-climate-change-secretariat",
+      "name": "Nunavut Climate Change Secretariat & Permafrost Databank",
+      "category": "environment-climate-permafrost",
+      "entry_type": [
+        "platform",
+        "dataset"
+      ],
+      "url": "https://climatechangenunavut.ca/",
+      "summary": "Official Government of Nunavut Climate Change Secretariat portal providing adaptation and mitigation resources, impacts information, and access to the Nunavut Permafrost Databank.",
+      "creators": [
+        "Government of Nunavut — Climate Change Secretariat"
+      ],
+      "coverage": {
+        "scope": "nunavut-territorial",
+        "area_notes": "Territory-wide climate adaptation and permafrost monitoring."
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "nunavut",
+        "climate",
+        "permafrost",
+        "adaptation",
+        "databank"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "HTTP 200 confirmed directly with Nunavut Permafrost Databank listed in main navigation."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "col-north-agent",
+        "added_date": "2026-12-28"
+      },
+      "collection": "nunavut-open-deep",
+      "collection_name": "Nunavut Open Geospatial, Ice & Heritage Index",
+      "jurisdiction": "NU",
+      "city": "Iqaluit",
+      "category_name": "Sea Ice, Permafrost & Climate Research",
+      "dimension": "environment-climate"
+    },
+    {
+      "id": "nunavut-geoscience-portal",
+      "name": "Nunavut Geoscience Portal (NUMIN & CNGO Series)",
+      "category": "official-open-data",
+      "entry_type": [
+        "platform",
+        "dataset"
+      ],
+      "url": "https://nunavutgeoscience.ca/en/",
+      "summary": "Multilingual geoscience portal offering the NUMIN mineral occurrence gateway, showings, CNGO Geoscience Data Series, Open File Map Series, and Nunavut Mineral Project Inventory.",
+      "creators": [
+        "Canada-Nunavut Geoscience Office"
+      ],
+      "coverage": {
+        "scope": "nunavut-territorial",
+        "area_notes": "Territory-wide bedrock, surficial geology, and mineral data."
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "nunavut",
+        "geoscience",
+        "geology",
+        "cngo",
+        "maps"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "HTTP 200 confirmed directly on nunavutgeoscience.ca/en/."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "col-north-agent",
+        "added_date": "2026-12-28"
+      },
+      "collection": "nunavut-open-deep",
+      "collection_name": "Nunavut Open Geospatial, Ice & Heritage Index",
+      "jurisdiction": "NU",
+      "city": "Iqaluit",
+      "category_name": "Official Planning, Lands & Geoscience",
+      "dimension": "geospatial-maps"
+    },
+    {
+      "id": "nunavut-map-viewer-cirnac",
+      "name": "Nunavut Map Viewer (CIRNAC)",
+      "category": "interactive-web-maps",
+      "entry_type": [
+        "web-app",
+        "platform"
+      ],
+      "url": "https://services.aadnc-aandc.gc.ca/nms2-scn/gv/index.html",
+      "summary": "Bilingual interactive federal map viewer hosted by Crown-Indigenous Relations and Northern Affairs Canada providing spatial visualization for Nunavut land, environment, and northern affairs layers.",
+      "creators": [
+        "Crown-Indigenous Relations and Northern Affairs Canada"
+      ],
+      "coverage": {
+        "scope": "nunavut-territorial",
+        "area_notes": "Territory-wide federal and northern administrative map layers."
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "nunavut",
+        "web-map",
+        "cirnac",
+        "federal",
+        "gis"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "HTTP 200 confirmed directly on services.aadnc-aandc.gc.ca."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "col-north-agent",
+        "added_date": "2026-12-28"
+      },
+      "collection": "nunavut-open-deep",
+      "collection_name": "Nunavut Open Geospatial, Ice & Heritage Index",
+      "jurisdiction": "NU",
+      "city": "Iqaluit",
+      "category_name": "Interactive Map Viewers & Marine Atlases",
+      "dimension": "3d-spatial"
+    },
+    {
+      "id": "nunavut-planning-commission",
+      "name": "Nunavut Planning Commission & Public Registry",
+      "category": "official-open-data",
+      "entry_type": [
+        "platform",
+        "archive"
+      ],
+      "url": "https://www.nunavut.ca/en",
+      "summary": "Multilingual (English, French, Inuktitut) portal of the Nunavut Planning Commission hosting land-use planning documentation, public registry submissions, and regional planning resources.",
+      "creators": [
+        "Nunavut Planning Commission"
+      ],
+      "coverage": {
+        "scope": "nunavut-territorial",
+        "area_notes": "Nunavut Settlement Area land-use planning regions."
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "nunavut",
+        "land-use",
+        "planning",
+        "registry",
+        "inuktitut"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "HTTP 200 confirmed directly on nunavut.ca/en."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "col-north-agent",
+        "added_date": "2026-12-28"
+      },
+      "collection": "nunavut-open-deep",
+      "collection_name": "Nunavut Open Geospatial, Ice & Heritage Index",
+      "jurisdiction": "NU",
+      "city": "Iqaluit",
+      "category_name": "Official Planning, Lands & Geoscience",
+      "dimension": "geospatial-maps"
+    },
+    {
+      "id": "nunavut-research-institute",
+      "name": "Nunavut Research Institute (NRI)",
+      "category": "research-community-media",
+      "entry_type": [
+        "platform",
+        "archive"
+      ],
+      "url": "https://www.nri.nu.ca/",
+      "summary": "Division of Nunavut Arctic College administering territorial scientific research licensing, laboratories, and community-oriented research support across Nunavut.",
+      "creators": [
+        "Nunavut Arctic College — Nunavut Research Institute"
+      ],
+      "coverage": {
+        "scope": "nunavut-territorial",
+        "area_notes": "Territory-wide research licensing and regional laboratories in Iqaluit."
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "nunavut",
+        "research",
+        "licensing",
+        "science",
+        "arctic"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "HTTP 200 confirmed directly on nri.nu.ca."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "col-north-agent",
+        "added_date": "2026-12-28"
+      },
+      "collection": "nunavut-open-deep",
+      "collection_name": "Nunavut Open Geospatial, Ice & Heritage Index",
+      "jurisdiction": "NU",
+      "city": "Iqaluit",
+      "category_name": "Community Knowledge Apps & Research",
+      "dimension": "culture-community"
+    },
+    {
+      "id": "siku-indigenous-knowledge-app",
+      "name": "SIKU — The Indigenous Knowledge Social Network",
+      "category": "research-community-media",
+      "entry_type": [
+        "platform",
+        "web-app"
+      ],
+      "url": "https://siku.org/",
+      "summary": "Indigenous-built mapping and environmental monitoring platform supporting land users and communities with data-sovereign tools for Ice Watch, Goose Watch, Qikiqtait, and local observations.",
+      "creators": [
+        "Arctic Eider Society"
+      ],
+      "coverage": {
+        "scope": "nunavut-marine",
+        "area_notes": "Inuit and Indigenous communities across Nunavut and Inuit Nunangat."
+      },
+      "access": "free-account",
+      "status": "active",
+      "tags": [
+        "nunavut",
+        "siku",
+        "indigenous-knowledge",
+        "sea-ice",
+        "community"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "HTTP 200 confirmed directly on siku.org."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "col-north-agent",
+        "added_date": "2026-12-28"
+      },
+      "collection": "nunavut-open-deep",
+      "collection_name": "Nunavut Open Geospatial, Ice & Heritage Index",
+      "jurisdiction": "NU",
+      "city": "Iqaluit",
+      "category_name": "Community Knowledge Apps & Research",
+      "dimension": "culture-community"
+    },
+    {
+      "id": "smartice-sea-ice-monitoring",
+      "name": "SmartICE Sea-Ice Monitoring & Community Maps",
+      "category": "environment-climate-permafrost",
+      "entry_type": [
+        "platform",
+        "web-app"
+      ],
+      "url": "https://smartice.org/",
+      "summary": "Social enterprise combining Inuit knowledge and sea-ice thickness monitoring technology to co-produce community sea-ice maps and safe-travel decision support across northern communities.",
+      "creators": [
+        "SmartICE"
+      ],
+      "coverage": {
+        "scope": "nunavut-marine",
+        "area_notes": "Arctic and sub-Arctic sea-ice monitoring communities including Nunavut hamlets."
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "nunavut",
+        "sea-ice",
+        "community",
+        "monitoring",
+        "safety"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "HTTP 200 confirmed directly on smartice.org."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "col-north-agent",
+        "added_date": "2026-12-28"
+      },
+      "collection": "nunavut-open-deep",
+      "collection_name": "Nunavut Open Geospatial, Ice & Heritage Index",
+      "jurisdiction": "NU",
+      "city": "Iqaluit",
+      "category_name": "Sea Ice, Permafrost & Climate Research",
+      "dimension": "environment-climate"
+    }
+  ]
+}

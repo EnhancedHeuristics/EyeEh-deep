@@ -1,0 +1,32 @@
+id: ubc-geospatial-opendata
+name: UBC Geospatial Open Data
+category: official-open-data
+entry_type:
+- dataset
+- source-code
+url: https://github.com/UBCGeodata/ubc-geospatial-opendata
+summary: University of British Columbia open geospatial data repository containing operational and wayfinding
+  layers for the UBC Vancouver campus, including building footprints, addresses, and landscape features.
+creators:
+- UBC Geodata
+last_updated: '2026-08-04'
+coverage:
+  scope: ubc-point-grey
+access: free-open
+status: active
+open_source: true
+key_metrics: 17 GitHub stars; updated 2026-08-04
+tags:
+- ubc
+- campus
+- geospatial
+- open-data
+last_verified: '2026-12-28'
+verification:
+  method: github-api
+  confidence: high
+  notes: Verified via GitHub API repos/UBCGeodata/ubc-geospatial-opendata.
+provenance:
+  discovered_via: github
+  added_by: antigravity-agent
+  added_date: '2026-12-28'

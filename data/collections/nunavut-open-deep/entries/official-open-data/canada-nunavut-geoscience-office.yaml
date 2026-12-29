@@ -1,0 +1,32 @@
+id: canada-nunavut-geoscience-office
+name: Canada-Nunavut Geoscience Office (CNGO)
+category: official-open-data
+entry_type:
+- platform
+- archive
+url: https://cngo-bgcn.ca/
+summary: Joint partnership office of the Government of Canada, Government of Nunavut, and Nunavut Tunngavik
+  Incorporated delivering geoscience research, open-file maps, and public earth-science publications.
+creators:
+- Canada-Nunavut Geoscience Office
+- Nunavut Tunngavik Incorporated
+coverage:
+  scope: nunavut-territorial
+  area_notes: Nunavut bedrock and surficial geoscience programs.
+access: free-open
+status: active
+tags:
+- nunavut
+- cngo
+- geoscience
+- publications
+- partnership
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+  notes: HTTP 200 confirmed directly on cngo-bgcn.ca.
+provenance:
+  discovered_via: web-search
+  added_by: col-north-agent
+  added_date: '2026-12-28'

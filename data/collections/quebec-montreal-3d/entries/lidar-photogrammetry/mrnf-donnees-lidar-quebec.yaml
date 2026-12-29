@@ -1,0 +1,37 @@
+id: mrnf-donnees-lidar-quebec
+name: MRNF — Données lidar du Québec
+category: lidar-photogrammetry
+entry_type:
+- dataset
+- point-cloud
+url: https://www.donneesquebec.ca/recherche/dataset/donnees-lidar-du-quebec
+summary: Authoritative provincial airborne LiDAR acquisition index and classified point-cloud access portal covering urbanized and forested regions across southern Québec, including Montréal, Québec City, Laval, Gatineau, and Sherbrooke.
+creators:
+- Ministère des Ressources naturelles et des Forêts (MRNF)
+last_updated: "2026-12-20"
+coverage:
+  scope: quebec-provincial
+access: free-open
+status: active
+license: CC-BY-4.0
+formats:
+- FGDB
+- GPKG
+- WMS
+- HTML
+- PDF
+key_metrics: 7 resource files on Données Québec; metadata updated 2026-12-20.
+tags:
+- quebec
+- lidar
+- point-cloud
+- mrnf
+- elevation
+last_verified: "2026-12-28"
+verification:
+  method: fetched-page
+  confidence: high
+provenance:
+  discovered_via: open-data-portal
+  added_by: antigravity-agent
+  added_date: "2026-12-28"

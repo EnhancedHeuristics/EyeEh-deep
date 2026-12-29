@@ -1,0 +1,35 @@
+id: nunavut-open-deep
+name: Nunavut Open Geospatial, Ice & Heritage Index
+name_fr: Index géospatial, des glaces et patrimonial ouvert du Nunavut
+summary: Curated, schema-validated index of Government of Nunavut Community Services planning and GIS
+  data, Nunavut Planning Commission, CNGO geoscience, CIRNAC Nunavut Map Viewer, Inuit Siku Atlas, SIKU
+  app, SmartICE, Inuit Place Names Atlas, Arctic Corridors, and Nunavut research repositories.
+summary_fr: Répertoire organisé et validé par schéma des données SIG et d'aménagement du Nunavut, de la
+  Commission d'aménagement du Nunavut, des géosciences CNGO, de la visionneuse du Nunavut, de l'Atlas
+  Inuit Siku, de SIKU, SmartICE, des toponymes inuits, d'Arctic Corridors et de la recherche au Nunavut.
+jurisdiction: NU
+city: Iqaluit
+dimensions:
+- 3d-spatial
+- geospatial-maps
+- civic-transit
+- heritage-archives
+- environment-climate
+- culture-community
+status: active
+coverage_scopes:
+- city-of-iqaluit
+- nunavut-territorial
+- baffin-qikiqtaaluk
+- nunavut-marine
+- eureka-high-arctic
+maintainer: TitanHold / EyeEh-deep
+roadmap_doc: docs/ROADMAP.md
+created_date: '2026-12-28'
+tags:
+- nunavut
+- iqaluit
+- inuit
+- sea-ice
+- geoscience
+- heritage

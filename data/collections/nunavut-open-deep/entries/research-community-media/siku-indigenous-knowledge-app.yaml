@@ -1,0 +1,31 @@
+id: siku-indigenous-knowledge-app
+name: SIKU — The Indigenous Knowledge Social Network
+category: research-community-media
+entry_type:
+- platform
+- web-app
+url: https://siku.org/
+summary: Indigenous-built mapping and environmental monitoring platform supporting land users and communities
+  with data-sovereign tools for Ice Watch, Goose Watch, Qikiqtait, and local observations.
+creators:
+- Arctic Eider Society
+coverage:
+  scope: nunavut-marine
+  area_notes: Inuit and Indigenous communities across Nunavut and Inuit Nunangat.
+access: free-account
+status: active
+tags:
+- nunavut
+- siku
+- indigenous-knowledge
+- sea-ice
+- community
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+  notes: HTTP 200 confirmed directly on siku.org.
+provenance:
+  discovered_via: web-search
+  added_by: col-north-agent
+  added_date: '2026-12-28'

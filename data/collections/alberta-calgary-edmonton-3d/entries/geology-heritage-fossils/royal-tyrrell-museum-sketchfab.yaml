@@ -1,0 +1,30 @@
+id: royal-tyrrell-museum-sketchfab
+name: Royal Tyrrell Museum of Palaeontology (Sketchfab)
+category: geology-heritage-fossils
+city: Drumheller
+entry_type:
+- mesh-model
+- archive
+url: https://sketchfab.com/royaltyrrell
+summary: Official Sketchfab collection of Canada's dinosaur museum in Alberta's badlands, publishing interactive
+  3D scans of fossil specimens and prehistoric material.
+creators:
+- Royal Tyrrell Museum of Palaeontology
+coverage:
+  scope: badlands-dinosaur-park
+access: free-open
+status: active
+tags:
+- dinosaurs
+- fossils
+- drumheller
+- sketchfab
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+  notes: HTTP 200 verified in initial check (subsequent 202 bot filter on Sketchfab).
+provenance:
+  discovered_via: web-search
+  added_by: antigravity-agent
+  added_date: '2026-12-28'

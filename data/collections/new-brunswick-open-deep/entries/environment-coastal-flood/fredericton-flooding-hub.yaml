@@ -1,0 +1,29 @@
+id: fredericton-flooding-hub
+name: City of Fredericton Flooding & Preparedness Hub
+category: environment-coastal-flood
+entry_type:
+- platform
+- document
+url: https://www.fredericton.ca/flooding
+summary: Official municipal flooding information hub covering river level monitoring guidance, mitigation
+  resources, and seasonal preparedness for Fredericton.
+creators:
+- City of Fredericton
+coverage:
+  scope: fredericton
+  area_notes: Wolastoq / Saint John River corridor through Fredericton.
+access: free-open
+status: active
+tags:
+- fredericton
+- flooding
+- preparedness
+- river
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+provenance:
+  discovered_via: web-search
+  added_by: antigravity-agent
+  added_date: '2026-12-28'

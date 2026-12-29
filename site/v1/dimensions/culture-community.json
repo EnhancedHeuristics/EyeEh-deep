@@ -1,0 +1,1785 @@
+{
+  "schema_version": 1,
+  "dimension": {
+    "id": "culture-community",
+    "order": 6,
+    "name_en": "Open Media, Games, Virtual Worlds & Community",
+    "name_fr": "Médias ouverts, mondes virtuels et communauté",
+    "description_en": "Scale Minecraft builds, city-builder maps, flight-sim scenery, indie virtual worlds, and publicly viewable physical scale models.",
+    "description_fr": "Reconstructions Minecraft à l'échelle, cartes de simulateurs urbains et de vol, mondes virtuels indépendants et maquettes physiques."
+  },
+  "count": 38,
+  "collections": [
+    "alberta-calgary-edmonton-3d",
+    "bc-vancouver-3d",
+    "canada-open-deep",
+    "manitoba-winnipeg-3d",
+    "newfoundland-labrador-open-deep",
+    "nunavut-open-deep",
+    "nwt-open-deep",
+    "ontario-ottawa-3d",
+    "quebec-montreal-3d",
+    "toronto-3d"
+  ],
+  "jurisdictions": [
+    "AB",
+    "BC",
+    "CA",
+    "MB",
+    "NL",
+    "NT",
+    "NU",
+    "ON",
+    "QC"
+  ],
+  "entries": [
+    {
+      "id": "ags-dinosaur-provincial-park-campground-minecraft",
+      "name": "AGS Dinosaur Provincial Park Campground in Minecraft",
+      "category": "games-virtual-worlds",
+      "entry_type": [
+        "game-world",
+        "dataset"
+      ],
+      "url": "https://ags.aer.ca/public-geoscience/dinosaur-provincial-park-campground-minecraft",
+      "summary": "Interactive Minecraft world built by the Alberta Geological Survey bringing the Dinosaur Provincial Park campground and underlying badlands formations into block scale for exploring dinosaur bone beds.",
+      "creators": [
+        "Alberta Geological Survey"
+      ],
+      "coverage": {
+        "scope": "badlands-dinosaur-park"
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "minecraft",
+        "dinosaur-park",
+        "geology",
+        "alberta"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "HTTP 200 verified at ags.aer.ca."
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "antigravity-agent",
+        "added_date": "2026-12-28"
+      },
+      "collection": "alberta-calgary-edmonton-3d",
+      "collection_name": "Alberta, Calgary & Edmonton 3D Index",
+      "jurisdiction": "AB",
+      "city": "Calgary",
+      "category_name": "Games, Flight Sims & Virtual Worlds",
+      "dimension": "culture-community"
+    },
+    {
+      "id": "ags-dinosaur-provincial-park-region-minecraft",
+      "name": "AGS Dinosaur Provincial Park Region in Minecraft",
+      "category": "games-virtual-worlds",
+      "entry_type": [
+        "game-world",
+        "dataset"
+      ],
+      "url": "https://ags.aer.ca/public-geoscience/dinosaur-provincial-park-region-minecraft",
+      "summary": "Regional-scale Minecraft geological model of Dinosaur Provincial Park produced by the Alberta Geological Survey from near-surface 3D framework data.",
+      "creators": [
+        "Alberta Geological Survey"
+      ],
+      "coverage": {
+        "scope": "badlands-dinosaur-park"
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "minecraft",
+        "dinosaur-park",
+        "geology",
+        "badlands"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "HTTP 200 verified at ags.aer.ca."
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "antigravity-agent",
+        "added_date": "2026-12-28"
+      },
+      "collection": "alberta-calgary-edmonton-3d",
+      "collection_name": "Alberta, Calgary & Edmonton 3D Index",
+      "jurisdiction": "AB",
+      "city": "Calgary",
+      "category_name": "Games, Flight Sims & Virtual Worlds",
+      "dimension": "culture-community"
+    },
+    {
+      "id": "ags-peace-river-minecraft",
+      "name": "AGS Peace River in Minecraft (Solid Blocks)",
+      "category": "games-virtual-worlds",
+      "entry_type": [
+        "game-world",
+        "dataset"
+      ],
+      "url": "https://ags.aer.ca/public-geoscience/peace-river-minecraft-solid-blocks",
+      "summary": "Alberta Geological Survey Minecraft visualization translating regional Peace River geological layers and terrain into explorable solid blocks.",
+      "creators": [
+        "Alberta Geological Survey"
+      ],
+      "coverage": {
+        "scope": "alberta-provincial"
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "minecraft",
+        "peace-river",
+        "geology",
+        "alberta"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "HTTP 200 verified at ags.aer.ca."
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "antigravity-agent",
+        "added_date": "2026-12-28"
+      },
+      "collection": "alberta-calgary-edmonton-3d",
+      "collection_name": "Alberta, Calgary & Edmonton 3D Index",
+      "jurisdiction": "AB",
+      "city": "Calgary",
+      "category_name": "Games, Flight Sims & Virtual Worlds",
+      "dimension": "culture-community"
+    },
+    {
+      "id": "aurora-research-institute",
+      "name": "Aurora Research Institute (Aurora College)",
+      "category": "research-community-media",
+      "entry_type": [
+        "platform",
+        "research-paper"
+      ],
+      "url": "https://nwtresearch.com/",
+      "summary": "Research division of Aurora College licensing scientific research across the NWT, operating regional research centres, and publishing northern science resources.",
+      "creators": [
+        "Aurora College — Aurora Research Institute"
+      ],
+      "coverage": {
+        "scope": "northern-research",
+        "area_notes": "Territory-wide research licensing with centres including Inuvik and Yellowknife."
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "nwt",
+        "research",
+        "science",
+        "arctic",
+        "college"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "HTTP 200 confirmed directly on nwtresearch.com."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "col-north-agent",
+        "added_date": "2026-12-28"
+      },
+      "collection": "nwt-open-deep",
+      "collection_name": "Northwest Territories Open Geospatial & Heritage Index",
+      "jurisdiction": "NT",
+      "city": "Yellowknife",
+      "category_name": "Research Institutes, Observatories & Open Maps",
+      "dimension": "culture-community"
+    },
+    {
+      "id": "auroramax-yellowknife",
+      "name": "AuroraMAX Yellowknife Aurora Observatory",
+      "category": "research-community-media",
+      "entry_type": [
+        "web-app",
+        "platform"
+      ],
+      "url": "https://auroramax.com/",
+      "summary": "Public outreach observatory and web portal providing aurora borealis sky monitoring and viewing resources centered on Yellowknife, Northwest Territories.",
+      "creators": [
+        "University of Calgary — AuroraMAX"
+      ],
+      "coverage": {
+        "scope": "city-of-yellowknife",
+        "area_notes": "Sky observatory positioned in Yellowknife, NWT."
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "yellowknife",
+        "nwt",
+        "aurora",
+        "observatory",
+        "space-weather"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "HTTP 200 confirmed directly; SPA requires JavaScript to render live view."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "col-north-agent",
+        "added_date": "2026-12-28"
+      },
+      "collection": "nwt-open-deep",
+      "collection_name": "Northwest Territories Open Geospatial & Heritage Index",
+      "jurisdiction": "NT",
+      "city": "Yellowknife",
+      "category_name": "Research Institutes, Observatories & Open Maps",
+      "dimension": "culture-community"
+    },
+    {
+      "id": "borealis-dataverse",
+      "name": "Borealis: The Canadian Dataverse Repository",
+      "category": "open-media-research",
+      "entry_type": [
+        "platform",
+        "dataset",
+        "archive"
+      ],
+      "url": "https://borealisdata.ca/",
+      "summary": "Bilingual multidisciplinary research data repository supported by Canadian university libraries and the Digital Research Alliance of Canada, hosting open GIS datasets, historical maps, and spatial research outputs with DOIs.",
+      "creators": [
+        "Scholars Portal & Digital Research Alliance of Canada"
+      ],
+      "coverage": {
+        "scope": "pan-canadian"
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "borealis",
+        "dataverse",
+        "research-data",
+        "geospatial",
+        "doi"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "Verified HTTP 200 via direct GET check."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "col-national-on",
+        "added_date": "2026-12-28"
+      },
+      "collection": "canada-open-deep",
+      "collection_name": "Canada Federal & Pan-Canadian Open Geospatial",
+      "jurisdiction": "CA",
+      "city": "",
+      "category_name": "Open Research Repositories & National Media",
+      "dimension": "culture-community"
+    },
+    {
+      "id": "bte-canada-toronto",
+      "name": "BuildTheEarth Canada (Toronto 1:1 Minecraft)",
+      "category": "games-virtual-worlds",
+      "entry_type": [
+        "game-world",
+        "source-code"
+      ],
+      "url": "https://github.com/BTE-Canada",
+      "summary": "Canadian chapter of the global BuildTheEarth project recreating Toronto and Canada at 1:1 scale (1 block = 1 m³) on a modified Dymaxion map projection, with 3,000+ completed builds including the Rogers Centre and downtown landmarks.",
+      "coverage": {
+        "scope": "gta-gtha"
+      },
+      "access": "free-open",
+      "status": "active",
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "search-snippet",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "news-media",
+        "added_by": "antigravity-agent",
+        "added_date": "2026-12-28",
+        "social_posts": [
+          "https://www.reddit.com/r/toronto/comments/1t0dn1w/downtown_toronto_11_scale_in_minecraft/"
+        ]
+      },
+      "creators": [
+        "BuildTheEarth Canada"
+      ],
+      "year_published": "2020-2026",
+      "related_urls": [
+        {
+          "label": "TorontoToday Profile (Rogers Centre)",
+          "url": "https://www.torontotoday.ca/local/arts-culture/rogers-centre-other-toronto-landmarks-recreated-to-scale-by-minecraft-group-10138742"
+        }
+      ],
+      "key_metrics": "450+ builders and 3,000+ builds reported by TorontoToday (Jan 2025).",
+      "tags": [
+        "minecraft",
+        "build-the-earth",
+        "1-to-1",
+        "rogers-centre"
+      ],
+      "notes": "Separate project from BuildingTO.ca; BTE Canada focuses on geographic alignment across Canada and generally omits building interiors.",
+      "collection": "toronto-3d",
+      "collection_name": "Toronto 3D Index",
+      "jurisdiction": "ON",
+      "city": "Toronto",
+      "category_name": "Games, Flight Sims & Virtual Worlds",
+      "dimension": "culture-community"
+    },
+    {
+      "id": "calgary-mc-minecraft-converter",
+      "name": "calgary-mc — Calgary 3D Buildings to Minecraft Schematics",
+      "category": "games-virtual-worlds",
+      "entry_type": [
+        "tool-library",
+        "game-world",
+        "source-code"
+      ],
+      "url": "https://github.com/gavmor/calgary-mc",
+      "summary": "MIT-licensed Python utility that fetches City of Calgary open 3D building data, extrudes each footprint to roof height at 1 block = 1 m, and exports Sponge Schematic v3 (.schem) files for WorldEdit.",
+      "creators": [
+        "gavmor"
+      ],
+      "last_updated": "2026-12-07",
+      "coverage": {
+        "scope": "city-of-calgary"
+      },
+      "access": "free-open",
+      "status": "active",
+      "license": "MIT",
+      "open_source": true,
+      "tech_stack": [
+        "Python"
+      ],
+      "formats": [
+        "SCHEM"
+      ],
+      "data_sources": [
+        "City of Calgary 3D Buildings"
+      ],
+      "tags": [
+        "calgary",
+        "minecraft",
+        "schematic",
+        "converter"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "github-api",
+        "confidence": "high",
+        "notes": "Verified via GitHub API and README."
+      },
+      "provenance": {
+        "discovered_via": "github",
+        "added_by": "antigravity-agent",
+        "added_date": "2026-12-28"
+      },
+      "collection": "alberta-calgary-edmonton-3d",
+      "collection_name": "Alberta, Calgary & Edmonton 3D Index",
+      "jurisdiction": "AB",
+      "city": "Calgary",
+      "category_name": "Games, Flight Sims & Virtual Worlds",
+      "dimension": "culture-community"
+    },
+    {
+      "id": "cities-skylines-calgary-s200",
+      "name": "Cities: Skylines — Calgary Siemens S200 LRV",
+      "category": "games-virtual-worlds",
+      "entry_type": [
+        "game-world"
+      ],
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=1179762647",
+      "summary": "Steam Workshop 3D transit asset modeling Calgary Transit's Siemens S200 CTrain light rail vehicle for Cities: Skylines.",
+      "creators": [
+        "Steam Workshop Creator"
+      ],
+      "coverage": {
+        "scope": "city-of-calgary"
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "cities-skylines",
+        "calgary",
+        "ctrain",
+        "transit"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "HTTP 200 verified; title Steam Workshop::Calgary Siemens S200 (Train)."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "antigravity-agent",
+        "added_date": "2026-12-28"
+      },
+      "collection": "alberta-calgary-edmonton-3d",
+      "collection_name": "Alberta, Calgary & Edmonton 3D Index",
+      "jurisdiction": "AB",
+      "city": "Calgary",
+      "category_name": "Games, Flight Sims & Virtual Worlds",
+      "dimension": "culture-community"
+    },
+    {
+      "id": "cities-skylines-montreal-vanilla",
+      "name": "Cities: Skylines — Montreal (Steam Workshop Map)",
+      "category": "games-virtual-worlds",
+      "entry_type": [
+        "game-world"
+      ],
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2832680794",
+      "summary": "Community-built Cities: Skylines Steam Workshop map recreating the Island of Montréal, Mount Royal, and the St. Lawrence River topography for urban simulation and virtual city-building.",
+      "creators": [
+        "Steam Workshop Community"
+      ],
+      "coverage": {
+        "scope": "greater-montreal"
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "montreal",
+        "cities-skylines",
+        "steam-workshop",
+        "game-world"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "medium"
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "antigravity-agent",
+        "added_date": "2026-12-28"
+      },
+      "notes": "Requires the base Cities: Skylines game on Steam.",
+      "collection": "quebec-montreal-3d",
+      "collection_name": "Québec & Montréal 3D Index",
+      "jurisdiction": "QC",
+      "city": "Montréal",
+      "category_name": "Games, City Builders & Virtual Worlds",
+      "dimension": "culture-community"
+    },
+    {
+      "id": "cities-skylines-toronto-collection",
+      "name": "Cities: Skylines — Toronto Workshop Collection",
+      "category": "games-virtual-worlds",
+      "entry_type": [
+        "game-world"
+      ],
+      "url": "https://steamcommunity.com/workshop/filedetails/?id=546394412",
+      "summary": "Steam Workshop collection aggregating Toronto Ontario assets, buildings, and a 1:1 blank Toronto map for Cities: Skylines.",
+      "coverage": {
+        "scope": "city-of-toronto"
+      },
+      "access": "free-open",
+      "status": "static-snapshot",
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "search-snippet",
+        "confidence": "medium"
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "antigravity-agent",
+        "added_date": "2026-12-28"
+      },
+      "year_published": 2015,
+      "tags": [
+        "cities-skylines",
+        "steam-workshop",
+        "collection"
+      ],
+      "collection": "toronto-3d",
+      "collection_name": "Toronto 3D Index",
+      "jurisdiction": "ON",
+      "city": "Toronto",
+      "category_name": "Games, Flight Sims & Virtual Worlds",
+      "dimension": "culture-community"
+    },
+    {
+      "id": "cities-skylines-toronto-refined",
+      "name": "Cities: Skylines — Toronto, Canada 2.0 Refined",
+      "category": "games-virtual-worlds",
+      "entry_type": [
+        "game-world"
+      ],
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=407345037",
+      "summary": "Long-standing Steam Workshop custom map recreating Toronto's geography and highway network (including Highway 401) for Cities: Skylines.",
+      "coverage": {
+        "scope": "city-of-toronto"
+      },
+      "access": "free-open",
+      "status": "static-snapshot",
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "search-snippet",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "antigravity-agent",
+        "added_date": "2026-12-28"
+      },
+      "creators": [
+        "mrxbombastic"
+      ],
+      "year_published": 2015,
+      "tags": [
+        "cities-skylines",
+        "steam-workshop",
+        "highways"
+      ],
+      "collection": "toronto-3d",
+      "collection_name": "Toronto 3D Index",
+      "jurisdiction": "ON",
+      "city": "Toronto",
+      "category_name": "Games, Flight Sims & Virtual Worlds",
+      "dimension": "culture-community"
+    },
+    {
+      "id": "cities-skylines-vancouver-map",
+      "name": "Cities: Skylines — Vancouver, BC, Canada (V2)",
+      "category": "games-virtual-worlds",
+      "entry_type": [
+        "game-world"
+      ],
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=416784906",
+      "summary": "Popular Steam Workshop map recreating Vancouver's coastlines, Burrard Inlet, Fraser River arms, and Lower Mainland terrain for Cities: Skylines.",
+      "creators": [
+        "rdnazar"
+      ],
+      "coverage": {
+        "scope": "lower-mainland"
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "cities-skylines",
+        "steam-workshop",
+        "vancouver",
+        "heightmap"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "HTTP 200 verified; title Steam Workshop::Vancouver, BC, Canada (V2)."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "antigravity-agent",
+        "added_date": "2026-12-28"
+      },
+      "collection": "bc-vancouver-3d",
+      "collection_name": "BC & Vancouver 3D Index",
+      "jurisdiction": "BC",
+      "city": "Vancouver",
+      "category_name": "Games, Flight Sims & Virtual Worlds",
+      "dimension": "culture-community"
+    },
+    {
+      "id": "cranbrook-granville-island-model-railway",
+      "name": "Cranbrook History Centre O-Gauge Model Railway (ex-Granville Island)",
+      "category": "physical-scale-models",
+      "city": "Cranbrook",
+      "entry_type": [
+        "physical-model"
+      ],
+      "url": "https://www.cranbrookhistorycentre.com/exhibit/model-railway/",
+      "summary": "World-class floor-to-ceiling O-gauge model railway diorama originally built for Vancouver's former Granville Island Museum and relocated to the Cranbrook History Centre, depicting British Columbia CPR and CNR landscapes.",
+      "creators": [
+        "Cranbrook History Centre",
+        "John Keith-King",
+        "Warren Jones"
+      ],
+      "coverage": {
+        "scope": "bc-provincial",
+        "area_notes": "Originally built in Vancouver (Granville Island); permanently exhibited in Cranbrook, BC."
+      },
+      "access": "in-person-ticketed",
+      "status": "active",
+      "key_metrics": "Over 80 ft long multi-level layout; approx. 6,000 handcrafted model trees",
+      "tags": [
+        "model-railway",
+        "diorama",
+        "granville-island",
+        "physical-model"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "HTTP 200 verified at cranbrookhistorycentre.com/exhibit/model-railway/."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "antigravity-agent",
+        "added_date": "2026-12-28"
+      },
+      "collection": "bc-vancouver-3d",
+      "collection_name": "BC & Vancouver 3D Index",
+      "jurisdiction": "BC",
+      "category_name": "Physical Scale Models & Exhibitions",
+      "dimension": "culture-community"
+    },
+    {
+      "id": "frdr-canada-repository",
+      "name": "Federated Research Data Repository (FRDR-DFDR)",
+      "category": "open-media-research",
+      "entry_type": [
+        "platform",
+        "dataset",
+        "archive"
+      ],
+      "url": "https://www.frdr-dfdr.ca/repo/",
+      "summary": "National bilingual repository for large-scale Canadian research datasets such as LiDAR archives, satellite imagery, and spatial modelling outputs, supporting persistent DOIs and public downloads.",
+      "creators": [
+        "Digital Research Alliance of Canada"
+      ],
+      "coverage": {
+        "scope": "pan-canadian"
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "frdr",
+        "research-data",
+        "large-datasets",
+        "open-science"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "Verified HTTP 200 via direct GET check."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "col-national-on",
+        "added_date": "2026-12-28"
+      },
+      "collection": "canada-open-deep",
+      "collection_name": "Canada Federal & Pan-Canadian Open Geospatial",
+      "jurisdiction": "CA",
+      "city": "",
+      "category_name": "Open Research Repositories & National Media",
+      "dimension": "culture-community"
+    },
+    {
+      "id": "gros-morne-national-park",
+      "name": "Gros Morne National Park",
+      "category": "culture-parks-community",
+      "city": "Rocky Harbour",
+      "entry_type": [
+        "platform",
+        "document"
+      ],
+      "url": "https://parks.canada.ca/pn-np/nl/grosmorne",
+      "summary": "Official Parks Canada portal for Gros Morne National Park, a UNESCO World Heritage Site on Newfoundland's west coast featuring geology, coastal trails, and visitor maps.",
+      "creators": [
+        "Parks Canada"
+      ],
+      "coverage": {
+        "scope": "gros-morne"
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "gros-morne",
+        "unesco",
+        "parks",
+        "geology",
+        "newfoundland"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "antigravity-agent",
+        "added_date": "2026-12-28"
+      },
+      "collection": "newfoundland-labrador-open-deep",
+      "collection_name": "Newfoundland & Labrador Open & Marine Index",
+      "jurisdiction": "NL",
+      "category_name": "Icebergs, Parks & Public Discovery Maps",
+      "dimension": "culture-community"
+    },
+    {
+      "id": "gta-the-6",
+      "name": "GTA: THE 6",
+      "category": "games-virtual-worlds",
+      "entry_type": [
+        "game-world",
+        "web-app",
+        "source-code"
+      ],
+      "url": "https://github.com/Youseph-Elkhouly/gta-the-6",
+      "summary": "Browser-based open-world 3D game layer built on top of johnfewell/slop-toronto (Three.js WebGPURenderer + TSL with WebGL2 fallback), letting players walk, cycle, drive, and fly across downtown Toronto with committed city data.",
+      "coverage": {
+        "scope": "downtown-core"
+      },
+      "access": "free-open",
+      "status": "beta-wip",
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "github-api",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "github",
+        "added_by": "antigravity-agent",
+        "added_date": "2026-12-28"
+      },
+      "demo_url": "https://gta-the-6.onrender.com/explore.html",
+      "creators": [
+        "Youseph-Elkhouly"
+      ],
+      "year_published": 2026,
+      "last_updated": "2026-11-02",
+      "open_source": true,
+      "tech_stack": [
+        "Three.js",
+        "WebGPU",
+        "WebGL2",
+        "TSL"
+      ],
+      "data_sources": [
+        "Slop Toronto",
+        "City of Toronto Open Data",
+        "OpenStreetMap"
+      ],
+      "tags": [
+        "browser-game",
+        "open-world",
+        "webgpu",
+        "slop-toronto"
+      ],
+      "notes": "README states project code is MIT-licensed while third-party data/models retain their own terms; no top-level SPDX license file detected by GitHub API.",
+      "collection": "toronto-3d",
+      "collection_name": "Toronto 3D Index",
+      "jurisdiction": "ON",
+      "city": "Toronto",
+      "category_name": "Games, Flight Sims & Virtual Worlds",
+      "dimension": "culture-community"
+    },
+    {
+      "id": "iceberg-finder-nl",
+      "name": "Iceberg Finder (Newfoundland & Labrador)",
+      "category": "culture-parks-community",
+      "entry_type": [
+        "web-app",
+        "platform"
+      ],
+      "url": "https://icebergfinder.com/",
+      "summary": "Interactive public tracking map combining operator and visitor sightings to locate drifting icebergs along Newfoundland and Labrador's Iceberg Alley.",
+      "creators": [
+        "Newfoundland and Labrador Tourism"
+      ],
+      "coverage": {
+        "scope": "nl-offshore-marine"
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "icebergs",
+        "map",
+        "tourism",
+        "newfoundland",
+        "labrador"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "antigravity-agent",
+        "added_date": "2026-12-28"
+      },
+      "collection": "newfoundland-labrador-open-deep",
+      "collection_name": "Newfoundland & Labrador Open & Marine Index",
+      "jurisdiction": "NL",
+      "city": "St. John's",
+      "category_name": "Icebergs, Parks & Public Discovery Maps",
+      "dimension": "culture-community"
+    },
+    {
+      "id": "lunaris-research-discovery",
+      "name": "Lunaris - Canadian Research Data Discovery",
+      "category": "open-media-research",
+      "entry_type": [
+        "platform",
+        "web-app"
+      ],
+      "url": "https://www.lunaris.ca/",
+      "summary": "Bilingual national research data discovery portal aggregating metadata from Canadian academic and public repositories with both keyword and map-based geospatial search.",
+      "creators": [
+        "Digital Research Alliance of Canada"
+      ],
+      "coverage": {
+        "scope": "pan-canadian"
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "lunaris",
+        "discovery",
+        "geospatial-search",
+        "open-science"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "Verified HTTP 200 via direct GET check."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "col-national-on",
+        "added_date": "2026-12-28"
+      },
+      "collection": "canada-open-deep",
+      "collection_name": "Canada Federal & Pan-Canadian Open Geospatial",
+      "jurisdiction": "CA",
+      "city": "",
+      "category_name": "Open Research Repositories & National Media",
+      "dimension": "culture-community"
+    },
+    {
+      "id": "building-toronto-minecraft",
+      "name": "Minecraft Building Toronto Project (BuildingTO.ca)",
+      "category": "games-virtual-worlds",
+      "entry_type": [
+        "game-world"
+      ],
+      "url": "https://inizicraft.net/Toronto.html",
+      "summary": "Volunteer 1:1 scale Minecraft Java recreation of Toronto started in April 2017—distinct from BuildTheEarth Canada—featuring building interiors, subway lines, Union Station, CN Tower, and a public server at BuildingTO.ca.",
+      "coverage": {
+        "scope": "city-of-toronto"
+      },
+      "access": "free-open",
+      "status": "active",
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "search-snippet",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "reddit",
+        "added_by": "antigravity-agent",
+        "added_date": "2026-12-28",
+        "social_posts": [
+          "https://www.reddit.com/r/toronto/comments/1ij95y7/entering_the_eighth_year_of_building_toronto_in/"
+        ]
+      },
+      "creators": [
+        "Building Toronto Team / Gamefruitpulp"
+      ],
+      "year_published": "2017-2026",
+      "related_urls": [
+        {
+          "label": "Dynamic Web Map",
+          "url": "http://inizicraft.net/torontomap/"
+        },
+        {
+          "label": "Community Subreddit (r/MCBuildingToronto)",
+          "url": "https://www.reddit.com/r/MCBuildingToronto/"
+        },
+        {
+          "label": "2025 Year in Review (YouTube)",
+          "url": "https://www.youtube.com/watch?v=8ZPRIkpeGi4"
+        }
+      ],
+      "tags": [
+        "minecraft",
+        "1-to-1",
+        "interiors",
+        "subway",
+        "community"
+      ],
+      "notes": "Requires Minecraft Java Edition to connect to BuildingTO.ca. Uses a straightened street grid rather than BTE's Dymaxion projection.",
+      "collection": "toronto-3d",
+      "collection_name": "Toronto 3D Index",
+      "jurisdiction": "ON",
+      "city": "Toronto",
+      "category_name": "Games, Flight Sims & Virtual Worlds",
+      "dimension": "culture-community"
+    },
+    {
+      "id": "msfs-gta-enhancement-pack",
+      "name": "MSFS Greater Toronto Area Enhancement Pack",
+      "category": "games-virtual-worlds",
+      "entry_type": [
+        "flight-sim"
+      ],
+      "url": "https://flightsim.to/addon/538/greater-toronto-area-enhancement-pack",
+      "summary": "Free community scenery pack enhancing Microsoft Flight Simulator 2020/2024 Toronto photogrammetry with color correction, 3 LOD levels, custom night lighting/strobes, and enriched stock objects.",
+      "coverage": {
+        "scope": "gta-gtha"
+      },
+      "access": "free-account",
+      "status": "active",
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "search-snippet",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "antigravity-agent",
+        "added_date": "2026-12-28"
+      },
+      "related_urls": [
+        {
+          "label": "MSFS Forum Release Thread",
+          "url": "https://forums.flightsimulator.com/t/free-scenery-greater-toronto-area-enhancement-pack/292471"
+        }
+      ],
+      "tags": [
+        "msfs",
+        "flight-sim",
+        "photogrammetry",
+        "night-lighting"
+      ],
+      "collection": "toronto-3d",
+      "collection_name": "Toronto 3D Index",
+      "jurisdiction": "ON",
+      "city": "Toronto",
+      "category_name": "Games, Flight Sims & Virtual Worlds",
+      "dimension": "culture-community"
+    },
+    {
+      "id": "musee-du-fort-quebec-diorama",
+      "name": "Musée du Fort — Historic Québec City Scale Diorama",
+      "category": "physical-scale-models",
+      "city": "Québec",
+      "entry_type": [
+        "physical-model"
+      ],
+      "url": "https://museedufort.com/en/",
+      "summary": "Permanent physical scale diorama and sound-and-light exhibition in Old Québec presenting the topography, fortifications, and military history of Québec City opposite the Château Frontenac.",
+      "creators": [
+        "Musée du Fort"
+      ],
+      "coverage": {
+        "scope": "quebec-city"
+      },
+      "access": "in-person-ticketed",
+      "status": "active",
+      "tags": [
+        "quebec-city",
+        "diorama",
+        "physical-model",
+        "old-quebec",
+        "museum"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "antigravity-agent",
+        "added_date": "2026-12-28"
+      },
+      "collection": "quebec-montreal-3d",
+      "collection_name": "Québec & Montréal 3D Index",
+      "jurisdiction": "QC",
+      "category_name": "Physical Scale Models & Exhibitions",
+      "dimension": "culture-community"
+    },
+    {
+      "id": "nfb-archives",
+      "name": "National Film Board of Canada (NFB) Archives",
+      "category": "open-media-research",
+      "entry_type": [
+        "archive",
+        "platform",
+        "video-timelapse"
+      ],
+      "url": "https://archives.nfb.ca/",
+      "related_urls": [
+        {
+          "label": "NFB Online Film Collection",
+          "url": "https://www.nfb.ca/"
+        }
+      ],
+      "summary": "Archival footage and photography discovery portal of the National Film Board of Canada covering Canadian documentary, urban, and cultural history. Companion streaming catalog at nfb.ca offers free online viewing.",
+      "creators": [
+        "National Film Board of Canada (NFB / ONF)"
+      ],
+      "coverage": {
+        "scope": "pan-canadian"
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "nfb",
+        "onf",
+        "film-archive",
+        "documentary",
+        "media"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "Verified HTTP 200 on archives.nfb.ca and nfb.ca."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "col-national-on",
+        "added_date": "2026-12-28"
+      },
+      "collection": "canada-open-deep",
+      "collection_name": "Canada Federal & Pan-Canadian Open Geospatial",
+      "jurisdiction": "CA",
+      "city": "",
+      "category_name": "Open Research Repositories & National Media",
+      "dimension": "culture-community"
+    },
+    {
+      "id": "nunavut-research-institute",
+      "name": "Nunavut Research Institute (NRI)",
+      "category": "research-community-media",
+      "entry_type": [
+        "platform",
+        "archive"
+      ],
+      "url": "https://www.nri.nu.ca/",
+      "summary": "Division of Nunavut Arctic College administering territorial scientific research licensing, laboratories, and community-oriented research support across Nunavut.",
+      "creators": [
+        "Nunavut Arctic College — Nunavut Research Institute"
+      ],
+      "coverage": {
+        "scope": "nunavut-territorial",
+        "area_notes": "Territory-wide research licensing and regional laboratories in Iqaluit."
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "nunavut",
+        "research",
+        "licensing",
+        "science",
+        "arctic"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "HTTP 200 confirmed directly on nri.nu.ca."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "col-north-agent",
+        "added_date": "2026-12-28"
+      },
+      "collection": "nunavut-open-deep",
+      "collection_name": "Nunavut Open Geospatial, Ice & Heritage Index",
+      "jurisdiction": "NU",
+      "city": "Iqaluit",
+      "category_name": "Community Knowledge Apps & Research",
+      "dimension": "culture-community"
+    },
+    {
+      "id": "open-city-streets-toronto",
+      "name": "Open City Streets — The 6ix (Toronto Edition)",
+      "category": "games-virtual-worlds",
+      "entry_type": [
+        "game-world",
+        "web-app",
+        "source-code"
+      ],
+      "url": "https://playthe6ix.com/",
+      "summary": "Open-source multiplayer browser game where players drive, race, and fly past the CN Tower and downtown Toronto, part of the multi-city Open City Streets engine.",
+      "coverage": {
+        "scope": "downtown-core"
+      },
+      "access": "free-open",
+      "status": "active",
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "github-api",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "github",
+        "added_by": "antigravity-agent",
+        "added_date": "2026-12-28"
+      },
+      "repo_url": "https://github.com/rami-maalouf/open-city-streets",
+      "demo_url": "https://opencitystreets.com/toronto",
+      "creators": [
+        "Rami Maalouf & contributors"
+      ],
+      "year_published": 2026,
+      "last_updated": "2026-12-29",
+      "license": "MIT",
+      "open_source": true,
+      "key_metrics": "22 GitHub stars as of Dec 2026; 6 playable cities.",
+      "tags": [
+        "browser-game",
+        "racing",
+        "flight",
+        "multiplayer",
+        "cn-tower"
+      ],
+      "collection": "toronto-3d",
+      "collection_name": "Toronto 3D Index",
+      "jurisdiction": "ON",
+      "city": "Toronto",
+      "category_name": "Games, Flight Sims & Virtual Worlds",
+      "dimension": "culture-community"
+    },
+    {
+      "id": "pedal-ottawa-3d",
+      "name": "Pedal Ottawa 3D",
+      "category": "community-sims-games",
+      "city": "Ottawa",
+      "entry_type": [
+        "web-app",
+        "simulation",
+        "source-code"
+      ],
+      "url": "https://etienne-lefebvre.github.io/pedal-ottawa-3d/",
+      "repo_url": "https://github.com/Etienne-Lefebvre/pedal-ottawa-3d",
+      "summary": "MIT-licensed browser-based 3D bike ride simulation through central Ottawa rendered at 1:1 scale over real terrain relief.",
+      "creators": [
+        "Etienne Lefebvre"
+      ],
+      "coverage": {
+        "scope": "city-of-ottawa"
+      },
+      "access": "free-open",
+      "status": "active",
+      "license": "MIT",
+      "open_source": true,
+      "tech_stack": [
+        "JavaScript"
+      ],
+      "tags": [
+        "ottawa",
+        "3d",
+        "simulation",
+        "cycling",
+        "relief"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "github-api",
+        "confidence": "high",
+        "notes": "Verified via gh api and HTTP 200 on both live demo and GitHub repo."
+      },
+      "provenance": {
+        "discovered_via": "github",
+        "added_by": "col-national-on",
+        "added_date": "2026-12-28"
+      },
+      "collection": "ontario-ottawa-3d",
+      "collection_name": "Ottawa-Gatineau & Regional Ontario 3D Index",
+      "jurisdiction": "ON",
+      "category_name": "Interactive 3D Rides, Worlds & Community Builds",
+      "dimension": "culture-community"
+    },
+    {
+      "id": "pocket-planet-canada",
+      "name": "Pocket Planet Canada (formerly Little Canada)",
+      "category": "physical-scale-models",
+      "entry_type": [
+        "physical-model"
+      ],
+      "url": "https://pocketplanet.ca/toronto/",
+      "summary": "North America's largest animated indoor miniature world (45,000 sq ft at 10 Dundas St E), featuring a detailed miniature Toronto zone with animated trains, vehicles, boats, landmarks, and a day-to-night lighting cycle.",
+      "coverage": {
+        "scope": "city-of-toronto"
+      },
+      "access": "in-person-ticketed",
+      "status": "active",
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "search-snippet",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "antigravity-agent",
+        "added_date": "2026-12-28"
+      },
+      "creators": [
+        "Pocket Planet Canada"
+      ],
+      "related_urls": [
+        {
+          "label": "Wikipedia Entry",
+          "url": "https://en.wikipedia.org/wiki/Pocket_Planet_Canada"
+        },
+        {
+          "label": "Destination Toronto Listing",
+          "url": "https://www.destinationtoronto.com/things-to-do/attractions/pocket-planet-canada-15251"
+        }
+      ],
+      "key_metrics": "45,000 sq ft indoor facility; 8 miniature zones.",
+      "tags": [
+        "miniature",
+        "physical-model",
+        "animated",
+        "little-canada",
+        "yonge-dundas"
+      ],
+      "notes": "Previously branded as Little Canada (and Our Home and Miniature Land) prior to rebranding to Pocket Planet Canada.",
+      "collection": "toronto-3d",
+      "collection_name": "Toronto 3D Index",
+      "jurisdiction": "ON",
+      "city": "Toronto",
+      "category_name": "Physical Scale Models & Exhibitions",
+      "dimension": "culture-community"
+    },
+    {
+      "id": "schoolofcities-yellowknife",
+      "name": "School of Cities — Yellowknife Data & Maps",
+      "category": "research-community-media",
+      "entry_type": [
+        "source-code",
+        "dataset"
+      ],
+      "url": "https://github.com/schoolofcities/yellowknife",
+      "summary": "Open GitHub repository from the University of Toronto School of Cities containing data and maps of Yellowknife across topics including CO2, commuting, fire, green space, and municipal datasets.",
+      "creators": [
+        "University of Toronto — School of Cities"
+      ],
+      "last_updated": "2024-10-10",
+      "coverage": {
+        "scope": "city-of-yellowknife",
+        "area_notes": "Yellowknife, Northwest Territories."
+      },
+      "access": "free-open",
+      "status": "static-snapshot",
+      "open_source": true,
+      "key_metrics": "Contains directories: co2, commuting, fire, green_space, maps, yellowknife-city-data.",
+      "tags": [
+        "yellowknife",
+        "nwt",
+        "github",
+        "maps",
+        "open-data"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "github-api",
+        "confidence": "high",
+        "notes": "Inspected via GitHub API (README, contents, pushed_at=2024-10-10, 1 star, no SPDX license declared)."
+      },
+      "provenance": {
+        "discovered_via": "github",
+        "added_by": "col-north-agent",
+        "added_date": "2026-12-28"
+      },
+      "collection": "nwt-open-deep",
+      "collection_name": "Northwest Territories Open Geospatial & Heritage Index",
+      "jurisdiction": "NT",
+      "city": "Yellowknife",
+      "category_name": "Research Institutes, Observatories & Open Maps",
+      "dimension": "culture-community"
+    },
+    {
+      "id": "siku-indigenous-knowledge-app",
+      "name": "SIKU — The Indigenous Knowledge Social Network",
+      "category": "research-community-media",
+      "entry_type": [
+        "platform",
+        "web-app"
+      ],
+      "url": "https://siku.org/",
+      "summary": "Indigenous-built mapping and environmental monitoring platform supporting land users and communities with data-sovereign tools for Ice Watch, Goose Watch, Qikiqtait, and local observations.",
+      "creators": [
+        "Arctic Eider Society"
+      ],
+      "coverage": {
+        "scope": "nunavut-marine",
+        "area_notes": "Inuit and Indigenous communities across Nunavut and Inuit Nunangat."
+      },
+      "access": "free-account",
+      "status": "active",
+      "tags": [
+        "nunavut",
+        "siku",
+        "indigenous-knowledge",
+        "sea-ice",
+        "community"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "HTTP 200 confirmed directly on siku.org."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "col-north-agent",
+        "added_date": "2026-12-28"
+      },
+      "collection": "nunavut-open-deep",
+      "collection_name": "Nunavut Open Geospatial, Ice & Heritage Index",
+      "jurisdiction": "NU",
+      "city": "Iqaluit",
+      "category_name": "Community Knowledge Apps & Research",
+      "dimension": "culture-community"
+    },
+    {
+      "id": "aalghooneh-slop-toronto",
+      "name": "Slop Toronto — Toronto Hustle Edition (aalghooneh)",
+      "category": "games-virtual-worlds",
+      "entry_type": [
+        "game-world",
+        "web-app",
+        "source-code"
+      ],
+      "url": "https://aalghooneh.github.io/slop-toronto/",
+      "summary": "Independent MIT-licensed fork of mrdoob/slop-newyork recreating downtown Toronto (harbour to Bloor, Bathurst to the Don, 40 m+ buildings, CN Tower, Gardiner, Rail Corridor, Islands) with cab, courier, skyline-tour, and raccoon-hunt gameplay modes.",
+      "coverage": {
+        "scope": "downtown-core",
+        "area_notes": "Harbour to Bloor Street, Bathurst to the Don River, plus Toronto Islands."
+      },
+      "access": "free-open",
+      "status": "beta-wip",
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "github-api",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "github",
+        "added_by": "antigravity-agent",
+        "added_date": "2026-12-28"
+      },
+      "repo_url": "https://github.com/aalghooneh/slop-toronto",
+      "creators": [
+        "aalghooneh"
+      ],
+      "year_published": 2026,
+      "last_updated": "2026-11-11",
+      "license": "MIT",
+      "open_source": true,
+      "tech_stack": [
+        "Three.js",
+        "WebGPU",
+        "TSL"
+      ],
+      "tags": [
+        "webgpu",
+        "threejs",
+        "browser-game",
+        "slop-newyork-fork"
+      ],
+      "notes": "Distinct fork from johnfewell/slop-toronto; works best in a WebGPU browser (Chrome/Edge).",
+      "collection": "toronto-3d",
+      "collection_name": "Toronto 3D Index",
+      "jurisdiction": "ON",
+      "city": "Toronto",
+      "category_name": "Games, Flight Sims & Virtual Worlds",
+      "dimension": "culture-community"
+    },
+    {
+      "id": "calgary-model-railway-society",
+      "name": "The Calgary Model Railway Society (CMRS)",
+      "category": "physical-scale-models",
+      "entry_type": [
+        "physical-model",
+        "platform"
+      ],
+      "url": "https://www.calgarymodelrailway.ca/",
+      "summary": "Community organization connecting model railway clubs, layouts, and public miniature exhibitions across Calgary and southern Alberta.",
+      "creators": [
+        "Calgary Model Railway Society"
+      ],
+      "coverage": {
+        "scope": "city-of-calgary"
+      },
+      "access": "in-person-ticketed",
+      "status": "active",
+      "tags": [
+        "model-railway",
+        "calgary",
+        "miniatures",
+        "physical-model"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "HTTP 200 verified at calgarymodelrailway.ca."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "antigravity-agent",
+        "added_date": "2026-12-28"
+      },
+      "collection": "alberta-calgary-edmonton-3d",
+      "collection_name": "Alberta, Calgary & Edmonton 3D Index",
+      "jurisdiction": "AB",
+      "city": "Calgary",
+      "category_name": "Physical Scale Models & Clubs",
+      "dimension": "culture-community"
+    },
+    {
+      "id": "manitoba-museum",
+      "name": "The Manitoba Museum",
+      "category": "culture-community-media",
+      "entry_type": [
+        "platform"
+      ],
+      "url": "https://manitobamuseum.ca/",
+      "summary": "Provincial museum of history, nature, and science in downtown Winnipeg featuring regional galleries, planetarium programming, and public collections.",
+      "creators": [
+        "The Manitoba Museum"
+      ],
+      "coverage": {
+        "scope": "manitoba-provincial"
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "manitoba",
+        "winnipeg",
+        "museum",
+        "culture",
+        "history"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "Verified HTTP 200 live home page."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "col-prairies",
+        "added_date": "2026-12-28"
+      },
+      "collection": "manitoba-winnipeg-3d",
+      "collection_name": "Manitoba & Winnipeg 3D, Geospatial & Heritage Index",
+      "jurisdiction": "MB",
+      "city": "Winnipeg",
+      "category_name": "Civic Media, Museums & Community Projects",
+      "dimension": "culture-community"
+    },
+    {
+      "id": "tinyto-city-hall-model",
+      "name": "TinyTO — Toronto City Hall Interactive City Model",
+      "category": "physical-scale-models",
+      "entry_type": [
+        "physical-model"
+      ],
+      "url": "https://www.toronto.ca/business-economy/partnerships-sponsorships-donations/partner-2/creating-a-new-state-of-the-art-city-model/",
+      "summary": "Physical 1:1250 scale model of downtown Toronto in the City Hall lobby (12 tiles, 4×3 grid, 1.2 m × 1.2 m each), updated with Humber College using the City's 3D Massing dataset into an interactive multimedia exhibit.",
+      "coverage": {
+        "scope": "downtown-core"
+      },
+      "access": "in-person-free",
+      "status": "active",
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "search-snippet",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "antigravity-agent",
+        "added_date": "2026-12-28"
+      },
+      "creators": [
+        "City of Toronto",
+        "Humber College Centres of Innovation Network"
+      ],
+      "last_updated": "2026-09-14",
+      "data_sources": [
+        "City of Toronto 3D Massing"
+      ],
+      "key_metrics": "1:1250 scale; 12 tiles (4×3 grid), each 1.2 m × 1.2 m (4.8 m × 3.6 m total footprint).",
+      "tags": [
+        "city-hall",
+        "physical-model",
+        "multimedia",
+        "exhibition",
+        "tinyto"
+      ],
+      "collection": "toronto-3d",
+      "collection_name": "Toronto 3D Index",
+      "jurisdiction": "ON",
+      "city": "Toronto",
+      "category_name": "Physical Scale Models & Exhibitions",
+      "dimension": "culture-community"
+    },
+    {
+      "id": "msfs-samscene3d-toronto-city-times",
+      "name": "Toronto City Times by SamScene3D (MSFS)",
+      "category": "games-virtual-worlds",
+      "entry_type": [
+        "flight-sim"
+      ],
+      "url": "https://flightsim.to/store/product/toronto-city-times",
+      "summary": "Commercial Microsoft Flight Simulator city pack adding over 200 handcrafted iconic Toronto buildings to enhance default photogrammetry.",
+      "coverage": {
+        "scope": "downtown-core"
+      },
+      "access": "paid-commercial",
+      "status": "active",
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "search-snippet",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "antigravity-agent",
+        "added_date": "2026-12-28"
+      },
+      "creators": [
+        "SamScene3D"
+      ],
+      "year_published": 2023,
+      "key_metrics": "200+ handcrafted iconic Toronto buildings.",
+      "tags": [
+        "msfs",
+        "flight-sim",
+        "landmarks",
+        "commercial"
+      ],
+      "collection": "toronto-3d",
+      "collection_name": "Toronto 3D Index",
+      "jurisdiction": "ON",
+      "city": "Toronto",
+      "category_name": "Games, Flight Sims & Virtual Worlds",
+      "dimension": "culture-community"
+    },
+    {
+      "id": "msfs-toronto-foliage-water-cleanup",
+      "name": "Toronto Foliage & Water Clean-Up (MSFS)",
+      "category": "games-virtual-worlds",
+      "entry_type": [
+        "flight-sim"
+      ],
+      "url": "https://flightsim.to/addon/41265/toronto-foliage-water-clean-up-toronto-on-canada",
+      "summary": "Free Microsoft Flight Simulator 2020/2024 enhancement removing distorted photogrammetry blobs over water and cleaning up 3D foliage visibility around Toronto.",
+      "coverage": {
+        "scope": "city-of-toronto"
+      },
+      "access": "free-account",
+      "status": "active",
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "search-snippet",
+        "confidence": "medium"
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "antigravity-agent",
+        "added_date": "2026-12-28"
+      },
+      "tags": [
+        "msfs",
+        "flight-sim",
+        "cleanup",
+        "photogrammetry"
+      ],
+      "collection": "toronto-3d",
+      "collection_name": "Toronto 3D Index",
+      "jurisdiction": "ON",
+      "city": "Toronto",
+      "category_name": "Games, Flight Sims & Virtual Worlds",
+      "dimension": "culture-community"
+    },
+    {
+      "id": "dwhiffing-toronto-drive",
+      "name": "toronto-drive (Unfinished Toronto 3D Prototype)",
+      "category": "games-virtual-worlds",
+      "entry_type": [
+        "game-world",
+        "web-app",
+        "source-code"
+      ],
+      "url": "https://github.com/dwhiffing/unfinished-toronto-3d",
+      "summary": "Experimental browser driving game prototype set in 3D Toronto built with React Three Fiber, Koota state management, Vite, and TypeScript.",
+      "coverage": {
+        "scope": "downtown-core"
+      },
+      "access": "source-build-only",
+      "status": "beta-wip",
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "github-api",
+        "confidence": "medium"
+      },
+      "provenance": {
+        "discovered_via": "github",
+        "added_by": "antigravity-agent",
+        "added_date": "2026-12-28"
+      },
+      "creators": [
+        "dwhiffing"
+      ],
+      "year_published": 2026,
+      "last_updated": "2026-09-25",
+      "open_source": true,
+      "tech_stack": [
+        "React Three Fiber",
+        "Koota",
+        "Vite",
+        "TypeScript"
+      ],
+      "tags": [
+        "r3f",
+        "driving-sim",
+        "prototype",
+        "threejs"
+      ],
+      "collection": "toronto-3d",
+      "collection_name": "Toronto 3D Index",
+      "jurisdiction": "ON",
+      "city": "Toronto",
+      "category_name": "Games, Flight Sims & Virtual Worlds",
+      "dimension": "culture-community"
+    },
+    {
+      "id": "uoft-campus-3d",
+      "name": "U of T St. George Campus 3D",
+      "category": "games-virtual-worlds",
+      "entry_type": [
+        "game-world",
+        "web-app",
+        "source-code"
+      ],
+      "url": "https://github.com/BillyBilly1/UofT-Campus-3D",
+      "summary": "Interactive, offline-playable Three.js (WebGPU / WebGL2) 3D reconstruction of the University of Toronto St. George campus and Chinatown built from City of Toronto 3D Massing, featuring walking, route previews, weather/lighting presets, and an FPV drone mode.",
+      "coverage": {
+        "scope": "landmark-site",
+        "area_notes": "U of T St. George campus (528 destinations) and adjacent Chinatown (38 destinations)."
+      },
+      "access": "free-open",
+      "status": "beta-wip",
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "github-api",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "github",
+        "added_by": "antigravity-agent",
+        "added_date": "2026-12-28"
+      },
+      "creators": [
+        "BillyBilly1"
+      ],
+      "year_published": 2026,
+      "last_updated": "2026-12-28",
+      "license": "MIT",
+      "open_source": true,
+      "tech_stack": [
+        "Three.js",
+        "WebGPU",
+        "WebGL2",
+        "Web Workers",
+        "Node.js",
+        "Rollup"
+      ],
+      "data_sources": [
+        "City of Toronto 3D Massing"
+      ],
+      "key_metrics": "528 campus destinations + 38 Chinatown destinations; offline ZIP release v9.2.0; bilingual EN/ZH UI.",
+      "tags": [
+        "uoft",
+        "campus",
+        "threejs",
+        "webgpu",
+        "fpv-drone",
+        "chinatown"
+      ],
+      "notes": "Download UofT-Campus-3D.zip from GitHub Releases to run locally offline without a server.",
+      "collection": "toronto-3d",
+      "collection_name": "Toronto 3D Index",
+      "jurisdiction": "ON",
+      "city": "Toronto",
+      "category_name": "Games, Flight Sims & Virtual Worlds",
+      "dimension": "culture-community"
+    },
+    {
+      "id": "wpg-weatherchan",
+      "name": "wpg-weatherchan — 1990s Winnipeg Cable Weather Channel",
+      "category": "culture-community-media",
+      "entry_type": [
+        "source-code",
+        "simulation"
+      ],
+      "url": "https://github.com/probnot/wpg-weatherchan",
+      "repo_url": "https://github.com/probnot/wpg-weatherchan",
+      "summary": "Open-source Python recreation of the classic retro Winnipeg cable television weather channel broadcast into the 1990s.",
+      "creators": [
+        "probnot"
+      ],
+      "last_updated": "2024-02-15",
+      "coverage": {
+        "scope": "winnipeg-city"
+      },
+      "access": "free-open",
+      "status": "active",
+      "license": "MIT",
+      "open_source": true,
+      "tech_stack": [
+        "Python"
+      ],
+      "key_metrics": "144 GitHub stars; last pushed 2024-02-15.",
+      "tags": [
+        "winnipeg",
+        "weather",
+        "retro",
+        "media",
+        "open-source"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "github-api",
+        "confidence": "high",
+        "notes": "Verified via GitHub API: MIT license, 144 stars, pushed 2024-02-15T23:35:04Z."
+      },
+      "provenance": {
+        "discovered_via": "github",
+        "added_by": "col-prairies",
+        "added_date": "2026-12-28"
+      },
+      "collection": "manitoba-winnipeg-3d",
+      "collection_name": "Manitoba & Winnipeg 3D, Geospatial & Heritage Index",
+      "jurisdiction": "MB",
+      "city": "Winnipeg",
+      "category_name": "Civic Media, Museums & Community Projects",
+      "dimension": "culture-community"
+    }
+  ]
+}

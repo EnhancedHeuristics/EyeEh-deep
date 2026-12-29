@@ -1,0 +1,32 @@
+id: nrcan-national-road-network
+name: National Road Network (NRN) - GeoBase Series
+category: transit-infrastructure
+entry_type:
+  - dataset
+url: https://open.canada.ca/data/en/dataset/3d282116-e556-400c-9306-ca1a3cada77f
+related_urls:
+  - label: StatCan EGP Canadian Road Network
+    url: https://github.com/StatCan/egp-crn
+summary: Seamless geospatial vector dataset of Canadian road segments, ferry connections, junctions, street names, address ranges, and road classes distributed across thirteen provincial and territorial packages.
+creators:
+  - Statistics Canada & FPT Partners
+coverage:
+  scope: pan-canadian
+access: free-open
+status: active
+license: Open Government Licence - Canada
+tags:
+  - nrn
+  - geobase
+  - roads
+  - statcan
+  - routing
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+  notes: Verified HTTP 200 on Open Canada dataset page and StatCan GitHub repo.
+provenance:
+  discovered_via: open-data-portal
+  added_by: col-national-on
+  added_date: '2026-12-28'

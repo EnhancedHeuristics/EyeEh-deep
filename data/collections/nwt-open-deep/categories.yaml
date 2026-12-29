@@ -1,0 +1,65 @@
+categories:
+- id: official-open-data
+  name: Official & Open Geospatial Data
+  name_fr: Données géospatiales ouvertes officielles
+  short_name: Open Data
+  short_name_fr: Données ouvertes
+  dimension: geospatial-maps
+  description: Territorial and municipal open data portals, geomatics services, and geological survey
+    repositories for the Northwest Territories and Yellowknife.
+  description_fr: Portails de données ouvertes territoriaux et municipaux, services de géomatique et dépôts
+    géologiques des Territoires du Nord-Ouest et de Yellowknife.
+  order: 1
+- id: interactive-web-maps
+  name: Interactive Map Viewers
+  name_fr: Visionneuses cartographiques interactives
+  short_name: Web Maps
+  short_name_fr: Cartes web
+  dimension: 3d-spatial
+  description: Authoritative browser-based mapping viewers for land administration, parcel data, and topographic
+    layers across NWT.
+  description_fr: Visionneuses cartographiques officielles dans le navigateur pour l'administration des
+    terres, le cadastre et la topographie aux TNO.
+  order: 2
+- id: civic-transit-infrastructure
+  name: Transit & Civic Infrastructure
+  name_fr: Transport collectif et infrastructures
+  short_name: Transit & Civic
+  short_name_fr: Transport et civique
+  dimension: civic-transit
+  description: Yellowknife public transit schedules, route layouts, and municipal mobility resources.
+  description_fr: Horaires, itinéraires et ressources de mobilité du transport en commun de Yellowknife.
+  order: 3
+- id: environment-climate-permafrost
+  name: Wildfire, Water & Climate Portals
+  name_fr: Feux de forêt, eau et climat
+  short_name: Environment & Fire
+  short_name_fr: Environnement et feux
+  dimension: environment-climate
+  description: Live wildfire updates, water stewardship monitoring, and climate change knowledge portals
+    across NWT.
+  description_fr: Mises à jour sur les feux de forêt, intendance des eaux et portails sur les changements
+    climatiques aux TNO.
+  order: 4
+- id: heritage-archives-place-names
+  name: Heritage Centre & Territorial Archives
+  name_fr: Centre du patrimoine et archives territoriales
+  short_name: Heritage & Archives
+  short_name_fr: Patrimoine et archives
+  dimension: heritage-archives
+  description: Territorial museum collections, online exhibits, historical maps, and archival holdings
+    in Yellowknife.
+  description_fr: Collections muséales territoriales, expositions en ligne, cartes historiques et fonds
+    d'archives à Yellowknife.
+  order: 5
+- id: research-community-media
+  name: Research Institutes, Observatories & Open Maps
+  name_fr: Instituts de recherche, observatoires et cartes ouvertes
+  short_name: Research & Media
+  short_name_fr: Recherche et médias
+  dimension: culture-community
+  description: Northern research licensing portals, aurora observatories, and open civic data repositories
+    focused on Yellowknife and NWT.
+  description_fr: Portails de recherche nordique, observatoires d'aurores boréales et dépôts civiques
+    ouverts sur Yellowknife et les TNO.
+  order: 6

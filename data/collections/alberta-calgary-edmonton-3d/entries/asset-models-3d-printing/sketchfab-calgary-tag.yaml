@@ -1,0 +1,29 @@
+id: sketchfab-calgary-tag
+name: Sketchfab Calgary 3D Models Gallery
+category: asset-models-3d-printing
+entry_type:
+- mesh-model
+- platform
+url: https://sketchfab.com/tags/calgary
+summary: Community-contributed gallery of interactive 3D models tagged Calgary, including downtown landmarks,
+  venues, and urban architecture.
+creators:
+- Sketchfab Community
+coverage:
+  scope: city-of-calgary
+access: freemium
+status: active
+tags:
+- sketchfab
+- 3d-assets
+- calgary
+- landmarks
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+  notes: HTTP 200 verified at sketchfab.com/tags/calgary.
+provenance:
+  discovered_via: web-search
+  added_by: antigravity-agent
+  added_date: '2026-12-28'

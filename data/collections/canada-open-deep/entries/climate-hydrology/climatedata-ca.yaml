@@ -1,0 +1,35 @@
+id: climatedata-ca
+name: ClimateData.ca
+category: climate-hydrology
+entry_type:
+  - web-app
+  - platform
+  - dataset
+url: https://climatedata.ca/
+repo_url: https://github.com/ECCC-CCCS/geomet-climate
+summary: Bilingual portal developed by the Canadian Centre for Climate Services and regional climate partners providing high-resolution historical climate observations and downscaled future projections with custom downloads.
+creators:
+  - Canadian Centre for Climate Services (ECCC) & Regional Partners
+last_updated: '2026-12-16'
+coverage:
+  scope: pan-canadian
+access: free-open
+status: active
+license: GPL-3.0 (geomet-climate service)
+open_source: true
+key_metrics: 'geomet-climate: 21 GitHub stars'
+tags:
+  - climate
+  - projections
+  - cccs
+  - eccc
+  - open-data
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+  notes: Verified HTTP 200 on climatedata.ca and GitHub API for geomet-climate.
+provenance:
+  discovered_via: open-data-portal
+  added_by: col-national-on
+  added_date: '2026-12-28'

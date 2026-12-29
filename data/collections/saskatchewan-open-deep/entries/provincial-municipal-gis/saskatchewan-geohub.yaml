@@ -1,0 +1,31 @@
+id: saskatchewan-geohub
+name: Government of Saskatchewan GeoHub
+category: provincial-municipal-gis
+entry_type:
+  - platform
+  - dataset
+url: https://geohub.saskatchewan.ca/
+summary: Centralized provincial spatial data portal operated by the Provincial Office of Geomatics Coordination, offering GIS datasets, interactive web maps, and ministry story maps across Saskatchewan.
+creators:
+  - Government of Saskatchewan — Provincial Office of Geomatics Coordination
+coverage:
+  scope: saskatchewan-provincial
+access: free-open
+status: active
+tech_stack:
+  - ArcGIS Hub
+tags:
+  - saskatchewan
+  - geohub
+  - geomatics
+  - open-data
+  - gis
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+  notes: Verified HTTP 200 title 'Government of Saskatchewan' and meta description 'Provincial Office of Geomatics Coordination Hub Site'.
+provenance:
+  discovered_via: open-data-portal
+  added_by: col-prairies
+  added_date: '2026-12-28'

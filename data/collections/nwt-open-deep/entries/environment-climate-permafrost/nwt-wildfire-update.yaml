@@ -1,0 +1,31 @@
+id: nwt-wildfire-update
+name: NWT Wildfire Update & Fire Data Portal
+category: environment-climate-permafrost
+entry_type:
+- web-app
+- platform
+url: https://www.gov.nt.ca/ecc/services/wildfire-update/en/firedata
+summary: Official GNWT Environment and Climate Change portal reporting active wildfire conditions, danger
+  levels, and seasonal fire updates across Northwest Territories regions.
+creators:
+- Government of the Northwest Territories — Environment and Climate Change
+coverage:
+  scope: nwt-territorial
+  area_notes: Territory-wide wildfire monitoring regions.
+access: free-open
+status: active
+tags:
+- nwt
+- wildfire
+- emergency
+- monitoring
+- environment
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+  notes: HTTP 200 confirmed directly on ECC firedata page.
+provenance:
+  discovered_via: web-search
+  added_by: col-north-agent
+  added_date: '2026-12-28'

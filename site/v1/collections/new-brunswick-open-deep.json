@@ -1,0 +1,903 @@
+{
+  "schema_version": 1,
+  "collection": {
+    "id": "new-brunswick-open-deep",
+    "name": "New Brunswick Open & Geospatial Index",
+    "name_fr": "Index ouvert et géospatial du Nouveau-Brunswick",
+    "summary": "Curated index of GeoNB spatial data, airborne LiDAR downloads, municipal open data portals for Fredericton, Moncton, and Saint John, flood and coastal erosion services, transit hubs, heritage archives, and academic geomatics resources in New Brunswick.",
+    "summary_fr": "Répertoire organisé des données spatiales GeoNB, téléchargements LiDAR, portails de données ouvertes de Fredericton, Moncton et Saint John, services d'érosion côtière et d'inondation, transport collectif, archives patrimoniales et ressources géomatiques.",
+    "jurisdiction": "NB",
+    "city": "Fredericton",
+    "dimensions": [
+      "3d-spatial",
+      "geospatial-maps",
+      "civic-transit",
+      "heritage-archives",
+      "environment-climate"
+    ],
+    "status": "active",
+    "coverage_scopes": [
+      "new-brunswick-provincial",
+      "fredericton",
+      "moncton",
+      "saint-john",
+      "coastal-bay-of-fundy-gulf"
+    ],
+    "maintainer": "TitanHold / EyeEh-deep",
+    "roadmap_doc": "docs/ROADMAP.md",
+    "created_date": "2026-12-28",
+    "tags": [
+      "new-brunswick",
+      "fredericton",
+      "moncton",
+      "saint-john",
+      "geonb",
+      "lidar",
+      "open-data"
+    ]
+  },
+  "categories": [
+    {
+      "id": "official-open-data",
+      "name": "Official & Open Geospatial Data",
+      "name_fr": "Données géospatiales ouvertes officielles",
+      "short_name": "Open Data",
+      "short_name_fr": "Données ouvertes",
+      "dimension": "geospatial-maps",
+      "description": "Provincial GeoNB spatial data infrastructure, LiDAR downloads, building footprints, and municipal open data portals.",
+      "description_fr": "Infrastructure spatiale provinciale GeoNB, téléchargements LiDAR, empreintes de bâtiments et portails municipaux.",
+      "order": 1
+    },
+    {
+      "id": "interactive-web-maps",
+      "name": "Interactive Map Viewers & Spatial Apps",
+      "name_fr": "Visionneuses cartographiques interactives",
+      "short_name": "Web Maps",
+      "short_name_fr": "Cartes web",
+      "dimension": "3d-spatial",
+      "description": "Browser-based provincial GIS explorers and ArcGIS Experience Builder spatial viewers across New Brunswick.",
+      "description_fr": "Explorateurs SIG provinciaux dans le navigateur et visionneuses spatiales ArcGIS au Nouveau-Brunswick.",
+      "order": 2
+    },
+    {
+      "id": "civic-transit-infrastructure",
+      "name": "Transit & Municipal Infrastructure",
+      "name_fr": "Transport collectif et infrastructures municipales",
+      "short_name": "Civic & Transit",
+      "short_name_fr": "Transport et civique",
+      "dimension": "civic-transit",
+      "description": "Public transit route hubs, schedules, and civic mobility resources serving Fredericton and Greater Moncton.",
+      "description_fr": "Réseaux de transport collectif, horaires et services de mobilité civique à Fredericton et dans le Grand Moncton.",
+      "order": 3
+    },
+    {
+      "id": "environment-coastal-flood",
+      "name": "Coastal Erosion, Climate & Flood Services",
+      "name_fr": "Érosion côtière, climat et zones inondables",
+      "short_name": "Coastal & Flood",
+      "short_name_fr": "Côtes et inondations",
+      "dimension": "environment-climate",
+      "description": "Provincial coastal erosion monitoring, coastal zone layers, municipal climate adaptation plans, and flood preparedness hubs.",
+      "description_fr": "Suivi provincial de l'érosion côtière, zones côtières, plans d'adaptation climatique et information sur les crues.",
+      "order": 4
+    },
+    {
+      "id": "heritage-archives",
+      "name": "Provincial Heritage & Archival Maps",
+      "name_fr": "Patrimoine provincial et cartes d'archives",
+      "short_name": "Heritage & Archives",
+      "short_name_fr": "Patrimoine et archives",
+      "dimension": "heritage-archives",
+      "description": "Archival land grants, historical registers, and documentary heritage collections for New Brunswick communities.",
+      "description_fr": "Concessions de terres historiques, registres patrimoniaux et collections archivistiques du Nouveau-Brunswick.",
+      "order": 5
+    },
+    {
+      "id": "academic-research-tools",
+      "name": "Academic Geomatics & Open-Source Tools",
+      "name_fr": "Géomatique universitaire et outils ouverts",
+      "short_name": "Research & Code",
+      "short_name_fr": "Recherche et code",
+      "dimension": "geospatial-maps",
+      "description": "University GIS data collections and open-source point cloud or spatial analysis repositories focused on New Brunswick.",
+      "description_fr": "Collections universitaires de données SIG et dépôts libres d'analyse de nuages de points au Nouveau-Brunswick.",
+      "order": 6
+    }
+  ],
+  "count": 18,
+  "entries": [
+    {
+      "id": "harryseely-biomass-dl",
+      "name": "Biomass-DL (New Brunswick Point Cloud Biomass Estimation)",
+      "category": "academic-research-tools",
+      "entry_type": [
+        "source-code",
+        "point-cloud",
+        "research-paper"
+      ],
+      "url": "https://github.com/harryseely/Biomass-DL",
+      "summary": "Open-source Python repository applying point cloud deep learning to estimate forest aboveground biomass using spatial data in New Brunswick, Canada.",
+      "creators": [
+        "harryseely"
+      ],
+      "last_updated": "2024-02-23",
+      "coverage": {
+        "scope": "new-brunswick-provincial"
+      },
+      "access": "free-open",
+      "status": "active",
+      "license": "MIT License",
+      "open_source": true,
+      "tech_stack": [
+        "Python"
+      ],
+      "key_metrics": "11 GitHub stars as of 2026-12-28.",
+      "tags": [
+        "point-cloud",
+        "lidar",
+        "forestry",
+        "deep-learning",
+        "python"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "github-api",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "github",
+        "added_by": "antigravity-agent",
+        "added_date": "2026-12-28"
+      },
+      "collection": "new-brunswick-open-deep",
+      "collection_name": "New Brunswick Open & Geospatial Index",
+      "jurisdiction": "NB",
+      "city": "Fredericton",
+      "category_name": "Academic Geomatics & Open-Source Tools",
+      "dimension": "geospatial-maps"
+    },
+    {
+      "id": "fredericton-flooding-hub",
+      "name": "City of Fredericton Flooding & Preparedness Hub",
+      "category": "environment-coastal-flood",
+      "entry_type": [
+        "platform",
+        "document"
+      ],
+      "url": "https://www.fredericton.ca/flooding",
+      "summary": "Official municipal flooding information hub covering river level monitoring guidance, mitigation resources, and seasonal preparedness for Fredericton.",
+      "creators": [
+        "City of Fredericton"
+      ],
+      "coverage": {
+        "scope": "fredericton",
+        "area_notes": "Wolastoq / Saint John River corridor through Fredericton."
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "fredericton",
+        "flooding",
+        "preparedness",
+        "river"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "antigravity-agent",
+        "added_date": "2026-12-28"
+      },
+      "collection": "new-brunswick-open-deep",
+      "collection_name": "New Brunswick Open & Geospatial Index",
+      "jurisdiction": "NB",
+      "city": "Fredericton",
+      "category_name": "Coastal Erosion, Climate & Flood Services",
+      "dimension": "environment-climate"
+    },
+    {
+      "id": "fredericton-historic-places",
+      "name": "City of Fredericton Local Historic Places Register",
+      "category": "heritage-archives",
+      "entry_type": [
+        "archive",
+        "document"
+      ],
+      "url": "https://www.fredericton.ca/business-development/heritage/local-historic-places-register",
+      "summary": "Official municipal register documenting designated local historic places, architectural heritage sites, and preservation context in Fredericton.",
+      "creators": [
+        "City of Fredericton"
+      ],
+      "coverage": {
+        "scope": "fredericton"
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "fredericton",
+        "heritage",
+        "historic-places",
+        "register"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "antigravity-agent",
+        "added_date": "2026-12-28"
+      },
+      "collection": "new-brunswick-open-deep",
+      "collection_name": "New Brunswick Open & Geospatial Index",
+      "jurisdiction": "NB",
+      "city": "Fredericton",
+      "category_name": "Provincial Heritage & Archival Maps",
+      "dimension": "heritage-archives"
+    },
+    {
+      "id": "fredericton-open-data",
+      "name": "City of Fredericton Open Data Portal",
+      "category": "official-open-data",
+      "entry_type": [
+        "platform",
+        "dataset"
+      ],
+      "url": "https://data-fredericton.opendata.arcgis.com/",
+      "summary": "Official ArcGIS Hub open data portal for the City of Fredericton offering municipal GIS layers, planning boundaries, infrastructure datasets, and public web apps.",
+      "creators": [
+        "City of Fredericton"
+      ],
+      "coverage": {
+        "scope": "fredericton",
+        "area_notes": "City of Fredericton municipal boundary."
+      },
+      "access": "free-open",
+      "status": "active",
+      "tech_stack": [
+        "ArcGIS Hub"
+      ],
+      "tags": [
+        "fredericton",
+        "municipal",
+        "open-data",
+        "arcgis"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "antigravity-agent",
+        "added_date": "2026-12-28"
+      },
+      "collection": "new-brunswick-open-deep",
+      "collection_name": "New Brunswick Open & Geospatial Index",
+      "jurisdiction": "NB",
+      "city": "Fredericton",
+      "category_name": "Official & Open Geospatial Data",
+      "dimension": "geospatial-maps"
+    },
+    {
+      "id": "saint-john-open-data",
+      "name": "City of Saint John Open Data Catalogue",
+      "category": "official-open-data",
+      "city": "Saint John",
+      "entry_type": [
+        "platform",
+        "dataset"
+      ],
+      "url": "https://catalogue-saintjohn.opendata.arcgis.com/",
+      "summary": "Official GeoSJ ArcGIS Hub catalogue for the City of Saint John offering municipal spatial layers, civic maps, infrastructure records, and public apps.",
+      "creators": [
+        "City of Saint John — GeoSJ"
+      ],
+      "coverage": {
+        "scope": "saint-john",
+        "area_notes": "City of Saint John municipal boundary."
+      },
+      "access": "free-open",
+      "status": "active",
+      "tech_stack": [
+        "ArcGIS Hub"
+      ],
+      "tags": [
+        "saint-john",
+        "geosj",
+        "municipal",
+        "open-data"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "antigravity-agent",
+        "added_date": "2026-12-28"
+      },
+      "collection": "new-brunswick-open-deep",
+      "collection_name": "New Brunswick Open & Geospatial Index",
+      "jurisdiction": "NB",
+      "category_name": "Official & Open Geospatial Data",
+      "dimension": "geospatial-maps"
+    },
+    {
+      "id": "codiac-transpo-moncton",
+      "name": "Codiac Transpo (Greater Moncton Transit)",
+      "category": "civic-transit-infrastructure",
+      "city": "Moncton",
+      "entry_type": [
+        "platform",
+        "web-app"
+      ],
+      "url": "https://www.codiactranspo.ca/",
+      "summary": "Official public transit portal serving Greater Moncton, Dieppe, and Riverview with route maps, schedules, and rider alerts.",
+      "creators": [
+        "Codiac Transpo"
+      ],
+      "coverage": {
+        "scope": "moncton",
+        "area_notes": "Greater Moncton, Dieppe, and Riverview."
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "moncton",
+        "transit",
+        "bus",
+        "codiac-transpo"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "antigravity-agent",
+        "added_date": "2026-12-28"
+      },
+      "collection": "new-brunswick-open-deep",
+      "collection_name": "New Brunswick Open & Geospatial Index",
+      "jurisdiction": "NB",
+      "category_name": "Transit & Municipal Infrastructure",
+      "dimension": "civic-transit"
+    },
+    {
+      "id": "fredericton-transit",
+      "name": "Fredericton Transit Service Hub",
+      "category": "civic-transit-infrastructure",
+      "entry_type": [
+        "platform",
+        "document"
+      ],
+      "url": "https://www.fredericton.ca/resident-services/fredericton-transit",
+      "summary": "Official City of Fredericton public transit portal providing bus route maps, schedules, fare information, and service updates.",
+      "creators": [
+        "City of Fredericton — Fredericton Transit"
+      ],
+      "coverage": {
+        "scope": "fredericton"
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "fredericton",
+        "transit",
+        "bus",
+        "mobility"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "antigravity-agent",
+        "added_date": "2026-12-28"
+      },
+      "collection": "new-brunswick-open-deep",
+      "collection_name": "New Brunswick Open & Geospatial Index",
+      "jurisdiction": "NB",
+      "city": "Fredericton",
+      "category_name": "Transit & Municipal Infrastructure",
+      "dimension": "civic-transit"
+    },
+    {
+      "id": "geonb-climate-adaptation-api",
+      "name": "GeoNB Climate Change Adaptation Plans MapServer",
+      "category": "environment-coastal-flood",
+      "entry_type": [
+        "api-tiles",
+        "dataset"
+      ],
+      "url": "https://geonb.snb.ca/arcgis/rest/services/GeoNB_ELG_Climate_Change_Adaptation_Plans/MapServer",
+      "summary": "Provincial ArcGIS REST MapServer mapping regional and municipal climate change adaptation plans across New Brunswick.",
+      "creators": [
+        "Government of New Brunswick — ELG",
+        "Service New Brunswick — GeoNB"
+      ],
+      "coverage": {
+        "scope": "new-brunswick-provincial"
+      },
+      "access": "free-open",
+      "status": "active",
+      "formats": [
+        "ArcGIS REST"
+      ],
+      "tags": [
+        "climate-adaptation",
+        "resilience",
+        "api",
+        "geonb"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "antigravity-agent",
+        "added_date": "2026-12-28"
+      },
+      "collection": "new-brunswick-open-deep",
+      "collection_name": "New Brunswick Open & Geospatial Index",
+      "jurisdiction": "NB",
+      "city": "Fredericton",
+      "category_name": "Coastal Erosion, Climate & Flood Services",
+      "dimension": "environment-climate"
+    },
+    {
+      "id": "geonb-coastal-erosion-api",
+      "name": "GeoNB Coastal Erosion Monitoring MapServer",
+      "category": "environment-coastal-flood",
+      "entry_type": [
+        "api-tiles",
+        "dataset"
+      ],
+      "url": "https://geonb.snb.ca/arcgis/rest/services/GeoNB_DEM_Coastal_Erosion/MapServer",
+      "summary": "Public GeoNB ArcGIS REST MapServer exposing New Brunswick coastal erosion measurement data and shoreline displacement monitoring layers.",
+      "creators": [
+        "Service New Brunswick — GeoNB"
+      ],
+      "coverage": {
+        "scope": "coastal-bay-of-fundy-gulf"
+      },
+      "access": "free-open",
+      "status": "active",
+      "formats": [
+        "ArcGIS REST"
+      ],
+      "tags": [
+        "coastal-erosion",
+        "shoreline",
+        "api",
+        "geonb"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "antigravity-agent",
+        "added_date": "2026-12-28"
+      },
+      "collection": "new-brunswick-open-deep",
+      "collection_name": "New Brunswick Open & Geospatial Index",
+      "jurisdiction": "NB",
+      "city": "Fredericton",
+      "category_name": "Coastal Erosion, Climate & Flood Services",
+      "dimension": "environment-climate"
+    },
+    {
+      "id": "geonb-coastal-zones-api",
+      "name": "GeoNB Coastal Zones MapServer",
+      "category": "environment-coastal-flood",
+      "entry_type": [
+        "api-tiles",
+        "dataset"
+      ],
+      "url": "https://geonb.snb.ca/arcgis/rest/services/GeoNB_ELG_CoastalZones/MapServer",
+      "summary": "Provincial ArcGIS REST MapServer providing New Brunswick Department of Environment and Local Government coastal zone delineation layers.",
+      "creators": [
+        "Government of New Brunswick — ELG",
+        "Service New Brunswick — GeoNB"
+      ],
+      "coverage": {
+        "scope": "coastal-bay-of-fundy-gulf"
+      },
+      "access": "free-open",
+      "status": "active",
+      "formats": [
+        "ArcGIS REST"
+      ],
+      "tags": [
+        "coastal-zones",
+        "environment",
+        "api",
+        "geonb"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "antigravity-agent",
+        "added_date": "2026-12-28"
+      },
+      "collection": "new-brunswick-open-deep",
+      "collection_name": "New Brunswick Open & Geospatial Index",
+      "jurisdiction": "NB",
+      "city": "Fredericton",
+      "category_name": "Coastal Erosion, Climate & Flood Services",
+      "dimension": "environment-climate"
+    },
+    {
+      "id": "geonb-lidar-download",
+      "name": "GeoNB LiDAR Point Cloud & DEM Download",
+      "category": "official-open-data",
+      "entry_type": [
+        "dataset",
+        "point-cloud",
+        "web-app"
+      ],
+      "url": "https://geonb.snb.ca/li/",
+      "summary": "Official Service New Brunswick interactive download application for airborne LiDAR elevation tiles and point cloud datasets across New Brunswick.",
+      "creators": [
+        "Service New Brunswick — GeoNB"
+      ],
+      "coverage": {
+        "scope": "new-brunswick-provincial",
+        "area_notes": "Tile-based provincial coverage including Fredericton, Moncton, and Saint John."
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "lidar",
+        "dem",
+        "point-cloud",
+        "elevation",
+        "geonb"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "antigravity-agent",
+        "added_date": "2026-12-28"
+      },
+      "collection": "new-brunswick-open-deep",
+      "collection_name": "New Brunswick Open & Geospatial Index",
+      "jurisdiction": "NB",
+      "city": "Fredericton",
+      "category_name": "Official & Open Geospatial Data",
+      "dimension": "geospatial-maps"
+    },
+    {
+      "id": "geonb-map-viewer",
+      "name": "GeoNB Map Viewer (Experience Builder)",
+      "category": "interactive-web-maps",
+      "entry_type": [
+        "web-app",
+        "platform"
+      ],
+      "url": "https://geonb.snb.ca/geonb/",
+      "summary": "Interactive ArcGIS Experience Builder web map viewer providing public access to New Brunswick base maps, parcel layers, imagery, and provincial GIS overlays.",
+      "creators": [
+        "Service New Brunswick — GeoNB"
+      ],
+      "coverage": {
+        "scope": "new-brunswick-provincial",
+        "area_notes": "Province-wide interactive basemap and thematic layers."
+      },
+      "access": "free-open",
+      "status": "active",
+      "tech_stack": [
+        "ArcGIS Experience Builder"
+      ],
+      "tags": [
+        "geonb",
+        "web-map",
+        "arcgis",
+        "viewer"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "antigravity-agent",
+        "added_date": "2026-12-28"
+      },
+      "collection": "new-brunswick-open-deep",
+      "collection_name": "New Brunswick Open & Geospatial Index",
+      "jurisdiction": "NB",
+      "city": "Fredericton",
+      "category_name": "Interactive Map Viewers & Spatial Apps",
+      "dimension": "3d-spatial"
+    },
+    {
+      "id": "geonb-snb-buildings-api",
+      "name": "GeoNB SNB Buildings ArcGIS MapServer",
+      "category": "official-open-data",
+      "entry_type": [
+        "api-tiles",
+        "dataset"
+      ],
+      "url": "https://geonb.snb.ca/arcgis/rest/services/GeoNB_SNB_Buildings/MapServer",
+      "related_urls": [
+        {
+          "label": "GeoNB ArcGIS REST Services Root",
+          "url": "https://geonb.snb.ca/arcgis/rest/services/"
+        }
+      ],
+      "summary": "Public ArcGIS REST MapServer endpoint publishing Service New Brunswick building footprint layers for integration into desktop GIS and web mapping tools.",
+      "creators": [
+        "Service New Brunswick — GeoNB"
+      ],
+      "coverage": {
+        "scope": "new-brunswick-provincial"
+      },
+      "access": "free-open",
+      "status": "active",
+      "formats": [
+        "ArcGIS REST"
+      ],
+      "tags": [
+        "buildings",
+        "api",
+        "arcgis",
+        "rest",
+        "geonb"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "antigravity-agent",
+        "added_date": "2026-12-28"
+      },
+      "collection": "new-brunswick-open-deep",
+      "collection_name": "New Brunswick Open & Geospatial Index",
+      "jurisdiction": "NB",
+      "city": "Fredericton",
+      "category_name": "Official & Open Geospatial Data",
+      "dimension": "geospatial-maps"
+    },
+    {
+      "id": "geonb-portal",
+      "name": "GeoNB Spatial Data Infrastructure Portal",
+      "category": "official-open-data",
+      "entry_type": [
+        "platform",
+        "dataset"
+      ],
+      "url": "https://www.snb.ca/GeoNB/",
+      "summary": "Official Service New Brunswick gateway for provincial geographic information, base mapping, open spatial data catalogues, and web mapping applications.",
+      "creators": [
+        "Service New Brunswick — GeoNB"
+      ],
+      "coverage": {
+        "scope": "new-brunswick-provincial",
+        "area_notes": "Province-wide New Brunswick spatial data coverage."
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "geonb",
+        "snb",
+        "gis",
+        "open-data",
+        "new-brunswick"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "antigravity-agent",
+        "added_date": "2026-12-28"
+      },
+      "collection": "new-brunswick-open-deep",
+      "collection_name": "New Brunswick Open & Geospatial Index",
+      "jurisdiction": "NB",
+      "city": "Fredericton",
+      "category_name": "Official & Open Geospatial Data",
+      "dimension": "geospatial-maps"
+    },
+    {
+      "id": "moncton-open-data",
+      "name": "Open Data City of Moncton",
+      "category": "official-open-data",
+      "city": "Moncton",
+      "entry_type": [
+        "platform",
+        "dataset"
+      ],
+      "url": "https://open.moncton.ca/",
+      "summary": "Official City of Moncton open data and GIS portal providing downloadable municipal datasets, zoning bylaws, infrastructure layers, and interactive maps.",
+      "creators": [
+        "City of Moncton"
+      ],
+      "coverage": {
+        "scope": "moncton",
+        "area_notes": "City of Moncton municipal boundary."
+      },
+      "access": "free-open",
+      "status": "active",
+      "tech_stack": [
+        "ArcGIS Hub"
+      ],
+      "tags": [
+        "moncton",
+        "municipal",
+        "open-data",
+        "gis"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "antigravity-agent",
+        "added_date": "2026-12-28"
+      },
+      "collection": "new-brunswick-open-deep",
+      "collection_name": "New Brunswick Open & Geospatial Index",
+      "jurisdiction": "NB",
+      "category_name": "Official & Open Geospatial Data",
+      "dimension": "geospatial-maps"
+    },
+    {
+      "id": "panb-land-grants",
+      "name": "PANB Historical Land Grants Index",
+      "category": "heritage-archives",
+      "entry_type": [
+        "archive",
+        "dataset"
+      ],
+      "url": "https://archives.gnb.ca/en-ca/land-grants",
+      "summary": "Searchable Provincial Archives of New Brunswick database of historical Crown land grants documenting early settlement patterns across the province.",
+      "creators": [
+        "Provincial Archives of New Brunswick"
+      ],
+      "coverage": {
+        "scope": "new-brunswick-provincial"
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "land-grants",
+        "cadastral",
+        "heritage",
+        "archives"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "antigravity-agent",
+        "added_date": "2026-12-28"
+      },
+      "collection": "new-brunswick-open-deep",
+      "collection_name": "New Brunswick Open & Geospatial Index",
+      "jurisdiction": "NB",
+      "city": "Fredericton",
+      "category_name": "Provincial Heritage & Archival Maps",
+      "dimension": "heritage-archives"
+    },
+    {
+      "id": "panb-archives-portal",
+      "name": "Provincial Archives of New Brunswick (PANB)",
+      "category": "heritage-archives",
+      "entry_type": [
+        "archive",
+        "platform"
+      ],
+      "url": "https://archives.gnb.ca/",
+      "summary": "Official digital portal of the Provincial Archives of New Brunswick providing searchable historical records, photographs, and documentary heritage collections.",
+      "creators": [
+        "Provincial Archives of New Brunswick"
+      ],
+      "coverage": {
+        "scope": "new-brunswick-provincial"
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "archives",
+        "heritage",
+        "history",
+        "new-brunswick"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "antigravity-agent",
+        "added_date": "2026-12-28"
+      },
+      "collection": "new-brunswick-open-deep",
+      "collection_name": "New Brunswick Open & Geospatial Index",
+      "jurisdiction": "NB",
+      "city": "Fredericton",
+      "category_name": "Provincial Heritage & Archival Maps",
+      "dimension": "heritage-archives"
+    },
+    {
+      "id": "unb-libraries-gddm",
+      "name": "UNB Libraries Government Documents, Data & Maps/GIS",
+      "category": "academic-research-tools",
+      "entry_type": [
+        "archive",
+        "platform"
+      ],
+      "url": "https://lib.unb.ca/gddm",
+      "summary": "University of New Brunswick Libraries hub providing access to cartographic collections, GIS datasets, government documents, and spatial research support.",
+      "creators": [
+        "University of New Brunswick Libraries"
+      ],
+      "coverage": {
+        "scope": "fredericton",
+        "area_notes": "Fredericton campus supporting Atlantic and NB spatial research."
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "unb",
+        "gis",
+        "maps",
+        "academic",
+        "library"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "academic",
+        "added_by": "antigravity-agent",
+        "added_date": "2026-12-28"
+      },
+      "collection": "new-brunswick-open-deep",
+      "collection_name": "New Brunswick Open & Geospatial Index",
+      "jurisdiction": "NB",
+      "city": "Fredericton",
+      "category_name": "Academic Geomatics & Open-Source Tools",
+      "dimension": "geospatial-maps"
+    }
+  ]
+}

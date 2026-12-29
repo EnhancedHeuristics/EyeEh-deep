@@ -1,0 +1,580 @@
+{
+  "openapi": "3.1.0",
+  "info": {
+    "title": "EyeEh-deep Static Public API",
+    "version": "1.0.0+2026-12-28",
+    "summary": "Pure-static JSON API, JSON Schemas, and Atom 1.0 feed for the EyeEh-deep open Canadian content repository.",
+    "description": "All endpoints are pre-generated pure-static files served from Cloudflare Pages with Access-Control-Allow-Origin: *, Cross-Origin-Resource-Policy: cross-origin, and zero Worker invocations.",
+    "contact": {
+      "name": "EyeEh-deep",
+      "email": "security@titanhold.ca",
+      "url": "https://github.com/TitanHold/EyeEh-deep"
+    },
+    "license": {
+      "name": "Apache-2.0",
+      "identifier": "Apache-2.0"
+    }
+  },
+  "servers": [
+    {
+      "url": "https://deep.eyeeh.ca",
+      "description": "EyeEh-deep Production (Canada-only pure-static edge)"
+    }
+  ],
+  "paths": {
+    "/v1/catalog/index.json": {
+      "get": {
+        "operationId": "getCatalogIndex",
+        "summary": "Get catalog summary, counts, collections, dimensions, jurisdictions, and endpoint index",
+        "responses": {
+          "200": {
+            "description": "Catalog index payload",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/CatalogIndex"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/v1/catalog/entries.json": {
+      "get": {
+        "operationId": "getAllEntries",
+        "summary": "Get normalized flat list of all indexed resources across all collections",
+        "responses": {
+          "200": {
+            "description": "Flat catalog entries payload",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/EntriesResponse"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/v1/collections/{id}.json": {
+      "get": {
+        "operationId": "getCollection",
+        "summary": "Get metadata, categories, and entries for a single collection",
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "enum": [
+                "canada-open-deep",
+                "alberta-calgary-edmonton-3d",
+                "bc-vancouver-3d",
+                "manitoba-winnipeg-3d",
+                "new-brunswick-open-deep",
+                "newfoundland-labrador-open-deep",
+                "nova-scotia-halifax-3d",
+                "nwt-open-deep",
+                "nunavut-open-deep",
+                "ontario-ottawa-3d",
+                "toronto-3d",
+                "pei-open-deep",
+                "quebec-montreal-3d",
+                "saskatchewan-open-deep",
+                "yukon-open-deep"
+              ]
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Collection payload",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/CollectionResponse"
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "Collection not found"
+          }
+        }
+      }
+    },
+    "/v1/dimensions/{id}.json": {
+      "get": {
+        "operationId": "getDimension",
+        "summary": "Get all indexed resources across Canada belonging to one dimension",
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "enum": [
+                "3d-spatial",
+                "geospatial-maps",
+                "civic-transit",
+                "heritage-archives",
+                "environment-climate",
+                "culture-community"
+              ]
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Dimension slice payload",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/DimensionResponse"
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "Dimension not found"
+          }
+        }
+      }
+    },
+    "/v1/jurisdictions/{code}.json": {
+      "get": {
+        "operationId": "getJurisdiction",
+        "summary": "Get collections, stats, and entries for a Canadian jurisdiction (CA or P/T)",
+        "parameters": [
+          {
+            "name": "code",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "enum": [
+                "ca",
+                "yt",
+                "nt",
+                "nu",
+                "nl",
+                "bc",
+                "ab",
+                "sk",
+                "mb",
+                "on",
+                "qc",
+                "pe",
+                "nb",
+                "ns"
+              ]
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Jurisdiction slice payload",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/JurisdictionResponse"
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "Jurisdiction not found"
+          }
+        }
+      }
+    },
+    "/v1/schemas/entry.schema.json": {
+      "get": {
+        "operationId": "getEntrySchema",
+        "summary": "Get JSON Schema (Draft 2020-12) for catalog entries",
+        "responses": {
+          "200": {
+            "description": "Entry JSON Schema",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/v1/schemas/collection.schema.json": {
+      "get": {
+        "operationId": "getCollectionSchema",
+        "summary": "Get JSON Schema (Draft 2020-12) for collection metadata",
+        "responses": {
+          "200": {
+            "description": "Collection JSON Schema",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/v1/openapi.json": {
+      "get": {
+        "operationId": "getOpenApiSpec",
+        "summary": "Get this OpenAPI 3.1.0 document",
+        "responses": {
+          "200": {
+            "description": "OpenAPI 3.1.0 specification",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/feeds/updates.xml": {
+      "get": {
+        "operationId": "getUpdatesAtomFeed",
+        "summary": "Get Atom 1.0 feed of recently verified resources (summary type='text')",
+        "responses": {
+          "200": {
+            "description": "Atom 1.0 XML feed",
+            "content": {
+              "application/atom+xml": {
+                "schema": {
+                  "type": "string"
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "components": {
+    "schemas": {
+      "CatalogCounts": {
+        "type": "object",
+        "required": [
+          "collections",
+          "categories",
+          "entries",
+          "free_open",
+          "open_source",
+          "high_confidence",
+          "active_jurisdictions"
+        ],
+        "properties": {
+          "collections": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "categories": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "entries": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "free_open": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "open_source": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "high_confidence": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "active_jurisdictions": {
+            "type": "integer",
+            "minimum": 0,
+            "maximum": 14
+          }
+        }
+      },
+      "CatalogIndex": {
+        "type": "object",
+        "required": [
+          "schema_version",
+          "site_origin",
+          "counts",
+          "collections",
+          "dimensions",
+          "jurisdictions",
+          "endpoints"
+        ],
+        "properties": {
+          "schema_version": {
+            "type": "integer"
+          },
+          "site_origin": {
+            "type": "string",
+            "format": "uri"
+          },
+          "repository": {
+            "type": "string",
+            "format": "uri"
+          },
+          "geo_policy": {
+            "type": "string"
+          },
+          "last_verified": {
+            "type": "string"
+          },
+          "counts": {
+            "$ref": "#/components/schemas/CatalogCounts"
+          },
+          "collections": {
+            "type": "array",
+            "items": {
+              "type": "object"
+            }
+          },
+          "dimensions": {
+            "type": "array",
+            "items": {
+              "type": "object"
+            }
+          },
+          "jurisdictions": {
+            "type": "array",
+            "items": {
+              "type": "object"
+            }
+          },
+          "endpoints": {
+            "type": "object"
+          }
+        }
+      },
+      "EntryRecord": {
+        "type": "object",
+        "required": [
+          "id",
+          "name",
+          "url",
+          "collection",
+          "jurisdiction",
+          "category",
+          "dimension",
+          "access",
+          "status"
+        ],
+        "properties": {
+          "id": {
+            "type": "string"
+          },
+          "name": {
+            "type": "string"
+          },
+          "url": {
+            "type": "string",
+            "format": "uri"
+          },
+          "summary": {
+            "type": "string"
+          },
+          "collection": {
+            "type": "string"
+          },
+          "collection_name": {
+            "type": "string"
+          },
+          "jurisdiction": {
+            "type": "string"
+          },
+          "city": {
+            "type": "string"
+          },
+          "category": {
+            "type": "string"
+          },
+          "category_name": {
+            "type": "string"
+          },
+          "dimension": {
+            "type": "string"
+          },
+          "access": {
+            "type": "string"
+          },
+          "status": {
+            "type": "string"
+          },
+          "open_source": {
+            "type": "boolean"
+          },
+          "last_verified": {
+            "type": "string"
+          }
+        }
+      },
+      "EntriesResponse": {
+        "type": "object",
+        "required": [
+          "schema_version",
+          "count",
+          "categories",
+          "entries"
+        ],
+        "properties": {
+          "schema_version": {
+            "type": "integer"
+          },
+          "last_verified": {
+            "type": "string"
+          },
+          "count": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "categories": {
+            "type": "array",
+            "items": {
+              "type": "object"
+            }
+          },
+          "entries": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/EntryRecord"
+            }
+          }
+        }
+      },
+      "CollectionResponse": {
+        "type": "object",
+        "required": [
+          "schema_version",
+          "collection",
+          "categories",
+          "count",
+          "entries"
+        ],
+        "properties": {
+          "schema_version": {
+            "type": "integer"
+          },
+          "collection": {
+            "type": "object"
+          },
+          "categories": {
+            "type": "array",
+            "items": {
+              "type": "object"
+            }
+          },
+          "count": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "entries": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/EntryRecord"
+            }
+          }
+        }
+      },
+      "DimensionResponse": {
+        "type": "object",
+        "required": [
+          "schema_version",
+          "dimension",
+          "count",
+          "collections",
+          "jurisdictions",
+          "entries"
+        ],
+        "properties": {
+          "schema_version": {
+            "type": "integer"
+          },
+          "dimension": {
+            "type": "object"
+          },
+          "count": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "collections": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "jurisdictions": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "entries": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/EntryRecord"
+            }
+          }
+        }
+      },
+      "JurisdictionResponse": {
+        "type": "object",
+        "required": [
+          "schema_version",
+          "jurisdiction",
+          "counts",
+          "collections",
+          "active_dimensions",
+          "entries"
+        ],
+        "properties": {
+          "schema_version": {
+            "type": "integer"
+          },
+          "jurisdiction": {
+            "type": "object"
+          },
+          "counts": {
+            "type": "object"
+          },
+          "collections": {
+            "type": "array",
+            "items": {
+              "type": "object"
+            }
+          },
+          "active_dimensions": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "entries": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/EntryRecord"
+            }
+          }
+        }
+      }
+    }
+  }
+}

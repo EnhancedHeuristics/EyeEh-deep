@@ -1,0 +1,39 @@
+id: ville-de-montreal-maquette-2011
+name: Ville de Montréal — Maquette 3D du centre-ville (2011, SketchUp)
+category: historical-temporal
+entry_type:
+- dataset
+- mesh-model
+- archive
+url: https://www.donneesquebec.ca/recherche/dataset/vmtl-maquette-3d-2011-centre-ville
+related_urls:
+- label: Bâtiments 3D 2016 (LOD2)
+  url: https://www.donneesquebec.ca/recherche/dataset/vmtl-batiment-3d-2016-maquette-citygml-lod2-avec-textures2
+- label: Laval Patrimonial Buildings (CDU)
+  url: https://www.donneesquebec.ca/recherche/dataset/cdu-batiment-interet-patrimonial
+summary: Archived non-georeferenced 2011 SketchUp (.SKP) 3D massing model of downtown Montréal preserved on Données Québec as a historical urban-form snapshot alongside later 2016 and 2020 LOD2 models.
+creators:
+- Ville de Montréal
+year_published: 2011
+last_updated: "2025-02-28"
+coverage:
+  scope: downtown-montreal
+access: free-open
+status: static-snapshot
+license: CC-BY-4.0
+formats:
+- SKP
+tags:
+- montreal
+- downtown
+- historical
+- sketchup
+- "2011"
+last_verified: "2026-12-28"
+verification:
+  method: fetched-page
+  confidence: high
+provenance:
+  discovered_via: open-data-portal
+  added_by: antigravity-agent
+  added_date: "2026-12-28"

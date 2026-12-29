@@ -1,0 +1,38 @@
+id: regina-lidar-contours-2016
+name: City of Regina 1-Meter LiDAR Contours (2016)
+category: provincial-municipal-gis
+entry_type:
+  - dataset
+  - api-tiles
+url: https://opengis.regina.ca/arcgis/rest/services/OpenData/Contours/MapServer
+summary: One-meter topographic contour MapServer layer for the City of Regina generated from aerial LiDAR point data captured in 2016.
+creators:
+  - City of Regina
+coverage:
+  scope: regina-city
+  area_notes: City of Regina municipal boundary.
+access: free-open
+status: active
+tech_stack:
+  - ArcGIS Server
+formats:
+  - MapServer
+  - GeoServices REST
+data_sources:
+  - 2016 aerial LiDAR point data
+key_metrics: 1 m contour interval derived from 2016 LiDAR capture.
+tags:
+  - regina
+  - lidar
+  - contours
+  - elevation
+  - topography
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+  notes: Verified HTTP 200 on MapServer HTML page and ?f=json metadata describing 2016 LiDAR one-meter contours.
+provenance:
+  discovered_via: open-data-portal
+  added_by: col-prairies
+  added_date: '2026-12-28'

@@ -1,0 +1,35 @@
+id: bc-vancouver-3d
+name: BC & Vancouver 3D Index
+name_fr: Index 3D de la C.-B. et de Vancouver
+summary: Curated, schema-validated index of 3D models, LiDAR point clouds, digital twins, transit datasets, hazard simulations, heritage reconstructions, printable miniatures, and virtual worlds across Vancouver, Metro Vancouver, Victoria, Kelowna, and British Columbia.
+summary_fr: Répertoire organisé et validé par schéma de modèles 3D, nuages de points LiDAR, jumeaux numériques, données de transport, simulations de risques, reconstitutions patrimoniales, miniatures imprimables et mondes virtuels à Vancouver, dans le Grand Vancouver, à Victoria, Kelowna et en Colombie-Britannique.
+jurisdiction: 'BC'
+city: Vancouver
+dimensions:
+  - 3d-spatial
+  - geospatial-maps
+  - civic-transit
+  - heritage-archives
+  - environment-climate
+  - culture-community
+status: active
+coverage_scopes:
+  - city-of-vancouver
+  - downtown-core
+  - ubc-point-grey
+  - metro-vancouver
+  - lower-mainland
+  - fraser-valley
+  - victoria-crd
+  - kelowna-okanagan
+  - bc-provincial
+  - landmark-site
+maintainer: TitanHold / EyeEh-deep
+created_date: '2026-12-28'
+tags:
+  - vancouver
+  - british-columbia
+  - 3d-models
+  - lidar
+  - digital-twins
+  - geospatial

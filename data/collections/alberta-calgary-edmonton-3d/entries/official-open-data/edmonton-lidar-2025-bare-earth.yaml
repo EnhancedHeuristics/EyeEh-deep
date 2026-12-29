@@ -1,0 +1,33 @@
+id: edmonton-lidar-2025-bare-earth
+name: City of Edmonton 2025 LiDAR — Bare Earth
+category: official-open-data
+city: Edmonton
+entry_type:
+- dataset
+- point-cloud
+url: https://data.edmonton.ca/dataset/2025-Lidar-Bare-Earth/i85g-8mg6/about_data
+summary: Bare-earth ground-classified LiDAR dataset captured June 29–30, 2025 across Edmonton plus a 100
+  m buffer, ideal for high-resolution terrain and North Saskatchewan River Valley analysis.
+creators:
+- City of Edmonton
+year_published: 2025
+last_updated: '2026-06-12'
+coverage:
+  scope: edmonton-river-valley
+access: free-open
+status: active
+key_metrics: 859.6 km² coverage (municipal boundary + 100 m buffer)
+tags:
+- edmonton
+- lidar
+- '2025'
+- bare-earth
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+  notes: Verified via Socrata view API and HTTP 200 page check.
+provenance:
+  discovered_via: open-data-portal
+  added_by: antigravity-agent
+  added_date: '2026-12-28'

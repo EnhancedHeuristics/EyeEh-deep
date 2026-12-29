@@ -1,0 +1,30 @@
+id: geonb-portal
+name: GeoNB Spatial Data Infrastructure Portal
+category: official-open-data
+entry_type:
+- platform
+- dataset
+url: https://www.snb.ca/GeoNB/
+summary: Official Service New Brunswick gateway for provincial geographic information, base mapping, open
+  spatial data catalogues, and web mapping applications.
+creators:
+- Service New Brunswick — GeoNB
+coverage:
+  scope: new-brunswick-provincial
+  area_notes: Province-wide New Brunswick spatial data coverage.
+access: free-open
+status: active
+tags:
+- geonb
+- snb
+- gis
+- open-data
+- new-brunswick
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+provenance:
+  discovered_via: open-data-portal
+  added_by: antigravity-agent
+  added_date: '2026-12-28'

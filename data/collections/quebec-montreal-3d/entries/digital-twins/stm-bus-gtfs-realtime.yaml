@@ -1,0 +1,32 @@
+id: stm-bus-gtfs-realtime
+name: STM — Horaires et positionnement des bus en temps réel (GTFS-realtime)
+category: digital-twins
+entry_type:
+- dataset
+- api-tiles
+url: https://www.donneesquebec.ca/recherche/dataset/vmtl-stm-bus-temps-reel-gtfs-realtime
+summary: Official real-time GTFS-realtime transit feed for Société de transport de Montréal (STM) buses, supplying live vehicle positions and schedule updates used by Montréal transit maps and digital twins.
+creators:
+- Société de transport de Montréal (STM)
+coverage:
+  scope: montreal-island
+access: free-open
+status: active
+license: CC-BY-4.0
+formats:
+- GTFS
+- GTFS-RT
+tags:
+- montreal
+- stm
+- gtfs-rt
+- real-time
+- transit
+last_verified: "2026-12-28"
+verification:
+  method: fetched-page
+  confidence: high
+provenance:
+  discovered_via: open-data-portal
+  added_by: antigravity-agent
+  added_date: "2026-12-28"

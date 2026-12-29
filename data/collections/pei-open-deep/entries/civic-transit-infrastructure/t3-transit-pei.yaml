@@ -1,0 +1,29 @@
+id: t3-transit-pei
+name: T3 Transit (Prince Edward Island Public Transit)
+category: civic-transit-infrastructure
+entry_type:
+- platform
+- web-app
+url: https://www.t3transit.ca/
+summary: Public transit operator portal serving Charlottetown, Summerside, and rural Prince Edward Island
+  routes with schedules and route information.
+creators:
+- T3 Transit
+coverage:
+  scope: pei-provincial
+access: free-open
+status: active
+tags:
+- pei
+- transit
+- charlottetown
+- summerside
+- bus
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+provenance:
+  discovered_via: web-search
+  added_by: antigravity-agent
+  added_date: '2026-12-28'

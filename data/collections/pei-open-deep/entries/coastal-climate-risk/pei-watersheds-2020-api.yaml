@@ -1,0 +1,32 @@
+id: pei-watersheds-2020-api
+name: PEI Watersheds 2020 FeatureServer
+category: coastal-climate-risk
+entry_type:
+- api-tiles
+- dataset
+url: https://services9.arcgis.com/zow9Ot3ujGSyJI3C/arcgis/rest/services/Watersheds2020/FeatureServer
+summary: ArcGIS FeatureServer publishing 2020 watershed boundary geometry indexed by the Prince Edward
+  Island Open Data Hub.
+creators:
+- Government of Prince Edward Island
+coverage:
+  scope: pei-provincial
+access: free-open
+status: active
+formats:
+- FeatureServer
+- ArcGIS REST
+tags:
+- pei
+- watersheds
+- hydrology
+- api
+- arcgis
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+provenance:
+  discovered_via: open-data-portal
+  added_by: antigravity-agent
+  added_date: '2026-12-28'

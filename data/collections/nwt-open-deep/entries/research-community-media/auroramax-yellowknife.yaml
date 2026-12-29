@@ -1,0 +1,31 @@
+id: auroramax-yellowknife
+name: AuroraMAX Yellowknife Aurora Observatory
+category: research-community-media
+entry_type:
+- web-app
+- platform
+url: https://auroramax.com/
+summary: Public outreach observatory and web portal providing aurora borealis sky monitoring and viewing
+  resources centered on Yellowknife, Northwest Territories.
+creators:
+- University of Calgary — AuroraMAX
+coverage:
+  scope: city-of-yellowknife
+  area_notes: Sky observatory positioned in Yellowknife, NWT.
+access: free-open
+status: active
+tags:
+- yellowknife
+- nwt
+- aurora
+- observatory
+- space-weather
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+  notes: HTTP 200 confirmed directly; SPA requires JavaScript to render live view.
+provenance:
+  discovered_via: web-search
+  added_by: col-north-agent
+  added_date: '2026-12-28'

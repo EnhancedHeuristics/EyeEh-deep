@@ -1,0 +1,34 @@
+id: rvca-gis-flood-geoportal
+name: Rideau Valley Conservation Authority (RVCA) GIS & Flood Portal
+category: watershed-flood-models
+city: Rideau Valley
+entry_type:
+  - web-app
+  - platform
+  - dataset
+url: https://gis.rvca.ca/
+related_urls:
+  - label: Rideau Valley Conservation Authority
+    url: https://www.rvca.ca/
+summary: Interactive GIS portal and open spatial services covering the Rideau Valley watershed around Ottawa, including flood-risk layers, regulated boundaries, and hazard mapping.
+creators:
+  - Rideau Valley Conservation Authority (RVCA)
+coverage:
+  scope: eastern-ontario
+access: free-open
+status: active
+tags:
+  - rvca
+  - floodplain
+  - watershed
+  - eastern-ontario
+  - gis
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+  notes: Verified HTTP 200 on gis.rvca.ca and rvca.ca.
+provenance:
+  discovered_via: open-data-portal
+  added_by: col-national-on
+  added_date: '2026-12-28'

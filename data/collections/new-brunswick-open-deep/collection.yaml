@@ -1,0 +1,35 @@
+id: new-brunswick-open-deep
+name: New Brunswick Open & Geospatial Index
+name_fr: Index ouvert et géospatial du Nouveau-Brunswick
+summary: Curated index of GeoNB spatial data, airborne LiDAR downloads, municipal open data portals for
+  Fredericton, Moncton, and Saint John, flood and coastal erosion services, transit hubs, heritage archives,
+  and academic geomatics resources in New Brunswick.
+summary_fr: Répertoire organisé des données spatiales GeoNB, téléchargements LiDAR, portails de données
+  ouvertes de Fredericton, Moncton et Saint John, services d'érosion côtière et d'inondation, transport
+  collectif, archives patrimoniales et ressources géomatiques.
+jurisdiction: NB
+city: Fredericton
+dimensions:
+- 3d-spatial
+- geospatial-maps
+- civic-transit
+- heritage-archives
+- environment-climate
+status: active
+coverage_scopes:
+- new-brunswick-provincial
+- fredericton
+- moncton
+- saint-john
+- coastal-bay-of-fundy-gulf
+maintainer: TitanHold / EyeEh-deep
+roadmap_doc: docs/ROADMAP.md
+created_date: '2026-12-28'
+tags:
+- new-brunswick
+- fredericton
+- moncton
+- saint-john
+- geonb
+- lidar
+- open-data

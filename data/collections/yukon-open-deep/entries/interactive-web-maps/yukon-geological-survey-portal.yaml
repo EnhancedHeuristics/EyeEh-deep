@@ -1,0 +1,31 @@
+id: yukon-geological-survey-portal
+name: Yukon Geological Survey Data Portal
+category: interactive-web-maps
+entry_type:
+- platform
+- dataset
+url: https://data.geology.gov.yk.ca/
+summary: Geoscience database and publication repository maintained by the Yukon Geological Survey covering
+  bedrock and surficial geology, MINFILE mineral occurrences, assessment reports, and drill core records.
+creators:
+- Yukon Geological Survey
+coverage:
+  scope: yukon-territorial
+  area_notes: Territory-wide geology, mineral resources, and terrain science.
+access: free-open
+status: active
+tags:
+- yukon
+- geology
+- geoscience
+- minerals
+- maps
+last_verified: '2026-12-28'
+verification:
+  method: search-snippet
+  confidence: high
+  notes: Official YGS domain confirmed across search results; automated HTTP GET returned 403 WAF.
+provenance:
+  discovered_via: web-search
+  added_by: col-north-agent
+  added_date: '2026-12-28'

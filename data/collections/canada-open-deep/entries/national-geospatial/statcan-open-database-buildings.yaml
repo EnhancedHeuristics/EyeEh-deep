@@ -1,0 +1,35 @@
+id: statcan-open-database-buildings
+name: The Open Database of Buildings (ODB)
+category: national-geospatial
+entry_type:
+  - dataset
+url: https://open.canada.ca/data/en/dataset/40e37a0f-1393-4e91-bd00-334dceb26e34
+related_urls:
+  - label: Statistics Canada LODE Databases
+    url: https://www.statcan.gc.ca/en/lode/databases
+summary: Harmonized national repository compiled by Statistics Canada's Linkable Open Data Environment (LODE), aggregating municipal, regional, provincial, and federal building footprint datasets across Canada.
+creators:
+  - Statistics Canada
+last_updated: '2026-12-17'
+coverage:
+  scope: pan-canadian
+access: free-open
+status: active
+license: Open Government Licence - Canada
+formats:
+  - GeoPackage
+tags:
+  - statcan
+  - odb
+  - lode
+  - buildings
+  - footprints
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+  notes: Verified via Open Canada CKAN API and HTTP 200 dataset page.
+provenance:
+  discovered_via: open-data-portal
+  added_by: col-national-on
+  added_date: '2026-12-28'

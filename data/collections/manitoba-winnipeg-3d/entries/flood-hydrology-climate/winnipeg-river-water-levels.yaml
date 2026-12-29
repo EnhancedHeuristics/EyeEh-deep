@@ -1,0 +1,32 @@
+id: winnipeg-river-water-levels
+name: Winnipeg River Water Levels (Red & Assiniboine)
+category: flood-hydrology-climate
+entry_type:
+  - dataset
+url: https://data.winnipeg.ca/Water-and-Waste/River-Water-Levels/tgrf-v2zc
+summary: City of Winnipeg open dataset tracking water levels on the Assiniboine and Red Rivers at monitoring stations across Winnipeg in James Avenue Datum feet, geodetic feet, and geodetic metres.
+creators:
+  - City of Winnipeg — Water and Waste Department
+last_updated: '2026-12-29'
+coverage:
+  scope: winnipeg-city
+access: free-open
+status: active
+license: Canada Open Government Licence
+tech_stack:
+  - Socrata
+tags:
+  - winnipeg
+  - red-river
+  - assiniboine-river
+  - hydrology
+  - flooding
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+  notes: Verified HTTP 200 page and Socrata metadata API for dataset tgrf-v2zc.
+provenance:
+  discovered_via: open-data-portal
+  added_by: col-prairies
+  added_date: '2026-12-28'

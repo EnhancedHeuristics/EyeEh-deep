@@ -1,0 +1,29 @@
+id: canadian-museum-of-history-collections
+name: Canadian Museum of History - Search Collections
+category: heritage-open-archives
+entry_type:
+  - archive
+  - platform
+url: https://www.historymuseum.ca/collections/
+summary: Online public catalog of artifacts, archival documents, photographs, sound recordings, and moving images from the Canadian Museum of History's national holdings.
+creators:
+  - Canadian Museum of History
+coverage:
+  scope: pan-canadian
+access: free-open
+status: active
+tags:
+  - museum
+  - history
+  - collections
+  - archive
+  - heritage
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+  notes: Verified HTTP 200 via direct GET check.
+provenance:
+  discovered_via: web-search
+  added_by: col-national-on
+  added_date: '2026-12-28'

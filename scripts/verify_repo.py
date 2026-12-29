@@ -49,7 +49,8 @@ REQUIRED_ROOT_FILES = (
 )
 
 NO_SCRIPT_HTML = frozenset({"404.html", "region-unavailable/index.html"})
-ALLOWED_SCRIPT_SRC_RE = re.compile(r"^/assets/js/deep\.js(?:\?v=\d+)?$")
+EXPECTED_ASSET_VERSION = "2"
+ALLOWED_SCRIPT_SRC_RE = re.compile(rf"^/assets/js/deep\.js\?v={EXPECTED_ASSET_VERSION}$")
 INLINE_STYLE_TAG_RE = re.compile(r"<style(?:\s|>|/)", re.IGNORECASE)
 INLINE_STYLE_ATTR_RE = re.compile(r"<[a-zA-Z][^>]*\s+style\s*=", re.IGNORECASE)
 INLINE_EVENT_ATTR_RE = re.compile(r"<[a-zA-Z][^>]*\s+on[a-zA-Z]+\s*=", re.IGNORECASE)
@@ -128,6 +129,22 @@ def _has_single_allowed_script(html: str) -> bool:
     return start_text == expected and f"{expected}</script>" in html
 
 
+def _parse_headers_blocks(headers_text: str) -> dict[str, list[str]]:
+    blocks: dict[str, list[str]] = {}
+    current_path: str | None = None
+    for raw_line in headers_text.splitlines():
+        stripped = raw_line.strip()
+        if not stripped or stripped.startswith("#"):
+            continue
+        if raw_line.startswith((" ", "\t")):
+            if current_path is not None:
+                blocks.setdefault(current_path, []).append(stripped)
+        else:
+            current_path = stripped
+            blocks.setdefault(current_path, [])
+    return blocks
+
+
 def find_unescaped_currency(md_text: str) -> list[str]:
     hits: list[str] = []
     in_fence = False
@@ -179,7 +196,51 @@ def verify_repo(repo_root: Path = REPO_ROOT) -> str:
     if val_errors:
         raise AssertionError(f"Catalog validation failed: {val_errors[0]}")
 
-    # 5. D5 Zero-XSS HTML + JS checks
+    # 5. Generated pages & API coverage (OpenAPI 3.1.0, Compare, Dimensions, Jurisdictions, Collections)
+    dims_cfg = json.loads((repo_root / "config" / "dimensions.json").read_text(encoding="utf-8"))
+    jurs_cfg = json.loads((repo_root / "config" / "jurisdictions.json").read_text(encoding="utf-8"))
+    dimensions = dims_cfg["dimensions"]
+    jurisdictions = jurs_cfg["jurisdictions"]
+
+    for required_rel in ("compare/index.html", "dimensions/index.html", "v1/openapi.json"):
+        if not (site_dir / required_rel).is_file():
+            raise AssertionError(f"Missing generated artifact: site/{required_rel}")
+    for d in dimensions:
+        d_id = d["id"]
+        if not (site_dir / f"dimensions/{d_id}/index.html").is_file():
+            raise AssertionError(f"Missing dimension page: site/dimensions/{d_id}/index.html")
+        if not (site_dir / f"v1/dimensions/{d_id}.json").is_file():
+            raise AssertionError(f"Missing dimension API file: site/v1/dimensions/{d_id}.json")
+    for j in jurisdictions:
+        code = j["code"].lower()
+        if not (site_dir / f"jurisdictions/{code}/index.html").is_file():
+            raise AssertionError(f"Missing jurisdiction page: site/jurisdictions/{code}/index.html")
+        if not (site_dir / f"v1/jurisdictions/{code}.json").is_file():
+            raise AssertionError(f"Missing jurisdiction API file: site/v1/jurisdictions/{code}.json")
+    for col_dir in sorted(p for p in (repo_root / "data" / "collections").iterdir() if p.is_dir()):
+        cid = col_dir.name
+        if not (site_dir / f"collections/{cid}/index.html").is_file():
+            raise AssertionError(f"Missing collection page: site/collections/{cid}/index.html")
+        if not (site_dir / f"v1/collections/{cid}.json").is_file():
+            raise AssertionError(f"Missing collection API file: site/v1/collections/{cid}.json")
+
+    openapi = json.loads((site_dir / "v1/openapi.json").read_text(encoding="utf-8"))
+    if openapi.get("openapi") != "3.1.0":
+        raise AssertionError(f"Expected OpenAPI 3.1.0, got {openapi.get('openapi')!r}")
+    required_paths = {
+        "/v1/catalog/index.json",
+        "/v1/catalog/entries.json",
+        "/v1/collections/{id}.json",
+        "/v1/dimensions/{id}.json",
+        "/v1/jurisdictions/{code}.json",
+        "/v1/openapi.json",
+        "/feeds/updates.xml",
+    }
+    missing_paths = required_paths - set((openapi.get("paths") or {}).keys())
+    if missing_paths:
+        raise AssertionError(f"OpenAPI spec missing required paths: {sorted(missing_paths)}")
+
+    # 6. D5 Zero-XSS HTML + JS checks
     html_files = sorted(site_dir.rglob("*.html"))
     if not html_files:
         raise AssertionError("No HTML files found under site/")
@@ -196,7 +257,9 @@ def verify_repo(repo_root: Path = REPO_ROOT) -> str:
             if "<script" in html.lower() or "</script" in html.lower():
                 raise AssertionError(f"Forbidden <script> tag in site/{rel} (D5)")
         elif not _has_single_allowed_script(html):
-            raise AssertionError(f"site/{rel} must have exactly one deferred /assets/js/deep.js script tag (D5)")
+            raise AssertionError(
+                f"site/{rel} must have exactly one deferred /assets/js/deep.js?v={EXPECTED_ASSET_VERSION} script tag (D5)"
+            )
 
     js_text = (site_dir / "assets" / "js" / "deep.js").read_text(encoding="utf-8")
     for sink in UNSAFE_SINKS:
@@ -205,7 +268,7 @@ def verify_repo(repo_root: Path = REPO_ROOT) -> str:
     if EVAL_CALL_RE.search(js_text) or NEW_FUNCTION_RE.search(js_text):
         raise AssertionError("Unsafe eval/Function found in deep.js (D5)")
 
-    # 6. _headers CSP & RFC 9111 checks
+    # 7. _headers CSP, route coverage & RFC 9111 checks
     headers_text = (site_dir / "_headers").read_text(encoding="utf-8")
     if "'unsafe-inline'" in headers_text or "'unsafe-eval'" in headers_text or "'wasm-unsafe-eval'" in headers_text:
         raise AssertionError("Weak CSP directive found in site/_headers (D5)")
@@ -216,7 +279,18 @@ def verify_repo(repo_root: Path = REPO_ROOT) -> str:
     if "Cache-Control: private, no-store" not in headers_text:
         raise AssertionError("Missing private, no-store on /region-unavailable/ in site/_headers")
 
-    # 7. sitemap.xml & Atom feed checks
+    header_blocks = _parse_headers_blocks(headers_text)
+    for route in ("/dimensions/*", "/compare/*", "/v1/*", "/feeds/*"):
+        if route not in header_blocks:
+            raise AssertionError(f"Missing {route} rule in site/_headers")
+    for cors_route in ("/v1/*", "/feeds/*"):
+        lines = header_blocks[cors_route]
+        if "Access-Control-Allow-Origin: *" not in lines:
+            raise AssertionError(f"Missing Access-Control-Allow-Origin: * on {cors_route} in site/_headers")
+        if "Cross-Origin-Resource-Policy: cross-origin" not in lines:
+            raise AssertionError(f"Missing Cross-Origin-Resource-Policy: cross-origin on {cors_route} in site/_headers")
+
+    # 8. sitemap.xml & Atom feed checks
     sitemap_root = ET.fromstring((site_dir / "sitemap.xml").read_text(encoding="utf-8"))
     ns = {"sm": "http://www.sitemaps.org/schemas/sitemap/0.9"}
     locs = {el.text.strip() for el in sitemap_root.findall("sm:url/sm:loc", ns) if el.text}
@@ -240,7 +314,7 @@ def verify_repo(repo_root: Path = REPO_ROOT) -> str:
         if s_el is None or s_el.attrib.get("type") != "text":
             raise AssertionError("Atom entry summary must have type='text' (D5)")
 
-    # 8. GitHub workflows full-SHA pin check
+    # 9. GitHub workflows full-SHA pin check
     for wf in sorted((repo_root / ".github" / "workflows").glob("*.yml")):
         for line_no, line in enumerate(wf.read_text(encoding="utf-8").splitlines(), start=1):
             m = WORKFLOW_USES_RE.match(line)
@@ -250,7 +324,7 @@ def verify_repo(repo_root: Path = REPO_ROOT) -> str:
             if not WORKFLOW_FULL_SHA_RE.fullmatch(ref):
                 raise AssertionError(f"{wf.name}:{line_no} action not pinned by full SHA: {ref!r} (D9)")
 
-    # 9. Repo-wide UTF-8 BOM, LF, currency, UUID/HEX32, and D12 checks
+    # 10. Repo-wide UTF-8 BOM, LF, currency, UUID/HEX32, and D12 checks
     for path in sorted(repo_root.rglob("*")):
         if any(part in SKIP_DIRS for part in path.parts) or not path.is_file():
             continue
@@ -279,7 +353,8 @@ def verify_repo(repo_root: Path = REPO_ROOT) -> str:
     return (
         f"verify_repo OK ({val_stats['collections']} collection(s), "
         f"{val_stats['categories']} categories, {val_stats['entries']} entries, "
-        f"{len(html_files)} HTML pages, {len(site_files)} site files, sha256 git, Zero-XSS, CSP, D1-D12 clean)"
+        f"{len(html_files)} HTML pages, {len(site_files)} site files, OpenAPI 3.1.0, "
+        f"sha256 git, Zero-XSS, CSP, D1-D12 clean)"
     )
 
 

@@ -1,4 +1,4 @@
-"""Tests for static site builder, repository invariants, and live probe dry-run."""
+"""Tests for static site builder, OpenAPI 3.1.0, repository invariants, and live probe dry-run."""
 
 from __future__ import annotations
 
@@ -24,10 +24,36 @@ class TestBuildAndVerify(unittest.TestCase):
             self.assertEqual(path.read_text(encoding="utf-8"), expected, f"Stale site/{rel}")
 
         catalog = json.loads(artifacts["v1/catalog/index.json"])
-        self.assertEqual(catalog["counts"]["collections"], 1)
-        self.assertEqual(catalog["counts"]["entries"], 84)
+        self.assertGreaterEqual(catalog["counts"]["collections"], 1)
+        self.assertGreaterEqual(catalog["counts"]["entries"], 84)
         entries_payload = json.loads(artifacts["v1/catalog/entries.json"])
-        self.assertEqual(len(entries_payload["entries"]), 84)
+        self.assertEqual(len(entries_payload["entries"]), catalog["counts"]["entries"])
+
+        openapi = json.loads(artifacts["v1/openapi.json"])
+        self.assertEqual(openapi["openapi"], "3.1.0")
+        self.assertIn("/v1/collections/{id}.json", openapi["paths"])
+        self.assertIn("/v1/dimensions/{id}.json", openapi["paths"])
+        self.assertIn("/v1/jurisdictions/{code}.json", openapi["paths"])
+
+        dims = json.loads((REPO_ROOT / "config" / "dimensions.json").read_text(encoding="utf-8"))["dimensions"]
+        jurs = json.loads((REPO_ROOT / "config" / "jurisdictions.json").read_text(encoding="utf-8"))["jurisdictions"]
+        self.assertIn("compare/index.html", artifacts)
+        self.assertIn("dimensions/index.html", artifacts)
+        for d in dims:
+            self.assertIn(f"dimensions/{d['id']}/index.html", artifacts)
+            self.assertIn(f"v1/dimensions/{d['id']}.json", artifacts)
+        for j in jurs:
+            code = j["code"].lower()
+            self.assertIn(f"jurisdictions/{code}/index.html", artifacts)
+            self.assertIn(f"v1/jurisdictions/{code}.json", artifacts)
+        for col in catalog["collections"]:
+            self.assertIn(f"v1/collections/{col['id']}.json", artifacts)
+
+        headers = artifacts["_headers"]
+        self.assertIn("/dimensions/*", headers)
+        self.assertIn("/compare/*", headers)
+        self.assertIn("/v1/*", headers)
+        self.assertNotIn("s-maxage", headers.lower())
 
         ET.fromstring(artifacts["feeds/updates.xml"])
         ET.fromstring(artifacts["sitemap.xml"])
@@ -38,9 +64,26 @@ class TestBuildAndVerify(unittest.TestCase):
 
     def test_verify_live_probes_defined(self) -> None:
         probes = build_probes()
-        self.assertGreaterEqual(len(probes), 15)
-        self.assertTrue(any(p.name == "deep_home" for p in probes))
-        self.assertTrue(any(p.name == "deep_catalog_index" for p in probes))
+        names = {p.name for p in probes}
+        self.assertGreaterEqual(len(probes), 30)
+        for required in (
+            "deep_home",
+            "deep_explore",
+            "deep_collections",
+            "deep_dimensions",
+            "deep_compare",
+            "deep_api_docs",
+            "deep_openapi",
+            "deep_catalog_index",
+            "deep_entries_json",
+            "deep_updates_atom",
+            "eyeeh_regression_home",
+            "govdata_regression_home",
+        ):
+            self.assertIn(required, names)
+        jurs = json.loads((REPO_ROOT / "config" / "jurisdictions.json").read_text(encoding="utf-8"))["jurisdictions"]
+        for j in jurs:
+            self.assertIn(f"deep_jur_{j['code'].lower()}", names)
 
 
 if __name__ == "__main__":

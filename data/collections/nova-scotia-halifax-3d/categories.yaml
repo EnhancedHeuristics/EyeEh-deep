@@ -1,0 +1,67 @@
+categories:
+- id: official-open-data
+  name: Official & Open Geospatial Data
+  name_fr: Données géospatiales ouvertes officielles
+  short_name: Open Data
+  short_name_fr: Données ouvertes
+  dimension: geospatial-maps
+  description: Nova Scotia Open Data, GeoNOVA base mapping portals, elevation REST APIs, and Halifax Regional
+    Municipality open data.
+  description_fr: Données ouvertes de Nouvelle-Écosse, portails GeoNOVA, services REST d'élévation et
+    données ouvertes d'Halifax.
+  order: 1
+- id: elevation-coastal-hazard
+  name: LiDAR, Elevation & Coastal Hazard Mapping
+  name_fr: LiDAR, élévation et aléas côtiers
+  short_name: LiDAR & Coastal
+  short_name_fr: LiDAR et côtes
+  dimension: environment-climate
+  description: High-resolution elevation explorers, provincial coastal hazard projection maps, and municipal
+    flood-adaptation hubs.
+  description_fr: Explorateurs d'élévation haute résolution, cartes provinciales d'aléas côtiers et outils
+    d'adaptation aux inondations.
+  order: 2
+- id: civic-transit-mapping
+  name: Halifax Transit & Civic Mapping Tools
+  name_fr: Transport collectif et cartographie civique à Halifax
+  short_name: Transit & Civic
+  short_name_fr: Transport et civique
+  dimension: civic-transit
+  description: Official Halifax Transit routes and ferries plus open-source real-time bus trackers, GTFS
+    archives, and civic heatmaps.
+  description_fr: Lignes d'autobus et traversiers de Halifax Transit, suivis en temps réel ouverts, archives
+    GTFS et cartes civiques.
+  order: 3
+- id: ocean-marine-observing
+  name: Ocean Forecasting & Marine Observing
+  name_fr: Prévisions océaniques et observation marine
+  short_name: Ocean & Marine
+  short_name_fr: Océan et marin
+  dimension: environment-climate
+  description: Halifax Harbour coastal ocean forecast models and regional Atlantic ocean observing data
+    networks.
+  description_fr: Modèles de prévision côtière du port d'Halifax et réseaux régionaux d'observation océanique
+    de l'Atlantique.
+  order: 4
+- id: academic-geomatics
+  name: Academic Geomatics & Spatial Portals
+  name_fr: Géomatique universitaire et portails spatiaux
+  short_name: Academic GIS
+  short_name_fr: SIG universitaire
+  dimension: 3d-spatial
+  description: Dalhousie University GIS and repository services plus the NSCC Centre of Geographic Sciences
+    (COGS).
+  description_fr: Services SIG et dépôt institutionnel de Dalhousie ainsi que le Centre of Geographic
+    Sciences (COGS) de NSCC.
+  order: 5
+- id: heritage-museums-archives
+  name: Historical Maps, Archives & Maritime Heritage
+  name_fr: Cartes historiques, archives et patrimoine maritime
+  short_name: Heritage & Maps
+  short_name_fr: Patrimoine et cartes
+  dimension: heritage-archives
+  description: Nova Scotia Archives historical maps and Halifax waterfront maritime and immigration heritage
+    museums.
+  description_fr: Cartes historiques des Archives de Nouvelle-Écosse et musées maritimes et d'immigration
+    du front de mer d'Halifax.
+  order: 6

@@ -1,0 +1,36 @@
+id: geoyukon-data-repository
+name: GeoYukon Open Spatial Data Repository
+category: official-open-data
+entry_type:
+- dataset
+- archive
+url: https://map-data.service.yukon.ca/GeoYukon/
+related_urls:
+- label: GeoYukon Portal Guide (yukon.ca)
+  url: https://yukon.ca/geoyukon
+summary: Direct HTTP directory exposing Government of Yukon GeoYukon spatial data packages grouped by
+  theme, including Administrative Boundaries, Base, Biological, Biophysical, and Cultural layers.
+creators:
+- Government of Yukon — Geomatics Yukon
+coverage:
+  scope: yukon-territorial
+  area_notes: Territory-wide spatial datasets across Yukon.
+access: free-open
+status: active
+tags:
+- yukon
+- geoyukon
+- gis
+- open-data
+- spatial
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+  notes: HTTP 200 directory listing confirmed with updates through November 2025.
+provenance:
+  discovered_via: open-data-portal
+  added_by: col-north-agent
+  added_date: '2026-12-28'
+notes: The companion portal guide at yukon.ca/geoyukon returned HTTP 403 to automated requests due to
+  WAF filtering.

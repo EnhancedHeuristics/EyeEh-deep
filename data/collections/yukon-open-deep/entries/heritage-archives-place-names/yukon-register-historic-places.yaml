@@ -1,0 +1,31 @@
+id: yukon-register-historic-places
+name: Yukon Register of Historic Places
+category: heritage-archives-place-names
+entry_type:
+- web-app
+- archive
+url: https://yukonhistoricplaces.ca/
+summary: Interactive searchable register and map of designated municipal, territorial, and national historic
+  sites across Yukon, featuring offline download support and site documentation.
+creators:
+- Government of Yukon — Historic Sites
+coverage:
+  scope: yukon-territorial
+  area_notes: Designated historic sites across Yukon communities and wilderness corridors.
+access: free-open
+status: active
+tags:
+- yukon
+- heritage
+- historic-sites
+- map
+- archive
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+  notes: HTTP 200 confirmed directly with interactive Map, List, Search, and offline download navigation.
+provenance:
+  discovered_via: web-search
+  added_by: col-north-agent
+  added_date: '2026-12-28'

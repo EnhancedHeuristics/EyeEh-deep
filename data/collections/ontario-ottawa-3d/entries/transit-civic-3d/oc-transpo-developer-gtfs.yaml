@@ -1,0 +1,37 @@
+id: oc-transpo-developer-gtfs
+name: OC Transpo Developer Portal (GTFS & GTFS-RT)
+category: transit-civic-3d
+city: Ottawa
+entry_type:
+  - api-tiles
+  - platform
+  - dataset
+url: https://www.octranspo.com/en/plan-your-trip/travel-tools/developers/
+summary: Official developer hub for Ottawa's transit agency providing static GTFS schedules and real-time GTFS-RT vehicle positions and trip updates to power live maps and 3D transit visualizers.
+creators:
+  - OC Transpo / City of Ottawa
+coverage:
+  scope: city-of-ottawa
+access: free-account
+status: active
+formats:
+  - GTFS
+  - GTFS-RT
+  - JSON
+  - Protobuf
+tags:
+  - ottawa
+  - oc-transpo
+  - gtfs
+  - gtfs-rt
+  - transit
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+  notes: Verified HTTP 200 on OC Transpo developers page.
+provenance:
+  discovered_via: open-data-portal
+  added_by: col-national-on
+  added_date: '2026-12-28'
+notes: API subscription key required for GTFS-RT access.

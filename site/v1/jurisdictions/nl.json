@@ -1,0 +1,809 @@
+{
+  "schema_version": 1,
+  "jurisdiction": {
+    "code": "NL",
+    "name_en": "Newfoundland and Labrador",
+    "name_fr": "Terre-Neuve-et-Labrador",
+    "tier": "provincial",
+    "row": 1,
+    "col": 7
+  },
+  "counts": {
+    "collections": 1,
+    "entries": 18,
+    "free_open": 17,
+    "open_source": 0,
+    "high_confidence": 18,
+    "active_dimensions": 5
+  },
+  "collections": [
+    {
+      "id": "newfoundland-labrador-open-deep",
+      "name": "Newfoundland & Labrador Open & Marine Index",
+      "name_fr": "Index ouvert et marin de Terre-Neuve-et-Labrador",
+      "city": "St. John's",
+      "entry_count": 18,
+      "api_url": "https://deep.eyeeh.ca/v1/collections/newfoundland-labrador-open-deep.json"
+    }
+  ],
+  "active_dimensions": [
+    "civic-transit",
+    "culture-community",
+    "environment-climate",
+    "geospatial-maps",
+    "heritage-archives"
+  ],
+  "entries": [
+    {
+      "id": "corner-brook-construction-map",
+      "name": "City of Corner Brook Construction Map",
+      "category": "civic-transit-municipal",
+      "city": "Corner Brook",
+      "entry_type": [
+        "web-app"
+      ],
+      "url": "https://www.cornerbrook.com/construction-map/",
+      "summary": "Official City of Corner Brook municipal map showing active infrastructure, street, and construction project locations.",
+      "creators": [
+        "City of Corner Brook"
+      ],
+      "coverage": {
+        "scope": "corner-brook"
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "corner-brook",
+        "construction",
+        "infrastructure",
+        "map"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "antigravity-agent",
+        "added_date": "2026-12-28"
+      },
+      "collection": "newfoundland-labrador-open-deep",
+      "collection_name": "Newfoundland & Labrador Open & Marine Index",
+      "jurisdiction": "NL",
+      "category_name": "Municipal GIS, Fleet & Transit Maps",
+      "dimension": "civic-transit"
+    },
+    {
+      "id": "stjohns-cycling-map",
+      "name": "City of St. John's Cycling Interactive Map",
+      "category": "civic-transit-municipal",
+      "entry_type": [
+        "web-app"
+      ],
+      "url": "https://map.stjohns.ca/cycling/",
+      "summary": "Interactive municipal active-transportation map highlighting cycling routes, shared lanes, and trail connections across St. John's.",
+      "creators": [
+        "City of St. John's"
+      ],
+      "coverage": {
+        "scope": "st-johns"
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "st-johns",
+        "cycling",
+        "active-transport",
+        "map"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "antigravity-agent",
+        "added_date": "2026-12-28"
+      },
+      "collection": "newfoundland-labrador-open-deep",
+      "collection_name": "Newfoundland & Labrador Open & Marine Index",
+      "jurisdiction": "NL",
+      "city": "St. John's",
+      "category_name": "Municipal GIS, Fleet & Transit Maps",
+      "dimension": "civic-transit"
+    },
+    {
+      "id": "stjohns-mapcentre",
+      "name": "City of St. John's MapCentre Viewer",
+      "category": "civic-transit-municipal",
+      "entry_type": [
+        "web-app",
+        "platform"
+      ],
+      "url": "https://map.stjohns.ca/mapcentre/",
+      "related_urls": [
+        {
+          "label": "City of St. John's Maps Directory",
+          "url": "https://www.stjohns.ca/about-st-johns/maps/"
+        }
+      ],
+      "summary": "Official City of St. John's interactive GIS viewer displaying property parcels, zoning, imagery, and municipal infrastructure layers.",
+      "creators": [
+        "City of St. John's"
+      ],
+      "coverage": {
+        "scope": "st-johns"
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "st-johns",
+        "gis",
+        "map-viewer",
+        "municipal"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "antigravity-agent",
+        "added_date": "2026-12-28"
+      },
+      "collection": "newfoundland-labrador-open-deep",
+      "collection_name": "Newfoundland & Labrador Open & Marine Index",
+      "jurisdiction": "NL",
+      "city": "St. John's",
+      "category_name": "Municipal GIS, Fleet & Transit Maps",
+      "dimension": "civic-transit"
+    },
+    {
+      "id": "stjohns-snow-removal-map",
+      "name": "City of St. John's Snow Removal Information Map",
+      "category": "civic-transit-municipal",
+      "entry_type": [
+        "web-app"
+      ],
+      "url": "https://map.stjohns.ca/snow/",
+      "summary": "Interactive municipal map displaying winter maintenance zones, street clearing schedules, and snow-removal operations in St. John's.",
+      "creators": [
+        "City of St. John's"
+      ],
+      "coverage": {
+        "scope": "st-johns"
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "st-johns",
+        "snow-removal",
+        "winter",
+        "municipal",
+        "map"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "antigravity-agent",
+        "added_date": "2026-12-28"
+      },
+      "collection": "newfoundland-labrador-open-deep",
+      "collection_name": "Newfoundland & Labrador Open & Marine Index",
+      "jurisdiction": "NL",
+      "city": "St. John's",
+      "category_name": "Municipal GIS, Fleet & Transit Maps",
+      "dimension": "civic-transit"
+    },
+    {
+      "id": "stjohns-vehicle-locator",
+      "name": "City of St. John's Vehicle Locator (AVL)",
+      "category": "civic-transit-municipal",
+      "entry_type": [
+        "web-app",
+        "digital-twin"
+      ],
+      "url": "https://map.stjohns.ca/avl/",
+      "summary": "Live municipal automatic vehicle location (AVL) map tracking City of St. John's fleet vehicles across road networks.",
+      "creators": [
+        "City of St. John's"
+      ],
+      "coverage": {
+        "scope": "st-johns"
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "st-johns",
+        "avl",
+        "real-time",
+        "fleet",
+        "map"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "antigravity-agent",
+        "added_date": "2026-12-28"
+      },
+      "collection": "newfoundland-labrador-open-deep",
+      "collection_name": "Newfoundland & Labrador Open & Marine Index",
+      "jurisdiction": "NL",
+      "city": "St. John's",
+      "category_name": "Municipal GIS, Fleet & Transit Maps",
+      "dimension": "civic-transit"
+    },
+    {
+      "id": "corner-brook-transit",
+      "name": "Corner Brook Transit",
+      "category": "civic-transit-municipal",
+      "city": "Corner Brook",
+      "entry_type": [
+        "platform",
+        "document"
+      ],
+      "url": "https://www.cornerbrook.com/city-services-bak/bus-transit/",
+      "summary": "Official City of Corner Brook public bus transit information page providing route details, schedules, and rider guidance.",
+      "creators": [
+        "City of Corner Brook"
+      ],
+      "coverage": {
+        "scope": "corner-brook"
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "corner-brook",
+        "transit",
+        "bus",
+        "mobility"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "antigravity-agent",
+        "added_date": "2026-12-28"
+      },
+      "collection": "newfoundland-labrador-open-deep",
+      "collection_name": "Newfoundland & Labrador Open & Marine Index",
+      "jurisdiction": "NL",
+      "category_name": "Municipal GIS, Fleet & Transit Maps",
+      "dimension": "civic-transit"
+    },
+    {
+      "id": "cpaws-nl-special-marine-areas",
+      "name": "CPAWS-NL Special Marine Areas",
+      "category": "marine-ice-environment",
+      "entry_type": [
+        "platform",
+        "document"
+      ],
+      "url": "https://cpawsnl.org/campaigns/special-marine-areas-2/",
+      "summary": "Conservation initiative mapping and documenting ecologically significant coastal and marine sites across Newfoundland and Labrador waters.",
+      "creators": [
+        "CPAWS Newfoundland and Labrador"
+      ],
+      "coverage": {
+        "scope": "nl-offshore-marine"
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "marine",
+        "conservation",
+        "coastal",
+        "newfoundland"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "antigravity-agent",
+        "added_date": "2026-12-28"
+      },
+      "collection": "newfoundland-labrador-open-deep",
+      "collection_name": "Newfoundland & Labrador Open & Marine Index",
+      "jurisdiction": "NL",
+      "city": "St. John's",
+      "category_name": "Marine Observing, Water & Coastal Conservation",
+      "dimension": "environment-climate"
+    },
+    {
+      "id": "nl-govnl-geohub",
+      "name": "Government of Newfoundland and Labrador GeoHub",
+      "category": "official-open-data",
+      "entry_type": [
+        "platform",
+        "dataset"
+      ],
+      "url": "https://geohub-govnl.hub.arcgis.com/",
+      "summary": "Provincial ArcGIS Hub platform aggregating Newfoundland and Labrador geospatial data, web maps, and departmental GIS layers.",
+      "creators": [
+        "Government of Newfoundland and Labrador"
+      ],
+      "coverage": {
+        "scope": "nl-provincial"
+      },
+      "access": "free-open",
+      "status": "active",
+      "tech_stack": [
+        "ArcGIS Hub"
+      ],
+      "tags": [
+        "geohub",
+        "arcgis",
+        "open-data",
+        "newfoundland"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "antigravity-agent",
+        "added_date": "2026-12-28"
+      },
+      "collection": "newfoundland-labrador-open-deep",
+      "collection_name": "Newfoundland & Labrador Open & Marine Index",
+      "jurisdiction": "NL",
+      "city": "St. John's",
+      "category_name": "Official & Open Geospatial Data",
+      "dimension": "geospatial-maps"
+    },
+    {
+      "id": "gros-morne-national-park",
+      "name": "Gros Morne National Park",
+      "category": "culture-parks-community",
+      "city": "Rocky Harbour",
+      "entry_type": [
+        "platform",
+        "document"
+      ],
+      "url": "https://parks.canada.ca/pn-np/nl/grosmorne",
+      "summary": "Official Parks Canada portal for Gros Morne National Park, a UNESCO World Heritage Site on Newfoundland's west coast featuring geology, coastal trails, and visitor maps.",
+      "creators": [
+        "Parks Canada"
+      ],
+      "coverage": {
+        "scope": "gros-morne"
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "gros-morne",
+        "unesco",
+        "parks",
+        "geology",
+        "newfoundland"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "antigravity-agent",
+        "added_date": "2026-12-28"
+      },
+      "collection": "newfoundland-labrador-open-deep",
+      "collection_name": "Newfoundland & Labrador Open & Marine Index",
+      "jurisdiction": "NL",
+      "category_name": "Icebergs, Parks & Public Discovery Maps",
+      "dimension": "culture-community"
+    },
+    {
+      "id": "heritage-nl-ich",
+      "name": "Heritage NL Intangible Cultural Heritage (ICH)",
+      "category": "heritage-digital-archives",
+      "entry_type": [
+        "archive",
+        "platform"
+      ],
+      "url": "https://heritagenl.ca/programs/ich/",
+      "summary": "Provincial digital heritage program documenting living traditions, community stories, craft knowledge, and cultural geography across Newfoundland and Labrador.",
+      "creators": [
+        "Heritage Foundation of Newfoundland and Labrador"
+      ],
+      "coverage": {
+        "scope": "nl-provincial"
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "heritage",
+        "culture",
+        "ich",
+        "newfoundland",
+        "labrador"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "antigravity-agent",
+        "added_date": "2026-12-28"
+      },
+      "collection": "newfoundland-labrador-open-deep",
+      "collection_name": "Newfoundland & Labrador Open & Marine Index",
+      "jurisdiction": "NL",
+      "city": "St. John's",
+      "category_name": "Digital Archives & Provincial Heritage Registers",
+      "dimension": "heritage-archives"
+    },
+    {
+      "id": "heritage-nl-property-search",
+      "name": "Heritage NL Property Search (Provincial Register)",
+      "category": "heritage-digital-archives",
+      "entry_type": [
+        "archive",
+        "dataset",
+        "web-app"
+      ],
+      "url": "https://heritagenl.ca/discover/heritage-property-search/",
+      "related_urls": [
+        {
+          "label": "Heritage NL Home",
+          "url": "https://heritagenl.ca/"
+        }
+      ],
+      "summary": "Searchable provincial register of historic places and registered heritage structures across Avalon, Central, Western, and Labrador regions.",
+      "creators": [
+        "Heritage Foundation of Newfoundland and Labrador"
+      ],
+      "coverage": {
+        "scope": "nl-provincial"
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "heritage",
+        "historic-places",
+        "register",
+        "newfoundland"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "antigravity-agent",
+        "added_date": "2026-12-28"
+      },
+      "collection": "newfoundland-labrador-open-deep",
+      "collection_name": "Newfoundland & Labrador Open & Marine Index",
+      "jurisdiction": "NL",
+      "city": "St. John's",
+      "category_name": "Digital Archives & Provincial Heritage Registers",
+      "dimension": "heritage-archives"
+    },
+    {
+      "id": "iceberg-finder-nl",
+      "name": "Iceberg Finder (Newfoundland & Labrador)",
+      "category": "culture-parks-community",
+      "entry_type": [
+        "web-app",
+        "platform"
+      ],
+      "url": "https://icebergfinder.com/",
+      "summary": "Interactive public tracking map combining operator and visitor sightings to locate drifting icebergs along Newfoundland and Labrador's Iceberg Alley.",
+      "creators": [
+        "Newfoundland and Labrador Tourism"
+      ],
+      "coverage": {
+        "scope": "nl-offshore-marine"
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "icebergs",
+        "map",
+        "tourism",
+        "newfoundland",
+        "labrador"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "antigravity-agent",
+        "added_date": "2026-12-28"
+      },
+      "collection": "newfoundland-labrador-open-deep",
+      "collection_name": "Newfoundland & Labrador Open & Marine Index",
+      "jurisdiction": "NL",
+      "city": "St. John's",
+      "category_name": "Icebergs, Parks & Public Discovery Maps",
+      "dimension": "culture-community"
+    },
+    {
+      "id": "mun-digital-archives-initiative",
+      "name": "Memorial University Digital Archives Initiative (DAI)",
+      "category": "heritage-digital-archives",
+      "entry_type": [
+        "archive",
+        "platform"
+      ],
+      "url": "https://dai.mun.ca/",
+      "summary": "Memorial University's digital repository of digitized historical maps, newspapers, photographs, audio recordings, and cultural heritage records for Newfoundland and Labrador.",
+      "creators": [
+        "Memorial University of Newfoundland Libraries"
+      ],
+      "coverage": {
+        "scope": "nl-provincial"
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "mun",
+        "archives",
+        "maps",
+        "heritage",
+        "newfoundland"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "academic",
+        "added_by": "antigravity-agent",
+        "added_date": "2026-12-28"
+      },
+      "collection": "newfoundland-labrador-open-deep",
+      "collection_name": "Newfoundland & Labrador Open & Marine Index",
+      "jurisdiction": "NL",
+      "city": "St. John's",
+      "category_name": "Digital Archives & Provincial Heritage Registers",
+      "dimension": "heritage-archives"
+    },
+    {
+      "id": "nl-geoscience-atlas",
+      "name": "Newfoundland and Labrador GeoScience Atlas",
+      "category": "official-open-data",
+      "entry_type": [
+        "web-app",
+        "dataset"
+      ],
+      "url": "https://geoatlas.gov.nl.ca/Default.htm",
+      "summary": "Interactive provincial geological mapping application maintained by the Geological Survey Division for exploring geology, mineral, and geophysical datasets.",
+      "creators": [
+        "Government of Newfoundland and Labrador — Geological Survey"
+      ],
+      "coverage": {
+        "scope": "nl-provincial"
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "geoscience",
+        "geology",
+        "atlas",
+        "gis",
+        "newfoundland"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "antigravity-agent",
+        "added_date": "2026-12-28"
+      },
+      "collection": "newfoundland-labrador-open-deep",
+      "collection_name": "Newfoundland & Labrador Open & Marine Index",
+      "jurisdiction": "NL",
+      "city": "St. John's",
+      "category_name": "Official & Open Geospatial Data",
+      "dimension": "geospatial-maps"
+    },
+    {
+      "id": "nl-water-resources-portal",
+      "name": "Newfoundland and Labrador Water Resources Portal",
+      "category": "marine-ice-environment",
+      "entry_type": [
+        "web-app",
+        "dataset",
+        "platform"
+      ],
+      "url": "https://maps.gov.nl.ca/water/",
+      "summary": "Provincial interactive mapping portal providing hydrological monitoring, water quality, groundwater, and flood-related spatial layers for NL.",
+      "creators": [
+        "Government of Newfoundland and Labrador"
+      ],
+      "coverage": {
+        "scope": "nl-provincial"
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "water",
+        "hydrology",
+        "environment",
+        "gis",
+        "newfoundland"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "antigravity-agent",
+        "added_date": "2026-12-28"
+      },
+      "collection": "newfoundland-labrador-open-deep",
+      "collection_name": "Newfoundland & Labrador Open & Marine Index",
+      "jurisdiction": "NL",
+      "city": "St. John's",
+      "category_name": "Marine Observing, Water & Coastal Conservation",
+      "dimension": "environment-climate"
+    },
+    {
+      "id": "nl-open-data-portal",
+      "name": "Open Data Newfoundland and Labrador",
+      "category": "official-open-data",
+      "entry_type": [
+        "platform",
+        "dataset"
+      ],
+      "url": "https://opendata.gov.nl.ca/",
+      "related_urls": [
+        {
+          "label": "Open Data NL Licence",
+          "url": "https://opendata.gov.nl.ca/licence"
+        }
+      ],
+      "summary": "Official provincial open data portal publishing machine-readable tabular and spatial datasets for Newfoundland and Labrador.",
+      "creators": [
+        "Government of Newfoundland and Labrador"
+      ],
+      "coverage": {
+        "scope": "nl-provincial"
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "newfoundland",
+        "labrador",
+        "open-data",
+        "provincial"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "antigravity-agent",
+        "added_date": "2026-12-28"
+      },
+      "collection": "newfoundland-labrador-open-deep",
+      "collection_name": "Newfoundland & Labrador Open & Marine Index",
+      "jurisdiction": "NL",
+      "city": "St. John's",
+      "category_name": "Official & Open Geospatial Data",
+      "dimension": "geospatial-maps"
+    },
+    {
+      "id": "smartatlantic-ocean-portal",
+      "name": "SmartAtlantic Alliance Marine Observation Portal",
+      "category": "marine-ice-environment",
+      "entry_type": [
+        "platform",
+        "dataset",
+        "web-app"
+      ],
+      "url": "https://www.smartatlantic.ca/",
+      "summary": "Real-time marine observation alliance portal co-led by the Fisheries and Marine Institute of Memorial University providing coastal buoy, wave, wind, and weather feeds.",
+      "creators": [
+        "SmartAtlantic Alliance",
+        "Memorial University Marine Institute"
+      ],
+      "coverage": {
+        "scope": "nl-offshore-marine",
+        "area_notes": "Newfoundland and Labrador coastal bays plus partner Atlantic stations."
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "smartatlantic",
+        "marine",
+        "buoys",
+        "waves",
+        "ocean"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "academic",
+        "added_by": "antigravity-agent",
+        "added_date": "2026-12-28"
+      },
+      "collection": "newfoundland-labrador-open-deep",
+      "collection_name": "Newfoundland & Labrador Open & Marine Index",
+      "jurisdiction": "NL",
+      "city": "St. John's",
+      "category_name": "Marine Observing, Water & Coastal Conservation",
+      "dimension": "environment-climate"
+    },
+    {
+      "id": "the-rooms-nl",
+      "name": "The Rooms (Provincial Archives, Museum & Art Gallery)",
+      "category": "heritage-digital-archives",
+      "entry_type": [
+        "archive",
+        "platform"
+      ],
+      "url": "https://therooms.ca/",
+      "summary": "Newfoundland and Labrador's provincial museum, art gallery, and archives housing historical maps, charts, manuscripts, and cultural collections in St. John's.",
+      "creators": [
+        "The Rooms Corporation"
+      ],
+      "coverage": {
+        "scope": "st-johns"
+      },
+      "access": "in-person-ticketed",
+      "status": "active",
+      "tags": [
+        "the-rooms",
+        "archives",
+        "museum",
+        "st-johns",
+        "heritage"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "antigravity-agent",
+        "added_date": "2026-12-28"
+      },
+      "collection": "newfoundland-labrador-open-deep",
+      "collection_name": "Newfoundland & Labrador Open & Marine Index",
+      "jurisdiction": "NL",
+      "city": "St. John's",
+      "category_name": "Digital Archives & Provincial Heritage Registers",
+      "dimension": "heritage-archives"
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+id: ottawa-heritage-conservation-districts
+name: City of Ottawa - Heritage Conservation Districts (Part V)
+category: heritage-conservation
+city: Ottawa
+entry_type:
+  - dataset
+url: https://open.ottawa.ca/datasets/3ef851c23a1c4e92b461dd27571a2fd8/about
+summary: Geospatial polygon layer mapping designated Part V Heritage Conservation Districts across the City of Ottawa for historic urban analysis and 3D planning context overlays.
+creators:
+  - City of Ottawa
+coverage:
+  scope: city-of-ottawa
+access: free-open
+status: active
+formats:
+  - MapServer
+tags:
+  - ottawa
+  - heritage
+  - conservation-districts
+  - gis
+  - planning
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+  notes: Verified HTTP 200 on Open Ottawa dataset page.
+provenance:
+  discovered_via: open-data-portal
+  added_by: col-national-on
+  added_date: '2026-12-28'

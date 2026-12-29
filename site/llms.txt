@@ -3,8 +3,25 @@
 > Layered, multi-dimensional public repository for open content related to Canada.
 
 - Web Explorer: https://deep.eyeeh.ca/
+- Dimensions: https://deep.eyeeh.ca/dimensions/
+- Jurisdiction Comparison Matrix: https://deep.eyeeh.ca/compare/
+- OpenAPI 3.1.0 Spec: https://deep.eyeeh.ca/v1/openapi.json
 - Catalog Index JSON: https://deep.eyeeh.ca/v1/catalog/index.json
 - All Entries JSON: https://deep.eyeeh.ca/v1/catalog/entries.json
-- Toronto 3D Collection JSON: https://deep.eyeeh.ca/v1/collections/toronto-3d.json
+- Canada Federal & Pan-Canadian Open Geospatial (CA): https://deep.eyeeh.ca/v1/collections/canada-open-deep.json
+- Alberta, Calgary & Edmonton 3D Index (AB): https://deep.eyeeh.ca/v1/collections/alberta-calgary-edmonton-3d.json
+- BC & Vancouver 3D Index (BC): https://deep.eyeeh.ca/v1/collections/bc-vancouver-3d.json
+- Manitoba & Winnipeg 3D, Geospatial & Heritage Index (MB): https://deep.eyeeh.ca/v1/collections/manitoba-winnipeg-3d.json
+- New Brunswick Open & Geospatial Index (NB): https://deep.eyeeh.ca/v1/collections/new-brunswick-open-deep.json
+- Newfoundland & Labrador Open & Marine Index (NL): https://deep.eyeeh.ca/v1/collections/newfoundland-labrador-open-deep.json
+- Nova Scotia & Halifax 3D & Open Data Index (NS): https://deep.eyeeh.ca/v1/collections/nova-scotia-halifax-3d.json
+- Northwest Territories Open Geospatial & Heritage Index (NT): https://deep.eyeeh.ca/v1/collections/nwt-open-deep.json
+- Nunavut Open Geospatial, Ice & Heritage Index (NU): https://deep.eyeeh.ca/v1/collections/nunavut-open-deep.json
+- Ottawa-Gatineau & Regional Ontario 3D Index (ON): https://deep.eyeeh.ca/v1/collections/ontario-ottawa-3d.json
+- Toronto 3D Index (ON): https://deep.eyeeh.ca/v1/collections/toronto-3d.json
+- Prince Edward Island Open & Coastal Index (PE): https://deep.eyeeh.ca/v1/collections/pei-open-deep.json
+- Québec & Montréal 3D Index (QC): https://deep.eyeeh.ca/v1/collections/quebec-montreal-3d.json
+- Saskatchewan Open Geospatial & Heritage Index (SK): https://deep.eyeeh.ca/v1/collections/saskatchewan-open-deep.json
+- Yukon Open Geospatial & Heritage Index (YT): https://deep.eyeeh.ca/v1/collections/yukon-open-deep.json
 - Atom Feed: https://deep.eyeeh.ca/feeds/updates.xml
 - Source Repository: https://github.com/TitanHold/EyeEh-deep

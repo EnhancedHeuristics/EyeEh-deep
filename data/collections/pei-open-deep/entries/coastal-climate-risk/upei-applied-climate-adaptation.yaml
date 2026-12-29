@@ -1,0 +1,29 @@
+id: upei-applied-climate-adaptation
+name: UPEI Applied Climate Change & Adaptation
+category: coastal-climate-risk
+entry_type:
+- platform
+- document
+url: https://www.upei.ca/programs/applied-climate-change-and-adaptation
+summary: University of Prince Edward Island program page connected with coastal erosion monitoring, drone
+  mapping, and climate resilience research on PEI.
+creators:
+- University of Prince Edward Island
+coverage:
+  scope: pei-provincial
+access: free-open
+status: active
+tags:
+- upei
+- climate-adaptation
+- coastal
+- academic
+- pei
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+provenance:
+  discovered_via: academic
+  added_by: antigravity-agent
+  added_date: '2026-12-28'

@@ -1,0 +1,2093 @@
+{
+  "schema_version": 1,
+  "jurisdiction": {
+    "code": "QC",
+    "name_en": "Québec",
+    "name_fr": "Québec",
+    "tier": "provincial",
+    "row": 2,
+    "col": 6
+  },
+  "counts": {
+    "collections": 1,
+    "entries": 41,
+    "free_open": 39,
+    "open_source": 7,
+    "high_confidence": 40,
+    "active_dimensions": 6
+  },
+  "collections": [
+    {
+      "id": "quebec-montreal-3d",
+      "name": "Québec & Montréal 3D Index",
+      "name_fr": "Index 3D du Québec et de Montréal",
+      "city": "Montréal",
+      "entry_count": 41,
+      "api_url": "https://deep.eyeeh.ca/v1/collections/quebec-montreal-3d.json"
+    }
+  ],
+  "active_dimensions": [
+    "3d-spatial",
+    "civic-transit",
+    "culture-community",
+    "environment-climate",
+    "geospatial-maps",
+    "heritage-archives"
+  ],
+  "entries": [
+    {
+      "id": "accessibilite-transport-montreal",
+      "name": "Accessibilité au transport collectif à Montréal (STM GTFS Analysis)",
+      "category": "simulations",
+      "entry_type": [
+        "simulation",
+        "source-code"
+      ],
+      "url": "https://github.com/hishamboulifa/accessibilite-transport-montreal",
+      "summary": "Open analytical workflow evaluating morning-peak public transit accessibility in Montréal using Python, PostGIS, QGIS, and official STM GTFS schedule data.",
+      "creators": [
+        "hishamboulifa"
+      ],
+      "year_published": 2026,
+      "last_updated": "2026-12-28",
+      "coverage": {
+        "scope": "montreal-island"
+      },
+      "access": "free-open",
+      "status": "active",
+      "open_source": true,
+      "tech_stack": [
+        "Python",
+        "PostGIS",
+        "QGIS"
+      ],
+      "data_sources": [
+        "STM GTFS"
+      ],
+      "tags": [
+        "montreal",
+        "transit",
+        "gtfs",
+        "postgis",
+        "accessibility"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "github-api",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "github",
+        "added_by": "antigravity-agent",
+        "added_date": "2026-12-28"
+      },
+      "notes": "No explicit SPDX license detected via GitHub API.",
+      "collection": "quebec-montreal-3d",
+      "collection_name": "Québec & Montréal 3D Index",
+      "jurisdiction": "QC",
+      "city": "Montréal",
+      "category_name": "Climate, Flood & Analytical Simulations",
+      "dimension": "environment-climate"
+    },
+    {
+      "id": "artm-pole-donnees-mobilite",
+      "name": "ARTM — Pôle de données en mobilité (GTFS & GTFS-RT)",
+      "category": "underground-indoor-transit",
+      "entry_type": [
+        "platform",
+        "dataset"
+      ],
+      "url": "https://donnees.artm.quebec/",
+      "related_urls": [
+        {
+          "label": "Réseau express métropolitain (REM)",
+          "url": "https://rem.info/en"
+        }
+      ],
+      "summary": "Regional mobility open data hub operated by the Autorité régionale de transport métropolitain (ARTM) publishing scheduled GTFS and real-time feeds across STM, REM, exo commuter rail, STL, and RTL.",
+      "creators": [
+        "Autorité régionale de transport métropolitain (ARTM)"
+      ],
+      "coverage": {
+        "scope": "greater-montreal"
+      },
+      "access": "free-open",
+      "status": "active",
+      "formats": [
+        "GTFS",
+        "GTFS-RT",
+        "ZIP",
+        "CSV"
+      ],
+      "tags": [
+        "montreal",
+        "artm",
+        "rem",
+        "stm",
+        "exo",
+        "gtfs"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "antigravity-agent",
+        "added_date": "2026-12-28"
+      },
+      "collection": "quebec-montreal-3d",
+      "collection_name": "Québec & Montréal 3D Index",
+      "jurisdiction": "QC",
+      "city": "Montréal",
+      "category_name": "Underground RÉSO, Transit & Indoor 3D",
+      "dimension": "civic-transit"
+    },
+    {
+      "id": "banq-numerique-archives",
+      "name": "BAnQ numérique — Cartes, plans et archives patrimoniales",
+      "category": "historical-temporal",
+      "entry_type": [
+        "archive",
+        "platform"
+      ],
+      "url": "https://numerique.banq.qc.ca/",
+      "summary": "Digital heritage portal of Bibliothèque et Archives nationales du Québec (BAnQ) hosting digitized historical maps, fire-insurance plans, aerial photography, postcards, and archival records documenting Québec and Montréal.",
+      "creators": [
+        "Bibliothèque et Archives nationales du Québec (BAnQ)"
+      ],
+      "coverage": {
+        "scope": "quebec-provincial"
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "quebec",
+        "banq",
+        "archives",
+        "historical-maps",
+        "heritage"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "antigravity-agent",
+        "added_date": "2026-12-28"
+      },
+      "collection": "quebec-montreal-3d",
+      "collection_name": "Québec & Montréal 3D Index",
+      "jurisdiction": "QC",
+      "city": "Montréal",
+      "category_name": "Historical Reconstructions & Open Archives",
+      "dimension": "heritage-archives"
+    },
+    {
+      "id": "bixi-montreal-gbfs",
+      "name": "BIXI Montréal — État des stations en temps réel (GBFS)",
+      "category": "digital-twins",
+      "entry_type": [
+        "dataset",
+        "api-tiles"
+      ],
+      "url": "https://www.donneesquebec.ca/recherche/dataset/vmtl-bixi-etat-des-stations",
+      "related_urls": [
+        {
+          "label": "BIXI Open Data Portal",
+          "url": "https://bixi.com/en/open-data/"
+        }
+      ],
+      "summary": "Live General Bikeshare Feed Specification (GBFS) stream documenting real-time station locations, bike counts, and dock availability across BIXI Montréal.",
+      "creators": [
+        "BIXI Montréal"
+      ],
+      "coverage": {
+        "scope": "greater-montreal"
+      },
+      "access": "free-open",
+      "status": "active",
+      "license": "CC-BY-4.0",
+      "formats": [
+        "GBFS",
+        "JSON"
+      ],
+      "tags": [
+        "montreal",
+        "bixi",
+        "gbfs",
+        "real-time",
+        "mobility"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "antigravity-agent",
+        "added_date": "2026-12-28"
+      },
+      "collection": "quebec-montreal-3d",
+      "collection_name": "Québec & Montréal 3D Index",
+      "jurisdiction": "QC",
+      "city": "Montréal",
+      "category_name": "Digital Twins & Real-Time City Feeds",
+      "dimension": "3d-spatial"
+    },
+    {
+      "id": "cities-skylines-montreal-vanilla",
+      "name": "Cities: Skylines — Montreal (Steam Workshop Map)",
+      "category": "games-virtual-worlds",
+      "entry_type": [
+        "game-world"
+      ],
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2832680794",
+      "summary": "Community-built Cities: Skylines Steam Workshop map recreating the Island of Montréal, Mount Royal, and the St. Lawrence River topography for urban simulation and virtual city-building.",
+      "creators": [
+        "Steam Workshop Community"
+      ],
+      "coverage": {
+        "scope": "greater-montreal"
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "montreal",
+        "cities-skylines",
+        "steam-workshop",
+        "game-world"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "medium"
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "antigravity-agent",
+        "added_date": "2026-12-28"
+      },
+      "notes": "Requires the base Cities: Skylines game on Steam.",
+      "collection": "quebec-montreal-3d",
+      "collection_name": "Québec & Montréal 3D Index",
+      "jurisdiction": "QC",
+      "city": "Montréal",
+      "category_name": "Games, City Builders & Virtual Worlds",
+      "dimension": "culture-community"
+    },
+    {
+      "id": "crdig-ulaval",
+      "name": "CRDIG — Centre de recherche en données et intelligence géospatiales (ULaval)",
+      "category": "interactive-web-maps",
+      "city": "Québec",
+      "entry_type": [
+        "platform",
+        "research-paper"
+      ],
+      "url": "https://crdig.ulaval.ca/",
+      "related_urls": [
+        {
+          "label": "Géospatial Québec Ecosystem",
+          "url": "https://geospatial.quebec/"
+        }
+      ],
+      "summary": "Université Laval research centre advancing 3D geospatial modeling, LiDAR analysis, 3D cadastre concepts, marine/riverine mapping, and smart-city spatial intelligence across Québec.",
+      "creators": [
+        "Université Laval — CRDIG"
+      ],
+      "coverage": {
+        "scope": "quebec-city"
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "ulaval",
+        "quebec-city",
+        "geomatics",
+        "3d-cadastre",
+        "research"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "antigravity-agent",
+        "added_date": "2026-12-28"
+      },
+      "collection": "quebec-montreal-3d",
+      "collection_name": "Québec & Montréal 3D Index",
+      "jurisdiction": "QC",
+      "category_name": "Interactive 3D Web Maps & Viewers",
+      "dimension": "3d-spatial"
+    },
+    {
+      "id": "curbcut-spatial-insights",
+      "name": "Curbcut (Urban Spatial Insights Platform)",
+      "category": "interactive-web-maps",
+      "entry_type": [
+        "platform",
+        "web-app"
+      ],
+      "url": "https://curbcut.ca/",
+      "summary": "Montréal-born spatial analytics and interactive mapping platform originating from McGill University research that turns housing, demographic, transit, and urban-heat datasets into accessible maps.",
+      "creators": [
+        "Curbcut (McGill University origin)"
+      ],
+      "coverage": {
+        "scope": "montreal-island",
+        "area_notes": "Strong Montréal and Québec urban indicator coverage alongside broader municipal studies."
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "montreal",
+        "mcgill",
+        "spatial-analytics",
+        "urban-planning"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "antigravity-agent",
+        "added_date": "2026-12-28"
+      },
+      "collection": "quebec-montreal-3d",
+      "collection_name": "Québec & Montréal 3D Index",
+      "jurisdiction": "QC",
+      "city": "Montréal",
+      "category_name": "Interactive 3D Web Maps & Viewers",
+      "dimension": "3d-spatial"
+    },
+    {
+      "id": "donnees-montreal-portal",
+      "name": "Données ouvertes — Ville de Montréal",
+      "category": "official-open-data",
+      "entry_type": [
+        "platform",
+        "dataset"
+      ],
+      "url": "https://donnees.montreal.ca/",
+      "summary": "Official municipal open data portal for the City of Montréal providing 3D building massing, aerial LiDAR, digital terrain and surface models, canopy layers, heat-island polygons, trees, and mobility datasets.",
+      "creators": [
+        "Ville de Montréal"
+      ],
+      "coverage": {
+        "scope": "montreal-island",
+        "area_notes": "Covers the 19 boroughs of the City of Montréal."
+      },
+      "access": "free-open",
+      "status": "active",
+      "formats": [
+        "GeoJSON",
+        "SHP",
+        "CSV",
+        "LAZ",
+        "GML",
+        "DWG"
+      ],
+      "tags": [
+        "montreal",
+        "open-data",
+        "municipal",
+        "geospatial"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "antigravity-agent",
+        "added_date": "2026-12-28"
+      },
+      "collection": "quebec-montreal-3d",
+      "collection_name": "Québec & Montréal 3D Index",
+      "jurisdiction": "QC",
+      "city": "Montréal",
+      "category_name": "Official & Open Geospatial Data",
+      "dimension": "geospatial-maps"
+    },
+    {
+      "id": "ville-de-sherbrooke-donnees-ouvertes",
+      "name": "Données ouvertes — Ville de Sherbrooke",
+      "category": "official-open-data",
+      "city": "Sherbrooke",
+      "entry_type": [
+        "platform",
+        "dataset"
+      ],
+      "url": "https://donneesouvertes-sherbrooke.opendata.arcgis.com/",
+      "related_urls": [
+        {
+          "label": "Sherbrooke Flood Zones (Données Québec)",
+          "url": "https://www.donneesquebec.ca/recherche/dataset/82ceb448fe9847ef8bc444d8da0adbc8_0"
+        }
+      ],
+      "summary": "Municipal ArcGIS Hub open data portal for the City of Sherbrooke publishing geospatial layers for environment, infrastructure, urban planning, transit, and flood-zone mapping in the Estrie region.",
+      "creators": [
+        "Ville de Sherbrooke"
+      ],
+      "coverage": {
+        "scope": "sherbrooke"
+      },
+      "access": "free-open",
+      "status": "active",
+      "formats": [
+        "GeoJSON",
+        "CSV",
+        "KML",
+        "Esri REST"
+      ],
+      "tags": [
+        "sherbrooke",
+        "estrie",
+        "open-data",
+        "arcgis",
+        "geospatial"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "antigravity-agent",
+        "added_date": "2026-12-28"
+      },
+      "collection": "quebec-montreal-3d",
+      "collection_name": "Québec & Montréal 3D Index",
+      "jurisdiction": "QC",
+      "category_name": "Official & Open Geospatial Data",
+      "dimension": "geospatial-maps"
+    },
+    {
+      "id": "donnees-quebec-portal",
+      "name": "Données Québec (Portail des données ouvertes du Québec)",
+      "category": "official-open-data",
+      "entry_type": [
+        "platform",
+        "dataset"
+      ],
+      "url": "https://www.donneesquebec.ca/",
+      "summary": "Official provincial open data catalogue aggregating geospatial, LiDAR, environmental, transit, and municipal datasets published by Government of Québec ministries and partner cities across Québec.",
+      "creators": [
+        "Gouvernement du Québec — Partenariat Données Québec"
+      ],
+      "coverage": {
+        "scope": "quebec-provincial",
+        "area_notes": "Province-wide portal covering ministries, Crown bodies, transit agencies, and major Québec municipalities."
+      },
+      "access": "free-open",
+      "status": "active",
+      "tech_stack": [
+        "CKAN"
+      ],
+      "formats": [
+        "CKAN API",
+        "GeoJSON",
+        "GPKG",
+        "SHP",
+        "CSV"
+      ],
+      "tags": [
+        "open-data",
+        "portal",
+        "quebec",
+        "ckan",
+        "geospatial"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "antigravity-agent",
+        "added_date": "2026-12-28"
+      },
+      "collection": "quebec-montreal-3d",
+      "collection_name": "Québec & Montréal 3D Index",
+      "jurisdiction": "QC",
+      "city": "Montréal",
+      "category_name": "Official & Open Geospatial Data",
+      "dimension": "geospatial-maps"
+    },
+    {
+      "id": "foret-ouverte-gouv-qc",
+      "name": "Forêt ouverte — Carte interactive LiDAR & écoforestière du Québec",
+      "category": "lidar-photogrammetry",
+      "entry_type": [
+        "web-app",
+        "platform"
+      ],
+      "url": "https://www.foretouverte.gouv.qc.ca/",
+      "summary": "Official interactive web mapping platform (IGO2) operated by Québec's MRNF providing direct exploration and tile downloads of provincial aerial LiDAR, DTM/DSM, canopy height, slope, and ecoforestry layers.",
+      "creators": [
+        "Ministère des Ressources naturelles et des Forêts (MRNF)"
+      ],
+      "coverage": {
+        "scope": "quebec-provincial"
+      },
+      "access": "free-open",
+      "status": "active",
+      "tech_stack": [
+        "IGO2"
+      ],
+      "tags": [
+        "quebec",
+        "foret-ouverte",
+        "lidar",
+        "mnt",
+        "mns",
+        "forestry"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "antigravity-agent",
+        "added_date": "2026-12-28"
+      },
+      "collection": "quebec-montreal-3d",
+      "collection_name": "Québec & Montréal 3D Index",
+      "jurisdiction": "QC",
+      "city": "Montréal",
+      "category_name": "LiDAR, Point Clouds & Canopy Modeling",
+      "dimension": "geospatial-maps"
+    },
+    {
+      "id": "gare-centrale-montreal-3d",
+      "name": "Gare Centrale de Montréal — RÉSO, REM, EXO, VIA & STM 3D Simulation",
+      "category": "underground-indoor-transit",
+      "entry_type": [
+        "simulation",
+        "source-code",
+        "web-app"
+      ],
+      "url": "https://github.com/DJFreeken/gare-centrale-montreal-3d",
+      "summary": "Multi-level interactive 3D simulation of downtown Montréal's underground complex from Centre Bell to McGill and Square-Victoria–OACI, modeling surface traffic, RÉSO corridors with 15 sloped 3D links, REM, EXO, VIA Rail, and STM métro.",
+      "creators": [
+        "DJFreeken"
+      ],
+      "year_published": 2026,
+      "last_updated": "2026-12-18",
+      "coverage": {
+        "scope": "downtown-montreal"
+      },
+      "access": "free-open",
+      "status": "active",
+      "open_source": true,
+      "data_sources": [
+        "OpenStreetMap 3D buildings",
+        "Satellite imagery"
+      ],
+      "key_metrics": "1,178 OpenStreetMap 3D buildings; 15 sloped 3D RÉSO/métro connectors; 140 surface vehicles.",
+      "tags": [
+        "montreal",
+        "reso",
+        "rem",
+        "stm",
+        "gare-centrale",
+        "underground-3d"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "github-api",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "github",
+        "added_by": "antigravity-agent",
+        "added_date": "2026-12-28"
+      },
+      "notes": "No explicit SPDX license detected via GitHub API.",
+      "collection": "quebec-montreal-3d",
+      "collection_name": "Québec & Montréal 3D Index",
+      "jurisdiction": "QC",
+      "city": "Montréal",
+      "category_name": "Underground RÉSO, Transit & Indoor 3D",
+      "dimension": "civic-transit"
+    },
+    {
+      "id": "inspq-ilots-de-chaleur-urbains",
+      "name": "INSPQ — Îlots de chaleur et de fraîcheur urbains (2020–2022)",
+      "category": "simulations",
+      "entry_type": [
+        "dataset"
+      ],
+      "url": "https://www.donneesquebec.ca/recherche/dataset/ilots-de-chaleur-fraicheur-urbains-et-ecarts-de-temperature-relatifs-2020-2022",
+      "summary": "Provincial urban heat- and cool-island mapping dataset by the Institut national de santé publique du Québec (INSPQ) detailing relative surface temperature anomalies and intensity indices across Québec urban areas.",
+      "creators": [
+        "Institut national de santé publique du Québec (INSPQ)"
+      ],
+      "year_published": "2020-2022",
+      "last_updated": "2026-07-24",
+      "coverage": {
+        "scope": "quebec-provincial"
+      },
+      "access": "free-open",
+      "status": "active",
+      "license": "CC-BY-4.0",
+      "formats": [
+        "GEOTIFF",
+        "GPKG",
+        "SHP",
+        "HTML",
+        "PDF"
+      ],
+      "key_metrics": "17 resource files on Données Québec; metadata updated 2026-07-24.",
+      "tags": [
+        "quebec",
+        "inspq",
+        "urban-heat",
+        "climate",
+        "public-health"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "antigravity-agent",
+        "added_date": "2026-12-28"
+      },
+      "collection": "quebec-montreal-3d",
+      "collection_name": "Québec & Montréal 3D Index",
+      "jurisdiction": "QC",
+      "city": "Montréal",
+      "category_name": "Climate, Flood & Analytical Simulations",
+      "dimension": "environment-climate"
+    },
+    {
+      "id": "luxterra-quebec-solar-lidar",
+      "name": "LuxTerra — Québec Solar Potential & LiDAR Shadow Simulator",
+      "category": "simulations",
+      "entry_type": [
+        "simulation",
+        "source-code",
+        "tool-library"
+      ],
+      "url": "https://github.com/cancub/LuxTerra",
+      "summary": "GPU-accelerated solar potential, bare-earth terrain shadow, and tree-canopy occlusion simulator for Québec modeling plots up to 100,000 m² at 1-metre resolution using CuPy ray-marching and DTM/DSM layers.",
+      "creators": [
+        "cancub"
+      ],
+      "year_published": 2026,
+      "last_updated": "2026-12-20",
+      "coverage": {
+        "scope": "quebec-provincial"
+      },
+      "access": "free-open",
+      "status": "active",
+      "open_source": true,
+      "tech_stack": [
+        "Python",
+        "CuPy",
+        "NumPy",
+        "WebGL"
+      ],
+      "data_sources": [
+        "Québec LiDAR DTM & DSM"
+      ],
+      "key_metrics": "Models plots up to 100,000 m² at 1 m spatial resolution with Beer-Lambert canopy attenuation.",
+      "tags": [
+        "quebec",
+        "solar",
+        "shadow",
+        "lidar",
+        "simulation"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "github-api",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "github",
+        "added_by": "antigravity-agent",
+        "added_date": "2026-12-28"
+      },
+      "notes": "No explicit SPDX license detected via GitHub API; verify repository terms before redistribution.",
+      "collection": "quebec-montreal-3d",
+      "collection_name": "Québec & Montréal 3D Index",
+      "jurisdiction": "QC",
+      "city": "Montréal",
+      "category_name": "Climate, Flood & Analytical Simulations",
+      "dimension": "environment-climate"
+    },
+    {
+      "id": "musee-mccord-stewart",
+      "name": "McCord Stewart Museum (Musée McCord Stewart)",
+      "category": "historical-temporal",
+      "entry_type": [
+        "archive",
+        "platform"
+      ],
+      "url": "https://www.musee-mccord-stewart.ca/en/",
+      "summary": "Montréal social history museum stewarding the Notman Photographic Archives, historical urban views, maps, and material culture collections documenting Montréal's built heritage across centuries.",
+      "creators": [
+        "Musée McCord Stewart"
+      ],
+      "coverage": {
+        "scope": "montreal-island"
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "montreal",
+        "museum",
+        "notman",
+        "photography",
+        "heritage"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "antigravity-agent",
+        "added_date": "2026-12-28"
+      },
+      "collection": "quebec-montreal-3d",
+      "collection_name": "Québec & Montréal 3D Index",
+      "jurisdiction": "QC",
+      "city": "Montréal",
+      "category_name": "Historical Reconstructions & Open Archives",
+      "dimension": "heritage-archives"
+    },
+    {
+      "id": "melccfp-bdzi-zones-inondables",
+      "name": "MELCCFP — Base de données des zones à risque d'inondation (BDZI)",
+      "category": "simulations",
+      "entry_type": [
+        "dataset"
+      ],
+      "url": "https://www.donneesquebec.ca/recherche/dataset/base-de-donnees-des-zones-inondables",
+      "summary": "Authoritative provincial flood-risk zone database (BDZI) published by Québec's Ministry of the Environment in FGDB, GeoPackage, SQLite, and Esri REST formats for floodplain modeling and municipal planning.",
+      "creators": [
+        "MELCCFP — Gouvernement du Québec"
+      ],
+      "last_updated": "2026-12-17",
+      "coverage": {
+        "scope": "quebec-provincial"
+      },
+      "access": "free-open",
+      "status": "active",
+      "license": "CC-BY-4.0",
+      "formats": [
+        "ESRIREST",
+        "FGDB",
+        "GPKG",
+        "SQLITE",
+        "PDF"
+      ],
+      "key_metrics": "7 resource files on Données Québec; metadata updated 2026-12-17.",
+      "tags": [
+        "quebec",
+        "floodplain",
+        "bdzi",
+        "hydrology",
+        "climate"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "antigravity-agent",
+        "added_date": "2026-12-28"
+      },
+      "collection": "quebec-montreal-3d",
+      "collection_name": "Québec & Montréal 3D Index",
+      "jurisdiction": "QC",
+      "city": "Montréal",
+      "category_name": "Climate, Flood & Analytical Simulations",
+      "dimension": "environment-climate"
+    },
+    {
+      "id": "montreal3d-org",
+      "name": "Montréal 3D (Walkable & Drivable Browser Map)",
+      "category": "interactive-web-maps",
+      "entry_type": [
+        "web-app",
+        "source-code"
+      ],
+      "url": "https://montreal3d.org/",
+      "repo_url": "https://github.com/peich-technologies/montreal-3d",
+      "summary": "Open-source 3D map of Montréal designed to be explored on foot, by bike, or by car in the browser, combining City of Montréal open data, Government of Québec layers, STM data, OpenStreetMap, and Mapillary imagery.",
+      "creators": [
+        "peich-technologies (Xavier and contributors)"
+      ],
+      "year_published": 2026,
+      "last_updated": "2026-12-28",
+      "coverage": {
+        "scope": "montreal-island",
+        "area_notes": "Whole island navigable; Villeray and La Petite-Patrie modeled in high street-level detail."
+      },
+      "access": "free-open",
+      "status": "active",
+      "license": "MIT",
+      "open_source": true,
+      "tech_stack": [
+        "Next.js",
+        "Three.js",
+        "Python"
+      ],
+      "data_sources": [
+        "Ville de Montréal Open Data",
+        "Gouvernement du Québec",
+        "STM",
+        "OpenStreetMap",
+        "Mapillary"
+      ],
+      "key_metrics": "MIT-licensed code; map bundle ~160 MB; home drawings CC BY-SA 4.0.",
+      "tags": [
+        "montreal",
+        "3d-map",
+        "threejs",
+        "open-source",
+        "villeray"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "github-api",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "github",
+        "added_by": "antigravity-agent",
+        "added_date": "2026-12-28"
+      },
+      "collection": "quebec-montreal-3d",
+      "collection_name": "Québec & Montréal 3D Index",
+      "jurisdiction": "QC",
+      "city": "Montréal",
+      "category_name": "Interactive 3D Web Maps & Viewers",
+      "dimension": "3d-spatial"
+    },
+    {
+      "id": "mrnf-donnees-lidar-quebec",
+      "name": "MRNF — Données lidar du Québec",
+      "category": "lidar-photogrammetry",
+      "entry_type": [
+        "dataset",
+        "point-cloud"
+      ],
+      "url": "https://www.donneesquebec.ca/recherche/dataset/donnees-lidar-du-quebec",
+      "summary": "Authoritative provincial airborne LiDAR acquisition index and classified point-cloud access portal covering urbanized and forested regions across southern Québec, including Montréal, Québec City, Laval, Gatineau, and Sherbrooke.",
+      "creators": [
+        "Ministère des Ressources naturelles et des Forêts (MRNF)"
+      ],
+      "last_updated": "2026-12-20",
+      "coverage": {
+        "scope": "quebec-provincial"
+      },
+      "access": "free-open",
+      "status": "active",
+      "license": "CC-BY-4.0",
+      "formats": [
+        "FGDB",
+        "GPKG",
+        "WMS",
+        "HTML",
+        "PDF"
+      ],
+      "key_metrics": "7 resource files on Données Québec; metadata updated 2026-12-20.",
+      "tags": [
+        "quebec",
+        "lidar",
+        "point-cloud",
+        "mrnf",
+        "elevation"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "antigravity-agent",
+        "added_date": "2026-12-28"
+      },
+      "collection": "quebec-montreal-3d",
+      "collection_name": "Québec & Montréal 3D Index",
+      "jurisdiction": "QC",
+      "city": "Montréal",
+      "category_name": "LiDAR, Point Clouds & Canopy Modeling",
+      "dimension": "geospatial-maps"
+    },
+    {
+      "id": "mrnf-produits-derives-lidar",
+      "name": "MRNF — Produits dérivés de base du LiDAR (MNT, canopée, pente, courbes)",
+      "category": "lidar-photogrammetry",
+      "entry_type": [
+        "dataset"
+      ],
+      "url": "https://www.donneesquebec.ca/recherche/dataset/produits-derives-de-base-du-lidar",
+      "related_urls": [
+        {
+          "label": "Regional Hydro-Coherent DTM (MRNF)",
+          "url": "https://www.donneesquebec.ca/recherche/dataset/modeles-numerique-de-terrain-hydro-coherents-a-l-echelle-regionale"
+        }
+      ],
+      "summary": "Core provincial raster products derived from Québec's airborne LiDAR program, including digital terrain models (MNT), canopy height models (MHC), slope layers, and elevation contours.",
+      "creators": [
+        "Ministère des Ressources naturelles et des Forêts (MRNF)"
+      ],
+      "last_updated": "2026-11-30",
+      "coverage": {
+        "scope": "quebec-provincial"
+      },
+      "access": "free-open",
+      "status": "active",
+      "license": "CC-BY-4.0",
+      "formats": [
+        "GEOJSON",
+        "CSV",
+        "LYR",
+        "HTML",
+        "PDF"
+      ],
+      "key_metrics": "21 resource files on Données Québec; metadata updated 2026-11-30.",
+      "tags": [
+        "quebec",
+        "lidar",
+        "mnt",
+        "canopy",
+        "contours",
+        "mrnf"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "antigravity-agent",
+        "added_date": "2026-12-28"
+      },
+      "collection": "quebec-montreal-3d",
+      "collection_name": "Québec & Montréal 3D Index",
+      "jurisdiction": "QC",
+      "city": "Montréal",
+      "category_name": "LiDAR, Point Clouds & Canopy Modeling",
+      "dimension": "geospatial-maps"
+    },
+    {
+      "id": "mrnf-referentiel-quebecois-batiments",
+      "name": "MRNF — Référentiel québécois sur les bâtiments",
+      "category": "official-open-data",
+      "entry_type": [
+        "dataset"
+      ],
+      "url": "https://www.donneesquebec.ca/recherche/dataset/referentiel_bati",
+      "summary": "Province-wide Québec building footprint reference dataset published by the Ministère des Ressources naturelles et des Forêts (MRNF) in FGDB, GeoPackage, and WMS formats.",
+      "creators": [
+        "Ministère des Ressources naturelles et des Forêts (MRNF)"
+      ],
+      "last_updated": "2026-11-30",
+      "coverage": {
+        "scope": "quebec-provincial"
+      },
+      "access": "free-open",
+      "status": "active",
+      "license": "CC-BY-4.0",
+      "formats": [
+        "FGDB",
+        "GPKG",
+        "WMS",
+        "HTML",
+        "PDF"
+      ],
+      "key_metrics": "5 resource files on Données Québec; metadata updated 2026-11-30.",
+      "tags": [
+        "quebec",
+        "mrnf",
+        "buildings",
+        "footprints",
+        "wms"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "antigravity-agent",
+        "added_date": "2026-12-28"
+      },
+      "collection": "quebec-montreal-3d",
+      "collection_name": "Québec & Montréal 3D Index",
+      "jurisdiction": "QC",
+      "city": "Montréal",
+      "category_name": "Official & Open Geospatial Data",
+      "dimension": "geospatial-maps"
+    },
+    {
+      "id": "mtl-roofs-lod2-benchmark",
+      "name": "mtl-roofs — LOD2 Roof Reconstruction Benchmark for Montréal",
+      "category": "lidar-photogrammetry",
+      "entry_type": [
+        "source-code",
+        "web-app",
+        "tool-library"
+      ],
+      "url": "https://grigorybaluev.github.io/mtl-roofs/",
+      "repo_url": "https://github.com/grigorybaluev/mtl-roofs",
+      "summary": "Reconstructs LOD2 building roofs across Montréal from 2015 aerial LiDAR and building footprints, then scores every reconstructed roof (vertical RMSE, plane orientation, coverage) against the city's 2016 LOD2 CityGML model.",
+      "creators": [
+        "grigorybaluev"
+      ],
+      "year_published": 2026,
+      "last_updated": "2026-12-21",
+      "coverage": {
+        "scope": "montreal-island"
+      },
+      "access": "free-open",
+      "status": "active",
+      "license": "MIT",
+      "open_source": true,
+      "data_sources": [
+        "Ville de Montréal LiDAR 2015",
+        "Ville de Montréal LOD2 CityGML 2016"
+      ],
+      "tags": [
+        "montreal",
+        "lod2",
+        "lidar",
+        "citygml",
+        "benchmark"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "github-api",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "github",
+        "added_by": "antigravity-agent",
+        "added_date": "2026-12-28"
+      },
+      "notes": "README badge specifies MIT license; GitHub API returned NOASSERTION.",
+      "collection": "quebec-montreal-3d",
+      "collection_name": "Québec & Montréal 3D Index",
+      "jurisdiction": "QC",
+      "city": "Montréal",
+      "category_name": "LiDAR, Point Clouds & Canopy Modeling",
+      "dimension": "geospatial-maps"
+    },
+    {
+      "id": "musee-du-fort-quebec-diorama",
+      "name": "Musée du Fort — Historic Québec City Scale Diorama",
+      "category": "physical-scale-models",
+      "city": "Québec",
+      "entry_type": [
+        "physical-model"
+      ],
+      "url": "https://museedufort.com/en/",
+      "summary": "Permanent physical scale diorama and sound-and-light exhibition in Old Québec presenting the topography, fortifications, and military history of Québec City opposite the Château Frontenac.",
+      "creators": [
+        "Musée du Fort"
+      ],
+      "coverage": {
+        "scope": "quebec-city"
+      },
+      "access": "in-person-ticketed",
+      "status": "active",
+      "tags": [
+        "quebec-city",
+        "diorama",
+        "physical-model",
+        "old-quebec",
+        "museum"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "antigravity-agent",
+        "added_date": "2026-12-28"
+      },
+      "collection": "quebec-montreal-3d",
+      "collection_name": "Québec & Montréal 3D Index",
+      "jurisdiction": "QC",
+      "category_name": "Physical Scale Models & Exhibitions",
+      "dimension": "culture-community"
+    },
+    {
+      "id": "ouranos-portraits-climatiques",
+      "name": "Ouranos — Portraits climatiques",
+      "category": "simulations",
+      "entry_type": [
+        "web-app",
+        "simulation",
+        "dataset"
+      ],
+      "url": "https://portraits.ouranos.ca/",
+      "related_urls": [
+        {
+          "label": "Ouranos Main Site",
+          "url": "https://www.ouranos.ca/fr"
+        }
+      ],
+      "summary": "Interactive regional climate projection portal created by Ouranos allowing researchers and municipalities to visualize and download historical climate baselines and future projections across Québec.",
+      "creators": [
+        "Ouranos"
+      ],
+      "coverage": {
+        "scope": "quebec-provincial"
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "quebec",
+        "ouranos",
+        "climate",
+        "projections",
+        "simulation"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "antigravity-agent",
+        "added_date": "2026-12-28"
+      },
+      "collection": "quebec-montreal-3d",
+      "collection_name": "Québec & Montréal 3D Index",
+      "jurisdiction": "QC",
+      "city": "Montréal",
+      "category_name": "Climate, Flood & Analytical Simulations",
+      "dimension": "environment-climate"
+    },
+    {
+      "id": "pointe-a-calliere-museum",
+      "name": "Pointe-à-Callière (Montréal Archaeology & History Complex)",
+      "category": "historical-temporal",
+      "entry_type": [
+        "archive",
+        "platform"
+      ],
+      "url": "https://pacmusee.qc.ca/en/",
+      "summary": "National historic site and archaeology museum in Old Montréal preserving subterranean archaeological remains, historical urban foundations, and public heritage reconstructions of Ville-Marie.",
+      "creators": [
+        "Pointe-à-Callière"
+      ],
+      "coverage": {
+        "scope": "old-montreal"
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "montreal",
+        "old-montreal",
+        "archaeology",
+        "heritage",
+        "museum"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "antigravity-agent",
+        "added_date": "2026-12-28"
+      },
+      "collection": "quebec-montreal-3d",
+      "collection_name": "Québec & Montréal 3D Index",
+      "jurisdiction": "QC",
+      "city": "Montréal",
+      "category_name": "Historical Reconstructions & Open Archives",
+      "dimension": "heritage-archives"
+    },
+    {
+      "id": "qc-lidar-explorer",
+      "name": "QC LiDAR Explorer (MapLibre COPC/EPT Viewer)",
+      "category": "lidar-photogrammetry",
+      "entry_type": [
+        "web-app",
+        "source-code"
+      ],
+      "url": "https://github.com/ttamba/qc-lidar-explorer",
+      "summary": "Web mapping viewer built with MapLibre GL and maplibre-gl-lidar to search footprint tiles, stream 3D LiDAR point clouds (COPC/EPT), and download MRNF Québec elevation data.",
+      "creators": [
+        "ttamba"
+      ],
+      "year_published": 2026,
+      "last_updated": "2026-02-17",
+      "coverage": {
+        "scope": "quebec-provincial"
+      },
+      "access": "free-open",
+      "status": "active",
+      "open_source": true,
+      "tech_stack": [
+        "MapLibre GL",
+        "maplibre-gl-lidar",
+        "Docker",
+        "Nginx"
+      ],
+      "data_sources": [
+        "MRNF Québec LiDAR Index (GPKG)"
+      ],
+      "tags": [
+        "quebec",
+        "lidar",
+        "copc",
+        "maplibre",
+        "point-cloud"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "github-api",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "github",
+        "added_by": "antigravity-agent",
+        "added_date": "2026-12-28"
+      },
+      "notes": "No explicit SPDX license detected via GitHub API.",
+      "collection": "quebec-montreal-3d",
+      "collection_name": "Québec & Montréal 3D Index",
+      "jurisdiction": "QC",
+      "city": "Montréal",
+      "category_name": "LiDAR, Point Clouds & Canopy Modeling",
+      "dimension": "geospatial-maps"
+    },
+    {
+      "id": "quebec-lidar-3d-forest",
+      "name": "quebec-lidar-3d — Southern Québec 3D Forest Structure Pipeline",
+      "category": "lidar-photogrammetry",
+      "entry_type": [
+        "source-code",
+        "point-cloud"
+      ],
+      "url": "https://github.com/tofunori/quebec-lidar-3d",
+      "summary": "HPC/cloud pipeline computing 3D topography, vertical forest structure metrics, and WebGL point-cloud scenes from open Québec LiDAR for pilot zones in Parc national de la Mauricie (132 km²) and Chibougamau (289 km²).",
+      "creators": [
+        "tofunori"
+      ],
+      "year_published": 2026,
+      "last_updated": "2026-12-02",
+      "coverage": {
+        "scope": "quebec-provincial"
+      },
+      "access": "free-open",
+      "status": "active",
+      "open_source": true,
+      "tech_stack": [
+        "PDAL",
+        "Python",
+        "GDAL",
+        "MapLibre GL",
+        "Three.js"
+      ],
+      "data_sources": [
+        "MRNF Québec Open LiDAR",
+        "RefBati"
+      ],
+      "key_metrics": "Mauricie pilot: 132 km² (10 pulses/m²); Chibougamau pilot: 289 km² (2.5 pulses/m²).",
+      "tags": [
+        "quebec",
+        "lidar",
+        "forestry",
+        "pdal",
+        "threejs"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "github-api",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "github",
+        "added_by": "antigravity-agent",
+        "added_date": "2026-12-28"
+      },
+      "notes": "No explicit SPDX license detected via GitHub API.",
+      "collection": "quebec-montreal-3d",
+      "collection_name": "Québec & Montréal 3D Index",
+      "jurisdiction": "QC",
+      "city": "Montréal",
+      "category_name": "LiDAR, Point Clouds & Canopy Modeling",
+      "dimension": "geospatial-maps"
+    },
+    {
+      "id": "quebec3d-lidar-viewer",
+      "name": "Québec 3D — Relief LiDAR du Québec en 3D",
+      "category": "interactive-web-maps",
+      "entry_type": [
+        "web-app"
+      ],
+      "url": "https://quebec3d.org/",
+      "summary": "Browser-based interactive 3D terrain explorer visualizing Québec's topography from official 1-metre resolution MRNF LiDAR surveys.",
+      "coverage": {
+        "scope": "quebec-provincial"
+      },
+      "access": "free-open",
+      "status": "active",
+      "data_sources": [
+        "MRNF Québec LiDAR (1 m)"
+      ],
+      "tags": [
+        "quebec",
+        "lidar",
+        "3d-terrain",
+        "viewer"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "antigravity-agent",
+        "added_date": "2026-12-28"
+      },
+      "collection": "quebec-montreal-3d",
+      "collection_name": "Québec & Montréal 3D Index",
+      "jurisdiction": "QC",
+      "city": "Montréal",
+      "category_name": "Interactive 3D Web Maps & Viewers",
+      "dimension": "3d-spatial"
+    },
+    {
+      "id": "sketchfab-montreal-tag",
+      "name": "Sketchfab — Montréal 3D Models Tag",
+      "category": "asset-models-3d-printing",
+      "entry_type": [
+        "mesh-model",
+        "platform"
+      ],
+      "url": "https://sketchfab.com/tags/montreal",
+      "summary": "Community-contributed catalogue of downloadable and inspectable 3D models tagged Montréal on Sketchfab, including Old Montréal landmarks, métro stations, and architectural assets.",
+      "creators": [
+        "Sketchfab Community"
+      ],
+      "coverage": {
+        "scope": "montreal-island"
+      },
+      "access": "freemium",
+      "status": "active",
+      "tags": [
+        "montreal",
+        "sketchfab",
+        "3d-models",
+        "landmarks",
+        "assets"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "antigravity-agent",
+        "added_date": "2026-12-28"
+      },
+      "notes": "Individual model licenses and pricing vary by creator.",
+      "collection": "quebec-montreal-3d",
+      "collection_name": "Québec & Montréal 3D Index",
+      "jurisdiction": "QC",
+      "city": "Montréal",
+      "category_name": "Downloadable 3D Assets & Printable Models",
+      "dimension": "3d-spatial"
+    },
+    {
+      "id": "stm-bus-gtfs-realtime",
+      "name": "STM — Horaires et positionnement des bus en temps réel (GTFS-realtime)",
+      "category": "digital-twins",
+      "entry_type": [
+        "dataset",
+        "api-tiles"
+      ],
+      "url": "https://www.donneesquebec.ca/recherche/dataset/vmtl-stm-bus-temps-reel-gtfs-realtime",
+      "summary": "Official real-time GTFS-realtime transit feed for Société de transport de Montréal (STM) buses, supplying live vehicle positions and schedule updates used by Montréal transit maps and digital twins.",
+      "creators": [
+        "Société de transport de Montréal (STM)"
+      ],
+      "coverage": {
+        "scope": "montreal-island"
+      },
+      "access": "free-open",
+      "status": "active",
+      "license": "CC-BY-4.0",
+      "formats": [
+        "GTFS",
+        "GTFS-RT"
+      ],
+      "tags": [
+        "montreal",
+        "stm",
+        "gtfs-rt",
+        "real-time",
+        "transit"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "antigravity-agent",
+        "added_date": "2026-12-28"
+      },
+      "collection": "quebec-montreal-3d",
+      "collection_name": "Québec & Montréal 3D Index",
+      "jurisdiction": "QC",
+      "city": "Montréal",
+      "category_name": "Digital Twins & Real-Time City Feeds",
+      "dimension": "3d-spatial"
+    },
+    {
+      "id": "ville-de-gatineau-zones-inondables",
+      "name": "Ville de Gatineau — Zones inondables normé v1",
+      "category": "official-open-data",
+      "city": "Gatineau",
+      "entry_type": [
+        "dataset"
+      ],
+      "url": "https://www.donneesquebec.ca/recherche/dataset/vgat-zones-inondables-norme-v1",
+      "summary": "Standardized GeoJSON flood-zone layer published by the City of Gatineau supporting municipal risk mapping, shoreline planning, and hydrological modeling along the Ottawa and Gatineau rivers.",
+      "creators": [
+        "Ville de Gatineau"
+      ],
+      "last_updated": "2025-04-24",
+      "coverage": {
+        "scope": "gatineau"
+      },
+      "access": "free-open",
+      "status": "active",
+      "license": "CC-BY-4.0",
+      "formats": [
+        "GEOJSON"
+      ],
+      "key_metrics": "1 GeoJSON resource file on Données Québec; metadata updated 2025-04-24.",
+      "tags": [
+        "gatineau",
+        "floodplain",
+        "hydrology",
+        "open-data"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "antigravity-agent",
+        "added_date": "2026-12-28"
+      },
+      "collection": "quebec-montreal-3d",
+      "collection_name": "Québec & Montréal 3D Index",
+      "jurisdiction": "QC",
+      "category_name": "Official & Open Geospatial Data",
+      "dimension": "geospatial-maps"
+    },
+    {
+      "id": "ville-de-laval-referentiel-batiment",
+      "name": "Ville de Laval — Référentiel de bâtiment",
+      "category": "official-open-data",
+      "city": "Laval",
+      "entry_type": [
+        "dataset"
+      ],
+      "url": "https://www.donneesquebec.ca/recherche/dataset/referentiel-de-batiment",
+      "summary": "Authoritative municipal building reference layer published by the City of Laval across CSV, GeoJSON, KML, and Shapefile formats for urban planning, GIS workflows, and 3D extrusion.",
+      "creators": [
+        "Ville de Laval"
+      ],
+      "last_updated": "2026-12-07",
+      "coverage": {
+        "scope": "laval"
+      },
+      "access": "free-open",
+      "status": "active",
+      "license": "CC-BY-4.0",
+      "formats": [
+        "CSV",
+        "GEOJSON",
+        "KML",
+        "SHP"
+      ],
+      "key_metrics": "4 resource files on Données Québec; metadata updated 2026-12-07.",
+      "tags": [
+        "laval",
+        "buildings",
+        "geospatial",
+        "open-data"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "antigravity-agent",
+        "added_date": "2026-12-28"
+      },
+      "collection": "quebec-montreal-3d",
+      "collection_name": "Québec & Montréal 3D Index",
+      "jurisdiction": "QC",
+      "category_name": "Official & Open Geospatial Data",
+      "dimension": "geospatial-maps"
+    },
+    {
+      "id": "ville-de-montreal-arbres-publics",
+      "name": "Ville de Montréal — Arbres publics",
+      "category": "official-open-data",
+      "entry_type": [
+        "dataset"
+      ],
+      "url": "https://www.donneesquebec.ca/recherche/dataset/vmtl-arbres",
+      "summary": "Geolocated inventory of public street and park trees managed by the City of Montréal, widely combined with 3D building massing and canopy rasters for urban visualization and climate analysis.",
+      "creators": [
+        "Ville de Montréal"
+      ],
+      "coverage": {
+        "scope": "montreal-island"
+      },
+      "access": "free-open",
+      "status": "active",
+      "license": "CC-BY-4.0",
+      "formats": [
+        "CSV",
+        "PDF"
+      ],
+      "key_metrics": "6 resource files on Données Québec.",
+      "tags": [
+        "montreal",
+        "trees",
+        "urban-forestry",
+        "open-data"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "antigravity-agent",
+        "added_date": "2026-12-28"
+      },
+      "collection": "quebec-montreal-3d",
+      "collection_name": "Québec & Montréal 3D Index",
+      "jurisdiction": "QC",
+      "city": "Montréal",
+      "category_name": "Official & Open Geospatial Data",
+      "dimension": "geospatial-maps"
+    },
+    {
+      "id": "ville-de-montreal-batiments-3d-2020",
+      "name": "Ville de Montréal — Bâtiments 3D 2020 (Maquette LOD2 avec textures)",
+      "category": "official-open-data",
+      "entry_type": [
+        "dataset",
+        "mesh-model"
+      ],
+      "url": "https://www.donneesquebec.ca/recherche/dataset/vmtl-batiments-3d-2020-maquette-lod2-avec-textures",
+      "related_urls": [
+        {
+          "label": "Ville de Montréal Open Data Portal",
+          "url": "https://donnees.montreal.ca/dataset/batiments-3d-2020-maquette-lod2-avec-textures"
+        }
+      ],
+      "summary": "Official textured LOD2 3D building model of Montréal from 2020 aerial imagery, published in CityGML, Rhino 3DM, and AutoCAD DWG formats for urban planning, architecture, and visualization.",
+      "creators": [
+        "Ville de Montréal"
+      ],
+      "year_published": 2020,
+      "last_updated": "2026-05-04",
+      "coverage": {
+        "scope": "montreal-island",
+        "area_notes": "17 downloadable resource files organized by sector."
+      },
+      "access": "free-open",
+      "status": "active",
+      "license": "CC-BY-4.0",
+      "formats": [
+        "3DM",
+        "DWG",
+        "GML"
+      ],
+      "key_metrics": "17 resource files on Données Québec; metadata updated 2026-05-04.",
+      "tags": [
+        "montreal",
+        "3d-buildings",
+        "lod2",
+        "citygml",
+        "maquette"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "antigravity-agent",
+        "added_date": "2026-12-28"
+      },
+      "collection": "quebec-montreal-3d",
+      "collection_name": "Québec & Montréal 3D Index",
+      "jurisdiction": "QC",
+      "city": "Montréal",
+      "category_name": "Official & Open Geospatial Data",
+      "dimension": "geospatial-maps"
+    },
+    {
+      "id": "ville-de-montreal-lidar-aerien-2015",
+      "name": "Ville de Montréal — LiDAR aérien 2015",
+      "category": "lidar-photogrammetry",
+      "entry_type": [
+        "dataset",
+        "point-cloud"
+      ],
+      "url": "https://www.donneesquebec.ca/recherche/dataset/vmtl-lidar-aerien-2015",
+      "related_urls": [
+        {
+          "label": "Ville de Montréal Open Data Portal",
+          "url": "https://donnees.montreal.ca/dataset/lidar-aerien-2015"
+        }
+      ],
+      "summary": "High-density 2015 airborne LiDAR point-cloud survey covering the City of Montréal in compressed LAZ format alongside CSV/SHP tile index files, widely used for roof reconstruction and canopy analysis.",
+      "creators": [
+        "Ville de Montréal"
+      ],
+      "year_published": 2015,
+      "last_updated": "2026-08-27",
+      "coverage": {
+        "scope": "montreal-island"
+      },
+      "access": "free-open",
+      "status": "active",
+      "license": "CC-BY-4.0",
+      "formats": [
+        "LAZ",
+        "CSV",
+        "SHP",
+        "PDF"
+      ],
+      "key_metrics": "9 resource files on Données Québec; metadata updated 2026-08-27.",
+      "tags": [
+        "montreal",
+        "lidar",
+        "laz",
+        "point-cloud",
+        "open-data"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "antigravity-agent",
+        "added_date": "2026-12-28"
+      },
+      "collection": "quebec-montreal-3d",
+      "collection_name": "Québec & Montréal 3D Index",
+      "jurisdiction": "QC",
+      "city": "Montréal",
+      "category_name": "LiDAR, Point Clouds & Canopy Modeling",
+      "dimension": "geospatial-maps"
+    },
+    {
+      "id": "ville-de-montreal-maquette-2011",
+      "name": "Ville de Montréal — Maquette 3D du centre-ville (2011, SketchUp)",
+      "category": "historical-temporal",
+      "entry_type": [
+        "dataset",
+        "mesh-model",
+        "archive"
+      ],
+      "url": "https://www.donneesquebec.ca/recherche/dataset/vmtl-maquette-3d-2011-centre-ville",
+      "related_urls": [
+        {
+          "label": "Bâtiments 3D 2016 (LOD2)",
+          "url": "https://www.donneesquebec.ca/recherche/dataset/vmtl-batiment-3d-2016-maquette-citygml-lod2-avec-textures2"
+        },
+        {
+          "label": "Laval Patrimonial Buildings (CDU)",
+          "url": "https://www.donneesquebec.ca/recherche/dataset/cdu-batiment-interet-patrimonial"
+        }
+      ],
+      "summary": "Archived non-georeferenced 2011 SketchUp (.SKP) 3D massing model of downtown Montréal preserved on Données Québec as a historical urban-form snapshot alongside later 2016 and 2020 LOD2 models.",
+      "creators": [
+        "Ville de Montréal"
+      ],
+      "year_published": 2011,
+      "last_updated": "2025-02-28",
+      "coverage": {
+        "scope": "downtown-montreal"
+      },
+      "access": "free-open",
+      "status": "static-snapshot",
+      "license": "CC-BY-4.0",
+      "formats": [
+        "SKP"
+      ],
+      "tags": [
+        "montreal",
+        "downtown",
+        "historical",
+        "sketchup",
+        "2011"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "antigravity-agent",
+        "added_date": "2026-12-28"
+      },
+      "collection": "quebec-montreal-3d",
+      "collection_name": "Québec & Montréal 3D Index",
+      "jurisdiction": "QC",
+      "city": "Montréal",
+      "category_name": "Historical Reconstructions & Open Archives",
+      "dimension": "heritage-archives"
+    },
+    {
+      "id": "ville-de-montreal-canopee-mnc",
+      "name": "Ville de Montréal — Modèle numérique de canopée (MNC)",
+      "category": "lidar-photogrammetry",
+      "entry_type": [
+        "dataset"
+      ],
+      "url": "https://www.donneesquebec.ca/recherche/dataset/vmtl-modele-numerique-de-canopee-mnc",
+      "related_urls": [
+        {
+          "label": "Canopée vector layer (Données Québec)",
+          "url": "https://www.donneesquebec.ca/recherche/dataset/vmtl-canopee"
+        },
+        {
+          "label": "Modèle numérique de surface (MNS)",
+          "url": "https://www.donneesquebec.ca/recherche/dataset/vmtl-modele-numerique-de-surface-mns"
+        }
+      ],
+      "summary": "Municipal digital canopy height model (MNC) raster dataset in GeoTIFF format representing tree and vegetation height across Montréal for urban forestry and heat-mitigation modeling.",
+      "creators": [
+        "Ville de Montréal"
+      ],
+      "last_updated": "2025-02-28",
+      "coverage": {
+        "scope": "montreal-island"
+      },
+      "access": "free-open",
+      "status": "active",
+      "license": "CC-BY-4.0",
+      "formats": [
+        "GEOTIFF",
+        "PDF"
+      ],
+      "key_metrics": "34 resource files on Données Québec; metadata updated 2025-02-28.",
+      "tags": [
+        "montreal",
+        "canopy",
+        "mnc",
+        "geotiff",
+        "lidar"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "antigravity-agent",
+        "added_date": "2026-12-28"
+      },
+      "collection": "quebec-montreal-3d",
+      "collection_name": "Québec & Montréal 3D Index",
+      "jurisdiction": "QC",
+      "city": "Montréal",
+      "category_name": "LiDAR, Point Clouds & Canopy Modeling",
+      "dimension": "geospatial-maps"
+    },
+    {
+      "id": "ville-de-montreal-mnt",
+      "name": "Ville de Montréal — Modèle numérique de terrain (MNT)",
+      "category": "official-open-data",
+      "entry_type": [
+        "dataset"
+      ],
+      "url": "https://www.donneesquebec.ca/recherche/dataset/vmtl-modele-numerique-de-terrain-mnt",
+      "summary": "Official digital terrain model (MNT) for the City of Montréal representing bare-earth ground elevation in DXF, GML, and XML formats to serve as the topographic base for 3D city models.",
+      "creators": [
+        "Ville de Montréal"
+      ],
+      "last_updated": "2026-11-12",
+      "coverage": {
+        "scope": "montreal-island"
+      },
+      "access": "free-open",
+      "status": "active",
+      "license": "CC-BY-4.0",
+      "formats": [
+        "DXF",
+        "GML",
+        "XML"
+      ],
+      "key_metrics": "69 resource files on Données Québec; metadata updated 2026-11-12.",
+      "tags": [
+        "montreal",
+        "dtm",
+        "mnt",
+        "elevation",
+        "terrain"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "antigravity-agent",
+        "added_date": "2026-12-28"
+      },
+      "collection": "quebec-montreal-3d",
+      "collection_name": "Québec & Montréal 3D Index",
+      "jurisdiction": "QC",
+      "city": "Montréal",
+      "category_name": "Official & Open Geospatial Data",
+      "dimension": "geospatial-maps"
+    },
+    {
+      "id": "ville-de-montreal-voies-ferrees-3d",
+      "name": "Ville de Montréal — Voies ferrées 3D",
+      "category": "underground-indoor-transit",
+      "entry_type": [
+        "dataset"
+      ],
+      "url": "https://www.donneesquebec.ca/recherche/dataset/vmtl-voies-ferrees-3d",
+      "summary": "Official 3D railway line geometry layer for the City of Montréal published in GeoPackage and Shapefile formats supporting rail corridor modeling and urban digital twins.",
+      "creators": [
+        "Ville de Montréal"
+      ],
+      "last_updated": "2026-08-27",
+      "coverage": {
+        "scope": "montreal-island"
+      },
+      "access": "free-open",
+      "status": "active",
+      "license": "CC-BY-4.0",
+      "formats": [
+        "GPKG",
+        "SHP"
+      ],
+      "key_metrics": "2 resource files on Données Québec; metadata updated 2026-08-27.",
+      "tags": [
+        "montreal",
+        "rail",
+        "3d",
+        "open-data",
+        "transit"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "antigravity-agent",
+        "added_date": "2026-12-28"
+      },
+      "collection": "quebec-montreal-3d",
+      "collection_name": "Québec & Montréal 3D Index",
+      "jurisdiction": "QC",
+      "city": "Montréal",
+      "category_name": "Underground RÉSO, Transit & Indoor 3D",
+      "dimension": "civic-transit"
+    },
+    {
+      "id": "ville-de-montreal-ilots-de-chaleur",
+      "name": "Ville de Montréal — Îlots de chaleur",
+      "category": "simulations",
+      "entry_type": [
+        "dataset"
+      ],
+      "url": "https://www.donneesquebec.ca/recherche/dataset/vmtl-ilots-de-chaleur",
+      "related_urls": [
+        {
+          "label": "Ville de Montréal Open Data Portal",
+          "url": "https://donnees.montreal.ca/dataset/ilots-de-chaleur"
+        }
+      ],
+      "summary": "Municipal urban heat-island dataset mapping surface temperature anomaly polygons and thermal imagery layers used to guide greening priorities under Montréal's Plan climat 2020–2030.",
+      "creators": [
+        "Ville de Montréal"
+      ],
+      "last_updated": "2026-12-10",
+      "coverage": {
+        "scope": "montreal-island"
+      },
+      "access": "free-open",
+      "status": "active",
+      "license": "CC-BY-4.0",
+      "formats": [
+        "GEOJSON",
+        "GEOTIFF",
+        "SHP"
+      ],
+      "key_metrics": "18 resource files on Données Québec; metadata updated 2026-12-10.",
+      "tags": [
+        "montreal",
+        "urban-heat",
+        "climate",
+        "thermal"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "antigravity-agent",
+        "added_date": "2026-12-28"
+      },
+      "collection": "quebec-montreal-3d",
+      "collection_name": "Québec & Montréal 3D Index",
+      "jurisdiction": "QC",
+      "city": "Montréal",
+      "category_name": "Climate, Flood & Analytical Simulations",
+      "dimension": "environment-climate"
+    },
+    {
+      "id": "ville-de-quebec-empreintes-batiments",
+      "name": "Ville de Québec — Empreintes des bâtiments",
+      "category": "official-open-data",
+      "city": "Québec",
+      "entry_type": [
+        "dataset"
+      ],
+      "url": "https://www.donneesquebec.ca/recherche/dataset/empreintes-des-batiments",
+      "summary": "Official vector building footprints for the City of Québec in CSV, GeoJSON, and Shapefile formats, commonly extruded with provincial MRNF LiDAR elevation layers to generate 3D city scenes.",
+      "creators": [
+        "Ville de Québec"
+      ],
+      "last_updated": "2026-12-06",
+      "coverage": {
+        "scope": "quebec-city"
+      },
+      "access": "free-open",
+      "status": "active",
+      "license": "CC-BY-4.0",
+      "formats": [
+        "CSV",
+        "GEOJSON",
+        "SHP"
+      ],
+      "key_metrics": "3 resource files on Données Québec; metadata updated 2026-12-06.",
+      "tags": [
+        "quebec-city",
+        "buildings",
+        "footprints",
+        "open-data"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "antigravity-agent",
+        "added_date": "2026-12-28"
+      },
+      "collection": "quebec-montreal-3d",
+      "collection_name": "Québec & Montréal 3D Index",
+      "jurisdiction": "QC",
+      "category_name": "Official & Open Geospatial Data",
+      "dimension": "geospatial-maps"
+    },
+    {
+      "id": "walkundermtl-reso",
+      "name": "WalkUnderMTL — Montréal Underground City (RÉSO) Route Planner & Map",
+      "category": "underground-indoor-transit",
+      "entry_type": [
+        "web-app"
+      ],
+      "url": "https://walkundermtl.com/",
+      "summary": "Free indoor walking route planner and map navigating Montréal's RÉSO underground pedestrian network connecting downtown métro stations, shopping complexes, hotels, Palais des congrès, and Gare Centrale.",
+      "coverage": {
+        "scope": "downtown-montreal"
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "montreal",
+        "reso",
+        "underground-city",
+        "wayfinding",
+        "indoor-map"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "antigravity-agent",
+        "added_date": "2026-12-28"
+      },
+      "collection": "quebec-montreal-3d",
+      "collection_name": "Québec & Montréal 3D Index",
+      "jurisdiction": "QC",
+      "city": "Montréal",
+      "category_name": "Underground RÉSO, Transit & Indoor 3D",
+      "dimension": "civic-transit"
+    }
+  ]
+}

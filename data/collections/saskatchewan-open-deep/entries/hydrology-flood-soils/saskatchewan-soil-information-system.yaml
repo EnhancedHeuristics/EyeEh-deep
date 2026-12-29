@@ -1,0 +1,33 @@
+id: saskatchewan-soil-information-system
+name: Saskatchewan Soil Information System (SKSIS)
+category: hydrology-flood-soils
+entry_type:
+  - web-app
+  - dataset
+url: https://sksis.ca/
+related_urls:
+  - label: Soils of Saskatchewan
+    url: https://soilsofsask.ca/
+summary: Interactive web-based agricultural GIS map exploring Saskatchewan soil zones, texture, salinity, agricultural capability, topography, and soil survey records.
+creators:
+  - University of Saskatchewan
+  - SKSIS contributors
+coverage:
+  scope: saskatchewan-provincial
+access: free-open
+status: active
+tags:
+  - saskatchewan
+  - agriculture
+  - soils
+  - gis
+  - web-map
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+  notes: Verified HTTP 200 on both sksis.ca and companion site soilsofsask.ca.
+provenance:
+  discovered_via: academic
+  added_by: col-prairies
+  added_date: '2026-12-28'

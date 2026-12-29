@@ -1,53 +1,63 @@
-# Multi-Collection Canada Roadmap & Discovery Bounties
+# Canada-Wide 14-Jurisdiction Roadmap & Deep Discovery Bounties
 
-## Part A: Planned Canadian Collections
+EyeEh-deep covers all **14 Canadian jurisdictions** (`CA` federal + 10 provinces + 3 territories) across **6 thematic dimensions** (`3d-spatial`, `geospatial-maps`, `civic-transit`, `heritage-archives`, `environment-climate`, `culture-community`).
 
-EyeEh-deep scales from **`toronto-3d`** into a federated public repository across all 14 Canadian jurisdictions (`CA` + 13 P/Ts):
+## Part A: Collection Portfolio Across Canada
 
-1. **`vancouver-3d` (`BC`)** — Metro Vancouver & City of Vancouver LiDAR, 3D building footprints, Sea Level Rise / flood visualizations, transit/SkyTrain 3D models, and community digital twins.
-2. **`montreal-3d` (`QC`)** — Ville de Montréal maquette 3D officielle, RÉSO underground network, Données Québec LiDAR/MNS/MNT, heritage reconstructions, and Francophone open spatial projects.
-3. **`ottawa-gatineau-3d` (`ON` / `QC` / `CA`)** — National Capital Region 3D buildings, NCC & Carleton CIMS open-source digital twin work, Parliament/cultural heritage scans.
-4. **`calgary-edmonton-3d` (`AB`)** — Calgary/Edmonton open 3D building models, +15 skyway network, LRT corridors, river valley hydrology & LiDAR.
-5. **`canada-heritage-3d` (`CA`)** — National historic sites, museums, Indigenous-stewarded open archives (strictly with permission/provenance), lighthouse/railway/fort photogrammetry.
-6. **`canada-open-archives` (`CA`)** — Public-domain films, audio, maps, historical atlases, open textbooks, and civic datasets complementing `govdata.eyeeh.ca`.
+1. **Federal (`CA`) — `canada-open-deep`**
+   - Natural Resources Canada (NRCan) HRDEM, CDEM, CanVec, ArcticDEM, Overture Maps, Open Government Canada spatial layers, Statistics Canada boundary files, Borealis Dataverse, and national open heritage archives.
+2. **Ontario (`ON`) — `toronto-3d` & `ontario-ottawa-3d`**
+   - `toronto-3d`: Core Toronto 3D massing, digital twins, PATH underground, LiDAR/splats, historical models, simulations, printable assets, and virtual worlds.
+   - `ontario-ottawa-3d`: National Capital Region (Ottawa–Gatineau), NCC, Carleton CIMS, Ontario GeoHub regional layers, Waterloo, Hamilton, Kingston, London, and provincial spatial projects outside Toronto.
+3. **British Columbia (`BC`) — `bc-vancouver-3d`**
+   - City of Vancouver & Metro Vancouver 3D buildings/LiDAR, DataBC, Victoria/Surrey/Burnaby/Kelowna GIS, TransLink/SkyTrain, UBC/SFU labs, sea-level rise, seismic, and wildfire simulations.
+4. **Alberta (`AB`) — `alberta-calgary-edmonton-3d`**
+   - Calgary 3D buildings, +15 skyway, LRT corridors; Edmonton SLIM/LiDAR/river valley; AltaLIS; Banff/Jasper mountain & heritage scans; UCalgary/UAlberta spatial research.
+5. **Québec (`QC`) — `quebec-montreal-3d`**
+   - Données Québec, Ville de Montréal maquette 3D officielle, Forêt ouverte LiDAR/MNS/MNT, Québec City/Laval/Gatineau/Sherbrooke, RÉSO underground, STM/REM, BAnQ heritage archives, and Francophone open spatial projects.
+6. **Saskatchewan (`SK`) — `saskatchewan-open-deep`**
+   - GeoSask, Regina & Saskatoon Open Data/GIS, Saskatchewan hydrology/flood/agriculture datasets, USask & UofR climate/spatial/archive initiatives.
+7. **Manitoba (`MB`) — `manitoba-winnipeg-3d`**
+   - Manitoba Land Initiative (MLI), Winnipeg Open Data/Transit/Skywalk/3D, Red River flood modeling, Brandon GIS, UManitoba spatial & heritage archives.
+8. **New Brunswick (`NB`) — `new-brunswick-open-deep`**
+   - GeoNB LiDAR/DEM/Open Data, Fredericton/Moncton/Saint John GIS, UNB & UdeM geomatics, coastal/flood, and Acadian/regional heritage.
+9. **Nova Scotia (`NS`) — `nova-scotia-halifax-3d`**
+   - GeoNOVA & Nova Scotia Open Data, Halifax 3D/harbour/transit, Dalhousie/Acadia/COGS ocean, coastal erosion, sea-level rise, and Maritime heritage models.
+10. **Prince Edward Island (`PE`) — `pei-open-deep`**
+    - PEI Open Data & GIS, coastal erosion & LiDAR, UPEI Climate Lab, Charlottetown & Summerside mapping, Confederation Bridge & heritage archives.
+11. **Newfoundland and Labrador (`NL`) — `newfoundland-labrador-open-deep`**
+    - NL Open Data & GeoPortal, St. John's/Corner Brook/Labrador GIS, Memorial University marine/ice/coastal spatial datasets, and NL digital heritage archives.
+12. **Yukon (`YT`) — `yukon-open-deep`**
+    - GeoYukon, Yukon Open Data, Whitehorse GIS, Yukon Geological Survey, permafrost/glacier/hydrology datasets, and Yukon Archives.
+13. **Northwest Territories (`NT`) — `nwt-open-deep`**
+    - NWT Centre for Geomatics, Yellowknife GIS, NWT Geological Survey, Mackenzie River/Great Slave Lake/permafrost/wildfire datasets, and Prince of Wales Northern Heritage Centre.
+14. **Nunavut (`NU`) — `nunavut-open-deep`**
+    - Government of Nunavut Open Data & Nunavut Map, Iqaluit GIS, Inuit Siku Atlas, sea ice/permafrost/coastal elevation research, and Nunavut heritage resources.
 
-## Part B: `toronto-3d` Collection — High-Priority Gaps
+## Part B: Cross-Canada Deep Discovery Bounties
 
-### 1. Public Gaussian Splats & NeRFs of Toronto (`lidar-photogrammetry`)
-- Search **Luma AI**, **Polycam Explore**, **SuperSplat / PlayCanvas**, **Scaniverse**, **r/GaussianSplatting**, and **X** for publicly viewable 3DGS/NeRF captures of the CN Tower, Distillery District, Union Station, Nathan Phillips Square, Harbourfront, ROM, AGO, Don Valley, and Port Lands.
+### 1. Public Gaussian Splats, NeRFs & Photogrammetry (`geospatial-maps` / `3d-spatial`)
+- Hunt **Luma AI**, **Polycam Explore**, **SuperSplat / PlayCanvas**, **Scaniverse**, **r/GaussianSplatting**, and **X** for publicly viewable 3DGS/NeRF captures of Canadian landmarks across every province and territory (CN Tower, Parliament Hill, Old Québec, Peggy's Cove, Signal Hill, Stanley Park, Banff, Forks/Winnipeg, Wanuskewin, Iqaluit, Yellowknife, Dawson City).
 
-### 2. Missing Direct Live URLs & Upgrades (`confidence: medium` -> `high`)
-- `toronto-floor-area-ratio-map` — add the direct School of Cities app URL (currently links to Open Data Gallery item).
-- `flybits-living-digital-twin` — confirm whether a public live demo URL exists beyond the Oct 2026 article.
-- `suplex-3d-multiplex` — check whether public hosting has launched beyond the Devpost hackathon page.
-- `city-of-toronto-3d-massing` — monitor the `Retired` badge observed on the portal header in Dec 2026 and link any successor dataset if released.
-- Open Data Gallery items mentioning 3D that still need direct verification: **TinyToronto** (Ahmed Nadar), **Covert Ornithological Operations** (Yegor Sak), **ASTER - Toronto Housing, Transit & 3D Explorer** (Koushik Vishal Annamalai), **Kestral** (Signalstay Inc.), **CoolWalk Toronto** (shade routing model).
+### 2. Civic Transit, Underground & Indoor Networks (`civic-transit`)
+- Indoor/underground 3D station and corridor models for **Toronto PATH**, **Montréal RÉSO**, **Calgary +15**, **Winnipeg Skywalk**, **Vancouver SkyTrain**, **Ottawa O-Train**, **Edmonton LRT**, and **Halifax/Ferry** terminals.
+- Live 3D **GTFS / GTFS-RT** visualizers built with **MapLibre GL**, **deck.gl**, or **CesiumJS**.
 
-### 3. Official Federal & Regional Elevation Layers (`official-open-data`)
-- **Natural Resources Canada (NRCan) HRDEM** (High-Resolution Digital Elevation Model) — find and verify the exact Open Canada / STAC / GeoTIFF URL covering Toronto.
-- **City of Toronto Development Applications 3D / Context Map** and **Ontario Line / Metrolinx** public 3D visualizations or GIS hubs.
-- **Overture Maps Foundation** Buildings / Base layers (Toronto extract tooling).
+### 3. Coastal, Flood, Wildfire, Permafrost & Microclimate Simulations (`environment-climate`)
+- Pedestrian-level wind/CFD, solar/shadow, and shade-routing tools for dense cores (Toronto, Montréal, Vancouver, Calgary, Ottawa, Halifax).
+- Atlantic & Pacific **sea-level rise / coastal erosion** models (NS, NB, PE, NL, BC).
+- Prairie **Red River / Saskatchewan River** flood simulations (MB, SK, AB).
+- Northern **permafrost thaw, sea-ice, glacier, and wildfire** spatial trackers (YT, NT, NU).
 
-### 4. Environmental, Structural & Microclimate Simulations (`simulations`)
-- Pedestrian-level **wind / CFD simulations** (e.g., Frontiers 2021 downtown Toronto pedestrian wind map, RWDI / academic studies).
-- **Urban heat island / thermal / shade-routing** 3D maps (e.g., CoolWalk Toronto).
-- **Noise mapping** (3D acoustic propagation models of Toronto highways/rail/Pearson).
-- **Air quality / dispersion** 3D models.
-- **Pedestrian crowd / evacuation simulations** (Union Station, Scotiabank Arena, Rogers Centre, PATH).
-- **Energy / building-stock urban simulations** (e.g., CityBES / U of T buildings digital twinning / IBDT Lab).
+### 4. Historical Reconstructions & Open Archives (`heritage-archives`)
+- Multi-decade urban change timelapses and lost-landmark reconstructions across major cities.
+- Indigenous-stewarded open atlases and cultural archives (strictly with explicit permission, attribution, and provenance — never mirrored without consent).
 
-### 5. Transit, Underground & Indoor (`underground-indoor-transit`)
-- 3D station models of **Union Station**, **Spadina**, **Bloor-Yonge**, **Ontario Line** stations.
-- **TTC** or **GO Transit** 3D track/tunnel/corridor visualizers and **MapLibre/Cesium** live trackers.
-- **Pearson Airport (YYZ)** and **Billy Bishop (YTZ)** 3D terminal maps.
+### 5. Community Games, Simulators & Physical Scale Models (`culture-community`)
+- **BuildTheEarth Canada**, **Minecraft** scale builds, **Cities: Skylines II** Canadian maps/heightmaps, **MSFS / X-Plane** airport and skyline scenery packs, and publicly viewable museum/exhibition scale models.
+- High-craft **Printables**, **MakerWorld**, **Thingiverse**, and **Sketchfab** landmark models (verify license explicitly).
 
-### 6. Games, Racing Sims & Virtual Worlds (`games-virtual-worlds`)
-- **Cities: Skylines II** Toronto maps, heightmaps, and OSM toolkits (e.g., Paradox Mods).
-- **X-Plane** Toronto/CYYZ/CYTZ scenery packs.
-- **Assetto Corsa / BeamNG / rFactor** Don Valley Parkway / Lakeshore / Gardiner / downtown Toronto tracks.
-- **Roblox** notable Toronto recreations.
-
-### 7. Additional 3D Asset & Print Models (`asset-models-3d-printing`)
-- High-craft **Printables**, **Thingiverse**, and **Cults3D** neighbourhood/landmark collections.
-- Individual standout **Sketchfab** scenes (check licenses carefully).
-- Architectural CAD / Rhino / Grasshopper / CityEngine open Toronto starter kits.
+### 6. Upgrade Existing Verification Confidence (`medium` -> `high`)
+- Replace indirect gallery/article links with direct live viewer or open dataset URLs where verified.
+- Monitor municipal portal retirements (e.g., retired legacy 3D massing feeds) and attach verified successor links without deleting historical records.
+- Confirm `license`, `formats`, `tech_stack`, and `repo_url` directly from authoritative upstream pages.

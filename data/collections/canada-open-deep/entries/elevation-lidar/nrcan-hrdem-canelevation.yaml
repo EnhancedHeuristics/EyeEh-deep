@@ -1,0 +1,42 @@
+id: nrcan-hrdem-canelevation
+name: High Resolution Digital Elevation Model (HRDEM) - CanElevation Series
+category: elevation-lidar
+entry_type:
+  - dataset
+  - api-tiles
+url: https://open.canada.ca/data/en/dataset/957782bf-847c-4644-a757-e383c0057995
+related_urls:
+  - label: CCMEO STAC API
+    url: https://datacube.services.geo.ca/stac/api/
+  - label: AWS Open Data Registry (CanElevation)
+    url: https://registry.opendata.aws/canelevation-dem/
+summary: Natural Resources Canada's flagship high-resolution DTM and DSM elevation dataset under the CanElevation Series, derived from airborne LiDAR and optical stereo imagery across priority areas of Canada.
+creators:
+  - Natural Resources Canada (NRCan / CCMEO)
+last_updated: '2026-10-26'
+coverage:
+  scope: pan-canadian
+  area_notes: Targeted urban, flood-risk, and Arctic regions across Canada.
+access: free-open
+status: active
+license: Open Government Licence - Canada
+formats:
+  - GeoTIFF
+  - COG
+  - STAC
+tags:
+  - nrcan
+  - hrdem
+  - canelevation
+  - lidar
+  - dtm
+  - dsm
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+  notes: Verified via Open Canada CKAN API and HTTP 200 dataset page.
+provenance:
+  discovered_via: open-data-portal
+  added_by: col-national-on
+  added_date: '2026-12-28'

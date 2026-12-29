@@ -1,0 +1,29 @@
+id: mun-digital-archives-initiative
+name: Memorial University Digital Archives Initiative (DAI)
+category: heritage-digital-archives
+entry_type:
+- archive
+- platform
+url: https://dai.mun.ca/
+summary: Memorial University's digital repository of digitized historical maps, newspapers, photographs,
+  audio recordings, and cultural heritage records for Newfoundland and Labrador.
+creators:
+- Memorial University of Newfoundland Libraries
+coverage:
+  scope: nl-provincial
+access: free-open
+status: active
+tags:
+- mun
+- archives
+- maps
+- heritage
+- newfoundland
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+provenance:
+  discovered_via: academic
+  added_by: antigravity-agent
+  added_date: '2026-12-28'

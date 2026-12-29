@@ -1,0 +1,42 @@
+id: quebec-lidar-3d-forest
+name: quebec-lidar-3d — Southern Québec 3D Forest Structure Pipeline
+category: lidar-photogrammetry
+entry_type:
+- source-code
+- point-cloud
+url: https://github.com/tofunori/quebec-lidar-3d
+summary: HPC/cloud pipeline computing 3D topography, vertical forest structure metrics, and WebGL point-cloud scenes from open Québec LiDAR for pilot zones in Parc national de la Mauricie (132 km²) and Chibougamau (289 km²).
+creators:
+- tofunori
+year_published: 2026
+last_updated: "2026-12-02"
+coverage:
+  scope: quebec-provincial
+access: free-open
+status: active
+open_source: true
+tech_stack:
+- PDAL
+- Python
+- GDAL
+- MapLibre GL
+- Three.js
+data_sources:
+- MRNF Québec Open LiDAR
+- RefBati
+key_metrics: "Mauricie pilot: 132 km² (10 pulses/m²); Chibougamau pilot: 289 km² (2.5 pulses/m²)."
+tags:
+- quebec
+- lidar
+- forestry
+- pdal
+- threejs
+last_verified: "2026-12-28"
+verification:
+  method: github-api
+  confidence: high
+provenance:
+  discovered_via: github
+  added_by: antigravity-agent
+  added_date: "2026-12-28"
+notes: No explicit SPDX license detected via GitHub API.

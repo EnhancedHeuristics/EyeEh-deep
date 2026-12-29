@@ -1,0 +1,103 @@
+# Category definitions for the quebec-montreal-3d collection.
+# Each entry YAML lives at: data/collections/quebec-montreal-3d/entries/<category_id>/<entry_id>.yaml
+
+categories:
+  - id: official-open-data
+    name: Official & Open Geospatial Data
+    name_fr: Données géospatiales ouvertes officielles
+    short_name: Open Data
+    short_name_fr: Données ouvertes
+    dimension: geospatial-maps
+    description: Authoritative municipal and provincial open data portals, 3D building models, elevation models, building footprints, and urban canopy datasets across Montréal and Québec.
+    description_fr: Portails officiels de données ouvertes municipaux et provinciaux, maquettes de bâtiments 3D, modèles d'élévation, empreintes de bâtiments et données de canopée à Montréal et au Québec.
+    order: 1
+
+  - id: interactive-web-maps
+    name: Interactive 3D Web Maps & Viewers
+    name_fr: Cartes et visionneuses web 3D interactives
+    short_name: Web Maps
+    short_name_fr: Cartes web
+    dimension: 3d-spatial
+    description: Browser-based 3D city explorers, provincial LiDAR terrain viewers, and spatial urban analytics platforms covering Montréal and Québec.
+    description_fr: Explorateurs urbains 3D dans le navigateur, visionneuses de relief LiDAR provincial et plateformes d'analyse spatiale urbaine couvrant Montréal et le Québec.
+    order: 2
+
+  - id: digital-twins
+    name: Digital Twins & Real-Time City Feeds
+    name_fr: Jumeaux numériques et flux urbains en temps réel
+    short_name: Digital Twins
+    short_name_fr: Jumeaux numériques
+    dimension: 3d-spatial
+    description: Real-time urban mobility feeds, bike-share telemetry, and live civic spatial layers supporting digital twins in Greater Montréal.
+    description_fr: Flux de mobilité urbaine en temps réel, télémétrie de vélopartage et couches spatiales civiques soutenant les jumeaux numériques dans le Grand Montréal.
+    order: 3
+
+  - id: simulations
+    name: Climate, Flood & Analytical Simulations
+    name_fr: Simulations climatiques, hydrologiques et analytiques
+    short_name: Simulations
+    short_name_fr: Simulations
+    dimension: environment-climate
+    description: Urban heat island mapping, flood-zone inventories, climate projection portals, solar shadow modeling, and transit accessibility analyses grounded in Québec data.
+    description_fr: Cartographie des îlots de chaleur urbains, inventaires de zones inondables, portails de projections climatiques, modélisation d'ombres solaires et analyses d'accessibilité au transport collectif.
+    order: 4
+
+  - id: lidar-photogrammetry
+    name: LiDAR, Point Clouds & Canopy Modeling
+    name_fr: LiDAR, nuages de points et modélisation de la canopée
+    short_name: LiDAR & Clouds
+    short_name_fr: LiDAR et nuages
+    dimension: geospatial-maps
+    description: Aerial LiDAR point clouds, provincial derived elevation and canopy products, automated LOD2 roof reconstruction benchmarks, and streaming LiDAR explorers.
+    description_fr: Nuages de points LiDAR aériens, produits dérivés provinciaux d'élévation et de canopée, reconstruction automatisée de toits LOD2 et explorateurs LiDAR en continu.
+    order: 5
+
+  - id: historical-temporal
+    name: Historical Reconstructions & Open Archives
+    name_fr: Reconstitutions historiques et archives ouvertes
+    short_name: Historical
+    short_name_fr: Historique
+    dimension: heritage-archives
+    description: Digitized archival maps, historical photographs, archaeological heritage institutions, and historic scale-model documentation for Montréal and Québec City.
+    description_fr: Cartes d'archives numérisées, photographies historiques, institutions d'archéologie patrimoniale et documentation de maquettes historiques de Montréal et de Québec.
+    order: 6
+
+  - id: underground-indoor-transit
+    name: Underground RÉSO, Transit & Indoor 3D
+    name_fr: RÉSO souterrain, transport collectif et intérieur 3D
+    short_name: RÉSO & Transit
+    short_name_fr: RÉSO et transport
+    dimension: civic-transit
+    description: Interactive maps, 3D simulations, and open GTFS transit hubs covering Montréal's RÉSO underground pedestrian network, STM métro, REM, and regional rail.
+    description_fr: Cartes interactives, simulations 3D et pôles de données GTFS couvrant le réseau piétonnier souterrain RÉSO, le métro STM, le REM et le train régional.
+    order: 7
+
+  - id: asset-models-3d-printing
+    name: Downloadable 3D Assets & Printable Models
+    name_fr: Actifs 3D téléchargeables et modèles imprimables
+    short_name: Assets & 3D Print
+    short_name_fr: Actifs et impression 3D
+    dimension: 3d-spatial
+    description: Community-shared 3D architectural assets, landmarks, and skyline models of Montréal and Québec City for visualization or fabrication.
+    description_fr: Actifs architecturaux 3D, monuments et maquettes de la ligne d'horizon de Montréal et de Québec partagés par la communauté.
+    order: 8
+
+  - id: games-virtual-worlds
+    name: Games, City Builders & Virtual Worlds
+    name_fr: Jeux, simulateurs urbains et mondes virtuels
+    short_name: Games & Worlds
+    short_name_fr: Jeux et mondes
+    dimension: culture-community
+    description: Scale heightmaps, city-builder assets, and virtual-world recreations of Montréal and Québec City.
+    description_fr: Cartes altimétriques à l'échelle, actifs de simulateurs urbains et reconstitutions de Montréal et de Québec dans des mondes virtuels.
+    order: 9
+
+  - id: physical-scale-models
+    name: Physical Scale Models & Exhibitions
+    name_fr: Maquettes physiques à l'échelle et expositions
+    short_name: Physical Models
+    short_name_fr: Maquettes physiques
+    dimension: culture-community
+    description: Historic and publicly exhibited physical architectural scale models depicting Québec City and Montréal urban form.
+    description_fr: Maquettes architecturales physiques historiques et exposées au public représentant la forme urbaine de Québec et de Montréal.
+    order: 10

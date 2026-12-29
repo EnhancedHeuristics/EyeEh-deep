@@ -1,0 +1,28 @@
+id: provincial-archives-of-saskatchewan
+name: Provincial Archives of Saskatchewan
+category: heritage-archives
+entry_type:
+  - archive
+  - platform
+url: https://www.saskarchives.com/
+summary: Official provincial archival repository preserving historical government records, maps, photographs, homestead files, and documentary heritage documenting Saskatchewan history.
+creators:
+  - Provincial Archives of Saskatchewan
+coverage:
+  scope: saskatchewan-provincial
+access: free-open
+status: active
+tags:
+  - saskatchewan
+  - archives
+  - heritage
+  - historical-maps
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+  notes: Verified HTTP 200 live home page.
+provenance:
+  discovered_via: web-search
+  added_by: col-prairies
+  added_date: '2026-12-28'

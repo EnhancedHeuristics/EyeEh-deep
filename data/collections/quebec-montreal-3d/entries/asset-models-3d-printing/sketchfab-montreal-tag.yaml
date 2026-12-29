@@ -1,0 +1,29 @@
+id: sketchfab-montreal-tag
+name: Sketchfab — Montréal 3D Models Tag
+category: asset-models-3d-printing
+entry_type:
+- mesh-model
+- platform
+url: https://sketchfab.com/tags/montreal
+summary: Community-contributed catalogue of downloadable and inspectable 3D models tagged Montréal on Sketchfab, including Old Montréal landmarks, métro stations, and architectural assets.
+creators:
+- Sketchfab Community
+coverage:
+  scope: montreal-island
+access: freemium
+status: active
+tags:
+- montreal
+- sketchfab
+- 3d-models
+- landmarks
+- assets
+last_verified: "2026-12-28"
+verification:
+  method: fetched-page
+  confidence: high
+provenance:
+  discovered_via: web-search
+  added_by: antigravity-agent
+  added_date: "2026-12-28"
+notes: Individual model licenses and pricing vary by creator.

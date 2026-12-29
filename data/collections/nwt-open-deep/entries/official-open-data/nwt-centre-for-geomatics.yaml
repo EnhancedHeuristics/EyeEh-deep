@@ -1,0 +1,34 @@
+id: nwt-centre-for-geomatics
+name: NWT Centre for Geomatics
+category: official-open-data
+entry_type:
+- platform
+- dataset
+url: https://www.geomatics.gov.nt.ca/en
+related_urls:
+- label: GNWT ECC Geomatics Program Page
+  url: https://www.gov.nt.ca/ecc/en/services/nwt-centre-geomatics
+summary: Central Government of the Northwest Territories hub for geospatial services, remote sensing,
+  web-mapping applications, and downloadable territorial spatial data.
+creators:
+- Government of the Northwest Territories — Centre for Geomatics
+coverage:
+  scope: nwt-territorial
+  area_notes: Territory-wide spatial infrastructure across all NWT regions.
+access: free-open
+status: active
+tags:
+- nwt
+- geomatics
+- gis
+- remote-sensing
+- open-data
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+  notes: HTTP 200 confirmed directly on bilingual EN/FR portal.
+provenance:
+  discovered_via: web-search
+  added_by: col-north-agent
+  added_date: '2026-12-28'

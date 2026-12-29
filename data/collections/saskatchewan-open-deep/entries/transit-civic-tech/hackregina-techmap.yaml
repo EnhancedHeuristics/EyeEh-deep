@@ -1,0 +1,35 @@
+id: hackregina-techmap
+name: HackRegina Tech Map
+category: transit-civic-tech
+entry_type:
+  - source-code
+  - web-app
+url: https://github.com/HackRegina/techmap
+repo_url: https://github.com/HackRegina/techmap
+summary: Open-source civic map cataloging Regina technology companies and the software stacks they use.
+creators:
+  - HackRegina
+last_updated: '2023-01-04'
+coverage:
+  scope: regina-city
+access: free-open
+status: active
+license: MIT
+open_source: true
+tech_stack:
+  - TypeScript
+key_metrics: 6 GitHub stars; last pushed 2023-01-04.
+tags:
+  - regina
+  - civic-tech
+  - map
+  - open-source
+last_verified: '2026-12-28'
+verification:
+  method: github-api
+  confidence: high
+  notes: 'Verified via GitHub API: MIT license, 6 stars, pushed 2023-01-04T01:21:29Z.'
+provenance:
+  discovered_via: github
+  added_by: col-prairies
+  added_date: '2026-12-28'

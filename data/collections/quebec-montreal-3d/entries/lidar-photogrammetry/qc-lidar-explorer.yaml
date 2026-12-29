@@ -1,0 +1,39 @@
+id: qc-lidar-explorer
+name: QC LiDAR Explorer (MapLibre COPC/EPT Viewer)
+category: lidar-photogrammetry
+entry_type:
+- web-app
+- source-code
+url: https://github.com/ttamba/qc-lidar-explorer
+summary: Web mapping viewer built with MapLibre GL and maplibre-gl-lidar to search footprint tiles, stream 3D LiDAR point clouds (COPC/EPT), and download MRNF Québec elevation data.
+creators:
+- ttamba
+year_published: 2026
+last_updated: "2026-02-17"
+coverage:
+  scope: quebec-provincial
+access: free-open
+status: active
+open_source: true
+tech_stack:
+- MapLibre GL
+- maplibre-gl-lidar
+- Docker
+- Nginx
+data_sources:
+- MRNF Québec LiDAR Index (GPKG)
+tags:
+- quebec
+- lidar
+- copc
+- maplibre
+- point-cloud
+last_verified: "2026-12-28"
+verification:
+  method: github-api
+  confidence: high
+provenance:
+  discovered_via: github
+  added_by: antigravity-agent
+  added_date: "2026-12-28"
+notes: No explicit SPDX license detected via GitHub API.

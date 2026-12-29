@@ -1,0 +1,32 @@
+id: gnwt-open-data-portal
+name: Government of the Northwest Territories Open Data Portal
+category: official-open-data
+entry_type:
+- platform
+- dataset
+url: https://opendata.gov.nt.ca/
+summary: Central GNWT open data catalogue providing public access to datasets published by territorial
+  departments across topics including communities, economy, environment, and statistics.
+creators:
+- Government of the Northwest Territories
+coverage:
+  scope: nwt-territorial
+  area_notes: Territory-wide departmental open datasets.
+access: free-open
+status: active
+key_metrics: 341 datasets across 12 organisations and 15 topics observed during check.
+tags:
+- nwt
+- open-data
+- government
+- datasets
+- ckan
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+  notes: HTTP 200 confirmed via Windows SChannel curl (Python urllib lacked intermediate CA cert).
+provenance:
+  discovered_via: open-data-portal
+  added_by: col-north-agent
+  added_date: '2026-12-28'

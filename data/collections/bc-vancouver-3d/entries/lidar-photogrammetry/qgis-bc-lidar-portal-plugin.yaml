@@ -1,0 +1,37 @@
+id: qgis-bc-lidar-portal-plugin
+name: QGIS BC LiDAR Portal Plugin
+category: lidar-photogrammetry
+entry_type:
+- tool-library
+- source-code
+url: https://github.com/spencerfloyd/QGIS_BC_LiDAR_Portal_Plugin
+summary: Apache-2.0 licensed Python plugin scripts for QGIS that enable batch downloading of LiDAR products
+  directly from the British Columbia LiDAR Portal (LidarBC).
+creators:
+- spencerfloyd
+last_updated: '2026-05-28'
+coverage:
+  scope: bc-provincial
+access: free-open
+status: active
+license: Apache-2.0
+open_source: true
+tech_stack:
+- Python
+- QGIS
+data_sources:
+- LidarBC
+tags:
+- qgis
+- lidarbc
+- plugin
+- british-columbia
+last_verified: '2026-12-28'
+verification:
+  method: github-api
+  confidence: high
+  notes: Verified via GitHub API.
+provenance:
+  discovered_via: github
+  added_by: antigravity-agent
+  added_date: '2026-12-28'

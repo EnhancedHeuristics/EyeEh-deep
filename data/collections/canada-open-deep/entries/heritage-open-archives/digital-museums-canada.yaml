@@ -1,0 +1,28 @@
+id: digital-museums-canada
+name: Digital Museums Canada
+category: heritage-open-archives
+entry_type:
+  - platform
+  - archive
+url: https://www.digitalmuseums.ca/
+summary: Online investment program managed by the Canadian Museum of History showcasing bilingual digital exhibitions, community stories, and heritage projects produced with museums and heritage organizations across Canada.
+creators:
+  - Canadian Museum of History
+coverage:
+  scope: pan-canadian
+access: free-open
+status: active
+tags:
+  - digital-museums
+  - heritage
+  - exhibitions
+  - bilingual
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+  notes: Verified HTTP 200 via direct GET check.
+provenance:
+  discovered_via: web-search
+  added_by: col-national-on
+  added_date: '2026-12-28'

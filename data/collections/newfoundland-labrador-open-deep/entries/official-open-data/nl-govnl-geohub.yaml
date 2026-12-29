@@ -1,0 +1,30 @@
+id: nl-govnl-geohub
+name: Government of Newfoundland and Labrador GeoHub
+category: official-open-data
+entry_type:
+- platform
+- dataset
+url: https://geohub-govnl.hub.arcgis.com/
+summary: Provincial ArcGIS Hub platform aggregating Newfoundland and Labrador geospatial data, web maps,
+  and departmental GIS layers.
+creators:
+- Government of Newfoundland and Labrador
+coverage:
+  scope: nl-provincial
+access: free-open
+status: active
+tech_stack:
+- ArcGIS Hub
+tags:
+- geohub
+- arcgis
+- open-data
+- newfoundland
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+provenance:
+  discovered_via: open-data-portal
+  added_by: antigravity-agent
+  added_date: '2026-12-28'

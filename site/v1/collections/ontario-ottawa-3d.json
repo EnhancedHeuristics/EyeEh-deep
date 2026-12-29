@@ -1,0 +1,1098 @@
+{
+  "schema_version": 1,
+  "collection": {
+    "id": "ontario-ottawa-3d",
+    "name": "Ottawa-Gatineau & Regional Ontario 3D Index",
+    "name_fr": "Index 3D d'Ottawa-Gatineau et des régions de l'Ontario",
+    "summary": "Curated index of 3D building datasets, LiDAR-derived layers, digital twins, orthophotography indices, transit feeds, heritage districts, watershed flood portals, and interactive 3D experiences across Ottawa-Gatineau and regional Ontario outside Toronto.",
+    "summary_fr": "Répertoire organisé de bâtiments 3D, couches dérivées du LiDAR, jumeaux numériques, index orthophotographiques, données de transport collectif, secteurs patrimoniaux, portails d'inondation et expériences 3D à Ottawa-Gatineau et dans les régions de l'Ontario hors Toronto.",
+    "jurisdiction": "ON",
+    "city": "Ottawa",
+    "dimensions": [
+      "3d-spatial",
+      "geospatial-maps",
+      "civic-transit",
+      "heritage-archives",
+      "environment-climate",
+      "culture-community"
+    ],
+    "status": "active",
+    "coverage_scopes": [
+      "ottawa-gatineau-ncr",
+      "city-of-ottawa",
+      "parliament-precinct",
+      "eastern-ontario",
+      "waterloo-region",
+      "hamilton-niagara",
+      "kingston-frontenac",
+      "london-southwestern-on",
+      "ontario-provincial"
+    ],
+    "maintainer": "TitanHold / EyeEh-deep",
+    "roadmap_doc": "docs/ROADMAP.md",
+    "created_date": "2026-12-28",
+    "tags": [
+      "ottawa",
+      "gatineau",
+      "ontario",
+      "ncr",
+      "3d-models",
+      "waterloo",
+      "hamilton",
+      "kingston",
+      "london"
+    ]
+  },
+  "categories": [
+    {
+      "id": "ottawa-3d-data",
+      "name": "Ottawa-Gatineau & NCR Open 3D & GIS Data",
+      "name_fr": "Données 3D et SIG ouvertes d'Ottawa-Gatineau et de la CCN",
+      "short_name": "Ottawa & NCR Data",
+      "short_name_fr": "Données Ottawa et CCN",
+      "dimension": "geospatial-maps",
+      "description": "Official City of Ottawa 3D building models, open data portals, interactive municipal maps, and National Capital Commission geospatial hubs.",
+      "description_fr": "Modèles officiels de bâtiments 3D de la Ville d'Ottawa, portails de données ouvertes, cartes interactives et carrefour géospatial de la CCN.",
+      "order": 1
+    },
+    {
+      "id": "provincial-regional-gis",
+      "name": "Regional Ontario Imagery & Open GIS (Outside Toronto)",
+      "name_fr": "Imagerie et SIG ouverts régionaux de l'Ontario (hors Toronto)",
+      "short_name": "Regional Ontario GIS",
+      "short_name_fr": "SIG régional Ontario",
+      "dimension": "geospatial-maps",
+      "description": "Regional aerial orthophotography indices (DRAPE, SWOOP) and municipal open geospatial portals for Hamilton, Kingston, Waterloo, and London.",
+      "description_fr": "Index d'orthophotographies régionales (DRAPE, SWOOP) et portails SIG ouverts de Hamilton, Kingston, Waterloo et London.",
+      "order": 2
+    },
+    {
+      "id": "digital-twins-viewers",
+      "name": "Digital Twins, 3D Viewers & Conceptual Models",
+      "name_fr": "Jumeaux numériques, visionneuses 3D et modèles conceptuels",
+      "short_name": "Twins & Viewers",
+      "short_name_fr": "Jumeaux et visionneuses",
+      "dimension": "3d-spatial",
+      "description": "Research labs, municipal 3D zoning viewers, and downloadable downtown conceptual 3D models in Ottawa and Kitchener-Waterloo.",
+      "description_fr": "Laboratoires de recherche, visionneuses municipales de zonage 3D et modèles conceptuels 3D téléchargeables à Ottawa et Kitchener-Waterloo.",
+      "order": 3
+    },
+    {
+      "id": "transit-civic-3d",
+      "name": "Transit Feeds & 3D Civic Visualizations",
+      "name_fr": "Données de transport collectif et visualisations civiques 3D",
+      "short_name": "Transit & Civic",
+      "short_name_fr": "Transport et civique",
+      "dimension": "civic-transit",
+      "description": "Real-time GTFS feeds and MapLibre 3D transit display projects serving Ottawa and regional Ontario civic tech communities.",
+      "description_fr": "Flux GTFS en temps réel et projets de visualisation de transport 3D MapLibre desservant Ottawa et les communautés civiques de l'Ontario.",
+      "order": 4
+    },
+    {
+      "id": "heritage-conservation",
+      "name": "Heritage Districts & Architectural 3D Models",
+      "name_fr": "Secteurs patrimoniaux et modèles architecturaux 3D",
+      "short_name": "Heritage & Landmarks",
+      "short_name_fr": "Patrimoine et sites",
+      "dimension": "heritage-archives",
+      "description": "Heritage conservation district GIS layers and open 3D models of Parliament Hill and historic Ottawa landmarks.",
+      "description_fr": "Couches SIG des districts de conservation du patrimoine et modèles 3D ouverts de la Colline du Parlement et des lieux historiques d'Ottawa.",
+      "order": 5
+    },
+    {
+      "id": "watershed-flood-models",
+      "name": "Conservation Authority & Flood Hazard Mapping",
+      "name_fr": "Offices de protection de la nature et cartes d'inondation",
+      "short_name": "Watershed & Flood",
+      "short_name_fr": "Bassins et inondations",
+      "dimension": "environment-climate",
+      "description": "Regional conservation authority GIS portals and floodplain open data covering the Rideau Valley and Grand River watersheds.",
+      "description_fr": "Portails SIG et données ouvertes sur les zones inondables couvrant les bassins versants de la vallée Rideau et de la rivière Grand.",
+      "order": 6
+    },
+    {
+      "id": "community-sims-games",
+      "name": "Interactive 3D Rides, Worlds & Community Builds",
+      "name_fr": "Parcours 3D interactifs, mondes et créations communautaires",
+      "short_name": "3D Rides & Worlds",
+      "short_name_fr": "Parcours et mondes 3D",
+      "dimension": "culture-community",
+      "description": "Browser-based 3D explorations and open-source interactive experiences grounded in real Ottawa topography and street networks.",
+      "description_fr": "Explorations 3D dans le navigateur et expériences interactives libres fondées sur le relief et le réseau routier réels d'Ottawa.",
+      "order": 7
+    }
+  ],
+  "count": 20,
+  "entries": [
+    {
+      "id": "parliament-buildings-lowpoly-3d",
+      "name": "Canadian Parliament Buildings Low-Polygon 3D Models",
+      "category": "heritage-conservation",
+      "city": "Ottawa",
+      "entry_type": [
+        "mesh-model",
+        "source-code"
+      ],
+      "url": "https://github.com/davidmegginson/parliament-model",
+      "summary": "Public-domain (Unlicense) low-polygon 3D models of Canada's Parliament Buildings in Ottawa, suited for lightweight web visualization, mapping, and flight simulation scenery.",
+      "creators": [
+        "David Megginson"
+      ],
+      "last_updated": "2024-11-23",
+      "coverage": {
+        "scope": "parliament-precinct"
+      },
+      "access": "free-open",
+      "status": "static-snapshot",
+      "license": "Unlicense",
+      "open_source": true,
+      "key_metrics": "1 GitHub star",
+      "tags": [
+        "parliament",
+        "ottawa",
+        "3d-model",
+        "low-poly",
+        "public-domain"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "github-api",
+        "confidence": "high",
+        "notes": "Verified via gh api and HTTP 200 repo page."
+      },
+      "provenance": {
+        "discovered_via": "github",
+        "added_by": "col-national-on",
+        "added_date": "2026-12-28"
+      },
+      "collection": "ontario-ottawa-3d",
+      "collection_name": "Ottawa-Gatineau & Regional Ontario 3D Index",
+      "jurisdiction": "ON",
+      "category_name": "Heritage Districts & Architectural 3D Models",
+      "dimension": "heritage-archives"
+    },
+    {
+      "id": "carleton-cims-lab",
+      "name": "Carleton Immersive Media Studio (CIMS)",
+      "category": "digital-twins-viewers",
+      "city": "Ottawa",
+      "entry_type": [
+        "platform",
+        "research-paper",
+        "digital-twin"
+      ],
+      "url": "https://cims.carleton.ca/",
+      "repo_url": "https://github.com/cimslab",
+      "summary": "Carleton University research lab specializing in digital twin development, heritage BIM, laser scanning, and photogrammetry across Canada's Parliamentary Precinct and the National Capital Region.",
+      "creators": [
+        "Carleton Immersive Media Studio (CIMS), Carleton University"
+      ],
+      "coverage": {
+        "scope": "ottawa-gatineau-ncr"
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "cims",
+        "carleton",
+        "digital-twin",
+        "bim",
+        "heritage",
+        "ottawa"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "Verified HTTP 200 on cims.carleton.ca and github.com/cimslab."
+      },
+      "provenance": {
+        "discovered_via": "academic",
+        "added_by": "col-national-on",
+        "added_date": "2026-12-28"
+      },
+      "collection": "ontario-ottawa-3d",
+      "collection_name": "Ottawa-Gatineau & Regional Ontario 3D Index",
+      "jurisdiction": "ON",
+      "category_name": "Digital Twins, 3D Viewers & Conceptual Models",
+      "dimension": "3d-spatial"
+    },
+    {
+      "id": "kitchener-downtown-3d-model",
+      "name": "City of Kitchener - Downtown 3D Conceptual Models (SketchUp)",
+      "category": "digital-twins-viewers",
+      "city": "Kitchener",
+      "entry_type": [
+        "mesh-model",
+        "dataset"
+      ],
+      "url": "https://open-kitchenergis.opendata.arcgis.com/datasets/c53d244d99c04df2a0c6177f066bbd6a/about",
+      "related_urls": [
+        {
+          "label": "Francis to Ontario (2016)",
+          "url": "https://open-kitchenergis.opendata.arcgis.com/datasets/bfa2ec36469f40b98a35c4b806250a69/about"
+        },
+        {
+          "label": "Frederick to Cedar (2016)",
+          "url": "https://open-kitchenergis.opendata.arcgis.com/datasets/906b3aaa839f438eb3e8c84e68ed51f1/about"
+        },
+        {
+          "label": "Direct SKP Download (Ontario to Frederick)",
+          "url": "https://app2.kitchener.ca/appdocs/opendata/staticdatasets/Kitchener_Downtown_Ontario_to_Frederick_2016.skp"
+        }
+      ],
+      "summary": "Static 2016 SketchUp (.skp) 3D conceptual massing models of Downtown Kitchener published as open data by the City of Kitchener across three contiguous corridor blocks.",
+      "creators": [
+        "City of Kitchener"
+      ],
+      "year_published": 2016,
+      "coverage": {
+        "scope": "waterloo-region"
+      },
+      "access": "free-open",
+      "status": "static-snapshot",
+      "formats": [
+        "SKP"
+      ],
+      "tags": [
+        "kitchener",
+        "3d-model",
+        "sketchup",
+        "downtown",
+        "open-data"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "Verified HTTP 200 on all three Hub dataset pages and direct SKP file."
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "col-national-on",
+        "added_date": "2026-12-28"
+      },
+      "collection": "ontario-ottawa-3d",
+      "collection_name": "Ottawa-Gatineau & Regional Ontario 3D Index",
+      "jurisdiction": "ON",
+      "category_name": "Digital Twins, 3D Viewers & Conceptual Models",
+      "dimension": "3d-spatial"
+    },
+    {
+      "id": "london-contours-open-data",
+      "name": "City of London - Topographic Contours",
+      "category": "provincial-regional-gis",
+      "city": "London",
+      "entry_type": [
+        "dataset"
+      ],
+      "url": "https://opendata.london.ca/datasets/e94699181fda47828351025f4c90d006/about",
+      "related_urls": [
+        {
+          "label": "City of London Open Data Portal",
+          "url": "https://opendata.london.ca/"
+        }
+      ],
+      "summary": "Topographic elevation contour vector layer published by the City of London, Ontario via its ArcGIS Hub open data portal for terrain mapping and surface modelling.",
+      "creators": [
+        "City of London, Ontario"
+      ],
+      "coverage": {
+        "scope": "london-southwestern-on"
+      },
+      "access": "free-open",
+      "status": "active",
+      "formats": [
+        "MapServer"
+      ],
+      "tags": [
+        "london-ontario",
+        "contours",
+        "elevation",
+        "topography",
+        "gis"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "Verified HTTP 200 on dataset page and portal."
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "col-national-on",
+        "added_date": "2026-12-28"
+      },
+      "collection": "ontario-ottawa-3d",
+      "collection_name": "Ottawa-Gatineau & Regional Ontario 3D Index",
+      "jurisdiction": "ON",
+      "category_name": "Regional Ontario Imagery & Open GIS (Outside Toronto)",
+      "dimension": "geospatial-maps"
+    },
+    {
+      "id": "city-of-ottawa-3d-buildings-lod1",
+      "name": "City of Ottawa - 3D Buildings LOD1",
+      "category": "ottawa-3d-data",
+      "city": "Ottawa",
+      "entry_type": [
+        "dataset",
+        "digital-twin",
+        "mesh-model"
+      ],
+      "url": "https://open.ottawa.ca/datasets/ottawa::3d-buildings-lod1/about",
+      "summary": "Official simplified Level of Detail 1 (LOD1) 3D building dataset covering structures across Ottawa with ground footprints exceeding 10 square metres, generated from footprint envelopes and LiDAR-derived heights.",
+      "creators": [
+        "City of Ottawa"
+      ],
+      "coverage": {
+        "scope": "city-of-ottawa"
+      },
+      "access": "free-open",
+      "status": "active",
+      "formats": [
+        "FeatureServer",
+        "Shapefile",
+        "GeoJSON",
+        "CSV",
+        "KML"
+      ],
+      "tags": [
+        "ottawa",
+        "3d-buildings",
+        "lod1",
+        "lidar",
+        "digital-twin"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "Verified HTTP 200 on Open Ottawa dataset page."
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "col-national-on",
+        "added_date": "2026-12-28"
+      },
+      "collection": "ontario-ottawa-3d",
+      "collection_name": "Ottawa-Gatineau & Regional Ontario 3D Index",
+      "jurisdiction": "ON",
+      "category_name": "Ottawa-Gatineau & NCR Open 3D & GIS Data",
+      "dimension": "geospatial-maps"
+    },
+    {
+      "id": "ottawa-heritage-conservation-districts",
+      "name": "City of Ottawa - Heritage Conservation Districts (Part V)",
+      "category": "heritage-conservation",
+      "city": "Ottawa",
+      "entry_type": [
+        "dataset"
+      ],
+      "url": "https://open.ottawa.ca/datasets/3ef851c23a1c4e92b461dd27571a2fd8/about",
+      "summary": "Geospatial polygon layer mapping designated Part V Heritage Conservation Districts across the City of Ottawa for historic urban analysis and 3D planning context overlays.",
+      "creators": [
+        "City of Ottawa"
+      ],
+      "coverage": {
+        "scope": "city-of-ottawa"
+      },
+      "access": "free-open",
+      "status": "active",
+      "formats": [
+        "MapServer"
+      ],
+      "tags": [
+        "ottawa",
+        "heritage",
+        "conservation-districts",
+        "gis",
+        "planning"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "Verified HTTP 200 on Open Ottawa dataset page."
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "col-national-on",
+        "added_date": "2026-12-28"
+      },
+      "collection": "ontario-ottawa-3d",
+      "collection_name": "Ottawa-Gatineau & Regional Ontario 3D Index",
+      "jurisdiction": "ON",
+      "category_name": "Heritage Districts & Architectural 3D Models",
+      "dimension": "heritage-archives"
+    },
+    {
+      "id": "ottawa-zoning-3d-map",
+      "name": "City of Ottawa - Zoning By-law Interactive Map",
+      "category": "digital-twins-viewers",
+      "city": "Ottawa",
+      "entry_type": [
+        "web-app",
+        "digital-twin"
+      ],
+      "url": "https://ottawa.ca/en/planning-development-and-construction/maps-and-zoning/zoning-law-interactive-map",
+      "summary": "Official interactive planning and zoning map portal from the City of Ottawa supporting public review of zoning rules and built-form context across the municipality.",
+      "creators": [
+        "City of Ottawa"
+      ],
+      "coverage": {
+        "scope": "city-of-ottawa"
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "ottawa",
+        "zoning",
+        "planning",
+        "interactive-map",
+        "3d"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "Verified HTTP 200 via direct GET check."
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "col-national-on",
+        "added_date": "2026-12-28"
+      },
+      "collection": "ontario-ottawa-3d",
+      "collection_name": "Ottawa-Gatineau & Regional Ontario 3D Index",
+      "jurisdiction": "ON",
+      "category_name": "Digital Twins, 3D Viewers & Conceptual Models",
+      "dimension": "3d-spatial"
+    },
+    {
+      "id": "waterloo-buildings-open-data",
+      "name": "City of Waterloo - Building Footprints",
+      "category": "provincial-regional-gis",
+      "city": "Waterloo",
+      "entry_type": [
+        "dataset"
+      ],
+      "url": "https://data.waterloo.ca/datasets/f32d5f6f5fb54ced93ee47eb468bcc59/about",
+      "related_urls": [
+        {
+          "label": "Region of Waterloo Open Data Portal",
+          "url": "https://rowopendata-rmw.opendata.arcgis.com/"
+        }
+      ],
+      "summary": "Municipal building footprint feature service published on the City of Waterloo Open Data portal, complemented by regional framework GIS layers from the Region of Waterloo.",
+      "creators": [
+        "City of Waterloo"
+      ],
+      "coverage": {
+        "scope": "waterloo-region"
+      },
+      "access": "free-open",
+      "status": "active",
+      "formats": [
+        "FeatureServer"
+      ],
+      "tags": [
+        "waterloo",
+        "buildings",
+        "footprints",
+        "gis",
+        "open-data"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "Verified HTTP 200 on Waterloo dataset page and Region of Waterloo portal."
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "col-national-on",
+        "added_date": "2026-12-28"
+      },
+      "collection": "ontario-ottawa-3d",
+      "collection_name": "Ottawa-Gatineau & Regional Ontario 3D Index",
+      "jurisdiction": "ON",
+      "category_name": "Regional Ontario Imagery & Open GIS (Outside Toronto)",
+      "dimension": "geospatial-maps"
+    },
+    {
+      "id": "geoottawa-interactive-map",
+      "name": "geoOttawa Interactive Map",
+      "category": "ottawa-3d-data",
+      "city": "Ottawa",
+      "entry_type": [
+        "web-app",
+        "platform"
+      ],
+      "url": "https://maps.ottawa.ca/geoottawa/",
+      "summary": "City of Ottawa's public interactive web mapping viewer offering property lookup, historical and current aerial imagery, zoning overlays, and municipal infrastructure layers.",
+      "creators": [
+        "City of Ottawa"
+      ],
+      "coverage": {
+        "scope": "city-of-ottawa"
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "ottawa",
+        "geoottawa",
+        "interactive-map",
+        "aerial-imagery",
+        "zoning"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "Verified HTTP 200 on maps.ottawa.ca/geoottawa/."
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "col-national-on",
+        "added_date": "2026-12-28"
+      },
+      "collection": "ontario-ottawa-3d",
+      "collection_name": "Ottawa-Gatineau & Regional Ontario 3D Index",
+      "jurisdiction": "ON",
+      "category_name": "Ottawa-Gatineau & NCR Open 3D & GIS Data",
+      "dimension": "geospatial-maps"
+    },
+    {
+      "id": "grca-grin-flood-data",
+      "name": "Grand River Conservation Authority (GRCA) - GRIN Open Data",
+      "category": "watershed-flood-models",
+      "city": "Grand River Watershed",
+      "entry_type": [
+        "platform",
+        "dataset"
+      ],
+      "url": "https://data.grandriver.ca/",
+      "summary": "Grand River Information Network (GRIN) open geospatial catalogue providing regulatory floodplains, flood zones, and watershed datasets covering Waterloo Region, Kitchener, Guelph, and Brantford.",
+      "creators": [
+        "Grand River Conservation Authority (GRCA)"
+      ],
+      "coverage": {
+        "scope": "waterloo-region"
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "grca",
+        "grin",
+        "floodplain",
+        "waterloo",
+        "hydrology"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "Verified HTTP 200 on data.grandriver.ca."
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "col-national-on",
+        "added_date": "2026-12-28"
+      },
+      "collection": "ontario-ottawa-3d",
+      "collection_name": "Ottawa-Gatineau & Regional Ontario 3D Index",
+      "jurisdiction": "ON",
+      "category_name": "Conservation Authority & Flood Hazard Mapping",
+      "dimension": "environment-climate"
+    },
+    {
+      "id": "ncc-capital-region-hub",
+      "name": "National Capital Commission (NCC) Open Data Hub",
+      "category": "ottawa-3d-data",
+      "city": "Ottawa-Gatineau",
+      "entry_type": [
+        "platform",
+        "dataset"
+      ],
+      "url": "https://ccn-hub-ncc-ccn.hub.arcgis.com/",
+      "related_urls": [
+        {
+          "label": "National Capital Commission",
+          "url": "https://ncc-ccn.gc.ca/"
+        },
+        {
+          "label": "NCC Capital Core Boundary (2025)",
+          "url": "https://ccn-hub-ncc-ccn.hub.arcgis.com/datasets/a161bd94334b486e88b8c05e76e68272/about"
+        }
+      ],
+      "summary": "Bilingual ArcGIS Hub portal of the National Capital Commission hosting spatial data across Ottawa and Gatineau, including core boundaries, urban land designations, ecosystem services, and trail networks.",
+      "creators": [
+        "National Capital Commission (NCC / CCN)"
+      ],
+      "coverage": {
+        "scope": "ottawa-gatineau-ncr"
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "ncc",
+        "ccn",
+        "ottawa-gatineau",
+        "ncr",
+        "open-data"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "Verified HTTP 200 on CCN Hub and Capital Core Boundary dataset page."
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "col-national-on",
+        "added_date": "2026-12-28"
+      },
+      "collection": "ontario-ottawa-3d",
+      "collection_name": "Ottawa-Gatineau & Regional Ontario 3D Index",
+      "jurisdiction": "ON",
+      "category_name": "Ottawa-Gatineau & NCR Open 3D & GIS Data",
+      "dimension": "geospatial-maps"
+    },
+    {
+      "id": "oc-transpo-developer-gtfs",
+      "name": "OC Transpo Developer Portal (GTFS & GTFS-RT)",
+      "category": "transit-civic-3d",
+      "city": "Ottawa",
+      "entry_type": [
+        "api-tiles",
+        "platform",
+        "dataset"
+      ],
+      "url": "https://www.octranspo.com/en/plan-your-trip/travel-tools/developers/",
+      "summary": "Official developer hub for Ottawa's transit agency providing static GTFS schedules and real-time GTFS-RT vehicle positions and trip updates to power live maps and 3D transit visualizers.",
+      "creators": [
+        "OC Transpo / City of Ottawa"
+      ],
+      "coverage": {
+        "scope": "city-of-ottawa"
+      },
+      "access": "free-account",
+      "status": "active",
+      "formats": [
+        "GTFS",
+        "GTFS-RT",
+        "JSON",
+        "Protobuf"
+      ],
+      "tags": [
+        "ottawa",
+        "oc-transpo",
+        "gtfs",
+        "gtfs-rt",
+        "transit"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "Verified HTTP 200 on OC Transpo developers page."
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "col-national-on",
+        "added_date": "2026-12-28"
+      },
+      "notes": "API subscription key required for GTFS-RT access.",
+      "collection": "ontario-ottawa-3d",
+      "collection_name": "Ottawa-Gatineau & Regional Ontario 3D Index",
+      "jurisdiction": "ON",
+      "category_name": "Transit Feeds & 3D Civic Visualizations",
+      "dimension": "civic-transit"
+    },
+    {
+      "id": "ontario-drape-2024-index",
+      "name": "Ontario DRAPE 2024 Orthophotography (1 km Index)",
+      "category": "provincial-regional-gis",
+      "city": "Eastern Ontario",
+      "entry_type": [
+        "dataset"
+      ],
+      "url": "https://geohub.lio.gov.on.ca/datasets/d49b109033394c3fb880061f78ec7e5b/about",
+      "summary": "Digital Raster Acquisition Project Eastern Ontario (DRAPE) 2024 tile index on Ontario GeoHub, supporting discovery of leaf-off aerial orthophotography covering Ottawa and Eastern Ontario municipalities.",
+      "creators": [
+        "Government of Ontario - Geospatial Ontario / LIO"
+      ],
+      "coverage": {
+        "scope": "eastern-ontario"
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "ontario",
+        "drape",
+        "orthophotography",
+        "eastern-ontario",
+        "geohub"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "Verified via Ontario GeoHub OGC Search API and HTTP 200 dataset page."
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "col-national-on",
+        "added_date": "2026-12-28"
+      },
+      "collection": "ontario-ottawa-3d",
+      "collection_name": "Ottawa-Gatineau & Regional Ontario 3D Index",
+      "jurisdiction": "ON",
+      "category_name": "Regional Ontario Imagery & Open GIS (Outside Toronto)",
+      "dimension": "geospatial-maps"
+    },
+    {
+      "id": "ontario-swoop-2025-index",
+      "name": "Ontario SWOOP 2025 Orthophotography (1 km Index)",
+      "category": "provincial-regional-gis",
+      "city": "Southwestern Ontario",
+      "entry_type": [
+        "dataset"
+      ],
+      "url": "https://geohub.lio.gov.on.ca/datasets/2235d025068245148dd7b5a5956e4f53/about",
+      "related_urls": [
+        {
+          "label": "SWOOP 2020 - 1 km Index",
+          "url": "https://geohub.lio.gov.on.ca/datasets/7d485abcd5fd4949b1d7aff7024b1f50/about"
+        }
+      ],
+      "summary": "South Western Ontario Orthophotography Project (SWOOP) 2025 1 km tile index on Ontario GeoHub, enabling discovery of high-resolution leaf-off imagery across Southwestern Ontario outside the GTA.",
+      "creators": [
+        "Government of Ontario - Geospatial Ontario / LIO"
+      ],
+      "coverage": {
+        "scope": "london-southwestern-on"
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "ontario",
+        "swoop",
+        "orthophotography",
+        "southwestern-ontario",
+        "geohub"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "Verified via Ontario GeoHub OGC Search API and HTTP 200 on 2025 and 2020 pages."
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "col-national-on",
+        "added_date": "2026-12-28"
+      },
+      "collection": "ontario-ottawa-3d",
+      "collection_name": "Ottawa-Gatineau & Regional Ontario 3D Index",
+      "jurisdiction": "ON",
+      "category_name": "Regional Ontario Imagery & Open GIS (Outside Toronto)",
+      "dimension": "geospatial-maps"
+    },
+    {
+      "id": "open-data-kingston",
+      "name": "Open Data Kingston",
+      "category": "provincial-regional-gis",
+      "city": "Kingston",
+      "entry_type": [
+        "platform",
+        "dataset"
+      ],
+      "url": "https://opendatakingston.cityofkingston.ca/",
+      "related_urls": [
+        {
+          "label": "Kingston Buildings Dataset",
+          "url": "https://opendatakingston.cityofkingston.ca/datasets/4c2e77dc07614be39db165eeedcad584/about"
+        }
+      ],
+      "summary": "City of Kingston's ArcGIS Hub open data portal publishing building footprints, UNESCO and heritage property boundaries, historic monuments, and municipal GIS layers.",
+      "creators": [
+        "City of Kingston"
+      ],
+      "coverage": {
+        "scope": "kingston-frontenac"
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "kingston",
+        "open-data",
+        "buildings",
+        "heritage",
+        "gis"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "Verified HTTP 200 on portal and Buildings dataset page."
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "col-national-on",
+        "added_date": "2026-12-28"
+      },
+      "collection": "ontario-ottawa-3d",
+      "collection_name": "Ottawa-Gatineau & Regional Ontario 3D Index",
+      "jurisdiction": "ON",
+      "category_name": "Regional Ontario Imagery & Open GIS (Outside Toronto)",
+      "dimension": "geospatial-maps"
+    },
+    {
+      "id": "open-hamilton-portal",
+      "name": "Open Hamilton Data Portal",
+      "category": "provincial-regional-gis",
+      "city": "Hamilton",
+      "entry_type": [
+        "platform",
+        "dataset"
+      ],
+      "url": "https://open.hamilton.ca/",
+      "related_urls": [
+        {
+          "label": "City of Hamilton Open Data Overview",
+          "url": "https://www.hamilton.ca/city-council/data-maps/open-data"
+        }
+      ],
+      "summary": "Official open data catalogue for the City of Hamilton providing spatial infrastructure layers, building footprints, transit, and municipal GIS web services.",
+      "creators": [
+        "City of Hamilton"
+      ],
+      "coverage": {
+        "scope": "hamilton-niagara"
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "hamilton",
+        "open-data",
+        "gis",
+        "municipal"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "Verified HTTP 200 on open.hamilton.ca and hamilton.ca open data page."
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "col-national-on",
+        "added_date": "2026-12-28"
+      },
+      "collection": "ontario-ottawa-3d",
+      "collection_name": "Ottawa-Gatineau & Regional Ontario 3D Index",
+      "jurisdiction": "ON",
+      "category_name": "Regional Ontario Imagery & Open GIS (Outside Toronto)",
+      "dimension": "geospatial-maps"
+    },
+    {
+      "id": "open-ottawa-portal",
+      "name": "Open Ottawa Data Portal",
+      "category": "ottawa-3d-data",
+      "city": "Ottawa",
+      "entry_type": [
+        "platform",
+        "dataset"
+      ],
+      "url": "https://open.ottawa.ca/",
+      "related_urls": [
+        {
+          "label": "About Open Data (City of Ottawa)",
+          "url": "https://ottawa.ca/en/city-hall/open-transparent-and-accountable-government/open-data/about-open-data"
+        }
+      ],
+      "summary": "Official ArcGIS Hub open data portal for the City of Ottawa providing building footprints, 3D layers, tree canopy cover, zoning, heritage boundaries, and municipal GIS downloads.",
+      "creators": [
+        "City of Ottawa"
+      ],
+      "coverage": {
+        "scope": "city-of-ottawa"
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "ottawa",
+        "open-data",
+        "gis",
+        "arcgis-hub"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "Verified HTTP 200 on open.ottawa.ca and ottawa.ca docs."
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "col-national-on",
+        "added_date": "2026-12-28"
+      },
+      "collection": "ontario-ottawa-3d",
+      "collection_name": "Ottawa-Gatineau & Regional Ontario 3D Index",
+      "jurisdiction": "ON",
+      "category_name": "Ottawa-Gatineau & NCR Open 3D & GIS Data",
+      "dimension": "geospatial-maps"
+    },
+    {
+      "id": "ottawa-3d-transit-maplibre",
+      "name": "Ottawa 3D Transit (MapLibre Realtime Display)",
+      "category": "transit-civic-3d",
+      "city": "Ottawa",
+      "entry_type": [
+        "source-code",
+        "web-app"
+      ],
+      "url": "https://github.com/timbt/ottawa-3d-transit",
+      "summary": "Open-source TypeScript application built with Next.js and MapLibre for rendering real-time Ottawa transit positions on a 3D map interface.",
+      "creators": [
+        "timbt"
+      ],
+      "last_updated": "2026-09-12",
+      "coverage": {
+        "scope": "city-of-ottawa"
+      },
+      "access": "source-build-only",
+      "status": "research-prototype",
+      "open_source": true,
+      "tech_stack": [
+        "TypeScript",
+        "Next.js",
+        "MapLibre"
+      ],
+      "tags": [
+        "ottawa",
+        "transit",
+        "maplibre",
+        "3d",
+        "realtime"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "github-api",
+        "confidence": "high",
+        "notes": "Verified via gh api and HTTP 200 repo page."
+      },
+      "provenance": {
+        "discovered_via": "github",
+        "added_by": "col-national-on",
+        "added_date": "2026-12-28"
+      },
+      "collection": "ontario-ottawa-3d",
+      "collection_name": "Ottawa-Gatineau & Regional Ontario 3D Index",
+      "jurisdiction": "ON",
+      "category_name": "Transit Feeds & 3D Civic Visualizations",
+      "dimension": "civic-transit"
+    },
+    {
+      "id": "pedal-ottawa-3d",
+      "name": "Pedal Ottawa 3D",
+      "category": "community-sims-games",
+      "city": "Ottawa",
+      "entry_type": [
+        "web-app",
+        "simulation",
+        "source-code"
+      ],
+      "url": "https://etienne-lefebvre.github.io/pedal-ottawa-3d/",
+      "repo_url": "https://github.com/Etienne-Lefebvre/pedal-ottawa-3d",
+      "summary": "MIT-licensed browser-based 3D bike ride simulation through central Ottawa rendered at 1:1 scale over real terrain relief.",
+      "creators": [
+        "Etienne Lefebvre"
+      ],
+      "coverage": {
+        "scope": "city-of-ottawa"
+      },
+      "access": "free-open",
+      "status": "active",
+      "license": "MIT",
+      "open_source": true,
+      "tech_stack": [
+        "JavaScript"
+      ],
+      "tags": [
+        "ottawa",
+        "3d",
+        "simulation",
+        "cycling",
+        "relief"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "github-api",
+        "confidence": "high",
+        "notes": "Verified via gh api and HTTP 200 on both live demo and GitHub repo."
+      },
+      "provenance": {
+        "discovered_via": "github",
+        "added_by": "col-national-on",
+        "added_date": "2026-12-28"
+      },
+      "collection": "ontario-ottawa-3d",
+      "collection_name": "Ottawa-Gatineau & Regional Ontario 3D Index",
+      "jurisdiction": "ON",
+      "category_name": "Interactive 3D Rides, Worlds & Community Builds",
+      "dimension": "culture-community"
+    },
+    {
+      "id": "rvca-gis-flood-geoportal",
+      "name": "Rideau Valley Conservation Authority (RVCA) GIS & Flood Portal",
+      "category": "watershed-flood-models",
+      "city": "Rideau Valley",
+      "entry_type": [
+        "web-app",
+        "platform",
+        "dataset"
+      ],
+      "url": "https://gis.rvca.ca/",
+      "related_urls": [
+        {
+          "label": "Rideau Valley Conservation Authority",
+          "url": "https://www.rvca.ca/"
+        }
+      ],
+      "summary": "Interactive GIS portal and open spatial services covering the Rideau Valley watershed around Ottawa, including flood-risk layers, regulated boundaries, and hazard mapping.",
+      "creators": [
+        "Rideau Valley Conservation Authority (RVCA)"
+      ],
+      "coverage": {
+        "scope": "eastern-ontario"
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "rvca",
+        "floodplain",
+        "watershed",
+        "eastern-ontario",
+        "gis"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "Verified HTTP 200 on gis.rvca.ca and rvca.ca."
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "col-national-on",
+        "added_date": "2026-12-28"
+      },
+      "collection": "ontario-ottawa-3d",
+      "collection_name": "Ottawa-Gatineau & Regional Ontario 3D Index",
+      "jurisdiction": "ON",
+      "category_name": "Conservation Authority & Flood Hazard Mapping",
+      "dimension": "environment-climate"
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+id: geoottawa-interactive-map
+name: geoOttawa Interactive Map
+category: ottawa-3d-data
+city: Ottawa
+entry_type:
+  - web-app
+  - platform
+url: https://maps.ottawa.ca/geoottawa/
+summary: City of Ottawa's public interactive web mapping viewer offering property lookup, historical and current aerial imagery, zoning overlays, and municipal infrastructure layers.
+creators:
+  - City of Ottawa
+coverage:
+  scope: city-of-ottawa
+access: free-open
+status: active
+tags:
+  - ottawa
+  - geoottawa
+  - interactive-map
+  - aerial-imagery
+  - zoning
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+  notes: Verified HTTP 200 on maps.ottawa.ca/geoottawa/.
+provenance:
+  discovered_via: open-data-portal
+  added_by: col-national-on
+  added_date: '2026-12-28'

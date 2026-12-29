@@ -1,0 +1,30 @@
+id: ottawa-zoning-3d-map
+name: City of Ottawa - Zoning By-law Interactive Map
+category: digital-twins-viewers
+city: Ottawa
+entry_type:
+  - web-app
+  - digital-twin
+url: https://ottawa.ca/en/planning-development-and-construction/maps-and-zoning/zoning-law-interactive-map
+summary: Official interactive planning and zoning map portal from the City of Ottawa supporting public review of zoning rules and built-form context across the municipality.
+creators:
+  - City of Ottawa
+coverage:
+  scope: city-of-ottawa
+access: free-open
+status: active
+tags:
+  - ottawa
+  - zoning
+  - planning
+  - interactive-map
+  - 3d
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+  notes: Verified HTTP 200 via direct GET check.
+provenance:
+  discovered_via: open-data-portal
+  added_by: col-national-on
+  added_date: '2026-12-28'

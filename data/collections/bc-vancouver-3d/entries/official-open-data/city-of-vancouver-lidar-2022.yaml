@@ -1,0 +1,38 @@
+id: city-of-vancouver-lidar-2022
+name: City of Vancouver LiDAR 2022
+category: official-open-data
+entry_type:
+- dataset
+- point-cloud
+url: https://opendata.vancouver.ca/explore/assets/lidar-2022/
+summary: Classified aerial LiDAR 3D point cloud covering the City of Vancouver and UBC Endowment Lands,
+  acquired in September 2022. Points are tiled in grid cells and classified into bare earth, vegetation,
+  water, buildings, and other structures.
+creators:
+- City of Vancouver
+year_published: 2022
+last_updated: '2023-04-18'
+coverage:
+  scope: city-of-vancouver
+  area_notes: Covers Vancouver and UBC Endowment Lands (approx. 134 km²).
+access: free-open
+status: active
+license: Open Government Licence - Vancouver
+formats:
+- LAS
+- ZIP
+key_metrics: 181 tiled records; ~49 points/m² mean density; 0.081 m vertical accuracy (95% confidence)
+tags:
+- lidar
+- point-cloud
+- vancouver
+- open-data
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+  notes: Verified via City of Vancouver Open Data v2.1 API and HTTP 200 page check.
+provenance:
+  discovered_via: open-data-portal
+  added_by: antigravity-agent
+  added_date: '2026-12-28'

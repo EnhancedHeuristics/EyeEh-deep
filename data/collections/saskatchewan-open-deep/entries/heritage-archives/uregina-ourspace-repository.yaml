@@ -1,0 +1,29 @@
+id: uregina-ourspace-repository
+name: University of Regina oURspace Repository
+category: heritage-archives
+entry_type:
+  - archive
+  - research-paper
+url: https://uregina.scholaris.ca/
+summary: Open institutional digital repository preserving University of Regina theses, research publications, historical reports, and scholarly collections.
+creators:
+  - University of Regina Library
+coverage:
+  scope: saskatchewan-provincial
+access: free-open
+status: active
+tags:
+  - uregina
+  - regina
+  - repository
+  - open-access
+  - archives
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+  notes: Verified HTTP 200 redirect from ourspace.uregina.ca to uregina.scholaris.ca.
+provenance:
+  discovered_via: academic
+  added_by: col-prairies
+  added_date: '2026-12-28'

@@ -1,0 +1,36 @@
+id: mrnf-referentiel-quebecois-batiments
+name: MRNF — Référentiel québécois sur les bâtiments
+category: official-open-data
+entry_type:
+- dataset
+url: https://www.donneesquebec.ca/recherche/dataset/referentiel_bati
+summary: Province-wide Québec building footprint reference dataset published by the Ministère des Ressources naturelles et des Forêts (MRNF) in FGDB, GeoPackage, and WMS formats.
+creators:
+- Ministère des Ressources naturelles et des Forêts (MRNF)
+last_updated: "2026-11-30"
+coverage:
+  scope: quebec-provincial
+access: free-open
+status: active
+license: CC-BY-4.0
+formats:
+- FGDB
+- GPKG
+- WMS
+- HTML
+- PDF
+key_metrics: 5 resource files on Données Québec; metadata updated 2026-11-30.
+tags:
+- quebec
+- mrnf
+- buildings
+- footprints
+- wms
+last_verified: "2026-12-28"
+verification:
+  method: fetched-page
+  confidence: high
+provenance:
+  discovered_via: open-data-portal
+  added_by: antigravity-agent
+  added_date: "2026-12-28"

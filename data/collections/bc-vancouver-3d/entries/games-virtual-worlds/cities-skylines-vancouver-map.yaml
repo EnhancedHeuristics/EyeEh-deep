@@ -1,0 +1,28 @@
+id: cities-skylines-vancouver-map
+name: 'Cities: Skylines — Vancouver, BC, Canada (V2)'
+category: games-virtual-worlds
+entry_type:
+- game-world
+url: https://steamcommunity.com/sharedfiles/filedetails/?id=416784906
+summary: 'Popular Steam Workshop map recreating Vancouver''s coastlines, Burrard Inlet, Fraser River arms,
+  and Lower Mainland terrain for Cities: Skylines.'
+creators:
+- rdnazar
+coverage:
+  scope: lower-mainland
+access: free-open
+status: active
+tags:
+- cities-skylines
+- steam-workshop
+- vancouver
+- heightmap
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+  notes: HTTP 200 verified; title Steam Workshop::Vancouver, BC, Canada (V2).
+provenance:
+  discovered_via: web-search
+  added_by: antigravity-agent
+  added_date: '2026-12-28'

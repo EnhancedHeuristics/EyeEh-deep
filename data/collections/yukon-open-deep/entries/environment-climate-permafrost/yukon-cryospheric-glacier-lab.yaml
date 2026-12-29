@@ -1,0 +1,31 @@
+id: yukon-cryospheric-glacier-lab
+name: Laboratory for Cryospheric Research (Glacier & Permafrost Data)
+category: environment-climate-permafrost
+entry_type:
+- dataset
+- research-paper
+url: https://cryospheric.org/
+summary: University of Ottawa research group portal sharing publications, meteorological data, and field
+  monitoring records from cryospheric studies including the Kaskawulsh Glacier region in Kluane.
+creators:
+- University of Ottawa — Laboratory for Cryospheric Research
+coverage:
+  scope: kluane-region
+  area_notes: Kluane National Park / Kaskawulsh Glacier and northern cryospheric research sites.
+access: free-open
+status: active
+tags:
+- yukon
+- glaciers
+- kluane
+- cryosphere
+- research
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+  notes: HTTP 200 confirmed directly on cryospheric.org.
+provenance:
+  discovered_via: web-search
+  added_by: col-north-agent
+  added_date: '2026-12-28'

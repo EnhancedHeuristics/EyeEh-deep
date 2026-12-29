@@ -1,0 +1,31 @@
+id: nunavut-map-viewer-cirnac
+name: Nunavut Map Viewer (CIRNAC)
+category: interactive-web-maps
+entry_type:
+- web-app
+- platform
+url: https://services.aadnc-aandc.gc.ca/nms2-scn/gv/index.html
+summary: Bilingual interactive federal map viewer hosted by Crown-Indigenous Relations and Northern Affairs
+  Canada providing spatial visualization for Nunavut land, environment, and northern affairs layers.
+creators:
+- Crown-Indigenous Relations and Northern Affairs Canada
+coverage:
+  scope: nunavut-territorial
+  area_notes: Territory-wide federal and northern administrative map layers.
+access: free-open
+status: active
+tags:
+- nunavut
+- web-map
+- cirnac
+- federal
+- gis
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+  notes: HTTP 200 confirmed directly on services.aadnc-aandc.gc.ca.
+provenance:
+  discovered_via: web-search
+  added_by: col-north-agent
+  added_date: '2026-12-28'

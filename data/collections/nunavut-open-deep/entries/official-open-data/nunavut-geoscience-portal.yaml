@@ -1,0 +1,31 @@
+id: nunavut-geoscience-portal
+name: Nunavut Geoscience Portal (NUMIN & CNGO Series)
+category: official-open-data
+entry_type:
+- platform
+- dataset
+url: https://nunavutgeoscience.ca/en/
+summary: Multilingual geoscience portal offering the NUMIN mineral occurrence gateway, showings, CNGO
+  Geoscience Data Series, Open File Map Series, and Nunavut Mineral Project Inventory.
+creators:
+- Canada-Nunavut Geoscience Office
+coverage:
+  scope: nunavut-territorial
+  area_notes: Territory-wide bedrock, surficial geology, and mineral data.
+access: free-open
+status: active
+tags:
+- nunavut
+- geoscience
+- geology
+- cngo
+- maps
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+  notes: HTTP 200 confirmed directly on nunavutgeoscience.ca/en/.
+provenance:
+  discovered_via: web-search
+  added_by: col-north-agent
+  added_date: '2026-12-28'

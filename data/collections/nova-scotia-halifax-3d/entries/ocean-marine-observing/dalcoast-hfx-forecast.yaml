@@ -1,0 +1,31 @@
+id: dalcoast-hfx-forecast
+name: DalCoast-HFX Coastal Ocean Forecast System
+category: ocean-marine-observing
+entry_type:
+- simulation
+- web-app
+- research-paper
+url: https://extrememarine.ocean.dal.ca/dalcoast/
+summary: Prototype operational coastal ocean forecast system developed at Dalhousie University modelling
+  physical ocean conditions in Halifax Harbour and surrounding waters.
+creators:
+- Dalhousie University — Department of Oceanography
+coverage:
+  scope: halifax-harbour
+  area_notes: Halifax Harbour and adjacent Scotian Shelf approaches.
+access: free-open
+status: active
+tags:
+- ocean
+- forecast
+- halifax-harbour
+- dalhousie
+- simulation
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+provenance:
+  discovered_via: academic
+  added_by: antigravity-agent
+  added_date: '2026-12-28'

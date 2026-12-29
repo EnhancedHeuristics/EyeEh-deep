@@ -1,0 +1,31 @@
+id: city-of-whitehorse-transit
+name: City of Whitehorse Transit Routes & Information
+category: civic-transit-infrastructure
+entry_type:
+- platform
+- document
+url: https://www.whitehorse.ca/living-in-whitehorse/transit/
+summary: Official municipal transit hub publishing route schedules, service updates, and rider resources
+  for public bus service across Whitehorse neighbourhoods.
+creators:
+- City of Whitehorse
+coverage:
+  scope: city-of-whitehorse
+  area_notes: City of Whitehorse public transit network.
+access: free-open
+status: active
+tags:
+- whitehorse
+- yukon
+- transit
+- bus
+- municipal
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+  notes: HTTP 200 confirmed directly on official Whitehorse transit page.
+provenance:
+  discovered_via: web-search
+  added_by: col-north-agent
+  added_date: '2026-12-28'

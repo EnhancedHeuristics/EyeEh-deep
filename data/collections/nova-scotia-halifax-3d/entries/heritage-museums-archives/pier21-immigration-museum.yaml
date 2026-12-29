@@ -1,0 +1,29 @@
+id: pier21-immigration-museum
+name: Canadian Museum of Immigration at Pier 21
+category: heritage-museums-archives
+entry_type:
+- archive
+- platform
+url: https://pier21.ca/
+summary: National historic site and museum at Halifax's Pier 21 documenting Canadian immigration history
+  with online digital stories and archival resources.
+creators:
+- Canadian Museum of Immigration at Pier 21
+coverage:
+  scope: halifax-harbour
+access: in-person-ticketed
+status: active
+tags:
+- pier-21
+- immigration
+- museum
+- halifax
+- heritage
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+provenance:
+  discovered_via: web-search
+  added_by: antigravity-agent
+  added_date: '2026-12-28'

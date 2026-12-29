@@ -1,0 +1,36 @@
+id: wpg-weatherchan
+name: wpg-weatherchan — 1990s Winnipeg Cable Weather Channel
+category: culture-community-media
+entry_type:
+  - source-code
+  - simulation
+url: https://github.com/probnot/wpg-weatherchan
+repo_url: https://github.com/probnot/wpg-weatherchan
+summary: Open-source Python recreation of the classic retro Winnipeg cable television weather channel broadcast into the 1990s.
+creators:
+  - probnot
+last_updated: '2024-02-15'
+coverage:
+  scope: winnipeg-city
+access: free-open
+status: active
+license: MIT
+open_source: true
+tech_stack:
+  - Python
+key_metrics: 144 GitHub stars; last pushed 2024-02-15.
+tags:
+  - winnipeg
+  - weather
+  - retro
+  - media
+  - open-source
+last_verified: '2026-12-28'
+verification:
+  method: github-api
+  confidence: high
+  notes: 'Verified via GitHub API: MIT license, 144 stars, pushed 2024-02-15T23:35:04Z.'
+provenance:
+  discovered_via: github
+  added_by: col-prairies
+  added_date: '2026-12-28'

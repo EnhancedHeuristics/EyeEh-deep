@@ -1,0 +1,27 @@
+id: stjohns-cycling-map
+name: City of St. John's Cycling Interactive Map
+category: civic-transit-municipal
+entry_type:
+- web-app
+url: https://map.stjohns.ca/cycling/
+summary: Interactive municipal active-transportation map highlighting cycling routes, shared lanes, and
+  trail connections across St. John's.
+creators:
+- City of St. John's
+coverage:
+  scope: st-johns
+access: free-open
+status: active
+tags:
+- st-johns
+- cycling
+- active-transport
+- map
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+provenance:
+  discovered_via: open-data-portal
+  added_by: antigravity-agent
+  added_date: '2026-12-28'

@@ -1,0 +1,31 @@
+id: geonb-map-viewer
+name: GeoNB Map Viewer (Experience Builder)
+category: interactive-web-maps
+entry_type:
+- web-app
+- platform
+url: https://geonb.snb.ca/geonb/
+summary: Interactive ArcGIS Experience Builder web map viewer providing public access to New Brunswick
+  base maps, parcel layers, imagery, and provincial GIS overlays.
+creators:
+- Service New Brunswick — GeoNB
+coverage:
+  scope: new-brunswick-provincial
+  area_notes: Province-wide interactive basemap and thematic layers.
+access: free-open
+status: active
+tech_stack:
+- ArcGIS Experience Builder
+tags:
+- geonb
+- web-map
+- arcgis
+- viewer
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+provenance:
+  discovered_via: open-data-portal
+  added_by: antigravity-agent
+  added_date: '2026-12-28'

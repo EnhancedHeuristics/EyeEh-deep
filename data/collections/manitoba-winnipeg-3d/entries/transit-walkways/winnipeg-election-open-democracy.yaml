@@ -1,0 +1,35 @@
+id: winnipeg-election-open-democracy
+name: Winnipeg Election (Open Democracy Manitoba)
+category: transit-walkways
+entry_type:
+  - source-code
+  - platform
+url: https://github.com/OpenDemocracyManitoba/winnipegelection
+repo_url: https://github.com/OpenDemocracyManitoba/winnipegelection
+summary: Citizen-built open-source civic election information resource documenting municipal elections in Winnipeg.
+creators:
+  - Open Democracy Manitoba
+last_updated: '2018-06-09'
+coverage:
+  scope: winnipeg-city
+access: free-open
+status: active
+license: Unlicense
+open_source: true
+tech_stack:
+  - Ruby
+key_metrics: 15 GitHub stars; last pushed 2018-06-09.
+tags:
+  - winnipeg
+  - civic-tech
+  - elections
+  - open-source
+last_verified: '2026-12-28'
+verification:
+  method: github-api
+  confidence: high
+  notes: 'Verified via GitHub API: Unlicense, 15 stars, pushed 2018-06-09T22:48:20Z.'
+provenance:
+  discovered_via: github
+  added_by: col-prairies
+  added_date: '2026-12-28'

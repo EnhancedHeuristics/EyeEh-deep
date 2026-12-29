@@ -1,0 +1,31 @@
+id: city-of-yellowknife-transit
+name: City of Yellowknife Transit
+category: civic-transit-infrastructure
+entry_type:
+- platform
+- document
+url: https://www.yellowknife.ca/transit
+summary: Official City of Yellowknife public transit portal covering bus routes, schedules, fares, and
+  accessible transit service information for the territorial capital.
+creators:
+- City of Yellowknife
+coverage:
+  scope: city-of-yellowknife
+  area_notes: City of Yellowknife municipal bus routes.
+access: free-open
+status: active
+tags:
+- yellowknife
+- nwt
+- transit
+- bus
+- municipal
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+  notes: HTTP 200 confirmed directly on official City of Yellowknife transit page.
+provenance:
+  discovered_via: web-search
+  added_by: col-north-agent
+  added_date: '2026-12-28'

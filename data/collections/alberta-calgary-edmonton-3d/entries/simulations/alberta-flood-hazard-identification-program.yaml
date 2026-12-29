@@ -1,0 +1,29 @@
+id: alberta-flood-hazard-identification-program
+name: Alberta Flood Hazard Identification Program (FHIP)
+category: simulations
+entry_type:
+- document
+- dataset
+url: https://www.alberta.ca/flood-hazard-identification-program
+summary: Provincial program producing hydraulic river-flow studies, 1:100 design flood hazard maps, and
+  flood inundation maps using high-accuracy LiDAR and DEM ground surveys.
+creators:
+- Government of Alberta
+coverage:
+  scope: alberta-provincial
+access: free-open
+status: active
+tags:
+- flood
+- fhip
+- alberta
+- lidar
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+  notes: HTTP 200 verified.
+provenance:
+  discovered_via: web-search
+  added_by: antigravity-agent
+  added_date: '2026-12-28'

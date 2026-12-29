@@ -1,0 +1,30 @@
+id: pei-open-data-portal
+name: Prince Edward Island Open Data Portal
+category: official-open-data
+entry_type:
+- platform
+- dataset
+url: https://data.princeedwardisland.ca/
+summary: Official ArcGIS Hub open data portal for the Government of Prince Edward Island publishing provincial
+  geospatial layers, environmental records, and civic datasets.
+creators:
+- Government of Prince Edward Island
+coverage:
+  scope: pei-provincial
+access: free-open
+status: active
+tech_stack:
+- ArcGIS Hub
+tags:
+- pei
+- open-data
+- arcgis
+- provincial
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+provenance:
+  discovered_via: open-data-portal
+  added_by: antigravity-agent
+  added_date: '2026-12-28'

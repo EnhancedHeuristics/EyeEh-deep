@@ -1,0 +1,30 @@
+id: nl-water-resources-portal
+name: Newfoundland and Labrador Water Resources Portal
+category: marine-ice-environment
+entry_type:
+- web-app
+- dataset
+- platform
+url: https://maps.gov.nl.ca/water/
+summary: Provincial interactive mapping portal providing hydrological monitoring, water quality, groundwater,
+  and flood-related spatial layers for NL.
+creators:
+- Government of Newfoundland and Labrador
+coverage:
+  scope: nl-provincial
+access: free-open
+status: active
+tags:
+- water
+- hydrology
+- environment
+- gis
+- newfoundland
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+provenance:
+  discovered_via: open-data-portal
+  added_by: antigravity-agent
+  added_date: '2026-12-28'

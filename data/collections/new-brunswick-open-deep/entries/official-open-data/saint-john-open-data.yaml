@@ -1,0 +1,32 @@
+id: saint-john-open-data
+name: City of Saint John Open Data Catalogue
+category: official-open-data
+city: Saint John
+entry_type:
+- platform
+- dataset
+url: https://catalogue-saintjohn.opendata.arcgis.com/
+summary: Official GeoSJ ArcGIS Hub catalogue for the City of Saint John offering municipal spatial layers,
+  civic maps, infrastructure records, and public apps.
+creators:
+- City of Saint John — GeoSJ
+coverage:
+  scope: saint-john
+  area_notes: City of Saint John municipal boundary.
+access: free-open
+status: active
+tech_stack:
+- ArcGIS Hub
+tags:
+- saint-john
+- geosj
+- municipal
+- open-data
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+provenance:
+  discovered_via: open-data-portal
+  added_by: antigravity-agent
+  added_date: '2026-12-28'

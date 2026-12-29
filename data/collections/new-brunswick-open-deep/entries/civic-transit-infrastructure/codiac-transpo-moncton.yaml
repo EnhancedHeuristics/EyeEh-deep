@@ -1,0 +1,30 @@
+id: codiac-transpo-moncton
+name: Codiac Transpo (Greater Moncton Transit)
+category: civic-transit-infrastructure
+city: Moncton
+entry_type:
+- platform
+- web-app
+url: https://www.codiactranspo.ca/
+summary: Official public transit portal serving Greater Moncton, Dieppe, and Riverview with route maps,
+  schedules, and rider alerts.
+creators:
+- Codiac Transpo
+coverage:
+  scope: moncton
+  area_notes: Greater Moncton, Dieppe, and Riverview.
+access: free-open
+status: active
+tags:
+- moncton
+- transit
+- bus
+- codiac-transpo
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+provenance:
+  discovered_via: web-search
+  added_by: antigravity-agent
+  added_date: '2026-12-28'

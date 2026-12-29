@@ -1,0 +1,36 @@
+id: eccc-eureka-2014-snow-sea-ice
+name: ECCC 2014 Snow on Sea Ice Campaign (Eureka, Nunavut)
+category: environment-climate-permafrost
+entry_type:
+- dataset
+- source-code
+url: https://github.com/kingjml/ECCC-Eureka-2014-Snow-on-Sea-Ice-Campaign
+summary: Open field dataset containing snow depth, snow density, sea-ice thickness, and freeboard measurements
+  collected on first-year sea ice near Eureka, Nunavut during March-April 2014 alongside NASA Operation
+  IceBridge.
+creators:
+- Environment and Climate Change Canada
+- kingjml
+year_published: 2014
+last_updated: '2017-07-06'
+coverage:
+  scope: eureka-high-arctic
+  area_notes: First-year sea ice near Eureka, Ellesmere Island, Nunavut.
+access: free-open
+status: static-snapshot
+open_source: true
+tags:
+- nunavut
+- eureka
+- sea-ice
+- snow
+- dataset
+last_verified: '2026-12-28'
+verification:
+  method: github-api
+  confidence: high
+  notes: Verified via GitHub API (README, DOI badge, pushed_at=2017-07-06, 5 stars, no SPDX license declared).
+provenance:
+  discovered_via: github
+  added_by: col-north-agent
+  added_date: '2026-12-28'

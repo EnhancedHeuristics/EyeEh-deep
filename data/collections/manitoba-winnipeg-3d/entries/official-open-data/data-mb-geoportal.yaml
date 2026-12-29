@@ -1,0 +1,29 @@
+id: data-mb-geoportal
+name: Data MB — Province of Manitoba Open Geospatial Portal
+category: official-open-data
+entry_type:
+  - platform
+  - dataset
+url: https://geoportal.gov.mb.ca/
+summary: Official provincial geospatial open data portal for Manitoba hosting downloadable maps, boundaries, natural-resource layers, and environmental datasets.
+creators:
+  - Government of Manitoba
+coverage:
+  scope: manitoba-provincial
+access: free-open
+status: active
+tags:
+  - manitoba
+  - data-mb
+  - geoportal
+  - open-data
+  - gis
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+  notes: Verified HTTP 200 title 'Data MB' at geoportal.gov.mb.ca.
+provenance:
+  discovered_via: open-data-portal
+  added_by: col-prairies
+  added_date: '2026-12-28'

@@ -1,0 +1,35 @@
+id: regina-transit-gtfs
+name: Regina Transit GTFS Schedule Feed
+category: transit-civic-tech
+entry_type:
+  - dataset
+url: https://opengis.regina.ca/reginagtfs/google_transit.zip
+related_urls:
+  - label: City of Regina Transit
+    url: https://www.regina.ca/transportation-roads-parking/transit/
+summary: Official static General Transit Feed Specification (GTFS) schedule archive published by the City of Regina containing routes, stops, trips, and timetables for municipal bus transit.
+creators:
+  - City of Regina — Regina Transit
+coverage:
+  scope: regina-city
+access: free-open
+status: active
+formats:
+  - GTFS
+  - ZIP
+  - CSV
+key_metrics: Observed 1,366,365-byte zip archive during verification.
+tags:
+  - regina
+  - transit
+  - gtfs
+  - open-data
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+  notes: Verified HTTP 200 HEAD response (application/x-zip-compressed, 1,366,365 bytes).
+provenance:
+  discovered_via: open-data-portal
+  added_by: col-prairies
+  added_date: '2026-12-28'

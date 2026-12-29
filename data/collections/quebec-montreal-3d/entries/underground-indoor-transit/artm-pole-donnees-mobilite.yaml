@@ -1,0 +1,37 @@
+id: artm-pole-donnees-mobilite
+name: ARTM — Pôle de données en mobilité (GTFS & GTFS-RT)
+category: underground-indoor-transit
+entry_type:
+- platform
+- dataset
+url: https://donnees.artm.quebec/
+related_urls:
+- label: Réseau express métropolitain (REM)
+  url: https://rem.info/en
+summary: Regional mobility open data hub operated by the Autorité régionale de transport métropolitain (ARTM) publishing scheduled GTFS and real-time feeds across STM, REM, exo commuter rail, STL, and RTL.
+creators:
+- Autorité régionale de transport métropolitain (ARTM)
+coverage:
+  scope: greater-montreal
+access: free-open
+status: active
+formats:
+- GTFS
+- GTFS-RT
+- ZIP
+- CSV
+tags:
+- montreal
+- artm
+- rem
+- stm
+- exo
+- gtfs
+last_verified: "2026-12-28"
+verification:
+  method: fetched-page
+  confidence: high
+provenance:
+  discovered_via: open-data-portal
+  added_by: antigravity-agent
+  added_date: "2026-12-28"

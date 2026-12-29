@@ -1,0 +1,29 @@
+id: city-of-saskatoon-interactive-maps
+name: City of Saskatoon Interactive Maps
+category: provincial-municipal-gis
+city: Saskatoon
+entry_type:
+  - web-app
+  - platform
+url: https://www.saskatoon.ca/interactive-maps
+summary: Directory of municipal interactive web maps for Saskatoon covering construction, snow clearing, road restrictions, waste collection, zoning, and neighbourhood services.
+creators:
+  - City of Saskatoon
+coverage:
+  scope: saskatoon-city
+access: free-open
+status: active
+tags:
+  - saskatoon
+  - interactive-maps
+  - zoning
+  - civic-services
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+  notes: Verified HTTP 200 redirect from /maps to /interactive-maps.
+provenance:
+  discovered_via: open-data-portal
+  added_by: col-prairies
+  added_date: '2026-12-28'

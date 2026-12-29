@@ -1,0 +1,33 @@
+id: edmonton-lidar-2019-bare-earth
+name: City of Edmonton 2019 LiDAR — Bare Earth
+category: official-open-data
+city: Edmonton
+entry_type:
+- dataset
+- point-cloud
+url: https://data.edmonton.ca/dataset/2019-Lidar-Bare-Earth/8tsc-dykz/about_data
+summary: Historical 2019 bare-earth LiDAR acquisition covering Edmonton corporate limits plus a 200 m
+  buffer, supporting multi-year river-valley slope and flood modeling comparisons.
+creators:
+- City of Edmonton
+year_published: 2019
+last_updated: '2025-05-23'
+coverage:
+  scope: edmonton-river-valley
+access: free-open
+status: static-snapshot
+key_metrics: 816 km² coverage (Sept 4–13, 2019)
+tags:
+- edmonton
+- lidar
+- '2019'
+- bare-earth
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+  notes: Verified via Socrata view API and HTTP 200 page check.
+provenance:
+  discovered_via: open-data-portal
+  added_by: antigravity-agent
+  added_date: '2026-12-28'

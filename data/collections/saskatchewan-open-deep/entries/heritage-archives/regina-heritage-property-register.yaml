@@ -1,0 +1,33 @@
+id: regina-heritage-property-register
+name: City of Regina Heritage Property Register
+category: heritage-archives
+entry_type:
+  - dataset
+  - api-tiles
+url: https://opengis.regina.ca/arcgis/rest/services/OpenData/HeritagePropertyRegister/MapServer
+summary: Municipal ArcGIS MapServer indexing designated heritage properties and heritage inventory properties across Regina.
+creators:
+  - City of Regina
+coverage:
+  scope: regina-city
+access: free-open
+status: active
+tech_stack:
+  - ArcGIS Server
+formats:
+  - MapServer
+  - GeoServices REST
+tags:
+  - regina
+  - heritage
+  - architecture
+  - gis
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+  notes: Verified HTTP 200 on MapServer HTML page and ?f=json returning layers Heritage Designated Property and Heritage Inventory Property.
+provenance:
+  discovered_via: open-data-portal
+  added_by: col-prairies
+  added_date: '2026-12-28'

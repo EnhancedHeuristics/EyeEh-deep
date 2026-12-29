@@ -1,0 +1,30 @@
+id: calgary-map-gallery
+name: City of Calgary Map Gallery
+category: interactive-web-maps
+entry_type:
+- platform
+- web-app
+url: https://mapgallery.calgary.ca/
+summary: Official City of Calgary interactive ArcGIS Hub map gallery hosting public municipal mapping
+  applications across base maps, transit, planning, and civic infrastructure.
+creators:
+- City of Calgary
+coverage:
+  scope: city-of-calgary
+access: free-open
+status: active
+tech_stack:
+- ArcGIS Hub
+tags:
+- calgary
+- arcgis
+- map-gallery
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+  notes: HTTP 200 verified at mapgallery.calgary.ca.
+provenance:
+  discovered_via: open-data-portal
+  added_by: antigravity-agent
+  added_date: '2026-12-28'

@@ -1,0 +1,37 @@
+id: quebec-montreal-3d
+name: Québec & Montréal 3D Index
+name_fr: Index 3D du Québec et de Montréal
+summary: Curated, bilingual, schema-validated index of 3D city models, LiDAR elevation datasets, digital twins, urban climate simulations, transit feeds, heritage archives, and virtual worlds across Montréal and Québec, Canada.
+summary_fr: Répertoire bilingue, structuré et validé par schéma de maquettes 3D urbaines, jeux LiDAR et modèles d'élévation, jumeaux numériques, simulations climatiques, données de transport collectif, archives patrimoniales et mondes virtuels pour Montréal et le Québec.
+jurisdiction: QC
+city: Montréal
+dimensions:
+  - 3d-spatial
+  - geospatial-maps
+  - civic-transit
+  - heritage-archives
+  - environment-climate
+  - culture-community
+status: active
+coverage_scopes:
+  - montreal-island
+  - downtown-montreal
+  - old-montreal
+  - greater-montreal
+  - quebec-city
+  - laval
+  - gatineau
+  - sherbrooke
+  - quebec-provincial
+  - landmark-site
+maintainer: TitanHold / EyeEh-deep
+roadmap_doc: docs/ROADMAP.md
+created_date: '2026-12-28'
+tags:
+  - quebec
+  - montreal
+  - 3d-models
+  - lidar
+  - digital-twins
+  - geospatial
+  - open-data

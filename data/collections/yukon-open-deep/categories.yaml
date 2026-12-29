@@ -1,0 +1,55 @@
+categories:
+- id: official-open-data
+  name: Official & Open Geospatial Data
+  name_fr: Données géospatiales ouvertes officielles
+  short_name: Open Data
+  short_name_fr: Données ouvertes
+  dimension: geospatial-maps
+  description: Authoritative territorial and municipal open data portals, GeoYukon directories, LiDAR,
+    elevation models, and GIS layers for Yukon and Whitehorse.
+  description_fr: Portails officiels de données ouvertes territoriaux et municipaux, répertoires GeoYukon,
+    LiDAR, modèles d'élévation et couches SIG pour le Yukon et Whitehorse.
+  order: 1
+- id: interactive-web-maps
+  name: Interactive Maps, Hubs & Geoscience
+  name_fr: Cartes interactives, pôles et géosciences
+  short_name: Maps & Geoscience
+  short_name_fr: Cartes et géosciences
+  dimension: 3d-spatial
+  description: Interactive mapping hubs and Yukon Geological Survey geoscience discovery platforms.
+  description_fr: Pôles de cartographie interactive et plateformes géoscientifiques de la Commission géologique
+    du Yukon.
+  order: 2
+- id: civic-transit-infrastructure
+  name: Transit, Highways & Civic Infrastructure
+  name_fr: Transport collectif, routes et infrastructures
+  short_name: Transit & Roads
+  short_name_fr: Transport et routes
+  dimension: civic-transit
+  description: Live territorial highway conditions, traffic cameras, and City of Whitehorse public transit
+    resources.
+  description_fr: Conditions routières territoriales en temps réel, caméras de circulation et ressources
+    de transport en commun de Whitehorse.
+  order: 3
+- id: environment-climate-permafrost
+  name: Permafrost, Wildfires, Glaciers & Water
+  name_fr: Pergélisol, feux de forêt, glaciers et eau
+  short_name: Climate & Cryosphere
+  short_name_fr: Climat et cryosphère
+  dimension: environment-climate
+  description: Wildfire tracking hubs, permafrost geotechnical databases, snow surveys, ecological spatial
+    tools, and glacier research covering Yukon.
+  description_fr: Suivi des feux de forêt, bases géotechniques du pergélisol, relevés de neige, outils
+    spatiaux écologiques et recherche glaciaire au Yukon.
+  order: 4
+- id: heritage-archives-place-names
+  name: Heritage Registers & Archives
+  name_fr: Registres patrimoniaux et archives
+  short_name: Heritage & Archives
+  short_name_fr: Patrimoine et archives
+  dimension: heritage-archives
+  description: Historic places registers, archival collections, historical maps, and cultural heritage
+    records across Yukon.
+  description_fr: Registres des lieux patrimoniaux, collections d'archives, cartes historiques et dossiers
+    du patrimoine culturel du Yukon.
+  order: 5

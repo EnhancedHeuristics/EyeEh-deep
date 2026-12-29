@@ -1,0 +1,32 @@
+id: open-hamilton-portal
+name: Open Hamilton Data Portal
+category: provincial-regional-gis
+city: Hamilton
+entry_type:
+  - platform
+  - dataset
+url: https://open.hamilton.ca/
+related_urls:
+  - label: City of Hamilton Open Data Overview
+    url: https://www.hamilton.ca/city-council/data-maps/open-data
+summary: Official open data catalogue for the City of Hamilton providing spatial infrastructure layers, building footprints, transit, and municipal GIS web services.
+creators:
+  - City of Hamilton
+coverage:
+  scope: hamilton-niagara
+access: free-open
+status: active
+tags:
+  - hamilton
+  - open-data
+  - gis
+  - municipal
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+  notes: Verified HTTP 200 on open.hamilton.ca and hamilton.ca open data page.
+provenance:
+  discovered_via: open-data-portal
+  added_by: col-national-on
+  added_date: '2026-12-28'

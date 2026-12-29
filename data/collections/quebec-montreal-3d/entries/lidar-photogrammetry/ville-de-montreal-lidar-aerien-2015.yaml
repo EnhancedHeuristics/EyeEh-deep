@@ -1,0 +1,40 @@
+id: ville-de-montreal-lidar-aerien-2015
+name: Ville de Montréal — LiDAR aérien 2015
+category: lidar-photogrammetry
+entry_type:
+- dataset
+- point-cloud
+url: https://www.donneesquebec.ca/recherche/dataset/vmtl-lidar-aerien-2015
+related_urls:
+- label: Ville de Montréal Open Data Portal
+  url: https://donnees.montreal.ca/dataset/lidar-aerien-2015
+summary: High-density 2015 airborne LiDAR point-cloud survey covering the City of Montréal in compressed LAZ format alongside CSV/SHP tile index files, widely used for roof reconstruction and canopy analysis.
+creators:
+- Ville de Montréal
+year_published: 2015
+last_updated: "2026-08-27"
+coverage:
+  scope: montreal-island
+access: free-open
+status: active
+license: CC-BY-4.0
+formats:
+- LAZ
+- CSV
+- SHP
+- PDF
+key_metrics: 9 resource files on Données Québec; metadata updated 2026-08-27.
+tags:
+- montreal
+- lidar
+- laz
+- point-cloud
+- open-data
+last_verified: "2026-12-28"
+verification:
+  method: fetched-page
+  confidence: high
+provenance:
+  discovered_via: open-data-portal
+  added_by: antigravity-agent
+  added_date: "2026-12-28"

@@ -1,0 +1,31 @@
+id: pei-gis-rest-services
+name: PEI Provincial GIS ArcGIS REST Services
+category: official-open-data
+entry_type:
+- api-tiles
+- dataset
+url: https://gis.princeedwardisland.ca/server/rest/services/
+summary: Public ArcGIS REST services directory hosted by the Government of Prince Edward Island providing
+  programmatic access to provincial mapping layers.
+creators:
+- Government of Prince Edward Island
+coverage:
+  scope: pei-provincial
+access: free-open
+status: active
+formats:
+- ArcGIS REST
+tags:
+- pei
+- arcgis
+- rest
+- api
+- gis
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+provenance:
+  discovered_via: open-data-portal
+  added_by: antigravity-agent
+  added_date: '2026-12-28'

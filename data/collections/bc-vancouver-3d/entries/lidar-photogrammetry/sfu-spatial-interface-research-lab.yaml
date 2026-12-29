@@ -1,0 +1,32 @@
+id: sfu-spatial-interface-research-lab
+name: SFU Spatial Interface Research Lab (SirLab)
+category: lidar-photogrammetry
+city: Burnaby
+entry_type:
+- platform
+- research-paper
+url: https://www.spatialinterfaceresearchlab.org/
+summary: Multidisciplinary research lab in Simon Fraser University's Department of Geography led by Dr.
+  Nick Hedley, studying 3D geospatial visualization, AR/VR/MR spatial interfaces, coastal dynamics, and
+  hazard risk communication.
+creators:
+- Simon Fraser University
+- Dr. Nick Hedley
+coverage:
+  scope: metro-vancouver
+access: free-open
+status: active
+tags:
+- sfu
+- giscience
+- xr
+- hazard-visualization
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+  notes: HTTP 200 verified; SFU Geography affiliation confirmed via sfu.ca search.
+provenance:
+  discovered_via: web-search
+  added_by: antigravity-agent
+  added_date: '2026-12-28'

@@ -1,0 +1,31 @@
+id: aurora-research-institute
+name: Aurora Research Institute (Aurora College)
+category: research-community-media
+entry_type:
+- platform
+- research-paper
+url: https://nwtresearch.com/
+summary: Research division of Aurora College licensing scientific research across the NWT, operating regional
+  research centres, and publishing northern science resources.
+creators:
+- Aurora College — Aurora Research Institute
+coverage:
+  scope: northern-research
+  area_notes: Territory-wide research licensing with centres including Inuvik and Yellowknife.
+access: free-open
+status: active
+tags:
+- nwt
+- research
+- science
+- arctic
+- college
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+  notes: HTTP 200 confirmed directly on nwtresearch.com.
+provenance:
+  discovered_via: web-search
+  added_by: col-north-agent
+  added_date: '2026-12-28'

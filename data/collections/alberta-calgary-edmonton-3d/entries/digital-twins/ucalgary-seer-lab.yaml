@@ -1,0 +1,32 @@
+id: ucalgary-seer-lab
+name: SEER Lab — Urban Digital Twins & XR (University of Calgary)
+category: digital-twins
+entry_type:
+- digital-twin
+- platform
+- research-paper
+url: https://seriousxr.ca/
+summary: University of Calgary research lab headed by Dr. Frank Maurer developing urban digital twins,
+  immersive analytics, and cross-reality visualization systems.
+creators:
+- University of Calgary
+- SEER Lab
+- Dr. Frank Maurer
+coverage:
+  scope: city-of-calgary
+access: free-open
+status: active
+tags:
+- ucalgary
+- digital-twin
+- xr
+- immersive-analytics
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+  notes: HTTP 200 verified at seriousxr.ca.
+provenance:
+  discovered_via: web-search
+  added_by: antigravity-agent
+  added_date: '2026-12-28'

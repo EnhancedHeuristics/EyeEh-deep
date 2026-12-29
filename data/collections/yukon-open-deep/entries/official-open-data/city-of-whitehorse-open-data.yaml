@@ -1,0 +1,35 @@
+id: city-of-whitehorse-open-data
+name: City of Whitehorse Open Data & GIS Portal
+category: official-open-data
+entry_type:
+- platform
+- dataset
+url: https://data.whitehorse.ca/
+related_urls:
+- label: City of Whitehorse GIS Maps
+  url: https://gisext.whitehorse.ca/
+summary: Municipal open data portal maintained by the City of Whitehorse linking residents and researchers
+  to civic spatial datasets and the city's web GIS mapping portal.
+creators:
+- City of Whitehorse
+coverage:
+  scope: city-of-whitehorse
+  area_notes: Municipal boundaries of Whitehorse, Yukon.
+access: free-open
+status: active
+tags:
+- whitehorse
+- yukon
+- open-data
+- municipal
+- gis
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+  notes: HTTP 200 confirmed on data.whitehorse.ca; note that gisext.whitehorse.ca displayed a scheduled
+    maintenance page during check.
+provenance:
+  discovered_via: web-search
+  added_by: col-north-agent
+  added_date: '2026-12-28'

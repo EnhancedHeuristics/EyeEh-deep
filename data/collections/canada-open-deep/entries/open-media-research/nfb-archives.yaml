@@ -1,0 +1,33 @@
+id: nfb-archives
+name: National Film Board of Canada (NFB) Archives
+category: open-media-research
+entry_type:
+  - archive
+  - platform
+  - video-timelapse
+url: https://archives.nfb.ca/
+related_urls:
+  - label: NFB Online Film Collection
+    url: https://www.nfb.ca/
+summary: Archival footage and photography discovery portal of the National Film Board of Canada covering Canadian documentary, urban, and cultural history. Companion streaming catalog at nfb.ca offers free online viewing.
+creators:
+  - National Film Board of Canada (NFB / ONF)
+coverage:
+  scope: pan-canadian
+access: free-open
+status: active
+tags:
+  - nfb
+  - onf
+  - film-archive
+  - documentary
+  - media
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+  notes: Verified HTTP 200 on archives.nfb.ca and nfb.ca.
+provenance:
+  discovered_via: web-search
+  added_by: col-national-on
+  added_date: '2026-12-28'

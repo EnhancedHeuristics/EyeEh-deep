@@ -1,0 +1,31 @@
+id: inuit-heritage-trust
+name: Inuit Heritage Trust (IHTI)
+category: heritage-archives-place-names
+entry_type:
+- platform
+- archive
+url: https://www.ihti.ca/
+summary: Non-profit Inuit heritage organization stewarding traditional place-names documentation, archaeology,
+  cultural heritage protection, and archival programs under the Nunavut Agreement.
+creators:
+- Inuit Heritage Trust
+coverage:
+  scope: nunavut-territorial
+  area_notes: Territory-wide Inuit heritage and traditional place names in Nunavut.
+access: free-open
+status: active
+tags:
+- nunavut
+- inuit
+- heritage
+- place-names
+- archaeology
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+  notes: HTTP 200 confirmed directly on ihti.ca.
+provenance:
+  discovered_via: web-search
+  added_by: col-north-agent
+  added_date: '2026-12-28'

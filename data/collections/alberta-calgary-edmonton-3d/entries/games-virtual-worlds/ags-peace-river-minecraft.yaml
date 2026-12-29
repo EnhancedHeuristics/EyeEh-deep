@@ -1,0 +1,29 @@
+id: ags-peace-river-minecraft
+name: AGS Peace River in Minecraft (Solid Blocks)
+category: games-virtual-worlds
+entry_type:
+- game-world
+- dataset
+url: https://ags.aer.ca/public-geoscience/peace-river-minecraft-solid-blocks
+summary: Alberta Geological Survey Minecraft visualization translating regional Peace River geological
+  layers and terrain into explorable solid blocks.
+creators:
+- Alberta Geological Survey
+coverage:
+  scope: alberta-provincial
+access: free-open
+status: active
+tags:
+- minecraft
+- peace-river
+- geology
+- alberta
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+  notes: HTTP 200 verified at ags.aer.ca.
+provenance:
+  discovered_via: open-data-portal
+  added_by: antigravity-agent
+  added_date: '2026-12-28'

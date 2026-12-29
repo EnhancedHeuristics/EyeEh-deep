@@ -1,0 +1,36 @@
+id: city-of-vancouver-lidar-2018
+name: City of Vancouver LiDAR 2018
+category: official-open-data
+entry_type:
+- dataset
+- point-cloud
+url: https://opendata.vancouver.ca/explore/assets/lidar-2018/
+summary: Historical aerial LiDAR 3D point cloud acquired in August 2018 across the City of Vancouver and
+  UBC Endowment Lands, useful as a baseline for multi-year building and canopy change analysis.
+creators:
+- City of Vancouver
+year_published: 2018
+last_updated: '2019-11-20'
+coverage:
+  scope: city-of-vancouver
+access: free-open
+status: active
+license: Open Government Licence - Vancouver
+formats:
+- LAS
+- ZIP
+key_metrics: 181 tiled records; ~30 points/m² density
+tags:
+- lidar
+- point-cloud
+- vancouver
+- baseline
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+  notes: Verified via City of Vancouver Open Data v2.1 API and HTTP 200 page check.
+provenance:
+  discovered_via: open-data-portal
+  added_by: antigravity-agent
+  added_date: '2026-12-28'

@@ -1,0 +1,32 @@
+id: inuit-place-names-atlas
+name: Inuit Place Names Atlas (InuitPlaces)
+category: heritage-archives-place-names
+entry_type:
+- web-app
+- archive
+url: https://inuitplaces.org/index.html
+summary: Interactive Nunaliit-built cultural atlas preserving and mapping traditional Inuit place names,
+  geographical knowledge, and landscape heritage across Inuit Nunangat.
+creators:
+- Inuit Heritage Trust
+- Carleton University — GCRC
+coverage:
+  scope: nunavut-territorial
+  area_notes: Traditional place names across Inuit Nunangat including Nunavut.
+access: free-open
+status: active
+tags:
+- nunavut
+- toponyms
+- place-names
+- inuit
+- nunaliit
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+  notes: HTTP 200 confirmed directly; built with Nunaliit (requires JavaScript in browser).
+provenance:
+  discovered_via: web-search
+  added_by: col-north-agent
+  added_date: '2026-12-28'

@@ -1,0 +1,28 @@
+id: panb-archives-portal
+name: Provincial Archives of New Brunswick (PANB)
+category: heritage-archives
+entry_type:
+- archive
+- platform
+url: https://archives.gnb.ca/
+summary: Official digital portal of the Provincial Archives of New Brunswick providing searchable historical
+  records, photographs, and documentary heritage collections.
+creators:
+- Provincial Archives of New Brunswick
+coverage:
+  scope: new-brunswick-provincial
+access: free-open
+status: active
+tags:
+- archives
+- heritage
+- history
+- new-brunswick
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+provenance:
+  discovered_via: web-search
+  added_by: antigravity-agent
+  added_date: '2026-12-28'

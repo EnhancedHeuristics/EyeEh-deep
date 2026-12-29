@@ -1,0 +1,29 @@
+id: mhs-historic-sites-map
+name: Manitoba Historical Society — Historic Sites Interactive Map
+category: heritage-archives
+entry_type:
+  - web-app
+  - archive
+url: https://www.mhs.mb.ca/docs/sites/index.shtml
+summary: Searchable, interactive map and directory of historic buildings, markers, museums, and heritage locations documented across Manitoba by the Manitoba Historical Society.
+creators:
+  - Manitoba Historical Society
+coverage:
+  scope: manitoba-provincial
+access: free-open
+status: active
+tags:
+  - manitoba
+  - historic-sites
+  - interactive-map
+  - heritage
+  - architecture
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+  notes: "Verified HTTP 200 title 'MHS Archives: Historic Sites of Manitoba'."
+provenance:
+  discovered_via: web-search
+  added_by: col-prairies
+  added_date: '2026-12-28'

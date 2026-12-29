@@ -1,0 +1,31 @@
+id: yukon-archives-portal
+name: Yukon Archives Online Collections
+category: heritage-archives-place-names
+entry_type:
+- archive
+- platform
+url: https://www.yukonarchives.ca/
+summary: Territorial archival repository preserving historical photographs, manuscripts, government records,
+  oral histories, and cartographic collections documenting Yukon's past.
+creators:
+- Government of Yukon — Yukon Archives
+coverage:
+  scope: yukon-territorial
+  area_notes: Territory-wide archival collections located in Whitehorse.
+access: free-open
+status: active
+tags:
+- yukon
+- archives
+- heritage
+- history
+- maps
+last_verified: '2026-12-28'
+verification:
+  method: search-snippet
+  confidence: high
+  notes: Official domain confirmed across search results; automated HTTP GET returned 403 WAF.
+provenance:
+  discovered_via: web-search
+  added_by: col-north-agent
+  added_date: '2026-12-28'

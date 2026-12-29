@@ -5,6 +5,7 @@ from __future__ import annotations
 
 import argparse
 from pathlib import Path
+import re
 import sys
 from typing import Any
 
@@ -20,10 +21,28 @@ README_PATH = REPO_ROOT / "README.md"
 
 README_START = "<!-- CATALOG:START -->"
 README_END = "<!-- CATALOG:END -->"
+_ANCHOR_RE = re.compile(r"[^a-z0-9-]+")
 
 
 def _md_escape(text: str) -> str:
-    return text.replace("|", "\\|").replace("\n", " ").strip()
+    return " ".join(str(text).replace("|", "\\|").split())
+
+
+def _collection_sort_key(col: dict[str, Any]) -> tuple[int, str, str, str]:
+    meta = col["meta"]
+    jur = str(meta.get("jurisdiction", ""))
+    return (0 if jur == "CA" else 1, jur, str(meta.get("name", "")).lower(), str(meta.get("id", "")))
+
+
+def _unique_anchor(raw: str, seen: set[str]) -> str:
+    base = _ANCHOR_RE.sub("-", raw.lower()).strip("-") or "section"
+    candidate = base
+    suffix = 2
+    while candidate in seen:
+        candidate = f"{base}-{suffix}"
+        suffix += 1
+    seen.add(candidate)
+    return candidate
 
 
 def load_collections(repo_root: Path = REPO_ROOT) -> list[dict[str, Any]]:
@@ -43,8 +62,8 @@ def load_collections(repo_root: Path = REPO_ROOT) -> list[dict[str, Any]]:
             by_cat.setdefault(entry["category"], []).append(entry)
             all_entries.append(entry)
         for cid in by_cat:
-            by_cat[cid].sort(key=lambda e: e["name"].lower())
-        all_entries.sort(key=lambda e: e["name"].lower())
+            by_cat[cid].sort(key=lambda e: (e["name"].lower(), e["id"]))
+        all_entries.sort(key=lambda e: (e["name"].lower(), e["id"]))
         result.append(
             {
                 "meta": meta,
@@ -53,6 +72,7 @@ def load_collections(repo_root: Path = REPO_ROOT) -> list[dict[str, Any]]:
                 "entries": all_entries,
             }
         )
+    result.sort(key=_collection_sort_key)
     return result
 
 
@@ -75,8 +95,25 @@ def compute_stats(collections: list[dict[str, Any]]) -> dict[str, Any]:
     }
 
 
+def _assign_anchors(collections: list[dict[str, Any]]) -> tuple[dict[str, str], dict[tuple[str, str], str]]:
+    seen: set[str] = set()
+    col_anchors: dict[str, str] = {}
+    cat_anchors: dict[tuple[str, str], str] = {}
+    for col in collections:
+        col_id = str(col["meta"]["id"])
+        col_anchors[col_id] = _unique_anchor(f"col-{col_id}", seen)
+        for cat in col["categories"]:
+            cat_id = str(cat["id"])
+            cat_anchors[(col_id, cat_id)] = _unique_anchor(f"{col_id}-{cat_id}", seen)
+    return col_anchors, cat_anchors
+
+
 def render_catalog(collections: list[dict[str, Any]]) -> str:
-    stats = compute_stats(collections)
+    ordered = sorted(collections, key=_collection_sort_key)
+    stats = compute_stats(ordered)
+    col_anchors, cat_anchors = _assign_anchors(ordered)
+    jur_count = len(stats["jurisdictions"])
+
     lines: list[str] = [
         "# EyeEh-deep Catalog",
         "",
@@ -84,6 +121,7 @@ def render_catalog(collections: list[dict[str, Any]]) -> str:
         "",
         (
             f"> **Collections:** `{stats['collections']}` · "
+            f"**Jurisdictions:** `{jur_count}/14` · "
             f"**Indexed resources:** `{stats['entries']}` · "
             f"**Free/Open:** `{stats['free_open']}` · "
             f"**Open Source:** `{stats['open_source']}` · "
@@ -93,23 +131,53 @@ def render_catalog(collections: list[dict[str, Any]]) -> str:
         "",
     ]
 
-    for col in collections:
-        meta = col["meta"]
-        lines.append(f"## Collection: {meta['name']} (`{meta['id']}`)")
+    if len(ordered) > 1:
+        lines.append("## Collections Index")
         lines.append("")
-        lines.append(meta["summary"])
+        lines.append("| Collection | Jurisdiction | Entries | Categories | Free/Open | Open Source | High Conf |")
+        lines.append("| --- | --- | ---: | ---: | ---: | ---: | ---: |")
+        for col in ordered:
+            meta = col["meta"]
+            cid = str(meta["id"])
+            c_entries = col["entries"]
+            free_c = sum(1 for e in c_entries if e.get("access") == "free-open")
+            os_c = sum(1 for e in c_entries if e.get("open_source") is True)
+            hi_c = sum(1 for e in c_entries if (e.get("verification") or {}).get("confidence") == "high")
+            lines.append(
+                f"| [{_md_escape(meta['name'])}](#{col_anchors[cid]}) (`{cid}`) | `{meta['jurisdiction']}` | "
+                f"{len(c_entries)} | {len(col['categories'])} | {free_c} | {os_c} | {hi_c} |"
+            )
+        lines.append("")
+
+    for col in ordered:
+        meta = col["meta"]
+        cid = str(meta["id"])
+        lines.append(f'<a id="{col_anchors[cid]}"></a>')
+        lines.append(f"## Collection: {_md_escape(meta['name'])} (`{cid}`)")
+        lines.append("")
+        lines.append(_md_escape(meta["summary"]))
         lines.append("")
         if meta.get("imported_from"):
-            lines.append(f"- **Jurisdiction:** `{meta['jurisdiction']}` · **Imported from:** {meta['imported_from']}")
+            lines.append(
+                f"- **Jurisdiction:** `{meta['jurisdiction']}` · "
+                f"**Entries:** `{len(col['entries'])}` · "
+                f"**Imported from:** {meta['imported_from']}"
+            )
         else:
-            lines.append(f"- **Jurisdiction:** `{meta['jurisdiction']}`")
+            lines.append(
+                f"- **Jurisdiction:** `{meta['jurisdiction']}` · "
+                f"**Entries:** `{len(col['entries'])}`"
+            )
         lines.append("")
         for cat in col["categories"]:
             entries = col["by_cat"].get(cat["id"], [])
-            lines.append(f'<a id="{meta["id"]}-{cat["id"]}"></a>')
-            lines.append(f"### {cat['name']} ({len(entries)})")
+            if not entries and len(ordered) > 1:
+                continue
+            anchor = cat_anchors[(cid, str(cat["id"]))]
+            lines.append(f'<a id="{anchor}"></a>')
+            lines.append(f"### {_md_escape(cat['name'])} ({len(entries)})")
             lines.append("")
-            lines.append(cat["description"])
+            lines.append(_md_escape(cat["description"]))
             lines.append("")
             if not entries:
                 lines.append("_No entries yet._")
@@ -138,10 +206,15 @@ def render_catalog(collections: list[dict[str, Any]]) -> str:
 
 
 def render_readme_block(collections: list[dict[str, Any]]) -> str:
-    stats = compute_stats(collections)
+    ordered = sorted(collections, key=_collection_sort_key)
+    stats = compute_stats(ordered)
+    col_anchors, cat_anchors = _assign_anchors(ordered)
+    jur_count = len(stats["jurisdictions"])
+
     lines: list[str] = [
         (
             f"> **Collections:** `{stats['collections']}` · "
+            f"**Jurisdictions:** `{jur_count}/14` · "
             f"**Indexed resources:** `{stats['entries']}` · "
             f"**Free/Open:** `{stats['free_open']}` · "
             f"**Open Source:** `{stats['open_source']}` · "
@@ -150,9 +223,12 @@ def render_readme_block(collections: list[dict[str, Any]]) -> str:
         ),
         "",
     ]
-    for col in collections:
+
+    if len(ordered) == 1:
+        col = ordered[0]
         meta = col["meta"]
-        lines.append(f"### {meta['name']} (`{meta['id']}` — `{meta['jurisdiction']}`)")
+        cid = str(meta["id"])
+        lines.append(f"### {_md_escape(meta['name'])} (`{cid}` — `{meta['jurisdiction']}`)")
         lines.append("")
         lines.append("| Category | Count | Highlights |")
         lines.append("| --- | ---: | --- |")
@@ -161,8 +237,24 @@ def render_readme_block(collections: list[dict[str, Any]]) -> str:
             highlights = ", ".join(f"[{_md_escape(e['name'])}]({e['url']})" for e in entries[:3]) or "_None yet_"
             if len(entries) > 3:
                 highlights += f", *+{len(entries) - 3} more*"
+            anchor = cat_anchors[(cid, str(cat["id"]))]
+            lines.append(f"| [{_md_escape(cat['name'])}](docs/CATALOG.md#{anchor}) | {len(entries)} | {highlights} |")
+        lines.append("")
+    else:
+        lines.append("| Collection | Jurisdiction | Entries | Free/Open | Open Source | Highlights |")
+        lines.append("| --- | --- | ---: | ---: | ---: | --- |")
+        for col in ordered:
+            meta = col["meta"]
+            cid = str(meta["id"])
+            c_entries = col["entries"]
+            free_c = sum(1 for e in c_entries if e.get("access") == "free-open")
+            os_c = sum(1 for e in c_entries if e.get("open_source") is True)
+            highlights = ", ".join(f"[{_md_escape(e['name'])}]({e['url']})" for e in c_entries[:2]) or "_None yet_"
+            if len(c_entries) > 2:
+                highlights += f", *+{len(c_entries) - 2} more*"
             lines.append(
-                f"| [{cat['name']}](docs/CATALOG.md#{meta['id']}-{cat['id']}) | {len(entries)} | {highlights} |"
+                f"| [{_md_escape(meta['name'])}](docs/CATALOG.md#{col_anchors[cid]}) (`{cid}`) | "
+                f"`{meta['jurisdiction']}` | {len(c_entries)} | {free_c} | {os_c} | {highlights} |"
             )
         lines.append("")
     return "\n".join(lines).rstrip()

@@ -1,0 +1,29 @@
+id: alberta-flood-awareness-map
+name: Alberta Flood Awareness Map Application
+category: simulations
+entry_type:
+- web-app
+- simulation
+url: https://floods.alberta.ca/
+summary: Official Government of Alberta interactive web application displaying flood hazard zones, floodways,
+  flood fringes, and inundation extents for rivers and communities across the province.
+creators:
+- Government of Alberta
+coverage:
+  scope: alberta-provincial
+access: free-open
+status: active
+tags:
+- flood
+- alberta
+- hazard-map
+- hydrology
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+  notes: HTTP 200 verified at floods.alberta.ca.
+provenance:
+  discovered_via: web-search
+  added_by: antigravity-agent
+  added_date: '2026-12-28'

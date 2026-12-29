@@ -1,0 +1,64 @@
+categories:
+  - id: elevation-lidar
+    name: National Elevation, LiDAR & Bathymetry
+    name_fr: Élévation nationale, LiDAR et bathymétrie
+    short_name: Elevation & LiDAR
+    short_name_fr: Élévation et LiDAR
+    dimension: geospatial-maps
+    description: High- and medium-resolution digital elevation models, CanElevation LiDAR point clouds, Arctic optical DEMs, and non-navigational bathymetry.
+    description_fr: Modèles numériques d'élévation haute et moyenne résolution, nuages de points LiDAR CanÉlévation, MNA arctiques et bathymétrie non navigable.
+    order: 1
+  - id: national-geospatial
+    name: National Vector, Building & Base Map Layers
+    name_fr: Couches vectorielles nationales, bâtiments et fonds de carte
+    short_name: Vector & Buildings
+    short_name_fr: Vecteurs et bâtiments
+    dimension: geospatial-maps
+    description: Pan-Canadian building footprints, topographic vector series, official place names, and open global vector themes with Canadian coverage.
+    description_fr: Empreintes de bâtiments pancanadiennes, séries topographiques vectorielles, toponymie officielle et thèmes vectoriels mondiaux couvrant le Canada.
+    order: 2
+  - id: spatial-platforms-tools
+    name: Open Spatial Platforms & Viewer Toolkits
+    name_fr: Plateformes spatiales ouvertes et outils de visualisation
+    short_name: Platforms & Tools
+    short_name_fr: Plateformes et outils
+    dimension: 3d-spatial
+    description: Federal discovery portals, STAC catalogs, and open-source web mapping viewers used to browse and render Canadian geospatial layers.
+    description_fr: Portails fédéraux de découverte, catalogues STAC et visionneuses cartographiques web libres servant à explorer les couches canadiennes.
+    order: 3
+  - id: transit-infrastructure
+    name: National Transport & Infrastructure Networks
+    name_fr: Réseaux nationaux de transport et d'infrastructures
+    short_name: Transport Networks
+    short_name_fr: Réseaux de transport
+    dimension: civic-transit
+    description: Seamless federal road and railway network datasets supporting civic planning, routing, and infrastructure modelling across Canada.
+    description_fr: Jeux de données fédéraux continus sur les réseaux routiers et ferroviaires pour la planification civique et la modélisation.
+    order: 4
+  - id: heritage-open-archives
+    name: Federal Heritage, Museums & Digitized Archives
+    name_fr: Patrimoine fédéral, musées et archives numérisées
+    short_name: Heritage & Archives
+    short_name_fr: Patrimoine et archives
+    dimension: heritage-archives
+    description: National historic site registries, digitized Canadian publications, archival finding aids, and museum collections open to the public.
+    description_fr: Registres nationaux des lieux historiques, publications canadiennes numérisées, instruments de recherche et collections muséales publiques.
+    order: 5
+  - id: climate-hydrology
+    name: Climate, Weather, Flood & Hydrology Data
+    name_fr: Climat, météo, inondations et hydrologie
+    short_name: Climate & Flood
+    short_name_fr: Climat et inondations
+    dimension: environment-climate
+    description: OGC weather and climate APIs, downscaled climate projection portals, and national flood hazard inventories and historical flood records.
+    description_fr: API OGC météo et climat, portails de projections climatiques, inventaires de cartes d'inondation et événements historiques.
+    order: 6
+  - id: open-media-research
+    name: Open Research Repositories & National Media
+    name_fr: Dépôts de recherche ouverts et médias nationaux
+    short_name: Research & Media
+    short_name_fr: Recherche et médias
+    dimension: culture-community
+    description: National academic data repositories, multidisciplinary discovery engines, and public-interest Canadian audiovisual archives.
+    description_fr: Dépôts nationaux de données de recherche, moteurs de découverte multidisciplinaires et archives audiovisuelles publiques canadiennes.
+    order: 7

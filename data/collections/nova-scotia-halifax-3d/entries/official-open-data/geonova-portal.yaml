@@ -1,0 +1,31 @@
+id: geonova-portal
+name: GeoNOVA Provincial Geographic Data Portal
+category: official-open-data
+entry_type:
+- platform
+- dataset
+url: https://geonova.novascotia.ca/
+related_urls:
+- label: GeoNOVA Maps Directory
+  url: https://geonova.novascotia.ca/maps
+summary: Official Province of Nova Scotia gateway for provincial base mapping, civic addressing, imagery,
+  and geographic data distribution.
+creators:
+- Government of Nova Scotia — GeoNOVA
+coverage:
+  scope: nova-scotia-provincial
+access: free-open
+status: active
+tags:
+- geonova
+- gis
+- base-mapping
+- nova-scotia
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+provenance:
+  discovered_via: open-data-portal
+  added_by: antigravity-agent
+  added_date: '2026-12-28'

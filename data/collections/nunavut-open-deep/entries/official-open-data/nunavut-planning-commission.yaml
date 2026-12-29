@@ -1,0 +1,31 @@
+id: nunavut-planning-commission
+name: Nunavut Planning Commission & Public Registry
+category: official-open-data
+entry_type:
+- platform
+- archive
+url: https://www.nunavut.ca/en
+summary: Multilingual (English, French, Inuktitut) portal of the Nunavut Planning Commission hosting land-use
+  planning documentation, public registry submissions, and regional planning resources.
+creators:
+- Nunavut Planning Commission
+coverage:
+  scope: nunavut-territorial
+  area_notes: Nunavut Settlement Area land-use planning regions.
+access: free-open
+status: active
+tags:
+- nunavut
+- land-use
+- planning
+- registry
+- inuktitut
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+  notes: HTTP 200 confirmed directly on nunavut.ca/en.
+provenance:
+  discovered_via: web-search
+  added_by: col-north-agent
+  added_date: '2026-12-28'

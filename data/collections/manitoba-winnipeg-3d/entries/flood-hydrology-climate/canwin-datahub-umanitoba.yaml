@@ -1,0 +1,30 @@
+id: canwin-datahub-umanitoba
+name: CanWIN Data Hub (University of Manitoba)
+category: flood-hydrology-climate
+entry_type:
+  - platform
+  - dataset
+  - archive
+url: https://canwin-datahub.ad.umanitoba.ca/data/dataset
+summary: Canadian Watershed Information Network research data hub hosted at the University of Manitoba, publishing freshwater, meteorological, and Lake Winnipeg and Red River watershed datasets.
+creators:
+  - University of Manitoba — CanWIN
+coverage:
+  scope: red-river-valley
+access: free-open
+status: active
+tags:
+  - manitoba
+  - umanitoba
+  - lake-winnipeg
+  - watershed
+  - hydrology
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+  notes: Verified HTTP 200 research outputs catalogue at canwin-datahub.ad.umanitoba.ca.
+provenance:
+  discovered_via: academic
+  added_by: col-prairies
+  added_date: '2026-12-28'

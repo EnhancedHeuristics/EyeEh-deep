@@ -1,0 +1,34 @@
+id: nova-scotia-halifax-3d
+name: Nova Scotia & Halifax 3D & Open Data Index
+name_fr: Index 3D et données ouvertes de Nouvelle-Écosse et Halifax
+summary: Curated index of Nova Scotia Open Data, GeoNOVA elevation and LiDAR explorers, coastal hazard
+  maps, Halifax Regional Municipality open data and transit tools, Dalhousie and NSCC COGS ocean/geomatics
+  portals, and provincial heritage archives.
+summary_fr: Répertoire des données ouvertes de la Nouvelle-Écosse, explorateurs d'élévation et LiDAR GeoNOVA,
+  cartes d'aléas côtiers, données ouvertes et transport d'Halifax, portails océaniques de Dalhousie et
+  COGS, et archives patrimoniales.
+jurisdiction: NS
+city: Halifax
+dimensions:
+- 3d-spatial
+- geospatial-maps
+- civic-transit
+- heritage-archives
+- environment-climate
+status: active
+coverage_scopes:
+- nova-scotia-provincial
+- halifax-regional
+- halifax-harbour
+- atlantic-region
+maintainer: TitanHold / EyeEh-deep
+roadmap_doc: docs/ROADMAP.md
+created_date: '2026-12-28'
+tags:
+- nova-scotia
+- halifax
+- geonova
+- lidar
+- coastal
+- ocean
+- open-data

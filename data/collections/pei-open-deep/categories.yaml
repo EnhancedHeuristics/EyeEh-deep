@@ -1,0 +1,52 @@
+categories:
+- id: official-open-data
+  name: Official & Open Geospatial Data
+  name_fr: Données géospatiales ouvertes officielles
+  short_name: Open Data
+  short_name_fr: Données ouvertes
+  dimension: geospatial-maps
+  description: PEI Open Data portal and provincial ArcGIS REST geospatial feature services.
+  description_fr: Portail de données ouvertes de l'Î.-P.-É. et services géospatiaux REST ArcGIS provinciaux.
+  order: 1
+- id: coastal-climate-risk
+  name: Coastal Erosion, Watersheds & Climate Risk
+  name_fr: Érosion côtière, bassins versants et risques climatiques
+  short_name: Climate & Coastal
+  short_name_fr: Climat et côtes
+  dimension: environment-climate
+  description: Climate hazard and flood risk mapping systems, watershed feature layers, and UPEI climate
+    adaptation programs.
+  description_fr: Systèmes de cartographie des aléas climatiques et inondations, bassins versants et programmes
+    d'adaptation UPEI.
+  order: 2
+- id: civic-transit-infrastructure
+  name: Municipal Maps, Transit & Crossing Infrastructure
+  name_fr: Cartes municipales, transport et pont de la Confédération
+  short_name: Civic & Transit
+  short_name_fr: Transport et civique
+  dimension: civic-transit
+  description: City of Charlottetown maps, island-wide T3 Transit routes, and the Confederation Bridge
+    crossing portal.
+  description_fr: Cartes de la Ville de Charlottetown, réseau T3 Transit et portail du pont de la Confédération.
+  order: 3
+- id: academic-community-tools
+  name: Open-Source Civic & Geospatial Repositories
+  name_fr: Dépôts ouverts civiques et géospatiaux
+  short_name: Open-Source Tools
+  short_name_fr: Outils ouverts
+  dimension: geospatial-maps
+  description: Community open-source GitHub tools for downloading PEI GIS data, monitoring energy, and
+    archiving planning maps.
+  description_fr: Outils communautaires libres sur GitHub pour les données SIG, l'énergie et la cartographie
+    urbaine à l'Î.-P.-É.
+  order: 4
+- id: heritage-landmarks
+  name: Historical Cartography & Archives
+  name_fr: Cartographie historique et archives
+  short_name: Historical Maps
+  short_name_fr: Cartes historiques
+  dimension: heritage-archives
+  description: Digitized historical maps, atlases, and archival cartographic collections documenting Prince
+    Edward Island.
+  description_fr: Cartes historiques numérisées, atlas et collections cartographiques documentant l'Île-du-Prince-Édouard.
+  order: 5

@@ -1,0 +1,31 @@
+id: foret-ouverte-gouv-qc
+name: Forêt ouverte — Carte interactive LiDAR & écoforestière du Québec
+category: lidar-photogrammetry
+entry_type:
+- web-app
+- platform
+url: https://www.foretouverte.gouv.qc.ca/
+summary: Official interactive web mapping platform (IGO2) operated by Québec's MRNF providing direct exploration and tile downloads of provincial aerial LiDAR, DTM/DSM, canopy height, slope, and ecoforestry layers.
+creators:
+- Ministère des Ressources naturelles et des Forêts (MRNF)
+coverage:
+  scope: quebec-provincial
+access: free-open
+status: active
+tech_stack:
+- IGO2
+tags:
+- quebec
+- foret-ouverte
+- lidar
+- mnt
+- mns
+- forestry
+last_verified: "2026-12-28"
+verification:
+  method: fetched-page
+  confidence: high
+provenance:
+  discovered_via: open-data-portal
+  added_by: antigravity-agent
+  added_date: "2026-12-28"

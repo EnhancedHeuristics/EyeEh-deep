@@ -1,0 +1,55 @@
+categories:
+- id: official-open-data
+  name: Official & Open Geospatial Data
+  name_fr: Données géospatiales ouvertes officielles
+  short_name: Open Data
+  short_name_fr: Données ouvertes
+  dimension: geospatial-maps
+  description: Provincial Open Data Newfoundland and Labrador portal, GeoScience Atlas, and ArcGIS GeoHub.
+  description_fr: Portail provincial de données ouvertes de T.-N.-L., Atlas géoscientifique et GeoHub
+    ArcGIS.
+  order: 1
+- id: civic-transit-municipal
+  name: Municipal GIS, Fleet & Transit Maps
+  name_fr: SIG municipal, flotte et transport collectif
+  short_name: Municipal & Transit
+  short_name_fr: Municipal et transport
+  dimension: civic-transit
+  description: Interactive mapping tools, live fleet locators, cycling maps, snow-removal viewers, and
+    transit hubs for St. John's and Corner Brook.
+  description_fr: Cartes interactives, suivi de flotte, réseaux cyclables, déneigement et transport collectif
+    à St. John's et Corner Brook.
+  order: 2
+- id: marine-ice-environment
+  name: Marine Observing, Water & Coastal Conservation
+  name_fr: Observation marine, eau et conservation côtière
+  short_name: Marine & Water
+  short_name_fr: Marin et eau
+  dimension: environment-climate
+  description: Real-time marine buoy portals, provincial water resource maps, and special marine area
+    conservation initiatives.
+  description_fr: Portails de bouées marines en temps réel, cartes provinciales des ressources en eau
+    et aires marines spéciales.
+  order: 3
+- id: heritage-digital-archives
+  name: Digital Archives & Provincial Heritage Registers
+  name_fr: Archives numériques et registres du patrimoine
+  short_name: Heritage & Archives
+  short_name_fr: Patrimoine et archives
+  dimension: heritage-archives
+  description: Memorial University Digital Archives Initiative, Heritage NL registers and ICH collections,
+    and The Rooms.
+  description_fr: Initiative d'archives numériques de MUN, registres de Heritage NL, patrimoine immatériel
+    et The Rooms.
+  order: 4
+- id: culture-parks-community
+  name: Icebergs, Parks & Public Discovery Maps
+  name_fr: Icebergs, parcs et cartes de découverte
+  short_name: Parks & Discovery
+  short_name_fr: Parcs et découverte
+  dimension: culture-community
+  description: Public iceberg tracking maps and UNESCO World Heritage park portals in Newfoundland and
+    Labrador.
+  description_fr: Cartes publiques de suivi des icebergs et portails de parcs du patrimoine mondial à
+    Terre-Neuve-et-Labrador.
+  order: 5

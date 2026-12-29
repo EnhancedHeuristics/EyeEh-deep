@@ -1,0 +1,32 @@
+id: yukon-lidar-repository
+name: Government of Yukon LiDAR Data Repository
+category: official-open-data
+entry_type:
+- dataset
+- point-cloud
+url: https://map-data.service.yukon.ca/Lidar/
+summary: Public directory hosting Government of Yukon airborne LiDAR collections organized by community
+  and highway corridor, including Alaska Highway, Atlin Road, Beaver Creek, and Brooks Brook.
+creators:
+- Government of Yukon — Geomatics Yukon
+coverage:
+  scope: highway-corridor
+  area_notes: Selected Yukon communities, watersheds, and highway corridors.
+access: free-open
+status: active
+key_metrics: Active directory listing with folder timestamps spanning 2020 through July 2026.
+tags:
+- yukon
+- lidar
+- point-cloud
+- elevation
+- corridors
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+  notes: HTTP 200 directory listing confirmed directly.
+provenance:
+  discovered_via: web-search
+  added_by: col-north-agent
+  added_date: '2026-12-28'

@@ -4,16 +4,127 @@
   "repository": "https://github.com/TitanHold/EyeEh-deep",
   "geo_policy": "CA_only",
   "counts": {
-    "collections": 1,
-    "categories": 11,
-    "entries": 84,
-    "free_open": 53,
-    "open_source": 33,
-    "high_confidence": 67,
-    "active_jurisdictions": 1
+    "collections": 15,
+    "categories": 105,
+    "entries": 399,
+    "free_open": 355,
+    "open_source": 79,
+    "high_confidence": 380,
+    "active_jurisdictions": 14,
+    "active_dimensions": 6
   },
   "last_verified": "2026-12-28",
   "collections": [
+    {
+      "id": "canada-open-deep",
+      "name": "Canada Federal & Pan-Canadian Open Geospatial",
+      "name_fr": "Données géospatiales ouvertes fédérales et pancanadiennes",
+      "summary": "Curated index of federal, pan-Canadian, Arctic, and coastal open geospatial datasets, LiDAR point clouds, elevation models, building footprints, spatial platforms, climate APIs, research repositories, and digitized national archives.",
+      "jurisdiction": "CA",
+      "city": "",
+      "entry_count": 31,
+      "category_count": 7,
+      "api_url": "https://deep.eyeeh.ca/v1/collections/canada-open-deep.json"
+    },
+    {
+      "id": "alberta-calgary-edmonton-3d",
+      "name": "Alberta, Calgary & Edmonton 3D Index",
+      "name_fr": "Index 3D de l'Alberta, Calgary et Edmonton",
+      "summary": "Curated, schema-validated index of 3D building models, LiDAR datasets, Plus 15 skywalk layers, geological and paleontological 3D assets, flood hazard maps, printable miniatures, and virtual worlds across Calgary, Edmonton, Banff, Dinosaur Provincial Park, and Alberta.",
+      "jurisdiction": "AB",
+      "city": "Calgary",
+      "entry_count": 32,
+      "category_count": 10,
+      "api_url": "https://deep.eyeeh.ca/v1/collections/alberta-calgary-edmonton-3d.json"
+    },
+    {
+      "id": "bc-vancouver-3d",
+      "name": "BC & Vancouver 3D Index",
+      "name_fr": "Index 3D de la C.-B. et de Vancouver",
+      "summary": "Curated, schema-validated index of 3D models, LiDAR point clouds, digital twins, transit datasets, hazard simulations, heritage reconstructions, printable miniatures, and virtual worlds across Vancouver, Metro Vancouver, Victoria, Kelowna, and British Columbia.",
+      "jurisdiction": "BC",
+      "city": "Vancouver",
+      "entry_count": 28,
+      "category_count": 10,
+      "api_url": "https://deep.eyeeh.ca/v1/collections/bc-vancouver-3d.json"
+    },
+    {
+      "id": "manitoba-winnipeg-3d",
+      "name": "Manitoba & Winnipeg 3D, Geospatial & Heritage Index",
+      "name_fr": "Index 3D, géospatial et patrimonial du Manitoba et de Winnipeg",
+      "summary": "Curated, schema-validated index of Winnipeg 3D building heights, LiDAR point clouds, aerial photogrammetry, transit GTFS/APIs, walkways, Data MB, Brandon open government, Red River flood monitoring, Manitoba heritage archives, and civic media.",
+      "jurisdiction": "MB",
+      "city": "Winnipeg",
+      "entry_count": 25,
+      "category_count": 6,
+      "api_url": "https://deep.eyeeh.ca/v1/collections/manitoba-winnipeg-3d.json"
+    },
+    {
+      "id": "new-brunswick-open-deep",
+      "name": "New Brunswick Open & Geospatial Index",
+      "name_fr": "Index ouvert et géospatial du Nouveau-Brunswick",
+      "summary": "Curated index of GeoNB spatial data, airborne LiDAR downloads, municipal open data portals for Fredericton, Moncton, and Saint John, flood and coastal erosion services, transit hubs, heritage archives, and academic geomatics resources in New Brunswick.",
+      "jurisdiction": "NB",
+      "city": "Fredericton",
+      "entry_count": 18,
+      "category_count": 6,
+      "api_url": "https://deep.eyeeh.ca/v1/collections/new-brunswick-open-deep.json"
+    },
+    {
+      "id": "newfoundland-labrador-open-deep",
+      "name": "Newfoundland & Labrador Open & Marine Index",
+      "name_fr": "Index ouvert et marin de Terre-Neuve-et-Labrador",
+      "summary": "Curated index of Open Data Newfoundland and Labrador, the GeoScience Atlas, Water Resources Portal, St. John's and Corner Brook municipal GIS maps, SmartAtlantic marine observing, Iceberg Finder, Memorial University digital archives, Heritage NL registers, and The Rooms.",
+      "jurisdiction": "NL",
+      "city": "St. John's",
+      "entry_count": 18,
+      "category_count": 5,
+      "api_url": "https://deep.eyeeh.ca/v1/collections/newfoundland-labrador-open-deep.json"
+    },
+    {
+      "id": "nova-scotia-halifax-3d",
+      "name": "Nova Scotia & Halifax 3D & Open Data Index",
+      "name_fr": "Index 3D et données ouvertes de Nouvelle-Écosse et Halifax",
+      "summary": "Curated index of Nova Scotia Open Data, GeoNOVA elevation and LiDAR explorers, coastal hazard maps, Halifax Regional Municipality open data and transit tools, Dalhousie and NSCC COGS ocean/geomatics portals, and provincial heritage archives.",
+      "jurisdiction": "NS",
+      "city": "Halifax",
+      "entry_count": 20,
+      "category_count": 6,
+      "api_url": "https://deep.eyeeh.ca/v1/collections/nova-scotia-halifax-3d.json"
+    },
+    {
+      "id": "nwt-open-deep",
+      "name": "Northwest Territories Open Geospatial & Heritage Index",
+      "name_fr": "Index géospatial et patrimonial ouvert des Territoires du Nord-Ouest",
+      "summary": "Curated, schema-validated index of the NWT Centre for Geomatics, GNWT Open Data and ATLAS map viewer, NWT Geological Survey, Yellowknife open data and transit, wildfire and water stewardship portals, AuroraMAX, and Prince of Wales Northern Heritage Centre archives.",
+      "jurisdiction": "NT",
+      "city": "Yellowknife",
+      "entry_count": 14,
+      "category_count": 6,
+      "api_url": "https://deep.eyeeh.ca/v1/collections/nwt-open-deep.json"
+    },
+    {
+      "id": "nunavut-open-deep",
+      "name": "Nunavut Open Geospatial, Ice & Heritage Index",
+      "name_fr": "Index géospatial, des glaces et patrimonial ouvert du Nunavut",
+      "summary": "Curated, schema-validated index of Government of Nunavut Community Services planning and GIS data, Nunavut Planning Commission, CNGO geoscience, CIRNAC Nunavut Map Viewer, Inuit Siku Atlas, SIKU app, SmartICE, Inuit Place Names Atlas, Arctic Corridors, and Nunavut research repositories.",
+      "jurisdiction": "NU",
+      "city": "Iqaluit",
+      "entry_count": 16,
+      "category_count": 6,
+      "api_url": "https://deep.eyeeh.ca/v1/collections/nunavut-open-deep.json"
+    },
+    {
+      "id": "ontario-ottawa-3d",
+      "name": "Ottawa-Gatineau & Regional Ontario 3D Index",
+      "name_fr": "Index 3D d'Ottawa-Gatineau et des régions de l'Ontario",
+      "summary": "Curated index of 3D building datasets, LiDAR-derived layers, digital twins, orthophotography indices, transit feeds, heritage districts, watershed flood portals, and interactive 3D experiences across Ottawa-Gatineau and regional Ontario outside Toronto.",
+      "jurisdiction": "ON",
+      "city": "Ottawa",
+      "entry_count": 20,
+      "category_count": 7,
+      "api_url": "https://deep.eyeeh.ca/v1/collections/ontario-ottawa-3d.json"
+    },
     {
       "id": "toronto-3d",
       "name": "Toronto 3D Index",
@@ -24,6 +135,50 @@
       "entry_count": 84,
       "category_count": 11,
       "api_url": "https://deep.eyeeh.ca/v1/collections/toronto-3d.json"
+    },
+    {
+      "id": "pei-open-deep",
+      "name": "Prince Edward Island Open & Coastal Index",
+      "name_fr": "Index ouvert et côtier de l'Île-du-Prince-Édouard",
+      "summary": "Curated index of Prince Edward Island Open Data, provincial ArcGIS REST services, CHRIS climate hazard and flood risk mapping, UPEI climate adaptation programs, Charlottetown GIS and T3 Transit, Confederation Bridge, historical maps, and open-source PEI tools.",
+      "jurisdiction": "PE",
+      "city": "Charlottetown",
+      "entry_count": 14,
+      "category_count": 5,
+      "api_url": "https://deep.eyeeh.ca/v1/collections/pei-open-deep.json"
+    },
+    {
+      "id": "quebec-montreal-3d",
+      "name": "Québec & Montréal 3D Index",
+      "name_fr": "Index 3D du Québec et de Montréal",
+      "summary": "Curated, bilingual, schema-validated index of 3D city models, LiDAR elevation datasets, digital twins, urban climate simulations, transit feeds, heritage archives, and virtual worlds across Montréal and Québec, Canada.",
+      "jurisdiction": "QC",
+      "city": "Montréal",
+      "entry_count": 41,
+      "category_count": 10,
+      "api_url": "https://deep.eyeeh.ca/v1/collections/quebec-montreal-3d.json"
+    },
+    {
+      "id": "saskatchewan-open-deep",
+      "name": "Saskatchewan Open Geospatial & Heritage Index",
+      "name_fr": "Index géospatial et patrimonial ouvert de la Saskatchewan",
+      "summary": "Curated, schema-validated index of Saskatchewan open geospatial portals, Regina and Saskatoon GIS/LiDAR/GTFS layers, hydrology and flood mapping, agricultural soils, university research labs, and provincial heritage archives.",
+      "jurisdiction": "SK",
+      "city": "Regina",
+      "entry_count": 22,
+      "category_count": 5,
+      "api_url": "https://deep.eyeeh.ca/v1/collections/saskatchewan-open-deep.json"
+    },
+    {
+      "id": "yukon-open-deep",
+      "name": "Yukon Open Geospatial & Heritage Index",
+      "name_fr": "Index géospatial et patrimonial ouvert du Yukon",
+      "summary": "Curated, schema-validated index of GeoYukon spatial data, LiDAR and elevation repositories, Whitehorse open data and transit, Yukon Geological Survey portals, permafrost, wildfire, hydrology, glacier research, and heritage archives for Yukon, Canada.",
+      "jurisdiction": "YT",
+      "city": "Whitehorse",
+      "entry_count": 16,
+      "category_count": 5,
+      "api_url": "https://deep.eyeeh.ca/v1/collections/yukon-open-deep.json"
     }
   ],
   "dimensions": [
@@ -33,7 +188,9 @@
       "name_en": "3D Models, Digital Twins & Spatial Media",
       "name_fr": "Modèles 3D, jumeaux numériques et médias spatiaux",
       "description_en": "Interactive 3D web viewers, real-time digital twins, printable city models, architectural assets, and commercial spatial platforms.",
-      "description_fr": "Visionneuses web 3D interactives, jumeaux numériques en temps réel, modèles imprimables en 3D, actifs architecturaux et plateformes spatiales."
+      "description_fr": "Visionneuses web 3D interactives, jumeaux numériques en temps réel, modèles imprimables en 3D, actifs architecturaux et plateformes spatiales.",
+      "entry_count": 76,
+      "api_url": "https://deep.eyeeh.ca/v1/dimensions/3d-spatial.json"
     },
     {
       "id": "geospatial-maps",
@@ -41,7 +198,9 @@
       "name_en": "Geospatial, LiDAR & Mapping",
       "name_fr": "Géospatial, LiDAR et cartographie",
       "description_en": "Authoritative municipal, provincial, and federal open geospatial layers, LiDAR elevation models, point clouds, photogrammetry, and Gaussian splats.",
-      "description_fr": "Couches géospatiales ouvertes officielles, modèles d'élévation LiDAR, nuages de points, photogrammétrie et éclaboussures gaussiennes."
+      "description_fr": "Couches géospatiales ouvertes officielles, modèles d'élévation LiDAR, nuages de points, photogrammétrie et éclaboussures gaussiennes.",
+      "entry_count": 128,
+      "api_url": "https://deep.eyeeh.ca/v1/dimensions/geospatial-maps.json"
     },
     {
       "id": "civic-transit",
@@ -49,7 +208,9 @@
       "name_en": "Transit, Infrastructure & Civic Tech",
       "name_fr": "Transport collectif, infrastructures et civique",
       "description_en": "Underground networks, PATH and indoor station models, GTFS/transit visualizations, corridor planning, and open civic-tech tools.",
-      "description_fr": "Réseaux souterrains, modèles PATH et gares intérieures, visualisations GTFS, planification de corridors et outils civiques ouverts."
+      "description_fr": "Réseaux souterrains, modèles PATH et gares intérieures, visualisations GTFS, planification de corridors et outils civiques ouverts.",
+      "entry_count": 46,
+      "api_url": "https://deep.eyeeh.ca/v1/dimensions/civic-transit.json"
     },
     {
       "id": "heritage-archives",
@@ -57,7 +218,9 @@
       "name_en": "Historical Reconstructions & Open Archives",
       "name_fr": "Reconstitutions historiques et archives ouvertes",
       "description_en": "Multi-decade urban evolution timelines, lost-landmark reconstructions, archival imagery, and temporal change analyses.",
-      "description_fr": "Chronologies d'évolution urbaine multi-décennales, reconstitutions de sites disparus, archives visuelles et analyses temporelles."
+      "description_fr": "Chronologies d'évolution urbaine multi-décennales, reconstitutions de sites disparus, archives visuelles et analyses temporelles.",
+      "entry_count": 46,
+      "api_url": "https://deep.eyeeh.ca/v1/dimensions/heritage-archives.json"
     },
     {
       "id": "environment-climate",
@@ -65,7 +228,9 @@
       "name_en": "Environment, Hydrology & Climate Models",
       "name_fr": "Environnement, hydrologie et climat",
       "description_en": "Floodplain, solar, shadow, wind, thermal, mobility, and urban-systems analytical simulations grounded in Canadian data.",
-      "description_fr": "Simulations analytiques de zones inondables, d'ensoleillement, d'ombre, de vent, de chaleur, de mobilité et de systèmes urbains."
+      "description_fr": "Simulations analytiques de zones inondables, d'ensoleillement, d'ombre, de vent, de chaleur, de mobilité et de systèmes urbains.",
+      "entry_count": 65,
+      "api_url": "https://deep.eyeeh.ca/v1/dimensions/environment-climate.json"
     },
     {
       "id": "culture-community",
@@ -73,7 +238,9 @@
       "name_en": "Open Media, Games, Virtual Worlds & Community",
       "name_fr": "Médias ouverts, mondes virtuels et communauté",
       "description_en": "Scale Minecraft builds, city-builder maps, flight-sim scenery, indie virtual worlds, and publicly viewable physical scale models.",
-      "description_fr": "Reconstructions Minecraft à l'échelle, cartes de simulateurs urbains et de vol, mondes virtuels indépendants et maquettes physiques."
+      "description_fr": "Reconstructions Minecraft à l'échelle, cartes de simulateurs urbains et de vol, mondes virtuels indépendants et maquettes physiques.",
+      "entry_count": 38,
+      "api_url": "https://deep.eyeeh.ca/v1/dimensions/culture-community.json"
     }
   ],
   "jurisdictions": [
@@ -83,7 +250,21 @@
       "name_fr": "Canada (Fédéral)",
       "tier": "federal",
       "row": 1,
-      "col": 1
+      "col": 1,
+      "collection_count": 1,
+      "entry_count": 31,
+      "free_open_count": 31,
+      "open_source_count": 5,
+      "high_confidence_count": 31,
+      "active_dimensions": [
+        "3d-spatial",
+        "civic-transit",
+        "culture-community",
+        "environment-climate",
+        "geospatial-maps",
+        "heritage-archives"
+      ],
+      "api_url": "https://deep.eyeeh.ca/v1/jurisdictions/ca.json"
     },
     {
       "code": "YT",
@@ -91,7 +272,20 @@
       "name_fr": "Yukon",
       "tier": "territorial",
       "row": 1,
-      "col": 2
+      "col": 2,
+      "collection_count": 1,
+      "entry_count": 16,
+      "free_open_count": 16,
+      "open_source_count": 0,
+      "high_confidence_count": 16,
+      "active_dimensions": [
+        "3d-spatial",
+        "civic-transit",
+        "environment-climate",
+        "geospatial-maps",
+        "heritage-archives"
+      ],
+      "api_url": "https://deep.eyeeh.ca/v1/jurisdictions/yt.json"
     },
     {
       "code": "NT",
@@ -99,7 +293,21 @@
       "name_fr": "Territoires du Nord-Ouest",
       "tier": "territorial",
       "row": 1,
-      "col": 3
+      "col": 3,
+      "collection_count": 1,
+      "entry_count": 14,
+      "free_open_count": 14,
+      "open_source_count": 1,
+      "high_confidence_count": 14,
+      "active_dimensions": [
+        "3d-spatial",
+        "civic-transit",
+        "culture-community",
+        "environment-climate",
+        "geospatial-maps",
+        "heritage-archives"
+      ],
+      "api_url": "https://deep.eyeeh.ca/v1/jurisdictions/nt.json"
     },
     {
       "code": "NU",
@@ -107,7 +315,21 @@
       "name_fr": "Nunavut",
       "tier": "territorial",
       "row": 1,
-      "col": 4
+      "col": 4,
+      "collection_count": 1,
+      "entry_count": 16,
+      "free_open_count": 15,
+      "open_source_count": 2,
+      "high_confidence_count": 16,
+      "active_dimensions": [
+        "3d-spatial",
+        "civic-transit",
+        "culture-community",
+        "environment-climate",
+        "geospatial-maps",
+        "heritage-archives"
+      ],
+      "api_url": "https://deep.eyeeh.ca/v1/jurisdictions/nu.json"
     },
     {
       "code": "NL",
@@ -115,7 +337,20 @@
       "name_fr": "Terre-Neuve-et-Labrador",
       "tier": "provincial",
       "row": 1,
-      "col": 7
+      "col": 7,
+      "collection_count": 1,
+      "entry_count": 18,
+      "free_open_count": 17,
+      "open_source_count": 0,
+      "high_confidence_count": 18,
+      "active_dimensions": [
+        "civic-transit",
+        "culture-community",
+        "environment-climate",
+        "geospatial-maps",
+        "heritage-archives"
+      ],
+      "api_url": "https://deep.eyeeh.ca/v1/jurisdictions/nl.json"
     },
     {
       "code": "BC",
@@ -123,7 +358,20 @@
       "name_fr": "Colombie-Britannique",
       "tier": "provincial",
       "row": 2,
-      "col": 1
+      "col": 1,
+      "collection_count": 1,
+      "entry_count": 28,
+      "free_open_count": 26,
+      "open_source_count": 9,
+      "high_confidence_count": 28,
+      "active_dimensions": [
+        "3d-spatial",
+        "civic-transit",
+        "culture-community",
+        "environment-climate",
+        "geospatial-maps"
+      ],
+      "api_url": "https://deep.eyeeh.ca/v1/jurisdictions/bc.json"
     },
     {
       "code": "AB",
@@ -131,7 +379,21 @@
       "name_fr": "Alberta",
       "tier": "provincial",
       "row": 2,
-      "col": 2
+      "col": 2,
+      "collection_count": 1,
+      "entry_count": 32,
+      "free_open_count": 29,
+      "open_source_count": 6,
+      "high_confidence_count": 32,
+      "active_dimensions": [
+        "3d-spatial",
+        "civic-transit",
+        "culture-community",
+        "environment-climate",
+        "geospatial-maps",
+        "heritage-archives"
+      ],
+      "api_url": "https://deep.eyeeh.ca/v1/jurisdictions/ab.json"
     },
     {
       "code": "SK",
@@ -139,7 +401,20 @@
       "name_fr": "Saskatchewan",
       "tier": "provincial",
       "row": 2,
-      "col": 3
+      "col": 3,
+      "collection_count": 1,
+      "entry_count": 22,
+      "free_open_count": 22,
+      "open_source_count": 2,
+      "high_confidence_count": 22,
+      "active_dimensions": [
+        "3d-spatial",
+        "civic-transit",
+        "environment-climate",
+        "geospatial-maps",
+        "heritage-archives"
+      ],
+      "api_url": "https://deep.eyeeh.ca/v1/jurisdictions/sk.json"
     },
     {
       "code": "MB",
@@ -147,7 +422,21 @@
       "name_fr": "Manitoba",
       "tier": "provincial",
       "row": 2,
-      "col": 4
+      "col": 4,
+      "collection_count": 1,
+      "entry_count": 25,
+      "free_open_count": 25,
+      "open_source_count": 3,
+      "high_confidence_count": 25,
+      "active_dimensions": [
+        "3d-spatial",
+        "civic-transit",
+        "culture-community",
+        "environment-climate",
+        "geospatial-maps",
+        "heritage-archives"
+      ],
+      "api_url": "https://deep.eyeeh.ca/v1/jurisdictions/mb.json"
     },
     {
       "code": "ON",
@@ -155,7 +444,21 @@
       "name_fr": "Ontario",
       "tier": "provincial",
       "row": 2,
-      "col": 5
+      "col": 5,
+      "collection_count": 2,
+      "entry_count": 104,
+      "free_open_count": 71,
+      "open_source_count": 36,
+      "high_confidence_count": 87,
+      "active_dimensions": [
+        "3d-spatial",
+        "civic-transit",
+        "culture-community",
+        "environment-climate",
+        "geospatial-maps",
+        "heritage-archives"
+      ],
+      "api_url": "https://deep.eyeeh.ca/v1/jurisdictions/on.json"
     },
     {
       "code": "QC",
@@ -163,7 +466,21 @@
       "name_fr": "Québec",
       "tier": "provincial",
       "row": 2,
-      "col": 6
+      "col": 6,
+      "collection_count": 1,
+      "entry_count": 41,
+      "free_open_count": 39,
+      "open_source_count": 7,
+      "high_confidence_count": 40,
+      "active_dimensions": [
+        "3d-spatial",
+        "civic-transit",
+        "culture-community",
+        "environment-climate",
+        "geospatial-maps",
+        "heritage-archives"
+      ],
+      "api_url": "https://deep.eyeeh.ca/v1/jurisdictions/qc.json"
     },
     {
       "code": "PE",
@@ -171,7 +488,19 @@
       "name_fr": "Île-du-Prince-Édouard",
       "tier": "provincial",
       "row": 2,
-      "col": 7
+      "col": 7,
+      "collection_count": 1,
+      "entry_count": 14,
+      "free_open_count": 14,
+      "open_source_count": 4,
+      "high_confidence_count": 13,
+      "active_dimensions": [
+        "civic-transit",
+        "environment-climate",
+        "geospatial-maps",
+        "heritage-archives"
+      ],
+      "api_url": "https://deep.eyeeh.ca/v1/jurisdictions/pe.json"
     },
     {
       "code": "NB",
@@ -179,7 +508,20 @@
       "name_fr": "Nouveau-Brunswick",
       "tier": "provincial",
       "row": 3,
-      "col": 6
+      "col": 6,
+      "collection_count": 1,
+      "entry_count": 18,
+      "free_open_count": 18,
+      "open_source_count": 1,
+      "high_confidence_count": 18,
+      "active_dimensions": [
+        "3d-spatial",
+        "civic-transit",
+        "environment-climate",
+        "geospatial-maps",
+        "heritage-archives"
+      ],
+      "api_url": "https://deep.eyeeh.ca/v1/jurisdictions/nb.json"
     },
     {
       "code": "NS",
@@ -187,12 +529,30 @@
       "name_fr": "Nouvelle-Écosse",
       "tier": "provincial",
       "row": 3,
-      "col": 7
+      "col": 7,
+      "collection_count": 1,
+      "entry_count": 20,
+      "free_open_count": 18,
+      "open_source_count": 3,
+      "high_confidence_count": 20,
+      "active_dimensions": [
+        "3d-spatial",
+        "civic-transit",
+        "environment-climate",
+        "geospatial-maps",
+        "heritage-archives"
+      ],
+      "api_url": "https://deep.eyeeh.ca/v1/jurisdictions/ns.json"
     }
   ],
   "endpoints": {
+    "openapi": "https://deep.eyeeh.ca/v1/openapi.json",
     "catalog_index": "https://deep.eyeeh.ca/v1/catalog/index.json",
     "entries": "https://deep.eyeeh.ca/v1/catalog/entries.json",
+    "collection_template": "https://deep.eyeeh.ca/v1/collections/{id}.json",
+    "dimension_template": "https://deep.eyeeh.ca/v1/dimensions/{id}.json",
+    "jurisdiction_template": "https://deep.eyeeh.ca/v1/jurisdictions/{code}.json",
+    "compare_page": "https://deep.eyeeh.ca/compare/",
     "entry_schema": "https://deep.eyeeh.ca/v1/schemas/entry.schema.json",
     "collection_schema": "https://deep.eyeeh.ca/v1/schemas/collection.schema.json",
     "atom_feed": "https://deep.eyeeh.ca/feeds/updates.xml"

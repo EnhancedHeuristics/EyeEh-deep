@@ -1,0 +1,30 @@
+id: geonova-elevation-explorer
+name: NSGI DataLocator — Elevation Explorer
+category: elevation-coastal-hazard
+entry_type:
+- web-app
+- dataset
+- point-cloud
+url: https://nsgi.novascotia.ca/datalocator/elevation/
+summary: Interactive provincial elevation and airborne LiDAR discovery tool enabling users to locate and
+  download elevation products across Nova Scotia.
+creators:
+- Government of Nova Scotia — NSGI / GeoNOVA
+coverage:
+  scope: nova-scotia-provincial
+access: free-open
+status: active
+tags:
+- lidar
+- elevation
+- dem
+- datalocator
+- nova-scotia
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+provenance:
+  discovered_via: open-data-portal
+  added_by: antigravity-agent
+  added_date: '2026-12-28'

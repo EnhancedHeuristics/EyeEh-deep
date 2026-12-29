@@ -1,0 +1,55 @@
+categories:
+  - id: official-open-data
+    name: Official & Municipal Open Geospatial Data
+    name_fr: Données géospatiales ouvertes officielles
+    short_name: Open Data & GIS
+    short_name_fr: Données et SIG
+    dimension: geospatial-maps
+    description: Data MB provincial geoportal, LiDAR coverage trackers, City of Winnipeg open data and LiDAR point-cloud indices, and City of Brandon open government datasets.
+    description_fr: Géoportail provincial Data MB, suivi de couverture LiDAR, données ouvertes et nuages de points LiDAR de Winnipeg, et portail gouvernemental ouvert de Brandon.
+    order: 1
+  - id: 3d-models-lidar
+    name: 3D City Models, Point Clouds & Canopy
+    name_fr: Modèles urbains 3D, nuages de points et canopée
+    short_name: 3D & Point Clouds
+    short_name_fr: 3D et nuages
+    dimension: 3d-spatial
+    description: Open academic 2.5D/3D building height models, aerial laser scanning tree canopies, and time-series photogrammetry point clouds centered on Winnipeg.
+    description_fr: Modèles universitaires ouverts de hauteurs de bâtiments 2,5D/3D, canopées issues du LiDAR aérien et séries temporelles photogrammétriques centrés sur Winnipeg.
+    order: 2
+  - id: transit-walkways
+    name: Transit, GTFS, Walkways & Civic Tech
+    name_fr: Transport collectif, GTFS, passerelles et civique
+    short_name: Transit & Walkways
+    short_name_fr: Transport et civique
+    dimension: civic-transit
+    description: Winnipeg Transit developer APIs, static GTFS schedules, on-time performance logs, walkway network datasets, and open civic-tech tools.
+    description_fr: API développeur et horaires GTFS de Winnipeg Transit, données de ponctualité, réseau de passerelles et outils civiques ouverts.
+    order: 3
+  - id: flood-hydrology-climate
+    name: Red River Flood, Hydrology & Climate
+    name_fr: Crues de la rivière Rouge, hydrologie et climat
+    short_name: Flood & Climate
+    short_name_fr: Crues et climat
+    dimension: environment-climate
+    description: Manitoba flood forecasts, Red and Assiniboine river level gauges, Lake Winnipeg watershed repositories, machine-learning flood susceptibility demos, and Prairie climate adaptation hubs.
+    description_fr: Prévisions de crues du Manitoba, stations hydrométriques des rivières Rouge et Assiniboine, dépôts du bassin du lac Winnipeg et recherche climatique des Prairies.
+    order: 4
+  - id: heritage-archives
+    name: Historical Sites & Open Archives
+    name_fr: Sites historiques et archives ouvertes
+    short_name: Heritage & Archives
+    short_name_fr: Patrimoine et archives
+    dimension: heritage-archives
+    description: Provincial archives, interactive historic site maps, municipal heritage building datasets, and architectural conservation portals in Manitoba.
+    description_fr: Archives provinciales, cartes interactives de lieux historiques, jeux de données municipaux du patrimoine et organismes de conservation architecturale.
+    order: 5
+  - id: culture-community-media
+    name: Civic Media, Museums & Community Projects
+    name_fr: Médias civiques, musées et projets communautaires
+    short_name: Culture & Media
+    short_name_fr: Culture et médias
+    dimension: culture-community
+    description: Public museums and notable open-source Winnipeg cultural and nostalgia software projects.
+    description_fr: Musées publics et projets logiciels culturels ou nostalgiques libres dédiés à Winnipeg.
+    order: 6

@@ -1,0 +1,32 @@
+id: ouranos-portraits-climatiques
+name: Ouranos — Portraits climatiques
+category: simulations
+entry_type:
+- web-app
+- simulation
+- dataset
+url: https://portraits.ouranos.ca/
+related_urls:
+- label: Ouranos Main Site
+  url: https://www.ouranos.ca/fr
+summary: Interactive regional climate projection portal created by Ouranos allowing researchers and municipalities to visualize and download historical climate baselines and future projections across Québec.
+creators:
+- Ouranos
+coverage:
+  scope: quebec-provincial
+access: free-open
+status: active
+tags:
+- quebec
+- ouranos
+- climate
+- projections
+- simulation
+last_verified: "2026-12-28"
+verification:
+  method: fetched-page
+  confidence: high
+provenance:
+  discovered_via: web-search
+  added_by: antigravity-agent
+  added_date: "2026-12-28"

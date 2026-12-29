@@ -1,0 +1,32 @@
+id: crdig-ulaval
+name: CRDIG — Centre de recherche en données et intelligence géospatiales (ULaval)
+category: interactive-web-maps
+city: Québec
+entry_type:
+- platform
+- research-paper
+url: https://crdig.ulaval.ca/
+related_urls:
+- label: Géospatial Québec Ecosystem
+  url: https://geospatial.quebec/
+summary: Université Laval research centre advancing 3D geospatial modeling, LiDAR analysis, 3D cadastre concepts, marine/riverine mapping, and smart-city spatial intelligence across Québec.
+creators:
+- Université Laval — CRDIG
+coverage:
+  scope: quebec-city
+access: free-open
+status: active
+tags:
+- ulaval
+- quebec-city
+- geomatics
+- 3d-cadastre
+- research
+last_verified: "2026-12-28"
+verification:
+  method: fetched-page
+  confidence: high
+provenance:
+  discovered_via: web-search
+  added_by: antigravity-agent
+  added_date: "2026-12-28"

@@ -1,0 +1,31 @@
+id: nunavut-cs-pals-gis
+name: Government of Nunavut Community Services Planning & Lands (CS-PALS)
+category: official-open-data
+entry_type:
+- dataset
+- platform
+url: https://cs-pals.ca/
+summary: Multilingual (English, French, Inuktitut, Inuinnaqtun) Government of Nunavut Department of Community
+  Services portal offering community planning, land administration, and downloadable GIS data and mapping.
+creators:
+- Government of Nunavut — Department of Community Services
+coverage:
+  scope: nunavut-territorial
+  area_notes: All Nunavut municipalities and community planning areas.
+access: free-open
+status: active
+tags:
+- nunavut
+- planning
+- gis
+- lands
+- inuktitut
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+  notes: HTTP 200 confirmed directly on multilingual CS Planning & Lands portal.
+provenance:
+  discovered_via: web-search
+  added_by: col-north-agent
+  added_date: '2026-12-28'

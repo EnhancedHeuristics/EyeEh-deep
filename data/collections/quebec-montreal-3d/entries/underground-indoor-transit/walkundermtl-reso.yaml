@@ -1,0 +1,25 @@
+id: walkundermtl-reso
+name: WalkUnderMTL — Montréal Underground City (RÉSO) Route Planner & Map
+category: underground-indoor-transit
+entry_type:
+- web-app
+url: https://walkundermtl.com/
+summary: Free indoor walking route planner and map navigating Montréal's RÉSO underground pedestrian network connecting downtown métro stations, shopping complexes, hotels, Palais des congrès, and Gare Centrale.
+coverage:
+  scope: downtown-montreal
+access: free-open
+status: active
+tags:
+- montreal
+- reso
+- underground-city
+- wayfinding
+- indoor-map
+last_verified: "2026-12-28"
+verification:
+  method: fetched-page
+  confidence: high
+provenance:
+  discovered_via: web-search
+  added_by: antigravity-agent
+  added_date: "2026-12-28"

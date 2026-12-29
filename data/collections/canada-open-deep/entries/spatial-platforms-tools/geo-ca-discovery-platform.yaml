@@ -1,0 +1,30 @@
+id: geo-ca-discovery-platform
+name: GEO.ca Discovery Platform & Map Browser
+category: spatial-platforms-tools
+entry_type:
+  - platform
+  - web-app
+url: https://geo.ca/
+demo_url: https://app.geo.ca/en-ca/map-browser
+summary: Collaborative federal, provincial, and territorial platform serving as Canada's unified hub for discovering, filtering, and visualizing open geospatial datasets through an interactive map browser.
+creators:
+  - Natural Resources Canada (CCMEO) & FPT Partners
+coverage:
+  scope: pan-canadian
+access: free-open
+status: active
+tags:
+  - geo-ca
+  - discovery
+  - map-browser
+  - cgdi
+  - open-data
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+  notes: Verified HTTP 200 on geo.ca and app.geo.ca map browser.
+provenance:
+  discovered_via: open-data-portal
+  added_by: col-national-on
+  added_date: '2026-12-28'

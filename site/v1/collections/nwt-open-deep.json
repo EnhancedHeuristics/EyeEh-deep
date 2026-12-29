@@ -1,0 +1,735 @@
+{
+  "schema_version": 1,
+  "collection": {
+    "id": "nwt-open-deep",
+    "name": "Northwest Territories Open Geospatial & Heritage Index",
+    "name_fr": "Index géospatial et patrimonial ouvert des Territoires du Nord-Ouest",
+    "summary": "Curated, schema-validated index of the NWT Centre for Geomatics, GNWT Open Data and ATLAS map viewer, NWT Geological Survey, Yellowknife open data and transit, wildfire and water stewardship portals, AuroraMAX, and Prince of Wales Northern Heritage Centre archives.",
+    "summary_fr": "Répertoire organisé et validé par schéma du Centre de géomatique des TNO, du portail de données ouvertes et de la visionneuse ATLAS du GTNO, de la Commission géologique des TNO, de Yellowknife, des portails sur les feux et l'eau, d'AuroraMAX et des archives du Centre du patrimoine septentrional Prince-de-Galles.",
+    "jurisdiction": "NT",
+    "city": "Yellowknife",
+    "dimensions": [
+      "3d-spatial",
+      "geospatial-maps",
+      "civic-transit",
+      "heritage-archives",
+      "environment-climate",
+      "culture-community"
+    ],
+    "status": "active",
+    "coverage_scopes": [
+      "city-of-yellowknife",
+      "nwt-territorial",
+      "mackenzie-great-slave",
+      "northern-research"
+    ],
+    "maintainer": "TitanHold / EyeEh-deep",
+    "roadmap_doc": "docs/ROADMAP.md",
+    "created_date": "2026-12-28",
+    "tags": [
+      "nwt",
+      "yellowknife",
+      "geomatics",
+      "wildfire",
+      "permafrost",
+      "heritage"
+    ]
+  },
+  "categories": [
+    {
+      "id": "official-open-data",
+      "name": "Official & Open Geospatial Data",
+      "name_fr": "Données géospatiales ouvertes officielles",
+      "short_name": "Open Data",
+      "short_name_fr": "Données ouvertes",
+      "dimension": "geospatial-maps",
+      "description": "Territorial and municipal open data portals, geomatics services, and geological survey repositories for the Northwest Territories and Yellowknife.",
+      "description_fr": "Portails de données ouvertes territoriaux et municipaux, services de géomatique et dépôts géologiques des Territoires du Nord-Ouest et de Yellowknife.",
+      "order": 1
+    },
+    {
+      "id": "interactive-web-maps",
+      "name": "Interactive Map Viewers",
+      "name_fr": "Visionneuses cartographiques interactives",
+      "short_name": "Web Maps",
+      "short_name_fr": "Cartes web",
+      "dimension": "3d-spatial",
+      "description": "Authoritative browser-based mapping viewers for land administration, parcel data, and topographic layers across NWT.",
+      "description_fr": "Visionneuses cartographiques officielles dans le navigateur pour l'administration des terres, le cadastre et la topographie aux TNO.",
+      "order": 2
+    },
+    {
+      "id": "civic-transit-infrastructure",
+      "name": "Transit & Civic Infrastructure",
+      "name_fr": "Transport collectif et infrastructures",
+      "short_name": "Transit & Civic",
+      "short_name_fr": "Transport et civique",
+      "dimension": "civic-transit",
+      "description": "Yellowknife public transit schedules, route layouts, and municipal mobility resources.",
+      "description_fr": "Horaires, itinéraires et ressources de mobilité du transport en commun de Yellowknife.",
+      "order": 3
+    },
+    {
+      "id": "environment-climate-permafrost",
+      "name": "Wildfire, Water & Climate Portals",
+      "name_fr": "Feux de forêt, eau et climat",
+      "short_name": "Environment & Fire",
+      "short_name_fr": "Environnement et feux",
+      "dimension": "environment-climate",
+      "description": "Live wildfire updates, water stewardship monitoring, and climate change knowledge portals across NWT.",
+      "description_fr": "Mises à jour sur les feux de forêt, intendance des eaux et portails sur les changements climatiques aux TNO.",
+      "order": 4
+    },
+    {
+      "id": "heritage-archives-place-names",
+      "name": "Heritage Centre & Territorial Archives",
+      "name_fr": "Centre du patrimoine et archives territoriales",
+      "short_name": "Heritage & Archives",
+      "short_name_fr": "Patrimoine et archives",
+      "dimension": "heritage-archives",
+      "description": "Territorial museum collections, online exhibits, historical maps, and archival holdings in Yellowknife.",
+      "description_fr": "Collections muséales territoriales, expositions en ligne, cartes historiques et fonds d'archives à Yellowknife.",
+      "order": 5
+    },
+    {
+      "id": "research-community-media",
+      "name": "Research Institutes, Observatories & Open Maps",
+      "name_fr": "Instituts de recherche, observatoires et cartes ouvertes",
+      "short_name": "Research & Media",
+      "short_name_fr": "Recherche et médias",
+      "dimension": "culture-community",
+      "description": "Northern research licensing portals, aurora observatories, and open civic data repositories focused on Yellowknife and NWT.",
+      "description_fr": "Portails de recherche nordique, observatoires d'aurores boréales et dépôts civiques ouverts sur Yellowknife et les TNO.",
+      "order": 6
+    }
+  ],
+  "count": 14,
+  "entries": [
+    {
+      "id": "aurora-research-institute",
+      "name": "Aurora Research Institute (Aurora College)",
+      "category": "research-community-media",
+      "entry_type": [
+        "platform",
+        "research-paper"
+      ],
+      "url": "https://nwtresearch.com/",
+      "summary": "Research division of Aurora College licensing scientific research across the NWT, operating regional research centres, and publishing northern science resources.",
+      "creators": [
+        "Aurora College — Aurora Research Institute"
+      ],
+      "coverage": {
+        "scope": "northern-research",
+        "area_notes": "Territory-wide research licensing with centres including Inuvik and Yellowknife."
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "nwt",
+        "research",
+        "science",
+        "arctic",
+        "college"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "HTTP 200 confirmed directly on nwtresearch.com."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "col-north-agent",
+        "added_date": "2026-12-28"
+      },
+      "collection": "nwt-open-deep",
+      "collection_name": "Northwest Territories Open Geospatial & Heritage Index",
+      "jurisdiction": "NT",
+      "city": "Yellowknife",
+      "category_name": "Research Institutes, Observatories & Open Maps",
+      "dimension": "culture-community"
+    },
+    {
+      "id": "auroramax-yellowknife",
+      "name": "AuroraMAX Yellowknife Aurora Observatory",
+      "category": "research-community-media",
+      "entry_type": [
+        "web-app",
+        "platform"
+      ],
+      "url": "https://auroramax.com/",
+      "summary": "Public outreach observatory and web portal providing aurora borealis sky monitoring and viewing resources centered on Yellowknife, Northwest Territories.",
+      "creators": [
+        "University of Calgary — AuroraMAX"
+      ],
+      "coverage": {
+        "scope": "city-of-yellowknife",
+        "area_notes": "Sky observatory positioned in Yellowknife, NWT."
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "yellowknife",
+        "nwt",
+        "aurora",
+        "observatory",
+        "space-weather"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "HTTP 200 confirmed directly; SPA requires JavaScript to render live view."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "col-north-agent",
+        "added_date": "2026-12-28"
+      },
+      "collection": "nwt-open-deep",
+      "collection_name": "Northwest Territories Open Geospatial & Heritage Index",
+      "jurisdiction": "NT",
+      "city": "Yellowknife",
+      "category_name": "Research Institutes, Observatories & Open Maps",
+      "dimension": "culture-community"
+    },
+    {
+      "id": "city-of-yellowknife-open-data",
+      "name": "City of Yellowknife Open Data Portal",
+      "category": "official-open-data",
+      "entry_type": [
+        "platform",
+        "dataset"
+      ],
+      "url": "https://amgis.yellowknife.ca/portal/apps/sites/#/open-data",
+      "summary": "Municipal spatial open data hub managed by the City of Yellowknife Asset Management and GIS division, sharing civic datasets for planning, utilities, roads, and boundaries.",
+      "creators": [
+        "City of Yellowknife — AMGIS"
+      ],
+      "coverage": {
+        "scope": "city-of-yellowknife",
+        "area_notes": "Municipal boundaries of Yellowknife, NWT."
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "yellowknife",
+        "nwt",
+        "open-data",
+        "gis",
+        "municipal"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "HTTP 200 confirmed directly on ArcGIS Hub SPA."
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "col-north-agent",
+        "added_date": "2026-12-28"
+      },
+      "collection": "nwt-open-deep",
+      "collection_name": "Northwest Territories Open Geospatial & Heritage Index",
+      "jurisdiction": "NT",
+      "city": "Yellowknife",
+      "category_name": "Official & Open Geospatial Data",
+      "dimension": "geospatial-maps"
+    },
+    {
+      "id": "city-of-yellowknife-transit",
+      "name": "City of Yellowknife Transit",
+      "category": "civic-transit-infrastructure",
+      "entry_type": [
+        "platform",
+        "document"
+      ],
+      "url": "https://www.yellowknife.ca/transit",
+      "summary": "Official City of Yellowknife public transit portal covering bus routes, schedules, fares, and accessible transit service information for the territorial capital.",
+      "creators": [
+        "City of Yellowknife"
+      ],
+      "coverage": {
+        "scope": "city-of-yellowknife",
+        "area_notes": "City of Yellowknife municipal bus routes."
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "yellowknife",
+        "nwt",
+        "transit",
+        "bus",
+        "municipal"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "HTTP 200 confirmed directly on official City of Yellowknife transit page."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "col-north-agent",
+        "added_date": "2026-12-28"
+      },
+      "collection": "nwt-open-deep",
+      "collection_name": "Northwest Territories Open Geospatial & Heritage Index",
+      "jurisdiction": "NT",
+      "city": "Yellowknife",
+      "category_name": "Transit & Civic Infrastructure",
+      "dimension": "civic-transit"
+    },
+    {
+      "id": "gnwt-atlas-map-viewer",
+      "name": "GNWT ATLAS Interactive Map Viewer",
+      "category": "interactive-web-maps",
+      "entry_type": [
+        "web-app",
+        "platform"
+      ],
+      "url": "https://www.maps.geomatics.gov.nt.ca/HTML5Viewer_Prod/index.html?viewer=ATLAS",
+      "summary": "Administration of the Territorial Lands Act System (ATLAS) web-mapping viewer displaying land parcels, Commissioner's and Territorial lands, imagery, and active resource interests across NWT.",
+      "creators": [
+        "Government of the Northwest Territories — Centre for Geomatics"
+      ],
+      "coverage": {
+        "scope": "nwt-territorial",
+        "area_notes": "Territory-wide land administration, parcels, and topographic layers."
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "nwt",
+        "atlas",
+        "web-map",
+        "parcels",
+        "land-administration"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "HTTP 200 confirmed via Windows SChannel curl (HTML5 viewer; Python urllib lacked intermediate CA cert)."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "col-north-agent",
+        "added_date": "2026-12-28"
+      },
+      "collection": "nwt-open-deep",
+      "collection_name": "Northwest Territories Open Geospatial & Heritage Index",
+      "jurisdiction": "NT",
+      "city": "Yellowknife",
+      "category_name": "Interactive Map Viewers",
+      "dimension": "3d-spatial"
+    },
+    {
+      "id": "gnwt-climate-change-archive",
+      "name": "GNWT Climate Change Legacy Portal (ECC)",
+      "category": "environment-climate-permafrost",
+      "entry_type": [
+        "archive",
+        "document"
+      ],
+      "url": "https://www.gov.nt.ca/ecc/en/services/climate-change",
+      "summary": "Legacy Environment and Climate Change portal preserving information on climate change impacts and the NWT Climate Change Strategic Framework.",
+      "creators": [
+        "Government of the Northwest Territories — Environment and Climate Change"
+      ],
+      "coverage": {
+        "scope": "nwt-territorial",
+        "area_notes": "Territory-wide climate strategy and impact documentation."
+      },
+      "access": "free-open",
+      "status": "static-snapshot",
+      "tags": [
+        "nwt",
+        "climate",
+        "adaptation",
+        "archive",
+        "environment"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "HTTP 200 confirmed directly; page displays banner noting the legacy ECC subsite is no longer updated and directing users to GNWT.ca."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "col-north-agent",
+        "added_date": "2026-12-28"
+      },
+      "collection": "nwt-open-deep",
+      "collection_name": "Northwest Territories Open Geospatial & Heritage Index",
+      "jurisdiction": "NT",
+      "city": "Yellowknife",
+      "category_name": "Wildfire, Water & Climate Portals",
+      "dimension": "environment-climate"
+    },
+    {
+      "id": "gnwt-open-data-portal",
+      "name": "Government of the Northwest Territories Open Data Portal",
+      "category": "official-open-data",
+      "entry_type": [
+        "platform",
+        "dataset"
+      ],
+      "url": "https://opendata.gov.nt.ca/",
+      "summary": "Central GNWT open data catalogue providing public access to datasets published by territorial departments across topics including communities, economy, environment, and statistics.",
+      "creators": [
+        "Government of the Northwest Territories"
+      ],
+      "coverage": {
+        "scope": "nwt-territorial",
+        "area_notes": "Territory-wide departmental open datasets."
+      },
+      "access": "free-open",
+      "status": "active",
+      "key_metrics": "341 datasets across 12 organisations and 15 topics observed during check.",
+      "tags": [
+        "nwt",
+        "open-data",
+        "government",
+        "datasets",
+        "ckan"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "HTTP 200 confirmed via Windows SChannel curl (Python urllib lacked intermediate CA cert)."
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "col-north-agent",
+        "added_date": "2026-12-28"
+      },
+      "collection": "nwt-open-deep",
+      "collection_name": "Northwest Territories Open Geospatial & Heritage Index",
+      "jurisdiction": "NT",
+      "city": "Yellowknife",
+      "category_name": "Official & Open Geospatial Data",
+      "dimension": "geospatial-maps"
+    },
+    {
+      "id": "nwt-archives",
+      "name": "Northwest Territories Archives",
+      "category": "heritage-archives-place-names",
+      "entry_type": [
+        "archive",
+        "platform"
+      ],
+      "url": "https://www.pwnhc.ca/en/nwt-archives",
+      "summary": "Territorial archival repository hosted by the Prince of Wales Northern Heritage Centre preserving historical documents, photographs, maps, and audiovisual records of the NWT.",
+      "creators": [
+        "Prince of Wales Northern Heritage Centre — NWT Archives"
+      ],
+      "coverage": {
+        "scope": "nwt-territorial",
+        "area_notes": "Territory-wide archival holdings accessible through Yellowknife."
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "nwt",
+        "archives",
+        "history",
+        "maps",
+        "heritage"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "HTTP 200 confirmed via Windows SChannel curl; nwtarchives.ca redirects directly to this canonical URL."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "col-north-agent",
+        "added_date": "2026-12-28"
+      },
+      "collection": "nwt-open-deep",
+      "collection_name": "Northwest Territories Open Geospatial & Heritage Index",
+      "jurisdiction": "NT",
+      "city": "Yellowknife",
+      "category_name": "Heritage Centre & Territorial Archives",
+      "dimension": "heritage-archives"
+    },
+    {
+      "id": "nwt-geological-survey",
+      "name": "Northwest Territories Geological Survey (NTGS)",
+      "category": "official-open-data",
+      "entry_type": [
+        "platform",
+        "dataset"
+      ],
+      "url": "https://www.nwtgeoscience.ca/",
+      "summary": "Authoritative territorial geoscience portal providing geological maps, mineral exploration assessment reports, surficial geology, and northern permafrost research publications.",
+      "creators": [
+        "Northwest Territories Geological Survey"
+      ],
+      "coverage": {
+        "scope": "nwt-territorial",
+        "area_notes": "Territory-wide geology, mineral resources, and permafrost science."
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "nwt",
+        "geology",
+        "permafrost",
+        "geoscience",
+        "maps"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "HTTP 200 confirmed directly on NTGS portal."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "col-north-agent",
+        "added_date": "2026-12-28"
+      },
+      "collection": "nwt-open-deep",
+      "collection_name": "Northwest Territories Open Geospatial & Heritage Index",
+      "jurisdiction": "NT",
+      "city": "Yellowknife",
+      "category_name": "Official & Open Geospatial Data",
+      "dimension": "geospatial-maps"
+    },
+    {
+      "id": "nwt-centre-for-geomatics",
+      "name": "NWT Centre for Geomatics",
+      "category": "official-open-data",
+      "entry_type": [
+        "platform",
+        "dataset"
+      ],
+      "url": "https://www.geomatics.gov.nt.ca/en",
+      "related_urls": [
+        {
+          "label": "GNWT ECC Geomatics Program Page",
+          "url": "https://www.gov.nt.ca/ecc/en/services/nwt-centre-geomatics"
+        }
+      ],
+      "summary": "Central Government of the Northwest Territories hub for geospatial services, remote sensing, web-mapping applications, and downloadable territorial spatial data.",
+      "creators": [
+        "Government of the Northwest Territories — Centre for Geomatics"
+      ],
+      "coverage": {
+        "scope": "nwt-territorial",
+        "area_notes": "Territory-wide spatial infrastructure across all NWT regions."
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "nwt",
+        "geomatics",
+        "gis",
+        "remote-sensing",
+        "open-data"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "HTTP 200 confirmed directly on bilingual EN/FR portal."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "col-north-agent",
+        "added_date": "2026-12-28"
+      },
+      "collection": "nwt-open-deep",
+      "collection_name": "Northwest Territories Open Geospatial & Heritage Index",
+      "jurisdiction": "NT",
+      "city": "Yellowknife",
+      "category_name": "Official & Open Geospatial Data",
+      "dimension": "geospatial-maps"
+    },
+    {
+      "id": "nwt-water-stewardship",
+      "name": "NWT Water Stewardship Portal",
+      "category": "environment-climate-permafrost",
+      "entry_type": [
+        "platform",
+        "document"
+      ],
+      "url": "https://www.nwtwaterstewardship.ca/",
+      "summary": "Collaborative water stewardship portal tracking aquatic health, water quality monitoring, strategy progress, and transboundary agreements including the Mackenzie River Basin.",
+      "creators": [
+        "Government of the Northwest Territories — Water Stewardship Partners"
+      ],
+      "coverage": {
+        "scope": "mackenzie-great-slave",
+        "area_notes": "Mackenzie River Basin, Great Slave Lake, and NWT watersheds."
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "nwt",
+        "water",
+        "mackenzie-river",
+        "hydrology",
+        "monitoring"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "HTTP 200 confirmed directly on bilingual EN/FR portal."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "col-north-agent",
+        "added_date": "2026-12-28"
+      },
+      "collection": "nwt-open-deep",
+      "collection_name": "Northwest Territories Open Geospatial & Heritage Index",
+      "jurisdiction": "NT",
+      "city": "Yellowknife",
+      "category_name": "Wildfire, Water & Climate Portals",
+      "dimension": "environment-climate"
+    },
+    {
+      "id": "nwt-wildfire-update",
+      "name": "NWT Wildfire Update & Fire Data Portal",
+      "category": "environment-climate-permafrost",
+      "entry_type": [
+        "web-app",
+        "platform"
+      ],
+      "url": "https://www.gov.nt.ca/ecc/services/wildfire-update/en/firedata",
+      "summary": "Official GNWT Environment and Climate Change portal reporting active wildfire conditions, danger levels, and seasonal fire updates across Northwest Territories regions.",
+      "creators": [
+        "Government of the Northwest Territories — Environment and Climate Change"
+      ],
+      "coverage": {
+        "scope": "nwt-territorial",
+        "area_notes": "Territory-wide wildfire monitoring regions."
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "nwt",
+        "wildfire",
+        "emergency",
+        "monitoring",
+        "environment"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "HTTP 200 confirmed directly on ECC firedata page."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "col-north-agent",
+        "added_date": "2026-12-28"
+      },
+      "collection": "nwt-open-deep",
+      "collection_name": "Northwest Territories Open Geospatial & Heritage Index",
+      "jurisdiction": "NT",
+      "city": "Yellowknife",
+      "category_name": "Wildfire, Water & Climate Portals",
+      "dimension": "environment-climate"
+    },
+    {
+      "id": "pwnhc-heritage-centre",
+      "name": "Prince of Wales Northern Heritage Centre (PWNHC)",
+      "category": "heritage-archives-place-names",
+      "entry_type": [
+        "archive",
+        "platform"
+      ],
+      "url": "https://www.pwnhc.ca/en",
+      "summary": "Official portal of the territorial museum in Yellowknife providing online exhibits, museum collections, objects showcase, and educational resources documenting NWT cultures and landscapes.",
+      "creators": [
+        "Prince of Wales Northern Heritage Centre"
+      ],
+      "coverage": {
+        "scope": "nwt-territorial",
+        "area_notes": "Territory-wide museum collections housed in Yellowknife."
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "nwt",
+        "yellowknife",
+        "museum",
+        "heritage",
+        "exhibits"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "HTTP 200 confirmed via Windows SChannel curl (Python urllib lacked intermediate CA cert)."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "col-north-agent",
+        "added_date": "2026-12-28"
+      },
+      "collection": "nwt-open-deep",
+      "collection_name": "Northwest Territories Open Geospatial & Heritage Index",
+      "jurisdiction": "NT",
+      "city": "Yellowknife",
+      "category_name": "Heritage Centre & Territorial Archives",
+      "dimension": "heritage-archives"
+    },
+    {
+      "id": "schoolofcities-yellowknife",
+      "name": "School of Cities — Yellowknife Data & Maps",
+      "category": "research-community-media",
+      "entry_type": [
+        "source-code",
+        "dataset"
+      ],
+      "url": "https://github.com/schoolofcities/yellowknife",
+      "summary": "Open GitHub repository from the University of Toronto School of Cities containing data and maps of Yellowknife across topics including CO2, commuting, fire, green space, and municipal datasets.",
+      "creators": [
+        "University of Toronto — School of Cities"
+      ],
+      "last_updated": "2024-10-10",
+      "coverage": {
+        "scope": "city-of-yellowknife",
+        "area_notes": "Yellowknife, Northwest Territories."
+      },
+      "access": "free-open",
+      "status": "static-snapshot",
+      "open_source": true,
+      "key_metrics": "Contains directories: co2, commuting, fire, green_space, maps, yellowknife-city-data.",
+      "tags": [
+        "yellowknife",
+        "nwt",
+        "github",
+        "maps",
+        "open-data"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "github-api",
+        "confidence": "high",
+        "notes": "Inspected via GitHub API (README, contents, pushed_at=2024-10-10, 1 star, no SPDX license declared)."
+      },
+      "provenance": {
+        "discovered_via": "github",
+        "added_by": "col-north-agent",
+        "added_date": "2026-12-28"
+      },
+      "collection": "nwt-open-deep",
+      "collection_name": "Northwest Territories Open Geospatial & Heritage Index",
+      "jurisdiction": "NT",
+      "city": "Yellowknife",
+      "category_name": "Research Institutes, Observatories & Open Maps",
+      "dimension": "culture-community"
+    }
+  ]
+}

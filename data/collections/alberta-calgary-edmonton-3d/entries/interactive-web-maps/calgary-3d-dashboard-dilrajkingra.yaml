@@ -1,0 +1,41 @@
+id: calgary-3d-dashboard-dilrajkingra
+name: Calgary 3D Downtown Building Dashboard
+category: interactive-web-maps
+entry_type:
+- web-app
+- source-code
+url: https://github.com/dilrajkingra/calgary-3d-dashboard
+summary: Full-stack 3D dashboard visualizing 310 downtown Calgary buildings using React, Three.js, and
+  Flask, with natural-language querying, click inspection, and SQLite project persistence.
+creators:
+- dilrajkingra
+last_updated: '2026-04-23'
+coverage:
+  scope: downtown-calgary
+access: free-open
+status: active
+open_source: true
+tech_stack:
+- React
+- Three.js
+- Flask
+- Python
+- SQLite
+data_sources:
+- OpenStreetMap
+- City of Calgary Open Data
+key_metrics: 310 downtown Calgary buildings; 1 GitHub star
+tags:
+- calgary
+- threejs
+- dashboard
+- llm
+last_verified: '2026-12-28'
+verification:
+  method: github-api
+  confidence: high
+  notes: Verified via GitHub API.
+provenance:
+  discovered_via: github
+  added_by: antigravity-agent
+  added_date: '2026-12-28'

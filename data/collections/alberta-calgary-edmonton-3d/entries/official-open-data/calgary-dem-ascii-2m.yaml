@@ -1,0 +1,34 @@
+id: calgary-dem-ascii-2m
+name: City of Calgary Digital Elevation Model (DEM) — ASCII 2m
+category: official-open-data
+entry_type:
+- dataset
+url: https://data.calgary.ca/Base-Maps/Digital-Elevation-Model-DEM-ASCII-2m/eink-tu9p
+summary: Bare-earth 2-metre resolution Digital Elevation Model of Calgary ground surface topography derived
+  from aerial LiDAR for 3D spatial analysis, slope modeling, and terrain rendering.
+creators:
+- City of Calgary
+last_updated: '2020-12-14'
+coverage:
+  scope: city-of-calgary
+access: free-open
+status: active
+formats:
+- ASCII
+data_sources:
+- City of Calgary aerial LiDAR
+key_metrics: 2 m bare-earth raster grid
+tags:
+- calgary
+- dem
+- lidar
+- elevation
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+  notes: Verified via Socrata view API and HTTP 200 page check.
+provenance:
+  discovered_via: open-data-portal
+  added_by: antigravity-agent
+  added_date: '2026-12-28'

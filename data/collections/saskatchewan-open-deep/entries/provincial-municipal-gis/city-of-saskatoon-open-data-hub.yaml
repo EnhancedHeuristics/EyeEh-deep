@@ -1,0 +1,38 @@
+id: city-of-saskatoon-open-data-hub
+name: City of Saskatoon Open Data Hub
+category: provincial-municipal-gis
+city: Saskatoon
+entry_type:
+  - platform
+  - dataset
+url: https://open-saskatoon.opendata.arcgis.com/
+summary: Official ArcGIS Hub open data portal for the City of Saskatoon providing downloadable municipal datasets in CSV, KML, GeoJSON, GeoTIFF, and WMS/WFS spatial service formats.
+creators:
+  - City of Saskatoon
+coverage:
+  scope: saskatoon-city
+access: free-open
+status: active
+tech_stack:
+  - ArcGIS Hub
+formats:
+  - CSV
+  - KML
+  - GeoJSON
+  - GeoTIFF
+  - WMS
+  - WFS
+tags:
+  - saskatoon
+  - open-data
+  - arcgis-hub
+  - gis
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+  notes: Verified HTTP 200 ArcGIS Hub portal response.
+provenance:
+  discovered_via: open-data-portal
+  added_by: col-prairies
+  added_date: '2026-12-28'

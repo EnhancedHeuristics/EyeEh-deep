@@ -1,0 +1,35 @@
+id: winnipeg-transit-gtfs
+name: Winnipeg Transit GTFS Schedule Feed
+category: transit-walkways
+entry_type:
+  - dataset
+url: https://gtfs.winnipegtransit.com/google_transit.zip
+related_urls:
+  - label: City of Winnipeg Transit
+    url: https://www.winnipeg.ca/services-programs/transportation-roads-parking/transit
+summary: Official static General Transit Feed Specification (GTFS) schedule archive for Winnipeg Transit routes, stops, shapes, and timetables.
+creators:
+  - City of Winnipeg — Winnipeg Transit
+coverage:
+  scope: winnipeg-city
+access: free-open
+status: active
+formats:
+  - GTFS
+  - ZIP
+  - CSV
+key_metrics: Observed 4,458,749-byte zip archive during verification.
+tags:
+  - winnipeg
+  - transit
+  - gtfs
+  - open-data
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+  notes: Verified HTTP 200 HEAD response (application/zip, 4,458,749 bytes).
+provenance:
+  discovered_via: open-data-portal
+  added_by: col-prairies
+  added_date: '2026-12-28'

@@ -1,0 +1,29 @@
+id: iceberg-finder-nl
+name: Iceberg Finder (Newfoundland & Labrador)
+category: culture-parks-community
+entry_type:
+- web-app
+- platform
+url: https://icebergfinder.com/
+summary: Interactive public tracking map combining operator and visitor sightings to locate drifting icebergs
+  along Newfoundland and Labrador's Iceberg Alley.
+creators:
+- Newfoundland and Labrador Tourism
+coverage:
+  scope: nl-offshore-marine
+access: free-open
+status: active
+tags:
+- icebergs
+- map
+- tourism
+- newfoundland
+- labrador
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+provenance:
+  discovered_via: web-search
+  added_by: antigravity-agent
+  added_date: '2026-12-28'

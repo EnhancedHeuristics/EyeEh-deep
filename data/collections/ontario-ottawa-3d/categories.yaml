@@ -1,0 +1,64 @@
+categories:
+  - id: ottawa-3d-data
+    name: Ottawa-Gatineau & NCR Open 3D & GIS Data
+    name_fr: Données 3D et SIG ouvertes d'Ottawa-Gatineau et de la CCN
+    short_name: Ottawa & NCR Data
+    short_name_fr: Données Ottawa et CCN
+    dimension: geospatial-maps
+    description: Official City of Ottawa 3D building models, open data portals, interactive municipal maps, and National Capital Commission geospatial hubs.
+    description_fr: Modèles officiels de bâtiments 3D de la Ville d'Ottawa, portails de données ouvertes, cartes interactives et carrefour géospatial de la CCN.
+    order: 1
+  - id: provincial-regional-gis
+    name: Regional Ontario Imagery & Open GIS (Outside Toronto)
+    name_fr: Imagerie et SIG ouverts régionaux de l'Ontario (hors Toronto)
+    short_name: Regional Ontario GIS
+    short_name_fr: SIG régional Ontario
+    dimension: geospatial-maps
+    description: Regional aerial orthophotography indices (DRAPE, SWOOP) and municipal open geospatial portals for Hamilton, Kingston, Waterloo, and London.
+    description_fr: Index d'orthophotographies régionales (DRAPE, SWOOP) et portails SIG ouverts de Hamilton, Kingston, Waterloo et London.
+    order: 2
+  - id: digital-twins-viewers
+    name: Digital Twins, 3D Viewers & Conceptual Models
+    name_fr: Jumeaux numériques, visionneuses 3D et modèles conceptuels
+    short_name: Twins & Viewers
+    short_name_fr: Jumeaux et visionneuses
+    dimension: 3d-spatial
+    description: Research labs, municipal 3D zoning viewers, and downloadable downtown conceptual 3D models in Ottawa and Kitchener-Waterloo.
+    description_fr: Laboratoires de recherche, visionneuses municipales de zonage 3D et modèles conceptuels 3D téléchargeables à Ottawa et Kitchener-Waterloo.
+    order: 3
+  - id: transit-civic-3d
+    name: Transit Feeds & 3D Civic Visualizations
+    name_fr: Données de transport collectif et visualisations civiques 3D
+    short_name: Transit & Civic
+    short_name_fr: Transport et civique
+    dimension: civic-transit
+    description: Real-time GTFS feeds and MapLibre 3D transit display projects serving Ottawa and regional Ontario civic tech communities.
+    description_fr: Flux GTFS en temps réel et projets de visualisation de transport 3D MapLibre desservant Ottawa et les communautés civiques de l'Ontario.
+    order: 4
+  - id: heritage-conservation
+    name: Heritage Districts & Architectural 3D Models
+    name_fr: Secteurs patrimoniaux et modèles architecturaux 3D
+    short_name: Heritage & Landmarks
+    short_name_fr: Patrimoine et sites
+    dimension: heritage-archives
+    description: Heritage conservation district GIS layers and open 3D models of Parliament Hill and historic Ottawa landmarks.
+    description_fr: Couches SIG des districts de conservation du patrimoine et modèles 3D ouverts de la Colline du Parlement et des lieux historiques d'Ottawa.
+    order: 5
+  - id: watershed-flood-models
+    name: Conservation Authority & Flood Hazard Mapping
+    name_fr: Offices de protection de la nature et cartes d'inondation
+    short_name: Watershed & Flood
+    short_name_fr: Bassins et inondations
+    dimension: environment-climate
+    description: Regional conservation authority GIS portals and floodplain open data covering the Rideau Valley and Grand River watersheds.
+    description_fr: Portails SIG et données ouvertes sur les zones inondables couvrant les bassins versants de la vallée Rideau et de la rivière Grand.
+    order: 6
+  - id: community-sims-games
+    name: Interactive 3D Rides, Worlds & Community Builds
+    name_fr: Parcours 3D interactifs, mondes et créations communautaires
+    short_name: 3D Rides & Worlds
+    short_name_fr: Parcours et mondes 3D
+    dimension: culture-community
+    description: Browser-based 3D explorations and open-source interactive experiences grounded in real Ottawa topography and street networks.
+    description_fr: Explorations 3D dans le navigateur et expériences interactives libres fondées sur le relief et le réseau routier réels d'Ottawa.
+    order: 7

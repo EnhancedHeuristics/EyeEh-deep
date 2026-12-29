@@ -1,0 +1,37 @@
+id: wildfire-lidar-severity-bc
+name: BC Wildfire Pre-Fire LiDAR Structure & Burn Severity
+category: simulations
+entry_type:
+- research-paper
+- source-code
+url: https://github.com/seidumohammed/wildfire-lidar-severity
+summary: Geospatial modeling repository evaluating how pre-fire forest vertical structure from GEDI LiDAR,
+  terrain, and NDVI correlate with burn severity (dNBR) for British Columbia wildfire K61884 (2021).
+creators:
+- seidumohammed
+last_updated: '2026-12-05'
+coverage:
+  scope: bc-provincial
+access: free-open
+status: research-prototype
+open_source: true
+tech_stack:
+- Python
+- XGBoost
+data_sources:
+- GEDI LiDAR
+key_metrics: 'Preliminary results: 5,848 samples; 2 km spatial block validation; R² 0.15 to 0.22'
+tags:
+- wildfire
+- lidar
+- gedi
+- british-columbia
+last_verified: '2026-12-28'
+verification:
+  method: github-api
+  confidence: high
+  notes: Verified via GitHub API and README excerpt.
+provenance:
+  discovered_via: github
+  added_by: antigravity-agent
+  added_date: '2026-12-28'

@@ -1,0 +1,36 @@
+id: halifax-transit-feed-archive
+name: Halifax Transit GTFS Feed Generator (Archived)
+category: civic-transit-mapping
+entry_type:
+- source-code
+- archive
+url: https://github.com/wlach/halifax-transit-feed
+summary: Archived historical Python tool that built a Google Transit Feed Specification (GTFS) schedule
+  package for Halifax Transit.
+creators:
+- wlach
+last_updated: '2010-01-30'
+coverage:
+  scope: halifax-regional
+access: free-open
+status: archived
+open_source: true
+tech_stack:
+- Python
+formats:
+- GTFS
+key_metrics: 8 GitHub stars; archived repository on GitHub.
+tags:
+- halifax
+- gtfs
+- transit
+- python
+- archived
+last_verified: '2026-12-28'
+verification:
+  method: github-api
+  confidence: high
+provenance:
+  discovered_via: github
+  added_by: antigravity-agent
+  added_date: '2026-12-28'

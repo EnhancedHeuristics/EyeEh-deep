@@ -1,0 +1,35 @@
+id: halifax-bus-tracker-gh
+name: Halifax Bus Tracker (Real-Time Transit Map)
+category: civic-transit-mapping
+entry_type:
+- web-app
+- source-code
+url: https://github.com/Hazelnut-Hunter/Halifax-Bus-Tracker
+demo_url: https://hazelnut-hunter.github.io/Halifax-Bus-Tracker/
+summary: Open-source JavaScript web application displaying live Halifax Transit bus locations on an interactive
+  map.
+creators:
+- Hazelnut-Hunter
+last_updated: '2026-12-08'
+coverage:
+  scope: halifax-regional
+access: free-open
+status: active
+open_source: true
+tech_stack:
+- JavaScript
+key_metrics: 3 GitHub stars as of 2026-12-28.
+tags:
+- halifax
+- transit
+- real-time
+- javascript
+- map
+last_verified: '2026-12-28'
+verification:
+  method: github-api
+  confidence: high
+provenance:
+  discovered_via: github
+  added_by: antigravity-agent
+  added_date: '2026-12-28'

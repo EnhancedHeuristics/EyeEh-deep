@@ -1,0 +1,30 @@
+id: open-data-surrey
+name: Open Data Surrey
+category: official-open-data
+city: Surrey
+entry_type:
+- platform
+- dataset
+url: https://opendatasurrey.ca/
+summary: City of Surrey open data portal providing public spatial datasets such as building footprints,
+  parcels, elevation contours, and municipal infrastructure across Surrey.
+creators:
+- City of Surrey
+coverage:
+  scope: metro-vancouver
+access: free-open
+status: active
+tags:
+- surrey
+- metro-vancouver
+- gis
+- open-data
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+  notes: HTTP 200 verified at opendatasurrey.ca.
+provenance:
+  discovered_via: open-data-portal
+  added_by: antigravity-agent
+  added_date: '2026-12-28'

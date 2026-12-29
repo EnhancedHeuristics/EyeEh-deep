@@ -1,0 +1,31 @@
+id: canada-open-deep
+name: Canada Federal & Pan-Canadian Open Geospatial
+name_fr: Données géospatiales ouvertes fédérales et pancanadiennes
+summary: Curated index of federal, pan-Canadian, Arctic, and coastal open geospatial datasets, LiDAR point clouds, elevation models, building footprints, spatial platforms, climate APIs, research repositories, and digitized national archives.
+summary_fr: Répertoire organisé de jeux de données géospatiales ouvertes fédéraux, pancanadiens, arctiques et côtiers, nuages de points LiDAR, modèles d'élévation, empreintes de bâtiments, plateformes spatiales, API climatiques et archives nationales numérisées.
+jurisdiction: CA
+dimensions:
+  - 3d-spatial
+  - geospatial-maps
+  - civic-transit
+  - heritage-archives
+  - environment-climate
+  - culture-community
+status: active
+coverage_scopes:
+  - pan-canadian
+  - arctic-northern
+  - coastal-marine
+  - regional-cross-border
+  - global-with-canada
+maintainer: TitanHold / EyeEh-deep
+roadmap_doc: docs/ROADMAP.md
+created_date: '2026-12-28'
+tags:
+  - canada
+  - federal
+  - open-data
+  - lidar
+  - elevation
+  - geospatial
+  - archives

@@ -1,0 +1,33 @@
+id: edmonton-lidar-2025-full-feature
+name: City of Edmonton 2025 LiDAR — Full Feature
+category: official-open-data
+city: Edmonton
+entry_type:
+- dataset
+- point-cloud
+url: https://data.edmonton.ca/dataset/2025-Lidar-Full-Feature/sz3i-y5ze
+summary: Full-feature municipal LiDAR dataset captured June 29–30, 2025 across Edmonton plus a 100 m buffer
+  under maximum foliage conditions for canopy, river valley, and building modeling.
+creators:
+- City of Edmonton
+year_published: 2025
+last_updated: '2026-06-12'
+coverage:
+  scope: city-of-edmonton
+access: free-open
+status: active
+key_metrics: 859.6 km² coverage; captured in 2 flight missions (June 2025)
+tags:
+- edmonton
+- lidar
+- '2025'
+- full-feature
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+  notes: Verified via Socrata view API and HTTP 200 page check.
+provenance:
+  discovered_via: open-data-portal
+  added_by: antigravity-agent
+  added_date: '2026-12-28'

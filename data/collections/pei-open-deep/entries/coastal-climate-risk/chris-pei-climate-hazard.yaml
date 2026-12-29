@@ -1,0 +1,34 @@
+id: chris-pei-climate-hazard
+name: CHRIS — PEI Climate Hazard & Risk Information System
+category: coastal-climate-risk
+entry_type:
+- web-app
+- simulation
+- platform
+url: https://chris.peiclimate.ca/
+related_urls:
+- label: PEI Climate Portal
+  url: https://www.peiclimate.ca/
+summary: Interactive web-based climate hazard and risk mapping portal developed for Prince Edward Island
+  visualizing coastal and inland flood hazards and erosion trends.
+creators:
+- Government of Prince Edward Island
+- University of Prince Edward Island
+coverage:
+  scope: pei-provincial
+access: free-open
+status: active
+tags:
+- pei
+- chris
+- coastal-erosion
+- flooding
+- climate
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+provenance:
+  discovered_via: web-search
+  added_by: antigravity-agent
+  added_date: '2026-12-28'

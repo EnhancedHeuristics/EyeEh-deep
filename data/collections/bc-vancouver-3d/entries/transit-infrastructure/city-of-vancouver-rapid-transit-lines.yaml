@@ -1,0 +1,36 @@
+id: city-of-vancouver-rapid-transit-lines
+name: City of Vancouver Rapid Transit Lines
+category: transit-infrastructure
+entry_type:
+- dataset
+url: https://opendata.vancouver.ca/explore/assets/rapid-transit-lines/
+summary: Authoritative vector dataset of SkyTrain rapid transit corridors within the City of Vancouver
+  boundary, ready for integration into 3D urban and corridor visualizations.
+creators:
+- City of Vancouver
+year_published: 2020
+last_updated: '2020-11-19'
+coverage:
+  scope: city-of-vancouver
+access: free-open
+status: active
+license: Open Government Licence - Vancouver
+formats:
+- GeoJSON
+- SHP
+- CSV
+key_metrics: 3 rapid transit line records
+tags:
+- skytrain
+- transit
+- vancouver
+- gis
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+  notes: Verified via City of Vancouver Open Data v2.1 API and HTTP 200 page check.
+provenance:
+  discovered_via: open-data-portal
+  added_by: antigravity-agent
+  added_date: '2026-12-28'

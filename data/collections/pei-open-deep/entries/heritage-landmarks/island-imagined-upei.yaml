@@ -1,0 +1,31 @@
+id: island-imagined-upei
+name: IslandImagined — Historic Maps of PEI
+category: heritage-landmarks
+entry_type:
+- archive
+- platform
+url: https://www.islandimagined.ca/
+summary: UPEI Robertson Library digital map collection providing public access to digitized historical
+  maps, charts, atlases, and plans of Prince Edward Island.
+creators:
+- University of Prince Edward Island — Robertson Library
+coverage:
+  scope: pei-provincial
+access: free-open
+status: active
+tags:
+- pei
+- upei
+- historical-maps
+- archives
+- atlas
+last_verified: '2026-12-28'
+verification:
+  method: search-snippet
+  confidence: medium
+  notes: Automated HTTP check returned 403 (bot protection); verified via web search references from upei.ca.
+provenance:
+  discovered_via: academic
+  added_by: antigravity-agent
+  added_date: '2026-12-28'
+notes: Automated link checks may receive HTTP 403 due to bot protection; open directly in a web browser.

@@ -1,0 +1,29 @@
+id: frdr-canada-repository
+name: Federated Research Data Repository (FRDR-DFDR)
+category: open-media-research
+entry_type:
+  - platform
+  - dataset
+  - archive
+url: https://www.frdr-dfdr.ca/repo/
+summary: National bilingual repository for large-scale Canadian research datasets such as LiDAR archives, satellite imagery, and spatial modelling outputs, supporting persistent DOIs and public downloads.
+creators:
+  - Digital Research Alliance of Canada
+coverage:
+  scope: pan-canadian
+access: free-open
+status: active
+tags:
+  - frdr
+  - research-data
+  - large-datasets
+  - open-science
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+  notes: Verified HTTP 200 via direct GET check.
+provenance:
+  discovered_via: web-search
+  added_by: col-national-on
+  added_date: '2026-12-28'

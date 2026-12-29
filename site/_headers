@@ -26,7 +26,15 @@
   ! Cache-Control
   Cache-Control: public, max-age=300, stale-while-revalidate=3600, stale-if-error=86400
 
+/dimensions/*
+  ! Cache-Control
+  Cache-Control: public, max-age=300, stale-while-revalidate=3600, stale-if-error=86400
+
 /jurisdictions/*
+  ! Cache-Control
+  Cache-Control: public, max-age=300, stale-while-revalidate=3600, stale-if-error=86400
+
+/compare/*
   ! Cache-Control
   Cache-Control: public, max-age=300, stale-while-revalidate=3600, stale-if-error=86400
 

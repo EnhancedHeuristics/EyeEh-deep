@@ -1,0 +1,32 @@
+id: calgary-plus-15-network
+name: Calgary Plus 15 Skywalk Network Dataset
+category: transit-plus15-infrastructure
+entry_type:
+- dataset
+url: https://data.calgary.ca/Transportation-Transit/Plus-15/3u3x-hrc7
+related_urls:
+- label: City of Calgary Plus 15 Guide
+  url: https://www.calgary.ca/bike-walk-roll/plus-15-network.html
+summary: Official geospatial dataset mapping Calgary's elevated, climate-controlled Plus 15 downtown pedestrian
+  skywalk walkways.
+creators:
+- City of Calgary
+last_updated: '2026-12-01'
+coverage:
+  scope: downtown-calgary
+access: free-open
+status: active
+tags:
+- plus-15
+- skywalk
+- calgary
+- pedestrian
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+  notes: Verified via Socrata view API and HTTP 200 page check.
+provenance:
+  discovered_via: open-data-portal
+  added_by: antigravity-agent
+  added_date: '2026-12-28'

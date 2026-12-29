@@ -1,0 +1,29 @@
+id: city-of-brandon-open-gov
+name: City of Brandon Open Government Portal
+category: official-open-data
+city: Brandon
+entry_type:
+  - platform
+  - dataset
+url: https://opengov.brandon.ca/
+summary: Official open government and open data portal for Brandon, Manitoba, organizing civic datasets across governance, finance, parks, and infrastructure alongside operational web maps.
+creators:
+  - City of Brandon
+coverage:
+  scope: brandon-city
+access: free-open
+status: active
+tags:
+  - brandon
+  - manitoba
+  - open-data
+  - municipal-gis
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+  notes: Verified HTTP 200 live portal 'Open Gov' (City of Brandon Open Government).
+provenance:
+  discovered_via: open-data-portal
+  added_by: col-prairies
+  added_date: '2026-12-28'

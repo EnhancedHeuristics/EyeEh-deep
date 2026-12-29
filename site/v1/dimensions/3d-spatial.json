@@ -1,0 +1,3788 @@
+{
+  "schema_version": 1,
+  "dimension": {
+    "id": "3d-spatial",
+    "order": 1,
+    "name_en": "3D Models, Digital Twins & Spatial Media",
+    "name_fr": "Modèles 3D, jumeaux numériques et médias spatiaux",
+    "description_en": "Interactive 3D web viewers, real-time digital twins, printable city models, architectural assets, and commercial spatial platforms.",
+    "description_fr": "Visionneuses web 3D interactives, jumeaux numériques en temps réel, modèles imprimables en 3D, actifs architecturaux et plateformes spatiales."
+  },
+  "count": 76,
+  "collections": [
+    "alberta-calgary-edmonton-3d",
+    "bc-vancouver-3d",
+    "canada-open-deep",
+    "manitoba-winnipeg-3d",
+    "new-brunswick-open-deep",
+    "nova-scotia-halifax-3d",
+    "nunavut-open-deep",
+    "nwt-open-deep",
+    "ontario-ottawa-3d",
+    "quebec-montreal-3d",
+    "saskatchewan-open-deep",
+    "toronto-3d",
+    "yukon-open-deep"
+  ],
+  "jurisdictions": [
+    "AB",
+    "BC",
+    "CA",
+    "MB",
+    "NB",
+    "NS",
+    "NT",
+    "NU",
+    "ON",
+    "QC",
+    "SK",
+    "YT"
+  ],
+  "entries": [
+    {
+      "id": "festudio-aerial-photogrammetry",
+      "name": "Aerial Photogrammetry Point Cloud Time Series (Future Elements Studio)",
+      "category": "3d-models-lidar",
+      "entry_type": [
+        "dataset",
+        "point-cloud"
+      ],
+      "url": "https://festudio.ca/research/pointcloud",
+      "summary": "Open multi-date aerial photogrammetry archive from the University of Manitoba releasing dense georeferenced 3D point clouds and derived Digital Surface Model (DSM) rasters in EPSG:32614.",
+      "creators": [
+        "Bayan Shaeri",
+        "Yuhao Lu",
+        "Future Elements Studio — University of Manitoba"
+      ],
+      "last_updated": "2025",
+      "coverage": {
+        "scope": "winnipeg-city"
+      },
+      "access": "free-open",
+      "status": "active",
+      "formats": [
+        "LAS (.las)",
+        "GeoTIFF (.geotiff)"
+      ],
+      "key_metrics": "~140 GB open data archive processed from over 3 TB of imagery (EPSG:32614).",
+      "tags": [
+        "winnipeg",
+        "photogrammetry",
+        "point-cloud",
+        "dsm",
+        "umanitoba"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "Verified HTTP 200 research page at festudio.ca/research/pointcloud."
+      },
+      "provenance": {
+        "discovered_via": "academic",
+        "added_by": "col-prairies",
+        "added_date": "2026-12-28"
+      },
+      "collection": "manitoba-winnipeg-3d",
+      "collection_name": "Manitoba & Winnipeg 3D, Geospatial & Heritage Index",
+      "jurisdiction": "MB",
+      "city": "Winnipeg",
+      "category_name": "3D City Models, Point Clouds & Canopy",
+      "dimension": "3d-spatial"
+    },
+    {
+      "id": "ags-3d-printing-files",
+      "name": "Alberta Geological Survey 3D Printing Files (STL)",
+      "category": "asset-models-3d-printing",
+      "entry_type": [
+        "3d-print",
+        "mesh-model"
+      ],
+      "url": "https://ags.aer.ca/public-geoscience/3d-printing-files",
+      "summary": "Free downloadable ZIP archives of STL-format 3D printing files from the Alberta Geological Survey depicting provincial geology and stratigraphy for educational and desktop printing.",
+      "creators": [
+        "Alberta Geological Survey"
+      ],
+      "coverage": {
+        "scope": "alberta-provincial"
+      },
+      "access": "free-open",
+      "status": "active",
+      "formats": [
+        "STL",
+        "ZIP"
+      ],
+      "tags": [
+        "3d-print",
+        "stl",
+        "geology",
+        "alberta"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "HTTP 200 verified at ags.aer.ca."
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "antigravity-agent",
+        "added_date": "2026-12-28"
+      },
+      "collection": "alberta-calgary-edmonton-3d",
+      "collection_name": "Alberta, Calgary & Edmonton 3D Index",
+      "jurisdiction": "AB",
+      "city": "Calgary",
+      "category_name": "Downloadable 3D Assets & Printable Models",
+      "dimension": "3d-spatial"
+    },
+    {
+      "id": "apple-maps-dce-toronto",
+      "name": "Apple Maps Detailed City Experience (Toronto)",
+      "category": "interactive-web-maps",
+      "entry_type": [
+        "platform"
+      ],
+      "url": "https://en.wikipedia.org/wiki/Detailed_City_Experience",
+      "summary": "Apple Maps high-detail 3D city layer rolled out to Toronto in March 2022, featuring bespoke 3D landmarks (ROM, AGO, Rogers Centre, Massey Hall, Exhibition Place, Hockey Hall of Fame, BMO Field), 3D trees, bridges, and detailed lane markings.",
+      "coverage": {
+        "scope": "global-with-toronto"
+      },
+      "access": "free-open",
+      "status": "active",
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "search-snippet",
+        "confidence": "medium",
+        "notes": "Confirmed rollout via Wikipedia and iDropNews/9to5Mac coverage; requires Apple device/app to inspect directly."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "antigravity-agent",
+        "added_date": "2026-12-28"
+      },
+      "creators": [
+        "Apple"
+      ],
+      "year_published": 2022,
+      "related_urls": [
+        {
+          "label": "Coverage: Apple DCE in Canada (Mar 2022)",
+          "url": "https://www.idropnews.com/news/apples-detailed-city-experience-rolls-out-in-canada/183323/"
+        }
+      ],
+      "tags": [
+        "landmarks",
+        "apple-maps",
+        "navigation",
+        "mobile"
+      ],
+      "collection": "toronto-3d",
+      "collection_name": "Toronto 3D Index",
+      "jurisdiction": "ON",
+      "city": "Toronto",
+      "category_name": "Interactive 3D Web Maps & Viewers",
+      "dimension": "3d-spatial"
+    },
+    {
+      "id": "arctic-corridors-research-project",
+      "name": "Arctic Corridors Research Project",
+      "category": "interactive-web-maps",
+      "entry_type": [
+        "web-app",
+        "dataset",
+        "research-paper"
+      ],
+      "url": "https://www.arcticcorridors.ca/",
+      "summary": "Research portal hosting interactive maps, shipping trend visualizations, culturally significant marine areas, downloadable maps and charts, and translated community reports across the Canadian Arctic.",
+      "creators": [
+        "Arctic Corridors Research Project"
+      ],
+      "coverage": {
+        "scope": "nunavut-marine",
+        "area_notes": "Northern shipping corridors and coastal Inuit communities in Nunavut."
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "nunavut",
+        "marine",
+        "shipping",
+        "corridors",
+        "interactive-map"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "HTTP 200 confirmed directly with Interactive Maps, Download Maps & Charts, and Translated Community Reports."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "col-north-agent",
+        "added_date": "2026-12-28"
+      },
+      "collection": "nunavut-open-deep",
+      "collection_name": "Nunavut Open Geospatial, Ice & Heritage Index",
+      "jurisdiction": "NU",
+      "city": "Iqaluit",
+      "category_name": "Interactive Map Viewers & Marine Atlases",
+      "dimension": "3d-spatial"
+    },
+    {
+      "id": "slop-cities-index",
+      "name": "Awesome Slop Cities (Interactive World Map incl. Toronto)",
+      "category": "interactive-web-maps",
+      "entry_type": [
+        "web-app",
+        "platform",
+        "source-code"
+      ],
+      "url": "https://zz85.github.io/slop-cities/map/",
+      "summary": "Curated index and interactive world map/globe of browser 3D city simulations descended from mrdoob's Slop New York WebGPU engine, featuring Slop Toronto (sloptoronto.ca/explore) alongside 40+ global cities.",
+      "coverage": {
+        "scope": "global-with-toronto"
+      },
+      "access": "free-open",
+      "status": "active",
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "github-api",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "github",
+        "added_by": "antigravity-agent",
+        "added_date": "2026-12-28"
+      },
+      "repo_url": "https://github.com/zz85/slop-cities",
+      "creators": [
+        "zz85"
+      ],
+      "year_published": 2026,
+      "last_updated": "2026-11-21",
+      "open_source": true,
+      "key_metrics": "60 GitHub stars as of Dec 2026; tracks 40+ WebGPU 3D city sims.",
+      "tags": [
+        "webgpu",
+        "threejs",
+        "curated-list",
+        "hub"
+      ],
+      "collection": "toronto-3d",
+      "collection_name": "Toronto 3D Index",
+      "jurisdiction": "ON",
+      "city": "Toronto",
+      "category_name": "Interactive 3D Web Maps & Viewers",
+      "dimension": "3d-spatial"
+    },
+    {
+      "id": "bixi-montreal-gbfs",
+      "name": "BIXI Montréal — État des stations en temps réel (GBFS)",
+      "category": "digital-twins",
+      "entry_type": [
+        "dataset",
+        "api-tiles"
+      ],
+      "url": "https://www.donneesquebec.ca/recherche/dataset/vmtl-bixi-etat-des-stations",
+      "related_urls": [
+        {
+          "label": "BIXI Open Data Portal",
+          "url": "https://bixi.com/en/open-data/"
+        }
+      ],
+      "summary": "Live General Bikeshare Feed Specification (GBFS) stream documenting real-time station locations, bike counts, and dock availability across BIXI Montréal.",
+      "creators": [
+        "BIXI Montréal"
+      ],
+      "coverage": {
+        "scope": "greater-montreal"
+      },
+      "access": "free-open",
+      "status": "active",
+      "license": "CC-BY-4.0",
+      "formats": [
+        "GBFS",
+        "JSON"
+      ],
+      "tags": [
+        "montreal",
+        "bixi",
+        "gbfs",
+        "real-time",
+        "mobility"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "antigravity-agent",
+        "added_date": "2026-12-28"
+      },
+      "collection": "quebec-montreal-3d",
+      "collection_name": "Québec & Montréal 3D Index",
+      "jurisdiction": "QC",
+      "city": "Montréal",
+      "category_name": "Digital Twins & Real-Time City Feeds",
+      "dimension": "3d-spatial"
+    },
+    {
+      "id": "burnaby-digital-twin",
+      "name": "Burnaby Digital Twin Research Platform",
+      "category": "digital-twins",
+      "city": "Burnaby",
+      "entry_type": [
+        "digital-twin",
+        "platform",
+        "research-paper"
+      ],
+      "url": "https://burnabydigitaltwin.ca/",
+      "summary": "Applied AI research platform in British Columbia exploring community digital twins, explainable AI, geospatial intelligence, scenario simulation, and decision support using real-world Burnaby data.",
+      "creators": [
+        "Burnaby Digital Twin"
+      ],
+      "coverage": {
+        "scope": "metro-vancouver"
+      },
+      "access": "free-open",
+      "status": "research-prototype",
+      "tags": [
+        "digital-twin",
+        "burnaby",
+        "ai",
+        "simulation"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "HTTP 200 verified; meta description and page content checked."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "antigravity-agent",
+        "added_date": "2026-12-28"
+      },
+      "collection": "bc-vancouver-3d",
+      "collection_name": "BC & Vancouver 3D Index",
+      "jurisdiction": "BC",
+      "category_name": "Digital Twins & Real-Time Platforms",
+      "dimension": "3d-spatial"
+    },
+    {
+      "id": "calgary-3d-dashboard-dilrajkingra",
+      "name": "Calgary 3D Downtown Building Dashboard",
+      "category": "interactive-web-maps",
+      "entry_type": [
+        "web-app",
+        "source-code"
+      ],
+      "url": "https://github.com/dilrajkingra/calgary-3d-dashboard",
+      "summary": "Full-stack 3D dashboard visualizing 310 downtown Calgary buildings using React, Three.js, and Flask, with natural-language querying, click inspection, and SQLite project persistence.",
+      "creators": [
+        "dilrajkingra"
+      ],
+      "last_updated": "2026-04-23",
+      "coverage": {
+        "scope": "downtown-calgary"
+      },
+      "access": "free-open",
+      "status": "active",
+      "open_source": true,
+      "tech_stack": [
+        "React",
+        "Three.js",
+        "Flask",
+        "Python",
+        "SQLite"
+      ],
+      "data_sources": [
+        "OpenStreetMap",
+        "City of Calgary Open Data"
+      ],
+      "key_metrics": "310 downtown Calgary buildings; 1 GitHub star",
+      "tags": [
+        "calgary",
+        "threejs",
+        "dashboard",
+        "llm"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "github-api",
+        "confidence": "high",
+        "notes": "Verified via GitHub API."
+      },
+      "provenance": {
+        "discovered_via": "github",
+        "added_by": "antigravity-agent",
+        "added_date": "2026-12-28"
+      },
+      "collection": "alberta-calgary-edmonton-3d",
+      "collection_name": "Alberta, Calgary & Edmonton 3D Index",
+      "jurisdiction": "AB",
+      "city": "Calgary",
+      "category_name": "Interactive 3D Web Maps & Viewers",
+      "dimension": "3d-spatial"
+    },
+    {
+      "id": "calgary-3d-hassanaliarshad110",
+      "name": "Calgary in 3D Interactive Explorer",
+      "category": "interactive-web-maps",
+      "entry_type": [
+        "web-app",
+        "source-code"
+      ],
+      "url": "https://github.com/hassanaliarshad110/calgary-3d",
+      "summary": "Interactive 3D flyover of Calgary allowing users to tap any building to inspect attributes from City of Calgary Open Data.",
+      "creators": [
+        "hassanaliarshad110"
+      ],
+      "last_updated": "2026-12-13",
+      "coverage": {
+        "scope": "city-of-calgary"
+      },
+      "access": "free-open",
+      "status": "active",
+      "open_source": true,
+      "tech_stack": [
+        "HTML",
+        "JavaScript"
+      ],
+      "data_sources": [
+        "City of Calgary Open Data"
+      ],
+      "tags": [
+        "calgary",
+        "web-3d",
+        "open-data"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "github-api",
+        "confidence": "high",
+        "notes": "Verified via GitHub API and README."
+      },
+      "provenance": {
+        "discovered_via": "github",
+        "added_by": "antigravity-agent",
+        "added_date": "2026-12-28"
+      },
+      "collection": "alberta-calgary-edmonton-3d",
+      "collection_name": "Alberta, Calgary & Edmonton 3D Index",
+      "jurisdiction": "AB",
+      "city": "Calgary",
+      "category_name": "Interactive 3D Web Maps & Viewers",
+      "dimension": "3d-spatial"
+    },
+    {
+      "id": "carleton-cims-lab",
+      "name": "Carleton Immersive Media Studio (CIMS)",
+      "category": "digital-twins-viewers",
+      "city": "Ottawa",
+      "entry_type": [
+        "platform",
+        "research-paper",
+        "digital-twin"
+      ],
+      "url": "https://cims.carleton.ca/",
+      "repo_url": "https://github.com/cimslab",
+      "summary": "Carleton University research lab specializing in digital twin development, heritage BIM, laser scanning, and photogrammetry across Canada's Parliamentary Precinct and the National Capital Region.",
+      "creators": [
+        "Carleton Immersive Media Studio (CIMS), Carleton University"
+      ],
+      "coverage": {
+        "scope": "ottawa-gatineau-ncr"
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "cims",
+        "carleton",
+        "digital-twin",
+        "bim",
+        "heritage",
+        "ottawa"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "Verified HTTP 200 on cims.carleton.ca and github.com/cimslab."
+      },
+      "provenance": {
+        "discovered_via": "academic",
+        "added_by": "col-national-on",
+        "added_date": "2026-12-28"
+      },
+      "collection": "ontario-ottawa-3d",
+      "collection_name": "Ottawa-Gatineau & Regional Ontario 3D Index",
+      "jurisdiction": "ON",
+      "category_name": "Digital Twins, 3D Viewers & Conceptual Models",
+      "dimension": "3d-spatial"
+    },
+    {
+      "id": "csse-uoft-city-digital-twin-ontology",
+      "name": "City Digital Twin Ontology (U of T Urban Data Research Centre)",
+      "category": "digital-twins",
+      "entry_type": [
+        "dataset",
+        "source-code"
+      ],
+      "url": "https://github.com/csse-uoft/city-digital-twin-ontology",
+      "summary": "Standards-based knowledge graph, OWL ontologies, and Toronto Common Data Model mappings developed at University of Toronto's Urban Data Research Centre to unify municipal building, road network, census, administrative, and amenity data.",
+      "coverage": {
+        "scope": "city-of-toronto"
+      },
+      "access": "free-open",
+      "status": "beta-wip",
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "github-api",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "github",
+        "added_by": "antigravity-agent",
+        "added_date": "2026-12-28"
+      },
+      "creators": [
+        "University of Toronto — Urban Data Research Centre (CSSE)"
+      ],
+      "last_updated": "2026-12-08",
+      "open_source": true,
+      "formats": [
+        "OWL"
+      ],
+      "tags": [
+        "ontology",
+        "knowledge-graph",
+        "digital-twin",
+        "uoft",
+        "data-model"
+      ],
+      "collection": "toronto-3d",
+      "collection_name": "Toronto 3D Index",
+      "jurisdiction": "ON",
+      "city": "Toronto",
+      "category_name": "Digital Twins & Real-Time City Dashboards",
+      "dimension": "3d-spatial"
+    },
+    {
+      "id": "calgary-map-gallery",
+      "name": "City of Calgary Map Gallery",
+      "category": "interactive-web-maps",
+      "entry_type": [
+        "platform",
+        "web-app"
+      ],
+      "url": "https://mapgallery.calgary.ca/",
+      "summary": "Official City of Calgary interactive ArcGIS Hub map gallery hosting public municipal mapping applications across base maps, transit, planning, and civic infrastructure.",
+      "creators": [
+        "City of Calgary"
+      ],
+      "coverage": {
+        "scope": "city-of-calgary"
+      },
+      "access": "free-open",
+      "status": "active",
+      "tech_stack": [
+        "ArcGIS Hub"
+      ],
+      "tags": [
+        "calgary",
+        "arcgis",
+        "map-gallery"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "HTTP 200 verified at mapgallery.calgary.ca."
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "antigravity-agent",
+        "added_date": "2026-12-28"
+      },
+      "collection": "alberta-calgary-edmonton-3d",
+      "collection_name": "Alberta, Calgary & Edmonton 3D Index",
+      "jurisdiction": "AB",
+      "city": "Calgary",
+      "category_name": "Interactive 3D Web Maps & Viewers",
+      "dimension": "3d-spatial"
+    },
+    {
+      "id": "kitchener-downtown-3d-model",
+      "name": "City of Kitchener - Downtown 3D Conceptual Models (SketchUp)",
+      "category": "digital-twins-viewers",
+      "city": "Kitchener",
+      "entry_type": [
+        "mesh-model",
+        "dataset"
+      ],
+      "url": "https://open-kitchenergis.opendata.arcgis.com/datasets/c53d244d99c04df2a0c6177f066bbd6a/about",
+      "related_urls": [
+        {
+          "label": "Francis to Ontario (2016)",
+          "url": "https://open-kitchenergis.opendata.arcgis.com/datasets/bfa2ec36469f40b98a35c4b806250a69/about"
+        },
+        {
+          "label": "Frederick to Cedar (2016)",
+          "url": "https://open-kitchenergis.opendata.arcgis.com/datasets/906b3aaa839f438eb3e8c84e68ed51f1/about"
+        },
+        {
+          "label": "Direct SKP Download (Ontario to Frederick)",
+          "url": "https://app2.kitchener.ca/appdocs/opendata/staticdatasets/Kitchener_Downtown_Ontario_to_Frederick_2016.skp"
+        }
+      ],
+      "summary": "Static 2016 SketchUp (.skp) 3D conceptual massing models of Downtown Kitchener published as open data by the City of Kitchener across three contiguous corridor blocks.",
+      "creators": [
+        "City of Kitchener"
+      ],
+      "year_published": 2016,
+      "coverage": {
+        "scope": "waterloo-region"
+      },
+      "access": "free-open",
+      "status": "static-snapshot",
+      "formats": [
+        "SKP"
+      ],
+      "tags": [
+        "kitchener",
+        "3d-model",
+        "sketchup",
+        "downtown",
+        "open-data"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "Verified HTTP 200 on all three Hub dataset pages and direct SKP file."
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "col-national-on",
+        "added_date": "2026-12-28"
+      },
+      "collection": "ontario-ottawa-3d",
+      "collection_name": "Ottawa-Gatineau & Regional Ontario 3D Index",
+      "jurisdiction": "ON",
+      "category_name": "Digital Twins, 3D Viewers & Conceptual Models",
+      "dimension": "3d-spatial"
+    },
+    {
+      "id": "ottawa-zoning-3d-map",
+      "name": "City of Ottawa - Zoning By-law Interactive Map",
+      "category": "digital-twins-viewers",
+      "city": "Ottawa",
+      "entry_type": [
+        "web-app",
+        "digital-twin"
+      ],
+      "url": "https://ottawa.ca/en/planning-development-and-construction/maps-and-zoning/zoning-law-interactive-map",
+      "summary": "Official interactive planning and zoning map portal from the City of Ottawa supporting public review of zoning rules and built-form context across the municipality.",
+      "creators": [
+        "City of Ottawa"
+      ],
+      "coverage": {
+        "scope": "city-of-ottawa"
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "ottawa",
+        "zoning",
+        "planning",
+        "interactive-map",
+        "3d"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "Verified HTTP 200 via direct GET check."
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "col-national-on",
+        "added_date": "2026-12-28"
+      },
+      "collection": "ontario-ottawa-3d",
+      "collection_name": "Ottawa-Gatineau & Regional Ontario 3D Index",
+      "jurisdiction": "ON",
+      "category_name": "Digital Twins, 3D Viewers & Conceptual Models",
+      "dimension": "3d-spatial"
+    },
+    {
+      "id": "crdig-ulaval",
+      "name": "CRDIG — Centre de recherche en données et intelligence géospatiales (ULaval)",
+      "category": "interactive-web-maps",
+      "city": "Québec",
+      "entry_type": [
+        "platform",
+        "research-paper"
+      ],
+      "url": "https://crdig.ulaval.ca/",
+      "related_urls": [
+        {
+          "label": "Géospatial Québec Ecosystem",
+          "url": "https://geospatial.quebec/"
+        }
+      ],
+      "summary": "Université Laval research centre advancing 3D geospatial modeling, LiDAR analysis, 3D cadastre concepts, marine/riverine mapping, and smart-city spatial intelligence across Québec.",
+      "creators": [
+        "Université Laval — CRDIG"
+      ],
+      "coverage": {
+        "scope": "quebec-city"
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "ulaval",
+        "quebec-city",
+        "geomatics",
+        "3d-cadastre",
+        "research"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "antigravity-agent",
+        "added_date": "2026-12-28"
+      },
+      "collection": "quebec-montreal-3d",
+      "collection_name": "Québec & Montréal 3D Index",
+      "jurisdiction": "QC",
+      "category_name": "Interactive 3D Web Maps & Viewers",
+      "dimension": "3d-spatial"
+    },
+    {
+      "id": "curbcut-spatial-insights",
+      "name": "Curbcut (Urban Spatial Insights Platform)",
+      "category": "interactive-web-maps",
+      "entry_type": [
+        "platform",
+        "web-app"
+      ],
+      "url": "https://curbcut.ca/",
+      "summary": "Montréal-born spatial analytics and interactive mapping platform originating from McGill University research that turns housing, demographic, transit, and urban-heat datasets into accessible maps.",
+      "creators": [
+        "Curbcut (McGill University origin)"
+      ],
+      "coverage": {
+        "scope": "montreal-island",
+        "area_notes": "Strong Montréal and Québec urban indicator coverage alongside broader municipal studies."
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "montreal",
+        "mcgill",
+        "spatial-analytics",
+        "urban-planning"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "antigravity-agent",
+        "added_date": "2026-12-28"
+      },
+      "collection": "quebec-montreal-3d",
+      "collection_name": "Québec & Montréal 3D Index",
+      "jurisdiction": "QC",
+      "city": "Montréal",
+      "category_name": "Interactive 3D Web Maps & Viewers",
+      "dimension": "3d-spatial"
+    },
+    {
+      "id": "dalhousie-gis-portal",
+      "name": "Dalhousie University Libraries GIS Portal",
+      "category": "academic-geomatics",
+      "entry_type": [
+        "platform",
+        "dataset"
+      ],
+      "url": "https://gis.library.dal.ca/portal/",
+      "summary": "Central Dalhousie University Libraries gateway for GIS mapping tools, spatial research resources, and geospatial data services.",
+      "creators": [
+        "Dalhousie University Libraries"
+      ],
+      "coverage": {
+        "scope": "halifax-regional"
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "dalhousie",
+        "gis",
+        "academic",
+        "spatial",
+        "halifax"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "academic",
+        "added_by": "antigravity-agent",
+        "added_date": "2026-12-28"
+      },
+      "collection": "nova-scotia-halifax-3d",
+      "collection_name": "Nova Scotia & Halifax 3D & Open Data Index",
+      "jurisdiction": "NS",
+      "city": "Halifax",
+      "category_name": "Academic Geomatics & Spatial Portals",
+      "dimension": "3d-spatial"
+    },
+    {
+      "id": "dalspace-repository",
+      "name": "DalSpace Institutional Repository",
+      "category": "academic-geomatics",
+      "entry_type": [
+        "archive",
+        "research-paper"
+      ],
+      "url": "https://dal.scholaris.ca/",
+      "summary": "Open-access digital repository hosting Dalhousie University theses, research papers, spatial studies, and institutional archives.",
+      "creators": [
+        "Dalhousie University Libraries"
+      ],
+      "coverage": {
+        "scope": "halifax-regional"
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "dalhousie",
+        "repository",
+        "research",
+        "open-access"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "academic",
+        "added_by": "antigravity-agent",
+        "added_date": "2026-12-28"
+      },
+      "collection": "nova-scotia-halifax-3d",
+      "collection_name": "Nova Scotia & Halifax 3D & Open Data Index",
+      "jurisdiction": "NS",
+      "city": "Halifax",
+      "category_name": "Academic Geomatics & Spatial Portals",
+      "dimension": "3d-spatial"
+    },
+    {
+      "id": "thangs-toronto-detailed-stl",
+      "name": "Detailed Printable Model of Toronto (Thangs / r/toronto)",
+      "category": "asset-models-3d-printing",
+      "entry_type": [
+        "3d-print",
+        "mesh-model"
+      ],
+      "url": "https://than.gs/m/1127876",
+      "summary": "Community-built detailed downtown Toronto printable STL model shared on r/toronto (free small edition; additional sizes available from creator).",
+      "coverage": {
+        "scope": "downtown-core"
+      },
+      "access": "freemium",
+      "status": "active",
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "search-snippet",
+        "confidence": "medium"
+      },
+      "provenance": {
+        "discovered_via": "reddit",
+        "added_by": "antigravity-agent",
+        "added_date": "2026-12-28",
+        "social_posts": [
+          "https://www.reddit.com/r/toronto/comments/1f3mcv9/my_most_detailed_model_of_toronto_yet_sharing_the/"
+        ]
+      },
+      "creators": [
+        "jcav258"
+      ],
+      "year_published": 2024,
+      "formats": [
+        "STL"
+      ],
+      "tags": [
+        "3d-print",
+        "stl",
+        "thangs",
+        "reddit"
+      ],
+      "collection": "toronto-3d",
+      "collection_name": "Toronto 3D Index",
+      "jurisdiction": "ON",
+      "city": "Toronto",
+      "category_name": "Downloadable 3D Assets & Printable Models",
+      "dimension": "3d-spatial"
+    },
+    {
+      "id": "tmu-beacon-digital-twins",
+      "name": "Digital Twins for Planning and Construction (TMU BEACON)",
+      "category": "digital-twins",
+      "entry_type": [
+        "research-paper",
+        "digital-twin"
+      ],
+      "url": "https://www.torontomu.ca/beacon/projects/digital-twins-for-planning-and-construction/",
+      "summary": "Toronto Metropolitan University BEACON Lab research program developing decision-support digital twins for urban planning, construction sequencing, and transit capacity analysis in partnership with the TTC and smart-campus 3D modeling.",
+      "coverage": {
+        "scope": "city-of-toronto"
+      },
+      "access": "academic-request",
+      "status": "active",
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "search-snippet",
+        "confidence": "medium"
+      },
+      "provenance": {
+        "discovered_via": "academic",
+        "added_by": "antigravity-agent",
+        "added_date": "2026-12-28"
+      },
+      "creators": [
+        "Toronto Metropolitan University — BEACON"
+      ],
+      "tags": [
+        "academic",
+        "ttc",
+        "construction",
+        "campus",
+        "digital-twin"
+      ],
+      "collection": "toronto-3d",
+      "collection_name": "Toronto 3D Index",
+      "jurisdiction": "ON",
+      "city": "Toronto",
+      "category_name": "Digital Twins & Real-Time City Dashboards",
+      "dimension": "3d-spatial"
+    },
+    {
+      "id": "calgary-3d-zoning-dashboard",
+      "name": "Downtown Calgary 3D Zoning Map",
+      "category": "interactive-web-maps",
+      "entry_type": [
+        "web-app",
+        "source-code"
+      ],
+      "url": "https://github.com/longboi1875/Calgary_3D_Dashboard",
+      "summary": "Open-source Python-backed 3D zoning dashboard exploring land-use parcels in downtown Calgary.",
+      "creators": [
+        "longboi1875"
+      ],
+      "last_updated": "2025-05-29",
+      "coverage": {
+        "scope": "downtown-calgary"
+      },
+      "access": "free-open",
+      "status": "active",
+      "open_source": true,
+      "tech_stack": [
+        "Python"
+      ],
+      "key_metrics": "1 GitHub star",
+      "tags": [
+        "calgary",
+        "zoning",
+        "dashboard"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "github-api",
+        "confidence": "high",
+        "notes": "Verified via GitHub API."
+      },
+      "provenance": {
+        "discovered_via": "github",
+        "added_by": "antigravity-agent",
+        "added_date": "2026-12-28"
+      },
+      "collection": "alberta-calgary-edmonton-3d",
+      "collection_name": "Alberta, Calgary & Edmonton 3D Index",
+      "jurisdiction": "AB",
+      "city": "Calgary",
+      "category_name": "Interactive 3D Web Maps & Viewers",
+      "dimension": "3d-spatial"
+    },
+    {
+      "id": "apanic30-toronto-3d",
+      "name": "Downtown Toronto · 3D (apanic30)",
+      "category": "interactive-web-maps",
+      "entry_type": [
+        "web-app",
+        "source-code"
+      ],
+      "url": "https://github.com/apanic30/toronto-3d",
+      "summary": "Browser-based Three.js + Vite 3D model of downtown Toronto using pre-generated offline OpenStreetMap data (~26,000 buildings, Gardiner Expressway, rail corridor, parks, shoreline, Toronto Islands) plus hand-modeled CN Tower and Rogers Centre.",
+      "coverage": {
+        "scope": "downtown-core"
+      },
+      "access": "source-build-only",
+      "status": "static-snapshot",
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "github-api",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "github",
+        "added_by": "antigravity-agent",
+        "added_date": "2026-12-28"
+      },
+      "creators": [
+        "apanic30"
+      ],
+      "year_published": 2026,
+      "last_updated": "2026-11-19",
+      "open_source": true,
+      "tech_stack": [
+        "Three.js",
+        "Vite"
+      ],
+      "data_sources": [
+        "OpenStreetMap"
+      ],
+      "key_metrics": "~26,000 extruded buildings in offline public/data/toronto.json.",
+      "tags": [
+        "threejs",
+        "osm",
+        "offline",
+        "gardiner"
+      ],
+      "notes": "No explicit license detected in repository metadata.",
+      "collection": "toronto-3d",
+      "collection_name": "Toronto 3D Index",
+      "jurisdiction": "ON",
+      "city": "Toronto",
+      "category_name": "Interactive 3D Web Maps & Viewers",
+      "dimension": "3d-spatial"
+    },
+    {
+      "id": "ecopia-ai-toronto-hd-map",
+      "name": "Ecopia AI High-Precision Digital Map of Toronto",
+      "category": "commercial-aec-platforms",
+      "entry_type": [
+        "dataset",
+        "digital-twin"
+      ],
+      "url": "https://www.ecopiatech.com/resources/news/ecopia-ai-announces-the-delivery-of-a-high-precision-digital-map-of-the-city-of-toronto-to-support-the-advancement-of-autonomous-vehicles",
+      "summary": "High-definition vector digital twin map of the City of Toronto created from high-resolution imagery in partnership with OVIN/OCI to support connected and autonomous vehicle simulation and testing.",
+      "coverage": {
+        "scope": "city-of-toronto"
+      },
+      "access": "paid-commercial",
+      "status": "active",
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "search-snippet",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "news-media",
+        "added_by": "antigravity-agent",
+        "added_date": "2026-12-28"
+      },
+      "creators": [
+        "Ecopia AI",
+        "OVIN / Ontario Centre of Innovation"
+      ],
+      "year_published": 2023,
+      "last_updated": "2023-11-28",
+      "tags": [
+        "hd-map",
+        "autonomous-vehicles",
+        "ovin",
+        "vector-twin"
+      ],
+      "collection": "toronto-3d",
+      "collection_name": "Toronto 3D Index",
+      "jurisdiction": "ON",
+      "city": "Toronto",
+      "category_name": "Commercial, AEC & Enterprise Platforms",
+      "dimension": "3d-spatial"
+    },
+    {
+      "id": "edmonton-3d-lidar-viewer",
+      "name": "Edmonton 3D LiDAR Viewer (CesiumJS)",
+      "category": "interactive-web-maps",
+      "city": "Edmonton",
+      "entry_type": [
+        "web-app",
+        "source-code"
+      ],
+      "url": "https://github.com/Tphambolio/edmonton-3d-lidar-viewer",
+      "demo_url": "https://tphambolio.github.io/edmonton-3d-lidar-viewer/",
+      "summary": "Interactive MIT-licensed 3D CesiumJS viewer for Edmonton combining terrain, building extrusion from the City's Open Data API, and LiDAR-derived tree canopy meshes.",
+      "creators": [
+        "Tphambolio"
+      ],
+      "last_updated": "2026-03-18",
+      "coverage": {
+        "scope": "city-of-edmonton"
+      },
+      "access": "free-open",
+      "status": "active",
+      "license": "MIT",
+      "open_source": true,
+      "tech_stack": [
+        "CesiumJS",
+        "JavaScript"
+      ],
+      "data_sources": [
+        "City of Edmonton Open Data API",
+        "City of Edmonton LiDAR"
+      ],
+      "tags": [
+        "edmonton",
+        "cesiumjs",
+        "lidar",
+        "canopy"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "github-api",
+        "confidence": "high",
+        "notes": "GitHub API and live demo HTTP 200 verified."
+      },
+      "provenance": {
+        "discovered_via": "github",
+        "added_by": "antigravity-agent",
+        "added_date": "2026-12-28"
+      },
+      "collection": "alberta-calgary-edmonton-3d",
+      "collection_name": "Alberta, Calgary & Edmonton 3D Index",
+      "jurisdiction": "AB",
+      "category_name": "Interactive 3D Web Maps & Viewers",
+      "dimension": "3d-spatial"
+    },
+    {
+      "id": "equator-studios-toronto-gis",
+      "name": "Equator Studios — City of Toronto GIS Data",
+      "category": "commercial-aec-platforms",
+      "entry_type": [
+        "platform",
+        "dataset"
+      ],
+      "url": "https://gis.equatorstudios.com/gis/canada/ontario_city_of_toronto/",
+      "summary": "AEC-focused GIS platform packaging City of Toronto parcels, contours, and LiDAR layers into CAD/BIM-friendly exports for Civil 3D, Revit, SketchUp, and Bentley MicroStation.",
+      "coverage": {
+        "scope": "city-of-toronto"
+      },
+      "access": "freemium",
+      "status": "active",
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "search-snippet",
+        "confidence": "medium"
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "antigravity-agent",
+        "added_date": "2026-12-28"
+      },
+      "creators": [
+        "Equator Studios"
+      ],
+      "formats": [
+        "DWG",
+        "RVT",
+        "SKP",
+        "DGN",
+        "DEM"
+      ],
+      "tags": [
+        "aec",
+        "cad",
+        "bim",
+        "contours",
+        "lidar"
+      ],
+      "collection": "toronto-3d",
+      "collection_name": "Toronto 3D Index",
+      "jurisdiction": "ON",
+      "city": "Toronto",
+      "category_name": "Commercial, AEC & Enterprise Platforms",
+      "dimension": "3d-spatial"
+    },
+    {
+      "id": "f4map-demo",
+      "name": "F4map Interactive 3D Map",
+      "category": "interactive-web-maps",
+      "entry_type": [
+        "web-app",
+        "platform"
+      ],
+      "url": "https://demo.f4map.com/",
+      "summary": "Global WebGL 3D map viewer built on OpenStreetMap featuring extruded buildings, detailed landmarks, live sun position, dynamic shadows, real-time weather animations, and navigable views of Toronto.",
+      "coverage": {
+        "scope": "global-with-toronto"
+      },
+      "access": "free-open",
+      "status": "active",
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "search-snippet",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "antigravity-agent",
+        "added_date": "2026-12-28"
+      },
+      "creators": [
+        "F4"
+      ],
+      "related_urls": [
+        {
+          "label": "F4map Product Site",
+          "url": "https://www.f4map.com/"
+        }
+      ],
+      "tech_stack": [
+        "WebGL"
+      ],
+      "data_sources": [
+        "OpenStreetMap"
+      ],
+      "tags": [
+        "osm",
+        "global-viewer",
+        "shadows",
+        "weather"
+      ],
+      "collection": "toronto-3d",
+      "collection_name": "Toronto 3D Index",
+      "jurisdiction": "ON",
+      "city": "Toronto",
+      "category_name": "Interactive 3D Web Maps & Viewers",
+      "dimension": "3d-spatial"
+    },
+    {
+      "id": "flowto-nvidia-digital-twin",
+      "name": "FlowTO (On-Device Traffic & Transit Digital Twin of Toronto)",
+      "category": "digital-twins",
+      "entry_type": [
+        "digital-twin",
+        "simulation",
+        "source-code"
+      ],
+      "url": "https://github.com/Lironktf/flowTO",
+      "summary": "City-scale Toronto traffic and transit digital twin built for the NVIDIA Spark Hack Series featuring equilibrium assignment, blast-radius recomputation for road closures/signal retiming, Mapbox Standard 3D buildings, and a FIFA WC 2026 BMO Field post-match egress scenario.",
+      "coverage": {
+        "scope": "city-of-toronto"
+      },
+      "access": "source-build-only",
+      "status": "research-prototype",
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "github-api",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "github",
+        "added_by": "antigravity-agent",
+        "added_date": "2026-12-28"
+      },
+      "creators": [
+        "Team FlowTO"
+      ],
+      "year_published": 2026,
+      "last_updated": "2026-06-02",
+      "open_source": true,
+      "tech_stack": [
+        "Python",
+        "XGBoost",
+        "Mapbox GL JS",
+        "NVIDIA Nemotron"
+      ],
+      "key_metrics": "27,411 nodes / 73,036 directed road edges in committed Toronto graph.",
+      "tags": [
+        "traffic",
+        "digital-twin",
+        "bmo-field",
+        "hackathon",
+        "equilibrium"
+      ],
+      "notes": "Requires a free Mapbox token to render Standard 3D buildings and time-of-day lighting; originally tuned for DGX Spark (GB10) with CPU heuristic fallback.",
+      "collection": "toronto-3d",
+      "collection_name": "Toronto 3D Index",
+      "jurisdiction": "ON",
+      "city": "Toronto",
+      "category_name": "Digital Twins & Real-Time City Dashboards",
+      "dimension": "3d-spatial"
+    },
+    {
+      "id": "geo-ca-discovery-platform",
+      "name": "GEO.ca Discovery Platform & Map Browser",
+      "category": "spatial-platforms-tools",
+      "entry_type": [
+        "platform",
+        "web-app"
+      ],
+      "url": "https://geo.ca/",
+      "demo_url": "https://app.geo.ca/en-ca/map-browser",
+      "summary": "Collaborative federal, provincial, and territorial platform serving as Canada's unified hub for discovering, filtering, and visualizing open geospatial datasets through an interactive map browser.",
+      "creators": [
+        "Natural Resources Canada (CCMEO) & FPT Partners"
+      ],
+      "coverage": {
+        "scope": "pan-canadian"
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "geo-ca",
+        "discovery",
+        "map-browser",
+        "cgdi",
+        "open-data"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "Verified HTTP 200 on geo.ca and app.geo.ca map browser."
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "col-national-on",
+        "added_date": "2026-12-28"
+      },
+      "collection": "canada-open-deep",
+      "collection_name": "Canada Federal & Pan-Canadian Open Geospatial",
+      "jurisdiction": "CA",
+      "city": "",
+      "category_name": "Open Spatial Platforms & Viewer Toolkits",
+      "dimension": "3d-spatial"
+    },
+    {
+      "id": "geonb-map-viewer",
+      "name": "GeoNB Map Viewer (Experience Builder)",
+      "category": "interactive-web-maps",
+      "entry_type": [
+        "web-app",
+        "platform"
+      ],
+      "url": "https://geonb.snb.ca/geonb/",
+      "summary": "Interactive ArcGIS Experience Builder web map viewer providing public access to New Brunswick base maps, parcel layers, imagery, and provincial GIS overlays.",
+      "creators": [
+        "Service New Brunswick — GeoNB"
+      ],
+      "coverage": {
+        "scope": "new-brunswick-provincial",
+        "area_notes": "Province-wide interactive basemap and thematic layers."
+      },
+      "access": "free-open",
+      "status": "active",
+      "tech_stack": [
+        "ArcGIS Experience Builder"
+      ],
+      "tags": [
+        "geonb",
+        "web-map",
+        "arcgis",
+        "viewer"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "antigravity-agent",
+        "added_date": "2026-12-28"
+      },
+      "collection": "new-brunswick-open-deep",
+      "collection_name": "New Brunswick Open & Geospatial Index",
+      "jurisdiction": "NB",
+      "city": "Fredericton",
+      "category_name": "Interactive Map Viewers & Spatial Apps",
+      "dimension": "3d-spatial"
+    },
+    {
+      "id": "cgp-geoview",
+      "name": "GeoView - Canadian Geospatial Platform Viewer",
+      "category": "spatial-platforms-tools",
+      "entry_type": [
+        "source-code",
+        "tool-library"
+      ],
+      "url": "https://github.com/Canadian-Geospatial-Platform/geoview",
+      "summary": "Open-source bilingual web mapping viewer powering the Canadian Geospatial Platform (GEO.ca), supporting OGC web services, vector layers, and accessible map embedding.",
+      "creators": [
+        "Canadian Geospatial Platform / NRCan"
+      ],
+      "last_updated": "2026-12-28",
+      "coverage": {
+        "scope": "pan-canadian"
+      },
+      "access": "free-open",
+      "status": "active",
+      "open_source": true,
+      "key_metrics": "38 GitHub stars",
+      "tags": [
+        "geoview",
+        "web-mapping",
+        "ogc",
+        "bilingual",
+        "nrcan"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "github-api",
+        "confidence": "high",
+        "notes": "Verified via gh api and HTTP 200 repo page."
+      },
+      "provenance": {
+        "discovered_via": "github",
+        "added_by": "col-national-on",
+        "added_date": "2026-12-28"
+      },
+      "collection": "canada-open-deep",
+      "collection_name": "Canada Federal & Pan-Canadian Open Geospatial",
+      "jurisdiction": "CA",
+      "city": "",
+      "category_name": "Open Spatial Platforms & Viewer Toolkits",
+      "dimension": "3d-spatial"
+    },
+    {
+      "id": "gnwt-atlas-map-viewer",
+      "name": "GNWT ATLAS Interactive Map Viewer",
+      "category": "interactive-web-maps",
+      "entry_type": [
+        "web-app",
+        "platform"
+      ],
+      "url": "https://www.maps.geomatics.gov.nt.ca/HTML5Viewer_Prod/index.html?viewer=ATLAS",
+      "summary": "Administration of the Territorial Lands Act System (ATLAS) web-mapping viewer displaying land parcels, Commissioner's and Territorial lands, imagery, and active resource interests across NWT.",
+      "creators": [
+        "Government of the Northwest Territories — Centre for Geomatics"
+      ],
+      "coverage": {
+        "scope": "nwt-territorial",
+        "area_notes": "Territory-wide land administration, parcels, and topographic layers."
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "nwt",
+        "atlas",
+        "web-map",
+        "parcels",
+        "land-administration"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "HTTP 200 confirmed via Windows SChannel curl (HTML5 viewer; Python urllib lacked intermediate CA cert)."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "col-north-agent",
+        "added_date": "2026-12-28"
+      },
+      "collection": "nwt-open-deep",
+      "collection_name": "Northwest Territories Open Geospatial & Heritage Index",
+      "jurisdiction": "NT",
+      "city": "Yellowknife",
+      "category_name": "Interactive Map Viewers",
+      "dimension": "3d-spatial"
+    },
+    {
+      "id": "google-earth-web",
+      "name": "Google Earth (3D Imagery & Timelapse)",
+      "category": "interactive-web-maps",
+      "entry_type": [
+        "web-app",
+        "platform"
+      ],
+      "url": "https://earth.google.com/web",
+      "summary": "Interactive global 3D globe featuring high-resolution photogrammetric 3D buildings across Toronto and the GTA, plus satellite Timelapse and historical imagery.",
+      "coverage": {
+        "scope": "global-with-toronto"
+      },
+      "access": "free-open",
+      "status": "active",
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "search-snippet",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "antigravity-agent",
+        "added_date": "2026-12-28",
+        "social_posts": [
+          "https://www.reddit.com/r/toronto/comments/1t0emjr/google_maps_earth_has_just_updated_the_3d/"
+        ]
+      },
+      "creators": [
+        "Google"
+      ],
+      "tags": [
+        "photogrammetry",
+        "globe",
+        "timelapse",
+        "aerial-imagery"
+      ],
+      "notes": "Toronto 3D mesh receives periodic refreshes (community-documented update in May 2026 on r/toronto).",
+      "collection": "toronto-3d",
+      "collection_name": "Toronto 3D Index",
+      "jurisdiction": "ON",
+      "city": "Toronto",
+      "category_name": "Interactive 3D Web Maps & Viewers",
+      "dimension": "3d-spatial"
+    },
+    {
+      "id": "google-photorealistic-3d-tiles",
+      "name": "Google Maps Platform Photorealistic 3D Tiles",
+      "category": "commercial-aec-platforms",
+      "entry_type": [
+        "api-tiles",
+        "platform"
+      ],
+      "url": "https://developers.google.com/maps/documentation/tile/use-renderer",
+      "summary": "OGC 3D Tiles streaming API serving Google's photorealistic 3D mesh of Toronto and global cities for integration in CesiumJS, Unreal Engine, deck.gl, and custom web apps (used by Isometric Toronto).",
+      "coverage": {
+        "scope": "global-with-toronto"
+      },
+      "access": "freemium",
+      "status": "active",
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "search-snippet",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "antigravity-agent",
+        "added_date": "2026-12-28"
+      },
+      "creators": [
+        "Google Maps Platform"
+      ],
+      "last_updated": "2026-12-16",
+      "formats": [
+        "3D Tiles"
+      ],
+      "tech_stack": [
+        "CesiumJS",
+        "Unreal Engine",
+        "OGC 3D Tiles"
+      ],
+      "tags": [
+        "3d-tiles",
+        "photogrammetry",
+        "api",
+        "cesium"
+      ],
+      "collection": "toronto-3d",
+      "collection_name": "Toronto 3D Index",
+      "jurisdiction": "ON",
+      "city": "Toronto",
+      "category_name": "Commercial, AEC & Enterprise Platforms",
+      "dimension": "3d-spatial"
+    },
+    {
+      "id": "yukon-maps-hub",
+      "name": "Government of Yukon ArcGIS Maps Hub",
+      "category": "interactive-web-maps",
+      "entry_type": [
+        "platform",
+        "web-app"
+      ],
+      "url": "https://yukon.maps.arcgis.com/home/index.html",
+      "summary": "Government of Yukon ArcGIS Online portal hosting interactive web maps, story maps, thematic layers, and public geospatial applications across territory departments.",
+      "creators": [
+        "Government of Yukon"
+      ],
+      "coverage": {
+        "scope": "yukon-territorial",
+        "area_notes": "Territory-wide web mapping services and departmental dashboards."
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "yukon",
+        "arcgis",
+        "web-maps",
+        "gis",
+        "portal"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "HTTP 200 confirmed directly on ArcGIS Online portal home."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "col-north-agent",
+        "added_date": "2026-12-28"
+      },
+      "collection": "yukon-open-deep",
+      "collection_name": "Yukon Open Geospatial & Heritage Index",
+      "jurisdiction": "YT",
+      "city": "Whitehorse",
+      "category_name": "Interactive Maps, Hubs & Geoscience",
+      "dimension": "3d-spatial"
+    },
+    {
+      "id": "gta-twin-hanzpo",
+      "name": "GTA Twin (3D Greater Toronto Transit Simulation)",
+      "category": "digital-twins",
+      "entry_type": [
+        "web-app",
+        "digital-twin",
+        "simulation",
+        "source-code"
+      ],
+      "url": "https://toronto.hanznathanpo.workers.dev",
+      "summary": "To-scale 3D browser simulation of the entire GO Transit region from Niagara Falls and Kitchener to Barrie and Oshawa, combining terrain, buildings, and every bus, streetcar, subway, GO, UP Express, and VIA train on real GTFS timetables.",
+      "coverage": {
+        "scope": "gta-gtha",
+        "area_notes": "Full GO rail/bus corridor: Niagara Falls & Kitchener to Barrie & Oshawa."
+      },
+      "access": "free-open",
+      "status": "active",
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "github",
+        "added_by": "antigravity-agent",
+        "added_date": "2026-12-28"
+      },
+      "creators": [
+        "hanzpo"
+      ],
+      "repo_url": "https://github.com/hanzpo/toronto",
+      "year_published": 2026,
+      "last_updated": "2026-11-11",
+      "license": "MIT",
+      "open_source": true,
+      "tech_stack": [
+        "TypeScript",
+        "React",
+        "Three.js",
+        "WebGPU",
+        "Rust",
+        "WebAssembly",
+        "Python",
+        "Cloudflare Workers"
+      ],
+      "data_sources": [
+        "OpenStreetMap",
+        "Copernicus DEM",
+        "City of Toronto 3D Massing",
+        "GTFS feeds from 16 transit agencies"
+      ],
+      "tags": [
+        "gtfs",
+        "transit",
+        "go-transit",
+        "ttc",
+        "wasm",
+        "webgpu"
+      ],
+      "collection": "toronto-3d",
+      "collection_name": "Toronto 3D Index",
+      "jurisdiction": "ON",
+      "city": "Toronto",
+      "category_name": "Digital Twins & Real-Time City Dashboards",
+      "dimension": "3d-spatial"
+    },
+    {
+      "id": "icity-3d-geovisualization",
+      "name": "iCity: 3D Geovisualization for Toronto's Digital Future",
+      "category": "digital-twins",
+      "entry_type": [
+        "research-paper",
+        "digital-twin"
+      ],
+      "url": "https://resources.esri.ca/customer-stories/icity-3d-geovisualization-for-toronto-s-digital-future",
+      "summary": "University of Toronto iCity initiative creating high-quality 3D geodesign representations of the Waterfront Toronto region to evaluate complete street rulesets, transit scenarios, utilities, and urban form.",
+      "coverage": {
+        "scope": "waterfront-portlands"
+      },
+      "access": "academic-request",
+      "status": "static-snapshot",
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "search-snippet",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "academic",
+        "added_by": "antigravity-agent",
+        "added_date": "2026-12-28"
+      },
+      "creators": [
+        "University of Toronto (iCity)",
+        "Esri Canada"
+      ],
+      "year_published": 2017,
+      "tech_stack": [
+        "Esri CityEngine",
+        "ArcGIS 3D"
+      ],
+      "tags": [
+        "waterfront",
+        "geodesign",
+        "academic",
+        "cityengine"
+      ],
+      "collection": "toronto-3d",
+      "collection_name": "Toronto 3D Index",
+      "jurisdiction": "ON",
+      "city": "Toronto",
+      "category_name": "Digital Twins & Real-Time City Dashboards",
+      "dimension": "3d-spatial"
+    },
+    {
+      "id": "isometric-toronto",
+      "name": "Isometric Toronto",
+      "category": "interactive-web-maps",
+      "entry_type": [
+        "web-app",
+        "digital-twin"
+      ],
+      "url": "https://iso.sloptoronto.ca/",
+      "summary": "Seamless isometric illustrated map of the entire City of Toronto generated from Google Photorealistic 3D Tiles via Qwen-Image LoRA, overlaid with live TTC streetcars, traffic cameras, Bike Share, ferries, Pearson flights, weather, games/events, and day/night lighting.",
+      "coverage": {
+        "scope": "city-of-toronto",
+        "area_notes": "Full City of Toronto illustrated (Etobicoke to Scarborough); live traffic, trains, names, and search currently cover Old Toronto."
+      },
+      "access": "free-open",
+      "status": "beta-wip",
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "antigravity-agent",
+        "added_date": "2026-12-28"
+      },
+      "creators": [
+        "John Fewell"
+      ],
+      "year_published": 2026,
+      "tech_stack": [
+        "OpenSeadragon",
+        "Cesium ion",
+        "Qwen-Image LoRA",
+        "Google Gemini",
+        "Cloudflare Workers"
+      ],
+      "data_sources": [
+        "Google Photorealistic 3D Tiles",
+        "City of Toronto 3D Massing & Open Data",
+        "Ontario GTA 2023 LiDAR DTM",
+        "OpenStreetMap / Overture Maps",
+        "TTC GTFS-Realtime",
+        "GO/UP Express GTFS",
+        "adsb.lol",
+        "Bike Share Toronto",
+        "Environment and Climate Change Canada"
+      ],
+      "tags": [
+        "isometric",
+        "illustrated",
+        "live-data",
+        "ttc",
+        "weather",
+        "ai-generated"
+      ],
+      "notes": "Non-commercial fan project; illustration model uses Qwen Research License Agreement. Traffic/transit logic ported from MIT-licensed Slop Toronto.",
+      "collection": "toronto-3d",
+      "collection_name": "Toronto 3D Index",
+      "jurisdiction": "ON",
+      "city": "Toronto",
+      "category_name": "Interactive 3D Web Maps & Viewers",
+      "dimension": "3d-spatial"
+    },
+    {
+      "id": "flybits-living-digital-twin",
+      "name": "Living Digital Twin of Toronto (Flybits)",
+      "category": "digital-twins",
+      "entry_type": [
+        "digital-twin",
+        "simulation"
+      ],
+      "url": "https://www.flybits.com/resources/articles/toronto-digital-twin-article.html",
+      "summary": "Browser-based 3D digital twin and agentic city showcase of downtown Toronto featuring extruded towers, day/night simulated lighting, background-thread routing for up to 20,000 vehicles, and live Billy Bishop runway flight simulation.",
+      "coverage": {
+        "scope": "downtown-core"
+      },
+      "access": "freemium",
+      "status": "active",
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "Verified project write-up and measured specs from Flybits article published Oct 20, 2026; public live URL of the interactive twin itself was not linked inside the article text."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "antigravity-agent",
+        "added_date": "2026-12-28"
+      },
+      "creators": [
+        "Flybits Living Lab",
+        "Hossein Rahnama"
+      ],
+      "year_published": 2026,
+      "last_updated": "2026-10-20",
+      "data_sources": [
+        "OpenStreetMap",
+        "City of Toronto open geographic data"
+      ],
+      "key_metrics": "92,704 building footprints; 8,704 road segments; 20,000 vehicles routing concurrently; 93 streamed tiles; 12 Billy Bishop aircraft.",
+      "tags": [
+        "digital-twin",
+        "agentic-ai",
+        "traffic",
+        "aviation",
+        "billy-bishop"
+      ],
+      "collection": "toronto-3d",
+      "collection_name": "Toronto 3D Index",
+      "jurisdiction": "ON",
+      "city": "Toronto",
+      "category_name": "Digital Twins & Real-Time City Dashboards",
+      "dimension": "3d-spatial"
+    },
+    {
+      "id": "mountainmath-zoning-map",
+      "name": "Metro Vancouver Zoning Map (MountainMath)",
+      "category": "interactive-web-maps",
+      "entry_type": [
+        "web-app",
+        "dataset"
+      ],
+      "url": "https://mountainmath.ca/zoning_map",
+      "summary": "Interactive harmonized parcel-level zoning map covering 21 municipalities in Metro Vancouver, developed by MountainMath in partnership with UBC researchers to visualize land-use and density rules.",
+      "creators": [
+        "MountainMath",
+        "Jens von Bergmann"
+      ],
+      "coverage": {
+        "scope": "metro-vancouver"
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "zoning",
+        "metro-vancouver",
+        "housing",
+        "web-map"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "HTTP 200 verified at mountainmath.ca/zoning_map."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "antigravity-agent",
+        "added_date": "2026-12-28"
+      },
+      "collection": "bc-vancouver-3d",
+      "collection_name": "BC & Vancouver 3D Index",
+      "jurisdiction": "BC",
+      "city": "Vancouver",
+      "category_name": "Interactive 3D Web Maps & Viewers",
+      "dimension": "3d-spatial"
+    },
+    {
+      "id": "mini-toronto-3d",
+      "name": "Mini Toronto 3D",
+      "category": "digital-twins",
+      "entry_type": [
+        "web-app",
+        "digital-twin",
+        "source-code"
+      ],
+      "url": "https://github.com/Finay/mini-toronto-3d",
+      "summary": "Real-time 3D visualization of Toronto transit inspired by Mini Tokyo 3D, displaying live TTC buses and streetcars, timetable-placed TTC subway/LRT, GO Transit and UP Express trains, City traffic cameras, and 3D buildings.",
+      "coverage": {
+        "scope": "gta-gtha"
+      },
+      "access": "source-build-only",
+      "status": "beta-wip",
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "github-api",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "github",
+        "added_by": "antigravity-agent",
+        "added_date": "2026-12-28"
+      },
+      "creators": [
+        "Finay"
+      ],
+      "year_published": 2026,
+      "last_updated": "2026-10-07",
+      "open_source": true,
+      "tech_stack": [
+        "Node.js",
+        "Static Site"
+      ],
+      "data_sources": [
+        "TTC GTFS/RT",
+        "GO Transit GTFS",
+        "UP Express GTFS",
+        "City of Toronto Traffic Cameras"
+      ],
+      "tags": [
+        "mini-tokyo-3d",
+        "ttc",
+        "go-transit",
+        "up-express",
+        "live-transit"
+      ],
+      "notes": "Requires accepting Metrolinx's Access and Use Agreement when downloading GO/UP schedule data via `npm run data`.",
+      "collection": "toronto-3d",
+      "collection_name": "Toronto 3D Index",
+      "jurisdiction": "ON",
+      "city": "Toronto",
+      "category_name": "Digital Twins & Real-Time City Dashboards",
+      "dimension": "3d-spatial"
+    },
+    {
+      "id": "montreal3d-org",
+      "name": "Montréal 3D (Walkable & Drivable Browser Map)",
+      "category": "interactive-web-maps",
+      "entry_type": [
+        "web-app",
+        "source-code"
+      ],
+      "url": "https://montreal3d.org/",
+      "repo_url": "https://github.com/peich-technologies/montreal-3d",
+      "summary": "Open-source 3D map of Montréal designed to be explored on foot, by bike, or by car in the browser, combining City of Montréal open data, Government of Québec layers, STM data, OpenStreetMap, and Mapillary imagery.",
+      "creators": [
+        "peich-technologies (Xavier and contributors)"
+      ],
+      "year_published": 2026,
+      "last_updated": "2026-12-28",
+      "coverage": {
+        "scope": "montreal-island",
+        "area_notes": "Whole island navigable; Villeray and La Petite-Patrie modeled in high street-level detail."
+      },
+      "access": "free-open",
+      "status": "active",
+      "license": "MIT",
+      "open_source": true,
+      "tech_stack": [
+        "Next.js",
+        "Three.js",
+        "Python"
+      ],
+      "data_sources": [
+        "Ville de Montréal Open Data",
+        "Gouvernement du Québec",
+        "STM",
+        "OpenStreetMap",
+        "Mapillary"
+      ],
+      "key_metrics": "MIT-licensed code; map bundle ~160 MB; home drawings CC BY-SA 4.0.",
+      "tags": [
+        "montreal",
+        "3d-map",
+        "threejs",
+        "open-source",
+        "villeray"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "github-api",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "github",
+        "added_by": "antigravity-agent",
+        "added_date": "2026-12-28"
+      },
+      "collection": "quebec-montreal-3d",
+      "collection_name": "Québec & Montréal 3D Index",
+      "jurisdiction": "QC",
+      "city": "Montréal",
+      "category_name": "Interactive 3D Web Maps & Viewers",
+      "dimension": "3d-spatial"
+    },
+    {
+      "id": "nscc-cogs-campus",
+      "name": "NSCC Centre of Geographic Sciences (COGS)",
+      "category": "academic-geomatics",
+      "city": "Lawrencetown",
+      "entry_type": [
+        "platform",
+        "document"
+      ],
+      "url": "https://www.nscc.ca/campuses/cogs/",
+      "summary": "Nova Scotia Community College specialized geomatics campus in Lawrencetown recognized for surveying, remote sensing, GIS, and coastal mapping education.",
+      "creators": [
+        "Nova Scotia Community College — COGS"
+      ],
+      "coverage": {
+        "scope": "nova-scotia-provincial"
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "cogs",
+        "nscc",
+        "geomatics",
+        "gis",
+        "remote-sensing"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "academic",
+        "added_by": "antigravity-agent",
+        "added_date": "2026-12-28"
+      },
+      "collection": "nova-scotia-halifax-3d",
+      "collection_name": "Nova Scotia & Halifax 3D & Open Data Index",
+      "jurisdiction": "NS",
+      "category_name": "Academic Geomatics & Spatial Portals",
+      "dimension": "3d-spatial"
+    },
+    {
+      "id": "nunavut-map-viewer-cirnac",
+      "name": "Nunavut Map Viewer (CIRNAC)",
+      "category": "interactive-web-maps",
+      "entry_type": [
+        "web-app",
+        "platform"
+      ],
+      "url": "https://services.aadnc-aandc.gc.ca/nms2-scn/gv/index.html",
+      "summary": "Bilingual interactive federal map viewer hosted by Crown-Indigenous Relations and Northern Affairs Canada providing spatial visualization for Nunavut land, environment, and northern affairs layers.",
+      "creators": [
+        "Crown-Indigenous Relations and Northern Affairs Canada"
+      ],
+      "coverage": {
+        "scope": "nunavut-territorial",
+        "area_notes": "Territory-wide federal and northern administrative map layers."
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "nunavut",
+        "web-map",
+        "cirnac",
+        "federal",
+        "gis"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "HTTP 200 confirmed directly on services.aadnc-aandc.gc.ca."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "col-north-agent",
+        "added_date": "2026-12-28"
+      },
+      "collection": "nunavut-open-deep",
+      "collection_name": "Nunavut Open Geospatial, Ice & Heritage Index",
+      "jurisdiction": "NU",
+      "city": "Iqaluit",
+      "category_name": "Interactive Map Viewers & Marine Atlases",
+      "dimension": "3d-spatial"
+    },
+    {
+      "id": "quebec3d-lidar-viewer",
+      "name": "Québec 3D — Relief LiDAR du Québec en 3D",
+      "category": "interactive-web-maps",
+      "entry_type": [
+        "web-app"
+      ],
+      "url": "https://quebec3d.org/",
+      "summary": "Browser-based interactive 3D terrain explorer visualizing Québec's topography from official 1-metre resolution MRNF LiDAR surveys.",
+      "coverage": {
+        "scope": "quebec-provincial"
+      },
+      "access": "free-open",
+      "status": "active",
+      "data_sources": [
+        "MRNF Québec LiDAR (1 m)"
+      ],
+      "tags": [
+        "quebec",
+        "lidar",
+        "3d-terrain",
+        "viewer"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "antigravity-agent",
+        "added_date": "2026-12-28"
+      },
+      "collection": "quebec-montreal-3d",
+      "collection_name": "Québec & Montréal 3D Index",
+      "jurisdiction": "QC",
+      "city": "Montréal",
+      "category_name": "Interactive 3D Web Maps & Viewers",
+      "dimension": "3d-spatial"
+    },
+    {
+      "id": "ramp-fgpv-viewer",
+      "name": "RAMP / Federal Geospatial Platform Visualiser (FGPV)",
+      "category": "spatial-platforms-tools",
+      "entry_type": [
+        "source-code",
+        "tool-library"
+      ],
+      "url": "https://github.com/fgpv-vpgf/fgpv-vpgf",
+      "summary": "Reusable Accessible Mapping Platform (RAMP), a JavaScript web mapping viewer built by Government of Canada contributors for responsive, WCAG 2.0 AA compliant federal map applications.",
+      "creators": [
+        "Government of Canada / FGPV-VPGF Contributors"
+      ],
+      "last_updated": "2026-12-05",
+      "coverage": {
+        "scope": "pan-canadian"
+      },
+      "access": "free-open",
+      "status": "active",
+      "open_source": true,
+      "key_metrics": "47 GitHub stars",
+      "tags": [
+        "ramp",
+        "fgpv",
+        "web-mapping",
+        "accessibility",
+        "javascript"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "github-api",
+        "confidence": "high",
+        "notes": "Verified via gh api and HTTP 200 repo page."
+      },
+      "provenance": {
+        "discovered_via": "github",
+        "added_by": "col-national-on",
+        "added_date": "2026-12-28"
+      },
+      "collection": "canada-open-deep",
+      "collection_name": "Canada Federal & Pan-Canadian Open Geospatial",
+      "jurisdiction": "CA",
+      "city": "",
+      "category_name": "Open Spatial Platforms & Viewer Toolkits",
+      "dimension": "3d-spatial"
+    },
+    {
+      "id": "ratio-city",
+      "name": "Ratio.City",
+      "category": "commercial-aec-platforms",
+      "entry_type": [
+        "platform",
+        "simulation"
+      ],
+      "url": "https://www.ratio.city/",
+      "summary": "Toronto-founded geospatial planning SaaS generating 3D building massing simulations constrained by zoning by-laws, technical site parameters, and municipal assets across Canada.",
+      "coverage": {
+        "scope": "ontario-provincial"
+      },
+      "access": "paid-commercial",
+      "status": "active",
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "search-snippet",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "antigravity-agent",
+        "added_date": "2026-12-28"
+      },
+      "creators": [
+        "Ratio.City"
+      ],
+      "tags": [
+        "urban-planning",
+        "zoning",
+        "saas",
+        "real-estate",
+        "prop-tech"
+      ],
+      "collection": "toronto-3d",
+      "collection_name": "Toronto 3D Index",
+      "jurisdiction": "ON",
+      "city": "Toronto",
+      "category_name": "Commercial, AEC & Enterprise Platforms",
+      "dimension": "3d-spatial"
+    },
+    {
+      "id": "ucalgary-seer-lab",
+      "name": "SEER Lab — Urban Digital Twins & XR (University of Calgary)",
+      "category": "digital-twins",
+      "entry_type": [
+        "digital-twin",
+        "platform",
+        "research-paper"
+      ],
+      "url": "https://seriousxr.ca/",
+      "summary": "University of Calgary research lab headed by Dr. Frank Maurer developing urban digital twins, immersive analytics, and cross-reality visualization systems.",
+      "creators": [
+        "University of Calgary",
+        "SEER Lab",
+        "Dr. Frank Maurer"
+      ],
+      "coverage": {
+        "scope": "city-of-calgary"
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "ucalgary",
+        "digital-twin",
+        "xr",
+        "immersive-analytics"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "HTTP 200 verified at seriousxr.ca."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "antigravity-agent",
+        "added_date": "2026-12-28"
+      },
+      "collection": "alberta-calgary-edmonton-3d",
+      "collection_name": "Alberta, Calgary & Edmonton 3D Index",
+      "jurisdiction": "AB",
+      "city": "Calgary",
+      "category_name": "Digital Twins & Research Labs",
+      "dimension": "3d-spatial"
+    },
+    {
+      "id": "shaping-toronto",
+      "name": "Shaping Toronto",
+      "category": "interactive-web-maps",
+      "entry_type": [
+        "web-app",
+        "simulation"
+      ],
+      "url": "https://shapingtoronto.ca/",
+      "summary": "Interactive 3D map of proposed developments across Toronto allowing residents to inspect street-level views, compare sun and shadow impacts by time of day and season, and locate upcoming community consultation meetings.",
+      "coverage": {
+        "scope": "city-of-toronto"
+      },
+      "access": "free-open",
+      "status": "active",
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "search-snippet",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "news-media",
+        "added_by": "antigravity-agent",
+        "added_date": "2026-12-28"
+      },
+      "creators": [
+        "John Fewell"
+      ],
+      "year_published": 2026,
+      "last_updated": "2026-12",
+      "related_urls": [
+        {
+          "label": "City of Toronto Open Data Gallery",
+          "url": "https://open.toronto.ca/gallery-item/shaping-toronto/"
+        },
+        {
+          "label": "TorontoToday Launch Article (Dec 2026)",
+          "url": "https://www.torontotoday.ca/local/city-planning-development/what-could-your-toronto-neighbourhood-look-like-in-the-future-theres-a-3d-map-for-that-13091120"
+        }
+      ],
+      "data_sources": [
+        "City of Toronto 3D Massing",
+        "City of Toronto Development Applications",
+        "Property Boundaries",
+        "Address Points (Municipal)"
+      ],
+      "key_metrics": "1,505 developments / 1,945 applications, with 643 3D models at Dec 2026 launch (per TorontoToday).",
+      "tags": [
+        "development-proposals",
+        "shadows",
+        "urban-planning",
+        "civic-tech"
+      ],
+      "notes": "Some proposed building models are approximations reconstructed from drawings and illustrations when developer 3D submissions are unavailable.",
+      "collection": "toronto-3d",
+      "collection_name": "Toronto 3D Index",
+      "jurisdiction": "ON",
+      "city": "Toronto",
+      "category_name": "Interactive 3D Web Maps & Viewers",
+      "dimension": "3d-spatial"
+    },
+    {
+      "id": "sightline-3d-photos",
+      "name": "Sightline (3D City Viewer & Photo Pose Reconstruction)",
+      "category": "interactive-web-maps",
+      "entry_type": [
+        "web-app",
+        "source-code"
+      ],
+      "url": "https://sightline-theta.vercel.app",
+      "summary": "Astro web app pairing curated street photographs with opt-in CesiumJS 3D city maps for Toronto and San Francisco, plus an offline camera-pose reconstruction toolkit.",
+      "coverage": {
+        "scope": "global-with-toronto",
+        "area_notes": "Covers Toronto and San Francisco."
+      },
+      "access": "free-open",
+      "status": "beta-wip",
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "github-api",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "github",
+        "added_by": "antigravity-agent",
+        "added_date": "2026-12-28"
+      },
+      "repo_url": "https://github.com/Yangston/Sightline",
+      "creators": [
+        "Yangston"
+      ],
+      "year_published": 2026,
+      "last_updated": "2026-10-15",
+      "open_source": true,
+      "tech_stack": [
+        "Astro",
+        "CesiumJS"
+      ],
+      "tags": [
+        "cesium",
+        "photography",
+        "camera-pose",
+        "3d-viewer"
+      ],
+      "collection": "toronto-3d",
+      "collection_name": "Toronto 3D Index",
+      "jurisdiction": "ON",
+      "city": "Toronto",
+      "category_name": "Interactive 3D Web Maps & Viewers",
+      "dimension": "3d-spatial"
+    },
+    {
+      "id": "sketchfab-calgary-tag",
+      "name": "Sketchfab Calgary 3D Models Gallery",
+      "category": "asset-models-3d-printing",
+      "entry_type": [
+        "mesh-model",
+        "platform"
+      ],
+      "url": "https://sketchfab.com/tags/calgary",
+      "summary": "Community-contributed gallery of interactive 3D models tagged Calgary, including downtown landmarks, venues, and urban architecture.",
+      "creators": [
+        "Sketchfab Community"
+      ],
+      "coverage": {
+        "scope": "city-of-calgary"
+      },
+      "access": "freemium",
+      "status": "active",
+      "tags": [
+        "sketchfab",
+        "3d-assets",
+        "calgary",
+        "landmarks"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "HTTP 200 verified at sketchfab.com/tags/calgary."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "antigravity-agent",
+        "added_date": "2026-12-28"
+      },
+      "collection": "alberta-calgary-edmonton-3d",
+      "collection_name": "Alberta, Calgary & Edmonton 3D Index",
+      "jurisdiction": "AB",
+      "city": "Calgary",
+      "category_name": "Downloadable 3D Assets & Printable Models",
+      "dimension": "3d-spatial"
+    },
+    {
+      "id": "sketchfab-vancouver-tag",
+      "name": "Sketchfab Vancouver 3D Models Gallery",
+      "category": "asset-models-3d-printing",
+      "entry_type": [
+        "mesh-model",
+        "platform"
+      ],
+      "url": "https://sketchfab.com/tags/vancouver",
+      "summary": "Community-contributed gallery of downloadable and browser-viewable 3D models tagged Vancouver, featuring local arenas, buildings, landmarks, and stylized cityscapes.",
+      "creators": [
+        "Sketchfab Community"
+      ],
+      "coverage": {
+        "scope": "city-of-vancouver"
+      },
+      "access": "freemium",
+      "status": "active",
+      "tags": [
+        "sketchfab",
+        "3d-assets",
+        "vancouver",
+        "landmarks"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "HTTP 200 verified at sketchfab.com/tags/vancouver."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "antigravity-agent",
+        "added_date": "2026-12-28"
+      },
+      "collection": "bc-vancouver-3d",
+      "collection_name": "BC & Vancouver 3D Index",
+      "jurisdiction": "BC",
+      "city": "Vancouver",
+      "category_name": "Downloadable 3D Assets & Printable Models",
+      "dimension": "3d-spatial"
+    },
+    {
+      "id": "sketchfab-montreal-tag",
+      "name": "Sketchfab — Montréal 3D Models Tag",
+      "category": "asset-models-3d-printing",
+      "entry_type": [
+        "mesh-model",
+        "platform"
+      ],
+      "url": "https://sketchfab.com/tags/montreal",
+      "summary": "Community-contributed catalogue of downloadable and inspectable 3D models tagged Montréal on Sketchfab, including Old Montréal landmarks, métro stations, and architectural assets.",
+      "creators": [
+        "Sketchfab Community"
+      ],
+      "coverage": {
+        "scope": "montreal-island"
+      },
+      "access": "freemium",
+      "status": "active",
+      "tags": [
+        "montreal",
+        "sketchfab",
+        "3d-models",
+        "landmarks",
+        "assets"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "antigravity-agent",
+        "added_date": "2026-12-28"
+      },
+      "notes": "Individual model licenses and pricing vary by creator.",
+      "collection": "quebec-montreal-3d",
+      "collection_name": "Québec & Montréal 3D Index",
+      "jurisdiction": "QC",
+      "city": "Montréal",
+      "category_name": "Downloadable 3D Assets & Printable Models",
+      "dimension": "3d-spatial"
+    },
+    {
+      "id": "sketchfab-toronto-tag",
+      "name": "Sketchfab: Toronto 3D Models Hub",
+      "category": "asset-models-3d-printing",
+      "entry_type": [
+        "mesh-model",
+        "platform"
+      ],
+      "url": "https://sketchfab.com/tags/toronto",
+      "summary": "Community catalog of interactive web-viewable and downloadable 3D models tagged Toronto, spanning downtown scenes (e.g., Yonge & Dundas), CN Tower models, and photogrammetry scans.",
+      "coverage": {
+        "scope": "global-with-toronto"
+      },
+      "access": "freemium",
+      "status": "active",
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "search-snippet",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "antigravity-agent",
+        "added_date": "2026-12-28"
+      },
+      "creators": [
+        "Sketchfab Community"
+      ],
+      "related_urls": [
+        {
+          "label": "CN Tower Tag",
+          "url": "https://sketchfab.com/tags/cn-tower"
+        }
+      ],
+      "formats": [
+        "GLB",
+        "GLTF",
+        "OBJ",
+        "FBX"
+      ],
+      "tags": [
+        "sketchfab",
+        "cn-tower",
+        "community-models",
+        "hub"
+      ],
+      "collection": "toronto-3d",
+      "collection_name": "Toronto 3D Index",
+      "jurisdiction": "ON",
+      "city": "Toronto",
+      "category_name": "Downloadable 3D Assets & Printable Models",
+      "dimension": "3d-spatial"
+    },
+    {
+      "id": "slop-toronto",
+      "name": "Slop Toronto",
+      "category": "interactive-web-maps",
+      "entry_type": [
+        "web-app",
+        "simulation",
+        "source-code"
+      ],
+      "url": "https://sloptoronto.ca/",
+      "summary": "Open-source 3D browser world of downtown Toronto and the waterfront built on Three.js WebGPU (with WebGL2 fallback) using the engine of mrdoob's Slop New York. Lets users walk, cycle, drive, or ride TTC streetcars and subway segments.",
+      "coverage": {
+        "scope": "downtown-core",
+        "area_notes": "Humber Bay Arch Bridge along Lake Ontario to Sugar Beach, CN Tower, downtown core, Bloor Viaduct, and Yonge/Line 2 subway segments."
+      },
+      "access": "free-open",
+      "status": "beta-wip",
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "github-api",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "github",
+        "added_by": "antigravity-agent",
+        "added_date": "2026-12-28"
+      },
+      "creators": [
+        "John Fewell"
+      ],
+      "repo_url": "https://github.com/johnfewell/slop-toronto",
+      "demo_url": "https://sloptoronto.ca/explore",
+      "year_published": 2026,
+      "last_updated": "2026-12-01",
+      "license": "MIT",
+      "open_source": true,
+      "tech_stack": [
+        "Three.js",
+        "WebGPU",
+        "WebGL2",
+        "TSL"
+      ],
+      "data_sources": [
+        "OpenStreetMap",
+        "City of Toronto 3D Massing",
+        "City of Toronto Cycling Network",
+        "Heritage Register",
+        "Public Art Inventory"
+      ],
+      "key_metrics": "16 GitHub stars as of Dec 2026; 27 subway stations and 86 entrances modeled; 240 park signs placed.",
+      "tags": [
+        "threejs",
+        "webgpu",
+        "streetcar",
+        "subway",
+        "cycling",
+        "waterfront"
+      ],
+      "notes": "Best viewed in a WebGPU-capable browser (recent Chrome or Edge); falls back to WebGL2 without volumetric clouds.",
+      "collection": "toronto-3d",
+      "collection_name": "Toronto 3D Index",
+      "jurisdiction": "ON",
+      "city": "Toronto",
+      "category_name": "Interactive 3D Web Maps & Viewers",
+      "dimension": "3d-spatial"
+    },
+    {
+      "id": "stm-bus-gtfs-realtime",
+      "name": "STM — Horaires et positionnement des bus en temps réel (GTFS-realtime)",
+      "category": "digital-twins",
+      "entry_type": [
+        "dataset",
+        "api-tiles"
+      ],
+      "url": "https://www.donneesquebec.ca/recherche/dataset/vmtl-stm-bus-temps-reel-gtfs-realtime",
+      "summary": "Official real-time GTFS-realtime transit feed for Société de transport de Montréal (STM) buses, supplying live vehicle positions and schedule updates used by Montréal transit maps and digital twins.",
+      "creators": [
+        "Société de transport de Montréal (STM)"
+      ],
+      "coverage": {
+        "scope": "montreal-island"
+      },
+      "access": "free-open",
+      "status": "active",
+      "license": "CC-BY-4.0",
+      "formats": [
+        "GTFS",
+        "GTFS-RT"
+      ],
+      "tags": [
+        "montreal",
+        "stm",
+        "gtfs-rt",
+        "real-time",
+        "transit"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "antigravity-agent",
+        "added_date": "2026-12-28"
+      },
+      "collection": "quebec-montreal-3d",
+      "collection_name": "Québec & Montréal 3D Index",
+      "jurisdiction": "QC",
+      "city": "Montréal",
+      "category_name": "Digital Twins & Real-Time City Feeds",
+      "dimension": "3d-spatial"
+    },
+    {
+      "id": "terraprinter-downtown-toronto",
+      "name": "TerraPrinter: Downtown Toronto 3D Printable City Model",
+      "category": "asset-models-3d-printing",
+      "entry_type": [
+        "web-app",
+        "3d-print",
+        "mesh-model"
+      ],
+      "url": "https://terraprinter.com/maps/downtown-toronto/",
+      "summary": "Free no-account browser generator exporting customizable, print-ready 3D city models of Downtown Toronto (terrain, water, roads, and buildings) as STL, multi-color 3MF, GLB, or OBJ with optional tiled splitting.",
+      "coverage": {
+        "scope": "downtown-core"
+      },
+      "access": "free-open",
+      "status": "active",
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "search-snippet",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "antigravity-agent",
+        "added_date": "2026-12-28"
+      },
+      "creators": [
+        "TerraPrinter"
+      ],
+      "formats": [
+        "STL",
+        "3MF",
+        "GLB",
+        "OBJ"
+      ],
+      "data_sources": [
+        "Copernicus GLO-30 DEM",
+        "Mapzen Terrain Tiles (fallback)",
+        "OpenStreetMap"
+      ],
+      "key_metrics": "~17 km² Downtown Toronto default footprint; 53–131 m elevation relief; 200 mm default print size.",
+      "tags": [
+        "3d-print",
+        "stl",
+        "3mf",
+        "glb",
+        "osm"
+      ],
+      "collection": "toronto-3d",
+      "collection_name": "Toronto 3D Index",
+      "jurisdiction": "ON",
+      "city": "Toronto",
+      "category_name": "Downloadable 3D Assets & Printable Models",
+      "dimension": "3d-spatial"
+    },
+    {
+      "id": "toronto-2021-dot-density-3d",
+      "name": "Toronto 2021 Dot Density Map (3D View)",
+      "category": "interactive-web-maps",
+      "entry_type": [
+        "web-app"
+      ],
+      "url": "https://schoolofcities.github.io/dot-density/",
+      "summary": "Interactive MapLibre dot density map of the 2021 Canadian Census in Toronto (1 dot = 10 people) featuring an experimental 3D View that renders population density as an elevated point cloud landscape across demographics.",
+      "coverage": {
+        "scope": "city-of-toronto"
+      },
+      "access": "free-open",
+      "status": "active",
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "academic",
+        "added_by": "antigravity-agent",
+        "added_date": "2026-12-28"
+      },
+      "creators": [
+        "Scott McCallum",
+        "Jeff Allen",
+        "U of T School of Cities"
+      ],
+      "year_published": 2025,
+      "last_updated": "2025-09",
+      "related_urls": [
+        {
+          "label": "Maps Mania Review",
+          "url": "https://googlemapsmania.blogspot.com/2025/09/the-3d-dot-map.html"
+        }
+      ],
+      "tech_stack": [
+        "MapLibre"
+      ],
+      "data_sources": [
+        "Statistics Canada 2021 Census"
+      ],
+      "key_metrics": "2,794,356 population represented at 1 dot = 10 people.",
+      "tags": [
+        "census",
+        "demographics",
+        "point-cloud",
+        "school-of-cities",
+        "maplibre"
+      ],
+      "collection": "toronto-3d",
+      "collection_name": "Toronto 3D Index",
+      "jurisdiction": "ON",
+      "city": "Toronto",
+      "category_name": "Interactive 3D Web Maps & Viewers",
+      "dimension": "3d-spatial"
+    },
+    {
+      "id": "sun-wukhan-toronto-3d",
+      "name": "Toronto 3D — Real Buildings Explorer",
+      "category": "interactive-web-maps",
+      "entry_type": [
+        "web-app",
+        "source-code"
+      ],
+      "url": "https://github.com/Sun-Wukhan/toronto-3d",
+      "summary": "Self-contained browser 3D explorer of all six former boroughs of Toronto with real footprints and heights from Toronto 3D Massing, raised Scarborough Bluffs terrain from Ontario DTM, a bespoke 553 m CN Tower, and stylized suburban houses.",
+      "coverage": {
+        "scope": "city-of-toronto"
+      },
+      "access": "free-open",
+      "status": "active",
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "github-api",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "github",
+        "added_by": "antigravity-agent",
+        "added_date": "2026-12-28"
+      },
+      "creators": [
+        "Sun-Wukhan"
+      ],
+      "year_published": 2026,
+      "last_updated": "2026-12-08",
+      "open_source": true,
+      "data_sources": [
+        "City of Toronto 3D Massing",
+        "Toronto Centreline",
+        "Ontario DTM"
+      ],
+      "key_metrics": "~335,000 buildings in a single ~9.7 MB index.html file (no build step or server required).",
+      "tags": [
+        "six-boroughs",
+        "scarborough-bluffs",
+        "cn-tower",
+        "single-file"
+      ],
+      "notes": "No explicit license detected in repo metadata as of Dec 2026.",
+      "collection": "toronto-3d",
+      "collection_name": "Toronto 3D Index",
+      "jurisdiction": "ON",
+      "city": "Toronto",
+      "category_name": "Interactive 3D Web Maps & Viewers",
+      "dimension": "3d-spatial"
+    },
+    {
+      "id": "toronto-bikemap-flow",
+      "name": "Toronto Bike Share Flow Visualizer",
+      "category": "digital-twins",
+      "entry_type": [
+        "web-app",
+        "simulation",
+        "source-code"
+      ],
+      "url": "https://toronto-bikemap-app.vercel.app",
+      "summary": "MapLibre and deck.gl flow visualizer animating 2026 Bike Share Toronto trip flows along precomputed OSRM cycling route geometries served from Cloudflare R2.",
+      "coverage": {
+        "scope": "city-of-toronto"
+      },
+      "access": "free-open",
+      "status": "beta-wip",
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "github-api",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "github",
+        "added_by": "antigravity-agent",
+        "added_date": "2026-12-28"
+      },
+      "repo_url": "https://github.com/gerritsa/toronto-bikemap",
+      "creators": [
+        "gerritsa"
+      ],
+      "year_published": 2026,
+      "last_updated": "2026-05-11",
+      "open_source": true,
+      "tech_stack": [
+        "React",
+        "Vite",
+        "MapLibre GL",
+        "deck.gl",
+        "OSRM",
+        "Python",
+        "Cloudflare R2"
+      ],
+      "data_sources": [
+        "Bike Share Toronto Open Data",
+        "OSRM"
+      ],
+      "formats": [
+        "Parquet"
+      ],
+      "tags": [
+        "bike-share",
+        "deckgl",
+        "maplibre",
+        "cycling",
+        "flow-map"
+      ],
+      "collection": "toronto-3d",
+      "collection_name": "Toronto 3D Index",
+      "jurisdiction": "ON",
+      "city": "Toronto",
+      "category_name": "Digital Twins & Real-Time City Dashboards",
+      "dimension": "3d-spatial"
+    },
+    {
+      "id": "school-of-cities-toronto-buildings",
+      "name": "Toronto Building Heights Map (2025, School of Cities)",
+      "category": "interactive-web-maps",
+      "entry_type": [
+        "web-app",
+        "source-code"
+      ],
+      "url": "https://schoolofcities.github.io/toronto-buildings/heights-2025",
+      "summary": "Interactive MapLibre + PMTiles building heights map of Toronto based on 2025 open data, built as a reusable Tippecanoe -> PMTiles -> MapLibre reference component.",
+      "coverage": {
+        "scope": "city-of-toronto"
+      },
+      "access": "free-open",
+      "status": "active",
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "github-api",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "github",
+        "added_by": "antigravity-agent",
+        "added_date": "2026-12-28"
+      },
+      "repo_url": "https://github.com/schoolofcities/toronto-buildings",
+      "year_published": 2026,
+      "last_updated": "2026-01-16",
+      "creators": [
+        "U of T School of Cities"
+      ],
+      "license": "MIT",
+      "open_source": true,
+      "tech_stack": [
+        "Tippecanoe",
+        "PMTiles",
+        "MapLibre GL"
+      ],
+      "formats": [
+        "PMTiles"
+      ],
+      "key_metrics": "Compresses ~300 MB shapefile to ~40 MB PMTiles archive.",
+      "tags": [
+        "building-heights",
+        "pmtiles",
+        "maplibre",
+        "school-of-cities"
+      ],
+      "collection": "toronto-3d",
+      "collection_name": "Toronto 3D Index",
+      "jurisdiction": "ON",
+      "city": "Toronto",
+      "category_name": "Interactive 3D Web Maps & Viewers",
+      "dimension": "3d-spatial"
+    },
+    {
+      "id": "toronto-3d-twin-gganesan410",
+      "name": "Toronto Digital Twin (3D Massing + PMTiles)",
+      "category": "interactive-web-maps",
+      "entry_type": [
+        "web-app",
+        "source-code"
+      ],
+      "url": "https://github.com/gganesan410/toronto-3d-twin",
+      "summary": "Automated MapLibre GL + PMTiles 3D building massing viewer joining City of Toronto 3D Massing with Address Points and Green Roofs permits on Esri Canada and OpenStreetMap basemaps, rebuilt monthly via GitHub Actions.",
+      "coverage": {
+        "scope": "city-of-toronto"
+      },
+      "access": "free-open",
+      "status": "beta-wip",
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "github-api",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "github",
+        "added_by": "antigravity-agent",
+        "added_date": "2026-12-28"
+      },
+      "creators": [
+        "gganesan410"
+      ],
+      "year_published": 2026,
+      "last_updated": "2026-12-24",
+      "open_source": true,
+      "tech_stack": [
+        "MapLibre GL 5.6",
+        "PMTiles",
+        "Tippecanoe",
+        "GDAL/ogr2ogr",
+        "Python"
+      ],
+      "data_sources": [
+        "City of Toronto 3D Massing",
+        "Address Points",
+        "Building Permits – Green Roofs",
+        "Esri Canada"
+      ],
+      "formats": [
+        "PMTiles"
+      ],
+      "tags": [
+        "maplibre",
+        "pmtiles",
+        "green-roofs",
+        "automated-pipeline"
+      ],
+      "collection": "toronto-3d",
+      "collection_name": "Toronto 3D Index",
+      "jurisdiction": "ON",
+      "city": "Toronto",
+      "category_name": "Interactive 3D Web Maps & Viewers",
+      "dimension": "3d-spatial"
+    },
+    {
+      "id": "huy17dinh-toronto-3d",
+      "name": "Toronto Downtown 3D (Huy17Dinh)",
+      "category": "interactive-web-maps",
+      "entry_type": [
+        "web-app",
+        "source-code"
+      ],
+      "url": "https://github.com/Huy17Dinh/toronto-3d",
+      "summary": "Interactive Three.js + Vite browser 3D model of downtown Toronto featuring over 10,000 extruded OpenStreetMap buildings, the Lake Ontario shoreline, Toronto Islands, and hand-modeled CN Tower and Rogers Centre.",
+      "coverage": {
+        "scope": "downtown-core"
+      },
+      "access": "source-build-only",
+      "status": "static-snapshot",
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "github-api",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "github",
+        "added_by": "antigravity-agent",
+        "added_date": "2026-12-28"
+      },
+      "creators": [
+        "Huy17Dinh"
+      ],
+      "year_published": 2026,
+      "last_updated": "2026-11-02",
+      "open_source": true,
+      "tech_stack": [
+        "Three.js",
+        "Vite"
+      ],
+      "data_sources": [
+        "OpenStreetMap"
+      ],
+      "key_metrics": "10,000+ extruded downtown buildings.",
+      "tags": [
+        "threejs",
+        "osm",
+        "downtown",
+        "static-site"
+      ],
+      "notes": "No explicit license detected in repository metadata.",
+      "collection": "toronto-3d",
+      "collection_name": "Toronto 3D Index",
+      "jurisdiction": "ON",
+      "city": "Toronto",
+      "category_name": "Interactive 3D Web Maps & Viewers",
+      "dimension": "3d-spatial"
+    },
+    {
+      "id": "toronto-floor-area-ratio-map",
+      "name": "Toronto Floor Area Ratio (FAR) Map",
+      "category": "interactive-web-maps",
+      "entry_type": [
+        "web-app"
+      ],
+      "url": "https://open.toronto.ca/gallery-item/toronto-floor-area-ratio-far-map/",
+      "summary": "University of Toronto School of Cities project visualizing Toronto's urban density with Floor Area Ratio (FAR) values derived from the City's Property Boundaries and 3D Massing datasets.",
+      "coverage": {
+        "scope": "city-of-toronto"
+      },
+      "access": "free-open",
+      "status": "active",
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "medium",
+        "notes": "Verified via City of Toronto Open Data Gallery page; direct external app URL was not captured in static text and should be added via PR."
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "antigravity-agent",
+        "added_date": "2026-12-28"
+      },
+      "creators": [
+        "Scott McCallum",
+        "Jeff Allen",
+        "U of T School of Cities"
+      ],
+      "data_sources": [
+        "City of Toronto 3D Massing",
+        "Property Boundaries"
+      ],
+      "tags": [
+        "far",
+        "density",
+        "urban-planning",
+        "school-of-cities"
+      ],
+      "collection": "toronto-3d",
+      "collection_name": "Toronto 3D Index",
+      "jurisdiction": "ON",
+      "city": "Toronto",
+      "category_name": "Interactive 3D Web Maps & Viewers",
+      "dimension": "3d-spatial"
+    },
+    {
+      "id": "makerworld-toronto-miniature",
+      "name": "Toronto Ontario 3D Miniature (MakerWorld)",
+      "category": "asset-models-3d-printing",
+      "entry_type": [
+        "3d-print",
+        "mesh-model"
+      ],
+      "url": "https://makerworld.com/en/models/102764-toronto-ontario-3d-miniature",
+      "summary": "Free 3D-printable miniature city block of downtown Toronto by Jarvizar, including a printable frame and 1 mm water plate sized for modular miniature city displays.",
+      "coverage": {
+        "scope": "downtown-core"
+      },
+      "access": "free-account",
+      "status": "active",
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "search-snippet",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "antigravity-agent",
+        "added_date": "2026-12-28"
+      },
+      "creators": [
+        "Jarvizar"
+      ],
+      "year_published": 2023,
+      "formats": [
+        "3MF",
+        "STL"
+      ],
+      "tags": [
+        "3d-print",
+        "makerworld",
+        "miniature",
+        "frame"
+      ],
+      "collection": "toronto-3d",
+      "collection_name": "Toronto 3D Index",
+      "jurisdiction": "ON",
+      "city": "Toronto",
+      "category_name": "Downloadable 3D Assets & Printable Models",
+      "dimension": "3d-spatial"
+    },
+    {
+      "id": "torontopulse-raztronaut",
+      "name": "Toronto Pulse",
+      "category": "digital-twins",
+      "entry_type": [
+        "web-app",
+        "digital-twin",
+        "source-code"
+      ],
+      "url": "https://github.com/raztronaut/torontopulse",
+      "summary": "Interactive 3D city dashboard for Toronto visualizing live urban data streams—including public transit, road conditions, bike share availability, and environmental metrics—plus an AI query interface.",
+      "coverage": {
+        "scope": "city-of-toronto"
+      },
+      "access": "free-open",
+      "status": "beta-wip",
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "github-api",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "github",
+        "added_by": "antigravity-agent",
+        "added_date": "2026-12-28"
+      },
+      "creators": [
+        "raztronaut"
+      ],
+      "year_published": 2025,
+      "last_updated": "2025-06-07",
+      "open_source": true,
+      "tech_stack": [
+        "React",
+        "TypeScript",
+        "Mapbox GL JS",
+        "Vitest"
+      ],
+      "key_metrics": "4 GitHub stars as of Dec 2026; integrates 6+ live municipal data sources.",
+      "tags": [
+        "dashboard",
+        "real-time",
+        "mapbox",
+        "bike-share",
+        "transit"
+      ],
+      "notes": "No explicit license detected in repo metadata as of Dec 2026.",
+      "collection": "toronto-3d",
+      "collection_name": "Toronto 3D Index",
+      "jurisdiction": "ON",
+      "city": "Toronto",
+      "category_name": "Digital Twins & Real-Time City Dashboards",
+      "dimension": "3d-spatial"
+    },
+    {
+      "id": "makerworld-toronto-skyline",
+      "name": "Toronto Skyline 13×19 cm (MakerWorld)",
+      "category": "asset-models-3d-printing",
+      "entry_type": [
+        "3d-print",
+        "mesh-model"
+      ],
+      "url": "https://makerworld.com/en/models/768670-toronto-skyline",
+      "summary": "Free compact 3D-printable Toronto skyline square (13 × 19 cm) shared on MakerWorld by TheMiguelBi.",
+      "coverage": {
+        "scope": "downtown-core"
+      },
+      "access": "free-account",
+      "status": "active",
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "search-snippet",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "antigravity-agent",
+        "added_date": "2026-12-28"
+      },
+      "creators": [
+        "TheMiguelBi"
+      ],
+      "year_published": 2024,
+      "formats": [
+        "3MF",
+        "STL"
+      ],
+      "tags": [
+        "3d-print",
+        "makerworld",
+        "skyline"
+      ],
+      "collection": "toronto-3d",
+      "collection_name": "Toronto 3D Index",
+      "jurisdiction": "ON",
+      "city": "Toronto",
+      "category_name": "Downloadable 3D Assets & Printable Models",
+      "dimension": "3d-spatial"
+    },
+    {
+      "id": "toronto-traffic-pulse-mwjoffe",
+      "name": "Toronto Traffic Pulse (3D)",
+      "category": "digital-twins",
+      "entry_type": [
+        "web-app",
+        "digital-twin",
+        "source-code"
+      ],
+      "url": "https://github.com/mwjoffe/toronto-traffic-pulse",
+      "summary": "Interactive 3D motion graphic overlaying congestion, blocked-box, construction, transit-visibility, and weather scores from 336 live City of Toronto traffic cameras scored by Gemini Decision 2 over 459,000 extruded buildings.",
+      "coverage": {
+        "scope": "city-of-toronto"
+      },
+      "access": "source-build-only",
+      "status": "active",
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "github-api",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "github",
+        "added_by": "antigravity-agent",
+        "added_date": "2026-12-28"
+      },
+      "creators": [
+        "mwjoffe"
+      ],
+      "year_published": 2026,
+      "last_updated": "2026-12-23",
+      "license": "MIT",
+      "open_source": true,
+      "data_sources": [
+        "City of Toronto Traffic Cameras",
+        "City of Toronto 3D building data"
+      ],
+      "key_metrics": "336 traffic cameras swept in ~36s; 459,000 extruded 3D buildings; ~$0.05/sweep.",
+      "tags": [
+        "traffic-cameras",
+        "computer-vision",
+        "gemini",
+        "real-time"
+      ],
+      "collection": "toronto-3d",
+      "collection_name": "Toronto 3D Index",
+      "jurisdiction": "ON",
+      "city": "Toronto",
+      "category_name": "Digital Twins & Real-Time City Dashboards",
+      "dimension": "3d-spatial"
+    },
+    {
+      "id": "school-of-cities-trees-toronto",
+      "name": "Toronto Trees Dot Map (~1.25M LiDAR-Extracted Trees)",
+      "category": "interactive-web-maps",
+      "entry_type": [
+        "web-app",
+        "source-code"
+      ],
+      "url": "https://schoolofcities.github.io/trees-toronto/dot-map",
+      "summary": "Browser visualization rendering roughly 1.25 million Toronto tree points from the City's aerial LiDAR-derived physical tree dataset using Tippecanoe, PMTiles, and MapLibre.",
+      "coverage": {
+        "scope": "city-of-toronto"
+      },
+      "access": "free-open",
+      "status": "static-snapshot",
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "github-api",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "github",
+        "added_by": "antigravity-agent",
+        "added_date": "2026-12-28"
+      },
+      "repo_url": "https://github.com/schoolofcities/trees-toronto",
+      "year_published": 2025,
+      "last_updated": "2025-04-30",
+      "creators": [
+        "U of T School of Cities"
+      ],
+      "open_source": true,
+      "tech_stack": [
+        "Tippecanoe",
+        "PMTiles",
+        "MapLibre GL"
+      ],
+      "data_sources": [
+        "City of Toronto Topographic Mapping – Physical Location of Trees"
+      ],
+      "formats": [
+        "PMTiles"
+      ],
+      "key_metrics": "~1.25 million trees rendered in-browser.",
+      "tags": [
+        "trees",
+        "urban-canopy",
+        "lidar",
+        "pmtiles",
+        "school-of-cities"
+      ],
+      "collection": "toronto-3d",
+      "collection_name": "Toronto 3D Index",
+      "jurisdiction": "ON",
+      "city": "Toronto",
+      "category_name": "Interactive 3D Web Maps & Viewers",
+      "dimension": "3d-spatial"
+    },
+    {
+      "id": "usask-gig-cities-lab",
+      "name": "USask Geospatial Intelligence for Green Cities (GIG-Cities) Lab",
+      "category": "spatial-research-3d",
+      "city": "Saskatoon",
+      "entry_type": [
+        "platform",
+        "research-paper"
+      ],
+      "url": "https://research-groups.usask.ca/gig-cities-lab/",
+      "summary": "Research group within the School of Environment and Sustainability at the University of Saskatchewan studying urban sustainability, GeoAI, remote sensing, LiDAR, and climate-resilient urban digital twins.",
+      "creators": [
+        "University of Saskatchewan — School of Environment and Sustainability (SENS)"
+      ],
+      "coverage": {
+        "scope": "saskatoon-city"
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "usask",
+        "saskatoon",
+        "geoai",
+        "lidar",
+        "digital-twins",
+        "climate"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "Verified HTTP 200 live lab home page at research-groups.usask.ca."
+      },
+      "provenance": {
+        "discovered_via": "academic",
+        "added_by": "col-prairies",
+        "added_date": "2026-12-28"
+      },
+      "collection": "saskatchewan-open-deep",
+      "collection_name": "Saskatchewan Open Geospatial & Heritage Index",
+      "jurisdiction": "SK",
+      "category_name": "Academic Spatial Research & 3D Labs",
+      "dimension": "3d-spatial"
+    },
+    {
+      "id": "frdr-usask-research-data",
+      "name": "USask Research Data Collection (FRDR)",
+      "category": "spatial-research-3d",
+      "city": "Saskatoon",
+      "entry_type": [
+        "archive",
+        "dataset"
+      ],
+      "url": "https://www.frdr-dfdr.ca/repo/collection/usask",
+      "summary": "Curated institutional research dataset collection hosted on the Federated Research Data Repository for University of Saskatchewan researchers, spanning environmental, spatial, and hydrological datasets.",
+      "creators": [
+        "University of Saskatchewan Library",
+        "FRDR-DFDR"
+      ],
+      "coverage": {
+        "scope": "saskatchewan-provincial"
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "usask",
+        "research-data",
+        "frdr",
+        "open-science",
+        "saskatchewan"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "Verified HTTP 200 collection landing page 'USask Research Data | FRDR-DFDR'."
+      },
+      "provenance": {
+        "discovered_via": "academic",
+        "added_by": "col-prairies",
+        "added_date": "2026-12-28"
+      },
+      "collection": "saskatchewan-open-deep",
+      "collection_name": "Saskatchewan Open Geospatial & Heritage Index",
+      "jurisdiction": "SK",
+      "category_name": "Academic Spatial Research & 3D Labs",
+      "dimension": "3d-spatial"
+    },
+    {
+      "id": "vancouver-3d-explorer",
+      "name": "Vancouver & Metropolitan Vancouver 3D Explorer",
+      "category": "interactive-web-maps",
+      "entry_type": [
+        "web-app",
+        "source-code"
+      ],
+      "url": "https://github.com/hvndal/vancouver-3d-explorer",
+      "summary": "Real-time interactive 3D map and landmark explorer of Vancouver and Metropolitan Vancouver, British Columbia, built with Three.js and Vite.",
+      "creators": [
+        "hvndal"
+      ],
+      "last_updated": "2026-09-23",
+      "coverage": {
+        "scope": "metro-vancouver"
+      },
+      "access": "free-open",
+      "status": "active",
+      "open_source": true,
+      "tech_stack": [
+        "Three.js",
+        "Vite",
+        "JavaScript"
+      ],
+      "tags": [
+        "threejs",
+        "vancouver",
+        "web-3d",
+        "landmarks"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "github-api",
+        "confidence": "high",
+        "notes": "Verified via GitHub API and README."
+      },
+      "provenance": {
+        "discovered_via": "github",
+        "added_by": "antigravity-agent",
+        "added_date": "2026-12-28"
+      },
+      "collection": "bc-vancouver-3d",
+      "collection_name": "BC & Vancouver 3D Index",
+      "jurisdiction": "BC",
+      "city": "Vancouver",
+      "category_name": "Interactive 3D Web Maps & Viewers",
+      "dimension": "3d-spatial"
+    },
+    {
+      "id": "mountainmath-home-values-map",
+      "name": "Vancouver Home Values Map (MountainMath)",
+      "category": "interactive-web-maps",
+      "entry_type": [
+        "web-app"
+      ],
+      "url": "https://mountainmath.ca/map/values/",
+      "summary": "Interactive spatial visualization by MountainMath mapping Vancouver property assessment values and land-versus-building relationships using municipal open data.",
+      "creators": [
+        "MountainMath",
+        "Jens von Bergmann"
+      ],
+      "coverage": {
+        "scope": "city-of-vancouver"
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "property",
+        "vancouver",
+        "assessment",
+        "web-map"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "HTTP 200 verified at mountainmath.ca/map/values/."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "antigravity-agent",
+        "added_date": "2026-12-28"
+      },
+      "collection": "bc-vancouver-3d",
+      "collection_name": "BC & Vancouver 3D Index",
+      "jurisdiction": "BC",
+      "city": "Vancouver",
+      "category_name": "Interactive 3D Web Maps & Viewers",
+      "dimension": "3d-spatial"
+    },
+    {
+      "id": "vexcel-3d-cities-toronto",
+      "name": "Vexcel 3D Cities (Toronto)",
+      "category": "commercial-aec-platforms",
+      "entry_type": [
+        "api-tiles",
+        "mesh-model",
+        "platform"
+      ],
+      "url": "https://vexceldata.com/products/3d-cities/",
+      "summary": "Commercial aerial photogrammetry 3D mesh city model of Toronto packaged in the OGC 3D Tiles Community Standard for digital twins, urban planning, and simulation.",
+      "coverage": {
+        "scope": "gta-gtha"
+      },
+      "access": "paid-commercial",
+      "status": "active",
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "search-snippet",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "antigravity-agent",
+        "added_date": "2026-12-28"
+      },
+      "creators": [
+        "Vexcel Data Program"
+      ],
+      "last_updated": "2026-12-18",
+      "related_urls": [
+        {
+          "label": "Vexcel Canada Coverage",
+          "url": "https://vexceldata.com/countries/canada/"
+        }
+      ],
+      "formats": [
+        "3D Tiles"
+      ],
+      "tags": [
+        "aerial-imagery",
+        "commercial",
+        "3d-tiles",
+        "photogrammetry"
+      ],
+      "collection": "toronto-3d",
+      "collection_name": "Toronto 3D Index",
+      "jurisdiction": "ON",
+      "city": "Toronto",
+      "category_name": "Commercial, AEC & Enterprise Platforms",
+      "dimension": "3d-spatial"
+    },
+    {
+      "id": "festudio-winnipeg-buildings",
+      "name": "Winnipeg Individual Building Data (Future Elements Studio)",
+      "category": "3d-models-lidar",
+      "entry_type": [
+        "dataset",
+        "web-app"
+      ],
+      "url": "https://festudio.ca/research/buildings",
+      "summary": "Open university dataset mapping individual Winnipeg buildings with LiDAR-derived height estimates, construction age, property assessment value, and neighbourhood name, accompanied by interactive light and dark web maps.",
+      "creators": [
+        "Matthew Glowacki",
+        "Zach Pankratz",
+        "Yuhao Lu",
+        "Future Elements Studio — University of Manitoba"
+      ],
+      "last_updated": "2024-12",
+      "coverage": {
+        "scope": "winnipeg-city"
+      },
+      "access": "free-open",
+      "status": "active",
+      "formats": [
+        "Shapefile (.shp)",
+        "Web Map"
+      ],
+      "data_sources": [
+        "City of Winnipeg ALS/LiDAR",
+        "2024 city assessment data"
+      ],
+      "key_metrics": "Over 240,000 mapped buildings; ~57 MB shapefile download.",
+      "tags": [
+        "winnipeg",
+        "3d-buildings",
+        "lidar",
+        "umanitoba",
+        "urban-modeling"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "Verified HTTP 200 research page at festudio.ca/research/buildings."
+      },
+      "provenance": {
+        "discovered_via": "academic",
+        "added_by": "col-prairies",
+        "added_date": "2026-12-28"
+      },
+      "collection": "manitoba-winnipeg-3d",
+      "collection_name": "Manitoba & Winnipeg 3D, Geospatial & Heritage Index",
+      "jurisdiction": "MB",
+      "city": "Winnipeg",
+      "category_name": "3D City Models, Point Clouds & Canopy",
+      "dimension": "3d-spatial"
+    },
+    {
+      "id": "festudio-winnipeg-trees",
+      "name": "Winnipeg Individual Tree Canopy Data (Future Elements Studio)",
+      "category": "3d-models-lidar",
+      "entry_type": [
+        "dataset",
+        "point-cloud"
+      ],
+      "url": "https://festudio.ca/research/trees",
+      "summary": "High-resolution urban forest inventory delineating individual tree crowns across Winnipeg from aerial laser scanning, including tree height, crown size, canopy density, and neighbourhood attributes.",
+      "creators": [
+        "Yuhao Lu",
+        "Zach Pankratz",
+        "Future Elements Studio — University of Manitoba"
+      ],
+      "last_updated": "2024-10",
+      "coverage": {
+        "scope": "winnipeg-city"
+      },
+      "access": "free-open",
+      "status": "active",
+      "data_sources": [
+        "City of Winnipeg aerial laser scans"
+      ],
+      "key_metrics": "Over 1.4 million mapped individual trees; 231 MB compressed archive (~2 GB unzipped).",
+      "tags": [
+        "winnipeg",
+        "urban-forestry",
+        "lidar",
+        "canopy",
+        "umanitoba"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "Verified HTTP 200 research page at festudio.ca/research/trees."
+      },
+      "provenance": {
+        "discovered_via": "academic",
+        "added_by": "col-prairies",
+        "added_date": "2026-12-28"
+      },
+      "collection": "manitoba-winnipeg-3d",
+      "collection_name": "Manitoba & Winnipeg 3D, Geospatial & Heritage Index",
+      "jurisdiction": "MB",
+      "city": "Winnipeg",
+      "category_name": "3D City Models, Point Clouds & Canopy",
+      "dimension": "3d-spatial"
+    },
+    {
+      "id": "yukon-geological-survey-portal",
+      "name": "Yukon Geological Survey Data Portal",
+      "category": "interactive-web-maps",
+      "entry_type": [
+        "platform",
+        "dataset"
+      ],
+      "url": "https://data.geology.gov.yk.ca/",
+      "summary": "Geoscience database and publication repository maintained by the Yukon Geological Survey covering bedrock and surficial geology, MINFILE mineral occurrences, assessment reports, and drill core records.",
+      "creators": [
+        "Yukon Geological Survey"
+      ],
+      "coverage": {
+        "scope": "yukon-territorial",
+        "area_notes": "Territory-wide geology, mineral resources, and terrain science."
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "yukon",
+        "geology",
+        "geoscience",
+        "minerals",
+        "maps"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "search-snippet",
+        "confidence": "high",
+        "notes": "Official YGS domain confirmed across search results; automated HTTP GET returned 403 WAF."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "col-north-agent",
+        "added_date": "2026-12-28"
+      },
+      "collection": "yukon-open-deep",
+      "collection_name": "Yukon Open Geospatial & Heritage Index",
+      "jurisdiction": "YT",
+      "city": "Whitehorse",
+      "category_name": "Interactive Maps, Hubs & Geoscience",
+      "dimension": "3d-spatial"
+    }
+  ]
+}

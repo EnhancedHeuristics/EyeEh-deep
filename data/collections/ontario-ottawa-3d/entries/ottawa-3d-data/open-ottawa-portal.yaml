@@ -1,0 +1,32 @@
+id: open-ottawa-portal
+name: Open Ottawa Data Portal
+category: ottawa-3d-data
+city: Ottawa
+entry_type:
+  - platform
+  - dataset
+url: https://open.ottawa.ca/
+related_urls:
+  - label: About Open Data (City of Ottawa)
+    url: https://ottawa.ca/en/city-hall/open-transparent-and-accountable-government/open-data/about-open-data
+summary: Official ArcGIS Hub open data portal for the City of Ottawa providing building footprints, 3D layers, tree canopy cover, zoning, heritage boundaries, and municipal GIS downloads.
+creators:
+  - City of Ottawa
+coverage:
+  scope: city-of-ottawa
+access: free-open
+status: active
+tags:
+  - ottawa
+  - open-data
+  - gis
+  - arcgis-hub
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+  notes: Verified HTTP 200 on open.ottawa.ca and ottawa.ca docs.
+provenance:
+  discovered_via: open-data-portal
+  added_by: col-national-on
+  added_date: '2026-12-28'

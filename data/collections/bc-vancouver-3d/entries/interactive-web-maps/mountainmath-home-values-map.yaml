@@ -1,0 +1,29 @@
+id: mountainmath-home-values-map
+name: Vancouver Home Values Map (MountainMath)
+category: interactive-web-maps
+entry_type:
+- web-app
+url: https://mountainmath.ca/map/values/
+summary: Interactive spatial visualization by MountainMath mapping Vancouver property assessment values
+  and land-versus-building relationships using municipal open data.
+creators:
+- MountainMath
+- Jens von Bergmann
+coverage:
+  scope: city-of-vancouver
+access: free-open
+status: active
+tags:
+- property
+- vancouver
+- assessment
+- web-map
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+  notes: HTTP 200 verified at mountainmath.ca/map/values/.
+provenance:
+  discovered_via: web-search
+  added_by: antigravity-agent
+  added_date: '2026-12-28'

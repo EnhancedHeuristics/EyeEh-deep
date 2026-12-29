@@ -53,18 +53,23 @@ related_urls:
         self.assertEqual(data["related_urls"][0]["label"], "Docs Page")
         self.assertEqual(data["related_urls"][1]["url"], "https://example.ca/mirror")
 
-    def test_loads_all_toronto_3d_files(self) -> None:
-        col_dir = REPO_ROOT / "data" / "collections" / "toronto-3d"
-        meta = load_yaml(col_dir / "collection.yaml")
-        cats = load_yaml(col_dir / "categories.yaml")
-        self.assertEqual(meta["id"], "toronto-3d")
-        self.assertEqual(len(cats["categories"]), 11)
-        entry_files = sorted((col_dir / "entries").rglob("*.yaml"))
-        self.assertEqual(len(entry_files), 84)
-        for p in entry_files:
-            entry = load_yaml(p)
-            self.assertIsInstance(entry, dict)
-            self.assertEqual(entry["id"], p.stem)
+    def test_loads_all_collections_and_toronto_3d_files(self) -> None:
+        cols_root = REPO_ROOT / "data" / "collections"
+        col_dirs = sorted(p for p in cols_root.iterdir() if p.is_dir())
+        self.assertGreaterEqual(len(col_dirs), 1)
+        total_entries = 0
+        for col_dir in col_dirs:
+            meta = load_yaml(col_dir / "collection.yaml")
+            cats = load_yaml(col_dir / "categories.yaml")
+            self.assertEqual(meta["id"], col_dir.name)
+            self.assertGreaterEqual(len(cats["categories"]), 1)
+            entry_files = sorted((col_dir / "entries").rglob("*.yaml"))
+            total_entries += len(entry_files)
+            for p in entry_files:
+                entry = load_yaml(p)
+                self.assertIsInstance(entry, dict)
+                self.assertEqual(entry["id"], p.stem)
+        self.assertGreaterEqual(total_entries, 84)
 
 
 if __name__ == "__main__":

@@ -1,0 +1,28 @@
+id: stjohns-snow-removal-map
+name: City of St. John's Snow Removal Information Map
+category: civic-transit-municipal
+entry_type:
+- web-app
+url: https://map.stjohns.ca/snow/
+summary: Interactive municipal map displaying winter maintenance zones, street clearing schedules, and
+  snow-removal operations in St. John's.
+creators:
+- City of St. John's
+coverage:
+  scope: st-johns
+access: free-open
+status: active
+tags:
+- st-johns
+- snow-removal
+- winter
+- municipal
+- map
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+provenance:
+  discovered_via: open-data-portal
+  added_by: antigravity-agent
+  added_date: '2026-12-28'

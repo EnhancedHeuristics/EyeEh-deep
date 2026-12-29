@@ -1,0 +1,28 @@
+id: prairie-climate-centre
+name: Prairie Climate Centre (University of Winnipeg)
+category: flood-hydrology-climate
+entry_type:
+  - platform
+url: https://prairieclimatecentre.ca/
+summary: University of Winnipeg-based climate adaptation, storytelling, and resilience hub supporting community planning and climate communication across Manitoba and the Canadian Prairies.
+creators:
+  - Prairie Climate Centre — University of Winnipeg
+coverage:
+  scope: manitoba-provincial
+access: free-open
+status: active
+tags:
+  - manitoba
+  - winnipeg
+  - climate
+  - adaptation
+  - uwinnipeg
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+  notes: Verified HTTP 200 live home page.
+provenance:
+  discovered_via: academic
+  added_by: col-prairies
+  added_date: '2026-12-28'

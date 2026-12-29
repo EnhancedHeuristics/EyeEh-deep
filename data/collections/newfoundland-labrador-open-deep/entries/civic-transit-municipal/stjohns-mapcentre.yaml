@@ -1,0 +1,31 @@
+id: stjohns-mapcentre
+name: City of St. John's MapCentre Viewer
+category: civic-transit-municipal
+entry_type:
+- web-app
+- platform
+url: https://map.stjohns.ca/mapcentre/
+related_urls:
+- label: City of St. John's Maps Directory
+  url: https://www.stjohns.ca/about-st-johns/maps/
+summary: Official City of St. John's interactive GIS viewer displaying property parcels, zoning, imagery,
+  and municipal infrastructure layers.
+creators:
+- City of St. John's
+coverage:
+  scope: st-johns
+access: free-open
+status: active
+tags:
+- st-johns
+- gis
+- map-viewer
+- municipal
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+provenance:
+  discovered_via: open-data-portal
+  added_by: antigravity-agent
+  added_date: '2026-12-28'

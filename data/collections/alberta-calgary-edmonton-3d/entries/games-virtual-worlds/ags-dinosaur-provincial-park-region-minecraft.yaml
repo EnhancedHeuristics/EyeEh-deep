@@ -1,0 +1,29 @@
+id: ags-dinosaur-provincial-park-region-minecraft
+name: AGS Dinosaur Provincial Park Region in Minecraft
+category: games-virtual-worlds
+entry_type:
+- game-world
+- dataset
+url: https://ags.aer.ca/public-geoscience/dinosaur-provincial-park-region-minecraft
+summary: Regional-scale Minecraft geological model of Dinosaur Provincial Park produced by the Alberta
+  Geological Survey from near-surface 3D framework data.
+creators:
+- Alberta Geological Survey
+coverage:
+  scope: badlands-dinosaur-park
+access: free-open
+status: active
+tags:
+- minecraft
+- dinosaur-park
+- geology
+- badlands
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+  notes: HTTP 200 verified at ags.aer.ca.
+provenance:
+  discovered_via: open-data-portal
+  added_by: antigravity-agent
+  added_date: '2026-12-28'

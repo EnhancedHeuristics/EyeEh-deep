@@ -1,0 +1,29 @@
+id: habisask-viewer
+name: HABISask Interactive Biodiversity & Land Viewer
+category: provincial-municipal-gis
+entry_type:
+  - web-app
+url: https://gisappl.saskatchewan.ca/Html5Ext/index.html?viewer=habisask
+summary: Provincial HTML5 web mapping viewer supporting hunting, angling, biodiversity screening, and environmental land-use exploration across Saskatchewan.
+creators:
+  - Government of Saskatchewan
+coverage:
+  scope: saskatchewan-provincial
+access: free-open
+status: active
+tech_stack:
+  - Geocortex HTML5 Viewer
+tags:
+  - saskatchewan
+  - biodiversity
+  - environment
+  - web-map
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+  notes: Verified HTTP 200 Geocortex Viewer for HTML5 page.
+provenance:
+  discovered_via: open-data-portal
+  added_by: col-prairies
+  added_date: '2026-12-28'

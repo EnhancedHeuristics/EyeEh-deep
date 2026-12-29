@@ -1,0 +1,29 @@
+id: corner-brook-transit
+name: Corner Brook Transit
+category: civic-transit-municipal
+city: Corner Brook
+entry_type:
+- platform
+- document
+url: https://www.cornerbrook.com/city-services-bak/bus-transit/
+summary: Official City of Corner Brook public bus transit information page providing route details, schedules,
+  and rider guidance.
+creators:
+- City of Corner Brook
+coverage:
+  scope: corner-brook
+access: free-open
+status: active
+tags:
+- corner-brook
+- transit
+- bus
+- mobility
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+provenance:
+  discovered_via: web-search
+  added_by: antigravity-agent
+  added_date: '2026-12-28'

@@ -1,0 +1,35 @@
+id: red-river-flood-susceptibility-r
+name: Red River Valley Flood Susceptibility Mapping in R
+category: flood-hydrology-climate
+entry_type:
+  - source-code
+  - simulation
+url: https://github.com/blairscriven/Flood_Susceptibility_R
+repo_url: https://github.com/blairscriven/Flood_Susceptibility_R
+summary: Open-source R workflow demonstrating machine-learning flood susceptibility mapping (CART, SVM, and GBM) using the 2011 Red River Valley flood in Manitoba as a case study.
+creators:
+  - blairscriven
+last_updated: '2021-10-29'
+coverage:
+  scope: red-river-valley
+access: free-open
+status: active
+open_source: true
+tech_stack:
+  - R
+key_metrics: 7 GitHub stars; last pushed 2021-10-29.
+tags:
+  - manitoba
+  - red-river
+  - flood-modeling
+  - machine-learning
+  - r
+last_verified: '2026-12-28'
+verification:
+  method: github-api
+  confidence: high
+  notes: 'Verified via GitHub API: 7 stars, pushed 2021-10-29T15:58:15Z, no SPDX license declared.'
+provenance:
+  discovered_via: github
+  added_by: col-prairies
+  added_date: '2026-12-28'

@@ -1,0 +1,30 @@
+id: grca-grin-flood-data
+name: Grand River Conservation Authority (GRCA) - GRIN Open Data
+category: watershed-flood-models
+city: Grand River Watershed
+entry_type:
+  - platform
+  - dataset
+url: https://data.grandriver.ca/
+summary: Grand River Information Network (GRIN) open geospatial catalogue providing regulatory floodplains, flood zones, and watershed datasets covering Waterloo Region, Kitchener, Guelph, and Brantford.
+creators:
+  - Grand River Conservation Authority (GRCA)
+coverage:
+  scope: waterloo-region
+access: free-open
+status: active
+tags:
+  - grca
+  - grin
+  - floodplain
+  - waterloo
+  - hydrology
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+  notes: Verified HTTP 200 on data.grandriver.ca.
+provenance:
+  discovered_via: open-data-portal
+  added_by: col-national-on
+  added_date: '2026-12-28'

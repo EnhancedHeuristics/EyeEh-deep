@@ -1,0 +1,40 @@
+id: kitchener-downtown-3d-model
+name: City of Kitchener - Downtown 3D Conceptual Models (SketchUp)
+category: digital-twins-viewers
+city: Kitchener
+entry_type:
+  - mesh-model
+  - dataset
+url: https://open-kitchenergis.opendata.arcgis.com/datasets/c53d244d99c04df2a0c6177f066bbd6a/about
+related_urls:
+  - label: Francis to Ontario (2016)
+    url: https://open-kitchenergis.opendata.arcgis.com/datasets/bfa2ec36469f40b98a35c4b806250a69/about
+  - label: Frederick to Cedar (2016)
+    url: https://open-kitchenergis.opendata.arcgis.com/datasets/906b3aaa839f438eb3e8c84e68ed51f1/about
+  - label: Direct SKP Download (Ontario to Frederick)
+    url: https://app2.kitchener.ca/appdocs/opendata/staticdatasets/Kitchener_Downtown_Ontario_to_Frederick_2016.skp
+summary: Static 2016 SketchUp (.skp) 3D conceptual massing models of Downtown Kitchener published as open data by the City of Kitchener across three contiguous corridor blocks.
+creators:
+  - City of Kitchener
+year_published: 2016
+coverage:
+  scope: waterloo-region
+access: free-open
+status: static-snapshot
+formats:
+  - SKP
+tags:
+  - kitchener
+  - 3d-model
+  - sketchup
+  - downtown
+  - open-data
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+  notes: Verified HTTP 200 on all three Hub dataset pages and direct SKP file.
+provenance:
+  discovered_via: open-data-portal
+  added_by: col-national-on
+  added_date: '2026-12-28'
