@@ -8,7 +8,7 @@
     "description_en": "Scale Minecraft builds, city-builder maps, flight-sim scenery, indie virtual worlds, and publicly viewable physical scale models.",
     "description_fr": "Reconstructions Minecraft à l'échelle, cartes de simulateurs urbains et de vol, mondes virtuels indépendants et maquettes physiques."
   },
-  "count": 49,
+  "count": 94,
   "collections": [
     "alberta-calgary-edmonton-3d",
     "bc-vancouver-3d",
@@ -33,6 +33,109 @@
     "QC"
   ],
   "entries": [
+    {
+      "id": "viljo-revell-1958-city-hall-model",
+      "name": "1958 Toronto City Hall Competition Model (Viljo Revell Archive)",
+      "category": "physical-scale-models",
+      "entry_type": [
+        "physical-model"
+      ],
+      "url": "https://www.toronto.ca/explore-enjoy/history-art-culture/online-exhibits/web-exhibits/web-exhibits-local-government/a-step-forward-in-time-torontos-new-city-hall/a-step-forward-in-time-viljo-revells-winning-design/",
+      "summary": "City of Toronto Archives online exhibit documenting Viljo Revell's winning 1958 physical architectural model for New City Hall and Nathan Phillips Square (Panda Associates photography, Series 843, File 134), alongside competition team records and related runner-up models.",
+      "coverage": {
+        "scope": "landmark-site",
+        "area_notes": "New Toronto City Hall and Nathan Phillips Square (100 Queen St W)."
+      },
+      "access": "free-open",
+      "status": "static-snapshot",
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "City of Toronto Archives web exhibit page fetched directly; Digital Archive Ontario competition model record observed in search."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "swarm-history-path",
+        "added_date": "2026-12-28"
+      },
+      "creators": [
+        "Viljo Revell (design team)",
+        "City of Toronto Archives",
+        "Panda Associates (photography)"
+      ],
+      "last_updated": "2017-11-23",
+      "related_urls": [
+        {
+          "label": "Digital Archive Ontario — Van Norman Competition Model (1958)",
+          "url": "https://www.digitalarchiveontario.ca/objects/359257/charles-b-k-van-norman-entry-city-hall-and-square-competi"
+        }
+      ],
+      "tags": [
+        "city-hall",
+        "architectural-model",
+        "archive",
+        "viljo-revell",
+        "heritage",
+        "1958"
+      ],
+      "notes": "Archival photographic documentation of historic 1958 competition physical models; current physical display location/public availability of the original Revell model is not confirmed on this page.",
+      "collection": "toronto-3d",
+      "collection_name": "Toronto 3D Index",
+      "jurisdiction": "ON",
+      "city": "Toronto",
+      "category_name": "Physical Scale Models & Exhibitions",
+      "dimension": "culture-community"
+    },
+    {
+      "id": "sidewalk-toronto-307-model",
+      "name": "A Day in the Life — Sidewalk Toronto 307 Scale Model",
+      "category": "physical-scale-models",
+      "entry_type": [
+        "physical-model"
+      ],
+      "url": "https://www.dailytouslesjours.com/en/work/a-day-in-life",
+      "summary": "Large-scale interactive wooden physical model commissioned by Sidewalk Labs and Waterfront Toronto for the 307 workspace's 2019 Toronto Tomorrow exhibition, integrating 18 screens and 300+ miniature figurines to illustrate proposed Quayside mass-timber buildings and urban infrastructure.",
+      "coverage": {
+        "scope": "waterfront-portlands",
+        "area_notes": "Proposed Quayside neighbourhood along Toronto's eastern waterfront (307 workspace exhibition)."
+      },
+      "access": "archived-offline",
+      "status": "archived",
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "Designer portfolio page (Daily tous les jours) fetched directly confirming 2019 Toronto Tomorrow context, 18 screens, 300+ figurines, and Sidewalk Labs/Waterfront Toronto commission."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "swarm-history-path",
+        "added_date": "2026-12-28"
+      },
+      "creators": [
+        "Daily tous les jours",
+        "Sidewalk Labs",
+        "Waterfront Toronto"
+      ],
+      "year_published": 2019,
+      "key_metrics": "18 integrated digital screens; 300+ miniature human figurines.",
+      "tags": [
+        "sidewalk-labs",
+        "quayside",
+        "waterfront",
+        "physical-model",
+        "exhibition",
+        "archived"
+      ],
+      "notes": "Historical exhibition artifact from the cancelled Sidewalk Toronto project (Sidewalk Labs withdrew in May 2020); no longer publicly displayed at 307.",
+      "collection": "toronto-3d",
+      "collection_name": "Toronto 3D Index",
+      "jurisdiction": "ON",
+      "city": "Toronto",
+      "category_name": "Physical Scale Models & Exhibitions",
+      "dimension": "culture-community"
+    },
     {
       "id": "ags-dinosaur-provincial-park-campground-minecraft",
       "name": "AGS Dinosaur Provincial Park Campground in Minecraft",
@@ -156,6 +259,104 @@
       "collection_name": "Alberta, Calgary & Edmonton 3D Index",
       "jurisdiction": "AB",
       "city": "Calgary",
+      "category_name": "Games, Flight Sims & Virtual Worlds",
+      "dimension": "culture-community"
+    },
+    {
+      "id": "assetto-corsa-mosport-ddt-lidar",
+      "name": "Assetto Corsa — Mosport DDT (CTMP Driver Development Track, LiDAR)",
+      "category": "games-virtual-worlds",
+      "entry_type": [
+        "game-world",
+        "simulation"
+      ],
+      "url": "https://www.overtake.gg/downloads/mosport-d-d-t-ctmp-d-d-t.50332/",
+      "summary": "Aerial-LiDAR-built Assetto Corsa model of the 2.88 km Driver Development Track at Canadian Tire Motorsport Park (Mosport) near Bowmanville, commissioned and publicly released by Toronto's RCLUB.",
+      "coverage": {
+        "scope": "gta-gtha",
+        "area_notes": "Canadian Tire Motorsport Park DDT, Bowmanville (~75 km east of Toronto, east edge of GTA/Durham commuter shed)."
+      },
+      "access": "free-account",
+      "status": "static-snapshot",
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "swarm-assets-games",
+        "added_date": "2026-12-28"
+      },
+      "creators": [
+        "Johnr777",
+        "RCLUB Toronto"
+      ],
+      "year_published": 2022,
+      "last_updated": "2022-04-24",
+      "data_sources": [
+        "2021 aerial LiDAR"
+      ],
+      "key_metrics": "v0.95; 2.88 km layout; 220.4 MB; 6,997 downloads; 5.00/5 across 26 ratings as of Dec 2026.",
+      "tags": [
+        "assetto-corsa",
+        "racing-sim",
+        "mosport",
+        "ctmp",
+        "lidar"
+      ],
+      "notes": "GTA-adjacent (~75 km east of downtown Toronto). Requires free OverTake.gg login; no modifications or conversions without author permission.",
+      "collection": "toronto-3d",
+      "collection_name": "Toronto 3D Index",
+      "jurisdiction": "ON",
+      "city": "Toronto",
+      "category_name": "Games, Flight Sims & Virtual Worlds",
+      "dimension": "culture-community"
+    },
+    {
+      "id": "assetto-corsa-exhibition-place-indy",
+      "name": "Assetto Corsa — Toronto IndyCar Exhibition Place Street Circuit",
+      "category": "games-virtual-worlds",
+      "entry_type": [
+        "game-world",
+        "simulation"
+      ],
+      "url": "https://www.overtake.gg/downloads/toronto-indycar-exhibition-place.42400/",
+      "summary": "Popular community Assetto Corsa track mod recreating the Exhibition Place street circuit used by the Honda Indy Toronto, featuring full night lighting, WeatherFX compatibility, 3D trees, and 30 pit boxes.",
+      "coverage": {
+        "scope": "waterfront-portlands",
+        "area_notes": "Exhibition Place and Lake Shore Blvd W temporary street circuit."
+      },
+      "access": "free-account",
+      "status": "static-snapshot",
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "swarm-assets-games",
+        "added_date": "2026-12-28"
+      },
+      "creators": [
+        "Tyrone - Nukedrop Mods"
+      ],
+      "year_published": 2021,
+      "last_updated": "2023-07-15",
+      "key_metrics": "476.8 MB; 15,649 downloads; 4.50/5 across 44 ratings as of Dec 2026.",
+      "tags": [
+        "assetto-corsa",
+        "racing-sim",
+        "exhibition-place",
+        "indycar",
+        "street-circuit"
+      ],
+      "notes": "Requires a free OverTake.gg account to download and Assetto Corsa with Custom Shaders Patch/stflow shader; reviewers note track surface is smoother than real-life bumps.",
+      "collection": "toronto-3d",
+      "collection_name": "Toronto 3D Index",
+      "jurisdiction": "ON",
+      "city": "Toronto",
       "category_name": "Games, Flight Sims & Virtual Worlds",
       "dimension": "culture-community"
     },
@@ -350,8 +551,9 @@
       "status": "active",
       "last_verified": "2026-12-28",
       "verification": {
-        "method": "search-snippet",
-        "confidence": "high"
+        "method": "github-api",
+        "confidence": "high",
+        "notes": "GitHub org and repos inspected via gh api; TorontoToday metrics retained from original search snippet."
       },
       "provenance": {
         "discovered_via": "news-media",
@@ -369,6 +571,14 @@
         {
           "label": "TorontoToday Profile (Rogers Centre)",
           "url": "https://www.torontotoday.ca/local/arts-culture/rogers-centre-other-toronto-landmarks-recreated-to-scale-by-minecraft-group-10138742"
+        },
+        {
+          "label": "TerraCanada Generator Fork (GitHub)",
+          "url": "https://github.com/BTE-Canada/terracanada"
+        },
+        {
+          "label": "BTE Canada Website v2 Repo (GitHub)",
+          "url": "https://github.com/BTE-Canada/BTECanadaWebsiteV2"
         }
       ],
       "key_metrics": "450+ builders and 3,000+ builds reported by TorontoToday (Jan 2025).",
@@ -485,6 +695,197 @@
       "dimension": "culture-community"
     },
     {
+      "id": "cities-skylines-2-40-teesdale-place",
+      "name": "Cities: Skylines II — 40 Teesdale Place Highrise",
+      "category": "games-virtual-worlds",
+      "entry_type": [
+        "game-world"
+      ],
+      "url": "https://mods.paradoxplaza.com/mods/167969/Windows",
+      "summary": "Hand-modeled Blender apartment high-rise asset for Cities: Skylines II recreating Toronto's 40 Teesdale Place residential tower with 2K PBR textures.",
+      "coverage": {
+        "scope": "landmark-site",
+        "area_notes": "40 Teesdale Place (Scarborough / Oakridge)."
+      },
+      "access": "free-account",
+      "status": "static-snapshot",
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "swarm-assets-games",
+        "added_date": "2026-12-28"
+      },
+      "creators": [
+        "Double Travis Scott Burger"
+      ],
+      "year_published": 2026,
+      "last_updated": "2026-11-29",
+      "tech_stack": [
+        "Blender"
+      ],
+      "key_metrics": "95.8k tris; 39.5 MB; 549 subscribers, 19 likes as of Dec 2026.",
+      "tags": [
+        "cities-skylines-2",
+        "paradox-mods",
+        "highrise",
+        "scarborough"
+      ],
+      "notes": "Requires the Cities: Skylines II Bridges & Ports expansion.",
+      "collection": "toronto-3d",
+      "collection_name": "Toronto 3D Index",
+      "jurisdiction": "ON",
+      "city": "Toronto",
+      "category_name": "Games, Flight Sims & Virtual Worlds",
+      "dimension": "culture-community"
+    },
+    {
+      "id": "cities-skylines-2-king-toronto",
+      "name": "Cities: Skylines II — KING Toronto (489–539 King St W)",
+      "category": "games-virtual-worlds",
+      "entry_type": [
+        "game-world"
+      ],
+      "url": "https://mods.paradoxplaza.com/mods/160891/Any",
+      "summary": "Custom Cities: Skylines II signature mixed-use asset recreating Bjarke Ingels Group (BIG) and Diamond Schmitt's stepped glass-block KING Toronto development, including restored King Street heritage row facades, public courtyard, and LODs.",
+      "coverage": {
+        "scope": "landmark-site",
+        "area_notes": "489–539 King Street West (Fashion District)."
+      },
+      "access": "free-account",
+      "status": "static-snapshot",
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "swarm-assets-games",
+        "added_date": "2026-12-28"
+      },
+      "creators": [
+        "crispyzeltron"
+      ],
+      "year_published": 2026,
+      "last_updated": "2026-09-28",
+      "tech_stack": [
+        "Blender"
+      ],
+      "key_metrics": "18 × 10 cell lot (440 households); 8.6 MB; 12,618 subscribers, 111 likes as of Dec 2026.",
+      "tags": [
+        "cities-skylines-2",
+        "paradox-mods",
+        "landmark",
+        "king-west"
+      ],
+      "notes": "Creator explicitly notes asset was 'Created using Claude in Blender'; no DLC or extra mods required.",
+      "collection": "toronto-3d",
+      "collection_name": "Toronto 3D Index",
+      "jurisdiction": "ON",
+      "city": "Toronto",
+      "category_name": "Games, Flight Sims & Virtual Worlds",
+      "dimension": "culture-community"
+    },
+    {
+      "id": "cities-skylines-2-toronto-townhouses",
+      "name": "Cities: Skylines II — Toronto Townhouses & Main Streets Pack",
+      "category": "games-virtual-worlds",
+      "entry_type": [
+        "game-world"
+      ],
+      "url": "https://mods.paradoxplaza.com/mods/161230/Any",
+      "summary": "Growable Paradox Mods building pack recreating Toronto's iconic residential and mixed-use streetscapes across four custom zones (Victorian Rows, Modern Towns, Main Streets, Big Houses) plus five signature estates inspired by Cabbagetown, Riverdale, the Annex, Bloor/Queen, Rosedale, and Bridle Path.",
+      "coverage": {
+        "scope": "old-toronto",
+        "area_notes": "Architectural styles spanning Cabbagetown, Riverdale, Leslieville, Annex, Rosedale, Bloor/Queen, Forest Hill, and Bridle Path."
+      },
+      "access": "free-account",
+      "status": "active",
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "swarm-assets-games",
+        "added_date": "2026-12-28"
+      },
+      "creators": [
+        "crispyzeltron"
+      ],
+      "year_published": 2026,
+      "last_updated": "2026-10-16",
+      "tech_stack": [
+        "Blender"
+      ],
+      "key_metrics": "44 designs (690 buildings, levels 1–5) + 5 estates; 112.89 MB; 32,489 subscribers, 424 likes as of Dec 2026.",
+      "tags": [
+        "cities-skylines-2",
+        "paradox-mods",
+        "architecture",
+        "townhouses",
+        "victorian"
+      ],
+      "notes": "Creator explicitly notes assets were 'Created using Claude in Blender'; requires Paradox account and Cities: Skylines II (no DLC required).",
+      "collection": "toronto-3d",
+      "collection_name": "Toronto 3D Index",
+      "jurisdiction": "ON",
+      "city": "Toronto",
+      "category_name": "Games, Flight Sims & Virtual Worlds",
+      "dimension": "culture-community"
+    },
+    {
+      "id": "cities-skylines-ttc-flexity-outlook",
+      "name": "Cities: Skylines — Bombardier Flexity Outlook Tram (TTC)",
+      "category": "games-virtual-worlds",
+      "entry_type": [
+        "game-world"
+      ],
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=636690851",
+      "summary": "Steam Workshop vehicle asset bringing Toronto's low-floor Bombardier Flexity Outlook streetcar (with trolley pole and pantograph detail) into Cities: Skylines.",
+      "coverage": {
+        "scope": "city-of-toronto",
+        "area_notes": "TTC streetcar rolling stock."
+      },
+      "access": "free-open",
+      "status": "static-snapshot",
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "swarm-assets-games",
+        "added_date": "2026-12-28"
+      },
+      "creators": [
+        "JSF-1"
+      ],
+      "year_published": 2016,
+      "last_updated": "2016-03-02",
+      "key_metrics": "3.139 MB; 2,390 subscribers, 158 favorites, 61 ratings as of Dec 2026.",
+      "tags": [
+        "cities-skylines",
+        "steam-workshop",
+        "ttc",
+        "streetcar",
+        "flexity"
+      ],
+      "notes": "Requires Cities: Skylines - Snowfall DLC. Author notes an in-game tram collision artifact compressing the 1st and 2nd articulated sections.",
+      "collection": "toronto-3d",
+      "collection_name": "Toronto 3D Index",
+      "jurisdiction": "ON",
+      "city": "Toronto",
+      "category_name": "Games, Flight Sims & Virtual Worlds",
+      "dimension": "culture-community"
+    },
+    {
       "id": "cities-skylines-calgary-s200",
       "name": "Cities: Skylines — Calgary Siemens S200 LRV",
       "category": "games-virtual-worlds",
@@ -522,6 +923,94 @@
       "collection_name": "Alberta, Calgary & Edmonton 3D Index",
       "jurisdiction": "AB",
       "city": "Calgary",
+      "category_name": "Games, Flight Sims & Virtual Worlds",
+      "dimension": "culture-community"
+    },
+    {
+      "id": "cities-skylines-cn-tower-complex",
+      "name": "Cities: Skylines — CN Tower Complex (REV0)",
+      "category": "games-virtual-worlds",
+      "entry_type": [
+        "game-world"
+      ],
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=855084981",
+      "summary": "Steam Workshop Level 5 unique building recreation of the CN Tower and surrounding base complex by REV0 for Cities: Skylines I (unique props included).",
+      "coverage": {
+        "scope": "landmark-site",
+        "area_notes": "CN Tower base complex (290 Bremner Blvd)."
+      },
+      "access": "free-open",
+      "status": "static-snapshot",
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "search-snippet",
+        "confidence": "medium",
+        "notes": "Direct Steam page fetch failed; title, creator (REV0), and stats confirmed from search snippets."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "swarm-assets-games",
+        "added_date": "2026-12-28"
+      },
+      "creators": [
+        "REV0"
+      ],
+      "tags": [
+        "cities-skylines",
+        "steam-workshop",
+        "cn-tower",
+        "landmark"
+      ],
+      "notes": "Requires Cities: Skylines; creator notes Anarchy mod may be needed for placement.",
+      "collection": "toronto-3d",
+      "collection_name": "Toronto 3D Index",
+      "jurisdiction": "ON",
+      "city": "Toronto",
+      "category_name": "Games, Flight Sims & Virtual Worlds",
+      "dimension": "culture-community"
+    },
+    {
+      "id": "cities-skylines-gulas-cn-tower",
+      "name": "Cities: Skylines — Gula's CN Tower Monument",
+      "category": "games-virtual-worlds",
+      "entry_type": [
+        "game-world"
+      ],
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=433547732",
+      "summary": "One of the most-subscribed Toronto landmarks on Cities: Skylines I Steam Workshop—a 5×5 monument model of the CN Tower updated for After Dark with custom LOD.",
+      "coverage": {
+        "scope": "landmark-site",
+        "area_notes": "CN Tower (290 Bremner Blvd)."
+      },
+      "access": "free-open",
+      "status": "static-snapshot",
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "swarm-assets-games",
+        "added_date": "2026-12-28"
+      },
+      "creators": [
+        "Gula"
+      ],
+      "year_published": 2015,
+      "last_updated": "2015-09-24",
+      "key_metrics": "3.124 MB; 3,386 tris (792 LOD); 133,527 subscribers, 2,991 favorites, 722 ratings as of Dec 2026.",
+      "tags": [
+        "cities-skylines",
+        "steam-workshop",
+        "cn-tower",
+        "landmark"
+      ],
+      "notes": "Requires Cities: Skylines (2015); older asset with limited night illumination.",
+      "collection": "toronto-3d",
+      "collection_name": "Toronto 3D Index",
+      "jurisdiction": "ON",
+      "city": "Toronto",
       "category_name": "Games, Flight Sims & Virtual Worlds",
       "dimension": "culture-community"
     },
@@ -564,6 +1053,50 @@
       "jurisdiction": "QC",
       "city": "Montréal",
       "category_name": "Games, City Builders & Virtual Worlds",
+      "dimension": "culture-community"
+    },
+    {
+      "id": "cities-skylines-one-bloor-east",
+      "name": "Cities: Skylines — One Bloor East, Toronto",
+      "category": "games-virtual-worlds",
+      "entry_type": [
+        "game-world"
+      ],
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2252186676",
+      "summary": "Detailed unique-building skyscraper asset recreating Toronto's One Bloor East tower at Yonge and Bloor for Cities: Skylines I with 2K textures and custom LOD.",
+      "coverage": {
+        "scope": "landmark-site",
+        "area_notes": "One Bloor East (1 Bloor St E, Yonge & Bloor)."
+      },
+      "access": "free-open",
+      "status": "static-snapshot",
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "swarm-assets-games",
+        "added_date": "2026-12-28"
+      },
+      "creators": [
+        "Supernova"
+      ],
+      "year_published": 2020,
+      "last_updated": "2020-10-08",
+      "key_metrics": "12.407 MB; 24,763 tris; 13,968 subscribers, 599 favorites, 128 ratings as of Dec 2026.",
+      "tags": [
+        "cities-skylines",
+        "steam-workshop",
+        "skyscraper",
+        "yonge-bloor"
+      ],
+      "collection": "toronto-3d",
+      "collection_name": "Toronto 3D Index",
+      "jurisdiction": "ON",
+      "city": "Toronto",
+      "category_name": "Games, Flight Sims & Virtual Worlds",
       "dimension": "culture-community"
     },
     {
@@ -644,6 +1177,56 @@
       "dimension": "culture-community"
     },
     {
+      "id": "cities-skylines-ttc-srt-icts-mk1",
+      "name": "Cities: Skylines — TTC SRT UTDC ICTS MK1 (Line 3 Train)",
+      "category": "games-virtual-worlds",
+      "entry_type": [
+        "game-world"
+      ],
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2538509030",
+      "summary": "8-car Blender-modeled Cities: Skylines metro asset recreating the Toronto Transit Commission's original UTDC ICTS MK1 rolling stock from the Scarborough RT (Line 3), with custom sounds and directional lighting via Vehicle Effects.",
+      "coverage": {
+        "scope": "neighbourhood-corridor",
+        "area_notes": "TTC Line 3 Scarborough RT rolling stock (pre-2017 livery)."
+      },
+      "access": "free-open",
+      "status": "static-snapshot",
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "swarm-assets-games",
+        "added_date": "2026-12-28"
+      },
+      "creators": [
+        "Aminushki"
+      ],
+      "year_published": 2021,
+      "last_updated": "2021-07-05",
+      "tech_stack": [
+        "Blender",
+        "GIMP"
+      ],
+      "key_metrics": "5.722 MB; 336 subscribers, 38 favorites; 296 passenger capacity.",
+      "tags": [
+        "cities-skylines",
+        "steam-workshop",
+        "ttc",
+        "scarborough-rt",
+        "metro"
+      ],
+      "notes": "Requires Harmony, Vehicle Effects, and Extra Vehicle Effects mods for sounds/lighting. Line 3 SRT permanently closed in real life in 2023.",
+      "collection": "toronto-3d",
+      "collection_name": "Toronto 3D Index",
+      "jurisdiction": "ON",
+      "city": "Toronto",
+      "category_name": "Games, Flight Sims & Virtual Worlds",
+      "dimension": "culture-community"
+    },
+    {
       "id": "cities-skylines-vancouver-map",
       "name": "Cities: Skylines — Vancouver, BC, Canada (V2)",
       "category": "games-virtual-worlds",
@@ -681,6 +1264,167 @@
       "collection_name": "BC & Vancouver 3D Index",
       "jurisdiction": "BC",
       "city": "Vancouver",
+      "category_name": "Games, Flight Sims & Virtual Worlds",
+      "dimension": "culture-community"
+    },
+    {
+      "id": "lego-toronto-skyline-atoningunifex",
+      "name": "City of Toronto Skyline — LEGO Architecture-Style MOC (MOC-220320)",
+      "category": "physical-scale-models",
+      "entry_type": [
+        "physical-model"
+      ],
+      "url": "https://rebrickable.com/mocs/MOC-220320/AtoningUnifex/city-of-toronto-skyline/",
+      "summary": "Community-designed 966-part LEGO Architecture-style City of Toronto skyline model (MOC-220320) by AtoningUnifex on Rebrickable, filling the gap left by the absence of an official LEGO Architecture Toronto skyline set.",
+      "coverage": {
+        "scope": "downtown-core"
+      },
+      "access": "free-account",
+      "status": "static-snapshot",
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "search-snippet",
+        "confidence": "medium",
+        "notes": "Basic listing facts confirmed from search snippet (966 parts, Architecture > Skylines, Sep 2025 update); automated scraping not performed per Rebrickable site terms."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "swarm-history-path",
+        "added_date": "2026-12-28"
+      },
+      "creators": [
+        "AtoningUnifex"
+      ],
+      "year_published": 2025,
+      "last_updated": "2025-09-14",
+      "key_metrics": "966 LEGO parts.",
+      "tags": [
+        "lego",
+        "skyline",
+        "moc",
+        "physical-model",
+        "downtown"
+      ],
+      "notes": "Unofficial fan-designed physical build instructions (not an official LEGO Group set). Verified searches confirm no official LEGO Architecture Toronto Skyline set exists as of Dec 2026. Rebrickable requires a free account for downloads and prohibits automated scraping.",
+      "collection": "toronto-3d",
+      "collection_name": "Toronto 3D Index",
+      "jurisdiction": "ON",
+      "city": "Toronto",
+      "category_name": "Physical Scale Models & Exhibitions",
+      "dimension": "culture-community"
+    },
+    {
+      "id": "msfs-freakyd-cn-tower",
+      "name": "CN Tower, Toronto ON — Hand-Modeled Replacement V2.0 (MSFS)",
+      "category": "games-virtual-worlds",
+      "entry_type": [
+        "flight-sim"
+      ],
+      "url": "https://flightsim.to/addon/41244/cn-tower-toronto-on-canada",
+      "summary": "Free Blender hand-modeled CN Tower landmark add-on for MSFS 2020 and 2024 built to replace degraded World Update XI photogrammetry, with red/white night lighting, PBR textures, POI marker, and animated Canadian flag.",
+      "coverage": {
+        "scope": "landmark-site",
+        "area_notes": "CN Tower (290 Bremner Blvd)."
+      },
+      "access": "free-account",
+      "status": "active",
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "swarm-assets-games",
+        "added_date": "2026-12-28"
+      },
+      "creators": [
+        "FreakyD"
+      ],
+      "year_published": 2022,
+      "last_updated": "2025-03-02",
+      "tech_stack": [
+        "Blender"
+      ],
+      "key_metrics": "V2.0 (21.29 MB); 4K downloads, 5.0/5 across 5 reviews as of Dec 2026.",
+      "tags": [
+        "msfs",
+        "flight-sim",
+        "cn-tower",
+        "landmark",
+        "blender"
+      ],
+      "notes": "Requires free Windy Things library for the animated flag; designed for stock MSFS Toronto photogrammetry rather than third-party CN Tower packs.",
+      "collection": "toronto-3d",
+      "collection_name": "Toronto 3D Index",
+      "jurisdiction": "ON",
+      "city": "Toronto",
+      "category_name": "Games, Flight Sims & Virtual Worlds",
+      "dimension": "culture-community"
+    },
+    {
+      "id": "coo-covert-ornithological-operations",
+      "name": "Covert Ornithological Operations (COO)",
+      "category": "games-virtual-worlds",
+      "entry_type": [
+        "game-world",
+        "web-app"
+      ],
+      "url": "https://coo.mx/",
+      "summary": "Free multiplayer browser open-world game by Yegor Sak turning ~630 km² of Toronto into a playable 3D city where players fly as robotic spy pigeons or hijack vehicles, boats, aircraft, and TTC transit amid real-time traffic, weather, and flights.",
+      "coverage": {
+        "scope": "city-of-toronto",
+        "area_notes": "Full City of Toronto including Scarborough Bluffs, Beaches, High Park, Yorkdale, Pearson, Billy Bishop, Union Station, and Islands."
+      },
+      "access": "free-open",
+      "status": "beta-wip",
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "swarm-assets-games",
+        "added_date": "2026-12-28"
+      },
+      "creators": [
+        "Yegor Sak"
+      ],
+      "year_published": 2026,
+      "last_updated": "2026-12-26",
+      "related_urls": [
+        {
+          "label": "CBC News Profile (Nov 2026)",
+          "url": "https://www.cbc.ca/news/canada/toronto/grand-theft-auto-inspired-video-game-set-in-toronto-9.7427072"
+        },
+        {
+          "label": "City of Toronto 3D Massing Gallery",
+          "url": "https://open.toronto.ca/dataset/3d-massing/"
+        }
+      ],
+      "tech_stack": [
+        "WebGL",
+        "JavaScript"
+      ],
+      "data_sources": [
+        "City of Toronto 3D Massing",
+        "Real-time traffic, weather, and flight feeds"
+      ],
+      "key_metrics": "400,000+ landmarks/buildings reported by CBC; 307 mapped TTC subway entrances, 19 marinas, 66 cemeteries, 886 places of worship.",
+      "tags": [
+        "browser-game",
+        "open-world",
+        "webgl",
+        "real-time",
+        "ttc",
+        "go-transit"
+      ],
+      "notes": "Requires WebGL; heavy initial download/compile (~23+ MB streamed). Creator disclosed building the initial version in 7 days with concurrent AI workstreams.",
+      "collection": "toronto-3d",
+      "collection_name": "Toronto 3D Index",
+      "jurisdiction": "ON",
+      "city": "Toronto",
       "category_name": "Games, Flight Sims & Virtual Worlds",
       "dimension": "culture-community"
     },
@@ -815,6 +1559,159 @@
       "dimension": "culture-community"
     },
     {
+      "id": "msfs-flytampa-cyyz-pearson",
+      "name": "FlyTampa CYYZ Toronto Pearson International (MSFS 2020/2024)",
+      "category": "games-virtual-worlds",
+      "entry_type": [
+        "flight-sim"
+      ],
+      "url": "https://orbxdirect.com/product/flytampa-cyyz-msfs2024",
+      "summary": "Commercial high-fidelity Microsoft Flight Simulator 2020 and 2024 native scenery of Toronto Pearson International Airport (CYYZ), featuring terminal interior models, PBR textures, dynamic lighting, and 3D terrain tunnels/bridges.",
+      "coverage": {
+        "scope": "landmark-site",
+        "area_notes": "Toronto Pearson International Airport (CYYZ, Mississauga/Etobicoke border)."
+      },
+      "access": "paid-commercial",
+      "status": "active",
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "swarm-assets-games",
+        "added_date": "2026-12-28"
+      },
+      "creators": [
+        "FlyTampa"
+      ],
+      "related_urls": [
+        {
+          "label": "Orbx MSFS 2020 Edition",
+          "url": "https://orbxdirect.com/product/flytampa-cyyz-msfs"
+        }
+      ],
+      "key_metrics": "MSFS 2024 native: 1.48 GB download (3.09 GB installed); AUD $24.99 list price on Orbx (free upgrade for MSFS 2020 owners).",
+      "tags": [
+        "msfs",
+        "flight-sim",
+        "cyyz",
+        "pearson-airport",
+        "commercial"
+      ],
+      "notes": "Represents 2021–22 airport layout. Installed via Orbx Central (Windows) or simMarket.",
+      "collection": "toronto-3d",
+      "collection_name": "Toronto 3D Index",
+      "jurisdiction": "ON",
+      "city": "Toronto",
+      "category_name": "Games, Flight Sims & Virtual Worlds",
+      "dimension": "culture-community"
+    },
+    {
+      "id": "msfs-fsimstudios-cytz-billy-bishop",
+      "name": "FSimStudios CYTZ Billy Bishop Toronto City Airport (MSFS)",
+      "category": "games-virtual-worlds",
+      "entry_type": [
+        "flight-sim"
+      ],
+      "url": "https://flightsim.to/store/product/billy-bishop-toronto-city-airport-cytz",
+      "summary": "Commercial MSFS 2020/2024 add-on recreating Billy Bishop Toronto City Airport (2022 layout) with terminal/tower/fire-station interiors, animated Western Channel ferry, SickKids and St. Michael's hospital heliports, water aerodrome, and 20+ handmade downtown buildings.",
+      "coverage": {
+        "scope": "waterfront-portlands",
+        "area_notes": "Toronto Islands / CYTZ airport, CPZ9 water aerodrome, downtown CN Tower/Rogers Centre corridor, CNW8 & CTM4 hospital heliports."
+      },
+      "access": "paid-commercial",
+      "status": "active",
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "swarm-assets-games",
+        "added_date": "2026-12-28"
+      },
+      "creators": [
+        "FSimStudios"
+      ],
+      "year_published": 2022,
+      "last_updated": "2023-01-29",
+      "key_metrics": "Version 1.2.1; 3 GB disk space; 20+ hand-made downtown buildings; €17.32 on Flightsim.to Store.",
+      "tags": [
+        "msfs",
+        "flight-sim",
+        "cytz",
+        "billy-bishop",
+        "downtown",
+        "commercial"
+      ],
+      "notes": "Requires disabling default Asobo CYTZ. Delete bundled CNTower.bgl for compatibility with Roman Design's GTA pack.",
+      "collection": "toronto-3d",
+      "collection_name": "Toronto 3D Index",
+      "jurisdiction": "ON",
+      "city": "Toronto",
+      "category_name": "Games, Flight Sims & Virtual Worlds",
+      "dimension": "culture-community"
+    },
+    {
+      "id": "xplane-globallart-cyyz-xp12",
+      "name": "GloballArt CYYZ Toronto Pearson International (X-Plane 12)",
+      "category": "games-virtual-worlds",
+      "entry_type": [
+        "flight-sim"
+      ],
+      "url": "https://store.x-plane.org/CYYZ--Toronto-Pearson-International-XP12_p_2134.html",
+      "summary": "Commercial X-Plane 12 recreation of Toronto Pearson International Airport (CYYZ) updated in January 2026, featuring custom terrain mesh, underground passages, OpenSAM/AutoGate jetways, 3D trees, HDR night lighting, and animated ground traffic.",
+      "coverage": {
+        "scope": "landmark-site",
+        "area_notes": "Toronto Pearson International Airport (CYYZ)."
+      },
+      "access": "paid-commercial",
+      "status": "active",
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "swarm-assets-games",
+        "added_date": "2026-12-28"
+      },
+      "creators": [
+        "GloballArt"
+      ],
+      "year_published": 2026,
+      "last_updated": "2026-01-23",
+      "related_urls": [
+        {
+          "label": "Steam Store (XP12)",
+          "url": "https://store.steampowered.com/app/2970970/XPlane_12_Addon_Globall_Art_Toronto_Pearson_International/"
+        },
+        {
+          "label": "X-Plane 11 Edition",
+          "url": "https://store.x-plane.org/CYYZ--Toronto-Pearson-International-XP11_p_707.html"
+        }
+      ],
+      "key_metrics": "XP12 v1.1; 1.1 GB download; USD $24.95 retail ($14.97 sale observed Dec 2026).",
+      "tags": [
+        "x-plane",
+        "flight-sim",
+        "cyyz",
+        "pearson-airport",
+        "commercial"
+      ],
+      "notes": "Supports Windows, macOS, and Linux (8 GB+ VRAM recommended).",
+      "collection": "toronto-3d",
+      "collection_name": "Toronto 3D Index",
+      "jurisdiction": "ON",
+      "city": "Toronto",
+      "category_name": "Games, Flight Sims & Virtual Worlds",
+      "dimension": "culture-community"
+    },
+    {
       "id": "gros-morne-national-park",
       "name": "Gros Morne National Park",
       "category": "culture-parks-community",
@@ -915,6 +1812,62 @@
       "dimension": "culture-community"
     },
     {
+      "id": "hyperhoods-ontario-toronto",
+      "name": "Hyperhoods: Ontario / Toronto 3D Browser Open World",
+      "category": "games-virtual-worlds",
+      "entry_type": [
+        "game-world",
+        "web-app"
+      ],
+      "url": "https://hyperhoods.com/canada/ontario",
+      "summary": "Free WebGL2 browser open-world game generating playable 3D cities live from OpenStreetMap, VIDA/Google/Microsoft building footprints, and Copernicus elevation—covering Toronto (10 landmarks, 24 neighbourhoods, 5 metro lines) alongside 101 other Ontario municipalities.",
+      "coverage": {
+        "scope": "ontario-provincial",
+        "area_notes": "102 Ontario cities and towns led by Toronto (CN Tower, Scotiabank Arena, Casa Loma, BMO Field, Yonge St), Ottawa, and Niagara Falls."
+      },
+      "access": "free-open",
+      "status": "beta-wip",
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "swarm-assets-games",
+        "added_date": "2026-12-28"
+      },
+      "creators": [
+        "Hyperhoods"
+      ],
+      "year_published": 2026,
+      "tech_stack": [
+        "WebGL2",
+        "OpenFreeMap"
+      ],
+      "data_sources": [
+        "OpenStreetMap",
+        "VIDA Google-Microsoft-OSM Open Buildings",
+        "Copernicus WorldDEM-30 / Mapterhorn"
+      ],
+      "key_metrics": "102 Ontario municipalities; Toronto includes 10 mapped places, 24 neighbourhoods, and 5 metro lines.",
+      "tags": [
+        "browser-game",
+        "open-world",
+        "webgl2",
+        "osm",
+        "multiplayer",
+        "ontario"
+      ],
+      "notes": "No account needed for solo play; optional sign-in enables live multiplayer and voice chat (16+). Uses procedural OSM extrusion rather than handcrafted Toronto landmarks.",
+      "collection": "toronto-3d",
+      "collection_name": "Toronto 3D Index",
+      "jurisdiction": "ON",
+      "city": "Toronto",
+      "category_name": "Games, Flight Sims & Virtual Worlds",
+      "dimension": "culture-community"
+    },
+    {
       "id": "iceberg-finder-nl",
       "name": "Iceberg Finder (Newfoundland & Labrador)",
       "category": "culture-parks-community",
@@ -954,6 +1907,51 @@
       "jurisdiction": "NL",
       "city": "St. John's",
       "category_name": "Icebergs, Parks & Public Discovery Maps",
+      "dimension": "culture-community"
+    },
+    {
+      "id": "iracing-ctmp-mosport",
+      "name": "iRacing — Canadian Tire Motorsport Park (Mosport)",
+      "category": "games-virtual-worlds",
+      "entry_type": [
+        "game-world",
+        "simulation"
+      ],
+      "url": "https://www.iracing.com/tracks/canadian-tire-motorsport-park/",
+      "summary": "Official commercial sim-racing digital recreation of Canadian Tire Motorsport Park's 2.459-mile, 10-turn Grand Prix road course east of Toronto for iRacing, used in Porsche Esports Supercup and eNASCAR events.",
+      "coverage": {
+        "scope": "gta-gtha",
+        "area_notes": "Canadian Tire Motorsport Park, Bowmanville (~50 miles / 75 km east of Toronto)."
+      },
+      "access": "paid-commercial",
+      "status": "active",
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "swarm-assets-games",
+        "added_date": "2026-12-28"
+      },
+      "creators": [
+        "iRacing"
+      ],
+      "key_metrics": "2.459 mi (3.96 km), 10-turn Grand Prix circuit.",
+      "tags": [
+        "iracing",
+        "racing-sim",
+        "mosport",
+        "ctmp",
+        "commercial"
+      ],
+      "notes": "GTA-adjacent (~50 miles east of Toronto); requires paid iRacing membership and track content.",
+      "collection": "toronto-3d",
+      "collection_name": "Toronto 3D Index",
+      "jurisdiction": "ON",
+      "city": "Toronto",
+      "category_name": "Games, Flight Sims & Virtual Worlds",
       "dimension": "culture-community"
     },
     {
@@ -1123,6 +2121,205 @@
       "dimension": "culture-community"
     },
     {
+      "id": "maple-leaf-tracks-bala-sub",
+      "name": "Maple Leaf Tracks — CN Bala Subdivision V2.0 (MSTS / Open Rails)",
+      "category": "games-virtual-worlds",
+      "entry_type": [
+        "game-world",
+        "simulation"
+      ],
+      "url": "https://mapleleaftracks.com/Store/index.php?route=product/product&product_id=61",
+      "summary": "Commercial MSTS/Open Rails recreation of Canadian National's Bala Subdivision running north from downtown Toronto across the Halton Sub (14 mi), MacMillan Yard, York Sub, and Lake Simcoe to Parry Sound.",
+      "coverage": {
+        "scope": "ontario-provincial",
+        "area_notes": "Starts in downtown Toronto through Brampton Intermodal, MacMillan Yard, York Sub, and north to Washago/Parry Sound."
+      },
+      "access": "paid-commercial",
+      "status": "static-snapshot",
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "swarm-assets-games",
+        "added_date": "2026-12-28"
+      },
+      "creators": [
+        "Maple Leaf Tracks"
+      ],
+      "key_metrics": "170+ mi mainline & yard operations; USD $30.00 (Update 1.2 sold separately for $10.00).",
+      "tags": [
+        "open-rails",
+        "msts",
+        "cn-rail",
+        "train-sim",
+        "commercial"
+      ],
+      "notes": "Requires MSTS or Open Rails plus Xtracks, NewRoads, and MSTSBin.",
+      "collection": "toronto-3d",
+      "collection_name": "Toronto 3D Index",
+      "jurisdiction": "ON",
+      "city": "Toronto",
+      "category_name": "Games, Flight Sims & Virtual Worlds",
+      "dimension": "culture-community"
+    },
+    {
+      "id": "maple-leaf-tracks-oshawa-route",
+      "name": "Maple Leaf Tracks — Free Oshawa Route (Scarborough–Oshawa, Open Rails)",
+      "category": "games-virtual-worlds",
+      "entry_type": [
+        "game-world",
+        "simulation"
+      ],
+      "url": "https://mapleleaftracks.com/Store/index.php?route=product/product&product_id=74",
+      "summary": "Freeware MSTS/Open Rails sample rail corridor from Scarborough to Oshawa originally created as a standalone GO Transit leg for Bombardier/TCS.",
+      "coverage": {
+        "scope": "gta-gtha",
+        "area_notes": "Lakeshore East corridor segment from Scarborough to Oshawa."
+      },
+      "access": "free-open",
+      "status": "static-snapshot",
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "swarm-assets-games",
+        "added_date": "2026-12-28"
+      },
+      "creators": [
+        "Maple Leaf Tracks"
+      ],
+      "formats": [
+        "ZIP"
+      ],
+      "key_metrics": "Free download (OshawaRoute.zip, Product Code MLTF07).",
+      "tags": [
+        "open-rails",
+        "msts",
+        "go-transit",
+        "scarborough",
+        "oshawa",
+        "train-sim"
+      ],
+      "notes": "Sample activity references rolling stock from the paid GTA route pack; requires Open Rails or MSTS.",
+      "collection": "toronto-3d",
+      "collection_name": "Toronto 3D Index",
+      "jurisdiction": "ON",
+      "city": "Toronto",
+      "category_name": "Games, Flight Sims & Virtual Worlds",
+      "dimension": "culture-community"
+    },
+    {
+      "id": "maple-leaf-tracks-gta",
+      "name": "Maple Leaf Tracks — Greater Toronto Area v1.5 (MSTS / Open Rails)",
+      "category": "games-virtual-worlds",
+      "entry_type": [
+        "game-world",
+        "simulation"
+      ],
+      "url": "https://mapleleaftracks.com/Store/index.php?route=product/product&product_id=59",
+      "summary": "Classic commercial MSTS/Open Rails railway route covering 230+ miles across 8 GTA subdivisions, 43 passenger stations, and the Union Station Rail Corridor with a custom Toronto skyline—originally developed in 2006–07 for GO Transit operator training via Bombardier/TCS.",
+      "coverage": {
+        "scope": "gta-gtha",
+        "area_notes": "Greater Toronto Area: Union Station Rail Corridor, Oakville Sub, 8 subdivisions, 43 stations."
+      },
+      "access": "paid-commercial",
+      "status": "static-snapshot",
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "swarm-assets-games",
+        "added_date": "2026-12-28"
+      },
+      "creators": [
+        "Maple Leaf Tracks"
+      ],
+      "year_published": 2009,
+      "related_urls": [
+        {
+          "label": "Metrolinx GO Trainset 2024 Pack",
+          "url": "https://mapleleaftracks.com/Store/index.php?route=product/product&product_id=109"
+        }
+      ],
+      "key_metrics": "230+ mi main track, 8 subdivisions, 43 passenger stations, 20 activities; USD $25.00.",
+      "tags": [
+        "open-rails",
+        "msts",
+        "go-transit",
+        "union-station",
+        "train-sim",
+        "commercial"
+      ],
+      "notes": "Requires Microsoft Train Simulator or free Open Rails simulator plus Xtracks (Windows).",
+      "collection": "toronto-3d",
+      "collection_name": "Toronto 3D Index",
+      "jurisdiction": "ON",
+      "city": "Toronto",
+      "category_name": "Games, Flight Sims & Virtual Worlds",
+      "dimension": "culture-community"
+    },
+    {
+      "id": "msfs-world-update-xi-canada",
+      "name": "Microsoft Flight Simulator — World Update XI: Canada (Toronto)",
+      "category": "games-virtual-worlds",
+      "entry_type": [
+        "flight-sim"
+      ],
+      "url": "https://www.flightsimulator.com/world-update-xi-canada-now-available/",
+      "summary": "Free official Microsoft Flight Simulator expansion adding updated DEM, aerial imagery, TIN photogrammetry for Toronto (one of 12 Canadian cities), a Toronto Discovery Flight, and GTA POIs including The One, R.C. Harris Water Treatment Plant, Absolute World, and David Dunlap Observatory.",
+      "coverage": {
+        "scope": "gta-gtha",
+        "area_notes": "Toronto TIN photogrammetry city plus GTA POIs across Mississauga and Richmond Hill."
+      },
+      "access": "free-open",
+      "status": "active",
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "swarm-assets-games",
+        "added_date": "2026-12-28"
+      },
+      "creators": [
+        "Microsoft",
+        "Asobo Studio"
+      ],
+      "year_published": 2022,
+      "last_updated": "2022-09-29",
+      "related_urls": [
+        {
+          "label": "MSFS Forum: WU11 CN Tower Discussion",
+          "url": "https://forums.flightsimulator.com/t/cn-tower-is-worse-in-world-update-11/546192"
+        }
+      ],
+      "key_metrics": "12 TIN photogrammetry cities and 87 hand-crafted POIs across Canada; 3 discovery flights including Toronto.",
+      "tags": [
+        "msfs",
+        "flight-sim",
+        "photogrammetry",
+        "official-update"
+      ],
+      "notes": "Requires owning Microsoft Flight Simulator. Community widely criticized WU11's photogrammetry CN Tower degradation, prompting freeware replacements.",
+      "collection": "toronto-3d",
+      "collection_name": "Toronto 3D Index",
+      "jurisdiction": "ON",
+      "city": "Toronto",
+      "category_name": "Games, Flight Sims & Virtual Worlds",
+      "dimension": "culture-community"
+    },
+    {
       "id": "building-toronto-minecraft",
       "name": "Minecraft Building Toronto Project (BuildingTO.ca)",
       "category": "games-virtual-worlds",
@@ -1183,6 +2380,57 @@
       "dimension": "culture-community"
     },
     {
+      "id": "legoland-miniland-toronto",
+      "name": "MINILAND Toronto (LEGOLAND Discovery Centre)",
+      "category": "physical-scale-models",
+      "entry_type": [
+        "physical-model"
+      ],
+      "url": "https://www.legolanddiscoverycentre.com/toronto/whats-inside/attractions-overview/miniland/",
+      "summary": "Indoor LEGO miniature cityscape inside LEGOLAND Discovery Centre Toronto (Vaughan Mills) depicting iconic Toronto landmarks with moving elements and a day-to-night lighting cycle.",
+      "coverage": {
+        "scope": "gta-gtha",
+        "area_notes": "Physically located at Vaughan Mills (north of Toronto); depicts downtown Toronto landmarks including CN Tower, Rogers Centre, and CNE/airport scenes."
+      },
+      "access": "in-person-ticketed",
+      "status": "active",
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "Official MINILAND Toronto attraction page fetched directly; education packet PDF figures observed verbatim via search snippets."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "swarm-history-path",
+        "added_date": "2026-12-28"
+      },
+      "creators": [
+        "LEGOLAND Discovery Centre Toronto (Merlin Entertainments)"
+      ],
+      "related_urls": [
+        {
+          "label": "Official Homeschool Education Packet PDF",
+          "url": "https://www.legolanddiscoverycentre.com/toronto/media/euvjrxqc/ldc-grades2-3-toronto.pdf"
+        }
+      ],
+      "key_metrics": "Attraction webpage cites over 500,000 LEGO bricks; official education packet PDF cites over 1.5 million bricks, 5,000 design/build hours, and 500+ minifigures.",
+      "tags": [
+        "lego",
+        "miniature",
+        "physical-model",
+        "vaughan",
+        "miniland"
+      ],
+      "notes": "Brick-count discrepancy noted between the main web page (\"half a million\") and the downloadable education packet PDF (\"over 1.5 Million\"). Note there is no official retail LEGO Architecture Toronto Skyline set as of Dec 2026.",
+      "collection": "toronto-3d",
+      "collection_name": "Toronto 3D Index",
+      "jurisdiction": "ON",
+      "city": "Toronto",
+      "category_name": "Physical Scale Models & Exhibitions",
+      "dimension": "culture-community"
+    },
+    {
       "id": "mistaken-point-reserve",
       "name": "Mistaken Point Ecological Reserve (UNESCO Site)",
       "category": "culture-parks-community",
@@ -1221,6 +2469,63 @@
       "jurisdiction": "NL",
       "city": "St. John's",
       "category_name": "Icebergs, Parks & Public Discovery Maps",
+      "dimension": "culture-community"
+    },
+    {
+      "id": "model-railroad-club-of-toronto",
+      "name": "Model Railroad Club of Toronto (Central Ontario Railway)",
+      "category": "physical-scale-models",
+      "entry_type": [
+        "physical-model"
+      ],
+      "url": "https://www.modelrailroadclub.com/",
+      "summary": "Historic O-scale (1:48) model railroad layout founded in 1938 portraying the fictionalized late-1950s Central Ontario Railway, towns, and ports; housed at 11 Curity Ave (East York) after relocating from Liberty Village in 2013, with annual public show days.",
+      "coverage": {
+        "scope": "city-of-toronto",
+        "area_notes": "Physically located at 11 Curity Ave, East York, Toronto; depicts central Ontario railway scenes (formerly housed at Union Station and 171 East Liberty St)."
+      },
+      "access": "in-person-ticketed",
+      "status": "active",
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "Wikipedia article fetched directly confirming history, Curity Ave relocation, and Dec/Feb/Family Day public show days; official site observed in search results (blocked by browse tool; HTTPS verified HTTP 200 by verifier)."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "swarm-history-path",
+        "added_date": "2026-12-28"
+      },
+      "creators": [
+        "Model Railroad Club of Toronto"
+      ],
+      "year_published": "1938-2026",
+      "related_urls": [
+        {
+          "label": "Wikipedia Entry",
+          "url": "https://en.wikipedia.org/wiki/The_Model_Railroad_Club_of_Toronto"
+        },
+        {
+          "label": "Official Club History Page",
+          "url": "http://www.modelrailroadclub.com/about.html"
+        }
+      ],
+      "key_metrics": "Founded 1938; O scale (1:48); public open houses held annually in December, February, and on Family Day.",
+      "tags": [
+        "model-railroad",
+        "o-scale",
+        "miniature",
+        "physical-model",
+        "east-york",
+        "liberty-village"
+      ],
+      "notes": "Rebuilt at roughly two-thirds the size of the original Liberty Village basement layout after its 2013 move. Check the club website for public show ticket/schedule dates; founder/club president David MacLean later helped initiate Little Canada (now Pocket Planet Canada).",
+      "collection": "toronto-3d",
+      "collection_name": "Toronto 3D Index",
+      "jurisdiction": "ON",
+      "city": "Toronto",
+      "category_name": "Physical Scale Models & Exhibitions",
       "dimension": "culture-community"
     },
     {
@@ -1355,6 +2660,54 @@
       "jurisdiction": "CA",
       "city": "",
       "category_name": "Open Research Repositories & National Media",
+      "dimension": "culture-community"
+    },
+    {
+      "id": "roblox-ngt-ttc-mcnicoll-division",
+      "name": "NGT | TTC McNicoll Division (Roblox)",
+      "category": "games-virtual-worlds",
+      "entry_type": [
+        "game-world"
+      ],
+      "url": "https://www.roblox.com/games/11403486757/NGT-TTC-McNicoll-Division",
+      "summary": "Actively developed Roblox free-drive bus simulator modeled after northeast Toronto (Scarborough / McNicoll Garage service area), featuring over a dozen TTC buses and routes.",
+      "coverage": {
+        "scope": "neighbourhood-corridor",
+        "area_notes": "Northeast Toronto / Scarborough (TTC McNicoll Division bus routes)."
+      },
+      "access": "free-account",
+      "status": "active",
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "swarm-assets-games",
+        "added_date": "2026-12-28"
+      },
+      "creators": [
+        "TTC | nextGEN Technologies",
+        "BryceGamingPlays",
+        "RyzenNav",
+        "TheBrimleyTRP"
+      ],
+      "last_updated": "2026-12-24",
+      "key_metrics": "v7.6.7; 899.3K+ visits, 2,754 favorites, server size 30 as of Dec 2026.",
+      "tags": [
+        "roblox",
+        "ttc",
+        "bus",
+        "scarborough",
+        "transit-sim"
+      ],
+      "notes": "Requires free Roblox account and joining the TTC | nextGEN Technologies Roblox group to play.",
+      "collection": "toronto-3d",
+      "collection_name": "Toronto 3D Index",
+      "jurisdiction": "ON",
+      "city": "Toronto",
+      "category_name": "Games, Flight Sims & Virtual Worlds",
       "dimension": "culture-community"
     },
     {
@@ -1535,6 +2888,61 @@
       "dimension": "culture-community"
     },
     {
+      "id": "openbve-ttc-yus-line",
+      "name": "OpenBVE — TTC Yonge-University-Spadina Line v2.0 (BVEStation)",
+      "category": "games-virtual-worlds",
+      "entry_type": [
+        "game-world",
+        "simulation"
+      ],
+      "url": "https://www.bvestation.com/download/77/",
+      "summary": "Classic free community BVE/OpenBVE subway route recreating Toronto's TTC Line 1 Yonge-University-Spadina corridor from Finch to Wilson (midday) and Finch to St. Clair West (morning peak short-turn).",
+      "coverage": {
+        "scope": "neighbourhood-corridor",
+        "area_notes": "TTC Line 1 Yonge-University-Spadina (Finch to Wilson, pre-Downsview/VMC extension)."
+      },
+      "access": "free-open",
+      "status": "static-snapshot",
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "swarm-assets-games",
+        "added_date": "2026-12-28"
+      },
+      "creators": [
+        "Dave Reage",
+        "Phantom909"
+      ],
+      "related_urls": [
+        {
+          "label": "Transit Toronto: T2P Films Sheppard Line OpenBVE (2015)",
+          "url": "https://transittoronto.ca/archives/weblog/2015/10/05-ttc_sheppa.shtml"
+        }
+      ],
+      "formats": [
+        "ZIP"
+      ],
+      "key_metrics": "10.3 MB archive (v2.0).",
+      "tags": [
+        "openbve",
+        "ttc",
+        "line-1",
+        "subway",
+        "train-sim"
+      ],
+      "notes": "Legacy community archive provided 'as is' for BVE/OpenBVE; does not include extensions north of Wilson (1996 Downsview / 2017 VMC).",
+      "collection": "toronto-3d",
+      "collection_name": "Toronto 3D Index",
+      "jurisdiction": "ON",
+      "city": "Toronto",
+      "category_name": "Games, Flight Sims & Virtual Worlds",
+      "dimension": "culture-community"
+    },
+    {
       "id": "pedal-ottawa-3d",
       "name": "Pedal Ottawa 3D",
       "category": "community-sims-games",
@@ -1592,16 +3000,18 @@
         "physical-model"
       ],
       "url": "https://pocketplanet.ca/toronto/",
-      "summary": "North America's largest animated indoor miniature world (45,000 sq ft at 10 Dundas St E), featuring a detailed miniature Toronto zone with animated trains, vehicles, boats, landmarks, and a day-to-night lighting cycle.",
+      "summary": "North America's largest animated indoor miniature world (45,000 sq ft across B1/B2 at 10 Dundas St E), built primarily at 1:87 HO scale across 8 Canadian zones including Little Toronto with animated GO trains, streetcars, a retractable-roof Rogers Centre, and a 10-minute day-to-night cycle.",
       "coverage": {
-        "scope": "city-of-toronto"
+        "scope": "city-of-toronto",
+        "area_notes": "Little Toronto covers downtown landmarks (CN Tower, Union Station, Rogers Centre, AGO, City Hall, Distillery District, St. Lawrence Market) within a wider Canada-wide exhibit."
       },
       "access": "in-person-ticketed",
       "status": "active",
       "last_verified": "2026-12-28",
       "verification": {
-        "method": "search-snippet",
-        "confidence": "high"
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "Verified via official Pocket Planet Toronto page, Wikipedia entry, and Toronto Life behind-the-scenes feature (Feb 2019)."
       },
       "provenance": {
         "discovered_via": "web-search",
@@ -1609,8 +3019,10 @@
         "added_date": "2026-12-28"
       },
       "creators": [
-        "Pocket Planet Canada"
+        "Pocket Planet Canada",
+        "Jean-Louis Brenninkmeijer (founder)"
       ],
+      "year_published": 2021,
       "related_urls": [
         {
           "label": "Wikipedia Entry",
@@ -1619,17 +3031,22 @@
         {
           "label": "Destination Toronto Listing",
           "url": "https://www.destinationtoronto.com/things-to-do/attractions/pocket-planet-canada-15251"
+        },
+        {
+          "label": "Toronto Life Behind-the-Scenes Feature (2019)",
+          "url": "https://torontolife.com/culture/look-inside-torontos-new-miniatures-museum-featuring-eerily-lifelike-replicas-iconic-buildings/"
         }
       ],
-      "key_metrics": "45,000 sq ft indoor facility; 8 miniature zones.",
+      "key_metrics": "45,000 sq ft indoor facility; 1:87 HO scale (CN Tower capped at 14 ft / 4.3 m); 8 zones; 40,000+ figures; 30,000 LEDs in Little Toronto; 200,000+ build hours (35,000+ for Little Toronto).",
       "tags": [
         "miniature",
         "physical-model",
         "animated",
         "little-canada",
-        "yonge-dundas"
+        "yonge-dundas",
+        "ho-scale"
       ],
-      "notes": "Previously branded as Little Canada (and Our Home and Miniature Land) prior to rebranding to Pocket Planet Canada.",
+      "notes": "Opened August 5, 2021 as Little Canada (originally Our Home and Miniature Land); acquired by UK company Pocket Planet and rebranded in 2026. Features 3D-printed buildings, a 128-camera photogrammetry booth for 1:87 Pocket Minis, Rogers Centre (5×5 ft, ~2,500 hrs, working retractable roof), Distillery District (~500 hrs), St. Lawrence Market with open interior roof, and Little Sankofa Square (renamed Aug 2025).",
       "collection": "toronto-3d",
       "collection_name": "Toronto 3D Index",
       "jurisdiction": "ON",
@@ -1677,6 +3094,305 @@
       "jurisdiction": "NU",
       "city": "Iqaluit",
       "category_name": "Community Knowledge Apps & Research",
+      "dimension": "culture-community"
+    },
+    {
+      "id": "msfs-regdesigns-cyyz-pearson",
+      "name": "RegDesigns CYYZ Toronto Pearson Intl. Airport (MSFS)",
+      "category": "games-virtual-worlds",
+      "entry_type": [
+        "flight-sim"
+      ],
+      "url": "https://secure.simmarket.com/products/regdesigns-cyyz-toronto-pearson-intl.-airport-msfs",
+      "summary": "Commercial MSFS rendition of Toronto Pearson International Airport (CYYZ) built by Toronto-based studio RegDesigns with terminal and hangar interiors, custom animated jetways, ground markings, surrounding roads, and plane-spotting areas.",
+      "coverage": {
+        "scope": "landmark-site",
+        "area_notes": "Toronto Pearson International Airport (CYYZ)."
+      },
+      "access": "paid-commercial",
+      "status": "static-snapshot",
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "swarm-assets-games",
+        "added_date": "2026-12-28"
+      },
+      "creators": [
+        "RegDesigns"
+      ],
+      "year_published": 2022,
+      "last_updated": "2022-02-28",
+      "key_metrics": "3.62 GB file size; €17.95 on simMarket as of Dec 2026.",
+      "tags": [
+        "msfs",
+        "flight-sim",
+        "cyyz",
+        "pearson-airport",
+        "commercial"
+      ],
+      "collection": "toronto-3d",
+      "collection_name": "Toronto 3D Index",
+      "jurisdiction": "ON",
+      "city": "Toronto",
+      "category_name": "Games, Flight Sims & Virtual Worlds",
+      "dimension": "culture-community"
+    },
+    {
+      "id": "regent-park-karakusevic-scale-model",
+      "name": "Regent Park Phases 4 & 5 Redevelopment Architectural Scale Model",
+      "category": "physical-scale-models",
+      "entry_type": [
+        "physical-model"
+      ],
+      "url": "https://www.azuremagazine.com/article/is-the-future-of-toronto-designed-in-london/",
+      "summary": "Architectural master-plan scale model documented by Azure Magazine (Sep 2024) depicting Karakusevic Carson Architects and ERA Architects' final Phases 4 & 5 redevelopment of Toronto's Regent Park (6.5 ha, nearly 3,000 mixed-income homes between Gerrard and Oak streets).",
+      "coverage": {
+        "scope": "neighbourhood-corridor",
+        "area_notes": "Regent Park Phases 4 & 5 (three-block row between Gerrard St E and Oak St, 6.5 hectares)."
+      },
+      "access": "archived-offline",
+      "status": "active",
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "Azure Magazine feature (Sep 3, 2024) fetched directly confirming scale model photo caption, architects, partners, and site metrics."
+      },
+      "provenance": {
+        "discovered_via": "news-media",
+        "added_by": "swarm-history-path",
+        "added_date": "2026-12-28"
+      },
+      "creators": [
+        "Karakusevic Carson Architects",
+        "ERA Architects",
+        "Toronto Community Housing Corporation (TCHC)",
+        "Tridel"
+      ],
+      "year_published": 2024,
+      "last_updated": "2024-09-03",
+      "key_metrics": "6.5-hectare site; ~3,000 homes (40% affordable / 60% market); ~8,000 m² retail/office; 3,500 m² community centre; 2,300 m² library.",
+      "tags": [
+        "architectural-model",
+        "physical-model",
+        "regent-park",
+        "urban-planning",
+        "affordable-housing"
+      ],
+      "notes": "Studio/consultation physical architectural model photographed in Azure Magazine; no permanent public display URL confirmed.",
+      "collection": "toronto-3d",
+      "collection_name": "Toronto 3D Index",
+      "jurisdiction": "ON",
+      "city": "Toronto",
+      "category_name": "Physical Scale Models & Exhibitions",
+      "dimension": "culture-community"
+    },
+    {
+      "id": "rfactor2-ctmp-mosport-lidar",
+      "name": "rFactor 2 — Canadian Tire Motorsport Park (Mosport GP, LiDAR)",
+      "category": "games-virtual-worlds",
+      "entry_type": [
+        "game-world",
+        "simulation"
+      ],
+      "url": "https://steamcommunity.com/workshop/filedetails/?id=1885152462",
+      "summary": "Steam Workshop conversion of John Ramos's high-resolution aerial-LiDAR Grand Prix circuit model of Canadian Tire Motorsport Park (Mosport) for rFactor 2.",
+      "coverage": {
+        "scope": "gta-gtha",
+        "area_notes": "Canadian Tire Motorsport Park Grand Prix circuit, Bowmanville (~75 km east of Toronto)."
+      },
+      "access": "free-open",
+      "status": "static-snapshot",
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "swarm-assets-games",
+        "added_date": "2026-12-28"
+      },
+      "creators": [
+        "senormen",
+        "John Ramos (original AC LiDAR model)"
+      ],
+      "year_published": 2019,
+      "last_updated": "2020-03-31",
+      "data_sources": [
+        "High-resolution aerial LiDAR"
+      ],
+      "key_metrics": "562.775 MB; 23,296 subscribers, 624 favorites, 380 ratings as of Dec 2026.",
+      "tags": [
+        "rfactor-2",
+        "racing-sim",
+        "mosport",
+        "ctmp",
+        "lidar",
+        "steam-workshop"
+      ],
+      "notes": "GTA-adjacent (~75 km east of downtown Toronto); requires rFactor 2.",
+      "collection": "toronto-3d",
+      "collection_name": "Toronto 3D Index",
+      "jurisdiction": "ON",
+      "city": "Toronto",
+      "category_name": "Games, Flight Sims & Virtual Worlds",
+      "dimension": "culture-community"
+    },
+    {
+      "id": "msfs-romandesign-cnc3-brampton-lite",
+      "name": "Roman Design CNC3 Brampton–Caledon Airport Lite (MSFS)",
+      "category": "games-virtual-worlds",
+      "entry_type": [
+        "flight-sim"
+      ],
+      "url": "https://flightsim.to/addon/2222/cnc3-brampton-caledon-airport-toronto-area",
+      "summary": "Free MSFS 'lite' scenery for Brampton–Caledon Airport (CNC3) northwest of Toronto with 28 Blender-modeled blue-and-red hangars, custom aprons, helipad, and night lighting (expanded paid Pro edition sold separately).",
+      "coverage": {
+        "scope": "gta-gtha",
+        "area_notes": "Brampton–Caledon Airport (CNC3, Caledon / Peel Region)."
+      },
+      "access": "free-account",
+      "status": "static-snapshot",
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "swarm-assets-games",
+        "added_date": "2026-12-28"
+      },
+      "creators": [
+        "Roman Design"
+      ],
+      "year_published": 2020,
+      "last_updated": "2020-10-28",
+      "related_urls": [
+        {
+          "label": "CNC3 Pro Edition (Paid, Flightsim.to Store)",
+          "url": "https://flightsim.to/store/product/cnc3-brampton-caledon-airport"
+        }
+      ],
+      "tech_stack": [
+        "Blender"
+      ],
+      "key_metrics": "Version 1.3; 106.46 MB; 1K downloads, 5.0/5 across 7 reviews as of Dec 2026.",
+      "tags": [
+        "msfs",
+        "flight-sim",
+        "cnc3",
+        "brampton",
+        "blender"
+      ],
+      "notes": "Requires free Flightsim.to account. Community comments note an older modellib.bgl naming conflict risk; remove Lite if installing Pro.",
+      "collection": "toronto-3d",
+      "collection_name": "Toronto 3D Index",
+      "jurisdiction": "ON",
+      "city": "Toronto",
+      "category_name": "Games, Flight Sims & Virtual Worlds",
+      "dimension": "culture-community"
+    },
+    {
+      "id": "msfs-romandesign-cykz-buttonville",
+      "name": "Roman Design CYKZ Toronto Buttonville Municipal Airport (MSFS)",
+      "category": "games-virtual-worlds",
+      "entry_type": [
+        "flight-sim"
+      ],
+      "url": "https://flightsimulation.romandesign.ca/product/cykz-toronto-buttonville-municipal-airport/",
+      "summary": "Commercial hand-crafted MSFS 2020 scenery preserving Markham's Toronto Buttonville Municipal Airport (CYKZ) with two interior-modeled towers, open hangars, custom aprons, night lighting, and surrounding TTC/GO buses.",
+      "coverage": {
+        "scope": "gta-gtha",
+        "area_notes": "Buttonville Municipal Airport (Markham, north GTA)."
+      },
+      "access": "paid-commercial",
+      "status": "static-snapshot",
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "swarm-assets-games",
+        "added_date": "2026-12-28"
+      },
+      "creators": [
+        "Roman Design"
+      ],
+      "year_published": 2021,
+      "related_urls": [
+        {
+          "label": "Orbx Partner Storefront",
+          "url": "https://orbxdirect.com/partner/roman-design"
+        }
+      ],
+      "key_metrics": "CAD $16.00 direct; 4.86/5 across 35 reviews on Roman Design store.",
+      "tags": [
+        "msfs",
+        "flight-sim",
+        "cykz",
+        "buttonville",
+        "markham",
+        "commercial"
+      ],
+      "notes": "Serves as a digital preservation snapshot of the longtime GTA general aviation airport (control tower previously closed IRL; airport subsequently closed).",
+      "collection": "toronto-3d",
+      "collection_name": "Toronto 3D Index",
+      "jurisdiction": "ON",
+      "city": "Toronto",
+      "category_name": "Games, Flight Sims & Virtual Worlds",
+      "dimension": "culture-community"
+    },
+    {
+      "id": "msfs-romandesign-cyoo-oshawa",
+      "name": "Roman Design CYOO Oshawa Executive Airport (MSFS)",
+      "category": "games-virtual-worlds",
+      "entry_type": [
+        "flight-sim"
+      ],
+      "url": "https://flightsim.to/store/product/cyoo-oshawa-executive-airport",
+      "summary": "Commercial hand-crafted MSFS scenery of Oshawa Executive Airport (CYOO) in the eastern GTA featuring 50+ custom buildings, 4 open interior-modeled hangars, sloped runways, custom PBR pavement, and dynamic parking.",
+      "coverage": {
+        "scope": "gta-gtha",
+        "area_notes": "Oshawa Executive Airport (CYOO, Durham Region / eastern GTA)."
+      },
+      "access": "paid-commercial",
+      "status": "static-snapshot",
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "swarm-assets-games",
+        "added_date": "2026-12-28"
+      },
+      "creators": [
+        "Roman Design"
+      ],
+      "year_published": 2023,
+      "last_updated": "2023-03-16",
+      "key_metrics": "Version 1.3.0; 432 MB disk space; 50+ handcrafted buildings; €16.12 on Flightsim.to Store.",
+      "tags": [
+        "msfs",
+        "flight-sim",
+        "cyoo",
+        "oshawa",
+        "commercial"
+      ],
+      "collection": "toronto-3d",
+      "collection_name": "Toronto 3D Index",
+      "jurisdiction": "ON",
+      "city": "Toronto",
+      "category_name": "Games, Flight Sims & Virtual Worlds",
       "dimension": "culture-community"
     },
     {
@@ -1768,6 +3484,65 @@
       "jurisdiction": "NU",
       "city": "Iqaluit",
       "category_name": "Community Knowledge Apps & Research",
+      "dimension": "culture-community"
+    },
+    {
+      "id": "xplane-skyline-cytz-xp12",
+      "name": "Skyline Simulations CYTZ Billy Bishop & City Pack (X-Plane 12)",
+      "category": "games-virtual-worlds",
+      "entry_type": [
+        "flight-sim"
+      ],
+      "url": "https://store.x-plane.org/CYTZ--Billy-Bishop-Toronto-City-Airport-XP12_p_1785.html",
+      "summary": "Commercial X-Plane 12 airport and downtown scenery package recreating Billy Bishop Toronto City Airport (CYTZ), Toronto Islands, and surrounding OSM-based city buildings with 7 km ultra-high-resolution orthoimagery, PBR materials, and animated radar.",
+      "coverage": {
+        "scope": "waterfront-portlands",
+        "area_notes": "Billy Bishop Airport (CYTZ), Toronto Islands, and adjacent downtown skyline."
+      },
+      "access": "paid-commercial",
+      "status": "static-snapshot",
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "swarm-assets-games",
+        "added_date": "2026-12-28"
+      },
+      "creators": [
+        "Skyline Simulations"
+      ],
+      "year_published": 2023,
+      "last_updated": "2023-07-16",
+      "related_urls": [
+        {
+          "label": "Steam Store (XP12)",
+          "url": "https://store.steampowered.com/app/2970670/XPlane_12_Addon_Skyline_Simulations_Billy_Bishop_Toronto_City_Airport/"
+        },
+        {
+          "label": "Steam Store (XP11)",
+          "url": "https://store.steampowered.com/app/991069/XPlane_11_Addon_Skyline_Simulations_CYTZ_Billy_Bishop_Toronto_City_Airport/"
+        }
+      ],
+      "data_sources": [
+        "OpenStreetMap"
+      ],
+      "key_metrics": "XP12 v1.0; 1.2 GB download; USD $25.55; 7 km custom orthoimagery.",
+      "tags": [
+        "x-plane",
+        "flight-sim",
+        "cytz",
+        "billy-bishop",
+        "commercial"
+      ],
+      "notes": "Compatible with Windows, macOS, and Linux (XP12 only; 45% upgrade discount noted for XP11 owners).",
+      "collection": "toronto-3d",
+      "collection_name": "Toronto 3D Index",
+      "jurisdiction": "ON",
+      "city": "Toronto",
+      "category_name": "Games, Flight Sims & Virtual Worlds",
       "dimension": "culture-community"
     },
     {
@@ -1952,6 +3727,55 @@
       "dimension": "culture-community"
     },
     {
+      "id": "the-well-interactive-scale-models",
+      "name": "The Well — Interactive Illuminated Scale Models & 3D App (Pureblink)",
+      "category": "physical-scale-models",
+      "entry_type": [
+        "physical-model",
+        "digital-twin"
+      ],
+      "url": "https://pureblink.digital/project/the-well-interactive/",
+      "summary": "Award-winning presentation-centre installation built by Pureblink for Tridel's The Well (Front, Spadina & Wellington), pairing two architectural physical scale models with iPad-controlled unit illumination alongside a real-time touchscreen 3D downtown Toronto model.",
+      "coverage": {
+        "scope": "downtown-core",
+        "area_notes": "7.8-acre, 3.1M sq ft mixed-use site at Front St W, Spadina Ave, and Wellington St W plus surrounding downtown context."
+      },
+      "access": "archived-offline",
+      "status": "archived",
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "Pureblink case study page fetched directly confirming dual scale models, integrated unit lighting, real-time 3D app, and 2019–2021 awards."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "swarm-history-path",
+        "added_date": "2026-12-28"
+      },
+      "creators": [
+        "Pureblink",
+        "Tridel"
+      ],
+      "year_published": "2019-2021",
+      "key_metrics": "2 physical scale models with integrated lighting; 2 4K video walls; 7.8-acre / 3.1M sq ft site.",
+      "tags": [
+        "architectural-model",
+        "physical-model",
+        "interactive",
+        "the-well",
+        "unreal-engine",
+        "archived"
+      ],
+      "notes": "Historical sales-centre installation combining physical architectural models with real-time digital unit highlighting; site construction has progressed past presentation-centre phase.",
+      "collection": "toronto-3d",
+      "collection_name": "Toronto 3D Index",
+      "jurisdiction": "ON",
+      "city": "Toronto",
+      "category_name": "Physical Scale Models & Exhibitions",
+      "dimension": "culture-community"
+    },
+    {
       "id": "tinyto-city-hall-model",
       "name": "TinyTO — Toronto City Hall Interactive City Model",
       "category": "physical-scale-models",
@@ -1959,16 +3783,18 @@
         "physical-model"
       ],
       "url": "https://www.toronto.ca/business-economy/partnerships-sponsorships-donations/partner-2/creating-a-new-state-of-the-art-city-model/",
-      "summary": "Physical 1:1250 scale model of downtown Toronto in the City Hall lobby (12 tiles, 4×3 grid, 1.2 m × 1.2 m each), updated with Humber College using the City's 3D Massing dataset into an interactive multimedia exhibit.",
+      "summary": "Physical 1:1250 scale model of downtown Toronto in the City Hall lobby rotunda (originally built in 1989 for the 1991 master plan), updated on 12 removable tiles with Humber College using 3D-printed geometry from the City's 3D Massing dataset plus planned interactive multimedia/AR overlays.",
       "coverage": {
-        "scope": "downtown-core"
+        "scope": "downtown-core",
+        "area_notes": "Bounded roughly by Dufferin St (west), Bloor St (north), Don River valley / west edge of Riverdale (east), and Lake Ontario (south)."
       },
       "access": "in-person-free",
       "status": "active",
       "last_verified": "2026-12-28",
       "verification": {
-        "method": "search-snippet",
-        "confidence": "high"
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "City of Toronto project page, City Hall Virtual Tour page, and Global News Aug 2023 feature fetched directly."
       },
       "provenance": {
         "discovered_via": "open-data-portal",
@@ -1979,7 +3805,18 @@
         "City of Toronto",
         "Humber College Centres of Innovation Network"
       ],
+      "year_published": 1989,
       "last_updated": "2026-09-14",
+      "related_urls": [
+        {
+          "label": "City Hall Virtual Tour & Points of Interest",
+          "url": "https://www.toronto.ca/services-payments/venues-facilities-bookings/booking-city-facilities/city-hall/tours-points-of-interest/"
+        },
+        {
+          "label": "Global News Report on Humber College Updates (2023)",
+          "url": "https://globalnews.ca/news/9874875/humber-college-students-update-toronto-city-hall-scale-model/"
+        }
+      ],
       "data_sources": [
         "City of Toronto 3D Massing"
       ],
@@ -1989,8 +3826,10 @@
         "physical-model",
         "multimedia",
         "exhibition",
-        "tinyto"
+        "tinyto",
+        "3d-printed"
       ],
+      "notes": "Original 1989 model used red thumbtacks to mark post-1989 developments before white 3D-printed tile updates began in 2022 (delayed from 2019 approval by COVID-19).",
       "collection": "toronto-3d",
       "collection_name": "Toronto 3D Index",
       "jurisdiction": "ON",
@@ -2041,6 +3880,65 @@
       "dimension": "culture-community"
     },
     {
+      "id": "toronto-drift-game",
+      "name": "Toronto Drift (Open-World Snowy Toronto Browser Game)",
+      "category": "games-virtual-worlds",
+      "entry_type": [
+        "game-world",
+        "web-app"
+      ],
+      "url": "https://torontodrift.gg/",
+      "summary": "Free solo and multiplayer (up to 8 players) open-world browser driving game set in snowy Toronto, derived from City of Toronto 3D Massing, terrain, and railway surveys—featuring 71 drivable streetcars, GO trains, subways, drivable PATH tunnels, Billy Bishop aircraft, ferries, and food deliveries.",
+      "coverage": {
+        "scope": "downtown-core",
+        "area_notes": "Downtown Toronto, Yonge St, waterfront/Billy Bishop, PATH tunnels, 7 streetcar routes, GO & subway corridors."
+      },
+      "access": "free-open",
+      "status": "beta-wip",
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "swarm-assets-games",
+        "added_date": "2026-12-28"
+      },
+      "creators": [
+        "Toronto Drift (r/aigamedev creator)"
+      ],
+      "year_published": 2026,
+      "last_updated": "2026-12",
+      "related_urls": [
+        {
+          "label": "Reddit Release Post (Dec 2026)",
+          "url": "https://www.reddit.com/r/aigamedev/comments/1yrfjvl/torontodrift_drive_through_a_snowy_11_recreation/"
+        }
+      ],
+      "data_sources": [
+        "City of Toronto 3D Massing & Address Points",
+        "City of Toronto Railway Survey & Pole Inventory",
+        "OpenStreetMap (PATH, subway, trees, harbour, ferry)"
+      ],
+      "key_metrics": "71 streetcars across 7 routes; up to 8-player private multiplayer rooms.",
+      "tags": [
+        "browser-game",
+        "open-world",
+        "3d-massing",
+        "path",
+        "ttc",
+        "multiplayer"
+      ],
+      "notes": "Requires WebGL/JavaScript hardware acceleration; credits Open Government Licence – Toronto and ODbL 1.0. Multiplayer uses peer rooms where players may see each other's IP addresses.",
+      "collection": "toronto-3d",
+      "collection_name": "Toronto 3D Index",
+      "jurisdiction": "ON",
+      "city": "Toronto",
+      "category_name": "Games, Flight Sims & Virtual Worlds",
+      "dimension": "culture-community"
+    },
+    {
       "id": "msfs-toronto-foliage-water-cleanup",
       "name": "Toronto Foliage & Water Clean-Up (MSFS)",
       "category": "games-virtual-worlds",
@@ -2075,6 +3973,111 @@
       "jurisdiction": "ON",
       "city": "Toronto",
       "category_name": "Games, Flight Sims & Virtual Worlds",
+      "dimension": "culture-community"
+    },
+    {
+      "id": "town-of-york-1837-scale-model",
+      "name": "Toronto in 1837 — Physical Scale Model (Toronto's First Post Office)",
+      "category": "physical-scale-models",
+      "entry_type": [
+        "physical-model"
+      ],
+      "url": "https://www.townofyork.com/exhibits",
+      "summary": "Large permanent physical scale model of Toronto as it stood in 1837 (three years after incorporation), commissioned by the Town of York Historical Society and displayed inside Toronto's First Post Office National Historic Site (260 Adelaide St E), paired with a 1995 book and 2025 StoryMap.",
+      "coverage": {
+        "scope": "old-toronto",
+        "area_notes": "1837 Old Town Toronto / St. Lawrence core, early harbourfront, and Taddle Creek; displayed at 260 Adelaide St E."
+      },
+      "access": "in-person-free",
+      "status": "active",
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "Town of York Exhibits page and companion StoryMap fetched directly; plan-your-visit snippet confirms \"Tickets not required. Admission by donation.\""
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "swarm-history-path",
+        "added_date": "2026-12-28"
+      },
+      "creators": [
+        "Town of York Historical Society"
+      ],
+      "related_urls": [
+        {
+          "label": "Virtual Interactive Map (ArcGIS StoryMaps, Jan 2025)",
+          "url": "https://storymaps.arcgis.com/stories/c34c31ca097a40ac80295a8a81c8e800"
+        },
+        {
+          "label": "Plan Your Visit (Admission by Donation)",
+          "url": "https://www.townofyork.com/plan-your-visit"
+        },
+        {
+          "label": "TheBulletin.ca Feature (2011)",
+          "url": "https://thebulletin.ca/torontos-first-post-office-was-a-gift-to-us/"
+        }
+      ],
+      "tags": [
+        "town-of-york",
+        "1837",
+        "physical-model",
+        "miniature",
+        "museum",
+        "heritage"
+      ],
+      "notes": "Tickets are not required (admission by donation; National Historic Site operating year-round 7 days/week). Companion interactive ArcGIS StoryMap is indexed separately in historical-temporal/toronto-1837-model-city-storymap.yaml.",
+      "collection": "toronto-3d",
+      "collection_name": "Toronto 3D Index",
+      "jurisdiction": "ON",
+      "city": "Toronto",
+      "category_name": "Physical Scale Models & Exhibitions",
+      "dimension": "culture-community"
+    },
+    {
+      "id": "block-skyline-toronto-1-4000-kit",
+      "name": "Toronto Skyline 1:4,000 Architectural Model Kit (Block Skyline)",
+      "category": "physical-scale-models",
+      "entry_type": [
+        "physical-model",
+        "3d-print"
+      ],
+      "url": "https://blockskyline.com/product/toronto-city-building-set/",
+      "summary": "Commercial 1:4,000 scale PLA architectural model kit of downtown Toronto featuring modular street/waterfront base tiles and 17 miniature landmarks including CN Tower (13.8 cm), First Canadian Place, Sky Tower, One Bloor West, Aura, Brookfield Place, ROM, Union Station, and Gibraltar Point Lighthouse.",
+      "coverage": {
+        "scope": "downtown-core",
+        "area_notes": "Downtown core, harbourfront, ROM, Billy Bishop Airport terminal, and Gibraltar Point Lighthouse at 1:4,000 scale."
+      },
+      "access": "paid-commercial",
+      "status": "active",
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "Official product page fetched directly confirming 1:4,000 scale, 17 landmark models, PLA material, dimensions, and pricing ($19–$79)."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "swarm-history-path",
+        "added_date": "2026-12-28"
+      },
+      "creators": [
+        "Block Skyline"
+      ],
+      "key_metrics": "1:4,000 scale; 17 landmarks (CN Tower 13.8 cm, First Canadian Place 8.9 cm, Sky Tower 8.7 cm, One Bloor West 8 cm); Basic 7.9×7.9 in, Mini 3.1×3.1 / 3.9×3.9 in; US$19–$79.",
+      "tags": [
+        "architectural-model",
+        "miniature",
+        "skyline",
+        "pla",
+        "commercial-kit"
+      ],
+      "notes": "Commercial physical miniature kit manufactured from corn-derived PLA; includes magnetic (+Mag) and display-case variants.",
+      "collection": "toronto-3d",
+      "collection_name": "Toronto 3D Index",
+      "jurisdiction": "ON",
+      "city": "Toronto",
+      "category_name": "Physical Scale Models & Exhibitions",
       "dimension": "culture-community"
     },
     {
@@ -2121,6 +4124,108 @@
         "prototype",
         "threejs"
       ],
+      "collection": "toronto-3d",
+      "collection_name": "Toronto 3D Index",
+      "jurisdiction": "ON",
+      "city": "Toronto",
+      "category_name": "Games, Flight Sims & Virtual Worlds",
+      "dimension": "culture-community"
+    },
+    {
+      "id": "tsw-cn-oakville-subdivision",
+      "name": "Train Sim World: CN Oakville Subdivision (Hamilton–Oakville)",
+      "category": "games-virtual-worlds",
+      "entry_type": [
+        "game-world",
+        "simulation"
+      ],
+      "url": "https://store.steampowered.com/app/3662350/Train_Sim_World_6_Canadian_National_Oakville_Subdivision_Hamilton_Oakville_Route_AddOn/",
+      "summary": "Official Unreal Engine 4 rail-simulation route recreating 41 km of Canadian National's Oakville Subdivision along Lake Ontario between Hamilton and Oakville (western GTHA commuter corridor), with a popular community pack adding 88 playable GO Transit services.",
+      "coverage": {
+        "scope": "gta-gtha",
+        "area_notes": "41 km (24 mi) CN Oakville Subdivision corridor between Hamilton and Oakville (excludes Union Station)."
+      },
+      "access": "paid-commercial",
+      "status": "active",
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "swarm-assets-games",
+        "added_date": "2026-12-28"
+      },
+      "creators": [
+        "Dovetail Games"
+      ],
+      "year_published": 2020,
+      "last_updated": "2025-08-26",
+      "related_urls": [
+        {
+          "label": "Toronto Commuter 2024 GO Transit Timetable Mod",
+          "url": "https://www.trainsimcommunity.com/mods/c3-train-sim-world/c111-timetables/i4345-toronto-commuter-2024-timetable-enhancement-pack-v13"
+        }
+      ],
+      "tech_stack": [
+        "Unreal Engine 4",
+        "SimuGraph"
+      ],
+      "key_metrics": "41 km route; 2.4 GB download; $24.99 regular price (Steam TSW6 compatibility release).",
+      "tags": [
+        "train-sim-world",
+        "go-transit",
+        "cn-rail",
+        "oakville",
+        "gtha"
+      ],
+      "notes": "Covers western GTHA (Hamilton–Oakville) rather than downtown Toronto. Base game ships CN freight only; community Toronto Commuter 2024 pack adds GO Transit/VIA liveries and timetable.",
+      "collection": "toronto-3d",
+      "collection_name": "Toronto 3D Index",
+      "jurisdiction": "ON",
+      "city": "Toronto",
+      "category_name": "Games, Flight Sims & Virtual Worlds",
+      "dimension": "culture-community"
+    },
+    {
+      "id": "roblox-ttc-bloor-danforth-line",
+      "name": "TTC Bloor-Danforth Line V2.7 (Roblox)",
+      "category": "games-virtual-worlds",
+      "entry_type": [
+        "game-world"
+      ],
+      "url": "https://www.roblox.com/games/2828991257/TTC-Bloor-Danforth-Line-V2-7",
+      "summary": "Community Roblox transit simulator recreating Toronto's TTC Line 2 (Bloor-Danforth), letting players drive T1, TR, and vintage H6 subway trains in multiplayer roleplay servers.",
+      "coverage": {
+        "scope": "neighbourhood-corridor",
+        "area_notes": "TTC Line 2 Bloor-Danforth subway corridor."
+      },
+      "access": "free-account",
+      "status": "active",
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "swarm-assets-games",
+        "added_date": "2026-12-28"
+      },
+      "creators": [
+        "@RyzenNav"
+      ],
+      "last_updated": "2026-01-11",
+      "key_metrics": "1.1M+ visits, 4,261 favorites, server size 32 as of Dec 2026.",
+      "tags": [
+        "roblox",
+        "ttc",
+        "line-2",
+        "subway",
+        "transit-sim"
+      ],
+      "notes": "Requires a free Roblox account; fan-made recreation not affiliated with the TTC.",
       "collection": "toronto-3d",
       "collection_name": "Toronto 3D Index",
       "jurisdiction": "ON",
@@ -2191,6 +4296,63 @@
       "dimension": "culture-community"
     },
     {
+      "id": "tmu-collabex25-waterfront-stories",
+      "name": "Waterfront Stories — TMU CollabEx25 (1:25 Gardiner Scale Models)",
+      "category": "physical-scale-models",
+      "entry_type": [
+        "physical-model"
+      ],
+      "url": "https://www.torontomu.ca/architectural-science/stories-events/2025/01/exhibition--collaborative-exercise-2025/",
+      "summary": "Public architectural exhibition by Toronto Metropolitan University's Department of Architectural Science in partnership with The Bentway Conservancy, presenting 1:25 physical scale models by 160 students reimagining community spaces beneath Toronto's Gardiner Expressway.",
+      "coverage": {
+        "scope": "waterfront-portlands",
+        "area_notes": "Gardiner Expressway underpass corridor near Toronto's waterfront; exhibited at TMU Paul H. Cocker Gallery (325 Church St)."
+      },
+      "access": "archived-offline",
+      "status": "archived",
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "Both the TMU Department of Architectural Science event page and The Bentway Conservancy story (Feb 11, 2025) fetched directly."
+      },
+      "provenance": {
+        "discovered_via": "academic",
+        "added_by": "swarm-history-path",
+        "added_date": "2026-12-28"
+      },
+      "creators": [
+        "Toronto Metropolitan University (Department of Architectural Science)",
+        "The Bentway Conservancy",
+        "Terri Peters",
+        "Yaxin Jiang"
+      ],
+      "year_published": 2025,
+      "last_updated": "2025-02-11",
+      "related_urls": [
+        {
+          "label": "The Bentway — Waterfront Stories Feature",
+          "url": "https://thebentway.ca/stories/waterfront-stories-tmu-collaborative-studio/"
+        }
+      ],
+      "key_metrics": "1:25 physical scale models; 160 undergraduate students across 10 paired cluster themes.",
+      "tags": [
+        "tmu",
+        "bentway",
+        "gardiner-expressway",
+        "physical-model",
+        "exhibition",
+        "architecture"
+      ],
+      "notes": "Completed 2025 public exhibition shown at Paul H. Cocker Gallery (Jan 9–21 and Apr 30–May 1, 2025); indexed as a documented university physical city-model exhibit.",
+      "collection": "toronto-3d",
+      "collection_name": "Toronto 3D Index",
+      "jurisdiction": "ON",
+      "city": "Toronto",
+      "category_name": "Physical Scale Models & Exhibitions",
+      "dimension": "culture-community"
+    },
+    {
       "id": "wpg-weatherchan",
       "name": "wpg-weatherchan — 1990s Winnipeg Cable Weather Channel",
       "category": "culture-community-media",
@@ -2239,6 +4401,145 @@
       "jurisdiction": "MB",
       "city": "Winnipeg",
       "category_name": "Civic Media, Museums & Community Projects",
+      "dimension": "culture-community"
+    },
+    {
+      "id": "xplane-scenery-gateway-cytz",
+      "name": "X-Plane Scenery Gateway: CYTZ Billy Bishop Toronto City",
+      "category": "games-virtual-worlds",
+      "entry_type": [
+        "flight-sim"
+      ],
+      "url": "https://gateway.x-plane.com/airports/CYTZ/show",
+      "summary": "Free community-maintained 3D default airport package for Billy Bishop Toronto City Airport (CYTZ) shipped with X-Plane 12.1.4+ (gates 1–11, GA ramp starts, taxi routes, and APAPI lighting).",
+      "coverage": {
+        "scope": "waterfront-portlands",
+        "area_notes": "Billy Bishop Toronto City Airport (CYTZ) boundary only; excludes downtown buildings."
+      },
+      "access": "free-open",
+      "status": "active",
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "swarm-assets-games",
+        "added_date": "2026-12-28"
+      },
+      "creators": [
+        "FlynBrian",
+        "X-Plane Gateway Contributors"
+      ],
+      "last_updated": "2024-09-19",
+      "key_metrics": "Approved 3D Scenery ID 103762 (WED 2.5.2r1); shipped in X-Plane 12.1.4 through 12.4.4-r2.",
+      "tags": [
+        "x-plane",
+        "flight-sim",
+        "cytz",
+        "billy-bishop",
+        "community"
+      ],
+      "notes": "Airport boundary only (uses default X-Plane library assets); pair with custom packs for detailed CN Tower/downtown scenery.",
+      "collection": "toronto-3d",
+      "collection_name": "Toronto 3D Index",
+      "jurisdiction": "ON",
+      "city": "Toronto",
+      "category_name": "Games, Flight Sims & Virtual Worlds",
+      "dimension": "culture-community"
+    },
+    {
+      "id": "xplane-scenery-gateway-cyyz",
+      "name": "X-Plane Scenery Gateway: CYYZ Toronto Pearson Intl",
+      "category": "games-virtual-worlds",
+      "entry_type": [
+        "flight-sim"
+      ],
+      "url": "https://gateway.x-plane.com/airports/CYYZ/show",
+      "summary": "Free community-maintained 3D default airport package for Toronto Pearson International (CYYZ) hosted on Laminar Research's X-Plane Scenery Gateway, shipped with X-Plane 12.3+ including Bombardier apron, ATC flows, taxi routes, and ground vehicles.",
+      "coverage": {
+        "scope": "landmark-site",
+        "area_notes": "Toronto Pearson International Airport (CYYZ)."
+      },
+      "access": "free-open",
+      "status": "active",
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "swarm-assets-games",
+        "added_date": "2026-12-28"
+      },
+      "creators": [
+        "Julien Coquel (atag5)",
+        "X-Plane Gateway Contributors"
+      ],
+      "last_updated": "2025-07-31",
+      "key_metrics": "Approved 3D Scenery ID 107559 (WED 2.6r2); included in X-Plane 12.3.0 through 12.4.4-r2.",
+      "tags": [
+        "x-plane",
+        "flight-sim",
+        "cyyz",
+        "pearson-airport",
+        "community"
+      ],
+      "notes": "Uses default X-Plane library assets; free download/built into X-Plane Desktop.",
+      "collection": "toronto-3d",
+      "collection_name": "Toronto 3D Index",
+      "jurisdiction": "ON",
+      "city": "Toronto",
+      "category_name": "Games, Flight Sims & Virtual Worlds",
+      "dimension": "culture-community"
+    },
+    {
+      "id": "xplane-scenery-gateway-cyzd",
+      "name": "X-Plane Scenery Gateway: CYZD Downsview Airport (Historical)",
+      "category": "games-virtual-worlds",
+      "entry_type": [
+        "flight-sim"
+      ],
+      "url": "https://gateway.x-plane.com/airports/CYZD/show",
+      "summary": "Free community-authored 3D default airport scenery preserving Toronto's now-closed Downsview Airport (CYZD) and Bombardier factory site inside X-Plane 12.",
+      "coverage": {
+        "scope": "landmark-site",
+        "area_notes": "Former Downsview Airport (43.742, -79.466, North York)."
+      },
+      "access": "free-open",
+      "status": "static-snapshot",
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "swarm-assets-games",
+        "added_date": "2026-12-28"
+      },
+      "creators": [
+        "Julian Lockwood",
+        "goodmaw",
+        "X-Plane Gateway Contributors"
+      ],
+      "last_updated": "2023-08-06",
+      "key_metrics": "Approved 3D Scenery ID 97568 (WED 2.5.2r1); shipped in X-Plane 12.0.8 through 12.4.4-r2.",
+      "tags": [
+        "x-plane",
+        "flight-sim",
+        "cyzd",
+        "downsview",
+        "historical"
+      ],
+      "notes": "Downsview Airport has permanently closed IRL; this Gateway package preserves its pre-redevelopment runway/taxiway footprint.",
+      "collection": "toronto-3d",
+      "collection_name": "Toronto 3D Index",
+      "jurisdiction": "ON",
+      "city": "Toronto",
+      "category_name": "Games, Flight Sims & Virtual Worlds",
       "dimension": "culture-community"
     }
   ]

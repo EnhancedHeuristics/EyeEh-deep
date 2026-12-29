@@ -8,7 +8,7 @@
     "description_en": "Authoritative municipal, provincial, and federal open geospatial layers, LiDAR elevation models, point clouds, photogrammetry, and Gaussian splats.",
     "description_fr": "Couches géospatiales ouvertes officielles, modèles d'élévation LiDAR, nuages de points, photogrammétrie et éclaboussures gaussiennes."
   },
-  "count": 188,
+  "count": 231,
   "collections": [
     "alberta-calgary-edmonton-3d",
     "bc-vancouver-3d",
@@ -390,6 +390,61 @@
       "dimension": "geospatial-maps"
     },
     {
+      "id": "supersplat-uoft-godiva-atrium",
+      "name": "Atrium Godiva, University of Toronto (SuperSplat 3DGS)",
+      "category": "lidar-photogrammetry",
+      "entry_type": [
+        "web-app",
+        "point-cloud"
+      ],
+      "url": "https://superspl.at/scene/d88b3713",
+      "summary": "Public browser-viewable 3D Gaussian Splat of the University of Toronto's Godiva Atrium on SuperSplat, trained with gsplat simple_trainer (bilateral grid enabled) from ~6,400 images aligned in Agisoft Metashape.",
+      "coverage": {
+        "scope": "landmark-site",
+        "area_notes": "Godiva Atrium interior, University of Toronto St. George campus."
+      },
+      "access": "free-open",
+      "status": "static-snapshot",
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "swarm-opendata-geo",
+        "added_date": "2026-12-28"
+      },
+      "creators": [
+        "ichsan2895",
+        "spirulae (raw imagery)",
+        "launchedpix (Metashape alignment)"
+      ],
+      "year_published": 2026,
+      "tech_stack": [
+        "SuperSplat",
+        "PlayCanvas",
+        "gsplat",
+        "Agisoft Metashape",
+        "Nerfstudio"
+      ],
+      "key_metrics": "4.3M published splats (59.62 MB); trained with 6M splats over 60k steps from ~6,400 images (1400×900 px); 571 views.",
+      "tags": [
+        "gaussian-splatting",
+        "3dgs",
+        "supersplat",
+        "uoft",
+        "interior-scan"
+      ],
+      "notes": "Creator notes raw image set and Metashape alignment were shared via community contributors; no explicit download license displayed on the scene page.",
+      "collection": "toronto-3d",
+      "collection_name": "Toronto 3D Index",
+      "jurisdiction": "ON",
+      "city": "Toronto",
+      "category_name": "LiDAR, Point Clouds, Photogrammetry & Splats",
+      "dimension": "geospatial-maps"
+    },
+    {
       "id": "nrcan-automatically-extracted-buildings",
       "name": "Automatically Extracted Buildings",
       "category": "national-geospatial",
@@ -580,6 +635,72 @@
       "jurisdiction": "NB",
       "city": "Fredericton",
       "category_name": "Academic Geomatics & Open-Source Tools",
+      "dimension": "geospatial-maps"
+    },
+    {
+      "id": "boreas-utias-lidar-dataset",
+      "name": "Boreas & Boreas-RT Autonomous Driving LiDAR Datasets (UTIAS)",
+      "category": "lidar-photogrammetry",
+      "entry_type": [
+        "dataset",
+        "point-cloud",
+        "research-paper",
+        "source-code"
+      ],
+      "url": "https://www.boreas.utias.utoronto.ca/",
+      "repo_url": "https://github.com/utiasASRL/pyboreas",
+      "summary": "Multi-season and multi-route autonomous driving datasets from the University of Toronto Institute for Aerospace Studies (ASRL), combining 128-beam Velodyne Alpha-Prime LiDAR, FMCW Doppler LiDAR (Boreas-RT), scanning radar, cameras, and cm-level GNSS/INS along routes in Toronto and beyond.",
+      "coverage": {
+        "scope": "neighbourhood-corridor",
+        "area_notes": "Repeated route near the University of Toronto / GTA (Boreas) plus 9 challenging road routes totalling 643 km (Boreas-RT, 2026)."
+      },
+      "access": "free-open",
+      "status": "active",
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "github-api",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "academic",
+        "added_by": "swarm-opendata-geo",
+        "added_date": "2026-12-28"
+      },
+      "creators": [
+        "University of Toronto Institute for Aerospace Studies — ASRL"
+      ],
+      "year_published": "2022-2026",
+      "last_updated": "2026-12-19",
+      "related_urls": [
+        {
+          "label": "Boreas-RT arXiv Preprint (2602.16870)",
+          "url": "https://arxiv.org/abs/2602.16870"
+        },
+        {
+          "label": "Hugging Face — Voxel51/boreas-multimodal",
+          "url": "https://huggingface.co/datasets/Voxel51/boreas-multimodal"
+        }
+      ],
+      "license": "BSD-3-Clause (pyboreas devkit)",
+      "open_source": true,
+      "tech_stack": [
+        "Python"
+      ],
+      "key_metrics": "Boreas >350 km multi-season driving; Boreas-RT 60 sequences / 643 km across 9 routes; pyboreas has 128 GitHub stars as of Dec 2026.",
+      "tags": [
+        "autonomous-driving",
+        "mobile-lidar",
+        "point-cloud",
+        "uoft",
+        "utias",
+        "benchmark"
+      ],
+      "notes": "License badge applies to the pyboreas devkit repository; check dataset terms on the Boreas portal before redistribution.",
+      "collection": "toronto-3d",
+      "collection_name": "Toronto 3D Index",
+      "jurisdiction": "ON",
+      "city": "Toronto",
+      "category_name": "LiDAR, Point Clouds, Photogrammetry & Splats",
       "dimension": "geospatial-maps"
     },
     {
@@ -1010,6 +1131,71 @@
       "collection_name": "Manitoba & Winnipeg 3D, Geospatial & Heritage Index",
       "jurisdiction": "MB",
       "category_name": "Official & Municipal Open Geospatial Data",
+      "dimension": "geospatial-maps"
+    },
+    {
+      "id": "burlington-3d-building-sets",
+      "name": "City of Burlington Downtown 3D Building Sets (2015 & 2020)",
+      "category": "official-open-data",
+      "entry_type": [
+        "dataset",
+        "mesh-model"
+      ],
+      "url": "https://navburl-burlington.opendata.arcgis.com/pages/data",
+      "summary": "Municipal 3D building datasets for Burlington's downtown growth area (Halton Region, western GTHA): photo-textured 2015 models from oblique aerial imagery (COLLADA and FGDB Multipatch) and untextured 2020 CityEngine/Pictometry/developer models (AutoCAD and FGDB).",
+      "coverage": {
+        "scope": "gta-gtha",
+        "area_notes": "Burlington downtown growth area and surrounding residential zone (western GTHA)."
+      },
+      "access": "free-open",
+      "status": "static-snapshot",
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "swarm-opendata-geo",
+        "added_date": "2026-12-28"
+      },
+      "creators": [
+        "City of Burlington"
+      ],
+      "year_published": "2015-2020",
+      "last_updated": "2020-10-02",
+      "related_urls": [
+        {
+          "label": "2015 COLLADA & FGDB Downloads",
+          "url": "https://opendata.burlington.ca/3D/2015/"
+        },
+        {
+          "label": "2020 AutoCAD Downloads",
+          "url": "https://opendata.burlington.ca/3D/2020/"
+        }
+      ],
+      "formats": [
+        "COLLADA",
+        "FGDB",
+        "Multipatch",
+        "DWG"
+      ],
+      "key_metrics": "2015 COLLADA ZIP 82.8 MB, FGDB ZIP 37.1 MB; 2020 AutoCAD 2013/2018 ZIPs ~62.4–62.5 MB each.",
+      "tags": [
+        "burlington",
+        "halton",
+        "gtha",
+        "3d-buildings",
+        "collada",
+        "multipatch",
+        "cad"
+      ],
+      "notes": "Subject to City of Burlington Open Data Terms of Use (termsofuse.pdf in download directories). Both 2015 and 2020 datasets are large and recommended to be subsetted by area of interest.",
+      "collection": "toronto-3d",
+      "collection_name": "Toronto 3D Index",
+      "jurisdiction": "ON",
+      "city": "Toronto",
+      "category_name": "Official & Open Geospatial Data",
       "dimension": "geospatial-maps"
     },
     {
@@ -1584,6 +1770,97 @@
       "dimension": "geospatial-maps"
     },
     {
+      "id": "hamilton-contour-lines",
+      "name": "City of Hamilton 1-Metre Contour Lines",
+      "category": "official-open-data",
+      "entry_type": [
+        "dataset"
+      ],
+      "url": "https://open.hamilton.ca/datasets/contour-lines",
+      "summary": "Municipal 1-metre interval elevation contour line dataset covering Hamilton (western GTHA) derived from 2017 DTMs, tagging major and minor contours with height in metres.",
+      "coverage": {
+        "scope": "gta-gtha",
+        "area_notes": "City of Hamilton (western GTHA, spanning Niagara Escarpment and Lake Ontario shoreline)."
+      },
+      "access": "free-open",
+      "status": "static-snapshot",
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "swarm-opendata-geo",
+        "added_date": "2026-12-28"
+      },
+      "creators": [
+        "City of Hamilton — Open Hamilton"
+      ],
+      "year_published": 2017,
+      "key_metrics": "221,518 contour line features at 1 m intervals (HEIGHT_IN_METRES and Major/Minor TYPE).",
+      "tags": [
+        "hamilton",
+        "gtha",
+        "contours",
+        "elevation",
+        "topography"
+      ],
+      "notes": "Complements Ontario GeoHub's Hamilton-Niagara 2021 LiDAR DTM/DSM and classified point cloud (660 GB).",
+      "collection": "toronto-3d",
+      "collection_name": "Toronto 3D Index",
+      "jurisdiction": "ON",
+      "city": "Toronto",
+      "category_name": "Official & Open Geospatial Data",
+      "dimension": "geospatial-maps"
+    },
+    {
+      "id": "hamilton-buildings-footprints",
+      "name": "City of Hamilton Building Footprints (with Z-Values)",
+      "category": "official-open-data",
+      "entry_type": [
+        "dataset"
+      ],
+      "url": "https://open.hamilton.ca/datasets/buildings/about",
+      "summary": "Municipal polygon dataset of 214,292 buildings across Hamilton (western GTHA) digitized from aerial photography and including z-values for elevation/height-aware urban modeling.",
+      "coverage": {
+        "scope": "gta-gtha",
+        "area_notes": "City of Hamilton (western end of the GTHA)."
+      },
+      "access": "free-open",
+      "status": "static-snapshot",
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "swarm-opendata-geo",
+        "added_date": "2026-12-28"
+      },
+      "creators": [
+        "City of Hamilton — Open Hamilton"
+      ],
+      "year_published": 2022,
+      "last_updated": "2023-06-15",
+      "key_metrics": "214,292 building footprint records (feature layer info updated Dec 7, 2026).",
+      "tags": [
+        "hamilton",
+        "gtha",
+        "buildings",
+        "footprints",
+        "z-values"
+      ],
+      "notes": "Most residential buildings are digitized as best-fit rectangles; smaller structures such as sheds may be omitted. Portal displays a custom Open Hamilton licence link.",
+      "collection": "toronto-3d",
+      "collection_name": "Toronto 3D Index",
+      "jurisdiction": "ON",
+      "city": "Toronto",
+      "category_name": "Official & Open Geospatial Data",
+      "dimension": "geospatial-maps"
+    },
+    {
       "id": "lethbridge-open-data",
       "name": "City of Lethbridge Open Data Catalogue",
       "category": "official-open-data",
@@ -1786,6 +2063,79 @@
       "collection": "alberta-calgary-edmonton-3d",
       "collection_name": "Alberta, Calgary & Edmonton 3D Index",
       "jurisdiction": "AB",
+      "category_name": "Official & Open Geospatial Data",
+      "dimension": "geospatial-maps"
+    },
+    {
+      "id": "mississauga-3d-massing-lod2",
+      "name": "City of Mississauga LOD2 3D Massing Model Scene",
+      "category": "official-open-data",
+      "entry_type": [
+        "dataset",
+        "web-app",
+        "mesh-model"
+      ],
+      "url": "https://www.arcgis.com/home/item.html?id=6460ae262aad4bf4ba493f5b048d51bb",
+      "summary": "Interactive ArcGIS Web Scene and tiled LOD2 3D building massing model for the City of Mississauga (Peel Region), depicting Proposed (LOD1), Under Construction, Existing, and Demolished structures with roof details updated from 2024 and 2021 LiDAR.",
+      "coverage": {
+        "scope": "gta-gtha",
+        "area_notes": "City of Mississauga (immediately west of Toronto, bordering Etobicoke and Pearson Airport)."
+      },
+      "access": "free-open",
+      "status": "active",
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "swarm-opendata-geo",
+        "added_date": "2026-12-28"
+      },
+      "creators": [
+        "City of Mississauga — Mississauga Data"
+      ],
+      "year_published": 2023,
+      "last_updated": "2026-06-22",
+      "related_urls": [
+        {
+          "label": "Mississauga Open Data 3D Portal Search (Tiles & 3D Contours)",
+          "url": "https://data.mississauga.ca/search?q=3D"
+        },
+        {
+          "label": "LOD2 3D Massing Index Tiles (ArcGIS Online)",
+          "url": "https://www.arcgis.com/home/item.html?id=31010f1289214539b9d175be3ea9694f"
+        },
+        {
+          "label": "Mississauga Open Data Catalogue",
+          "url": "https://www.mississauga.ca/our-organization/data-and-maps/open-data-catalogue/"
+        }
+      ],
+      "formats": [
+        "ArcGIS Web Scene",
+        "SKP",
+        "DWG",
+        "SHP",
+        "FGDB"
+      ],
+      "data_sources": [
+        "Mississauga 2024 and 2021 airborne LiDAR"
+      ],
+      "key_metrics": "10,371 views on ArcGIS Online as of Dec 2026; Scene Layer updated Jun 22, 2026; index tiles updated Feb 2, 2026.",
+      "tags": [
+        "mississauga",
+        "gta",
+        "3d-massing",
+        "lod2",
+        "lidar",
+        "buildings"
+      ],
+      "notes": "Mississauga Open Data also lists 'Contours in 3D' (1 m intervals from 2025 LiDAR, updated Oct 8, 2026) via the 3D portal search link above. Model is illustrative only; roof types are approximated by land use and not for legal/permit use.",
+      "collection": "toronto-3d",
+      "collection_name": "Toronto 3D Index",
+      "jurisdiction": "ON",
+      "city": "Toronto",
       "category_name": "Official & Open Geospatial Data",
       "dimension": "geospatial-maps"
     },
@@ -2430,7 +2780,8 @@
       "last_verified": "2026-12-28",
       "verification": {
         "method": "fetched-page",
-        "confidence": "high"
+        "confidence": "high",
+        "notes": "Re-fetched portal page on 2026-12-28 and compared header markup against 10 other active open.toronto.ca datasets; all displayed 'Retired' in extracted header text despite active refreshes."
       },
       "provenance": {
         "discovered_via": "open-data-portal",
@@ -2442,6 +2793,20 @@
       ],
       "year_published": "2015-2026",
       "last_updated": "2026-12-09",
+      "related_urls": [
+        {
+          "label": "3D Views of the Proposal in Context (City Planning PDF)",
+          "url": "https://www.toronto.ca/wp-content/uploads/2024/11/9840-CityPlanning-3D-Views-of-the-Proposal-in-Context-Report-Graphics-Resources-2024.pdf"
+        },
+        {
+          "label": "Application Support Material Terms of Reference",
+          "url": "https://www.toronto.ca/city-government/planning-development/application-forms-fees/building-toronto-together-a-development-guide/application-support-material-terms-of-reference/"
+        },
+        {
+          "label": "Open Data Portal Retirement Guidance",
+          "url": "https://open.toronto.ca/docs/staff-guidance/step-5-retiring-or-removing-open-data/"
+        }
+      ],
       "license": "Open Government Licence – Toronto",
       "formats": [
         "SHP",
@@ -2449,7 +2814,7 @@
         "SKP",
         "DWG"
       ],
-      "key_metrics": "Annual archives 2016–2026; 2026 Multipatch ZIP 253.9 MB, Shapefile ZIP 166.2 MB.",
+      "key_metrics": "Annual archives 2016–2026 (no 2024 ZIP listed); 2026 Multipatch ZIP 253.9 MB, Shapefile ZIP 166.2 MB; Tile Locator PDF 17.3 MB.",
       "tags": [
         "buildings",
         "massing",
@@ -2458,7 +2823,171 @@
         "cad",
         "sketchup"
       ],
-      "notes": "The portal header displayed a 'Retired' badge as of December 2026 despite hosting a Dec 9, 2026 refresh — contributors should monitor whether City Planning is migrating this dataset to a replacement URL. Not for legal/survey use.",
+      "notes": "Extracted text on open.toronto.ca showed a 'Retired' label next to the title across every active dataset inspected in Dec 2026 (including daily-refreshed Development Applications and Property Boundaries), indicating a portal UI/hidden-badge rendering quirk rather than retirement of 3D Massing. Not for legal or survey use.",
+      "collection": "toronto-3d",
+      "collection_name": "Toronto 3D Index",
+      "jurisdiction": "ON",
+      "city": "Toronto",
+      "category_name": "Official & Open Geospatial Data",
+      "dimension": "geospatial-maps"
+    },
+    {
+      "id": "city-of-toronto-bridge-structures",
+      "name": "City of Toronto Bridge Structures",
+      "category": "official-open-data",
+      "entry_type": [
+        "dataset"
+      ],
+      "url": "https://open.toronto.ca/dataset/bridge-structure/",
+      "summary": "City of Toronto GIS inventory of bridges and culverts (≥3 m span/opening) and the elevated F.G. Gardiner Expressway, covering structures managed by the City, MTO, TTC, Metrolinx, CNR, CPR, and private owners.",
+      "coverage": {
+        "scope": "city-of-toronto"
+      },
+      "access": "free-open",
+      "status": "active",
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "swarm-opendata-geo",
+        "added_date": "2026-12-28"
+      },
+      "creators": [
+        "City of Toronto — Infrastructure & Construction Services"
+      ],
+      "last_updated": "2026-12-01",
+      "license": "Open Government Licence – Toronto",
+      "formats": [
+        "GeoJSON",
+        "CSV",
+        "GeoPackage",
+        "SHP"
+      ],
+      "key_metrics": "1.3 MB download package (WGS84 and MTM10); updated annually after biennial inspection cycles.",
+      "tags": [
+        "bridges",
+        "gardiner",
+        "infrastructure",
+        "municipal",
+        "open-data"
+      ],
+      "notes": "Portal header displays the same 'Retired' label quirk seen across active open.toronto.ca datasets in Dec 2026. Non-City owner inspection data is provided as submitted without City verification.",
+      "collection": "toronto-3d",
+      "collection_name": "Toronto 3D Index",
+      "jurisdiction": "ON",
+      "city": "Toronto",
+      "category_name": "Official & Open Geospatial Data",
+      "dimension": "geospatial-maps"
+    },
+    {
+      "id": "city-of-toronto-development-applications",
+      "name": "City of Toronto Development Applications",
+      "category": "official-open-data",
+      "entry_type": [
+        "dataset"
+      ],
+      "url": "https://open.toronto.ca/dataset/development-applications/",
+      "summary": "Daily-refreshed dataset of open and closed Community Planning applications in Toronto from January 2008 to present, backing the Application Information Centre (AIC) and numerous third-party 3D skyline, housing feasibility, and shadow apps.",
+      "coverage": {
+        "scope": "city-of-toronto"
+      },
+      "access": "free-open",
+      "status": "active",
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "swarm-opendata-geo",
+        "added_date": "2026-12-28"
+      },
+      "creators": [
+        "City of Toronto — Development Review"
+      ],
+      "year_published": 2021,
+      "last_updated": "2026-12-26",
+      "related_urls": [
+        {
+          "label": "Application Information Centre (AIC)",
+          "url": "https://www.toronto.ca/city-government/planning-development/application-information-centre/"
+        },
+        {
+          "label": "Development Pipeline Dashboard",
+          "url": "https://www.toronto.ca/city-government/data-research-maps/research-reports/planning-development/development-pipeline/development-pipeline-dashboard/"
+        }
+      ],
+      "license": "Open Government Licence – Toronto",
+      "formats": [
+        "CSV",
+        "JSON",
+        "XML"
+      ],
+      "key_metrics": "14.2 MB download; refreshed daily.",
+      "tags": [
+        "development-applications",
+        "planning",
+        "housing",
+        "municipal",
+        "open-data"
+      ],
+      "notes": "Portal notes its built-in visualization tool is incompatible with the X,Y coordinates. Portal header displays the same 'Retired' label quirk seen across active open.toronto.ca datasets in Dec 2026.",
+      "collection": "toronto-3d",
+      "collection_name": "Toronto 3D Index",
+      "jurisdiction": "ON",
+      "city": "Toronto",
+      "category_name": "Official & Open Geospatial Data",
+      "dimension": "geospatial-maps"
+    },
+    {
+      "id": "city-of-toronto-property-boundaries",
+      "name": "City of Toronto Property Boundaries",
+      "category": "official-open-data",
+      "entry_type": [
+        "dataset"
+      ],
+      "url": "https://open.toronto.ca/dataset/property-boundaries/",
+      "summary": "Daily-refreshed city-wide GIS parcel polygon dataset covering Common, Condo, Corridor, and Reserve property types across Toronto — core parcel input for 3D zoning, FAR, shadow, and housing feasibility models.",
+      "coverage": {
+        "scope": "city-of-toronto"
+      },
+      "access": "free-open",
+      "status": "active",
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "swarm-opendata-geo",
+        "added_date": "2026-12-28"
+      },
+      "creators": [
+        "City of Toronto — Information & Technology"
+      ],
+      "year_published": 2012,
+      "last_updated": "2026-12-26",
+      "license": "Open Government Licence – Toronto",
+      "formats": [
+        "GeoJSON",
+        "CSV",
+        "GeoPackage",
+        "SHP"
+      ],
+      "key_metrics": "314.6 MB package (WGS84 and MTM10); 49 MB WGS84 GeoJSON ZIP; 57.6 MB WGS84 SHP ZIP; refreshed daily.",
+      "tags": [
+        "parcels",
+        "cadastre",
+        "planning",
+        "backbone-data",
+        "municipal"
+      ],
+      "notes": "For general planning only (not a legal plan of survey); OBJECTID values are not persistent across updates. Portal header displays the same 'Retired' label quirk seen across active open.toronto.ca datasets in Dec 2026.",
       "collection": "toronto-3d",
       "collection_name": "Toronto 3D Index",
       "jurisdiction": "ON",
@@ -2475,7 +3004,7 @@
         "api-tiles"
       ],
       "url": "https://open.toronto.ca/dataset/web-map-services/",
-      "summary": "Municipal web map services providing bare-earth and full-feature 2015 aerial LiDAR hillshades, orthorectified aerial imagery (2005–present), and scanned historic aerial photography from 1931 to 1978.",
+      "summary": "Municipal OGC WMTS services (Web Mercator) providing bare-earth and full-feature 2015 aerial LiDAR hillshades, orthorectified aerial imagery (2005–present), and scanned historic aerial photography from 1931 to 1978.",
       "coverage": {
         "scope": "city-of-toronto"
       },
@@ -2483,7 +3012,7 @@
       "status": "active",
       "last_verified": "2026-12-28",
       "verification": {
-        "method": "search-snippet",
+        "method": "fetched-page",
         "confidence": "high"
       },
       "provenance": {
@@ -2492,14 +3021,15 @@
         "added_date": "2026-12-28"
       },
       "creators": [
-        "City of Toronto"
+        "City of Toronto — Information & Technology"
       ],
       "year_published": "2010-2026",
       "license": "Open Government Licence – Toronto",
       "formats": [
-        "WMS",
+        "WMTS",
         "WEB"
       ],
+      "key_metrics": "Orthoimagery years 2005, 2009, 2011, 2012, 2015–2018, 2020–2022, and current; historic scans 1931, 1939, 1954, 1965, 1978; 2015 bare-earth and full-feature hillshades.",
       "tags": [
         "hillshade",
         "lidar",
@@ -2507,6 +3037,59 @@
         "historic-aerials",
         "elevation"
       ],
+      "notes": "Historic scanned aerial imagery is not rigorously orthorectified and is unsuitable for sub-metre feature collection. Portal header text displays the same 'Retired' label quirk seen across active open.toronto.ca datasets in Dec 2026.",
+      "collection": "toronto-3d",
+      "collection_name": "Toronto 3D Index",
+      "jurisdiction": "ON",
+      "city": "Toronto",
+      "category_name": "Official & Open Geospatial Data",
+      "dimension": "geospatial-maps"
+    },
+    {
+      "id": "city-of-toronto-zoning-by-law",
+      "name": "City of Toronto Zoning By-law 569-2013 Spatial Data",
+      "category": "official-open-data",
+      "entry_type": [
+        "dataset"
+      ],
+      "url": "https://open.toronto.ca/dataset/zoning-by-law/",
+      "summary": "Geospatial layers for Toronto Zoning By-law 569-2013 including Zoning Area polygons plus Height, Lot Coverage, Building Setback, Policy Area/Road, Parking Zone, Rooming House, and Priority Retail Street overlays used for 3D zoning-envelope modeling.",
+      "coverage": {
+        "scope": "city-of-toronto"
+      },
+      "access": "free-open",
+      "status": "active",
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "swarm-opendata-geo",
+        "added_date": "2026-12-28"
+      },
+      "creators": [
+        "City of Toronto — City Planning"
+      ],
+      "last_updated": "2026-11-23",
+      "license": "Open Government Licence – Toronto",
+      "formats": [
+        "GeoJSON",
+        "CSV",
+        "GeoPackage",
+        "SHP",
+        "TXT"
+      ],
+      "key_metrics": "Zoning Area 51.5 MB; Height Overlay 16.5 MB; Lot Coverage Overlay 9.4 MB; Building Setback Overlay 317.4 KB.",
+      "tags": [
+        "zoning",
+        "height-limits",
+        "envelopes",
+        "planning",
+        "municipal"
+      ],
+      "notes": "City warns mapped layers must be interpreted alongside the Zoning By-law text and contain amendments up to June 18, 2023 plus static appealed-section shapefiles. Portal header shows the same 'Retired' label quirk seen across active open.toronto.ca datasets in Dec 2026.",
       "collection": "toronto-3d",
       "collection_name": "Toronto 3D Index",
       "jurisdiction": "ON",
@@ -3045,6 +3628,58 @@
       "dimension": "geospatial-maps"
     },
     {
+      "id": "sketchfab-city-place-schooner",
+      "name": "CityPlace Schooner Remains at Fort York (Sketchfab)",
+      "category": "lidar-photogrammetry",
+      "entry_type": [
+        "mesh-model",
+        "web-app"
+      ],
+      "url": "https://sketchfab.com/3d-models/city-place-schooner-88ce67d26abf460196a4a3b5bb4ce302",
+      "summary": "Archaeological photogrammetry 3D model of 19th-century schooner remains unearthed during CityPlace construction in 2015 and housed at Fort York National Historic Site, produced by Texas A&M University's Nautical Archaeology Program.",
+      "coverage": {
+        "scope": "landmark-site",
+        "area_notes": "Fort York National Historic Site, Toronto (discovered in CityPlace)."
+      },
+      "access": "free-open",
+      "status": "static-snapshot",
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "academic",
+        "added_by": "swarm-opendata-geo",
+        "added_date": "2026-12-28"
+      },
+      "creators": [
+        "Chris Dostal (@dostalc)",
+        "Julia Herbst",
+        "Texas A&M University — Nautical Archaeology Program"
+      ],
+      "year_published": 2018,
+      "last_updated": "2018-08-20",
+      "tech_stack": [
+        "Sketchfab"
+      ],
+      "key_metrics": "1.7M triangles, 958.5k vertices; 1,034 views.",
+      "tags": [
+        "photogrammetry",
+        "archaeology",
+        "fort-york",
+        "heritage",
+        "sketchfab"
+      ],
+      "notes": "Viewable in browser on Sketchfab; no download button or Creative Commons license shown on the fetched page.",
+      "collection": "toronto-3d",
+      "collection_name": "Toronto 3D Index",
+      "jurisdiction": "ON",
+      "city": "Toronto",
+      "category_name": "LiDAR, Point Clouds, Photogrammetry & Splats",
+      "dimension": "geospatial-maps"
+    },
+    {
       "id": "data-mb-geoportal",
       "name": "Data MB — Province of Manitoba Open Geospatial Portal",
       "category": "official-open-data",
@@ -3245,6 +3880,103 @@
       "dimension": "geospatial-maps"
     },
     {
+      "id": "durham-region-building-footprints",
+      "name": "Durham Region Building Footprints",
+      "category": "official-open-data",
+      "entry_type": [
+        "dataset"
+      ],
+      "url": "https://opendata.durham.ca/datasets/building-footprints/about",
+      "summary": "Regional polygon dataset of approximate building footprint outlines across Durham Region (eastern GTA), digitized from aerial photography (created 2017, updated 2020) for regional urban modeling and extrusion.",
+      "coverage": {
+        "scope": "gta-gtha",
+        "area_notes": "Regional Municipality of Durham (eastern GTA)."
+      },
+      "access": "free-open",
+      "status": "static-snapshot",
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "swarm-opendata-geo",
+        "added_date": "2026-12-28"
+      },
+      "creators": [
+        "Regional Municipality of Durham — GIS Services"
+      ],
+      "year_published": "2017-2020",
+      "last_updated": "2020-11-30",
+      "key_metrics": "269,713 building footprint polygon records.",
+      "tags": [
+        "durham",
+        "buildings",
+        "footprints",
+        "gta"
+      ],
+      "notes": "Uses custom municipal open data license linked on portal; footprints do not carry heights on their own and must be paired with elevation/LiDAR or assumptions for 3D extrusion.",
+      "collection": "toronto-3d",
+      "collection_name": "Toronto 3D Index",
+      "jurisdiction": "ON",
+      "city": "Toronto",
+      "category_name": "Official & Open Geospatial Data",
+      "dimension": "geospatial-maps"
+    },
+    {
+      "id": "durham-region-contours-2021",
+      "name": "Durham Region Contours 2021",
+      "category": "official-open-data",
+      "entry_type": [
+        "dataset"
+      ],
+      "url": "https://opendata.durham.ca/datasets/b97dea246de8481c9bfb3eb1b20176ee",
+      "summary": "Polyline ZM 3D elevation contour dataset covering all of Durham Region (Pickering, Ajax, Whitby, Oshawa, Clarington, Uxbridge, Scugog, Brock) immediately east of Toronto, produced by First Base Solutions.",
+      "coverage": {
+        "scope": "gta-gtha",
+        "area_notes": "Regional Municipality of Durham (eastern GTA, bordering Scarborough/Rouge Park)."
+      },
+      "access": "free-open",
+      "status": "static-snapshot",
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "swarm-opendata-geo",
+        "added_date": "2026-12-28"
+      },
+      "creators": [
+        "Regional Municipality of Durham",
+        "First Base Solutions"
+      ],
+      "year_published": 2021,
+      "related_urls": [
+        {
+          "label": "Durham Open Data MapServer",
+          "url": "https://maps.durham.ca/arcgis/rest/services/Open_Data/Durham_OpenData/MapServer"
+        }
+      ],
+      "key_metrics": "413,428 polyline ZM elevation contour features.",
+      "tags": [
+        "durham",
+        "contours",
+        "elevation",
+        "topography",
+        "gta"
+      ],
+      "notes": "Municipal lower-tier 2021 DTMs (Ajax, Pickering, Whitby, Oshawa, Clarington, Brock, Scugog, Uxbridge) are also published via Durham's Open Data MapServer.",
+      "collection": "toronto-3d",
+      "collection_name": "Toronto 3D Index",
+      "jurisdiction": "ON",
+      "city": "Toronto",
+      "category_name": "Official & Open Geospatial Data",
+      "dimension": "geospatial-maps"
+    },
+    {
       "id": "eventsplat-uoft",
       "name": "EventSplat: 3D Gaussian Splatting (U of T TISL)",
       "category": "lidar-photogrammetry",
@@ -3252,16 +3984,17 @@
         "research-paper"
       ],
       "url": "https://tisl.cs.toronto.edu/publications/EventSplat%3A%203D%20Gaussian%20Splatting%20from%20Moving%20Event%20Cameras%20for%20Real-time%20Rendering",
-      "summary": "University of Toronto TISL research publication applying 3D Gaussian Splatting to moving event camera data for real-time novel view synthesis (relevant Toronto 3DGS research baseline).",
+      "summary": "University of Toronto Toronto Intelligent Systems Lab (TISL) CVPR 2025 paper introducing 3D Gaussian Splatting initialized via event-to-video priors and spline pose interpolation for fast-moving event cameras, outperforming event-based NeRFs in visual fidelity and rendering speed.",
       "coverage": {
-        "scope": "landmark-site"
+        "scope": "landmark-site",
+        "area_notes": "Methodological research publication from U of T TISL (not a city-scale Toronto scan)."
       },
       "access": "free-open",
       "status": "research-prototype",
       "last_verified": "2026-12-28",
       "verification": {
-        "method": "search-snippet",
-        "confidence": "medium"
+        "method": "fetched-page",
+        "confidence": "high"
       },
       "provenance": {
         "discovered_via": "academic",
@@ -3269,14 +4002,21 @@
         "added_date": "2026-12-28"
       },
       "creators": [
+        "Toshiya Yura",
+        "Ashkan Mirzaei",
+        "Igor Gilitschenski",
         "University of Toronto — Toronto Intelligent Systems Lab (TISL)"
       ],
+      "year_published": 2025,
+      "last_updated": "2025-02",
       "tags": [
         "gaussian-splatting",
         "event-camera",
         "academic",
-        "uoft"
+        "uoft",
+        "cvpr"
       ],
+      "notes": "Published February 2025 for CVPR. Included as a notable Toronto academic 3DGS research baseline.",
       "collection": "toronto-3d",
       "collection_name": "Toronto 3D Index",
       "jurisdiction": "ON",
@@ -3374,6 +4114,71 @@
       "dimension": "geospatial-maps"
     },
     {
+      "id": "cyark-fort-york-3d",
+      "name": "Fort York National Historic Site 3D Documentation (CyArk)",
+      "category": "lidar-photogrammetry",
+      "entry_type": [
+        "mesh-model",
+        "point-cloud",
+        "web-app"
+      ],
+      "url": "https://www.cyark.org/projects/fort-york-national-historic-site",
+      "demo_url": "https://www.cyark.org/projects/fort-york-national-historic-site/3D-Explorer",
+      "summary": "Heritage 3D documentation of Fort York National Historic Site in downtown Toronto, captured in 2017 by CyArk and Iron Mountain (Canada 150) using terrestrial LiDAR, photogrammetry, and aerial drone photography across eight War of 1812 buildings and earthworks.",
+      "coverage": {
+        "scope": "landmark-site",
+        "area_notes": "Fort York National Historic Site, 250 Fort York Blvd, downtown Toronto."
+      },
+      "access": "free-open",
+      "status": "static-snapshot",
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "swarm-opendata-geo",
+        "added_date": "2026-12-28"
+      },
+      "creators": [
+        "CyArk",
+        "Iron Mountain (Living Legacy Initiative)",
+        "Fort York National Historic Site"
+      ],
+      "year_published": 2017,
+      "related_urls": [
+        {
+          "label": "Project Announcement (Oct 2017)",
+          "url": "https://www.cyark.org/about/iron-mountain-and-cyark-join-forces-to-digitally-preserve-fort-york-for-generations-to-come"
+        },
+        {
+          "label": "CyArk Project Video",
+          "url": "https://www.cyark.org/projects/fort-york-national-historic-site/video"
+        },
+        {
+          "label": "Google Arts & Culture Story (Brick Magazine 3D Model)",
+          "url": "https://artsandculture.google.com/story/fort-york-national-historic-site-canada-cyark/mAXhJDfgARvbLQ?hl=en"
+        }
+      ],
+      "key_metrics": "8 original War of 1812 buildings plus surrounding earthworks documented in 2017.",
+      "tags": [
+        "heritage",
+        "fort-york",
+        "terrestrial-lidar",
+        "photogrammetry",
+        "drone",
+        "laser-scan"
+      ],
+      "notes": "Publicly viewable in browser via CyArk's 3D Explorer; source data is freely available via Open Heritage 3D for education, research, and other non-commercial uses (data helped confirm the location of a historic ammunition magazine).",
+      "collection": "toronto-3d",
+      "collection_name": "Toronto 3D Index",
+      "jurisdiction": "ON",
+      "city": "Toronto",
+      "category_name": "LiDAR, Point Clouds, Photogrammetry & Splats",
+      "dimension": "geospatial-maps"
+    },
+    {
       "id": "foret-ouverte-gouv-qc",
       "name": "Forêt ouverte — Carte interactive LiDAR & écoforestière du Québec",
       "category": "lidar-photogrammetry",
@@ -3463,6 +4268,71 @@
       "jurisdiction": "SK",
       "city": "Regina",
       "category_name": "Provincial & Municipal Geospatial Data",
+      "dimension": "geospatial-maps"
+    },
+    {
+      "id": "geofabrik-osm-ontario",
+      "name": "Geofabrik OpenStreetMap Ontario Extract",
+      "category": "official-open-data",
+      "entry_type": [
+        "dataset"
+      ],
+      "url": "https://download.geofabrik.de/north-america/canada/ontario/index.html",
+      "summary": "Daily-updated bulk OpenStreetMap extracts for Ontario (PBF, Shapefile, and GeoPackage), serving as the standard open backbone for Toronto 3D building extrusions, Simple 3D Buildings rendering, transit networks, and SUMO/Blender imports.",
+      "coverage": {
+        "scope": "ontario-provincial",
+        "area_notes": "Full province of Ontario including Toronto (listed as a Simple 3D Buildings demo area on the OSM Wiki)."
+      },
+      "access": "free-open",
+      "status": "active",
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "swarm-opendata-geo",
+        "added_date": "2026-12-28"
+      },
+      "creators": [
+        "Geofabrik GmbH",
+        "OpenStreetMap Contributors"
+      ],
+      "last_updated": "2026-12-27",
+      "related_urls": [
+        {
+          "label": "OSM Wiki — Simple 3D Buildings",
+          "url": "https://wiki.openstreetmap.org/wiki/Simple_3D_Buildings"
+        },
+        {
+          "label": "OSM Wiki — Simple 3D Buildings Demo Areas (Toronto)",
+          "url": "https://wiki.openstreetmap.org/wiki/Simple_3D_Buildings/Demo_areas"
+        }
+      ],
+      "license": "ODbL 1.0",
+      "formats": [
+        "OSM PBF",
+        "SHP",
+        "GPKG",
+        "GeoJSON",
+        "KML"
+      ],
+      "key_metrics": "ontario-latest.osm.pbf 975 MB; ontario-latest-free.shp.zip 1.9 GB; ontario-latest-free.gpkg.zip 2.0 GB (daily builds).",
+      "tags": [
+        "openstreetmap",
+        "osm",
+        "ontario",
+        "simple-3d-buildings",
+        "backbone-data",
+        "pbf"
+      ],
+      "notes": "Extracts omit usernames, user IDs, and changeset IDs for EU data-protection compliance; historical archives span back to 2014.",
+      "collection": "toronto-3d",
+      "collection_name": "Toronto 3D Index",
+      "jurisdiction": "ON",
+      "city": "Toronto",
+      "category_name": "Official & Open Geospatial Data",
       "dimension": "geospatial-maps"
     },
     {
@@ -3831,6 +4701,81 @@
       "collection_name": "Yukon Open Geospatial & Heritage Index",
       "jurisdiction": "YT",
       "city": "Whitehorse",
+      "category_name": "Official & Open Geospatial Data",
+      "dimension": "geospatial-maps"
+    },
+    {
+      "id": "global-building-atlas-lod1",
+      "name": "GlobalBuildingAtlas (Open Global LoD1 3D Buildings)",
+      "category": "official-open-data",
+      "entry_type": [
+        "dataset",
+        "mesh-model",
+        "research-paper",
+        "source-code"
+      ],
+      "url": "https://huggingface.co/datasets/zhu-xlab/GBA.LoD1",
+      "repo_url": "https://github.com/zhu-xlab/GlobalBuildingAtlas",
+      "summary": "Technical University of Munich (TUM) open global dataset providing 3×3 m building height maps, fused building polygons, and 2.68 billion LoD1 3D building models (ESSD 2025) downloadable by tile via Hugging Face and mediaTUM, including Toronto and the GTA.",
+      "coverage": {
+        "scope": "global-with-toronto",
+        "area_notes": "Global tiled LoD1 coverage including Toronto and surrounding Ontario municipalities."
+      },
+      "access": "free-open",
+      "status": "active",
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "github-api",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "github",
+        "added_by": "swarm-opendata-geo",
+        "added_date": "2026-12-28"
+      },
+      "creators": [
+        "Xiaoxiang Zhu Lab — Technical University of Munich (TUM)"
+      ],
+      "year_published": 2025,
+      "last_updated": "2026-07-06",
+      "related_urls": [
+        {
+          "label": "Hugging Face — GBA.ODbLPolygon",
+          "url": "https://huggingface.co/datasets/zhu-xlab/GBA.ODbLPolygon"
+        },
+        {
+          "label": "mediaTUM — GBA.Height Archive",
+          "url": "https://mediatum.ub.tum.de/1782307"
+        },
+        {
+          "label": "TUM Release Announcement",
+          "url": "https://www.tum.de/en/news-and-events/all-news/press-releases/details/all-the-worlds-buildings-available-as-3d-models-for-the-first-time"
+        }
+      ],
+      "license": "MIT with Commons Clause (code, non-commercial)",
+      "open_source": true,
+      "formats": [
+        "GeoJSON",
+        "GeoTIFF"
+      ],
+      "data_sources": [
+        "Satellite imagery (monocular height estimation)",
+        "ODbL building footprints"
+      ],
+      "key_metrics": "2.68 billion LoD1 3D buildings at 3×3 m height resolution; 2,338 GitHub stars as of Dec 2026.",
+      "tags": [
+        "lod1",
+        "3d-buildings",
+        "building-heights",
+        "global",
+        "academic",
+        "non-commercial"
+      ],
+      "notes": "Code license includes Commons Clause (no commercial use allowed); review linked Terms of Use and source licenses (ODbL vs non-ODbL) before redistributing Toronto tiles.",
+      "collection": "toronto-3d",
+      "collection_name": "Toronto 3D Index",
+      "jurisdiction": "ON",
+      "city": "Toronto",
       "category_name": "Official & Open Geospatial Data",
       "dimension": "geospatial-maps"
     },
@@ -4252,6 +5197,50 @@
       "dimension": "geospatial-maps"
     },
     {
+      "id": "hamilton-city-dem",
+      "name": "Hamilton City DEM (Shaded Relief & Contour Model)",
+      "category": "official-open-data",
+      "entry_type": [
+        "dataset"
+      ],
+      "url": "https://open.hamilton.ca/documents/afd91c591b034aef98701111881f442d",
+      "summary": "Open Hamilton city-wide digital elevation document providing a combined shaded relief and contour model of the City of Hamilton in the western GTHA.",
+      "coverage": {
+        "scope": "gta-gtha",
+        "area_notes": "City of Hamilton (western GTHA)."
+      },
+      "access": "free-open",
+      "status": "static-snapshot",
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "search-snippet",
+        "confidence": "medium",
+        "notes": "ArcGIS Hub document shell loaded on browse without rendering file format, size, or update metadata; description verified via search snippet."
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "swarm-opendata-geo",
+        "added_date": "2026-12-28"
+      },
+      "creators": [
+        "City of Hamilton — Open Hamilton"
+      ],
+      "tags": [
+        "hamilton",
+        "gtha",
+        "dem",
+        "shaded-relief",
+        "elevation"
+      ],
+      "notes": "Open Hamilton's document record does not expose file size/resolution statically; for high-resolution modern LiDAR raster terrain, pair with Ontario GeoHub's Hamilton-Niagara 2021 DTM.",
+      "collection": "toronto-3d",
+      "collection_name": "Toronto 3D Index",
+      "jurisdiction": "ON",
+      "city": "Toronto",
+      "category_name": "Official & Open Geospatial Data",
+      "dimension": "geospatial-maps"
+    },
+    {
       "id": "nrcan-hrdem-canelevation",
       "name": "High Resolution Digital Elevation Model (HRDEM) - CanElevation Series",
       "category": "elevation-lidar",
@@ -4550,6 +5539,112 @@
       "dimension": "geospatial-maps"
     },
     {
+      "id": "supersplat-jeastaman-toronto-profile",
+      "name": "Justin Eastman SuperSplat Collection (Casa Loma & Roundhouse)",
+      "category": "lidar-photogrammetry",
+      "entry_type": [
+        "web-app",
+        "point-cloud"
+      ],
+      "url": "https://superspl.at/user/jeastaman",
+      "summary": "SuperSplat creator profile by Justin Eastman (@jeastaman) hosting public 3D Gaussian Splat captures of Toronto landmarks including Casa Loma (two scenes) and the Roundhouse Train Yard, plus other Southern Ontario sites.",
+      "coverage": {
+        "scope": "landmark-site",
+        "area_notes": "Includes Casa Loma and Roundhouse Train Yard in Toronto, plus Hamilton and Niagara sites."
+      },
+      "access": "free-open",
+      "status": "active",
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "swarm-opendata-geo",
+        "added_date": "2026-12-28"
+      },
+      "creators": [
+        "Justin Eastman (@jeastaman)"
+      ],
+      "tech_stack": [
+        "SuperSplat",
+        "PlayCanvas"
+      ],
+      "key_metrics": "Casa Loma - Toronto Ontario (1K views), Toronto - Casa Loma (198 views), Toronto - RoundHouse Train Yard (234 views).",
+      "tags": [
+        "gaussian-splatting",
+        "3dgs",
+        "supersplat",
+        "casa-loma",
+        "roundhouse",
+        "landmarks"
+      ],
+      "notes": "Individual scene URLs were not returned by search indexing, so this entry links directly to the verified creator gallery profile.",
+      "collection": "toronto-3d",
+      "collection_name": "Toronto 3D Index",
+      "jurisdiction": "ON",
+      "city": "Toronto",
+      "category_name": "LiDAR, Point Clouds, Photogrammetry & Splats",
+      "dimension": "geospatial-maps"
+    },
+    {
+      "id": "kpconv-pytorch-toronto3d",
+      "name": "KPConv-PyTorch Toronto-3D Training Script",
+      "category": "lidar-photogrammetry",
+      "entry_type": [
+        "source-code",
+        "point-cloud"
+      ],
+      "url": "https://github.com/HuguesTHOMAS/KPConv-PyTorch/blob/master/train_Toronto3D.py",
+      "repo_url": "https://github.com/HuguesTHOMAS/KPConv-PyTorch",
+      "summary": "Official PyTorch implementation of Kernel Point Convolution (KPConv) featuring dedicated training and evaluation support for the Toronto-3D mobile LiDAR urban roadway dataset.",
+      "coverage": {
+        "scope": "neighbourhood-corridor"
+      },
+      "access": "free-open",
+      "status": "active",
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "github-api",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "github",
+        "added_by": "swarm-opendata-geo",
+        "added_date": "2026-12-28"
+      },
+      "creators": [
+        "Hugues Thomas"
+      ],
+      "last_updated": "2025-10-17",
+      "license": "MIT",
+      "open_source": true,
+      "tech_stack": [
+        "PyTorch",
+        "Python",
+        "KPConv"
+      ],
+      "data_sources": [
+        "WeikaiTan/Toronto-3D"
+      ],
+      "key_metrics": "898 GitHub stars on parent KPConv-PyTorch repository as of Dec 2026.",
+      "tags": [
+        "mobile-lidar",
+        "kpconv",
+        "pytorch",
+        "semantic-segmentation",
+        "toronto-3d"
+      ],
+      "notes": "Primary URL points directly to train_Toronto3D.py inside the broader KPConv-PyTorch library.",
+      "collection": "toronto-3d",
+      "collection_name": "Toronto 3D Index",
+      "jurisdiction": "ON",
+      "city": "Toronto",
+      "category_name": "LiDAR, Point Clouds, Photogrammetry & Splats",
+      "dimension": "geospatial-maps"
+    },
+    {
       "id": "nrcan-lidar-point-clouds",
       "name": "LiDAR Point Clouds - CanElevation Series",
       "category": "elevation-lidar",
@@ -4764,6 +5859,59 @@
       "dimension": "geospatial-maps"
     },
     {
+      "id": "lsrca-2023-dem-50cm",
+      "name": "LSRCA 2023 Bare-Earth DEM (50 cm, CGVD2013)",
+      "category": "official-open-data",
+      "entry_type": [
+        "dataset"
+      ],
+      "url": "https://lsrca-open-data-camaps.opendata.arcgis.com/documents/87067466588141278e17edcc08b4acb1",
+      "summary": "Lake Simcoe Region Conservation Authority 50 cm resolution bare-earth DEM (CGVD2013) covering the Lake Simcoe watershed in the northern GTA, fusing 2023 York Region LiDAR, OMAFRA 2022 Lake Simcoe, 2023 Kawartha DTM, and 2023 Huron-Georgina Bay LiDAR tiles.",
+      "coverage": {
+        "scope": "gta-gtha",
+        "area_notes": "Lake Simcoe watershed including northern York Region and Durham Region portions of the GTA."
+      },
+      "access": "free-open",
+      "status": "static-snapshot",
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "swarm-opendata-geo",
+        "added_date": "2026-12-28"
+      },
+      "creators": [
+        "Lake Simcoe Region Conservation Authority (LSRCA)"
+      ],
+      "year_published": 2025,
+      "last_updated": "2025-03-17",
+      "data_sources": [
+        "2023 York Region LiDAR",
+        "OMAFRA 2022 Lake Simcoe LiDAR",
+        "2023 Kawartha DTM",
+        "2023 Huron-Georgina Bay LiDAR"
+      ],
+      "key_metrics": "50 cm spatial resolution; 25.89 GB download package; vertical datum CGVD2013.",
+      "tags": [
+        "lsrca",
+        "york-region",
+        "dem",
+        "lidar",
+        "elevation",
+        "gta"
+      ],
+      "notes": "Custom license displayed on portal; check terms before redistribution.",
+      "collection": "toronto-3d",
+      "collection_name": "Toronto 3D Index",
+      "jurisdiction": "ON",
+      "city": "Toronto",
+      "category_name": "Official & Open Geospatial Data",
+      "dimension": "geospatial-maps"
+    },
+    {
       "id": "manitoba-geological-survey",
       "name": "Manitoba Geoscience & Geological Survey Portal",
       "category": "official-open-data",
@@ -4954,6 +6102,56 @@
       "collection_name": "BC & Vancouver 3D Index",
       "jurisdiction": "BC",
       "city": "Vancouver",
+      "category_name": "Official & Open Geospatial Data",
+      "dimension": "geospatial-maps"
+    },
+    {
+      "id": "microsoft-canadian-building-footprints",
+      "name": "Microsoft Canadian Building Footprints",
+      "category": "official-open-data",
+      "entry_type": [
+        "dataset"
+      ],
+      "url": "https://github.com/microsoft/CanadianBuildingFootprints",
+      "summary": "Archived open dataset of 11.84 million AI-extracted building footprint polygons across every Canadian province and territory (including Toronto and the GTA), generated from aerial imagery using a ResNet34 + RefineNet semantic segmentation DNN.",
+      "coverage": {
+        "scope": "ontario-provincial",
+        "area_notes": "All Canadian provinces and territories, including complete coverage across Toronto, the GTA, and Ontario."
+      },
+      "access": "free-open",
+      "status": "archived",
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "github-api",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "github",
+        "added_by": "swarm-opendata-geo",
+        "added_date": "2026-12-28"
+      },
+      "creators": [
+        "Microsoft"
+      ],
+      "year_published": 2019,
+      "last_updated": "2024-11-07",
+      "open_source": true,
+      "formats": [
+        "GeoJSON"
+      ],
+      "key_metrics": "11,842,186 polygons; reported 98.7% precision, 72.3% recall, 0.76 IoU; 203 GitHub stars.",
+      "tags": [
+        "buildings",
+        "footprints",
+        "machine-learning",
+        "canada",
+        "archived"
+      ],
+      "notes": "Repository is archived on GitHub (last pushed Nov 7, 2024; SPDX license reported as NOASSERTION). Succeeded in many workflows by Overture Maps Buildings, which conflates Microsoft ML footprints with OpenStreetMap.",
+      "collection": "toronto-3d",
+      "collection_name": "Toronto 3D Index",
+      "jurisdiction": "ON",
+      "city": "Toronto",
       "category_name": "Official & Open Geospatial Data",
       "dimension": "geospatial-maps"
     },
@@ -5315,6 +6513,52 @@
       "jurisdiction": "QC",
       "city": "Montréal",
       "category_name": "LiDAR, Point Clouds & Canopy Modeling",
+      "dimension": "geospatial-maps"
+    },
+    {
+      "id": "polycam-museum-ttc-station",
+      "name": "Museum TTC Subway Station (Polycam 3D Capture)",
+      "category": "lidar-photogrammetry",
+      "entry_type": [
+        "mesh-model",
+        "web-app"
+      ],
+      "url": "https://poly.cam/capture/BBD9471A-71E6-4846-9709-F69281F52392",
+      "summary": "Publicly indexed Polycam 3D capture of Toronto's Museum TTC subway station, viewable in a WebGPU-capable browser or via the Polycam app.",
+      "coverage": {
+        "scope": "landmark-site",
+        "area_notes": "Museum TTC subway station, Queen's Park, Toronto."
+      },
+      "access": "free-open",
+      "status": "unknown",
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "medium",
+        "notes": "Fetched page confirmed title and WebGPU viewer shell, but full capture metadata (creator, capture type, polygon count, license) did not render in headless non-WebGPU browser."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "swarm-opendata-geo",
+        "added_date": "2026-12-28"
+      },
+      "tech_stack": [
+        "Polycam",
+        "WebGPU"
+      ],
+      "tags": [
+        "polycam",
+        "ttc",
+        "subway",
+        "interior-scan",
+        "webgpu"
+      ],
+      "notes": "Requires a WebGPU-capable browser (or Android 12+ / Polycam app) to view and inspect full capture details.",
+      "collection": "toronto-3d",
+      "collection_name": "Toronto 3D Index",
+      "jurisdiction": "ON",
+      "city": "Toronto",
+      "category_name": "LiDAR, Point Clouds, Photogrammetry & Splats",
       "dimension": "geospatial-maps"
     },
     {
@@ -5972,6 +7216,58 @@
       "dimension": "geospatial-maps"
     },
     {
+      "id": "sketchfab-old-city-hall-foliate-head",
+      "name": "Old Toronto City Hall Foliate Head Point Cloud (Sketchfab)",
+      "category": "lidar-photogrammetry",
+      "entry_type": [
+        "point-cloud",
+        "web-app"
+      ],
+      "url": "https://sketchfab.com/3d-models/foliate-head-pointcloud-old-toronto-city-hall-cc258903722542bca94bda8bac077099",
+      "summary": "Ground-level photogrammetric point cloud of a Romanesque Revival foliate head carving on Old Toronto City Hall (1899), captured with a Lumix FZ200 at 20x optical zoom and processed in Agisoft PhotoScan; winning entry in The Art of the Pointcloud.",
+      "coverage": {
+        "scope": "landmark-site",
+        "area_notes": "Old Toronto City Hall architectural facade detail, downtown Toronto."
+      },
+      "access": "free-open",
+      "status": "static-snapshot",
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "swarm-opendata-geo",
+        "added_date": "2026-12-28"
+      },
+      "creators": [
+        "Kenneth Lymer (@klymer41)"
+      ],
+      "year_published": 2018,
+      "last_updated": "2018-07-10",
+      "tech_stack": [
+        "Agisoft PhotoScan",
+        "Sketchfab"
+      ],
+      "key_metrics": "672.9k vertices (point cloud, 0 triangles); 408 views.",
+      "tags": [
+        "photogrammetry",
+        "point-cloud",
+        "heritage",
+        "architecture",
+        "old-city-hall",
+        "sketchfab"
+      ],
+      "notes": "Viewable in browser on Sketchfab; no download license shown on the fetched page.",
+      "collection": "toronto-3d",
+      "collection_name": "Toronto 3D Index",
+      "jurisdiction": "ON",
+      "city": "Toronto",
+      "category_name": "LiDAR, Point Clouds, Photogrammetry & Splats",
+      "dimension": "geospatial-maps"
+    },
+    {
       "id": "supersplat-olympic-stadium-mtl",
       "name": "Olympic Stadium Montréal — 3D Gaussian Splat",
       "category": "lidar-photogrammetry",
@@ -6028,15 +7324,16 @@
         "point-cloud"
       ],
       "url": "https://geohub.lio.gov.on.ca/maps/mnrf::ontario-classified-point-cloud-lidar-derived/about",
-      "summary": "Provincial classified aerial LiDAR point cloud covering Toronto/GTA and other Ontario regions, forming the primary source data behind Ontario's DTM and DSM elevation products.",
+      "summary": "Provincial classified airborne LiDAR point cloud covering Toronto, the GTA (including the 985 GB GTA 2023 project), and southern/northern Ontario in non-overlapping 1 km × 1 km LAZ tiles, forming the source data behind Ontario's DTM and DSM products.",
       "coverage": {
-        "scope": "ontario-provincial"
+        "scope": "ontario-provincial",
+        "area_notes": "Covers Toronto and the GTA via GTA 2014/2015, Peel/Brampton, Halton/Milton, CLOCA 2018, York-Lake Simcoe 2019, Hamilton-Niagara 2021, and GTA 2023 blocks."
       },
       "access": "free-open",
       "status": "active",
       "last_verified": "2026-12-28",
       "verification": {
-        "method": "search-snippet",
+        "method": "fetched-page",
         "confidence": "high"
       },
       "provenance": {
@@ -6047,15 +7344,33 @@
       "creators": [
         "Government of Ontario — MNRF / Geospatial Ontario"
       ],
+      "year_published": "2019-2026",
       "last_updated": "2026-06-09",
+      "related_urls": [
+        {
+          "label": "Ontario Elevation Mapping Program Hub",
+          "url": "https://geohub.lio.gov.on.ca/pages/ontario-elevation-mapping-program"
+        },
+        {
+          "label": "NRCan CanElevation LiDAR Point Clouds (Bulk Download)",
+          "url": "https://open.canada.ca/data/en/dataset/7069387e-9986-4297-9f55-0288e9676947"
+        }
+      ],
       "license": "Open Government Licence – Ontario",
+      "formats": [
+        "LAZ",
+        "SHP"
+      ],
+      "key_metrics": "1 km × 1 km LAZ tiles; GTA 2023 is 985 GB, Hamilton-Niagara 2021 is 660 GB; minimum classes include Unclassified, Ground, Water, High/Low Noise (some blocks add vegetation/buildings).",
       "tags": [
         "point-cloud",
         "lidar",
         "elevation",
         "ontario",
-        "gta"
+        "gta",
+        "laz"
       ],
+      "notes": "Package sizes: GTA 2014 (57.6 GB), GTA 2015 (63.4 GB), Brampton 2015 (5.9 GB), Peel 2016 (49.2 GB), Milton 2017 (15.3 GB), Halton 2018 (73 GB), CLOCA 2018 (36.2 GB), York-Lake Simcoe 2019 (75 GB), Hamilton-Niagara 2021 (660 GB), GTA 2023 (985 GB). Bulk downloads mirrored via NRCan CanElevation; single tiles via GeoHub pop-ups; unpublished blocks via GEO Support.",
       "collection": "toronto-3d",
       "collection_name": "Toronto 3D Index",
       "jurisdiction": "ON",
@@ -6068,18 +7383,20 @@
       "name": "Ontario Digital Surface Model (LiDAR-Derived)",
       "category": "official-open-data",
       "entry_type": [
-        "dataset"
+        "dataset",
+        "api-tiles"
       ],
       "url": "https://geohub.lio.gov.on.ca/maps/mnrf::ontario-digital-surface-model-lidar-derived/about",
-      "summary": "Provincial raster digital surface model capturing both ground and above-ground features (buildings, canopy, bridges) derived from Ontario's classified aerial LiDAR point clouds.",
+      "summary": "Provincial raster digital surface model capturing both ground and above-ground features (buildings, canopy, bridges) derived from Ontario's classified aerial LiDAR point clouds, including Greater Toronto Area Lidar 2023.",
       "coverage": {
-        "scope": "ontario-provincial"
+        "scope": "ontario-provincial",
+        "area_notes": "Multi-project mosaic covering Toronto and GTA via GTA 2014–18, Greater Toronto Area Lidar 2023, York-Lake Simcoe 2019, CLOCA 2018, and Hamilton-Niagara 2021."
       },
       "access": "free-open",
       "status": "active",
       "last_verified": "2026-12-28",
       "verification": {
-        "method": "search-snippet",
+        "method": "fetched-page",
         "confidence": "high"
       },
       "provenance": {
@@ -6090,15 +7407,33 @@
       "creators": [
         "Government of Ontario — MNRF / Geospatial Ontario"
       ],
+      "year_published": 2020,
       "last_updated": "2026-06-09",
+      "related_urls": [
+        {
+          "label": "ArcGIS ImageServer Endpoint",
+          "url": "https://ws.geoservices.lrc.gov.on.ca/arcgis5/rest/services/Elevation/Ontario_DSM_LidarDerived/ImageServer"
+        },
+        {
+          "label": "Ontario Elevation Mapping Program Hub",
+          "url": "https://geohub.lio.gov.on.ca/pages/ontario-elevation-mapping-program"
+        }
+      ],
       "license": "Open Government Licence – Ontario",
+      "formats": [
+        "Raster",
+        "ArcGIS ImageServer"
+      ],
+      "key_metrics": "1 km × 1 km non-overlapping raster tiles grouped into downloadable packages.",
       "tags": [
         "dsm",
         "surface-model",
         "lidar",
         "elevation",
-        "ontario"
+        "ontario",
+        "gta"
       ],
+      "notes": "Compiled from multiple acquisition projects (2009–2025, including GTA Lidar 2023), so sensor parameters and specifications vary by project area.",
       "collection": "toronto-3d",
       "collection_name": "Toronto 3D Index",
       "jurisdiction": "ON",
@@ -6111,19 +7446,20 @@
       "name": "Ontario Digital Terrain Model (LiDAR-Derived)",
       "category": "official-open-data",
       "entry_type": [
-        "dataset"
+        "dataset",
+        "api-tiles"
       ],
       "url": "https://geohub.lio.gov.on.ca/maps/mnrf::ontario-digital-terrain-model-lidar-derived/about",
-      "summary": "Provincial bare-earth raster terrain model derived from classified aerial LiDAR point clouds, distributed in 1 km × 1 km tiles covering Toronto, the GTA, and southern Ontario.",
+      "summary": "Provincial bare-earth raster terrain model derived from classified aerial LiDAR point clouds, distributed in 1 km × 1 km tiles and via ArcGIS ImageServer covering Toronto, the GTA (including GTA Lidar 2023), and southern Ontario.",
       "coverage": {
         "scope": "ontario-provincial",
-        "area_notes": "Compiled from multiple acquisition projects across Ontario including the GTA."
+        "area_notes": "Compiled from multiple acquisition projects across Ontario including Greater Toronto Area Lidar 2023."
       },
       "access": "free-open",
       "status": "active",
       "last_verified": "2026-12-28",
       "verification": {
-        "method": "search-snippet",
+        "method": "fetched-page",
         "confidence": "high"
       },
       "provenance": {
@@ -6137,19 +7473,37 @@
       "last_updated": "2026-05-25",
       "related_urls": [
         {
+          "label": "ArcGIS ImageServer Endpoint",
+          "url": "https://ws.geoservices.lrc.gov.on.ca/arcgis5/rest/services/Elevation/Ontario_DTM_LidarDerived/ImageServer"
+        },
+        {
           "label": "data.ontario.ca Catalog Record",
           "url": "https://data.ontario.ca/dataset/ontario-digital-terrain-model-lidar-derived"
+        },
+        {
+          "label": "Open Canada Mirror (Direct GTA DTM ZIP Links)",
+          "url": "https://open.canada.ca/data/en/dataset/7c3d7022-2631-45bc-8f6b-f3d51b7779a7"
+        },
+        {
+          "label": "Ontario Elevation Mapping Program Hub",
+          "url": "https://geohub.lio.gov.on.ca/pages/ontario-elevation-mapping-program"
         }
       ],
       "license": "Open Government Licence – Ontario",
+      "formats": [
+        "Raster",
+        "ArcGIS ImageServer"
+      ],
       "key_metrics": "1 km × 1 km non-overlapping raster tiles.",
       "tags": [
         "dtm",
         "terrain",
         "lidar",
         "elevation",
-        "ontario"
+        "ontario",
+        "gta"
       ],
+      "notes": "Specifications, sensors, and acquisition parameters vary by underlying project block.",
       "collection": "toronto-3d",
       "collection_name": "Toronto 3D Index",
       "jurisdiction": "ON",
@@ -6197,6 +7551,184 @@
       "collection_name": "Ottawa-Gatineau & Regional Ontario 3D Index",
       "jurisdiction": "ON",
       "category_name": "Regional Ontario Imagery & Open GIS (Outside Toronto)",
+      "dimension": "geospatial-maps"
+    },
+    {
+      "id": "ontario-elevation-mapping-program",
+      "name": "Ontario Elevation Mapping Program (OEMP) Hub",
+      "category": "official-open-data",
+      "entry_type": [
+        "platform",
+        "web-app",
+        "dataset"
+      ],
+      "url": "https://geohub.lio.gov.on.ca/pages/ontario-elevation-mapping-program",
+      "summary": "Official Geospatial Ontario hub coordinating airborne LiDAR acquisitions across Ontario (including the 2026–2030 acquisition plan), hosting the interactive Ontario Lidar Coverage map, technical standards, and links to DTM, DSM, classified point cloud, and PDEM products.",
+      "coverage": {
+        "scope": "ontario-provincial",
+        "area_notes": "Province-wide coverage tracker including Greater Toronto Area LiDAR projects and completed/proposed feature layers."
+      },
+      "access": "free-open",
+      "status": "active",
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "swarm-opendata-geo",
+        "added_date": "2026-12-28"
+      },
+      "creators": [
+        "Government of Ontario — Ministry of Natural Resources / Geospatial Ontario"
+      ],
+      "related_urls": [
+        {
+          "label": "Ontario Lidar Coverage Web Map",
+          "url": "https://mnrf.maps.arcgis.com/apps/mapviewer/index.html?webmap=6abc980bc01c400dbc0d364ed82c7c81"
+        },
+        {
+          "label": "Completed Lidar Projects FeatureServer",
+          "url": "https://services1.arcgis.com/TJH5KDher0W13Kgo/arcgis/rest/services/Completed_Lidar_Projects_for_Hub_Page_view_layer/FeatureServer"
+        },
+        {
+          "label": "Lidar Project Areas in Progress FeatureServer",
+          "url": "https://services1.arcgis.com/TJH5KDher0W13Kgo/arcgis/rest/services/View_Layer_-_ElevationHubPage_-_Lidar_Project_Areas/FeatureServer"
+        }
+      ],
+      "license": "Open Government Licence – Ontario",
+      "formats": [
+        "ArcGIS FeatureServer",
+        "LAZ",
+        "Raster"
+      ],
+      "key_metrics": "2026–2030 plan targets 15,000 km²/yr (5 cm and 10 cm vertical accuracy; min 8, 16, or 20 pulses/m²).",
+      "tags": [
+        "oemp",
+        "lidar",
+        "elevation",
+        "ontario",
+        "coverage-map",
+        "hub"
+      ],
+      "collection": "toronto-3d",
+      "collection_name": "Toronto 3D Index",
+      "jurisdiction": "ON",
+      "city": "Toronto",
+      "category_name": "Official & Open Geospatial Data",
+      "dimension": "geospatial-maps"
+    },
+    {
+      "id": "ontario-pdem",
+      "name": "Ontario Provincial Digital Elevation Model (PDEM)",
+      "category": "official-open-data",
+      "entry_type": [
+        "dataset",
+        "api-tiles"
+      ],
+      "url": "https://geohub.lio.gov.on.ca/maps/mnrf::provincial-digital-elevation-model-pdem/about",
+      "summary": "Seamless province-wide general-purpose ground elevation DEM compiled from best-available Ontario sources, offered in North and South packages for both CGVD28 and CGVD2013 vertical datums plus an ArcGIS ImageServer web service.",
+      "coverage": {
+        "scope": "ontario-provincial"
+      },
+      "access": "free-open",
+      "status": "active",
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "swarm-opendata-geo",
+        "added_date": "2026-12-28"
+      },
+      "creators": [
+        "Government of Ontario — MNRF / Geospatial Ontario"
+      ],
+      "year_published": 2019,
+      "last_updated": "2023-10-03",
+      "related_urls": [
+        {
+          "label": "ArcGIS ImageServer Endpoint",
+          "url": "https://ws.geoservices.lrc.gov.on.ca/arcgis5/rest/services/Elevation/Ontario_Provincial_DEM/ImageServer"
+        },
+        {
+          "label": "Ontario Elevation Mapping Program Hub",
+          "url": "https://geohub.lio.gov.on.ca/pages/ontario-elevation-mapping-program"
+        }
+      ],
+      "license": "Open Government Licence – Ontario",
+      "formats": [
+        "Raster",
+        "ArcGIS ImageServer"
+      ],
+      "tags": [
+        "pdem",
+        "dem",
+        "elevation",
+        "terrain",
+        "ontario"
+      ],
+      "notes": "Designed as a seamless general-purpose ground model rather than hydrologically conditioned; use Ontario LiDAR DTM for highest-resolution Toronto terrain where available.",
+      "collection": "toronto-3d",
+      "collection_name": "Toronto 3D Index",
+      "jurisdiction": "ON",
+      "city": "Toronto",
+      "category_name": "Official & Open Geospatial Data",
+      "dimension": "geospatial-maps"
+    },
+    {
+      "id": "sketchfab-ontario-science-centre",
+      "name": "Ontario Science Centre 3D Photogrammetry Capture (Shaded.Lenz)",
+      "category": "lidar-photogrammetry",
+      "entry_type": [
+        "mesh-model",
+        "web-app"
+      ],
+      "url": "https://sketchfab.com/3d-models/2021-08-10-ontario-science-centre-mq-cef489f0f37e46a7bca2284514778e72",
+      "summary": "Pre-closure August 2021 Agisoft Metashape 3D photogrammetry capture of Toronto's iconic Ontario Science Centre in Flemingdon Park (along the Don River ravine), published on Sketchfab by Shaded.Lenz / M.Alex Eng.",
+      "coverage": {
+        "scope": "landmark-site",
+        "area_notes": "Ontario Science Centre site, Don Mills Rd & Eglinton Ave E, North York, Toronto."
+      },
+      "access": "free-open",
+      "status": "static-snapshot",
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "swarm-opendata-geo",
+        "added_date": "2026-12-28"
+      },
+      "creators": [
+        "Shaded.Lenz / M.Alex Eng"
+      ],
+      "year_published": 2021,
+      "last_updated": "2021-08-12",
+      "tech_stack": [
+        "Agisoft Metashape",
+        "Sketchfab"
+      ],
+      "key_metrics": "375k triangles, 189.2k vertices; 299 views.",
+      "tags": [
+        "photogrammetry",
+        "metashape",
+        "ontario-science-centre",
+        "architecture",
+        "heritage",
+        "sketchfab"
+      ],
+      "notes": "Viewable in browser on Sketchfab; no download button or Creative Commons license displayed on the fetched page. Captures the museum prior to its subsequent closure.",
+      "collection": "toronto-3d",
+      "collection_name": "Toronto 3D Index",
+      "jurisdiction": "ON",
+      "city": "Toronto",
+      "category_name": "LiDAR, Point Clouds, Photogrammetry & Splats",
       "dimension": "geospatial-maps"
     },
     {
@@ -6665,6 +8197,60 @@
       "dimension": "geospatial-maps"
     },
     {
+      "id": "ormgp-hydrogeological-surfaces",
+      "name": "ORMGP Hydrogeological Surfaces, Conditioned DEM & 3D Cross-Sections",
+      "category": "official-open-data",
+      "entry_type": [
+        "dataset",
+        "web-app",
+        "platform"
+      ],
+      "url": "https://owrc.github.io/interpolants/",
+      "summary": "Oak Ridges Moraine Groundwater Program (ORMGP) open-data hub covering south-central Ontario (including Toronto, Peel, York, and Durham) with a hydrologically corrected 30 m PDEM, 2021 Quaternary and bedrock geological layer surfaces, borehole picks, Clip 'n Ship exports, and interactive subsurface cross-section and 3D groundwater particle-tracking tools.",
+      "coverage": {
+        "scope": "gta-gtha",
+        "area_notes": "South-central Ontario Oak Ridges Moraine jurisdiction including Toronto, Peel, York, and Durham watersheds."
+      },
+      "access": "free-open",
+      "status": "active",
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "swarm-opendata-geo",
+        "added_date": "2026-12-28"
+      },
+      "creators": [
+        "Oak Ridges Moraine Groundwater Program (ORMGP)"
+      ],
+      "year_published": "2021-2022",
+      "data_sources": [
+        "Ontario PDEM (30 m CGVD2013)",
+        "2006 OMNR 10 m DEM v2.0.0",
+        "Ontario Hydro Network (OHN)",
+        "OGS Surficial Geology / SOLRIS v3.0"
+      ],
+      "tags": [
+        "subsurface",
+        "geology",
+        "dem",
+        "hydrogeology",
+        "boreholes",
+        "watersheds",
+        "gta"
+      ],
+      "notes": "One of the few openly documented regional subsurface 3D layer datasets covering Toronto and the GTA; also hosts a Numerical Model Custodianship Program with >100 maintained models for consultants.",
+      "collection": "toronto-3d",
+      "collection_name": "Toronto 3D Index",
+      "jurisdiction": "ON",
+      "city": "Toronto",
+      "category_name": "Official & Open Geospatial Data",
+      "dimension": "geospatial-maps"
+    },
+    {
       "id": "overture-maps-buildings",
       "name": "Overture Maps Foundation - Buildings Theme",
       "category": "national-geospatial",
@@ -6722,6 +8308,115 @@
       "jurisdiction": "CA",
       "city": "",
       "category_name": "National Vector, Building & Base Map Layers",
+      "dimension": "geospatial-maps"
+    },
+    {
+      "id": "peel-region-contours",
+      "name": "Peel Region 1-Metre Contours",
+      "category": "official-open-data",
+      "entry_type": [
+        "dataset"
+      ],
+      "url": "https://data.peelregion.ca/datasets/6e7c10f5977644e286cde550addab89d",
+      "summary": "Peel-wide elevation contour line dataset at 1-metre intervals across Mississauga, Brampton, and Caledon, updated annually on Peel Region's ArcGIS Open Data portal.",
+      "coverage": {
+        "scope": "gta-gtha",
+        "area_notes": "Regional Municipality of Peel (Mississauga, Brampton, Caledon)."
+      },
+      "access": "free-open",
+      "status": "active",
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "swarm-opendata-geo",
+        "added_date": "2026-12-28"
+      },
+      "creators": [
+        "Regional Municipality of Peel"
+      ],
+      "year_published": 2021,
+      "related_urls": [
+        {
+          "label": "Peel Region Open Data Licence v1.0",
+          "url": "https://data.peelregion.ca/pages/license"
+        }
+      ],
+      "license": "Open Data Licence for The Regional Municipality of Peel (Version 1.0)",
+      "key_metrics": "160,493 contour line features at 1 m elevation intervals.",
+      "tags": [
+        "peel",
+        "contours",
+        "elevation",
+        "topography",
+        "gta"
+      ],
+      "notes": "Portal notes downloads may take time to start due to large dataset size.",
+      "collection": "toronto-3d",
+      "collection_name": "Toronto 3D Index",
+      "jurisdiction": "ON",
+      "city": "Toronto",
+      "category_name": "Official & Open Geospatial Data",
+      "dimension": "geospatial-maps"
+    },
+    {
+      "id": "peel-region-dem",
+      "name": "Peel Region Digital Elevation Model (2022)",
+      "category": "official-open-data",
+      "entry_type": [
+        "dataset"
+      ],
+      "url": "https://www.arcgis.com/home/item.html?id=958f033f3bb54e7aa7296c5c925134e2",
+      "summary": "Photogrammetrically derived 1-metre raster DEM covering the Regional Municipality of Peel (Mississauga, Brampton, Caledon), built from Spring 2022 breaklines and a 10 m masspoint grid as a 32-bit float GeoTIFF.",
+      "coverage": {
+        "scope": "gta-gtha",
+        "area_notes": "Regional Municipality of Peel (Mississauga, Brampton, Caledon), bordering Toronto on the west."
+      },
+      "access": "free-open",
+      "status": "static-snapshot",
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "swarm-opendata-geo",
+        "added_date": "2026-12-28"
+      },
+      "creators": [
+        "Regional Municipality of Peel"
+      ],
+      "year_published": 2022,
+      "last_updated": "2025-09-16",
+      "related_urls": [
+        {
+          "label": "Peel Region Open Data Licence v1.0",
+          "url": "https://data.peelregion.ca/pages/license"
+        }
+      ],
+      "license": "Open Data Licence for The Regional Municipality of Peel (Version 1.0)",
+      "formats": [
+        "GeoTIFF"
+      ],
+      "key_metrics": "1 m spatial resolution, ±50 cm horizontal/vertical accuracy, 1.557 GB GeoTIFF (727 downloads).",
+      "tags": [
+        "peel",
+        "mississauga",
+        "brampton",
+        "dem",
+        "elevation",
+        "gta"
+      ],
+      "notes": "NAD83 UTM Zone 17N (EPSG:26917), vertical datum CGVD28 (EPSG:5713). Peel Region notes it does not hold in-house LiDAR and refers users to Ontario GeoHub for LiDAR-derived DTM/DSM/point clouds.",
+      "collection": "toronto-3d",
+      "collection_name": "Toronto 3D Index",
+      "jurisdiction": "ON",
+      "city": "Toronto",
+      "category_name": "Official & Open Geospatial Data",
       "dimension": "geospatial-maps"
     },
     {
@@ -7218,6 +8913,124 @@
       "dimension": "geospatial-maps"
     },
     {
+      "id": "randla-toronto3d-ausmlab",
+      "name": "RandLA-Net for Toronto-3D (York University AUSM Lab)",
+      "category": "lidar-photogrammetry",
+      "entry_type": [
+        "source-code",
+        "point-cloud"
+      ],
+      "url": "https://github.com/ausmlab/RandLA-Toronto3D",
+      "summary": "York University AUSM Lab training and evaluation codebase adapting RandLA-Net to the Toronto-3D mobile LiDAR semantic segmentation benchmark (with preprocessing, training, and L002 evaluation scripts).",
+      "coverage": {
+        "scope": "neighbourhood-corridor"
+      },
+      "access": "free-open",
+      "status": "static-snapshot",
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "github-api",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "github",
+        "added_by": "swarm-opendata-geo",
+        "added_date": "2026-12-28"
+      },
+      "creators": [
+        "AUSM Lab — York University"
+      ],
+      "year_published": 2023,
+      "last_updated": "2023-02-22",
+      "open_source": true,
+      "tech_stack": [
+        "Python",
+        "RandLA-Net"
+      ],
+      "data_sources": [
+        "WeikaiTan/Toronto-3D"
+      ],
+      "key_metrics": "2 GitHub stars as of Dec 2026.",
+      "tags": [
+        "mobile-lidar",
+        "randla-net",
+        "semantic-segmentation",
+        "toronto-3d",
+        "york-university"
+      ],
+      "notes": "No SPDX license detected in GitHub metadata. README notes planned OpenGF support; expects Toronto-3D .ply files under data/Tronto_3D/original_ply/.",
+      "collection": "toronto-3d",
+      "collection_name": "Toronto 3D Index",
+      "jurisdiction": "ON",
+      "city": "Toronto",
+      "category_name": "LiDAR, Point Clouds, Photogrammetry & Splats",
+      "dimension": "geospatial-maps"
+    },
+    {
+      "id": "supersplat-royal-york-lobby",
+      "name": "Royal York Hotel Lobby — Toronto (SuperSplat 3DGS)",
+      "category": "lidar-photogrammetry",
+      "entry_type": [
+        "web-app",
+        "point-cloud"
+      ],
+      "url": "https://superspl.at/scene/3c63c64e",
+      "summary": "High-resolution public 3D Gaussian Splat preview of Toronto's Fairmont Royal York Hotel lobby on SuperSplat, captured with the Megascapes Omnia2 camera array and trained with spirulae-splat.",
+      "coverage": {
+        "scope": "landmark-site",
+        "area_notes": "Fairmont Royal York Hotel lobby, 100 Front Street West, downtown Toronto."
+      },
+      "access": "free-open",
+      "status": "static-snapshot",
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "swarm-opendata-geo",
+        "added_date": "2026-12-28"
+      },
+      "creators": [
+        "Megascapes"
+      ],
+      "year_published": 2026,
+      "last_updated": "2026-12-15",
+      "related_urls": [
+        {
+          "label": "Megascapes Stock Library (Commercial Licensing)",
+          "url": "https://library.getmegascapes.com/"
+        },
+        {
+          "label": "Megascapes SuperSplat Profile",
+          "url": "https://superspl.at/user/megascapes"
+        }
+      ],
+      "tech_stack": [
+        "SuperSplat",
+        "PlayCanvas",
+        "Spirula Studio",
+        "spirulae-splat"
+      ],
+      "key_metrics": "25M splats (656.56 MB).",
+      "tags": [
+        "gaussian-splatting",
+        "3dgs",
+        "supersplat",
+        "royal-york",
+        "downtown",
+        "interior-scan"
+      ],
+      "notes": "Free to inspect in browser on SuperSplat; raw downloads and commercial licensing are offered separately via the Megascapes Library. Large 656 MB scene requires capable GPU/bandwidth.",
+      "collection": "toronto-3d",
+      "collection_name": "Toronto 3D Index",
+      "jurisdiction": "ON",
+      "city": "Toronto",
+      "category_name": "LiDAR, Point Clouds, Photogrammetry & Splats",
+      "dimension": "geospatial-maps"
+    },
+    {
       "id": "saskatchewan-geological-survey",
       "name": "Saskatchewan Geological Survey",
       "category": "provincial-municipal-gis",
@@ -7412,7 +9225,7 @@
         "simulation"
       ],
       "url": "https://open.toronto.ca/dataset/solarto/",
-      "summary": "City of Toronto GIS solar potential map built from aerial LiDAR analysis, factoring in latitude and annual sun path to estimate rooftop PV capacity, costs, savings, and GHG reductions by address.",
+      "summary": "City of Toronto GIS solar potential map built from aerial LiDAR analysis, factoring in latitude and annual sun path to estimate rooftop PV capacity, costs, savings, payback period, and GHG reductions by address.",
       "coverage": {
         "scope": "city-of-toronto"
       },
@@ -7420,7 +9233,7 @@
       "status": "active",
       "last_verified": "2026-12-28",
       "verification": {
-        "method": "search-snippet",
+        "method": "fetched-page",
         "confidence": "high"
       },
       "provenance": {
@@ -7434,9 +9247,16 @@
       "year_published": 2022,
       "last_updated": "2026-11-23",
       "license": "Open Government Licence – Toronto",
+      "formats": [
+        "GeoJSON",
+        "CSV",
+        "GeoPackage",
+        "SHP"
+      ],
       "data_sources": [
         "City of Toronto aerial LiDAR"
       ],
+      "key_metrics": "solarto-map download package is 566 MB (WGS84 and MTM10); refreshed annually.",
       "tags": [
         "solar",
         "lidar",
@@ -7444,6 +9264,56 @@
         "energy",
         "municipal"
       ],
+      "notes": "Solar potential is aggregated at the entire parcel level rather than individual building address, which affects semi-detached, rowhouse, and multi-unit parcels. Portal header text displays the same 'Retired' label quirk observed across active open.toronto.ca datasets in Dec 2026.",
+      "collection": "toronto-3d",
+      "collection_name": "Toronto 3D Index",
+      "jurisdiction": "ON",
+      "city": "Toronto",
+      "category_name": "Official & Open Geospatial Data",
+      "dimension": "geospatial-maps"
+    },
+    {
+      "id": "statcan-open-database-of-buildings",
+      "name": "Statistics Canada Open Database of Buildings (ODB)",
+      "category": "official-open-data",
+      "entry_type": [
+        "dataset"
+      ],
+      "url": "https://www150.statcan.gc.ca/n1/en/catalogue/34260001",
+      "summary": "Centralized federal repository harmonizing municipal, regional, and provincial open building footprint shapefiles across Canada (including Ontario/GTA contributors) under the Open Government Licence – Canada.",
+      "coverage": {
+        "scope": "ontario-provincial",
+        "area_notes": "Canada-wide harmonized building footprints from 7 provinces and 1 territory, including Ontario municipal sources."
+      },
+      "access": "free-open",
+      "status": "active",
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "swarm-opendata-geo",
+        "added_date": "2026-12-28"
+      },
+      "creators": [
+        "Statistics Canada"
+      ],
+      "last_updated": "2025-04-15",
+      "license": "Open Government Licence – Canada",
+      "formats": [
+        "SHP"
+      ],
+      "key_metrics": "Version 2.0 description cites ~4.4 million building footprints; release 2018001 dated Apr 15, 2025.",
+      "tags": [
+        "statcan",
+        "buildings",
+        "footprints",
+        "canada",
+        "open-data"
+      ],
+      "notes": "Catalogue page modified Dec 27, 2026 still cites v2.0 (~4.4M) in its summary text alongside the Apr 15, 2025 release entry. Combine with City of Toronto 3D Massing or LiDAR DSM for height extrusion.",
       "collection": "toronto-3d",
       "collection_name": "Toronto 3D Index",
       "jurisdiction": "ON",
@@ -7660,6 +9530,59 @@
       "dimension": "geospatial-maps"
     },
     {
+      "id": "city-of-toronto-building-outlines",
+      "name": "Topographic Mapping – Building Outlines",
+      "category": "official-open-data",
+      "entry_type": [
+        "dataset"
+      ],
+      "url": "https://open.toronto.ca/dataset/topographic-mapping-building-outlines/",
+      "summary": "City of Toronto polygon layer digitized from high-resolution aerial photography (±30 cm ground accuracy), distinguishing simple buildings (≤3 storeys) from complex multi-tier structures with overlapping roof-elevation polygons and rooftop mechanicals.",
+      "coverage": {
+        "scope": "city-of-toronto"
+      },
+      "access": "free-open",
+      "status": "active",
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "swarm-opendata-geo",
+        "added_date": "2026-12-28"
+      },
+      "creators": [
+        "City of Toronto — Information & Technology"
+      ],
+      "year_published": 2023,
+      "last_updated": "2026-11-23",
+      "license": "Open Government Licence – Toronto",
+      "formats": [
+        "GeoJSON",
+        "CSV",
+        "GeoPackage",
+        "SHP"
+      ],
+      "key_metrics": "414.6 MB package (WGS84 and MTM10); ±30 cm ground accuracy; refreshed quarterly.",
+      "tags": [
+        "buildings",
+        "footprints",
+        "roof",
+        "topography",
+        "municipal",
+        "open-data"
+      ],
+      "notes": "Complex buildings use multiple overlapping polygons representing individual roof elevations, making this useful alongside 3D Massing. Not for legal survey use; portal header shows the same 'Retired' label quirk observed across active open.toronto.ca datasets in Dec 2026.",
+      "collection": "toronto-3d",
+      "collection_name": "Toronto 3D Index",
+      "jurisdiction": "ON",
+      "city": "Toronto",
+      "category_name": "Official & Open Geospatial Data",
+      "dimension": "geospatial-maps"
+    },
+    {
       "id": "city-of-toronto-topographic-trees",
       "name": "Topographic Mapping – Physical Location of Trees",
       "category": "official-open-data",
@@ -7668,7 +9591,7 @@
         "point-cloud"
       ],
       "url": "https://open.toronto.ca/dataset/topographic-mapping-physical-location-of-trees/",
-      "summary": "City of Toronto point layer of physical tree locations automatically extracted from aerial LiDAR using custom open-source workflows, useful for 3D urban forestry and canopy visualization.",
+      "summary": "City of Toronto point layer of physical tree locations automatically extracted from aerial LiDAR using custom open-source workflows, supporting 3D urban forestry and canopy visualization.",
       "coverage": {
         "scope": "city-of-toronto"
       },
@@ -7676,7 +9599,7 @@
       "status": "active",
       "last_verified": "2026-12-28",
       "verification": {
-        "method": "search-snippet",
+        "method": "fetched-page",
         "confidence": "high"
       },
       "provenance": {
@@ -7685,25 +9608,139 @@
         "added_date": "2026-12-28"
       },
       "creators": [
-        "City of Toronto"
+        "City of Toronto — Information & Technology"
       ],
       "year_published": 2019,
+      "last_updated": "2026-08-07",
       "license": "Open Government Licence – Toronto",
-      "data_sources": [
-        "City of Toronto aerial LiDAR"
+      "formats": [
+        "SHP",
+        "XLS"
       ],
+      "data_sources": [
+        "City of Toronto aerial LiDAR",
+        "High-resolution aerial photography"
+      ],
+      "key_metrics": "Tree Point Shapefile 60.9 MB; refreshed quarterly.",
       "tags": [
         "trees",
         "urban-canopy",
         "lidar",
         "topography"
       ],
-      "notes": "Automated LiDAR extraction may omit trees close to tall buildings or in deep urban shadow; for visualization and analysis rather than legal surveys.",
+      "notes": "Automated extraction may omit trees close to tall buildings or in deep shadow; intended for analysis and visualization rather than legal surveys. Portal header text displays the same 'Retired' label quirk seen across active open.toronto.ca datasets in Dec 2026.",
       "collection": "toronto-3d",
       "collection_name": "Toronto 3D Index",
       "jurisdiction": "ON",
       "city": "Toronto",
       "category_name": "Official & Open Geospatial Data",
+      "dimension": "geospatial-maps"
+    },
+    {
+      "id": "city-of-toronto-topographic-poles",
+      "name": "Topographic Mapping – Poles",
+      "category": "official-open-data",
+      "entry_type": [
+        "dataset"
+      ],
+      "url": "https://open.toronto.ca/dataset/topographic-mapping-poles/",
+      "summary": "Planimetric municipal layer of utility, hydro tower, pedestrian light, street light, and traffic signal poles across Toronto (±30 cm ground accuracy), manually digitized from aerial imagery for urban digital twins and streetscape modeling.",
+      "coverage": {
+        "scope": "city-of-toronto"
+      },
+      "access": "free-open",
+      "status": "active",
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "swarm-opendata-geo",
+        "added_date": "2026-12-28"
+      },
+      "creators": [
+        "City of Toronto — Information & Technology"
+      ],
+      "last_updated": "2026-11-23",
+      "license": "Open Government Licence – Toronto",
+      "formats": [
+        "GeoJSON",
+        "CSV",
+        "GeoPackage",
+        "SHP"
+      ],
+      "key_metrics": "115.5 MB combined package (WGS84 and MTM10) plus 7.7 MB WGS84 Shapefile; ±30 cm ground accuracy.",
+      "tags": [
+        "poles",
+        "streetscape",
+        "infrastructure",
+        "topography",
+        "municipal"
+      ],
+      "notes": "Poles adjacent to tall buildings or inside deep shadows may be missing. Portal header shows the same 'Retired' label quirk observed across active open.toronto.ca datasets in Dec 2026.",
+      "collection": "toronto-3d",
+      "collection_name": "Toronto 3D Index",
+      "jurisdiction": "ON",
+      "city": "Toronto",
+      "category_name": "Official & Open Geospatial Data",
+      "dimension": "geospatial-maps"
+    },
+    {
+      "id": "supersplat-toronto-alley-ccby",
+      "name": "Toronto Alley — CC BY 4.0 Gaussian Splat (SuperSplat)",
+      "category": "lidar-photogrammetry",
+      "entry_type": [
+        "web-app",
+        "point-cloud",
+        "dataset"
+      ],
+      "url": "https://superspl.at/scene/df577d63",
+      "summary": "Openly licensed (CC BY 4.0), downloadable 3D Gaussian Splat of a Toronto alleyway reconstructed from 2K video clips using Postshot and RealityScan, hosted on SuperSplat by creator ndb3dgj.",
+      "coverage": {
+        "scope": "neighbourhood-corridor",
+        "area_notes": "Downtown/urban Toronto alleyway (exact street not named)."
+      },
+      "access": "free-open",
+      "status": "static-snapshot",
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "swarm-opendata-geo",
+        "added_date": "2026-12-28"
+      },
+      "creators": [
+        "ndb3dgj"
+      ],
+      "year_published": 2026,
+      "last_updated": "2026-12-07",
+      "license": "CC BY 4.0",
+      "tech_stack": [
+        "SuperSplat",
+        "PlayCanvas",
+        "Postshot",
+        "RealityScan"
+      ],
+      "key_metrics": "2.8M splats (132.1 MB).",
+      "tags": [
+        "gaussian-splatting",
+        "3dgs",
+        "supersplat",
+        "postshot",
+        "realityscan",
+        "downloadable"
+      ],
+      "notes": "One of the few verified Toronto 3DGS scenes explicitly marked downloadable under CC BY 4.0 on SuperSplat.",
+      "collection": "toronto-3d",
+      "collection_name": "Toronto 3D Index",
+      "jurisdiction": "ON",
+      "city": "Toronto",
+      "category_name": "LiDAR, Point Clouds, Photogrammetry & Splats",
       "dimension": "geospatial-maps"
     },
     {
@@ -7723,7 +9760,8 @@
       "last_verified": "2026-12-28",
       "verification": {
         "method": "search-snippet",
-        "confidence": "high"
+        "confidence": "high",
+        "notes": "Portal browse on 2026-12-28 returned an unpopulated JS shell (with the same 'Retired' header label quirk seen across active open.toronto.ca pages); Dec 25, 2026 daily refresh verified via search snippet."
       },
       "provenance": {
         "discovered_via": "open-data-portal",
@@ -7731,9 +9769,10 @@
         "added_date": "2026-12-28"
       },
       "creators": [
-        "City of Toronto"
+        "City of Toronto — Information & Technology"
       ],
       "year_published": "2010-2026",
+      "last_updated": "2026-12-25",
       "license": "Open Government Licence – Toronto",
       "tags": [
         "roads",
@@ -7742,11 +9781,202 @@
         "backbone-data",
         "sumo"
       ],
+      "notes": "Includes unique segment IDs, names, feature codes, address ranges, and threaded historical archives tracking splits and merges.",
       "collection": "toronto-3d",
       "collection_name": "Toronto 3D Index",
       "jurisdiction": "ON",
       "city": "Toronto",
       "category_name": "Official & Open Geospatial Data",
+      "dimension": "geospatial-maps"
+    },
+    {
+      "id": "supersplat-toronto-graffiti-alley-night",
+      "name": "Toronto Graffiti Alley Night (SuperSplat 3DGS)",
+      "category": "lidar-photogrammetry",
+      "entry_type": [
+        "web-app",
+        "point-cloud"
+      ],
+      "url": "https://superspl.at/scene/daefd129",
+      "summary": "Nighttime 3D Gaussian Splat of Toronto's Graffiti Alley published by Megascapes on SuperSplat, captured with the Omnia2 camera array and trained using spirulae-splat.",
+      "coverage": {
+        "scope": "neighbourhood-corridor",
+        "area_notes": "Graffiti Alley (south of Queen Street West), downtown Toronto."
+      },
+      "access": "free-open",
+      "status": "static-snapshot",
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "swarm-opendata-geo",
+        "added_date": "2026-12-28"
+      },
+      "creators": [
+        "Megascapes"
+      ],
+      "year_published": 2026,
+      "last_updated": "2026-03-17",
+      "related_urls": [
+        {
+          "label": "Megascapes Stock Library (Commercial Licensing)",
+          "url": "https://library.getmegascapes.com/"
+        },
+        {
+          "label": "Megascapes SuperSplat Profile",
+          "url": "https://superspl.at/user/megascapes"
+        }
+      ],
+      "tech_stack": [
+        "SuperSplat",
+        "PlayCanvas",
+        "Spirula Studio",
+        "spirulae-splat"
+      ],
+      "key_metrics": "6M splats (78.91 MB); 1.3K views.",
+      "tags": [
+        "gaussian-splatting",
+        "3dgs",
+        "supersplat",
+        "graffiti-alley",
+        "night"
+      ],
+      "notes": "Free browser preview on SuperSplat; commercial downloads offered via Megascapes Library.",
+      "collection": "toronto-3d",
+      "collection_name": "Toronto 3D Index",
+      "jurisdiction": "ON",
+      "city": "Toronto",
+      "category_name": "LiDAR, Point Clouds, Photogrammetry & Splats",
+      "dimension": "geospatial-maps"
+    },
+    {
+      "id": "supersplat-toronto-graffiti-alley-v2",
+      "name": "Toronto Graffiti Alley v2 (SuperSplat 3DGS)",
+      "category": "lidar-photogrammetry",
+      "entry_type": [
+        "web-app",
+        "point-cloud"
+      ],
+      "url": "https://superspl.at/scene/0bc3bf7b",
+      "summary": "High-density public 3D Gaussian Splat of Toronto's Graffiti Alley (Rush Lane) published by Megascapes on SuperSplat, captured with the Omnia2 camera array and trained using spirulae-splat.",
+      "coverage": {
+        "scope": "neighbourhood-corridor",
+        "area_notes": "Graffiti Alley (south of Queen Street West), downtown Toronto."
+      },
+      "access": "free-open",
+      "status": "static-snapshot",
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "swarm-opendata-geo",
+        "added_date": "2026-12-28"
+      },
+      "creators": [
+        "Megascapes"
+      ],
+      "year_published": 2026,
+      "last_updated": "2026-08-05",
+      "related_urls": [
+        {
+          "label": "Megascapes Stock Library (Commercial Licensing)",
+          "url": "https://library.getmegascapes.com/"
+        },
+        {
+          "label": "Megascapes SuperSplat Profile",
+          "url": "https://superspl.at/user/megascapes"
+        }
+      ],
+      "tech_stack": [
+        "SuperSplat",
+        "PlayCanvas",
+        "Spirula Studio",
+        "spirulae-splat"
+      ],
+      "key_metrics": "15M splats (196.83 MB); 471 views.",
+      "tags": [
+        "gaussian-splatting",
+        "3dgs",
+        "supersplat",
+        "graffiti-alley",
+        "streetscape"
+      ],
+      "notes": "Free browser preview on SuperSplat; commercial downloads handled separately via Megascapes Library.",
+      "collection": "toronto-3d",
+      "collection_name": "Toronto 3D Index",
+      "jurisdiction": "ON",
+      "city": "Toronto",
+      "category_name": "LiDAR, Point Clouds, Photogrammetry & Splats",
+      "dimension": "geospatial-maps"
+    },
+    {
+      "id": "supersplat-toronto-subway-platform",
+      "name": "Toronto Subway Platform (SuperSplat 3DGS)",
+      "category": "lidar-photogrammetry",
+      "entry_type": [
+        "web-app",
+        "point-cloud"
+      ],
+      "url": "https://superspl.at/scene/b039ad17",
+      "summary": "Public 3D Gaussian Splat of a Toronto subway platform published by Megascapes on SuperSplat, captured with the Omnia2 camera array and trained with spirulae-splat.",
+      "coverage": {
+        "scope": "landmark-site",
+        "area_notes": "Unidentified TTC subway station platform in Toronto."
+      },
+      "access": "free-open",
+      "status": "static-snapshot",
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "swarm-opendata-geo",
+        "added_date": "2026-12-28"
+      },
+      "creators": [
+        "Megascapes"
+      ],
+      "year_published": 2026,
+      "last_updated": "2026-11-27",
+      "related_urls": [
+        {
+          "label": "Megascapes Stock Library (Commercial Licensing)",
+          "url": "https://library.getmegascapes.com/"
+        },
+        {
+          "label": "Megascapes SuperSplat Profile",
+          "url": "https://superspl.at/user/megascapes"
+        }
+      ],
+      "tech_stack": [
+        "SuperSplat",
+        "PlayCanvas",
+        "Spirula Studio",
+        "spirulae-splat"
+      ],
+      "key_metrics": "8M splats (182.07 MB); 81 views.",
+      "tags": [
+        "gaussian-splatting",
+        "3dgs",
+        "supersplat",
+        "ttc",
+        "subway",
+        "transit"
+      ],
+      "notes": "Specific station name is not stated on the SuperSplat listing. Free to view in browser; commercial licensing offered via Megascapes Library.",
+      "collection": "toronto-3d",
+      "collection_name": "Toronto 3D Index",
+      "jurisdiction": "ON",
+      "city": "Toronto",
+      "category_name": "LiDAR, Point Clouds, Photogrammetry & Splats",
       "dimension": "geospatial-maps"
     },
     {
@@ -7853,9 +10083,10 @@
         "research-paper"
       ],
       "url": "https://github.com/WeikaiTan/Toronto-3D",
-      "summary": "Widely cited large-scale urban roadway mobile LiDAR point cloud dataset collected in Toronto for 3D semantic segmentation benchmarks, with multiple downstream PyTorch/RandLA-Net/ConvPoint/powerline detection projects.",
+      "summary": "Widely cited large-scale urban roadway mobile LiDAR point cloud dataset collected in Toronto for 3D semantic segmentation benchmarks, covering ~1 km of road (~78.3M points, 8 labeled classes, 10 attributes) with multiple downstream ML pipelines.",
       "coverage": {
-        "scope": "neighbourhood-corridor"
+        "scope": "neighbourhood-corridor",
+        "area_notes": "Approximately 1 km roadway corridor in Toronto near 43.726, -79.417."
       },
       "access": "academic-request",
       "status": "active",
@@ -7874,8 +10105,18 @@
       ],
       "year_published": 2020,
       "last_updated": "2025-10-30",
+      "related_urls": [
+        {
+          "label": "CVPRW 2020 Paper (CVF Open Access)",
+          "url": "https://openaccess.thecvf.com/content_CVPRW_2020/html/w11/Tan_Toronto-3D_A_Large-Scale_Mobile_LiDAR_Dataset_for_Semantic_Segmentation_of_CVPRW_2020_paper.html"
+        },
+        {
+          "label": "arXiv Preprint (2003.08284)",
+          "url": "https://arxiv.org/abs/2003.08284"
+        }
+      ],
       "open_source": true,
-      "key_metrics": "306 GitHub stars as of Dec 2026.",
+      "key_metrics": "~78.3 million points across ~1 km of road, 8 object classes, 10 attributes; 306 GitHub stars as of Dec 2026.",
       "tags": [
         "mobile-lidar",
         "point-cloud",
@@ -8154,7 +10395,7 @@
         "web-app"
       ],
       "url": "https://trca-camaps.opendata.arcgis.com/",
-      "summary": "Toronto and Region Conservation Authority ArcGIS Hub providing regulatory flood lines, floodplain mapping, elevation, and natural feature layers across Toronto's watersheds (Don, Humber, Rouge, etc.).",
+      "summary": "Toronto and Region Conservation Authority ArcGIS Hub providing floodplain mapping, regulatory lines, elevation, storm-event, watershed reporting, and natural feature layers across Toronto-area watersheds (Don, Humber, Etobicoke Creek, Carruthers Creek, etc.).",
       "coverage": {
         "scope": "gta-gtha"
       },
@@ -8162,7 +10403,7 @@
       "status": "active",
       "last_verified": "2026-12-28",
       "verification": {
-        "method": "search-snippet",
+        "method": "fetched-page",
         "confidence": "high"
       },
       "provenance": {
@@ -8181,6 +10422,10 @@
         {
           "label": "Lower Humber 2D Modelling PDF",
           "url": "https://trcaca.s3.ca-central-1.amazonaws.com/app/uploads/2023/01/17140707/Lower-Humber-2D-Modelling_8_13-MB.pdf"
+        },
+        {
+          "label": "Toronto-Tagged Datasets Search",
+          "url": "https://trca-camaps.opendata.arcgis.com/search?collection=dataset&tags=toronto"
         }
       ],
       "tags": [
@@ -8329,6 +10574,125 @@
       "dimension": "geospatial-maps"
     },
     {
+      "id": "uoft-daniels-faculty-lidar",
+      "name": "University of Toronto Daniels Faculty LiDAR Dataset",
+      "category": "lidar-photogrammetry",
+      "entry_type": [
+        "dataset",
+        "point-cloud"
+      ],
+      "url": "https://borealisdata.ca/dataset.xhtml?persistentId=doi:10.5683/SP3/XNN0M2",
+      "summary": "Publicly downloadable mobile and drone-mounted LiDAR point cloud dataset of the University of Toronto's Daniels Building (1 Spadina Crescent), captured during a May 2021 demonstration by Sky Analytics Inc. and archived on Borealis / U of T Map & Data Library Dataverse.",
+      "coverage": {
+        "scope": "landmark-site",
+        "area_notes": "1 Spadina Crescent, University of Toronto (bbox -79.403 to -79.398, 43.658 to 43.661)."
+      },
+      "access": "free-open",
+      "status": "static-snapshot",
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "academic",
+        "added_by": "swarm-opendata-geo",
+        "added_date": "2026-12-28"
+      },
+      "creators": [
+        "Sky Analytics Inc.",
+        "University of Toronto — Map & Data Library / Daniels Faculty"
+      ],
+      "year_published": 2021,
+      "last_updated": "2021-08-30",
+      "license": "CC BY-NC 4.0",
+      "formats": [
+        "LAS",
+        "PRJ"
+      ],
+      "key_metrics": "4 public files (2.1 GB total) — Mobile_scan.las (1.3 GB) + classified UAV_Calibrated LAS (850.3 MB) in NAD83 UTM Zone 17N; 334 downloads.",
+      "tags": [
+        "lidar",
+        "point-cloud",
+        "uoft",
+        "uav",
+        "mobile-lidar",
+        "borealis"
+      ],
+      "notes": "Non-commercial Creative Commons license (CC BY-NC 4.0). Captured May 1, 2021.",
+      "collection": "toronto-3d",
+      "collection_name": "Toronto 3D Index",
+      "jurisdiction": "ON",
+      "city": "Toronto",
+      "category_name": "LiDAR, Point Clouds, Photogrammetry & Splats",
+      "dimension": "geospatial-maps"
+    },
+    {
+      "id": "utin3d-indoor-lidar",
+      "name": "UTIn3D — University of Toronto Indoor 3D LiDAR Dataset",
+      "category": "lidar-photogrammetry",
+      "entry_type": [
+        "dataset",
+        "point-cloud",
+        "research-paper",
+        "source-code"
+      ],
+      "url": "https://github.com/utiasASRL/UTIn3D",
+      "summary": "Indoor robotics 3D LiDAR navigation dataset from the University of Toronto Institute for Aerospace Studies (UTIAS ASRL, ICRA 2022), providing LiDAR frames captured in crowded indoor environments, PointMap ICP localization, and automated dynamic-scene labels.",
+      "coverage": {
+        "scope": "landmark-site",
+        "area_notes": "Crowded indoor building environments collected by UTIAS ASRL in Toronto."
+      },
+      "access": "free-open",
+      "status": "static-snapshot",
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "github-api",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "github",
+        "added_by": "swarm-opendata-geo",
+        "added_date": "2026-12-28"
+      },
+      "creators": [
+        "Hugues Thomas",
+        "Matthieu Gallet de Saint Aurin",
+        "Jian Zhang",
+        "Timothy D. Barfoot",
+        "University of Toronto Institute for Aerospace Studies — ASRL"
+      ],
+      "year_published": 2022,
+      "last_updated": "2022-07-18",
+      "related_urls": [
+        {
+          "label": "arXiv Preprint (2108.10585)",
+          "url": "https://arxiv.org/pdf/2108.10585.pdf"
+        }
+      ],
+      "license": "MIT",
+      "open_source": true,
+      "tech_stack": [
+        "Python"
+      ],
+      "key_metrics": "UTIn3D_A (~122 GB compressed / ~340 GB uncompressed) and UTIn3D_H (~93 GB / ~243 GB); 6 GitHub stars as of Dec 2026.",
+      "tags": [
+        "indoor-lidar",
+        "point-cloud",
+        "robotics",
+        "uoft",
+        "utias",
+        "benchmark"
+      ],
+      "notes": "Dataset archives are hosted on Google Drive with a Python gdown download script in Scripts/download.py.",
+      "collection": "toronto-3d",
+      "collection_name": "Toronto 3D Index",
+      "jurisdiction": "ON",
+      "city": "Toronto",
+      "category_name": "LiDAR, Point Clouds, Photogrammetry & Splats",
+      "dimension": "geospatial-maps"
+    },
+    {
       "id": "vancouver-lidar-downloader",
       "name": "Vancouver LiDAR Downloader",
       "category": "lidar-photogrammetry",
@@ -8376,6 +10740,60 @@
       "jurisdiction": "BC",
       "city": "Vancouver",
       "category_name": "LiDAR Tooling, Point Clouds & Research",
+      "dimension": "geospatial-maps"
+    },
+    {
+      "id": "sketchfab-victoria-college-entrance",
+      "name": "Victoria College Main Entrance Scan (U of T / Scaniverse)",
+      "category": "lidar-photogrammetry",
+      "entry_type": [
+        "mesh-model",
+        "web-app"
+      ],
+      "url": "https://sketchfab.com/3d-models/victoria-college-main-entrance-0636f478befb431bae3a9cce265059d5",
+      "summary": "Downloadable CC Attribution 3D LiDAR/photogrammetry scan of the main entrance to Victoria College at the University of Toronto, captured with an iPhone 13 Pro and Scaniverse by UTSC DPES for an urban heritage geoscience trail.",
+      "coverage": {
+        "scope": "landmark-site",
+        "area_notes": "Victoria College, 91 Charles Street West, University of Toronto."
+      },
+      "access": "free-account",
+      "status": "static-snapshot",
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "swarm-opendata-geo",
+        "added_date": "2026-12-28"
+      },
+      "creators": [
+        "UTSC Department of Physical & Environmental Sciences (@Daxberger)"
+      ],
+      "year_published": 2023,
+      "last_updated": "2023-02-04",
+      "license": "CC BY",
+      "tech_stack": [
+        "Scaniverse",
+        "Blender",
+        "Sketchfab"
+      ],
+      "key_metrics": "116.8k triangles, 61.5k vertices; 43 downloads, 67 views.",
+      "tags": [
+        "scaniverse",
+        "lidar",
+        "photogrammetry",
+        "uoft",
+        "heritage",
+        "sketchfab"
+      ],
+      "notes": "Free browser preview; Sketchfab downloads typically require a free account.",
+      "collection": "toronto-3d",
+      "collection_name": "Toronto 3D Index",
+      "jurisdiction": "ON",
+      "city": "Toronto",
+      "category_name": "LiDAR, Point Clouds, Photogrammetry & Splats",
       "dimension": "geospatial-maps"
     },
     {
@@ -9126,6 +11544,147 @@
       "jurisdiction": "YT",
       "city": "Whitehorse",
       "category_name": "Official & Open Geospatial Data",
+      "dimension": "geospatial-maps"
+    },
+    {
+      "id": "yuto-mms-slam-dataset",
+      "name": "YUTO MMS Urban Mobile Mapping & SLAM Dataset",
+      "category": "lidar-photogrammetry",
+      "entry_type": [
+        "dataset",
+        "point-cloud",
+        "research-paper"
+      ],
+      "url": "https://ausmlab.com/yutomms/",
+      "repo_url": "https://github.com/ausmlab/yutomms",
+      "summary": "Four-sequence urban mobile mapping SLAM dataset acquired by York University's AUSM Lab using a Teledyne Optech Maverick rig (tilted Velodyne HDL-32E LiDAR, Ladybug 5 panoramic camera, GNSS/IMU) across York University Keele Campus (Toronto) and Vaughan.",
+      "coverage": {
+        "scope": "gta-gtha",
+        "area_notes": "York University Keele Campus (Toronto) and Teledyne Optech headquarters (City of Vaughan)."
+      },
+      "access": "free-open",
+      "status": "static-snapshot",
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "academic",
+        "added_by": "swarm-opendata-geo",
+        "added_date": "2026-12-28"
+      },
+      "creators": [
+        "AUSM Lab — York University (Yujia Zhang, SeyedMostafa Ahmadi, Jungwon Kang, Zahra Arjmandi, Gunho Sohn)"
+      ],
+      "year_published": 2024,
+      "last_updated": "2024-08-07",
+      "related_urls": [
+        {
+          "label": "Hugging Face Repackaging (Voxel51/yuto-mms-multimodal)",
+          "url": "https://huggingface.co/datasets/Voxel51/yuto-mms-multimodal"
+        },
+        {
+          "label": "Zenodo Record — Sequence D Images Part 1",
+          "url": "https://zenodo.org/records/10570781"
+        },
+        {
+          "label": "AUSM Lab Datasets Index",
+          "url": "https://ausmlab.com/datasets/"
+        }
+      ],
+      "open_source": true,
+      "formats": [
+        "BIN",
+        "JPG",
+        "CSV",
+        "MCAP"
+      ],
+      "key_metrics": "4 sequences (~133.8 GB total across 15 Zenodo records; A 3.8 GB, B 45.6 GB, C 59.2 GB, D 25.2 GB); 51,434 LiDAR scans and 24,360 panoramic images.",
+      "tags": [
+        "mobile-lidar",
+        "slam",
+        "panoramic",
+        "york-university",
+        "vaughan",
+        "point-cloud"
+      ],
+      "notes": "Website lists total route length as 20.1 km while GitHub README sums to 18.9 km. Third-party Voxel51 audit flags a license discrepancy (website/README cite CC BY-NC-SA 4.0 vs CC BY 4.0 in Zenodo headers), so verify terms before redistributing. No semantic labels included.",
+      "collection": "toronto-3d",
+      "collection_name": "Toronto 3D Index",
+      "jurisdiction": "ON",
+      "city": "Toronto",
+      "category_name": "LiDAR, Point Clouds, Photogrammetry & Splats",
+      "dimension": "geospatial-maps"
+    },
+    {
+      "id": "yuto-semantic-lidar",
+      "name": "YUTO Semantic Aerial LiDAR Dataset (York University)",
+      "category": "lidar-photogrammetry",
+      "entry_type": [
+        "dataset",
+        "point-cloud",
+        "research-paper",
+        "source-code"
+      ],
+      "url": "https://github.com/ausmlab/yutosemantic",
+      "summary": "Multi-mission large-scale aerial LiDAR benchmark collected over York University's Keele Campus in Toronto by AUSM Lab and Teledyne Optech, offering ~738 million points across 9.46 km² (100 pts/m²) annotated into 9 semantic classes.",
+      "coverage": {
+        "scope": "landmark-site",
+        "area_notes": "9.46 km² covering York University Keele Campus and surroundings in North York, Toronto."
+      },
+      "access": "free-open",
+      "status": "active",
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "github-api",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "academic",
+        "added_by": "swarm-opendata-geo",
+        "added_date": "2026-12-28"
+      },
+      "creators": [
+        "AUSM Lab — York University (Lassonde School)",
+        "Teledyne Optech"
+      ],
+      "year_published": 2023,
+      "last_updated": "2026-10-11",
+      "related_urls": [
+        {
+          "label": "Hugging Face Dataset (ausmlab/yuto-semantic)",
+          "url": "https://huggingface.co/datasets/ausmlab/yuto-semantic"
+        },
+        {
+          "label": "ISPRS Archives Paper (2023)",
+          "url": "https://isprs-archives.copernicus.org/articles/XLVIII-1-W2-2023/209/2023/"
+        },
+        {
+          "label": "AUSM Lab Datasets Page",
+          "url": "https://ausmlab.com/datasets/"
+        },
+        {
+          "label": "Alternate Repository (Yacovitch/YUTO_Semantic)",
+          "url": "https://github.com/Yacovitch/YUTO_Semantic"
+        }
+      ],
+      "license": "MIT",
+      "open_source": true,
+      "key_metrics": "~738M points, 9.46 km², 100 pts/m², 9 semantic classes (ground, vegetation, building, water, car, truck, traffic road, sidewalk, parking).",
+      "tags": [
+        "aerial-lidar",
+        "point-cloud",
+        "semantic-segmentation",
+        "york-university",
+        "ml-benchmark"
+      ],
+      "notes": "Galaxy 2018 Fall mission released publicly in UTM Zone 17N NAD83; remaining missions slated for future release.",
+      "collection": "toronto-3d",
+      "collection_name": "Toronto 3D Index",
+      "jurisdiction": "ON",
+      "city": "Toronto",
+      "category_name": "LiDAR, Point Clouds, Photogrammetry & Splats",
       "dimension": "geospatial-maps"
     }
   ]

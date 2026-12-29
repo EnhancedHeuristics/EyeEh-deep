@@ -8,7 +8,7 @@
     "description_en": "Underground networks, PATH and indoor station models, GTFS/transit visualizations, corridor planning, and open civic-tech tools.",
     "description_fr": "Réseaux souterrains, modèles PATH et gares intérieures, visualisations GTFS, planification de corridors et outils civiques ouverts."
   },
-  "count": 108,
+  "count": 123,
   "collections": [
     "alberta-calgary-edmonton-3d",
     "bc-vancouver-3d",
@@ -44,6 +44,65 @@
     "YT"
   ],
   "entries": [
+    {
+      "id": "tmu-subway-string-model-animation",
+      "name": "3D String Mapping & Textured Animation — Toronto Subway Network",
+      "category": "underground-indoor-transit",
+      "entry_type": [
+        "physical-model",
+        "research-paper",
+        "video-timelapse"
+      ],
+      "url": "https://spatial.blog.torontomu.ca/2025/01/02/3d-string-mapping-and-textured-animation-an-exploration-of-subway-networks-in-toronto-and-athens/",
+      "summary": "TMU Master of Spatial Analysis project pairing a DIY pine-wood-and-thread 3D physical string map of Toronto's TTC subway lines with a textured ArcGIS Pro animated timeline adding Line 5 Eglinton and the future Ontario Line (compared alongside Athens).",
+      "coverage": {
+        "scope": "city-of-toronto"
+      },
+      "access": "free-open",
+      "status": "static-snapshot",
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "TMU MSA blog post fetched directly confirming author (Sarah Delima), SA8905 Fall 2024 course, physical materials, and ArcGIS Pro methodology."
+      },
+      "provenance": {
+        "discovered_via": "academic",
+        "added_by": "swarm-history-path",
+        "added_date": "2026-12-28"
+      },
+      "creators": [
+        "Sarah Delima",
+        "Toronto Metropolitan University"
+      ],
+      "year_published": 2025,
+      "last_updated": "2025-01-02",
+      "tech_stack": [
+        "ArcGIS Pro",
+        "ArcGIS Online",
+        "Microsoft Clipchamp"
+      ],
+      "data_sources": [
+        "City of Toronto Municipal Boundary",
+        "TTC Subway Network dataset",
+        "Metrolinx interactive maps (Line 5 Eglinton and Ontario Line)"
+      ],
+      "tags": [
+        "ttc",
+        "subway",
+        "ontario-line",
+        "physical-model",
+        "arcgis-pro",
+        "tmu"
+      ],
+      "notes": "Physical thread model reflects existing TTC lines (including legacy Line 3) while the companion digital animation manually geocodes Line 5 and Ontario Line stations.",
+      "collection": "toronto-3d",
+      "collection_name": "Toronto 3D Index",
+      "jurisdiction": "ON",
+      "city": "Toronto",
+      "category_name": "Underground, PATH, Transit & Indoor 3D",
+      "dimension": "civic-transit"
+    },
     {
       "id": "511-alberta",
       "name": "511 Alberta & Developer API",
@@ -237,6 +296,53 @@
       "jurisdiction": "YT",
       "city": "Whitehorse",
       "category_name": "Transit, Highways & Civic Infrastructure",
+      "dimension": "civic-transit"
+    },
+    {
+      "id": "union-station-360-virtual-tour",
+      "name": "A 360° Tour of Union Station (Destination Toronto)",
+      "category": "underground-indoor-transit",
+      "entry_type": [
+        "video-timelapse"
+      ],
+      "url": "https://www.youtube.com/watch?v=nFECMz2NLPQ",
+      "summary": "Interactive 360° spherical video virtual tour inside Toronto's Union Station produced by Tourism Toronto (now Destination Toronto), letting viewers pan around Canada's busiest multi-modal transit hub on Front Street West.",
+      "coverage": {
+        "scope": "landmark-site",
+        "area_notes": "Union Station interior, 55/65 Front St W, downtown Toronto."
+      },
+      "access": "free-open",
+      "status": "static-snapshot",
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "YouTube video page fetched directly confirming @DestinationToronto channel, July 10, 2017 date, and ~11K views."
+      },
+      "provenance": {
+        "discovered_via": "youtube",
+        "added_by": "swarm-history-path",
+        "added_date": "2026-12-28"
+      },
+      "creators": [
+        "Destination Toronto (formerly Tourism Toronto)"
+      ],
+      "year_published": 2017,
+      "last_updated": "2017-07-10",
+      "key_metrics": "~11K views observed Dec 2026.",
+      "tags": [
+        "union-station",
+        "360-panorama",
+        "virtual-tour",
+        "youtube",
+        "transit"
+      ],
+      "notes": "Pre-dates completion of parts of the Union Station revitalization (Bay Concourse, expanded food courts, and CIBC Square skywalk).",
+      "collection": "toronto-3d",
+      "collection_name": "Toronto 3D Index",
+      "jurisdiction": "ON",
+      "city": "Toronto",
+      "category_name": "Underground, PATH, Transit & Indoor 3D",
       "dimension": "civic-transit"
     },
     {
@@ -843,6 +949,150 @@
       "dimension": "civic-transit"
     },
     {
+      "id": "cf-fairview-mall-3d-map",
+      "name": "CF Fairview Mall Interactive 3D Indoor Map (Mappedin)",
+      "category": "underground-indoor-transit",
+      "entry_type": [
+        "web-app"
+      ],
+      "url": "https://shops.cadillacfairview.com/property/cf-fairview-mall/mall-map",
+      "summary": "Interactive multi-level 3D indoor map of CF Fairview Mall (1800 Sheppard Ave E, North York, adjacent to TTC Don Mills Station) powered by Mappedin and OpenStreetMap with Level 1/Level 2 switching and amenity search.",
+      "coverage": {
+        "scope": "landmark-site",
+        "area_notes": "1800 Sheppard Ave E, North York, Toronto."
+      },
+      "access": "free-open",
+      "status": "active",
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "Cadillac Fairview map page fetched directly confirming Mappedin/OSM attribution and L1/L2 level selector."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "swarm-history-path",
+        "added_date": "2026-12-28"
+      },
+      "creators": [
+        "Cadillac Fairview",
+        "Mappedin"
+      ],
+      "data_sources": [
+        "OpenStreetMap",
+        "Mappedin indoor map data"
+      ],
+      "tags": [
+        "indoor",
+        "mappedin",
+        "north-york",
+        "wayfinding"
+      ],
+      "collection": "toronto-3d",
+      "collection_name": "Toronto 3D Index",
+      "jurisdiction": "ON",
+      "city": "Toronto",
+      "category_name": "Underground, PATH, Transit & Indoor 3D",
+      "dimension": "civic-transit"
+    },
+    {
+      "id": "cf-sherway-gardens-3d-map",
+      "name": "CF Sherway Gardens Interactive 3D Indoor Map (Mappedin)",
+      "category": "underground-indoor-transit",
+      "entry_type": [
+        "web-app"
+      ],
+      "url": "https://shops.cadillacfairview.com/property/cf-sherway-gardens/mall-map",
+      "summary": "Interactive multi-level 3D indoor map of CF Sherway Gardens (25 The West Mall, Etobicoke) powered by Mappedin and OpenStreetMap with floor switching (GF/ML), store directory, and amenity wayfinding.",
+      "coverage": {
+        "scope": "landmark-site",
+        "area_notes": "25 The West Mall, Etobicoke, Toronto."
+      },
+      "access": "free-open",
+      "status": "active",
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "Cadillac Fairview map page fetched directly confirming Mappedin/OSM attribution and GF/ML level selector."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "swarm-history-path",
+        "added_date": "2026-12-28"
+      },
+      "creators": [
+        "Cadillac Fairview",
+        "Mappedin"
+      ],
+      "data_sources": [
+        "OpenStreetMap",
+        "Mappedin indoor map data"
+      ],
+      "tags": [
+        "indoor",
+        "mappedin",
+        "etobicoke",
+        "wayfinding"
+      ],
+      "collection": "toronto-3d",
+      "collection_name": "Toronto 3D Index",
+      "jurisdiction": "ON",
+      "city": "Toronto",
+      "category_name": "Underground, PATH, Transit & Indoor 3D",
+      "dimension": "civic-transit"
+    },
+    {
+      "id": "cf-toronto-eaton-centre-3d-map",
+      "name": "CF Toronto Eaton Centre Interactive 3D Indoor Map (Mappedin)",
+      "category": "underground-indoor-transit",
+      "entry_type": [
+        "web-app"
+      ],
+      "url": "https://shops.cadillacfairview.com/property/cf-toronto-eaton-centre/mall-map",
+      "summary": "Multi-level interactive 3D indoor mall map of CF Toronto Eaton Centre (220 Yonge St) powered by Mappedin and OpenStreetMap, showing Levels 1–3 stores, amenities, 5 TTC subway links, and 4 PATH network connections.",
+      "coverage": {
+        "scope": "landmark-site",
+        "area_notes": "220 Yonge St, downtown Toronto; connects directly to TTC Line 1 (TMU/Dundas and Queen stations) and the PATH."
+      },
+      "access": "free-open",
+      "status": "active",
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "Cadillac Fairview map page fetched directly confirming Mappedin/OSM attribution, multi-level selector, 5 TTC subway links, and 4 PATH connections."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "swarm-history-path",
+        "added_date": "2026-12-28"
+      },
+      "creators": [
+        "Cadillac Fairview",
+        "Mappedin"
+      ],
+      "data_sources": [
+        "OpenStreetMap",
+        "Mappedin indoor map data"
+      ],
+      "tags": [
+        "indoor",
+        "mappedin",
+        "path",
+        "ttc",
+        "eaton-centre",
+        "wayfinding"
+      ],
+      "notes": "Commercial shopping-centre indoor map serving as a major northern anchor and interchange hub for Toronto's underground PATH network.",
+      "collection": "toronto-3d",
+      "collection_name": "Toronto 3D Index",
+      "jurisdiction": "ON",
+      "city": "Toronto",
+      "category_name": "Underground, PATH, Transit & Indoor 3D",
+      "dimension": "civic-transit"
+    },
+    {
       "id": "chs-nautical-charts",
       "name": "CHS Nautical Charts and Services",
       "category": "marine-ports-waterways",
@@ -1273,6 +1523,135 @@
       "jurisdiction": "PE",
       "city": "Charlottetown",
       "category_name": "Municipal Maps, Transit & Crossing Infrastructure",
+      "dimension": "civic-transit"
+    },
+    {
+      "id": "city-of-toronto-path-official-map",
+      "name": "City of Toronto Official PATH Network Map",
+      "category": "underground-indoor-transit",
+      "entry_type": [
+        "dataset",
+        "platform"
+      ],
+      "url": "https://www.toronto.ca/explore-enjoy/visitor-toronto/path-torontos-downtown-pedestrian-walkway/",
+      "summary": "Authoritative City of Toronto reference and downloadable full-network map for downtown Toronto's multi-level underground PATH pedestrian walkway (30+ km, 75+ connected buildings, 6 subway stations), showing connector/branch routes, skywalks, and accessible level-change routes.",
+      "coverage": {
+        "scope": "downtown-core",
+        "area_notes": "Waterfront/Scotiabank Arena north to Downtown Yonge/Atrium, Financial District, and Entertainment District."
+      },
+      "access": "free-open",
+      "status": "active",
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "City of Toronto PATH portal fetched directly; Jan 2026 PDF URL observed verbatim in search results."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "swarm-history-path",
+        "added_date": "2026-12-28"
+      },
+      "creators": [
+        "City of Toronto",
+        "Toronto Financial District BIA",
+        "Steer Davies Gleave (2016–2018 wayfinding redesign)"
+      ],
+      "last_updated": "2025-01-21",
+      "related_urls": [
+        {
+          "label": "PATH Online Map Full Network PDF (Jan 2026)",
+          "url": "https://www.toronto.ca/wp-content/uploads/2024/01/94dd-PATH-Basemap-2023-12-FINAL.pdf"
+        },
+        {
+          "label": "Legacy PATH Map PDF (Feb 2021)",
+          "url": "https://www.toronto.ca/wp-content/uploads/2021/03/8d9e-path-map-feb-2021.pdf"
+        }
+      ],
+      "formats": [
+        "PDF"
+      ],
+      "key_metrics": "30+ km of walkways; 75+ connected buildings; ~35 corporate owners; 1,200 shops/services (3.7M sq ft retail); 200,000+ business-day commuters; 6 subway stations.",
+      "tags": [
+        "path",
+        "underground",
+        "official",
+        "accessibility",
+        "wayfinding"
+      ],
+      "notes": "Static PDF basemap rather than GIS/SHP vector data; no machine-readable 3D CAD/IMDF open-data layer was published by the City as of Dec 2026. Note the portal flags lack of a full text alternative for map content.",
+      "collection": "toronto-3d",
+      "collection_name": "Toronto 3D Index",
+      "jurisdiction": "ON",
+      "city": "Toronto",
+      "category_name": "Underground, PATH, Transit & Indoor 3D",
+      "dimension": "civic-transit"
+    },
+    {
+      "id": "city-of-toronto-pedestrian-network",
+      "name": "City of Toronto Pedestrian Network (pednet)",
+      "category": "underground-indoor-transit",
+      "entry_type": [
+        "dataset",
+        "source-code"
+      ],
+      "url": "https://open.toronto.ca/dataset/pedestrian-network/",
+      "repo_url": "https://github.com/gcc-dav-official-github/dav_cot_walkability",
+      "summary": "City of Toronto Open Data topological sidewalk and crosswalk routing network (pednet) created by the Data Analytics and Visualization (DAV) team with Transportation Services, downloadable in GeoJSON, CSV, GeoPackage, and Shapefile for pedestrian accessibility and walkability modelling.",
+      "coverage": {
+        "scope": "city-of-toronto"
+      },
+      "access": "free-open",
+      "status": "active",
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "Open Data portal page fetched directly (last refreshed Nov 24, 2026; header text emits 'Retired' due to portal template quirk noted across active open.toronto.ca pages); DAV GitHub repo verified via gh api (14 stars, pushed Sep 2019)."
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "swarm-history-path",
+        "added_date": "2026-12-28"
+      },
+      "creators": [
+        "City of Toronto (DAV & Transportation Services)"
+      ],
+      "year_published": 2019,
+      "last_updated": "2026-11-24",
+      "license": "Open Government Licence - Toronto",
+      "open_source": true,
+      "tech_stack": [
+        "NetworkX",
+        "Pandana",
+        "QGIS",
+        "ArcGIS Pro"
+      ],
+      "formats": [
+        "GeoJSON",
+        "CSV",
+        "GPKG",
+        "SHP",
+        "PDF"
+      ],
+      "data_sources": [
+        "City of Toronto Sidewalk Inventory",
+        "Toronto Centreline (TCL)",
+        "Traffic signals and crosswalks"
+      ],
+      "tags": [
+        "pedestrian-network",
+        "open-data",
+        "walkability",
+        "routing",
+        "official"
+      ],
+      "notes": "Extracted portal header text includes 'Retired' across active open.toronto.ca dataset pages despite a Nov 24, 2026 refresh timestamp (template/hidden-badge quirk, not confirmed retirement). Models surface sidewalks and crosswalks with topological priority over geographic accuracy and does not include underground multi-level PATH interiors.",
+      "collection": "toronto-3d",
+      "collection_name": "Toronto 3D Index",
+      "jurisdiction": "ON",
+      "city": "Toronto",
+      "category_name": "Underground, PATH, Transit & Indoor 3D",
       "dimension": "civic-transit"
     },
     {
@@ -1753,6 +2132,55 @@
       "dimension": "civic-transit"
     },
     {
+      "id": "metrolinx-eglinton-crosstown-station-walkthrough",
+      "name": "Eglinton Crosstown LRT (Line 5) Station Walkthrough Videos (Metrolinx)",
+      "category": "underground-indoor-transit",
+      "entry_type": [
+        "video-timelapse"
+      ],
+      "url": "https://www.metrolinx.com/en/discover/video-station-walkthrough-brings-eglinton-crosstown-lrt-to-life",
+      "summary": "Official Metrolinx and Crosslinx Transit Solutions virtual station walkthrough showcase guiding viewers through underground platforms, stairs, and concourses of Mount Dennis, Keelesdale, and Science Centre stations along the 19 km, 25-stop Eglinton Crosstown LRT.",
+      "coverage": {
+        "scope": "neighbourhood-corridor",
+        "area_notes": "19 km Line 5 Eglinton corridor highlighting Mount Dennis, Keelesdale, and Science Centre stations."
+      },
+      "access": "free-open",
+      "status": "static-snapshot",
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "Official Metrolinx article (Dec 22, 2020) fetched directly confirming constructor Crosslinx Transit Solutions and featured stations."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "swarm-history-path",
+        "added_date": "2026-12-28"
+      },
+      "creators": [
+        "Metrolinx",
+        "Crosslinx Transit Solutions"
+      ],
+      "year_published": 2020,
+      "last_updated": "2020-12-22",
+      "key_metrics": "19 km Line 5 corridor; 25 stations and stops; 3 highlighted walkthrough stations.",
+      "tags": [
+        "eglinton-crosstown",
+        "line-5",
+        "metrolinx",
+        "station-walkthrough",
+        "underground",
+        "transit"
+      ],
+      "notes": "Pre-opening construction-phase walkthroughs published Dec 2020 rather than an interactive 3D browser viewer.",
+      "collection": "toronto-3d",
+      "collection_name": "Toronto 3D Index",
+      "jurisdiction": "ON",
+      "city": "Toronto",
+      "category_name": "Underground, PATH, Transit & Indoor 3D",
+      "dimension": "civic-transit"
+    },
+    {
       "id": "exo-trains-gtfs-quebec",
       "name": "Exo Commuter Rail GTFS Open Data",
       "category": "public-transit-gtfs",
@@ -1891,6 +2319,58 @@
       "jurisdiction": "QC",
       "city": "Montréal",
       "category_name": "Underground RÉSO, Transit & Indoor 3D",
+      "dimension": "civic-transit"
+    },
+    {
+      "id": "ontario-line-3d-map-sixlayers",
+      "name": "Geographically Accurate 3D Map of Toronto's Ontario Line (Six Layers)",
+      "category": "underground-indoor-transit",
+      "entry_type": [
+        "video-timelapse"
+      ],
+      "url": "https://www.youtube.com/watch?v=Q84ZRC-RSGc",
+      "summary": "Blender 3D animated visualization by Six Layers tracing Toronto's upcoming Ontario Line subway alignment and station stops over satellite imagery while retaining TTC-style graphic design.",
+      "coverage": {
+        "scope": "neighbourhood-corridor",
+        "area_notes": "Ontario Line corridor from Exhibition Place through downtown Toronto to Don Mills/Eglinton."
+      },
+      "access": "free-open",
+      "status": "static-snapshot",
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "YouTube video page fetched directly confirming creator (@SixLayers), Blender workflow, May 29, 2025 publish date, and ~35K views."
+      },
+      "provenance": {
+        "discovered_via": "youtube",
+        "added_by": "swarm-history-path",
+        "added_date": "2026-12-28"
+      },
+      "creators": [
+        "Six Layers (@SixLayers)"
+      ],
+      "year_published": 2025,
+      "last_updated": "2025-05-29",
+      "tech_stack": [
+        "Blender",
+        "Adobe Premiere Pro"
+      ],
+      "key_metrics": "~35K views and 373 likes observed Dec 2026.",
+      "tags": [
+        "ontario-line",
+        "ttc",
+        "subway",
+        "blender",
+        "youtube",
+        "3d-map"
+      ],
+      "notes": "Creator notes alignments were traced over satellite imagery with slight grid smoothing for visual clarity.",
+      "collection": "toronto-3d",
+      "collection_name": "Toronto 3D Index",
+      "jurisdiction": "ON",
+      "city": "Toronto",
+      "category_name": "Underground, PATH, Transit & Indoor 3D",
       "dimension": "civic-transit"
     },
     {
@@ -2532,6 +3012,64 @@
       "dimension": "civic-transit"
     },
     {
+      "id": "metrolinx-go-expansion-3d",
+      "name": "Metrolinx GO Expansion in 3D (BIM & VR Mission Room)",
+      "category": "underground-indoor-transit",
+      "entry_type": [
+        "digital-twin"
+      ],
+      "url": "https://www.metrolinx.com/en/discover/go-expansion-in-3d",
+      "summary": "Official Metrolinx/ONxpress 3D BIM and VR mission room in downtown Toronto housing digital representations of the GO Expansion rail corridor, enabling 3D design comparison, virtual train operation, and walk-through wayfinding reviews of Union Station.",
+      "coverage": {
+        "scope": "gta-gtha",
+        "area_notes": "GO Expansion On-Corridor Works (OnCorr) rail network centered on Union Station Rail Corridor (6.4 km, 14 station tracks)."
+      },
+      "access": "archived-offline",
+      "status": "active",
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "Official Metrolinx news article (Mar 13, 2024) and Union Station project overview fetched directly."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "swarm-history-path",
+        "added_date": "2026-12-28"
+      },
+      "creators": [
+        "Metrolinx",
+        "ONxpress Transportation Partners"
+      ],
+      "year_published": 2024,
+      "last_updated": "2024-03-13",
+      "related_urls": [
+        {
+          "label": "Metrolinx Union Station Project Page",
+          "url": "https://www.metrolinx.com/en/projects-and-programs/union-station"
+        }
+      ],
+      "tech_stack": [
+        "BIM",
+        "Virtual Reality"
+      ],
+      "tags": [
+        "metrolinx",
+        "go-transit",
+        "union-station",
+        "bim",
+        "vr",
+        "corridor"
+      ],
+      "notes": "Internal project-office technical facility (three life-sized 3D touchscreens plus VR headset) not publicly accessible online; indexed as a documented institutional transit digital twin.",
+      "collection": "toronto-3d",
+      "collection_name": "Toronto 3D Index",
+      "jurisdiction": "ON",
+      "city": "Toronto",
+      "category_name": "Underground, PATH, Transit & Indoor 3D",
+      "dimension": "civic-transit"
+    },
+    {
       "id": "mobility-database-catalog",
       "name": "Mobility Database",
       "category": "public-transit-gtfs",
@@ -3096,6 +3634,60 @@
       "dimension": "civic-transit"
     },
     {
+      "id": "metrolinx-ontario-line-underground-lidar",
+      "name": "Ontario Line Underground 3D LiDAR Mapping (Metrolinx)",
+      "category": "underground-indoor-transit",
+      "entry_type": [
+        "point-cloud"
+      ],
+      "url": "https://www.metrolinx.com/en/discover/Mapping-Torontos-underground-in-3D-to-plan-the-Ontario-Line",
+      "summary": "Official Metrolinx documentation of manhole-deployed portable LiDAR scanning used to capture 3D underground point clouds of existing chambers, sewer pipes, storm drains, and utility tunnels along Toronto's 15.6 km, 15-station Ontario Line subway corridor.",
+      "coverage": {
+        "scope": "neighbourhood-corridor",
+        "area_notes": "15.6 km Ontario Line corridor from Exhibition Place through downtown Toronto to Line 5 Eglinton at Don Mills Rd."
+      },
+      "access": "archived-offline",
+      "status": "active",
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "Both the Metrolinx Apr 29, 2025 LiDAR article and the Ontario Line project overview page fetched directly."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "swarm-history-path",
+        "added_date": "2026-12-28"
+      },
+      "creators": [
+        "Metrolinx"
+      ],
+      "year_published": 2025,
+      "last_updated": "2025-04-29",
+      "related_urls": [
+        {
+          "label": "Official Ontario Line Project Page",
+          "url": "https://www.metrolinx.com/en/projects-and-programs/ontario-line"
+        }
+      ],
+      "key_metrics": "15.6 km route; 15 stations; up to 40 trips/hour (90 s headway); 388,000 projected daily boardings.",
+      "tags": [
+        "ontario-line",
+        "metrolinx",
+        "lidar",
+        "underground",
+        "utilities",
+        "subway"
+      ],
+      "notes": "Internal technical LiDAR survey data rather than a publicly downloadable point cloud; indexed as official documentation of subsurface 3D mapping in Toronto.",
+      "collection": "toronto-3d",
+      "collection_name": "Toronto 3D Index",
+      "jurisdiction": "ON",
+      "city": "Toronto",
+      "category_name": "Underground, PATH, Transit & Indoor 3D",
+      "dimension": "civic-transit"
+    },
+    {
       "id": "openrailwaymap-canada",
       "name": "OpenRailwayMap",
       "category": "public-transit-gtfs",
@@ -3314,7 +3906,7 @@
         "web-app"
       ],
       "url": "https://pathmap.to/",
-      "summary": "Interactive multi-level web map of Toronto's underground PATH network supporting Street, -0.5, -1, and -2 floor switching and accessible routing directions.",
+      "summary": "Interactive multi-level 3D web map of Toronto's underground PATH network built by Mappedin, supporting Street Level, Underground Level -0.5, -1, and -2 floor switching, business/destination routing, and accessible directions.",
       "coverage": {
         "scope": "downtown-core"
       },
@@ -3322,8 +3914,9 @@
       "status": "active",
       "last_verified": "2026-12-28",
       "verification": {
-        "method": "search-snippet",
-        "confidence": "high"
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "Directly fetched pathmap.to (floor levels Street, -0.5, -1, -2; Accessible Directions) and blogTO Aug 28, 2024 launch article."
       },
       "provenance": {
         "discovered_via": "web-search",
@@ -3331,15 +3924,24 @@
         "added_date": "2026-12-28"
       },
       "creators": [
-        "Mappedin"
+        "Mappedin (Waterloo / Toronto team)"
+      ],
+      "year_published": 2024,
+      "related_urls": [
+        {
+          "label": "blogTO Launch Report (Aug 2024)",
+          "url": "https://www.blogto.com/city/2024/08/path-map-toronto/"
+        }
       ],
       "tags": [
         "path",
         "underground",
         "wayfinding",
         "accessibility",
-        "indoor"
+        "indoor",
+        "mappedin"
       ],
+      "notes": "Built in-house by Mappedin's Ontario team as a free interactive 3D alternative to static PATH PDF maps; spans multi-level complexes such as Eaton Centre and flags ~60 decision points across the network (per secondary coverage).",
       "collection": "toronto-3d",
       "collection_name": "Toronto 3D Index",
       "jurisdiction": "ON",
@@ -3355,7 +3957,7 @@
         "platform"
       ],
       "url": "https://pathmap.ca/",
-      "summary": "Mobile/web wayfinding app for downtown Toronto's underground PATH network offering destination search, saved places, and 360° panoramic turn previews.",
+      "summary": "Mobile wayfinding app for downtown Toronto's underground PATH network (iOS and Android) offering destination search, saved favourites, walking route maps between buildings and Union Station concourses, and 360° corridor panoramas with directional turn markers.",
       "coverage": {
         "scope": "downtown-core"
       },
@@ -3363,8 +3965,9 @@
       "status": "active",
       "last_verified": "2026-12-28",
       "verification": {
-        "method": "search-snippet",
-        "confidence": "medium"
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "Official landing page fetched directly; confirms App Store and Google Play distribution and 360° turn previews."
       },
       "provenance": {
         "discovered_via": "web-search",
@@ -3375,8 +3978,11 @@
         "path",
         "underground",
         "360-panorama",
-        "ios"
+        "ios",
+        "android",
+        "wayfinding"
       ],
+      "notes": "Distinct from pathmap.to (Mappedin's multi-level web map).",
       "collection": "toronto-3d",
       "collection_name": "Toronto 3D Index",
       "jurisdiction": "ON",
@@ -4022,10 +4628,11 @@
       "name": "Toronto Path App",
       "category": "underground-indoor-transit",
       "entry_type": [
-        "web-app"
+        "web-app",
+        "platform"
       ],
       "url": "https://torontopathapp.com/",
-      "summary": "Interactive 2D and 3D PATH navigation app mapping 170+ underground entry doors and optimizing walking routes to maximize time indoors during Toronto winters.",
+      "summary": "Interactive 2D and 3D PATH navigation app by Area 43 Labs Inc. mapping 170+ entry doors and optimizing walking routes across downtown Toronto's underground and above-ground pathways to maximize time indoors or minimize distance.",
       "coverage": {
         "scope": "downtown-core"
       },
@@ -4033,21 +4640,171 @@
       "status": "active",
       "last_verified": "2026-12-28",
       "verification": {
-        "method": "search-snippet",
-        "confidence": "medium"
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "Official site fetched directly; confirms iOS App Store and Google Play availability, 170+ doors claim, and Area 43 Labs Inc. publisher."
       },
       "provenance": {
         "discovered_via": "web-search",
         "added_by": "antigravity-agent",
         "added_date": "2026-12-28"
       },
+      "creators": [
+        "Area 43 Labs Inc."
+      ],
       "key_metrics": "170+ PATH doors mapped.",
       "tags": [
         "path",
         "underground",
         "routing",
-        "3d-map"
+        "3d-map",
+        "ios",
+        "android"
       ],
+      "notes": "Covered by Global News, CP24, and CTV News Toronto according to the publisher's site.",
+      "collection": "toronto-3d",
+      "collection_name": "Toronto 3D Index",
+      "jurisdiction": "ON",
+      "city": "Toronto",
+      "category_name": "Underground, PATH, Transit & Indoor 3D",
+      "dimension": "civic-transit"
+    },
+    {
+      "id": "toronto-pearson-interactive-terminal-maps",
+      "name": "Toronto Pearson (YYZ) Interactive Terminal Maps (LocusLabs)",
+      "category": "underground-indoor-transit",
+      "entry_type": [
+        "web-app"
+      ],
+      "url": "https://maps.torontopearson.com/",
+      "summary": "Official multi-level interactive indoor wayfinding map for Toronto Pearson International Airport (YYZ), covering Terminal 1 (Ground, L1–L3), Terminal 3 (L1–L2), and the Infield Concourse with step-by-step curb-to-gate directions powered by LocusLabs.",
+      "coverage": {
+        "scope": "gta-gtha",
+        "area_notes": "Toronto Pearson International Airport (Mississauga, ON) — Terminal 1, Terminal 3, and Infield Concourse interiors."
+      },
+      "access": "free-open",
+      "status": "active",
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "Both the official GTAA Terminal Maps portal and maps.torontopearson.com fetched directly; LocusLabs asset host confirmed in search snippet."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "swarm-history-path",
+        "added_date": "2026-12-28"
+      },
+      "creators": [
+        "Greater Toronto Airports Authority (GTAA)",
+        "LocusLabs"
+      ],
+      "related_urls": [
+        {
+          "label": "GTAA Terminal Maps Portal (PDF + Interactive)",
+          "url": "https://www.torontopearson.com/en/at-the-airport/terminal-maps"
+        }
+      ],
+      "tags": [
+        "airport",
+        "pearson",
+        "yyz",
+        "indoor",
+        "wayfinding",
+        "locuslabs"
+      ],
+      "notes": "Interactive multi-level POI search and curb-to-gate routing across security checkpoints, lounges, gates, and UP Express/ground transportation links.",
+      "collection": "toronto-3d",
+      "collection_name": "Toronto 3D Index",
+      "jurisdiction": "ON",
+      "city": "Toronto",
+      "category_name": "Underground, PATH, Transit & Indoor 3D",
+      "dimension": "civic-transit"
+    },
+    {
+      "id": "torontopath-com",
+      "name": "TorontoPath.com (PATH Guide & Interactive Map)",
+      "category": "underground-indoor-transit",
+      "entry_type": [
+        "web-app"
+      ],
+      "url": "https://torontopath.com/",
+      "summary": "Independent web guide and interactive indoor map wrapper for Toronto's underground PATH network displaying the City of Toronto's official PATH network map with building pins, subway connections, step-free route notes, and merchant directory listings.",
+      "coverage": {
+        "scope": "downtown-core"
+      },
+      "access": "free-open",
+      "status": "active",
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "Official site fetched directly; confirms embedded PATH network map viewer (v.2020.02 label observed on map widget) and Jan 2026 PDF link."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "swarm-history-path",
+        "added_date": "2026-12-28"
+      },
+      "creators": [
+        "TorontoPath.com"
+      ],
+      "last_updated": "2026-10",
+      "data_sources": [
+        "City of Toronto PATH map",
+        "Toronto Financial District BIA"
+      ],
+      "tags": [
+        "path",
+        "underground",
+        "wayfinding",
+        "indoor",
+        "directory"
+      ],
+      "notes": "Independent directory not affiliated with or endorsed by the City of Toronto; note embedded interactive map widget showed v.2020.02 caption while the guide links to the updated Jan 2026 PDF.",
+      "collection": "toronto-3d",
+      "collection_name": "Toronto 3D Index",
+      "jurisdiction": "ON",
+      "city": "Toronto",
+      "category_name": "Underground, PATH, Transit & Indoor 3D",
+      "dimension": "civic-transit"
+    },
+    {
+      "id": "torys-pathfinder",
+      "name": "Torys' PATHfinder",
+      "category": "underground-indoor-transit",
+      "entry_type": [
+        "web-app"
+      ],
+      "url": "https://www.torys.com/conferences/pathfinder",
+      "summary": "Interactive Financial District PATH step-by-step routing web tool by Torys LLP guiding visitors between downtown hotels, Sheraton Centre, and Torys LLP via indoor underground walkways, flagging any outdoor segments in red.",
+      "coverage": {
+        "scope": "downtown-core",
+        "area_notes": "Partial PATH subset around Financial District hotels, Sheraton Centre, and Torys LLP."
+      },
+      "access": "free-open",
+      "status": "active",
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "Official Torys PATHfinder page fetched directly confirming step-by-step routing, outdoor-segment flags, and limitations disclaimer."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "swarm-history-path",
+        "added_date": "2026-12-28"
+      },
+      "creators": [
+        "Torys LLP"
+      ],
+      "tags": [
+        "path",
+        "underground",
+        "wayfinding",
+        "financial-district"
+      ],
+      "notes": "Not a comprehensive map of the entire PATH network; no GPS/live positioning and not all mapped routes are step-free accessible.",
       "collection": "toronto-3d",
       "collection_name": "Toronto 3D Index",
       "jurisdiction": "ON",
@@ -4812,6 +5569,54 @@
       "collection_name": "Canadian Transit, Aviation, Marine, Rail & 511 Mobility",
       "city": "",
       "category_name": "Public Transit, Rail & GTFS Feeds",
+      "dimension": "civic-transit"
+    },
+    {
+      "id": "applied-precision-ttc-vaughan-3d-scan",
+      "name": "TTC Toronto–York Spadina Subway Extension 3D LiDAR As-Built Scans",
+      "category": "underground-indoor-transit",
+      "entry_type": [
+        "point-cloud",
+        "mesh-model"
+      ],
+      "url": "https://www.appliedprecision.ca/how-advanced-3d-technology-and-expertise-helped-bring-the-ttc-subway-to-vaughan/",
+      "summary": "Case study documenting 3D LiDAR laser scanning, laser trackers, and as-built 3D structural modelling performed by Applied Precision 3D for contractors building six TTC Line 1 extension stations from Downsview Park to Vaughan Metropolitan Centre (opened Dec 17, 2017).",
+      "coverage": {
+        "scope": "gta-gtha",
+        "area_notes": "Downsview Park, Finch West, York University, Pioneer Village, Highway 407, and Vaughan Metropolitan Centre stations."
+      },
+      "access": "archived-offline",
+      "status": "static-snapshot",
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "Applied Precision 3D case study fetched directly confirming six station names, LiDAR/laser tracker workflow, and Dec 17, 2017 opening."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "swarm-history-path",
+        "added_date": "2026-12-28"
+      },
+      "creators": [
+        "Applied Precision 3D",
+        "Toronto Transit Commission (contractor assignment)"
+      ],
+      "year_published": 2017,
+      "tags": [
+        "ttc",
+        "subway",
+        "vaughan",
+        "downsview-park",
+        "lidar",
+        "scan-to-bim"
+      ],
+      "notes": "Internal contractor as-built metrology deliverables (steel, concrete, custom glass); raw scans/models are not publicly downloadable.",
+      "collection": "toronto-3d",
+      "collection_name": "Toronto 3D Index",
+      "jurisdiction": "ON",
+      "city": "Toronto",
+      "category_name": "Underground, PATH, Transit & Indoor 3D",
       "dimension": "civic-transit"
     },
     {

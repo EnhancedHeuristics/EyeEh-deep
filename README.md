@@ -13,7 +13,7 @@
 ## Repository Snapshot
 
 <!-- CATALOG:START -->
-> **Collections:** `27` · **Jurisdictions:** `14/14` · **Indexed resources:** `1116` · **Free/Open:** `1042` · **Open Source:** `142` · **High-confidence verified:** `1066` · **Last verified:** `2026-12-29`
+> **Collections:** `27` · **Jurisdictions:** `14/14` · **Indexed resources:** `1371` · **Free/Open:** `1207` · **Open Source:** `182` · **High-confidence verified:** `1312` · **Last verified:** `2026-12-29`
 
 | Collection | Jurisdiction | Entries | Free/Open | Open Source | Highlights |
 | --- | --- | ---: | ---: | ---: | --- |
@@ -39,7 +39,7 @@
 | [Northwest Territories Open Geospatial & Heritage Index](docs/CATALOG.md#col-nwt-open-deep) (`nwt-open-deep`) | `NT` | 22 | 22 | 1 | [Aurora Research Institute (Aurora College)](https://nwtresearch.com/), [AuroraMAX Yellowknife Aurora Observatory](https://auroramax.com/), *+20 more* |
 | [Nunavut Open Geospatial, Ice & Heritage Index](docs/CATALOG.md#col-nunavut-open-deep) (`nunavut-open-deep`) | `NU` | 24 | 23 | 2 | [Arctic Corridors Research Project](https://www.arcticcorridors.ca/), [Auyuittuq National Park (Parks Canada)](https://parks.canada.ca/pn-np/nu/auyuittuq), *+22 more* |
 | [Ottawa-Gatineau & Regional Ontario 3D Index](docs/CATALOG.md#col-ontario-ottawa-3d) (`ontario-ottawa-3d`) | `ON` | 38 | 36 | 3 | [Brampton GeoHub](https://geohub.brampton.ca/), [Canadian Parliament Buildings Low-Polygon 3D Models](https://github.com/davidmegginson/parliament-model), *+36 more* |
-| [Toronto 3D Index](docs/CATALOG.md#col-toronto-3d) (`toronto-3d`) | `ON` | 98 | 66 | 38 | [3D Pole Detection & Dimensioning (Toronto-3D LiDAR)](https://github.com/Danimannnm/3D-PointCloud-Segmentation-OBB), [6ixth Sense (3D Construction & Traffic Impact Analyzer)](https://github.com/abishanB/6ixthSense), *+96 more* |
+| [Toronto 3D Index](docs/CATALOG.md#col-toronto-3d) (`toronto-3d`) | `ON` | 353 | 231 | 78 | [1958 Toronto City Hall Competition Model (Viljo Revell Archive)](https://www.toronto.ca/explore-enjoy/history-art-culture/online-exhibits/web-exhibits/web-exhibits-local-government/a-step-forward-in-time-torontos-new-city-hall/a-step-forward-in-time-viljo-revells-winning-design/), [3D Pole Detection & Dimensioning (Toronto-3D LiDAR)](https://github.com/Danimannnm/3D-PointCloud-Segmentation-OBB), *+351 more* |
 | [Prince Edward Island Open & Coastal Index](docs/CATALOG.md#col-pei-open-deep) (`pei-open-deep`) | `PE` | 22 | 22 | 5 | [charlottetown-zoning (Planning Maps Archive)](https://github.com/reinvented/charlottetown-zoning), [CHRIS — PEI Climate Hazard & Risk Information System](https://chris.peiclimate.ca/), *+20 more* |
 | [Québec & Montréal 3D Index](docs/CATALOG.md#col-quebec-montreal-3d) (`quebec-montreal-3d`) | `QC` | 59 | 57 | 9 | [Accessibilité au transport collectif à Montréal (STM GTFS Analysis)](https://github.com/hishamboulifa/accessibilite-transport-montreal), [ARTM — Pôle de données en mobilité (GTFS & GTFS-RT)](https://donnees.artm.quebec/), *+57 more* |
 | [Saskatchewan Open Geospatial & Heritage Index](docs/CATALOG.md#col-saskatchewan-open-deep) (`saskatchewan-open-deep`) | `SK` | 34 | 34 | 2 | [Buskatoon — Live Bus Map for Saskatoon](https://github.com/paigeruten/buskatoon), [City of Moose Jaw Maps Portal](https://moosejaw.ca/maps/), *+32 more* |

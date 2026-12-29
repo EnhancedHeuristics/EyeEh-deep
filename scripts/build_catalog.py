@@ -22,10 +22,12 @@ README_PATH = REPO_ROOT / "README.md"
 README_START = "<!-- CATALOG:START -->"
 README_END = "<!-- CATALOG:END -->"
 _ANCHOR_RE = re.compile(r"[^a-z0-9-]+")
+_CURRENCY_MD_RE = re.compile(r"(?<!\\)\$(?=\d)")
 
 
 def _md_escape(text: str) -> str:
-    return " ".join(str(text).replace("|", "\\|").split())
+    collapsed = " ".join(str(text).replace("|", "\\|").split())
+    return _CURRENCY_MD_RE.sub(r"\\$", collapsed)
 
 
 def _collection_sort_key(col: dict[str, Any]) -> tuple[int, str, str, str]:

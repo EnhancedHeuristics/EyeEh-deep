@@ -219,6 +219,13 @@
     <summary type="text">Non-profit inter-university consortium platform (UdeM, ULaval, UQAM) providing digital dissemination and open-access hosting for Canadian social sciences and humanities journals, books, theses, and proceedings.</summary>
   </entry>
   <entry>
+    <id>https://deep.eyeeh.ca/collections/toronto-3d/simulations/#yonge-tomorrow-aimsun-model</id>
+    <title>[toronto-3d] yongeTOmorrow EA — Aimsun Next Corridor Traffic Model (incl. King St EA)</title>
+    <updated>2026-12-28T00:00:00Z</updated>
+    <link href="https://www.toronto.ca/wp-content/uploads/2021/11/988e-yonge-tomorrow-esr-appendix-n-traffic-model-round2.pdf" rel="alternate" />
+    <summary type="text">City of Toronto / Steer Aimsun Next traffic microsimulation technical reports supporting the yongeTOmorrow Environmental Assessment (Queen to College), built upon the calibrated October 2017 King Street EA Study Aimsun Next AM-peak model.</summary>
+  </entry>
+  <entry>
     <id>https://deep.eyeeh.ca/collections/manitoba-winnipeg-3d/culture-community-media/#wpg-weatherchan</id>
     <title>[manitoba-winnipeg-3d] wpg-weatherchan — 1990s Winnipeg Cable Weather Channel</title>
     <updated>2026-12-28T00:00:00Z</updated>
@@ -259,6 +266,13 @@
     <updated>2026-12-28T00:00:00Z</updated>
     <link href="https://github.com/ropensci/tidyhydat" rel="alternate" />
     <summary type="text">rOpenSci R package providing clean functions to download, query, and tidy real-time and historical Canadian hydrometric data directly from the Water Survey of Canada HYDAT database.</summary>
+  </entry>
+  <entry>
+    <id>https://deep.eyeeh.ca/collections/toronto-3d/games-virtual-worlds/#rfactor2-ctmp-mosport-lidar</id>
+    <title>[toronto-3d] rFactor 2 — Canadian Tire Motorsport Park (Mosport GP, LiDAR)</title>
+    <updated>2026-12-28T00:00:00Z</updated>
+    <link href="https://steamcommunity.com/workshop/filedetails/?id=1885152462" rel="alternate" />
+    <summary type="text">Steam Workshop conversion of John Ramos's high-resolution aerial-LiDAR Grand Prix circuit model of Canadian Tire Motorsport Park (Mosport) for rFactor 2.</summary>
   </entry>
   <entry>
     <id>https://deep.eyeeh.ca/collections/quebec-montreal-3d/lidar-photogrammetry/#quebec-lidar-3d-forest</id>
@@ -303,6 +317,13 @@
     <summary type="text">Open-source R package offering programmatic discovery and download of datasets from the City of Toronto Open Data Portal for reproducible spatial and civic analysis.</summary>
   </entry>
   <entry>
+    <id>https://deep.eyeeh.ca/collections/toronto-3d/digital-twins/#mygta-transit-map-3d</id>
+    <title>[toronto-3d] myGTA.ca Live Transit Map (3D Mode)</title>
+    <updated>2026-12-28T00:00:00Z</updated>
+    <link href="https://mygta.ca/transit/map" rel="alternate" />
+    <summary type="text">Regional GTA live Mapbox transit map covering TTC, YRT/Viva, MiWay, Brampton Transit, and Durham Region Transit buses and streetcars, subway lines, elevator outages, service alerts, road closures, and highway events, with an explicit "Show in 3D" toggle.</summary>
+  </entry>
+  <entry>
     <id>https://deep.eyeeh.ca/collections/quebec-montreal-3d/lidar-photogrammetry/#mtl-roofs-lod2-benchmark</id>
     <title>[quebec-montreal-3d] mtl-roofs — LOD2 Roof Reconstruction Benchmark for Montréal</title>
     <updated>2026-12-28T00:00:00Z</updated>
@@ -324,38 +345,17 @@
     <summary type="text">Morphologically aware Plains Cree (nēhiyawēwin / ᓀᐦᐃᔭᐍᐏᐣ) online dictionary developed by the Alberta Language Technology Lab with Indigenous language keepers, supporting inflected word analysis, full paradigms, and syllabics.</summary>
   </entry>
   <entry>
+    <id>https://deep.eyeeh.ca/collections/toronto-3d/games-virtual-worlds/#iracing-ctmp-mosport</id>
+    <title>[toronto-3d] iRacing — Canadian Tire Motorsport Park (Mosport)</title>
+    <updated>2026-12-28T00:00:00Z</updated>
+    <link href="https://www.iracing.com/tracks/canadian-tire-motorsport-park/" rel="alternate" />
+    <summary type="text">Official commercial sim-racing digital recreation of Canadian Tire Motorsport Park's 2.459-mile, 10-turn Grand Prix road course east of Toronto for iRacing, used in Porsche Esports Supercup and eNASCAR events.</summary>
+  </entry>
+  <entry>
     <id>https://deep.eyeeh.ca/collections/canada-open-science-health/biodiversity-agriculture-forestry/#inaturalist-canada</id>
     <title>[canada-open-science-health] iNaturalist.ca</title>
     <updated>2026-12-28T00:00:00Z</updated>
     <link href="https://www.inaturalist.ca/" rel="alternate" />
     <summary type="text">Canadian citizen-science biodiversity observation platform operated in partnership with the Canadian Wildlife Federation, NatureServe Canada, Parks Canada, and the Royal Ontario Museum.</summary>
-  </entry>
-  <entry>
-    <id>https://deep.eyeeh.ca/collections/toronto-3d/digital-twins/#icity-3d-geovisualization</id>
-    <title>[toronto-3d] iCity: 3D Geovisualization for Toronto's Digital Future</title>
-    <updated>2026-12-28T00:00:00Z</updated>
-    <link href="https://resources.esri.ca/customer-stories/icity-3d-geovisualization-for-toronto-s-digital-future" rel="alternate" />
-    <summary type="text">University of Toronto iCity initiative creating high-quality 3D geodesign representations of the Waterfront Toronto region to evaluate complete street rulesets, transit scenarios, utilities, and urban form.</summary>
-  </entry>
-  <entry>
-    <id>https://deep.eyeeh.ca/collections/ontario-ottawa-3d/ottawa-3d-data/#geoottawa-interactive-map</id>
-    <title>[ontario-ottawa-3d] geoOttawa Interactive Map</title>
-    <updated>2026-12-28T00:00:00Z</updated>
-    <link href="https://maps.ottawa.ca/geoottawa/" rel="alternate" />
-    <summary type="text">City of Ottawa's public interactive web mapping viewer offering property lookup, historical and current aerial imagery, zoning overlays, and municipal infrastructure layers.</summary>
-  </entry>
-  <entry>
-    <id>https://deep.eyeeh.ca/collections/bc-vancouver-3d/simulations/#newgraph-flooded-bc</id>
-    <title>[bc-vancouver-3d] flooded — BC Floodplain &amp; Valley Bottom Mapper</title>
-    <updated>2026-12-28T00:00:00Z</updated>
-    <link href="https://github.com/NewGraphEnvironment/flooded" rel="alternate" />
-    <summary type="text">Open-source R package that delineates floodplains and valley bottoms from digital elevation models (such as 1 m LiDAR) and stream networks, isolating dykes, road grades, and fill across BC watersheds.</summary>
-  </entry>
-  <entry>
-    <id>https://deep.eyeeh.ca/collections/canada-open-education/oer-open-textbooks/#fabriquerel-quebec</id>
-    <title>[canada-open-education] fabriqueREL</title>
-    <updated>2026-12-28T00:00:00Z</updated>
-    <link href="https://fabriquerel.org/" rel="alternate" />
-    <summary type="text">Quebec inter-university initiative developing, supporting, and disseminating French-language open educational resources (ressources éducatives libres) for higher education.</summary>
   </entry>
 </feed>

@@ -8,7 +8,7 @@
     "description_en": "Multi-decade urban evolution timelines, lost-landmark reconstructions, archival imagery, and temporal change analyses.",
     "description_fr": "Chronologies d'évolution urbaine multi-décennales, reconstitutions de sites disparus, archives visuelles et analyses temporelles."
   },
-  "count": 86,
+  "count": 108,
   "collections": [
     "alberta-calgary-edmonton-3d",
     "bc-vancouver-3d",
@@ -671,6 +671,58 @@
       "dimension": "heritage-archives"
     },
     {
+      "id": "city-of-toronto-historical-aerial-photos",
+      "name": "City of Toronto Archives — Historical Aerial Photographs (1947–1992)",
+      "category": "historical-temporal",
+      "entry_type": [
+        "dataset"
+      ],
+      "url": "https://www.toronto.ca/city-government/accountability-operations-customer-service/access-city-information-or-records/city-of-toronto-archives/whats-online/maps/aerial-photographs/",
+      "summary": "Online index and browseable archive of aircraft aerial photographs documenting Toronto's changing urban landscape, rivers, ravines, buildings, and shoreline across 28 survey years from 1947 to 1992.",
+      "coverage": {
+        "scope": "city-of-toronto",
+        "area_notes": "Metro/City of Toronto extent across survey years 1947–1992."
+      },
+      "access": "free-open",
+      "status": "static-snapshot",
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "City of Toronto Archives Aerial Photographs portal fetched directly (modified June 10, 2025)."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "swarm-history-path",
+        "added_date": "2026-12-28"
+      },
+      "creators": [
+        "City of Toronto Archives"
+      ],
+      "last_updated": "2025-06-10",
+      "related_urls": [
+        {
+          "label": "Aerial Photographs of Valley Lands (1937–1942)",
+          "url": "https://www.toronto.ca/city-government/accountability-operations-customer-service/access-city-information-or-records/city-of-toronto-archives/whats-online/maps/aerial-photographs-of-valley-lands/"
+        }
+      ],
+      "key_metrics": "28 survey years indexed online (1947–1992).",
+      "tags": [
+        "aerial-imagery",
+        "historical-maps",
+        "archive",
+        "shoreline",
+        "urban-growth"
+      ],
+      "notes": "Online viewing is free (desktop recommended); high-resolution print/plate copies must be purchased individually. Widely used as reference imagery for historical 3D Toronto reconstructions (e.g., DataShark, Toronto Through Time).",
+      "collection": "toronto-3d",
+      "collection_name": "Toronto 3D Index",
+      "jurisdiction": "ON",
+      "city": "Toronto",
+      "category_name": "Historical & Time-Lapse 3D Models",
+      "dimension": "heritage-archives"
+    },
+    {
       "id": "toronto-heritage-register",
       "name": "City of Toronto Heritage Register",
       "category": "historical-temporal",
@@ -683,6 +735,10 @@
         {
           "label": "City of Toronto Archives",
           "url": "https://www.toronto.ca/city-government/accountability-operations-customer-service/access-city-information-or-records/city-of-toronto-archives/"
+        },
+        {
+          "label": "Heritage Formerly Listed Dataset",
+          "url": "https://open.toronto.ca/dataset/heritage-formerly-listed/"
         }
       ],
       "summary": "Authoritative City of Toronto open dataset documenting designated and listed cultural heritage properties under the Ontario Heritage Act across all Toronto districts.",
@@ -694,6 +750,9 @@
       },
       "access": "free-open",
       "status": "active",
+      "last_updated": "2026-12-16",
+      "license": "Open Government Licence – Toronto",
+      "key_metrics": "~10,000 properties; 1.7 MB Shapefile download; refreshed quarterly.",
       "formats": [
         "GeoJSON",
         "CSV",
@@ -903,6 +962,126 @@
       "dimension": "heritage-archives"
     },
     {
+      "id": "uoft-don-valley-historical-mapping",
+      "name": "Don River Valley Historical Mapping Project",
+      "category": "historical-temporal",
+      "entry_type": [
+        "dataset"
+      ],
+      "url": "https://library.utoronto.ca/project/don-river-valley-historical-mapping-project",
+      "summary": "Historical GIS project by U of T Map & Data Library and York University compiling georeferenced maps, river-channel and Toronto Harbour shoreline changes (1858–1918), Lower Don industrial growth (1857–1951), mill sites (1825, 1852), and land ownership layers.",
+      "coverage": {
+        "scope": "waterfront-portlands",
+        "area_notes": "Lower Don River watershed, Don Valley, and Toronto Harbour shoreline."
+      },
+      "access": "free-open",
+      "status": "static-snapshot",
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "U of T Libraries project page fetched directly; Borealis deposit URL and NiCHE write-up observed via search snippets."
+      },
+      "provenance": {
+        "discovered_via": "academic",
+        "added_by": "swarm-history-path",
+        "added_date": "2026-12-28"
+      },
+      "creators": [
+        "Jennifer Bonnell (York University)",
+        "Marcel Fortin (University of Toronto)",
+        "Jordan Hale"
+      ],
+      "related_urls": [
+        {
+          "label": "Borealis Dataverse Deposit",
+          "url": "https://borealisdata.ca/dataset.xhtml?persistentId=doi%3A10.5683/SP2/PONAP6"
+        },
+        {
+          "label": "NiCHE Project Overview",
+          "url": "https://niche-canada.org/research/don-river-valley-historical-mapping-project/"
+        }
+      ],
+      "formats": [
+        "SHP",
+        "KML"
+      ],
+      "data_sources": [
+        "Historical fire insurance plans",
+        "County atlases and city directories",
+        "Toronto and Region Conservation Authority",
+        "Toronto Public Library"
+      ],
+      "tags": [
+        "historical-gis",
+        "don-river",
+        "shoreline",
+        "port-lands",
+        "utoronto",
+        "borealis"
+      ],
+      "notes": "Authoritative historical GIS layers directly cited as shoreline and marsh source data in 3D Toronto timelapse reconstructions (e.g., DataShark 1793–2026). Borealis page itself was not directly browsed due to tool access limits.",
+      "collection": "toronto-3d",
+      "collection_name": "Toronto 3D Index",
+      "jurisdiction": "ON",
+      "city": "Toronto",
+      "category_name": "Historical & Time-Lapse 3D Models",
+      "dimension": "heritage-archives"
+    },
+    {
+      "id": "downtown-toronto-urban-geowalk-3d",
+      "name": "Downtown Toronto — Union Station to the ROM Urban GeoWalk",
+      "category": "historical-temporal",
+      "entry_type": [
+        "web-app"
+      ],
+      "url": "https://storymaps.arcgis.com/stories/a5e8fb0db1b94bc28fb8498dc5d2fd01",
+      "summary": "Interactive ArcGIS StoryMaps virtual architectural and geological walking tour by U of T and the Geodiversity Education Foundation covering 8 heritage downtown Toronto buildings (1860–2007), featuring rotatable 3D models, 360° photos, before/after sliders, and audio narration.",
+      "coverage": {
+        "scope": "downtown-core",
+        "area_notes": "Corridor from Union Station via Old Post Office, Birkbeck Building, Old City Hall, Osgoode Hall, Lime Ridge Monument, and Victoria College to the ROM."
+      },
+      "access": "free-open",
+      "status": "active",
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "ArcGIS StoryMaps page fetched directly confirming 8 stops, embedded 3D model instructions, 360° photos, and institutional contributors."
+      },
+      "provenance": {
+        "discovered_via": "academic",
+        "added_by": "swarm-history-path",
+        "added_date": "2026-12-28"
+      },
+      "creators": [
+        "Geodiversity Education Foundation",
+        "University of Toronto (Dept. of Physical and Environmental Sciences)",
+        "McMaster University (School of Earth, Environment & Society)",
+        "Canadian Geological Foundation"
+      ],
+      "tech_stack": [
+        "ArcGIS StoryMaps"
+      ],
+      "key_metrics": "8 historic building stops between Union Station (1927) and ROM (founded 1914).",
+      "tags": [
+        "heritage",
+        "architecture",
+        "3d-model",
+        "360-panorama",
+        "union-station",
+        "rom",
+        "utoronto"
+      ],
+      "notes": "Focuses on heritage building stone geology and architecture across Victorian, Beaux-Arts, and modern Crystal additions.",
+      "collection": "toronto-3d",
+      "collection_name": "Toronto 3D Index",
+      "jurisdiction": "ON",
+      "city": "Toronto",
+      "category_name": "Historical & Time-Lapse 3D Models",
+      "dimension": "heritage-archives"
+    },
+    {
       "id": "parks-canada-federal-heritage",
       "name": "Federal Heritage Designations",
       "category": "heritage-open-archives",
@@ -953,6 +1132,56 @@
       "dimension": "heritage-archives"
     },
     {
+      "id": "fort-york-awe-vr-experience",
+      "name": "Fort York Time-Travel VR Experience (AWE Company Pilot)",
+      "category": "historical-temporal",
+      "entry_type": [
+        "digital-twin"
+      ],
+      "url": "https://kryhul.com/2016/03/24/how-virtual-reality-will-transform-heritage-tourism/",
+      "summary": "Documented 2015–2016 heritage VR reconstruction developed by AWE Company Ltd. with Fort York National Historic Site, Ryerson University (now TMU), and UOIT, stripping away the Gardiner Expressway and surrounding condos to visualize 8 historical events across 300 years on the 43-acre site.",
+      "coverage": {
+        "scope": "landmark-site",
+        "area_notes": "Fort York National Historic Site (43 acres), downtown Toronto waterfront."
+      },
+      "access": "archived-offline",
+      "status": "archived",
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "medium",
+        "notes": "Secondary heritage-industry article (Mar 24, 2016) fetched directly documenting beta exit survey (105 participants); no live public app download found in 2026 searches."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "swarm-history-path",
+        "added_date": "2026-12-28"
+      },
+      "creators": [
+        "AWE Company Ltd. (Srinivas Krishna)",
+        "Fort York National Historic Site",
+        "Ryerson University (now Toronto Metropolitan University)",
+        "University of Ontario Institute of Technology"
+      ],
+      "year_published": 2016,
+      "last_updated": "2016-03-25",
+      "key_metrics": "8 historical scenarios over 300 years on the 43-acre site; 105 beta-tester exit interviews (96% engaged, 97% educational).",
+      "tags": [
+        "fort-york",
+        "vr",
+        "battle-of-york",
+        "heritage",
+        "archived"
+      ],
+      "notes": "Distinct from CyArk's 2017 LiDAR/photogrammetry documentation of Fort York (indexed in lidar-photogrammetry/cyark-fort-york-3d.yaml). Mobile/Google Cardboard VR project appears historical/offline.",
+      "collection": "toronto-3d",
+      "collection_name": "Toronto 3D Index",
+      "jurisdiction": "ON",
+      "city": "Toronto",
+      "category_name": "Historical & Time-Lapse 3D Models",
+      "dimension": "heritage-archives"
+    },
+    {
       "id": "fortress-of-louisbourg-nhs",
       "name": "Fortress of Louisbourg National Historic Site",
       "category": "heritage-museums-archives",
@@ -991,6 +1220,77 @@
       "jurisdiction": "NS",
       "city": "Halifax",
       "category_name": "Historical Maps, Archives & Maritime Heritage",
+      "dimension": "heritage-archives"
+    },
+    {
+      "id": "future-model-toronto",
+      "name": "Future Model Toronto (Stephen Velasco 3D Skyline Projections)",
+      "category": "historical-temporal",
+      "entry_type": [
+        "web-app",
+        "mesh-model"
+      ],
+      "url": "https://www.stephenvelasco.com/toronto-3d-model",
+      "demo_url": "https://www.stephenvelasco.com/downtown-core",
+      "summary": "Comprehensive 3D future-skyline visualization project modelling Existing, Under Construction, and Proposed/Approved high-rise developments across Downtown, Midtown, North York, Scarborough, Etobicoke, East York, West Toronto, Markham, and Vaughan, with interactive crossfade and timeline wipe comparisons.",
+      "coverage": {
+        "scope": "gta-gtha",
+        "area_notes": "Covers Toronto urban centres plus Vaughan Metropolitan Centre and Markham growth areas."
+      },
+      "access": "free-open",
+      "status": "active",
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "Overview, Downtown Core, and Downloads pages fetched directly; CivicTech Toronto talk and CBC News mention observed in search."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "swarm-history-path",
+        "added_date": "2026-12-28"
+      },
+      "creators": [
+        "Stephen Velasco"
+      ],
+      "related_urls": [
+        {
+          "label": "3D Massing Files & Downloads",
+          "url": "https://www.stephenvelasco.com/downloads"
+        },
+        {
+          "label": "Toronto 3D Massing Files Info",
+          "url": "https://www.stephenvelasco.com/3d-massing"
+        },
+        {
+          "label": "CivicTechTO Hacknight",
+          "url": "https://www.youtube.com/watch?v=JcV0EINzdug"
+        },
+        {
+          "label": "CBC News Toronto Construction Feature (2023)",
+          "url": "https://www.cbc.ca/news/canada/toronto/construction-development-toronto-2023-1.6685385"
+        }
+      ],
+      "tech_stack": [
+        "SketchUp"
+      ],
+      "formats": [
+        "SKP"
+      ],
+      "key_metrics": "Downtown Core view tracks 27 MTSAs, 170,000+ residential units in development, up to 106 storeys, and 3 under-construction plus 7 proposed/approved 300 m+ supertalls.",
+      "tags": [
+        "future-skyline",
+        "development-proposals",
+        "sketchup",
+        "massing",
+        "growth-projections"
+      ],
+      "notes": "Web visualization pages are free to browse. Downloadable SketchUp 3D massing files require requesting Google Drive access and are governed by a restricted development/14-day trial license (no redistribution or publishing during trial).",
+      "collection": "toronto-3d",
+      "collection_name": "Toronto 3D Index",
+      "jurisdiction": "ON",
+      "city": "Toronto",
+      "category_name": "Historical & Time-Lapse 3D Models",
       "dimension": "heritage-archives"
     },
     {
@@ -1075,6 +1375,56 @@
       "jurisdiction": "PE",
       "city": "Charlottetown",
       "category_name": "Historical Cartography & Archives",
+      "dimension": "heritage-archives"
+    },
+    {
+      "id": "goads-atlas-of-toronto-online",
+      "name": "Goad's Atlas of Toronto — Online! (Fire Insurance Plans 1880–1924)",
+      "category": "historical-temporal",
+      "entry_type": [
+        "dataset"
+      ],
+      "url": "https://skritch.blogspot.com/2012/04/goads-atlas-of-toronto-online.html",
+      "summary": "Free browser-friendly index of Charles E. Goad's scaled Toronto fire insurance atlases (1884, 1890, 1893, 1899, 1903, 1910, 1913, 1924) and insurance plans (1880, 1889), plus Great Fires of 1904 and 1895 features—primary source data for extracting lost-building footprints.",
+      "coverage": {
+        "scope": "old-toronto"
+      },
+      "access": "free-open",
+      "status": "static-snapshot",
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "Fetched directly; confirms editions 1880–1924, archival sources, and Great Fire of 1904 bonus section."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "swarm-history-path",
+        "added_date": "2026-12-28"
+      },
+      "creators": [
+        "Nathan Ng (online compilation)",
+        "Charles E. Goad Company (original cartography)"
+      ],
+      "year_published": 2012,
+      "data_sources": [
+        "Toronto Public Library",
+        "Library and Archives Canada",
+        "City of Toronto Archives"
+      ],
+      "tags": [
+        "fire-insurance-maps",
+        "goad",
+        "historical-maps",
+        "great-fire-1904",
+        "lost-buildings"
+      ],
+      "notes": "2D fire insurance atlas plates (Blogger site) indexed here because building footprints, construction materials, and editions directly underpin 3D historical reconstructions such as Toronto Through Time. Page notes original Photobucket/Dropbox hosts may vary in age; institutional originals remain at TPL, LAC, and City Archives.",
+      "collection": "toronto-3d",
+      "collection_name": "Toronto 3D Index",
+      "jurisdiction": "ON",
+      "city": "Toronto",
+      "category_name": "Historical & Time-Lapse 3D Models",
       "dimension": "heritage-archives"
     },
     {
@@ -1379,6 +1729,132 @@
       "jurisdiction": "MB",
       "city": "Winnipeg",
       "category_name": "Historical Sites & Open Archives",
+      "dimension": "heritage-archives"
+    },
+    {
+      "id": "uoft-historical-hydrography-toronto",
+      "name": "Historical Hydrography of Toronto (1802–1886)",
+      "category": "historical-temporal",
+      "entry_type": [
+        "dataset"
+      ],
+      "url": "https://borealisdata.ca/dataset.xhtml?persistentId=doi:10.5683/SP2/IYS0K9",
+      "summary": "Open GIS dataset from University of Toronto Map & Data Library digitizing 19th-century Toronto Lake Ontario shorelines, rivers, lost rivers, and creeks from georeferenced maps spanning 1802–1886 as shapefiles and Google Earth KMZ archives.",
+      "coverage": {
+        "scope": "old-toronto",
+        "area_notes": "19th-century Toronto shoreline, rivers, and creeks in NAD 1983 UTM Zone 17N."
+      },
+      "access": "free-open",
+      "status": "static-snapshot",
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "Borealis Dataverse dataset page fetched directly confirming DOI, CC BY-SA 4.0 license, files, and download count."
+      },
+      "provenance": {
+        "discovered_via": "academic",
+        "added_by": "swarm-history-path",
+        "added_date": "2026-12-28"
+      },
+      "creators": [
+        "Marcel Fortin",
+        "Jordan Hale",
+        "University of Toronto Map & Data Library"
+      ],
+      "year_published": 2015,
+      "last_updated": "2020-06-18",
+      "related_urls": [
+        {
+          "label": "U of T MDL Data Creation Projects Hub",
+          "url": "https://library.utoronto.ca/project/mdl-data-creation-projects"
+        }
+      ],
+      "license": "CC-BY-SA-4.0",
+      "formats": [
+        "SHP",
+        "KMZ"
+      ],
+      "data_sources": [
+        "Historical Atlas of Toronto (Derek Hayes, 2008)",
+        "City of Toronto Archives",
+        "Toronto Public Library",
+        "U of T Map & Data Library"
+      ],
+      "key_metrics": "Version 1.3; 29 files (121.4 MB ZIP); 4,525 downloads observed Dec 2026; NAD 1983 UTM Zone 17N.",
+      "tags": [
+        "historical-gis",
+        "shoreline",
+        "hydrography",
+        "lost-rivers",
+        "utoronto",
+        "borealis"
+      ],
+      "notes": "Authoritative 2D/Google Earth historical shoreline dataset directly feeding 3D historical reconstructions of Toronto including DataShark's 1793–2026 3D timelapse.",
+      "collection": "toronto-3d",
+      "collection_name": "Toronto 3D Index",
+      "jurisdiction": "ON",
+      "city": "Toronto",
+      "category_name": "Historical & Time-Lapse 3D Models",
+      "dimension": "heritage-archives"
+    },
+    {
+      "id": "historical-maps-of-toronto-nathan-ng",
+      "name": "Historical Maps of Toronto (Nathan Ng)",
+      "category": "historical-temporal",
+      "entry_type": [
+        "dataset"
+      ],
+      "url": "https://oldtorontomaps.blogspot.com/p/index-of-maps.html",
+      "summary": "Curated public-access index of significant historical maps of York and Toronto from 1787 to 1902+ (plus annexation and crown-land maps), including Mann, Bouchette, Aitken, Phillpotts, Cane (1842), Boulton (1858), and bird's-eye views—widely referenced when building historical 3D models.",
+      "coverage": {
+        "scope": "old-toronto",
+        "area_notes": "Town of York, early City of Toronto, Yorkville, High Park, and Don River straightening plans (1787–2003)."
+      },
+      "access": "free-open",
+      "status": "static-snapshot",
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "Complete map index page fetched directly confirming editions, dates, and linked ArcGIS comparison tool."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "swarm-history-path",
+        "added_date": "2026-12-28"
+      },
+      "creators": [
+        "Nathan Ng"
+      ],
+      "related_urls": [
+        {
+          "label": "Project Home (Historical Maps of Toronto)",
+          "url": "http://oldtorontomaps.blogspot.com/"
+        },
+        {
+          "label": "Toronto Historic Maps GIS Comparison Tool (ArcGIS)",
+          "url": "https://www.arcgis.com/home/item.html?id=d38469bfb363441d98b21f239adfd0a3"
+        }
+      ],
+      "data_sources": [
+        "City of Toronto Archives",
+        "Toronto Public Library",
+        "Library and Archives Canada"
+      ],
+      "tags": [
+        "historical-maps",
+        "cartography",
+        "town-of-york",
+        "archive",
+        "shoreline"
+      ],
+      "notes": "Primarily 2D scanned historical maps and bird's-eye views (Blogger site), indexed here as a core archival source feeding historical 3D Toronto reconstructions. See also Goad's Atlas of Toronto — Online! by the same compiler.",
+      "collection": "toronto-3d",
+      "collection_name": "Toronto 3D Index",
+      "jurisdiction": "ON",
+      "city": "Toronto",
+      "category_name": "Historical & Time-Lapse 3D Models",
       "dimension": "heritage-archives"
     },
     {
@@ -1731,6 +2207,61 @@
       "dimension": "heritage-archives"
     },
     {
+      "id": "uoft-lost-rivers-gis",
+      "name": "Lost Rivers — Disappearing Rivers of Toronto (GIS Dataset)",
+      "category": "historical-temporal",
+      "entry_type": [
+        "dataset"
+      ],
+      "url": "https://borealisdata.ca/dataset.xhtml?persistentId=doi:10.5683/SP2/2AHETH",
+      "summary": "Open GIS and Google Earth dataset digitized by U of T Map & Data Library in partnership with the Lost Rivers project and Geohistory-Géohistoire Canada, mapping Toronto's buried and disappeared creeks, streams, and historical waterways.",
+      "coverage": {
+        "scope": "city-of-toronto",
+        "area_notes": "Bounding box -79.639 to -79.113 W, 43.580 to 43.855 N (City of Toronto)."
+      },
+      "access": "free-open",
+      "status": "static-snapshot",
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "Borealis Dataverse dataset page fetched directly confirming Version 3.0, CC BY-NC-SA 4.0 license, files, and download count."
+      },
+      "provenance": {
+        "discovered_via": "academic",
+        "added_by": "swarm-history-path",
+        "added_date": "2026-12-28"
+      },
+      "creators": [
+        "Marcel Fortin (University of Toronto)",
+        "Lost Rivers Project",
+        "Geohistory-Géohistoire Canada"
+      ],
+      "year_published": 2020,
+      "last_updated": "2022-04-27",
+      "license": "CC-BY-NC-SA-4.0",
+      "formats": [
+        "SHP",
+        "KMZ",
+        "GDB"
+      ],
+      "key_metrics": "Version 3.0; 4 public files (5.3 MB ZIP, incl. LR_Toronto_Composite.gdb.tar); 784 downloads observed Dec 2026.",
+      "tags": [
+        "historical-gis",
+        "lost-rivers",
+        "hydrography",
+        "utoronto",
+        "borealis"
+      ],
+      "notes": "Foundational historical hydrography layer feeding terrain, watershed, and 3D historical reconstructions of Toronto's buried creeks and ravines.",
+      "collection": "toronto-3d",
+      "collection_name": "Toronto 3D Index",
+      "jurisdiction": "ON",
+      "city": "Toronto",
+      "category_name": "Historical & Time-Lapse 3D Models",
+      "dimension": "heritage-archives"
+    },
+    {
       "id": "lower-fort-garry-nhs",
       "name": "Lower Fort Garry National Historic Site",
       "category": "heritage-archives",
@@ -1958,6 +2489,65 @@
         "census",
         "tmu"
       ],
+      "collection": "toronto-3d",
+      "collection_name": "Toronto 3D Index",
+      "jurisdiction": "ON",
+      "city": "Toronto",
+      "category_name": "Historical & Time-Lapse 3D Models",
+      "dimension": "heritage-archives"
+    },
+    {
+      "id": "seanmarshall-historical-streetcar-maps",
+      "name": "Mapping Toronto's Streetcar Network (1861–2016)",
+      "category": "historical-temporal",
+      "entry_type": [
+        "dataset"
+      ],
+      "url": "https://seanmarshall.ca/2016/12/08/mapping-torontos-streetcar-network-the-horsecar-era-1861-to-1891/",
+      "summary": "Three-part historical transit cartography series by Sean Marshall mapping the evolution of Toronto's streetcar routes across the horsecar era (1861–1891), electric Toronto Railway Company era (1891–1921), and TTC era (1921–2016).",
+      "coverage": {
+        "scope": "city-of-toronto"
+      },
+      "access": "free-open",
+      "status": "static-snapshot",
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "search-snippet",
+        "confidence": "medium",
+        "notes": "All three article URLs and Transit Toronto historical system-map archive observed verbatim in search snippets; pages not directly browsed."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "swarm-history-path",
+        "added_date": "2026-12-28"
+      },
+      "creators": [
+        "Sean Marshall"
+      ],
+      "year_published": "2016-2017",
+      "last_updated": "2017-01-16",
+      "related_urls": [
+        {
+          "label": "Part 2 — Age of Electric (1891–1921)",
+          "url": "https://seanmarshall.ca/2016/12/15/mapping-torontos-streetcar-network-the-age-of-electric-1891-to-1921/"
+        },
+        {
+          "label": "Part 3 — TTC Era (1921–2016)",
+          "url": "https://seanmarshall.ca/2017/01/11/mapping-torontos-street-railways-in-the-ttc-era-1921-2016/"
+        },
+        {
+          "label": "Transit Toronto Historical TTC System Maps (incl. 1954 & 1961)",
+          "url": "https://transittoronto.ca/spare/0053.shtml"
+        }
+      ],
+      "tags": [
+        "streetcar",
+        "ttc",
+        "historical-maps",
+        "timeline",
+        "transit"
+      ],
+      "notes": "2D historical cartographic reference series indexed while direct Borealis DOI for U of T MDL's Toronto Historical Streetcar Routes (1861–1961) dataset remains unlocated.",
       "collection": "toronto-3d",
       "collection_name": "Toronto 3D Index",
       "jurisdiction": "ON",
@@ -2444,6 +3034,70 @@
       "dimension": "heritage-archives"
     },
     {
+      "id": "oldto-historical-photo-map",
+      "name": "OldTO (Revived Historical Photo Map of Toronto)",
+      "category": "historical-temporal",
+      "entry_type": [
+        "web-app",
+        "source-code"
+      ],
+      "url": "https://www.oldto.org/",
+      "repo_url": "https://github.com/sidewalklabs/oldto",
+      "summary": "Interactive geocoded historical map of City of Toronto Archives photographs dating back to 1856, originally built by Sidewalk Labs (open-sourced under Apache-2.0) and later revived by Back Lane Studios and expanded by 1RG Labs with 125,000+ digitized images, historic map overlays, and a timeline slider.",
+      "coverage": {
+        "scope": "city-of-toronto"
+      },
+      "access": "free-open",
+      "status": "active",
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "community-report",
+        "confidence": "medium",
+        "notes": "oldto.org was not directly fetchable via browse tool; facts corroborated across Back Lane Studios homepage, blogTO (Nov 2024), and archived sidewalklabs/oldto GitHub API metadata."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "swarm-history-path",
+        "added_date": "2026-12-28"
+      },
+      "creators": [
+        "Dan Vanderkam / Sidewalk Labs (original)",
+        "Back Lane Studios & Michael Lenaghan (revival)",
+        "Andrew Louis / 1RG Labs (expansion)"
+      ],
+      "year_published": "2018-2026",
+      "related_urls": [
+        {
+          "label": "Back Lane Studios Project Update",
+          "url": "https://backlanestudios.ca/"
+        },
+        {
+          "label": "blogTO Revival Report (Nov 2024)",
+          "url": "https://www.blogto.com/city/2024/11/oldto-toronto-history-photo-map/"
+        }
+      ],
+      "license": "Apache-2.0",
+      "open_source": true,
+      "data_sources": [
+        "City of Toronto Archives"
+      ],
+      "key_metrics": "125,000+ digitized images from City of Toronto Archives (per Back Lane Studios); original GitHub repo archived Dec 2022 (30 stars).",
+      "tags": [
+        "historical-photos",
+        "timeline",
+        "archive",
+        "geocoded",
+        "sidewalk-labs"
+      ],
+      "notes": "Primarily a 2D geocoded historical photograph and map archive rather than a 3D model, indexed here because it directly feeds temporal/3D historical Toronto reconstructions such as Toronto Through Time.",
+      "collection": "toronto-3d",
+      "collection_name": "Toronto 3D Index",
+      "jurisdiction": "ON",
+      "city": "Toronto",
+      "category_name": "Historical & Time-Lapse 3D Models",
+      "dimension": "heritage-archives"
+    },
+    {
       "id": "panb-land-grants",
       "name": "PANB Historical Land Grants Index",
       "category": "heritage-archives",
@@ -2780,6 +3434,107 @@
       "dimension": "heritage-archives"
     },
     {
+      "id": "waterfront-toronto-quayside-qipr-experience",
+      "name": "Quayside Infrastructure & Public Realm (QIPR) Interactive Experience",
+      "category": "historical-temporal",
+      "entry_type": [
+        "web-app",
+        "video-timelapse"
+      ],
+      "url": "https://www.waterfrontoronto.ca/qipr-experience/",
+      "summary": "Official Waterfront Toronto interactive 3D-rendered aerial animation illustrating the transformation of Toronto's 12-acre eastern waterfront Quayside site, Parliament Slip lakefill, Queens Quay East extension, Keating Channel Pedestrian Bridge, and future Phases 1–2 connecting to Ookwemin Minising.",
+      "coverage": {
+        "scope": "waterfront-portlands",
+        "area_notes": "Bonnycastle St to Victory Soya Mills Silos, Parliament Slip, Queens Quay East, Keating Channel, and Biidaasige Park / Ookwemin Minising."
+      },
+      "access": "free-open",
+      "status": "active",
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "Waterfront Toronto interactive experience page and descriptive transcript fetched directly confirming chapters, hotspots, and accessibility features."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "swarm-history-path",
+        "added_date": "2026-12-28"
+      },
+      "creators": [
+        "Waterfront Toronto",
+        "West 8 / DTAH / WSP / MinoKamik Collective (public realm design credits)"
+      ],
+      "tags": [
+        "waterfront",
+        "quayside",
+        "port-lands",
+        "future-skyline",
+        "animation",
+        "lakefill"
+      ],
+      "notes": "Interactive chaptered 3D aerial sweep with hotspots, before/after transitions, keyboard navigation, closed captions, and PDF transcript; conceptual renderings subject to change.",
+      "collection": "toronto-3d",
+      "collection_name": "Toronto 3D Index",
+      "jurisdiction": "ON",
+      "city": "Toronto",
+      "category_name": "Historical & Time-Lapse 3D Models",
+      "dimension": "heritage-archives"
+    },
+    {
+      "id": "raccoonix-toronto-historical-streetview",
+      "name": "Raccoonix — Toronto Historical Streetview",
+      "category": "historical-temporal",
+      "entry_type": [
+        "web-app"
+      ],
+      "url": "https://raccoonix.jacobfilipp.com/",
+      "summary": "Independent revival of Sidewalk Labs' open-source OldTO geocoded photo map launched in March 2026 by Jacob Filipp, combining City of Toronto Archives photos with Toronto Public Library images absent from oldto.org.",
+      "coverage": {
+        "scope": "city-of-toronto"
+      },
+      "access": "free-open",
+      "status": "active",
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "search-snippet",
+        "confidence": "medium",
+        "notes": "Author's launch post (jacobfilipp.com/historical-streetview/) fetched directly; app URL observed in search snippets and linked from the post."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "swarm-history-path",
+        "added_date": "2026-12-28"
+      },
+      "creators": [
+        "Jacob Filipp"
+      ],
+      "year_published": 2026,
+      "last_updated": "2026-03-02",
+      "related_urls": [
+        {
+          "label": "Creator Write-Up",
+          "url": "https://jacobfilipp.com/historical-streetview/"
+        }
+      ],
+      "data_sources": [
+        "City of Toronto Archives",
+        "Toronto Public Library (Digital Archive Ontario)"
+      ],
+      "tags": [
+        "historical-photos",
+        "oldto",
+        "archive",
+        "geocoded"
+      ],
+      "notes": "Primarily a 2D geocoded historical photo viewer rather than a 3D model, complementing oldto.org with additional Toronto Public Library archival images for historical research and streetscape reconstruction.",
+      "collection": "toronto-3d",
+      "collection_name": "Toronto 3D Index",
+      "jurisdiction": "ON",
+      "city": "Toronto",
+      "category_name": "Historical & Time-Lapse 3D Models",
+      "dimension": "heritage-archives"
+    },
+    {
       "id": "reciprocal-research-network",
       "name": "Reciprocal Research Network (RRN)",
       "category": "archives-museums-reconciliation",
@@ -3054,30 +3809,92 @@
         "video-timelapse"
       ],
       "url": "https://www.youtube.com/watch?v=J6iIB_KUQZ4",
-      "summary": "YouTube 3D city timelapse rewinding modern Toronto back to forest and shoreline and rebuilding from the Toronto Carrying Place through today.",
+      "summary": "Blender-rendered 3D city timelapse rewinding modern Toronto back to forest and lakeshore and rebuilding from the Toronto Carrying Place (1700) through Fort Rouillé, Town of York, the 1813 Battle of York, the 1904 Great Fire, and modern high-rise growth.",
       "coverage": {
-        "scope": "city-of-toronto"
+        "scope": "city-of-toronto",
+        "area_notes": "Modern City of Toronto lakeshore and built footprint reconstructed from historical periods back to 1700."
       },
       "access": "free-open",
       "status": "static-snapshot",
       "last_verified": "2026-12-28",
       "verification": {
-        "method": "search-snippet",
-        "confidence": "medium"
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "YouTube video page metadata and description fetched directly (534 views observed Dec 2026)."
       },
       "provenance": {
         "discovered_via": "youtube",
         "added_by": "antigravity-agent",
         "added_date": "2026-12-28"
       },
+      "creators": [
+        "Humanity Archives | History in 3D (@HumanityArchives_3D)"
+      ],
       "year_published": 2026,
       "last_updated": "2026-11-04",
+      "tech_stack": [
+        "Blender"
+      ],
+      "data_sources": [
+        "OpenStreetMap",
+        "City of Toronto 3D Massing",
+        "Mapzen / AWS Terrain Tiles",
+        "Statistics Canada censuses and estimates"
+      ],
       "tags": [
         "timelapse",
         "youtube",
         "history",
-        "carrying-place"
+        "carrying-place",
+        "blender"
       ],
+      "notes": "Stylised 3D reconstruction rendered in Blender; description notes no AI image or video generation was used, though narration uses an AI voice reading an original script.",
+      "collection": "toronto-3d",
+      "collection_name": "Toronto 3D Index",
+      "jurisdiction": "ON",
+      "city": "Toronto",
+      "category_name": "Historical & Time-Lapse 3D Models",
+      "dimension": "heritage-archives"
+    },
+    {
+      "id": "city-of-toronto-great-fire-1904-exhibit",
+      "name": "The Great Fire of 1904 — City of Toronto Archives Web Exhibit",
+      "category": "historical-temporal",
+      "entry_type": [
+        "dataset"
+      ],
+      "url": "https://www.toronto.ca/explore-enjoy/history-art-culture/online-exhibits/web-exhibits/web-exhibits-significant-events/the-great-fire-of-1904/",
+      "summary": "Official City of Toronto Archives web exhibit mapping the April 19, 1904 Great Fire destruction zone onto Charles Goad's April 1904 fire insurance plan (MT 799) paired with numbered, directional pre- and post-fire photographs of Bay, Wellington, Front, and Esplanade.",
+      "coverage": {
+        "scope": "downtown-core",
+        "area_notes": "Wellington St W, Bay St, Front St W, Yonge St, and The Esplanade burn zone in downtown Toronto."
+      },
+      "access": "free-open",
+      "status": "static-snapshot",
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "City of Toronto Archives exhibit page fetched directly (modified April 15, 2021) confirming Goad MT 799 map and archival photo series."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "swarm-history-path",
+        "added_date": "2026-12-28"
+      },
+      "creators": [
+        "City of Toronto Archives",
+        "Charles Edwin Goad (April 1904 fire insurance map)"
+      ],
+      "last_updated": "2021-04-15",
+      "tags": [
+        "great-fire-1904",
+        "fire-insurance-maps",
+        "historical-photos",
+        "archive",
+        "lost-buildings"
+      ],
+      "notes": "2D archival fire-extent map and photo survey rather than a 3D model, indexed as primary source evidence referenced by 1904-era historical 3D Toronto reconstructions.",
       "collection": "toronto-3d",
       "collection_name": "Toronto 3D Index",
       "jurisdiction": "ON",
@@ -3237,34 +4054,349 @@
         "video-timelapse"
       ],
       "url": "https://www.youtube.com/watch?v=cJkSuqSgxto",
-      "summary": "YouTube 3D urban-evolution timelapse animating Toronto from 1793 to 2026 using OpenStreetMap and U of T's Historical Hydrography of Toronto (1802–1886).",
+      "summary": "Data-driven 3D urban-evolution timelapse animating 233 years of Toronto (1793–2026) in Blender from OpenStreetMap, U of T historical hydrography and Don Valley mapping GIS datasets, historic maps (1818–1924), City aerial photos, and EU GHSL satellite grids.",
       "coverage": {
-        "scope": "old-toronto"
+        "scope": "old-toronto",
+        "area_notes": "Covers early York, harbour fills, Eastern Gap, Port Lands, Leslie Street Spit, and the Don River's new mouth."
       },
       "access": "free-open",
       "status": "static-snapshot",
       "last_verified": "2026-12-28",
       "verification": {
-        "method": "search-snippet",
-        "confidence": "medium"
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "YouTube video page metadata, chapters, and source citations fetched directly (~160K views observed Dec 2026)."
       },
       "provenance": {
         "discovered_via": "youtube",
         "added_by": "antigravity-agent",
         "added_date": "2026-12-28"
       },
+      "creators": [
+        "DataShark (@datasharkyt)"
+      ],
       "year_published": 2026,
       "last_updated": "2026-11-22",
+      "tech_stack": [
+        "Blender"
+      ],
       "data_sources": [
         "OpenStreetMap",
-        "Historical Hydrography of Toronto 1802–1886 (U of T)"
+        "Historical Hydrography of Toronto 1802–1886 (U of T)",
+        "Don Valley Historical Mapping Project (U of T)",
+        "City of Toronto aerial photographs (1931–2025) and georeferenced historical maps",
+        "EU GHSL (European Commission JRC)",
+        "AWS Terrain Tiles"
       ],
+      "key_metrics": "10:01 duration; 233-year span (1793–2026); ~160K views and 869 likes observed Dec 2026.",
       "tags": [
         "timelapse",
         "youtube",
         "history",
-        "hydrography"
+        "hydrography",
+        "blender",
+        "port-lands"
       ],
+      "notes": "Custom Blender models placed at real coordinates for CN Tower, SkyDome, Fort York, and Gibraltar Point Lighthouse; description states no AI image or video generator was used.",
+      "collection": "toronto-3d",
+      "collection_name": "Toronto 3D Index",
+      "jurisdiction": "ON",
+      "city": "Toronto",
+      "category_name": "Historical & Time-Lapse 3D Models",
+      "dimension": "heritage-archives"
+    },
+    {
+      "id": "toronto-1837-model-city-storymap",
+      "name": "Toronto 1837 — A Model City (Interactive Virtual Exhibit)",
+      "category": "historical-temporal",
+      "entry_type": [
+        "web-app"
+      ],
+      "url": "https://storymaps.arcgis.com/stories/c34c31ca097a40ac80295a8a81c8e800",
+      "summary": "Interactive ArcGIS StoryMaps virtual edition of the physical 1837 Toronto scale model displayed at Toronto's First Post Office, digitally mapped by Mike Carter (Jan 2025) with close-up photography by Sophie Heins and audio narration across ~50 early landmarks.",
+      "coverage": {
+        "scope": "old-toronto",
+        "area_notes": "1837 Town of York / early City of Toronto core, shoreline, and Taddle Creek (Old Town / St. Lawrence to Moss Park and Yonge)."
+      },
+      "access": "free-open",
+      "status": "active",
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "Both the ArcGIS StoryMap page and Town of York Historical Society Exhibits page fetched directly confirming Jan 15, 2025 date and credits."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "swarm-history-path",
+        "added_date": "2026-12-28"
+      },
+      "creators": [
+        "Mike Carter (digital mapping)",
+        "Sophie Heins (photography)",
+        "Town of York Historical Society (Toronto's First Post Office)"
+      ],
+      "year_published": 2025,
+      "last_updated": "2025-01-15",
+      "related_urls": [
+        {
+          "label": "Toronto's First Post Office Virtual Exhibits",
+          "url": "https://www.townofyork.com/exhibits"
+        }
+      ],
+      "tech_stack": [
+        "ArcGIS StoryMaps"
+      ],
+      "data_sources": [
+        "Toronto in 1837 physical scale model (Toronto's First Post Office)",
+        "Toronto in 1837: A Model City companion book (1995)"
+      ],
+      "tags": [
+        "town-of-york",
+        "1837",
+        "storymap",
+        "virtual-exhibit",
+        "lost-buildings",
+        "shoreline"
+      ],
+      "notes": "Virtual exhibit reproduces text from the 1995 companion book (museum notes some narratives may differ from current historical scholarship). Companion physical scale model is indexed separately in physical-scale-models/.",
+      "collection": "toronto-3d",
+      "collection_name": "Toronto 3D Index",
+      "jurisdiction": "ON",
+      "city": "Toronto",
+      "category_name": "Historical & Time-Lapse 3D Models",
+      "dimension": "heritage-archives"
+    },
+    {
+      "id": "school-of-cities-toronto-boundary-history",
+      "name": "Toronto Boundary History (1834–Present)",
+      "category": "historical-temporal",
+      "entry_type": [
+        "web-app",
+        "dataset",
+        "source-code"
+      ],
+      "url": "https://schoolofcities.github.io/toronto-boundary-history/",
+      "repo_url": "https://github.com/schoolofcities/toronto-boundary-history",
+      "summary": "Interactive timeline and complete topological GIS dataset from U of T's School of Cities mapping all 61 historical Toronto annexations and amalgamations from 1834 through 1998, downloadable as WGS84 GeoJSON and TopoJSON.",
+      "coverage": {
+        "scope": "city-of-toronto",
+        "area_notes": "Covers all 61 areas annexed or amalgamated into the modern City of Toronto (636.5 km² computed land area)."
+      },
+      "access": "free-open",
+      "status": "active",
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "github-api",
+        "confidence": "high",
+        "notes": "Repository metadata and full README fetched via gh api (MIT license, created Dec 4 2026, pushed Dec 8 2026); live GitHub Pages URL was not directly fetchable via browse tool."
+      },
+      "provenance": {
+        "discovered_via": "github",
+        "added_by": "swarm-history-path",
+        "added_date": "2026-12-28"
+      },
+      "creators": [
+        "School of Cities (University of Toronto)"
+      ],
+      "year_published": 2026,
+      "last_updated": "2026-12-08",
+      "related_urls": [
+        {
+          "label": "U of T MDL Annexation Boundaries (1834–1967)",
+          "url": "https://mdl-data.library.utoronto.ca/items/show/123"
+        },
+        {
+          "label": "City of Toronto Archives 1967 Annexation Map",
+          "url": "https://www.toronto.ca/ext/archives/s0727/s0727_it0122.jpg"
+        },
+        {
+          "label": "City of Toronto Open Data Regional Boundary",
+          "url": "https://open.toronto.ca/dataset/regional-municipal-boundary/"
+        }
+      ],
+      "license": "MIT",
+      "open_source": true,
+      "tech_stack": [
+        "Svelte",
+        "D3.js",
+        "MapLibre GL"
+      ],
+      "formats": [
+        "GeoJSON",
+        "TopoJSON"
+      ],
+      "data_sources": [
+        "U of T MDL Historical Annexation Boundaries (1834–1967)",
+        "CCRI 1951 Census subdivision boundaries",
+        "Borealis 1971/1981 census geography (doi:10.5683/SP4/5OJM21, SP4/DBVK6Q, SP4/VBANX1)",
+        "City of Toronto Regional Municipal Boundary (1998)",
+        "OpenStreetMap (2026 Lake Ontario shoreline)"
+      ],
+      "key_metrics": "61 annexation/amalgamation polygons; 50 annexations (1834–1967) + Metro/1998 amalgamation; 636.5 km² land area.",
+      "tags": [
+        "historical-gis",
+        "annexation",
+        "amalgamation",
+        "timeline",
+        "school-of-cities",
+        "maplibre"
+      ],
+      "notes": "2D topological boundary timeline (not a 3D building model); directly bridges the missing U of T MDL 1834–1967 annexation dataset DOI and frames temporal urban-growth visualizations. README discloses AI-assisted code/map parsing, double-checked by authors.",
+      "collection": "toronto-3d",
+      "collection_name": "Toronto 3D Index",
+      "jurisdiction": "ON",
+      "city": "Toronto",
+      "category_name": "Historical & Time-Lapse 3D Models",
+      "dimension": "heritage-archives"
+    },
+    {
+      "id": "uoft-building-construction-dates",
+      "name": "Toronto Building Construction Dates (Pre-1901–2003)",
+      "category": "historical-temporal",
+      "entry_type": [
+        "dataset"
+      ],
+      "url": "https://borealisdata.ca/dataset.xhtml?persistentId=doi:10.5683/SP3/UCAWTY",
+      "summary": "Parcel-level historical GIS shapefile from U of T Map & Data Library joining building construction-era dates from a 2003 City of Toronto PDF map onto 2021 Toronto property parcel boundaries, useful for dating 3D city massing extrusions.",
+      "coverage": {
+        "scope": "city-of-toronto",
+        "area_notes": "Bounding box -79.639 to -79.113 W, 43.580 to 43.855 N (City of Toronto parcel boundaries)."
+      },
+      "access": "free-open",
+      "status": "static-snapshot",
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "Borealis Dataverse dataset page fetched directly confirming DOI, CC BY-NC 4.0 license, file size, and disclaimer."
+      },
+      "provenance": {
+        "discovered_via": "academic",
+        "added_by": "swarm-history-path",
+        "added_date": "2026-12-28"
+      },
+      "creators": [
+        "Marcel Fortin (University of Toronto)"
+      ],
+      "year_published": 2022,
+      "last_updated": "2022-04-27",
+      "license": "CC-BY-NC-4.0",
+      "formats": [
+        "SHP"
+      ],
+      "data_sources": [
+        "City of Toronto Building Construction Date Map PDF (2003)",
+        "Toronto Parcels (2021)"
+      ],
+      "key_metrics": "Version 1.1; 79.2 MB shapefile ZIP; 466 downloads observed Dec 2026.",
+      "tags": [
+        "historical-gis",
+        "building-ages",
+        "parcels",
+        "utoronto",
+        "borealis"
+      ],
+      "notes": "Not an official City of Toronto dataset; publisher explicitly cautions it is for reference, teaching, and consultation only (not official analysis). Non-commercial CC BY-NC 4.0 license.",
+      "collection": "toronto-3d",
+      "collection_name": "Toronto 3D Index",
+      "jurisdiction": "ON",
+      "city": "Toronto",
+      "category_name": "Historical & Time-Lapse 3D Models",
+      "dimension": "heritage-archives"
+    },
+    {
+      "id": "uoft-historical-ward-boundaries",
+      "name": "Toronto Historical Ward & Annexation Boundaries (1834–1914)",
+      "category": "historical-temporal",
+      "entry_type": [
+        "dataset"
+      ],
+      "url": "https://borealisdata.ca/dataset.xhtml?persistentId=doi:10.5683/SP3/J9NXFN",
+      "summary": "Historical GIS shapefile series from U of T Map & Data Library mapping City of Toronto municipal ward boundaries (1834–1908) and annexation boundary changes (1834–1914) across the expanding 19th- and early-20th-century city.",
+      "coverage": {
+        "scope": "old-toronto",
+        "area_notes": "Bounding box -79.488 to -79.279 W, 43.617 to 43.736 N (historical City of Toronto)."
+      },
+      "access": "free-open",
+      "status": "static-snapshot",
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "Borealis Dataverse dataset page fetched directly confirming Version 1.2, CC BY-SA 4.0 license, and 5 shapefile archives."
+      },
+      "provenance": {
+        "discovered_via": "academic",
+        "added_by": "swarm-history-path",
+        "added_date": "2026-12-28"
+      },
+      "creators": [
+        "Marcel Fortin (University of Toronto)"
+      ],
+      "year_published": 2022,
+      "last_updated": "2022-06-03",
+      "license": "CC-BY-SA-4.0",
+      "formats": [
+        "SHP"
+      ],
+      "key_metrics": "Version 1.2; 5 archives (30.0 KB total); 270 downloads observed Dec 2026.",
+      "tags": [
+        "historical-gis",
+        "wards",
+        "annexation",
+        "utoronto",
+        "borealis"
+      ],
+      "notes": "Foundational 2D historical boundary series used to frame temporal GIS maps and historical 3D urban-growth visualizations of Toronto.",
+      "collection": "toronto-3d",
+      "collection_name": "Toronto 3D Index",
+      "jurisdiction": "ON",
+      "city": "Toronto",
+      "category_name": "Historical & Time-Lapse 3D Models",
+      "dimension": "heritage-archives"
+    },
+    {
+      "id": "toronto-skyline-2030-3d-walkthrough",
+      "name": "Toronto Skyline in 2030?! a 3D Walkthrough",
+      "category": "historical-temporal",
+      "entry_type": [
+        "video-timelapse"
+      ],
+      "url": "https://www.youtube.com/watch?v=kNZjNZy8-oU",
+      "summary": "Popular 3D walkthrough video on YouTube previewing Toronto's projected 2030 skyline, highlighting supertall and high-rise developments (such as The One, Sky Tower, Canada House, Mirvish + Gehry, and Sugar Wharf) using models from FutureModelTO and 3D CityScapes.",
+      "coverage": {
+        "scope": "downtown-core"
+      },
+      "access": "free-open",
+      "status": "static-snapshot",
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "YouTube video page fetched directly confirming title, channel, description, ~126K views, and 2.6K likes."
+      },
+      "provenance": {
+        "discovered_via": "youtube",
+        "added_by": "swarm-history-path",
+        "added_date": "2026-12-28"
+      },
+      "creators": [
+        "Precondo (@Precondo)",
+        "Future Model Toronto (model credit)",
+        "3D CityScapes (model credit)"
+      ],
+      "year_published": 2021,
+      "last_updated": "2021-01-24",
+      "key_metrics": "~126K views and 2.6K likes observed Dec 2026.",
+      "tags": [
+        "future-skyline",
+        "youtube",
+        "3d-walkthrough",
+        "skyscrapers",
+        "downtown"
+      ],
+      "notes": "Snapshot reflects 2021 development pipeline projections; several depicted proposals have since been revised, completed, or cancelled.",
       "collection": "toronto-3d",
       "collection_name": "Toronto 3D Index",
       "jurisdiction": "ON",
@@ -3338,6 +4470,111 @@
       "repo_url": "https://github.com/andreas-duess/toronto-through-time",
       "license": "MIT",
       "open_source": true,
+      "collection": "toronto-3d",
+      "collection_name": "Toronto 3D Index",
+      "jurisdiction": "ON",
+      "city": "Toronto",
+      "category_name": "Historical & Time-Lapse 3D Models",
+      "dimension": "heritage-archives"
+    },
+    {
+      "id": "cityborn3d-toronto-timelapse",
+      "name": "Toronto | 3D Timelapse (Cityborn3D)",
+      "category": "historical-temporal",
+      "entry_type": [
+        "video-timelapse"
+      ],
+      "url": "https://www.youtube.com/watch?v=gaP2T3EIK2g",
+      "summary": "3D historical evolution timelapse on YouTube animating Toronto from 1793 Town of York through the 1813 Battle of York, Victorian growth, the 1904 Great Fire, Metro era, 1973 tower boom, and 2000s megacity using OpenStreetMap and historical maps.",
+      "coverage": {
+        "scope": "old-toronto"
+      },
+      "access": "free-open",
+      "status": "static-snapshot",
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "YouTube video page fetched directly confirming chapters, data credits, and 7.3K views (published Nov 3, 2026)."
+      },
+      "provenance": {
+        "discovered_via": "youtube",
+        "added_by": "swarm-history-path",
+        "added_date": "2026-12-28"
+      },
+      "creators": [
+        "Cityborn3D (@Cityborn3D)"
+      ],
+      "year_published": 2026,
+      "last_updated": "2026-11-03",
+      "data_sources": [
+        "OpenStreetMap",
+        "Historical maps (per description)",
+        "Sketchfab CC BY landmark models (CN Tower by gula, Schooner by Tobias.De.Maine)"
+      ],
+      "key_metrics": "~7.3K views and 66 likes observed Dec 2026; chapters from 1793 to 2000+.",
+      "tags": [
+        "timelapse",
+        "youtube",
+        "history",
+        "great-fire-1904",
+        "town-of-york"
+      ],
+      "notes": "Description cautions that building dates are estimated for animation and landmark models are simplified reconstructions.",
+      "collection": "toronto-3d",
+      "collection_name": "Toronto 3D Index",
+      "jurisdiction": "ON",
+      "city": "Toronto",
+      "category_name": "Historical & Time-Lapse 3D Models",
+      "dimension": "heritage-archives"
+    },
+    {
+      "id": "tmu-rapid-transit-temporal-map-1954-2030",
+      "name": "Toronto's Rapid Transit System Throughout the Years (1954–2030)",
+      "category": "historical-temporal",
+      "entry_type": [
+        "research-paper",
+        "video-timelapse"
+      ],
+      "url": "https://spatial.blog.torontomu.ca/2022/11/24/torontos-rapid-transit-system-throughout-the-years-1954-to-2030-creating-an-animated-temporal-map-on-arcgis-pro/",
+      "summary": "TMU Master of Spatial Analysis project and tutorial using ArcGIS Pro's time-slider animation to visualize TTC subway and LRT network expansion from 1954 through planned 2030 lines using Metrolinx's Future Regional Transit Network shapefile.",
+      "coverage": {
+        "scope": "city-of-toronto"
+      },
+      "access": "free-open",
+      "status": "static-snapshot",
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "TMU blog post fetched directly confirming creator, course (SA8905 Fall 2022), methodology, and Metrolinx Open Data source."
+      },
+      "provenance": {
+        "discovered_via": "academic",
+        "added_by": "swarm-history-path",
+        "added_date": "2026-12-28"
+      },
+      "creators": [
+        "Johnson Lumague",
+        "Toronto Metropolitan University"
+      ],
+      "year_published": 2022,
+      "last_updated": "2023-01-18",
+      "tech_stack": [
+        "ArcGIS Pro"
+      ],
+      "data_sources": [
+        "Metrolinx Future Regional Transit Network Shapefile",
+        "TTC Milestones"
+      ],
+      "tags": [
+        "transit",
+        "ttc",
+        "timeline",
+        "arcgis-pro",
+        "tmu"
+      ],
+      "notes": "Projected future opening dates reflect 2022 Metrolinx schedules (some lines such as Line 5 Eglinton and Line 6 Finch West have since completed or shifted timelines).",
       "collection": "toronto-3d",
       "collection_name": "Toronto 3D Index",
       "jurisdiction": "ON",
@@ -3587,6 +4824,61 @@
       "collection": "canada-indigenous-languages",
       "collection_name": "Indigenous Knowledge, Languages, Treaties & Archives",
       "category_name": "Archives, Virtual Museums & Reconciliation",
+      "dimension": "heritage-archives"
+    },
+    {
+      "id": "elrod-toronto-400-years-3d-timelapse",
+      "name": "Watch TORONTO Grow for 400 Years — 3D Timelapse (Elrod)",
+      "category": "historical-temporal",
+      "entry_type": [
+        "video-timelapse"
+      ],
+      "url": "https://www.youtube.com/watch?v=1xKGKrD1wMs",
+      "summary": "9-minute 3D historical timelapse on YouTube animating Toronto from the Carrying Place and French fort through the 1793 Town of York, 1813 attack, 1858 Island storm cut, lakefill expansion, 1904 Great Fire, Union Station, New City Hall, CN Tower, and modern skyline.",
+      "coverage": {
+        "scope": "old-toronto"
+      },
+      "access": "free-open",
+      "status": "static-snapshot",
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "YouTube video page fetched directly confirming chapters, open-data credits, and ~42K views (published Oct 25, 2026)."
+      },
+      "provenance": {
+        "discovered_via": "youtube",
+        "added_by": "swarm-history-path",
+        "added_date": "2026-12-28"
+      },
+      "creators": [
+        "Elrod (@realelrod)"
+      ],
+      "year_published": 2026,
+      "last_updated": "2026-10-25",
+      "data_sources": [
+        "City of Toronto 3D Massing",
+        "City of Toronto Heritage Register",
+        "OpenStreetMap",
+        "Copernicus DEM",
+        "Wikimedia Commons historical images",
+        "Sketchfab CN Tower (nidhi3ds) & Printables City Hall (Jailenmo)"
+      ],
+      "key_metrics": "~9:19 duration; ~42K views and 310 likes observed Dec 2026.",
+      "tags": [
+        "timelapse",
+        "youtube",
+        "history",
+        "great-fire-1904",
+        "shoreline",
+        "3d-massing"
+      ],
+      "notes": "Integrates modified open CC landmark assets and City of Toronto 3D Massing with Copernicus terrain.",
+      "collection": "toronto-3d",
+      "collection_name": "Toronto 3D Index",
+      "jurisdiction": "ON",
+      "city": "Toronto",
+      "category_name": "Historical & Time-Lapse 3D Models",
       "dimension": "heritage-archives"
     },
     {

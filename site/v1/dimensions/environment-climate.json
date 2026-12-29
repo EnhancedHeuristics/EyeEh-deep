@@ -8,7 +8,7 @@
     "description_en": "Floodplain, solar, shadow, wind, thermal, mobility, and urban-systems analytical simulations grounded in Canadian data.",
     "description_fr": "Simulations analytiques de zones inondables, d'ensoleillement, d'ombre, de vent, de chaleur, de mobilité et de systèmes urbains."
   },
-  "count": 135,
+  "count": 174,
   "collections": [
     "alberta-calgary-edmonton-3d",
     "bc-vancouver-3d",
@@ -465,6 +465,68 @@
       "dimension": "environment-climate"
     },
     {
+      "id": "billy-bishop-airport-noise-contours",
+      "name": "Billy Bishop Toronto City Airport Noise Exposure Contours (NEF)",
+      "category": "simulations",
+      "entry_type": [
+        "dataset",
+        "simulation"
+      ],
+      "url": "https://www.billybishopairport.com/community/noise-management-program/noise-reports/",
+      "summary": "Archive of Transport Canada Noise Exposure Forecast (NEF) and actual-movement Noise Exposure Contour reports for Billy Bishop Toronto City Airport (YTZ), covering waterfront and downtown flight-path noise footprints alongside monthly and annual noise management summaries.",
+      "coverage": {
+        "scope": "waterfront-portlands",
+        "area_notes": "Toronto Islands, Inner Harbour, and surrounding downtown waterfront flight corridors."
+      },
+      "access": "free-open",
+      "status": "active",
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "Fetched Billy Bishop Noise Reports page and verified HTTP 200 on the 2023 Noise Exposure Contour Report PDF."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "swarm-sim-research",
+        "added_date": "2026-12-28"
+      },
+      "creators": [
+        "Toronto Port Authority (PortsToronto)",
+        "Transport Canada"
+      ],
+      "year_published": "2008-2023",
+      "last_updated": "2026-11",
+      "related_urls": [
+        {
+          "label": "2023 Noise Exposure Contour Report (PDF)",
+          "url": "https://www.billybishopairport.com/wp-content/uploads/2025/06/2023_Noise-Exposure-Contour-Report_EN.pdf"
+        },
+        {
+          "label": "Noise Management Policies",
+          "url": "https://www.billybishopairport.com/community/noise-management-program/noise-management-policies/"
+        }
+      ],
+      "formats": [
+        "PDF"
+      ],
+      "key_metrics": "Annual NEF forecast reports (2008–2019) and actual-movement Noise Exposure Contour reports (2022–2023); annual summary reports through 2025.",
+      "tags": [
+        "noise",
+        "aircraft",
+        "nef",
+        "billy-bishop",
+        "waterfront"
+      ],
+      "notes": "2023 contour report prepared using actual movement data under Transport Canada NEF methodology.",
+      "collection": "toronto-3d",
+      "collection_name": "Toronto 3D Index",
+      "jurisdiction": "ON",
+      "city": "Toronto",
+      "category_name": "Simulations & Analytical Models",
+      "dimension": "environment-climate"
+    },
+    {
       "id": "birds-canada-naturecounts",
       "name": "Birds Canada & NatureCounts",
       "category": "protected-areas-biodiversity",
@@ -521,6 +583,123 @@
       "dimension": "environment-climate"
     },
     {
+      "id": "bloor-yonge-massmotion-crowd-sim",
+      "name": "Bloor–Yonge Subway Interchange Crowd Simulation (MassMotion, 2014)",
+      "category": "simulations",
+      "entry_type": [
+        "simulation",
+        "research-paper"
+      ],
+      "url": "https://www.researchgate.net/publication/280239546_Using_Simulation_to_Analyze_Crowd_Congestion_and_Mitigation_at_Canadian_Subway_Interchanges_Case_of_Bloor-Yonge_Station_Toronto_Ontario",
+      "summary": "3D microscopic pedestrian simulation of the TTC's three-level Bloor–Yonge subway interchange built in Oasys MassMotion from field measurements (July 2011) to test 25 train-arrival offset patterns and congestion mitigation strategies during morning peak demand.",
+      "coverage": {
+        "scope": "landmark-site",
+        "area_notes": "TTC Bloor–Yonge Station (Line 1 / Line 2 interchange, 3 levels)."
+      },
+      "access": "free-open",
+      "status": "static-snapshot",
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "Fetched ResearchGate public full-text preview (Transp. Res. Record 2417(1):27–36; DOI 10.3141/2417-04)."
+      },
+      "provenance": {
+        "discovered_via": "academic",
+        "added_by": "swarm-sim-research",
+        "added_date": "2026-12-28"
+      },
+      "creators": [
+        "David King",
+        "Siva Srikukenthiran",
+        "Amer Shalaby",
+        "University of Toronto"
+      ],
+      "year_published": 2014,
+      "tech_stack": [
+        "Oasys MassMotion",
+        "CAD"
+      ],
+      "key_metrics": "25 train-arrival offset scenarios across 8:00–8:30 a.m. (~25,000 peak-hour commuters); adjusting arrival patterns cut experienced congestion by up to 63%.",
+      "tags": [
+        "crowd-simulation",
+        "pedestrian",
+        "ttc",
+        "subway",
+        "bloor-yonge",
+        "massmotion",
+        "academic"
+      ],
+      "notes": "Calibrated to within 10% of observed stair/escalator flows from July 19–21, 2011 manual counts; includes the southbound platform morning crowd-control barrier installed in 2009.",
+      "collection": "toronto-3d",
+      "collection_name": "Toronto 3D Index",
+      "jurisdiction": "ON",
+      "city": "Toronto",
+      "category_name": "Simulations & Analytical Models",
+      "dimension": "environment-climate"
+    },
+    {
+      "id": "blwtl-cn-tower-wind-tunnel",
+      "name": "BLWTL Wind Tunnel Studies — CN Tower & Toronto Towers (Western University)",
+      "category": "simulations",
+      "entry_type": [
+        "simulation",
+        "physical-model",
+        "research-paper"
+      ],
+      "url": "https://blwtl.ca/projects/",
+      "summary": "Boundary Layer Wind Tunnel Laboratory (Western University) archive documenting physical 3D boundary-layer wind tunnel simulations of Toronto landmarks and towers, including the landmark 1970–1974 CN Tower pressure, aeroelastic, damper-design, and pedestrian-level wind tests.",
+      "coverage": {
+        "scope": "city-of-toronto",
+        "area_notes": "CN Tower, CIBC Building, 25 York Street, Crystal Blu, 90 Harbour Street, 90 Eastdale Avenue, and Absolute Towers (Mississauga)."
+      },
+      "access": "free-open",
+      "status": "active",
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "Fetched BLWTL project table (304 entries) and Western University Heritage Plaque timeline (both HTTP 200) verifying CN Tower (1970–1974) and listed Toronto/GTA tower studies."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "swarm-sim-research",
+        "added_date": "2026-12-28"
+      },
+      "creators": [
+        "Alan G. Davenport",
+        "Boundary Layer Wind Tunnel Laboratory (Western University)"
+      ],
+      "year_published": "1969-2019",
+      "related_urls": [
+        {
+          "label": "Western University BLWTL Heritage Timeline",
+          "url": "https://www.uwo.ca/projects/heritage/heritage4/"
+        }
+      ],
+      "tech_stack": [
+        "Boundary Layer Wind Tunnel I & II",
+        "Pressure Models",
+        "Aeroelastic Models"
+      ],
+      "key_metrics": "CN Tower (1970–1974): pressure model, aeroelastic model, pedestrian-level wind study, and damper design; 304 catalogued laboratory projects overall.",
+      "tags": [
+        "wind-tunnel",
+        "wind",
+        "cn-tower",
+        "pedestrian-comfort",
+        "structural",
+        "historical"
+      ],
+      "notes": "Physical scale-model aerodynamic testing rather than open digital downloads; feature sheets are linked from the BLWTL projects table.",
+      "collection": "toronto-3d",
+      "collection_name": "Toronto 3D Index",
+      "jurisdiction": "ON",
+      "city": "Toronto",
+      "category_name": "Simulations & Analytical Models",
+      "dimension": "environment-climate"
+    },
+    {
       "id": "boreal-avian-modelling",
       "name": "Boreal Avian Modelling Centre (BAM)",
       "category": "protected-areas-biodiversity",
@@ -565,6 +744,54 @@
       "dimension": "environment-climate"
     },
     {
+      "id": "bylaw-dev-toronto-feasibility",
+      "name": "bylaw.dev (Toronto By-law 569-2013 Feasibility & 2.5D Envelope Sandbox)",
+      "category": "simulations",
+      "entry_type": [
+        "web-app",
+        "simulation",
+        "platform"
+      ],
+      "url": "https://bylawapp.ca/",
+      "summary": "Commercial Toronto zoning feasibility platform featuring an interactive WebGL 2.5D massing and By-law 569-2013 setback/FSI yield sandbox, parcel assembly calculator, Committee of Adjustment minor variance auditor, and automated PDF feasibility flyer exports.",
+      "coverage": {
+        "scope": "city-of-toronto"
+      },
+      "access": "paid-commercial",
+      "status": "beta-wip",
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "medium",
+        "notes": "Fetched marketing/pilot landing page (HTTP 200); interactive full CAD engine and CoA auditor require login or paid trial and were not tested hands-on."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "swarm-sim-research",
+        "added_date": "2026-12-28"
+      },
+      "creators": [
+        "bylaw.dev"
+      ],
+      "tech_stack": [
+        "WebGL"
+      ],
+      "tags": [
+        "zoning",
+        "feasibility",
+        "housing",
+        "massing",
+        "commercial"
+      ],
+      "notes": "Advertised as a capped Toronto pilot (50 licenses) with Starter ($799/mo billed annually) and Professional ($1,999/mo billed annually) tiers. Distinct from ratio.city (commercial-aec-platforms) and open-source Suplex (suplex-3d-multiplex).",
+      "collection": "toronto-3d",
+      "collection_name": "Toronto 3D Index",
+      "jurisdiction": "ON",
+      "city": "Toronto",
+      "category_name": "Simulations & Analytical Models",
+      "dimension": "environment-climate"
+    },
+    {
       "id": "nrcan-canada-flood-map-inventory",
       "name": "Canada Flood Map Inventory (CFM)",
       "category": "climate-hydrology",
@@ -606,6 +833,71 @@
       "jurisdiction": "CA",
       "city": "",
       "category_name": "Climate, Weather, Flood & Hydrology Data",
+      "dimension": "environment-climate"
+    },
+    {
+      "id": "canada-noise-map-toronto",
+      "name": "Canada Noise Map (Interactive Toronto Transportation Noise Demo)",
+      "category": "simulations",
+      "entry_type": [
+        "web-app",
+        "simulation",
+        "source-code"
+      ],
+      "url": "https://khayoon.github.io/canada-noise-map/",
+      "repo_url": "https://github.com/Khayoon/canada-noise-map",
+      "summary": "Open-source interactive browser map estimating daytime (LAeq,16h) and nighttime (LAeq,8h) outdoor transportation noise on a ~15 m grid for eight Canadian cities including Toronto, propagating road, rail, aircraft, and site sources with a simplified CNOSSOS-EU formulation.",
+      "coverage": {
+        "scope": "global-with-toronto",
+        "area_notes": "Covers Toronto plus Montréal, Vancouver, Ottawa, Calgary, Kitchener–Waterloo, Halifax, and Victoria."
+      },
+      "access": "free-open",
+      "status": "beta-wip",
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "Fetched live web app HTML/methodology via google:browse and curl (HTTP 200), and verified GitHub repository metadata (GPL-3.0, pushed Nov 30, 2026)."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "swarm-sim-research",
+        "added_date": "2026-12-28"
+      },
+      "creators": [
+        "Khayoon"
+      ],
+      "year_published": 2026,
+      "last_updated": "2026-11-30",
+      "license": "GPL-3.0",
+      "open_source": true,
+      "tech_stack": [
+        "MapLibre GL JS",
+        "PMTiles",
+        "OpenFreeMap",
+        "Photon"
+      ],
+      "formats": [
+        "PMTiles"
+      ],
+      "data_sources": [
+        "OpenStreetMap (BBBike extracts)"
+      ],
+      "key_metrics": "~15 m grid resolution; LAeq,16h (07:00–23:00) and LAeq,8h (23:00–07:00); 8 Canadian cities; 0 GitHub stars as of Dec 2026.",
+      "tags": [
+        "noise",
+        "acoustics",
+        "cnossos",
+        "maplibre",
+        "pmtiles",
+        "traffic"
+      ],
+      "notes": "Modelled estimate, not a full CNOSSOS-EU implementation or direct measurement. Buildings, terrain, and noise barriers are NOT modelled individually (shielding uses average attenuation). Also includes a live-traffic region=toronto view link.",
+      "collection": "toronto-3d",
+      "collection_name": "Toronto 3D Index",
+      "jurisdiction": "ON",
+      "city": "Toronto",
+      "category_name": "Simulations & Analytical Models",
       "dimension": "environment-climate"
     },
     {
@@ -1224,6 +1516,62 @@
       "dimension": "environment-climate"
     },
     {
+      "id": "berardi-wang-toronto-envimet-2016",
+      "name": "Church–Yonge Corridor ENVI-met 3D Microclimate Simulation (2016)",
+      "category": "simulations",
+      "entry_type": [
+        "simulation",
+        "research-paper"
+      ],
+      "url": "https://www.mdpi.com/2071-1050/8/8/822",
+      "summary": "Open-access Sustainability journal study using 3D ENVI-met 4.0 and RayMan to simulate air temperature, wind speed, mean radiant temperature (MRT), and Physiologically Equivalent Temperature (PET) in Toronto's Garden District / Church–Yonge corridor before and after high-rise tower construction.",
+      "coverage": {
+        "scope": "downtown-core",
+        "area_notes": "Two zones in downtown Toronto's Garden District along the Church–Yonge corridor."
+      },
+      "access": "free-open",
+      "status": "static-snapshot",
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "Read full MDPI article (Sustainability 2016, 8(8), 822; DOI 10.3390/su8080822)."
+      },
+      "provenance": {
+        "discovered_via": "academic",
+        "added_by": "swarm-sim-research",
+        "added_date": "2026-12-28"
+      },
+      "creators": [
+        "Umberto Berardi",
+        "Yupeng Wang",
+        "Ryerson University",
+        "Xi'an Jiaotong University"
+      ],
+      "year_published": 2016,
+      "last_updated": "2016-08-19",
+      "tech_stack": [
+        "ENVI-met 4.0",
+        "RayMan"
+      ],
+      "key_metrics": "Validated vs weather stations (R² = 0.75 city centre, 0.88 airport); simulated max daytime PET drop of 17.5 °C (North) and 14.1 °C (South), avg ~1 °C cooler air temp.",
+      "tags": [
+        "microclimate",
+        "urban-heat-island",
+        "envi-met",
+        "thermal-comfort",
+        "shading",
+        "academic"
+      ],
+      "notes": "Simulated typical summer conditions (July 15–17, 2013) with 10 nesting grids; excludes anthropogenic heat emissions from traffic and HVAC.",
+      "collection": "toronto-3d",
+      "collection_name": "Toronto 3D Index",
+      "jurisdiction": "ON",
+      "city": "Toronto",
+      "category_name": "Simulations & Analytical Models",
+      "dimension": "environment-climate"
+    },
+    {
       "id": "cioos-atlantic",
       "name": "CIOOS Atlantic Ocean Observing System",
       "category": "ocean-marine-observing",
@@ -1309,6 +1657,69 @@
       "dimension": "environment-climate"
     },
     {
+      "id": "city-of-toronto-wind-thermal-guidelines",
+      "name": "City of Toronto Pedestrian-Level Wind & Thermal Comfort Guidelines",
+      "category": "simulations",
+      "entry_type": [
+        "research-paper"
+      ],
+      "url": "https://www.toronto.ca/city-government/planning-development/application-forms-fees/building-toronto-together-a-development-guide/application-support-material-terms-of-reference/",
+      "summary": "Official City of Toronto City Planning Terms of Reference and technical guidelines governing mandatory Pedestrian-Level Wind (CFD/wind tunnel), Sun/Shadow, Air Quality & Odour, Aeronautical, and 2025 outdoor Thermal Comfort (UTCI) studies for development applications and public realm planning.",
+      "coverage": {
+        "scope": "city-of-toronto"
+      },
+      "access": "free-open",
+      "status": "active",
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "Fetched Terms of Reference portal page via google:browse and confirmed HTTP 200 on the portal and all three linked PDF documents (Wind ToR Guide 2022, Thermal Comfort Guidelines 2025 Part 1, Council Report 2025)."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "swarm-sim-research",
+        "added_date": "2026-12-28"
+      },
+      "creators": [
+        "City of Toronto — City Planning"
+      ],
+      "year_published": "2022-2025",
+      "last_updated": "2026-12-08",
+      "related_urls": [
+        {
+          "label": "Pedestrian Level Wind Study ToR Guide (PDF, 2022)",
+          "url": "https://www.toronto.ca/wp-content/uploads/2022/03/8f9c-CityPlanning-ToR-Wind-Guide.pdf"
+        },
+        {
+          "label": "Thermal Comfort Guidelines 2025 Part 1 (PDF)",
+          "url": "https://www.toronto.ca/wp-content/uploads/2025/03/97c5-CityPlanning-Thermal-Comfort-Guidelines-2025-Part-1.pdf"
+        },
+        {
+          "label": "Thermal Comfort Guidelines Council Report (PDF, 2025)",
+          "url": "https://www.toronto.ca/legdocs/mmis/2025/ph/bgrd/backgroundfile-252013.pdf"
+        }
+      ],
+      "formats": [
+        "PDF"
+      ],
+      "tags": [
+        "wind",
+        "shadows",
+        "thermal-comfort",
+        "utci",
+        "guidelines",
+        "municipal"
+      ],
+      "notes": "Updates Toronto's 1990 \"Sun, Wind, and Pedestrian Comfort\" study. Sets standardized meteorological data sources (Pearson/Billy Bishop), comfort/safety criteria, Sun/Shadow Study rules (effective June 1, 2022), and Air Quality & Odour / Aeronautical Terms of Reference.",
+      "collection": "toronto-3d",
+      "collection_name": "Toronto 3D Index",
+      "jurisdiction": "ON",
+      "city": "Toronto",
+      "category_name": "Simulations & Analytical Models",
+      "dimension": "environment-climate"
+    },
+    {
       "id": "climate-atlas-canada",
       "name": "Climate Atlas of Canada",
       "category": "climate-hydrology",
@@ -1349,6 +1760,75 @@
       "jurisdiction": "CA",
       "city": "",
       "category_name": "Climate, Weather, Flood & Hydrology Data",
+      "dimension": "environment-climate"
+    },
+    {
+      "id": "uoft-climate-change-wind-loads-cfd",
+      "name": "Climate Change Wind Load CFD Workflow (Downtown Toronto Test Case)",
+      "category": "simulations",
+      "entry_type": [
+        "simulation",
+        "research-paper"
+      ],
+      "url": "https://www.tandfonline.com/doi/full/10.1080/07055900.2022.2061412",
+      "summary": "Open-access Atmosphere-Ocean study pairing statistically downscaled global climate model wind projections (1981–2100) with OpenFOAM steady-RANS CFD around a 135 m downtown Toronto high-rise and 350 m urban surroundings to compare future wind loads against NBCC 2015 design standards.",
+      "coverage": {
+        "scope": "downtown-core",
+        "area_notes": "135 m test building in downtown Toronto with 350 m radial urban surroundings."
+      },
+      "access": "free-open",
+      "status": "static-snapshot",
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "Fetched full Taylor & Francis article (DOI 10.1080/07055900.2022.2061412; Atmosphere-Ocean 60(2):124–140)."
+      },
+      "provenance": {
+        "discovered_via": "academic",
+        "added_by": "swarm-sim-research",
+        "added_date": "2026-12-28"
+      },
+      "creators": [
+        "Alfonso S. Teran",
+        "Shreya Agrawal",
+        "Hamidreza Naderian",
+        "Jack K. Wong",
+        "Jie Song",
+        "Oya Mercan",
+        "Paul J. Kushner",
+        "Jamil Mardukhi",
+        "Xuebin Zhang",
+        "University of Toronto",
+        "Environment and Climate Change Canada"
+      ],
+      "year_published": 2022,
+      "last_updated": "2022-05-03",
+      "tech_stack": [
+        "OpenFOAM v18.12",
+        "simpleFoam (k-ω SST RANS)",
+        "SnappyHexMesh",
+        "AutoCAD"
+      ],
+      "data_sources": [
+        "CMIP global climate models (downscaled)",
+        "National Building Code of Canada (2015)"
+      ],
+      "key_metrics": "135 m building at 1:400 scale; 10.8M hexahedral cells (M2 mesh); run across 1981–2010, 2021–2050, and 2071–2100 wind scenarios on Compute Canada HPC.",
+      "tags": [
+        "wind",
+        "cfd",
+        "openfoam",
+        "climate-change",
+        "structural",
+        "academic"
+      ],
+      "notes": "Also analyzes projected design wind speeds for Vancouver. Demonstrates divergent GCM projections (some showing lower, some higher 2071–2100 wind loads for Toronto).",
+      "collection": "toronto-3d",
+      "collection_name": "Toronto 3D Index",
+      "jurisdiction": "ON",
+      "city": "Toronto",
+      "category_name": "Simulations & Analytical Models",
       "dimension": "environment-climate"
     },
     {
@@ -1398,6 +1878,73 @@
       "jurisdiction": "CA",
       "city": "",
       "category_name": "Climate, Weather, Flood & Hydrology Data",
+      "dimension": "environment-climate"
+    },
+    {
+      "id": "coolwalk-toronto",
+      "name": "CoolWalk Toronto (3D Shade-Aware Walking Router)",
+      "category": "simulations",
+      "entry_type": [
+        "web-app",
+        "simulation"
+      ],
+      "url": "https://coolwalk.org/",
+      "summary": "Interactive 3D shade-aware walking route planner built as a University of Toronto Mississauga Capstone Project (GIS Day 2026). Models Toronto's 3D buildings, terrain, and LiDAR tree canopy on the GPU to cast time-of-day shadows across sidewalks, compare shortest vs shaded routes, and test new user-drawn buildings (\"Build Shade\").",
+      "coverage": {
+        "scope": "city-of-toronto",
+        "area_notes": "Covers Wards 6, 8, 15, 16, 17, and 18 (North York / midtown corridor); Ward 18 (Willowdale) is the primary validated study area."
+      },
+      "access": "free-open",
+      "status": "beta-wip",
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "Verified HTTP 200 on coolwalk.org, extracted full /testing/about methodology and data sources, and confirmed City of Toronto Open Data Gallery listing."
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "swarm-sim-research",
+        "added_date": "2026-12-28"
+      },
+      "creators": [
+        "Jason Ao Xie",
+        "University of Toronto Mississauga"
+      ],
+      "year_published": 2026,
+      "related_urls": [
+        {
+          "label": "CoolWalk Methodology & About Page",
+          "url": "https://coolwalk.org/testing/about"
+        },
+        {
+          "label": "City of Toronto Open Data Gallery",
+          "url": "https://open.toronto.ca/gallery-item/coolwalk-toronto/"
+        }
+      ],
+      "data_sources": [
+        "City of Toronto 3D Massing (2025)",
+        "City of Toronto Sidewalks & Pedestrian Network",
+        "City of Toronto Forest and Land Cover (2018)",
+        "City of Toronto Street Tree Data",
+        "2023 LiDAR DSM + DEM (0.5 m)",
+        "Heat Relief Network & Drinking Fountains"
+      ],
+      "key_metrics": "Ward 18 (19.8 km², 318 km sidewalks, 0.5 m 2023 LiDAR, ≤10 m segments); 240-walk July 21 benchmark cut sun time by 10% for a 0.3% median detour.",
+      "tags": [
+        "shade",
+        "shadows",
+        "routing",
+        "thermal-comfort",
+        "tree-canopy",
+        "lidar"
+      ],
+      "notes": "Originally built for Ward 18 (Willowdale) and later expanded to Wards 6, 8, 15, 16, and 17 using federal LiDAR point clouds and City open data. Includes Heat Relief cool spaces, drinking fountains, washrooms, and street-tree beta layers.",
+      "collection": "toronto-3d",
+      "collection_name": "Toronto 3D Index",
+      "jurisdiction": "ON",
+      "city": "Toronto",
+      "category_name": "Simulations & Analytical Models",
       "dimension": "environment-climate"
     },
     {
@@ -1575,6 +2122,66 @@
       "jurisdiction": "NS",
       "city": "Halifax",
       "category_name": "Ocean Forecasting & Marine Observing",
+      "dimension": "environment-climate"
+    },
+    {
+      "id": "vecchi-berardi-toronto-ubem-2023",
+      "name": "Data-Driven Urban Building Energy Models for the Platform of Toronto",
+      "category": "simulations",
+      "entry_type": [
+        "simulation",
+        "research-paper"
+      ],
+      "url": "https://iris.polito.it/handle/11583/2977767",
+      "summary": "Place-based GIS urban building energy modelling (UBEM) study disaggregating energy consumption from the 2030 Toronto Platform into archetypal residential regression models for appliances, space cooling, natural gas, and rooftop solar PV potential, demonstrated on Humewood–Cedarvale.",
+      "coverage": {
+        "scope": "city-of-toronto",
+        "area_notes": "Toronto residential stock (2030 Toronto Platform), with block-level detail shown for Humewood–Cedarvale."
+      },
+      "access": "academic-request",
+      "status": "static-snapshot",
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "search-snippet",
+        "confidence": "medium",
+        "notes": "Confirmed authors, year (2023), and methodology across iris.polito.it, ResearchGate, and a follow-on IJSDP URBANopt paper snippet; full article not fetched directly."
+      },
+      "provenance": {
+        "discovered_via": "academic",
+        "added_by": "swarm-sim-research",
+        "added_date": "2026-12-28"
+      },
+      "creators": [
+        "Francesca Vecchi",
+        "Umberto Berardi",
+        "Guglielmina Mutani",
+        "Politecnico di Torino",
+        "Toronto Metropolitan University"
+      ],
+      "year_published": 2023,
+      "related_urls": [
+        {
+          "label": "ResearchGate Record",
+          "url": "https://www.researchgate.net/publication/369753909_Data-driven_urban_building_energy_models_for_the_platform_of_Toronto"
+        }
+      ],
+      "data_sources": [
+        "2030 Toronto Platform (disaggregated energy consumption)"
+      ],
+      "tags": [
+        "ubem",
+        "energy",
+        "solar",
+        "gis",
+        "residential",
+        "academic"
+      ],
+      "notes": "Subsequent related work coupled these Toronto statistical regression models with URBANopt for block-level PV lifecycle optimization.",
+      "collection": "toronto-3d",
+      "collection_name": "Toronto 3D Index",
+      "jurisdiction": "ON",
+      "city": "Toronto",
+      "category_name": "Simulations & Analytical Models",
       "dimension": "environment-climate"
     },
     {
@@ -1959,6 +2566,62 @@
       "dimension": "environment-climate"
     },
     {
+      "id": "east-eglinton-lrt-noise-vibration-2024",
+      "name": "Eglinton East LRT Noise & Vibration Assessment (STAMSON / FTA, Draft 2024)",
+      "category": "simulations",
+      "entry_type": [
+        "simulation",
+        "research-paper"
+      ],
+      "url": "https://www.toronto.ca/wp-content/uploads/2024/09/95c2-240515-East-Eglinton-LRT-Noise-and-Vibration-Assessment-Draft-v.3-Part-1.pdf",
+      "summary": "City of Toronto draft operational and construction noise and vibration modelling report for the proposed 18 km, 27-stop Eglinton East Light Rail Transit line in Scarborough, combining STAMSON roadway models, US FTA transit noise/vibration methods, NPC-300 MSF modelling, and 18 field monitoring sites.",
+      "coverage": {
+        "scope": "neighbourhood-corridor",
+        "area_notes": "18 km Eglinton East LRT corridor (Kennedy, Eglinton, Guildwood GO, UTSC, Neilson Road)."
+      },
+      "access": "free-open",
+      "status": "static-snapshot",
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "search-snippet",
+        "confidence": "high",
+        "notes": "Confirmed HTTP 200 (8.58 MB PDF, Draft v.3 dated May 15, 2024) and verified scope, STAMSON/FTA/NPC-300 methods, and monitoring details via search snippets."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "swarm-sim-research",
+        "added_date": "2026-12-28"
+      },
+      "creators": [
+        "City of Toronto"
+      ],
+      "year_published": 2024,
+      "last_updated": "2024-05-15",
+      "tech_stack": [
+        "STAMSON",
+        "US FTA Transit Noise & Vibration Manual"
+      ],
+      "formats": [
+        "PDF"
+      ],
+      "key_metrics": "18 km corridor, up to 27 stops; 18 sound monitoring locations (2023) with unattended 48-h measurements.",
+      "tags": [
+        "noise",
+        "vibration",
+        "acoustics",
+        "lrt",
+        "scarborough",
+        "municipal"
+      ],
+      "notes": "Draft v.3 assessment (May 15, 2024, uploaded Sept 2024). Flags track/wheel squeal treatments and preliminary noise barriers around Military Trail, UTSC Campus, and Neilson Road.",
+      "collection": "toronto-3d",
+      "collection_name": "Toronto 3D Index",
+      "jurisdiction": "ON",
+      "city": "Toronto",
+      "category_name": "Simulations & Analytical Models",
+      "dimension": "environment-climate"
+    },
+    {
       "id": "arcticecology-iqaluit-lakes",
       "name": "Environmental Change in Two Urban Arctic Lakes (Iqaluit)",
       "category": "environment-climate-permafrost",
@@ -2009,6 +2672,83 @@
       "dimension": "environment-climate"
     },
     {
+      "id": "toronto-environmental-noise-study-2017",
+      "name": "Environmental Noise Study in the City of Toronto (TPH / SoundPLAN)",
+      "category": "simulations",
+      "entry_type": [
+        "simulation",
+        "research-paper"
+      ],
+      "url": "https://www.toronto.ca/wp-content/uploads/2017/11/8f4d-tph-Environmental-Noise-Study-2017.pdf",
+      "summary": "Municipal environmental noise study by Ryerson University (Exposcen Lab) and Toronto Public Health combining 227 week-long field measurements at 220 sites with a SoundPLAN road-traffic emission and propagation model and land-use regression (LUR) receptor model to map citywide noise exposure.",
+      "coverage": {
+        "scope": "city-of-toronto"
+      },
+      "access": "free-open",
+      "status": "static-snapshot",
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "Fetched Exposcen Lab publications summary and confirmed HTTP 200 on the TPH PDF and companion reports."
+      },
+      "provenance": {
+        "discovered_via": "academic",
+        "added_by": "swarm-sim-research",
+        "added_date": "2026-12-28"
+      },
+      "creators": [
+        "Tor H. Oiamo",
+        "Hugh Davies",
+        "Daniel Rainham",
+        "Claus Rinner",
+        "K. Drew",
+        "K. Sabaliauskas",
+        "R. Macfarlane",
+        "Ryerson University (Exposcen Lab)",
+        "Toronto Public Health"
+      ],
+      "year_published": 2017,
+      "related_urls": [
+        {
+          "label": "Health Impacts of Environmental Noise in Toronto (PDF)",
+          "url": "https://www.toronto.ca/wp-content/uploads/2017/11/8f98-tph-How-Loud-is-Too-Loud-Health-Impacts-Environmental-Noise.pdf"
+        },
+        {
+          "label": "Noise Action Plan 2019 (PDF)",
+          "url": "https://www.toronto.ca/wp-content/uploads/2019/10/8fb7-Noise-Action-Plan_2019.pdf"
+        },
+        {
+          "label": "Exposcen Lab Publications",
+          "url": "https://www.exposcen.com/publications"
+        }
+      ],
+      "tech_stack": [
+        "SoundPLAN",
+        "GIS",
+        "Land-Use Regression (LUR)"
+      ],
+      "formats": [
+        "PDF"
+      ],
+      "key_metrics": "227 measurements across 220 sites (Aug 2016–Mar 2017); hybrid SoundPLAN+LUR R² = 0.64 (day), 0.71 (night), 0.67 (24-h); 59% of Toronto noise attributed to road traffic.",
+      "tags": [
+        "noise",
+        "acoustics",
+        "soundplan",
+        "traffic",
+        "municipal",
+        "academic"
+      ],
+      "notes": "Companion peer-reviewed paper published in Environmental Pollution 242, 1387–1394 (2018). Basis for Toronto's 2019 Noise Action Plan.",
+      "collection": "toronto-3d",
+      "collection_name": "Toronto 3D Index",
+      "jurisdiction": "ON",
+      "city": "Toronto",
+      "category_name": "Simulations & Analytical Models",
+      "dimension": "environment-climate"
+    },
+    {
       "id": "envisioning-climate-futures",
       "name": "Envisioning Climate Futures (U of T Flood Modeling)",
       "category": "simulations",
@@ -2017,7 +2757,7 @@
         "research-paper"
       ],
       "url": "https://web.cs.toronto.edu/news-events/news/envisioning-climate-futures",
-      "summary": "Interdisciplinary University of Toronto & OCAD research project converting hydraulic flood models into 3D visualizations comparing climate action vs inaction, including the reconstructed Don River mouth / Port Lands in Toronto and Little Etobicoke Creek.",
+      "summary": "Interdisciplinary University of Toronto and multi-institution research project converting hydraulic flood models into 3D visualizations comparing climate action vs inaction, including the reconstructed Don River mouth / Port Lands in Toronto and Little Etobicoke Creek in Mississauga.",
       "coverage": {
         "scope": "waterfront-portlands",
         "area_notes": "Port Lands / Don River mouth in Toronto and Little Etobicoke Creek in Mississauga."
@@ -2027,7 +2767,8 @@
       "last_verified": "2026-12-28",
       "verification": {
         "method": "fetched-page",
-        "confidence": "high"
+        "confidence": "high",
+        "notes": "Re-verified U of T CS article and linked U of T News / Arts & Science coverage."
       },
       "provenance": {
         "discovered_via": "academic",
@@ -2040,10 +2781,24 @@
         "Steve Engels",
         "Karan Singh",
         "John Danahy",
-        "U of T / OCAD"
+        "University of Toronto",
+        "OCAD University",
+        "University of Prince Edward Island (Climate Smart Lab)",
+        "Vancouver Island University",
+        "Canadian Forest Service"
       ],
       "year_published": 2026,
       "last_updated": "2026-04-21",
+      "related_urls": [
+        {
+          "label": "U of T News Coverage",
+          "url": "https://www.utoronto.ca/news/what-will-future-without-climate-action-look-these-researchers-can-show-you"
+        },
+        {
+          "label": "U of T Faculty of Arts & Science Article",
+          "url": "https://www.artsci.utoronto.ca/news/researchers-visualizations-demonstrate-future-climate-action-or-inaction"
+        }
+      ],
       "tags": [
         "flood-modeling",
         "climate",
@@ -2051,6 +2806,7 @@
         "don-river",
         "visualization"
       ],
+      "notes": "Recreates and visualizes 2013 and 2024 major flood events on Little Etobicoke Creek (showing both a new channel and new bridge are needed) and models the reconstructed Don River mouth. Expanding to the 2016 Fort McMurray wildfire and coastal flooding scenarios.",
       "collection": "toronto-3d",
       "collection_name": "Toronto 3D Index",
       "jurisdiction": "ON",
@@ -2067,7 +2823,8 @@
         "research-paper"
       ],
       "url": "https://spatial.blog.torontomu.ca/2024/11/26/explore-flood-resilience-in-toronto-an-interactive-mapping-tool/",
-      "summary": "Interactive ArcGIS Experience Builder tool combining Topographic Wetness Index (TWI), greenspaces, and stormwater infrastructure to visualize urban flooding susceptibility and natural absorption zones in Toronto.",
+      "demo_url": "https://experience.arcgis.com/experience/d4a088fd0d95440383ee4872a66498a5",
+      "summary": "Interactive ArcGIS Experience Builder tool combining Topographic Wetness Index (TWI), greenspaces, pervious/impervious surfaces, and stormwater infrastructure to visualize urban flooding susceptibility and natural absorption zones in Toronto.",
       "coverage": {
         "scope": "city-of-toronto"
       },
@@ -2075,8 +2832,9 @@
       "status": "static-snapshot",
       "last_verified": "2026-12-28",
       "verification": {
-        "method": "search-snippet",
-        "confidence": "medium"
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "Fetched TMU Master of Spatial Analysis blog write-up and confirmed the linked ArcGIS Experience Builder app returns HTTP 200."
       },
       "provenance": {
         "discovered_via": "academic",
@@ -2084,20 +2842,30 @@
         "added_date": "2026-12-28"
       },
       "creators": [
-        "Toronto Metropolitan University — Spatial Analysis"
+        "Shantelle Miller",
+        "Toronto Metropolitan University — Master of Spatial Analysis"
       ],
       "year_published": 2024,
-      "last_updated": "2024-11-26",
+      "last_updated": "2025-01-02",
       "tech_stack": [
+        "ArcGIS Pro",
+        "ArcGIS Online",
         "ArcGIS Experience Builder"
+      ],
+      "data_sources": [
+        "Toronto Open Data Portal",
+        "Ontario Data Catalogue",
+        "Digital Elevation Model (DEM)"
       ],
       "tags": [
         "flooding",
         "stormwater",
         "twi",
         "resilience",
-        "academic"
+        "academic",
+        "arcgis"
       ],
+      "notes": "SA8905 Fall 2024 geovisualization course project. Uses static normalized layers (DEM-derived TWI classes, greenspace, surface permeability, catch basins/drainage points) without real-time precipitation or runoff feeds.",
       "collection": "toronto-3d",
       "collection_name": "Toronto 3D Index",
       "jurisdiction": "ON",
@@ -2371,6 +3139,63 @@
       "jurisdiction": "NB",
       "city": "Fredericton",
       "category_name": "Coastal Erosion, Climate & Flood Services",
+      "dimension": "environment-climate"
+    },
+    {
+      "id": "gardiner-lakeshore-emme-paramics",
+      "name": "Gardiner Expressway & Lake Shore Blvd East Traffic Simulation Report (EMME / Paramics)",
+      "category": "simulations",
+      "entry_type": [
+        "simulation",
+        "research-paper"
+      ],
+      "url": "https://www.waterfrontoronto.ca/sites/default/files/documents/appendix-k---transportation-planning-technical-report-2016-11-07.pdf",
+      "summary": "Waterfront Toronto and City of Toronto transportation planning technical report (Appendix K) for the Gardiner Expressway and Lake Shore Boulevard East reconfiguration, extracting a subarea from the regional EMME model and applying Synchro and Paramics traffic microsimulation.",
+      "coverage": {
+        "scope": "waterfront-portlands",
+        "area_notes": "Gardiner Expressway and Lake Shore Boulevard East corridor, Toronto waterfront."
+      },
+      "access": "free-open",
+      "status": "static-snapshot",
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "search-snippet",
+        "confidence": "medium",
+        "notes": "Confirmed HTTP 200 (5.29 MB PDF, dated Nov 7, 2016); EMME/Synchro/Paramics usage confirmed via search snippet only (full PDF not parsed)."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "swarm-sim-research",
+        "added_date": "2026-12-28"
+      },
+      "creators": [
+        "Waterfront Toronto",
+        "City of Toronto"
+      ],
+      "year_published": 2016,
+      "last_updated": "2016-11-07",
+      "tech_stack": [
+        "EMME",
+        "Paramics",
+        "Synchro"
+      ],
+      "formats": [
+        "PDF"
+      ],
+      "tags": [
+        "traffic",
+        "gardiner",
+        "paramics",
+        "emme",
+        "waterfront",
+        "municipal"
+      ],
+      "notes": "PDF technical report only; underlying regional EMME and Paramics network files are not published.",
+      "collection": "toronto-3d",
+      "collection_name": "Toronto 3D Index",
+      "jurisdiction": "ON",
+      "city": "Toronto",
+      "category_name": "Simulations & Analytical Models",
       "dimension": "environment-climate"
     },
     {
@@ -2696,6 +3521,87 @@
       "dimension": "environment-climate"
     },
     {
+      "id": "gtamodel-xtmf-uttri",
+      "name": "GTAModel V4 / TASHA & XTMF (UTTRI Travel Modelling Group)",
+      "category": "simulations",
+      "entry_type": [
+        "simulation",
+        "source-code",
+        "platform"
+      ],
+      "url": "https://tmg.utoronto.ca/doc/1.4/gtamodel/index.html",
+      "repo_url": "https://github.com/TravelModellingGroup/XTMF",
+      "summary": "Flagship activity-based regional travel demand simulation for the Greater Toronto Area developed by U of T's Travel Modelling Group (UTTRI). Built on the TASHA household agent scheduler inside the open-source eXtensible Travel Modelling Framework (XTMF), representing five daily periods with Emme, Aimsun, and VISUM integrations.",
+      "coverage": {
+        "scope": "gta-gtha"
+      },
+      "access": "free-open",
+      "status": "active",
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "github-api",
+        "confidence": "high",
+        "notes": "Fetched TMG GTAModel documentation and inspected TravelModellingGroup/XTMF and XTMF2 repos via gh api (both GPL-3.0, active Nov 2026)."
+      },
+      "provenance": {
+        "discovered_via": "academic",
+        "added_by": "swarm-sim-research",
+        "added_date": "2026-12-28"
+      },
+      "creators": [
+        "Travel Modelling Group (TMG)",
+        "UTTRI (University of Toronto)",
+        "Matthew J. Roorda"
+      ],
+      "last_updated": "2026-11-30",
+      "license": "GPL-3.0",
+      "open_source": true,
+      "related_urls": [
+        {
+          "label": "Travel Modelling Group Homepage",
+          "url": "https://tmg.utoronto.ca/"
+        },
+        {
+          "label": "XTMF2 Repository (GitHub)",
+          "url": "https://github.com/TravelModellingGroup/XTMF2"
+        },
+        {
+          "label": "V4.0 Population Synthesis (GitHub)",
+          "url": "https://github.com/TravelModellingGroup/V4.0PopulationSynthesis"
+        },
+        {
+          "label": "TMGToolbox for Emme (GitHub)",
+          "url": "https://github.com/TravelModellingGroup/TMGToolbox"
+        }
+      ],
+      "tech_stack": [
+        "C#",
+        ".NET 9.0",
+        "XTMF",
+        "TASHA",
+        "Emme",
+        "Aimsun",
+        "PTV VISUM",
+        "Python"
+      ],
+      "key_metrics": "XTMF 24 GitHub stars and XTMF2 5 stars as of Dec 2026; 5 daily time periods (AM, Mid-day, PM, Evening, Overnight).",
+      "tags": [
+        "agent-based",
+        "transport",
+        "gtamodel",
+        "tasha",
+        "xtmf",
+        "academic"
+      ],
+      "notes": "XTMF framework code (repo created Nov 2014) and XTMF modules are GPL-3.0 open-source. The calibrated GTAModel regional parameters/inputs are University of Toronto property freely licensed to TMG funding agencies. XTMF2 / TASHA2 (for GTAModel V5) are under active development.",
+      "collection": "toronto-3d",
+      "collection_name": "Toronto 3D Index",
+      "jurisdiction": "ON",
+      "city": "Toronto",
+      "category_name": "Simulations & Analytical Models",
+      "dimension": "environment-climate"
+    },
+    {
       "id": "nrcan-historical-flood-events",
       "name": "Historical Flood Events (HFE)",
       "category": "climate-hydrology",
@@ -2779,6 +3685,63 @@
       "jurisdiction": "NB",
       "city": "Fredericton",
       "category_name": "Coastal Erosion, Climate & Flood Services",
+      "dimension": "environment-climate"
+    },
+    {
+      "id": "ilute-uoft-urban-model",
+      "name": "ILUTE (Integrated Land Use, Transportation, Environment Model)",
+      "category": "simulations",
+      "entry_type": [
+        "simulation",
+        "research-paper"
+      ],
+      "url": "https://www.researchgate.net/publication/226252077_ILUTE_An_Operational_Prototype_of_a_Comprehensive_Microsimulation_Model_of_Urban_Systems",
+      "summary": "Multi-year University of Toronto (UTTRI) agent-based microsimulation system modelling the co-evolution of Greater Toronto Area households, families, dwellings, firms, labour and housing markets, auto ownership, and daily travel across road, transit, walk, and cycling networks.",
+      "coverage": {
+        "scope": "gta-gtha"
+      },
+      "access": "academic-request",
+      "status": "research-prototype",
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "search-snippet",
+        "confidence": "medium",
+        "notes": "Verified description, components, and authorship via UTTRI, ProQuest, and ResearchGate search snippets; primary UTTRI pages returned HTTP 403 to curl probes."
+      },
+      "provenance": {
+        "discovered_via": "academic",
+        "added_by": "swarm-sim-research",
+        "added_date": "2026-12-28"
+      },
+      "creators": [
+        "Eric J. Miller",
+        "Paul Salvini",
+        "UTTRI (University of Toronto)"
+      ],
+      "related_urls": [
+        {
+          "label": "Eric J. Miller Profile (UTTRI)",
+          "url": "https://uttri.utoronto.ca/people/eric-j-miller/"
+        },
+        {
+          "label": "UTTRI ILUTE Archive",
+          "url": "https://uttri.utoronto.ca/tag/ilute-integrated-land-use/"
+        }
+      ],
+      "tags": [
+        "urban-growth",
+        "land-use",
+        "agent-based",
+        "housing",
+        "transport",
+        "academic"
+      ],
+      "notes": "Simulates non-equilibrium urban dynamics (e.g., auctioned owner-occupied housing sales, construction lags) at the individual person, household, dwelling, and firm level.",
+      "collection": "toronto-3d",
+      "collection_name": "Toronto 3D Index",
+      "jurisdiction": "ON",
+      "city": "Toronto",
+      "category_name": "Simulations & Analytical Models",
       "dimension": "environment-climate"
     },
     {
@@ -2917,6 +3880,136 @@
       "jurisdiction": "MB",
       "city": "Winnipeg",
       "category_name": "Red River Flood, Hydrology & Climate",
+      "dimension": "environment-climate"
+    },
+    {
+      "id": "kestral-toronto",
+      "name": "Kestral (Toronto Housing Policy & Feasibility Simulator)",
+      "category": "simulations",
+      "entry_type": [
+        "web-app",
+        "simulation",
+        "platform"
+      ],
+      "url": "https://kestral.ca/planner/toronto",
+      "summary": "Interactive parcel-level housing policy and development feasibility simulator covering ~453,000 Toronto residential parcels (plus Calgary, Halifax, and Vancouver). Tests zoning changes, development charges, interest rates, construction costs, and servicing limits against builder-return and lender tests in seconds.",
+      "coverage": {
+        "scope": "global-with-toronto",
+        "area_notes": "Covers Toronto (~453,000 residential parcels) plus Calgary, Halifax, and Vancouver."
+      },
+      "access": "free-open",
+      "status": "beta-wip",
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "Confirmed HTTP 200 on kestral.ca/planner/toronto, kestral.ca/developer/toronto, kestral.ca/planner/about, and Open Data Gallery; fetched methodology and Toronto backtest table."
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "swarm-sim-research",
+        "added_date": "2026-12-28"
+      },
+      "creators": [
+        "Sam Marrello",
+        "Signalstay Inc."
+      ],
+      "year_published": 2026,
+      "related_urls": [
+        {
+          "label": "Kestral Toronto Developer Map",
+          "url": "https://www.kestral.ca/developer/toronto"
+        },
+        {
+          "label": "Kestral Methodology & Backtests",
+          "url": "https://kestral.ca/planner/about"
+        },
+        {
+          "label": "City of Toronto Open Data Gallery",
+          "url": "https://open.toronto.ca/gallery-item/kestral/"
+        },
+        {
+          "label": "Sam Marrello Website",
+          "url": "https://sammarrello.ca/"
+        }
+      ],
+      "data_sources": [
+        "Toronto Open Data Portal",
+        "CMHC rents & MLI Select rules",
+        "Statistics Canada CPI"
+      ],
+      "key_metrics": "~453,000 Toronto residential parcels; Toronto backtest marked Early (16% of 584 permitted sites since 2022 found financeable; 89% were site-specific rezonings outside base by-law).",
+      "tags": [
+        "zoning",
+        "housing",
+        "feasibility",
+        "urban-growth",
+        "policy",
+        "civic-tech"
+      ],
+      "notes": "Free open access to planners and developer maps (account optional for saving profiles). Author honestly flags Toronto as \"Early\" because most post-2022 homes used site-specific rezonings not yet modeled, and municipal pipe capacity is assumed rather than measured.",
+      "collection": "toronto-3d",
+      "collection_name": "Toronto 3D Index",
+      "jurisdiction": "ON",
+      "city": "Toronto",
+      "category_name": "Simulations & Analytical Models",
+      "dimension": "environment-climate"
+    },
+    {
+      "id": "tmu-king-street-soundplan-facade-noise",
+      "name": "King Street Pilot 3D Facade Noise Model (SoundPLAN)",
+      "category": "simulations",
+      "entry_type": [
+        "simulation",
+        "research-paper"
+      ],
+      "url": "https://spatial.blog.torontomu.ca/2019/09/03/creating-and-noise-model-and-a-facade-noise-map-of-the-king-street-area-pilot-using-soundplan/",
+      "summary": "Ryerson / TMU Master of Spatial Analysis 3D acoustic propagation study modelling road-traffic noise directly onto multi-storey building facades along Toronto's King Street pilot corridor in SoundPLAN, computing receptor points every 2 m on every floor above a digital ground model.",
+      "coverage": {
+        "scope": "neighbourhood-corridor",
+        "area_notes": "Downtown Toronto King Street Transit Pilot corridor (sub-area calculation box)."
+      },
+      "access": "free-open",
+      "status": "static-snapshot",
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "Read full TMU Spatial Analysis blog post detailing inputs, DGM construction, facade point spacing, and compute runtime."
+      },
+      "provenance": {
+        "discovered_via": "academic",
+        "added_by": "swarm-sim-research",
+        "added_date": "2026-12-28"
+      },
+      "creators": [
+        "Cody Connor",
+        "Toronto Metropolitan University — Master of Spatial Analysis"
+      ],
+      "year_published": 2019,
+      "last_updated": "2019-09-03",
+      "tech_stack": [
+        "SoundPLAN"
+      ],
+      "data_sources": [
+        "Toronto Public Health / U of T / Ryerson traffic counts",
+        "Building and road shapefiles"
+      ],
+      "key_metrics": "3D facade receptors every 2 m per floor; >16 hours calculation time for the sub-area box.",
+      "tags": [
+        "noise",
+        "acoustics",
+        "soundplan",
+        "facade-map",
+        "king-street",
+        "academic"
+      ],
+      "notes": "SA8905 Fall 2018 geovisualization course project; published Sept 2019. Uses simplified <60 km/h urban road attributes without highway tire-pavement acoustics.",
+      "collection": "toronto-3d",
+      "collection_name": "Toronto 3D Index",
+      "jurisdiction": "ON",
+      "city": "Toronto",
+      "category_name": "Simulations & Analytical Models",
       "dimension": "environment-climate"
     },
     {
@@ -3092,6 +4185,72 @@
       "collection_name": "Canadian Environment, Wildfire, Hydrology & Wildlife",
       "city": "",
       "category_name": "Hydrology, Watersheds & Water Quality",
+      "dimension": "environment-climate"
+    },
+    {
+      "id": "tmu-litrans-vire-front-street-vr",
+      "name": "LiTrans VIRE — Front Street West / Union Station Immersive VR Pedestrian Simulator",
+      "category": "simulations",
+      "entry_type": [
+        "simulation",
+        "research-paper"
+      ],
+      "url": "https://arxiv.org/html/2408.11769",
+      "summary": "Toronto Metropolitan University (LiTrans) room-scale 3D virtual reality simulation of Toronto's Front Street West near Union Station built in Unity to study pedestrian crossing behaviour and physiological stress (EDA/GSR) across 171 GTA participants interacting with human-driven vehicles, AV eHMIs, and weather conditions.",
+      "coverage": {
+        "scope": "landmark-site",
+        "area_notes": "Front Street West near Union Station, downtown Toronto (10 m × 10 m room-scale VR capture)."
+      },
+      "access": "free-open",
+      "status": "static-snapshot",
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "Fetched full arXiv HTML preprint (arXiv:2408.11769v2, Oct 20, 2024; HTTP 200) and confirmed companion downtown Toronto VIRE CAV study (arXiv:1901.07151, HTTP 200)."
+      },
+      "provenance": {
+        "discovered_via": "academic",
+        "added_by": "swarm-sim-research",
+        "added_date": "2026-12-28"
+      },
+      "creators": [
+        "Mohsen Nazemi",
+        "Bara Rababah",
+        "Daniel Ramos",
+        "Tangxu Zhao",
+        "Bilal Farooq",
+        "LiTrans (Toronto Metropolitan University)"
+      ],
+      "year_published": 2024,
+      "last_updated": "2024-10-20",
+      "related_urls": [
+        {
+          "label": "Earlier VIRE Downtown Toronto CAV Driving Study (arXiv:1901.07151)",
+          "url": "https://arxiv.org/pdf/1901.07151"
+        }
+      ],
+      "tech_stack": [
+        "Unity",
+        "Valve Index VR",
+        "Shimmer3 GSR+ (EDA)",
+        "MATLAB (Ledalab)"
+      ],
+      "key_metrics": "171 GTA participants; 300 selected scenarios (from 1,152 combinations); 10 Hz VR trajectory & 100 Hz EDA logging across clear, rain, and snow conditions.",
+      "tags": [
+        "virtual-reality",
+        "pedestrian",
+        "autonomous-vehicles",
+        "union-station",
+        "front-street",
+        "academic"
+      ],
+      "notes": "Builds on LiTrans's VIRE platform (also used in an earlier downtown Toronto CAV routing simulator experiment, arXiv:1901.07151). Research paper / lab apparatus rather than a downloadable public VR build.",
+      "collection": "toronto-3d",
+      "collection_name": "Toronto 3D Index",
+      "jurisdiction": "ON",
+      "city": "Toronto",
+      "category_name": "Simulations & Analytical Models",
       "dimension": "environment-climate"
     },
     {
@@ -3471,7 +4630,8 @@
       "last_verified": "2026-12-28",
       "verification": {
         "method": "fetched-page",
-        "confidence": "high"
+        "confidence": "high",
+        "notes": "Re-fetched MATSim scenario gallery page confirming fall 2008 start, EMME/2 road network, TASHA demand, and 2011 public transport integration."
       },
       "provenance": {
         "discovered_via": "academic",
@@ -3501,6 +4661,7 @@
         "tasha",
         "academic"
       ],
+      "notes": "Built by two Toronto master's students working with MATSim groups in Berlin and Zurich. For UTTRI's later XTMF-based GTAModel V4 platform, see gtamodel-xtmf-uttri.",
       "collection": "toronto-3d",
       "collection_name": "Toronto 3D Index",
       "jurisdiction": "ON",
@@ -3615,6 +4776,58 @@
       "collection_name": "Canadian Environment, Wildfire, Hydrology & Wildlife",
       "city": "",
       "category_name": "Weather, Climate, Air Quality & Ice Services",
+      "dimension": "environment-climate"
+    },
+    {
+      "id": "metrolinx-eglinton-vissim-models",
+      "name": "Metrolinx Future Year VISSIM Corridor Models Report (Excerpt)",
+      "category": "simulations",
+      "entry_type": [
+        "simulation",
+        "research-paper"
+      ],
+      "url": "https://assets.metrolinx.com/image/upload/Documents/Metrolinx/Appendix_B13_Future_Year_VISSIM_Models_Report__Excerpt.pdf",
+      "summary": "Public Metrolinx technical report excerpt documenting cordoned base and future-year travel demand matrices feeding PTV VISSIM traffic microsimulation corridor models for Greater Toronto transit environmental assessments.",
+      "coverage": {
+        "scope": "city-of-toronto"
+      },
+      "access": "free-open",
+      "status": "static-snapshot",
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "search-snippet",
+        "confidence": "medium",
+        "notes": "Confirmed HTTP 200 (1.96 MB PDF); cordoned base/future demand matrix description verified via search snippet only (full PDF not parsed)."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "swarm-sim-research",
+        "added_date": "2026-12-28"
+      },
+      "creators": [
+        "Metrolinx"
+      ],
+      "year_published": 2013,
+      "last_updated": "2013-04-15",
+      "tech_stack": [
+        "PTV VISSIM"
+      ],
+      "formats": [
+        "PDF"
+      ],
+      "tags": [
+        "traffic",
+        "vissim",
+        "microsimulation",
+        "metrolinx",
+        "transit"
+      ],
+      "notes": "Report excerpt only; underlying proprietary VISSIM model files are not publicly downloadable.",
+      "collection": "toronto-3d",
+      "collection_name": "Toronto 3D Index",
+      "jurisdiction": "ON",
+      "city": "Toronto",
+      "category_name": "Simulations & Analytical Models",
       "dimension": "environment-climate"
     },
     {
@@ -4428,6 +5641,59 @@
       "dimension": "environment-climate"
     },
     {
+      "id": "metrolinx-ontario-line-noise-vibration",
+      "name": "Ontario Line — Lakeshore East Joint Corridor Noise & Vibration Report",
+      "category": "simulations",
+      "entry_type": [
+        "simulation",
+        "research-paper"
+      ],
+      "url": "https://assets.metrolinx.com/image/upload/v1669908220/Images/Metrolinx/RPT_2021-11-02_OL-OnCorr_LSE_NV_60611173_Optimized_unlocked.pdf",
+      "summary": "Metrolinx and AECOM operational rail noise and vibration modelling report for the Ontario Line and GO Transit Lakeshore East Joint Corridor (Don Yard to Jones Avenue), applying the US FTA Transit Noise and Vibration Impact Assessment Manual and MOEE/GO & MOEE/TTC protocols.",
+      "coverage": {
+        "scope": "neighbourhood-corridor",
+        "area_notes": "Union Station Rail Corridor / Don Yard east to Jones Avenue and Gerrard/Carlaw portal."
+      },
+      "access": "free-open",
+      "status": "static-snapshot",
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "search-snippet",
+        "confidence": "high",
+        "notes": "Confirmed HTTP 200 (11.18 MB PDF) and verified executive summary, study boundaries, FTA/MOEE methods, and mitigation findings across Metrolinx and Canada Commons search snippets."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "swarm-sim-research",
+        "added_date": "2026-12-28"
+      },
+      "creators": [
+        "AECOM",
+        "Metrolinx"
+      ],
+      "year_published": 2021,
+      "last_updated": "2021-11-02",
+      "formats": [
+        "PDF"
+      ],
+      "key_metrics": "Vibration mitigation flagged at 9 receptor locations requiring 2–8 dB reductions under MOEE/GO or MOEE/TTC protocols.",
+      "tags": [
+        "noise",
+        "vibration",
+        "acoustics",
+        "rail",
+        "ontario-line",
+        "metrolinx"
+      ],
+      "notes": "Evaluates shielding loss where existing buildings are removed along the north corridor edge, plus noise barriers and vibration mitigation options. PDF report only (no open acoustic model files).",
+      "collection": "toronto-3d",
+      "collection_name": "Toronto 3D Index",
+      "jurisdiction": "ON",
+      "city": "Toronto",
+      "category_name": "Simulations & Analytical Models",
+      "dimension": "environment-climate"
+    },
+    {
       "id": "ouranos-portraits-climatiques",
       "name": "Ouranos — Portraits climatiques",
       "category": "simulations",
@@ -4577,6 +5843,67 @@
       "dimension": "environment-climate"
     },
     {
+      "id": "financial-district-plw-adamek-2017",
+      "name": "Pedestrian Level Wind Assessment — Toronto Financial District (1940–2015)",
+      "category": "simulations",
+      "entry_type": [
+        "simulation",
+        "research-paper"
+      ],
+      "url": "https://www.researchgate.net/publication/318552343_Pedestrian_Level_Wind_Assessment_through_City_Development_A_Study_of_the_Financial_District_in_Toronto",
+      "summary": "Longitudinal pedestrian-level wind study of Toronto's Financial District across six construction periods from 1940 to 2015, combining large-eddy simulation (LES) CFD with wind tunnel and water flume validation to quantify how tall-building growth altered street-level wind comfort and safety.",
+      "coverage": {
+        "scope": "downtown-core",
+        "area_notes": "Toronto Financial District across six historical construction eras (1940–2015)."
+      },
+      "access": "academic-request",
+      "status": "static-snapshot",
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "Fetched ResearchGate record (Sustainable Cities and Society 35, pp. 178–190; DOI 10.1016/j.scs.2017.06.004) and cross-checked methodology in Chen et al. (2021)."
+      },
+      "provenance": {
+        "discovered_via": "academic",
+        "added_by": "swarm-sim-research",
+        "added_date": "2026-12-28"
+      },
+      "creators": [
+        "Kimberley Adamek",
+        "Neetha Vasan",
+        "Ahmed Elshaer",
+        "Elizabeth C. English",
+        "Girma Bitsuamlak",
+        "Western University",
+        "Lakehead University",
+        "University of Waterloo"
+      ],
+      "year_published": 2017,
+      "tech_stack": [
+        "Large-Eddy Simulation (LES)",
+        "CDRFG Inflow Generator",
+        "Wind Tunnel",
+        "Water Flume"
+      ],
+      "key_metrics": "6 construction periods (1940–2015); 112 citations noted on ResearchGate as of Dec 2026.",
+      "tags": [
+        "wind",
+        "cfd",
+        "les",
+        "financial-district",
+        "pedestrian-comfort",
+        "academic"
+      ],
+      "notes": "Published in Sustainable Cities and Society, Vol. 35, 178–190 (July 2017). Full text requires publisher access or author request via ResearchGate.",
+      "collection": "toronto-3d",
+      "collection_name": "Toronto 3D Index",
+      "jurisdiction": "ON",
+      "city": "Toronto",
+      "category_name": "Simulations & Analytical Models",
+      "dimension": "environment-climate"
+    },
+    {
       "id": "pei-watershed-alliance",
       "name": "PEI Watershed Alliance",
       "category": "coastal-climate-risk",
@@ -4661,6 +5988,74 @@
       "jurisdiction": "PE",
       "city": "Charlottetown",
       "category_name": "Coastal Erosion, Watersheds & Climate Risk",
+      "dimension": "environment-climate"
+    },
+    {
+      "id": "port-lands-don-mouth-hydraulic-model",
+      "name": "Port Lands Flood Protection & Don Mouth Hydraulic Modelling",
+      "category": "simulations",
+      "entry_type": [
+        "simulation",
+        "research-paper"
+      ],
+      "url": "https://trca.ca/conservation/infrastructure-projects/don-mouth-naturalization-port-lands-flood-protection-project/",
+      "summary": "Hydraulic flood-protection design programme for the renaturalized Don River mouth and Toronto Port Lands, using 2D hydraulic modelling in MIKE 21 (building on earlier DHM and Delft3D models) to design 1,000 m of new river channel, floodplain, and wetlands protecting 240 ha of eastern waterfront.",
+      "coverage": {
+        "scope": "waterfront-portlands",
+        "area_notes": "Lower Don River mouth, Keating Channel, Villiers Island, and Toronto Port Lands."
+      },
+      "access": "free-open",
+      "status": "active",
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "Fetched TRCA project page and verified HTTP 200 on Waterfront Toronto project page and the 2018 OFRW hydraulic modelling presentation PDF."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "swarm-sim-research",
+        "added_date": "2026-12-28"
+      },
+      "creators": [
+        "Toronto and Region Conservation Authority (TRCA)",
+        "Waterfront Toronto",
+        "City of Toronto"
+      ],
+      "related_urls": [
+        {
+          "label": "Waterfront Toronto Project Page",
+          "url": "https://www.waterfrontoronto.ca/our-projects/port-lands-flood-protection"
+        },
+        {
+          "label": "2018 Hydraulic Modelling Presentation (PDF)",
+          "url": "https://trca.ca/app/uploads/2018/10/OFRW-2018-PRESENTATIONS_Toronto_Port_Lands_Flood_Protection.pdf"
+        },
+        {
+          "label": "Don Mouth Environmental Assessment",
+          "url": "https://trca.ca/conservation/infrastructure-projects/don-mouth-naturalization-port-lands-flood-protection-project/don-mouth-environmental-assessment/"
+        }
+      ],
+      "tech_stack": [
+        "MIKE 21",
+        "Delft3D",
+        "DHM"
+      ],
+      "key_metrics": "240 ha of eastern waterfront protected; 1,000 m new river channel and floodplain; 13 ha new coastal wetland and 4 ha terrestrial habitat.",
+      "tags": [
+        "flooding",
+        "hydraulic-model",
+        "port-lands",
+        "don-river",
+        "trca",
+        "waterfront"
+      ],
+      "notes": "Distinct from TRCA's regulatory floodplain viewer (trca-open-data-floodplain). Construction began in 2017 following 2014 EA approval and 2017 tri-government funding ($1.25B).",
+      "collection": "toronto-3d",
+      "collection_name": "Toronto 3D Index",
+      "jurisdiction": "ON",
+      "city": "Toronto",
+      "category_name": "Simulations & Analytical Models",
       "dimension": "environment-climate"
     },
     {
@@ -4890,6 +6285,76 @@
       "dimension": "environment-climate"
     },
     {
+      "id": "toronto-downtown-plw-cfd-2021",
+      "name": "Run-Time and Statistical Pedestrian Level Wind Map for Downtown Toronto",
+      "category": "simulations",
+      "entry_type": [
+        "simulation",
+        "research-paper"
+      ],
+      "url": "https://www.frontiersin.org/journals/built-environment/articles/10.3389/fbuil.2021.603836/full",
+      "summary": "Peer-reviewed Frontiers in Built Environment study splitting downtown Toronto (~10 km²) into 10 tiles and running ANSYS Fluent CFD across 36 wind directions, coupled with Billy Bishop Airport weather records to produce run-time, historical, and statistical pedestrian-level wind fields.",
+      "coverage": {
+        "scope": "downtown-core",
+        "area_notes": "Approximately 10 km² of downtown Toronto divided into 10 simulation tiles."
+      },
+      "access": "free-open",
+      "status": "static-snapshot",
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "Read full Frontiers article (DOI 10.3389/fbuil.2021.603836) confirming domain, solver, validation, and climate inputs."
+      },
+      "provenance": {
+        "discovered_via": "academic",
+        "added_by": "swarm-sim-research",
+        "added_date": "2026-12-28"
+      },
+      "creators": [
+        "Jiaxiang Chen",
+        "Michael Gianfelice",
+        "Nicole Izukawa",
+        "Ahmed Elshaer",
+        "Haitham Aboshosha",
+        "Ryerson University",
+        "Lakehead University"
+      ],
+      "year_published": 2021,
+      "last_updated": "2021-02-04",
+      "related_urls": [
+        {
+          "label": "ResearchGate Record",
+          "url": "https://www.researchgate.net/publication/349027248_Run-Time_and_Statistical_Pedestrian_Level_Wind_Map_for_Downtown_Toronto"
+        }
+      ],
+      "tech_stack": [
+        "ANSYS Fluent 19.1",
+        "MATLAB",
+        "ESDU ABL Model"
+      ],
+      "data_sources": [
+        "City of Toronto 3D Massing (2018)",
+        "Billy Bishop Airport (YTZ) meteorological data (1980–2018)",
+        "University of Toronto Atmospheric Observatory (TAO)"
+      ],
+      "key_metrics": "10 tiles across ~10 km²; 36 wind directions (360° in 10° steps); avg 4.1M polyhedral cells per run (16M grid-independence test); within 20% and 5% RMSE for 85% of sampled TAO data.",
+      "tags": [
+        "wind",
+        "cfd",
+        "pedestrian-comfort",
+        "microclimate",
+        "academic"
+      ],
+      "notes": "Validated against U of T Atmospheric Observatory (16th floor, McLennan Physical Laboratories). Paper noted a public real-time website was in development; raw data available upon request from authors. Published using Dark Sky API (since discontinued) for historical scaling.",
+      "collection": "toronto-3d",
+      "collection_name": "Toronto 3D Index",
+      "jurisdiction": "ON",
+      "city": "Toronto",
+      "category_name": "Simulations & Analytical Models",
+      "dimension": "environment-climate"
+    },
+    {
       "id": "saskatchewan-soil-information-system",
       "name": "Saskatchewan Soil Information System (SKSIS)",
       "category": "hydrology-flood-soils",
@@ -4995,7 +6460,7 @@
         "platform"
       ],
       "url": "https://shadowmap.org/",
-      "summary": "Global interactive 3D sunlight, shadow, and solar irradiance simulation platform covering Toronto and supporting custom IFC/3D model uploads for urban design and solar studies.",
+      "summary": "Global interactive 3D sunlight, shadow, and solar irradiance simulation platform covering Toronto, supporting real-time time/date sliders, optional Google 3D Buildings, and custom IFC/OBJ/FBX/DAE/GLB uploads for urban design and solar studies.",
       "coverage": {
         "scope": "global-with-toronto"
       },
@@ -5003,8 +6468,9 @@
       "status": "active",
       "last_verified": "2026-12-28",
       "verification": {
-        "method": "search-snippet",
-        "confidence": "high"
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "Fetched shadowmap.org homepage confirming global coverage, 500,000+ monthly users, 3D Solar Analytics, SunScore API, and custom 3D upload formats."
       },
       "provenance": {
         "discovered_via": "web-search",
@@ -5012,14 +6478,24 @@
         "added_date": "2026-12-28"
       },
       "creators": [
-        "Shadowmap"
+        "Shadowmap Technologies GmbH"
       ],
+      "year_published": 2021,
+      "formats": [
+        "IFC",
+        "OBJ",
+        "FBX",
+        "DAE",
+        "GLB"
+      ],
+      "key_metrics": "500,000+ monthly users reported on homepage; SunScore 0–100 API.",
       "tags": [
         "sunlight",
         "shadows",
         "solar-irradiance",
         "ifc"
       ],
+      "notes": "Launched in 2021 (Explorer, Home, Studio, and API tiers). Includes optional Google Photorealistic 3D Buildings layer in covered cities.",
       "collection": "toronto-3d",
       "collection_name": "Toronto 3D Index",
       "jurisdiction": "ON",
@@ -5159,6 +6635,72 @@
       "dimension": "environment-climate"
     },
     {
+      "id": "so-mum-toronto-atmospheric-model",
+      "name": "SO-MUM (Toronto Coupled 3D Atmospheric Transport & Multimedia Model)",
+      "category": "simulations",
+      "entry_type": [
+        "simulation",
+        "research-paper"
+      ],
+      "url": "https://pubmed.ncbi.nlm.nih.gov/23190380/",
+      "summary": "Coupled intraurban atmospheric transport and environmental fate simulation developed by U of T and Environment Canada, linking the 3D mesoscale BLFMAPS meteorological model (to 3,000 m altitude) with the 7-compartment MUM fugacity model on a 5 × 5 km² grid centered on Toronto to model PCB and PBDE emissions and dispersion.",
+      "coverage": {
+        "scope": "gta-gtha",
+        "area_notes": "95 × 130 km domain (12,350 km²) centered on Toronto (39 cells, 820 km²)."
+      },
+      "access": "academic-request",
+      "status": "static-snapshot",
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "search-snippet",
+        "confidence": "high",
+        "notes": "Full abstract, authors, grid geometry, and results confirmed via ACS and PubMed search snippets (DOI 10.1021/es3033023; Environ. Sci. Technol. 2013, 47(1):436–445)."
+      },
+      "provenance": {
+        "discovered_via": "academic",
+        "added_by": "swarm-sim-research",
+        "added_date": "2026-12-28"
+      },
+      "creators": [
+        "Susan A. Csiszar",
+        "Sreerama M. Daggupaty",
+        "Stephanie Verkoeyen",
+        "Amanda Giang",
+        "Miriam L. Diamond",
+        "University of Toronto",
+        "Environment Canada"
+      ],
+      "year_published": 2013,
+      "last_updated": "2013-01-02",
+      "related_urls": [
+        {
+          "label": "ACS Environmental Science & Technology",
+          "url": "https://pubs.acs.org/esthag/article/47/1/436/1618557/SO-MUM-A-Coupled-Atmospheric-Transport-and"
+        }
+      ],
+      "tech_stack": [
+        "BLFMAPS",
+        "MUM (Multimedia Urban Model)",
+        "GEM meteorological fields"
+      ],
+      "key_metrics": "494 cells (19 × 26 grid at 5 × 5 km²); vertical air levels up to 3,000 m; reproduced 12-fold downtown-to-suburb PCB gradient (7–86 pg/m³).",
+      "tags": [
+        "air-quality",
+        "atmospheric-transport",
+        "dispersion",
+        "emissions",
+        "mesoscale",
+        "academic"
+      ],
+      "notes": "Spring 2008 simulation back-calculated 230 kg/yr Σ88PCBs and 28 kg/yr Σ26PBDEs; notes downtown Toronto building volume as a proxy for PBDE mass inventory and emissions.",
+      "collection": "toronto-3d",
+      "collection_name": "Toronto 3D Index",
+      "jurisdiction": "ON",
+      "city": "Toronto",
+      "category_name": "Simulations & Analytical Models",
+      "dimension": "environment-climate"
+    },
+    {
       "id": "space-weather-canada",
       "name": "Space Weather Canada (CSWFC)",
       "category": "wildfire-hazards-space",
@@ -5244,6 +6786,71 @@
       "collection_name": "Canadian Environment, Wildfire, Hydrology & Wildlife",
       "city": "",
       "category_name": "Protected Areas, Wetlands & Biodiversity",
+      "dimension": "environment-climate"
+    },
+    {
+      "id": "neurba-st-james-park-shadow-study",
+      "name": "St. James Park 8 m Tower Stepback Shadow Study (Neurba)",
+      "category": "simulations",
+      "entry_type": [
+        "simulation",
+        "dataset",
+        "research-paper"
+      ],
+      "url": "https://www.neurba.com/case-studies/toronto-park-shadow-study",
+      "summary": "Reproducible urban shadow simulation comparing existing conditions against two hypothetical 42 m tower designs south of King Street East on Toronto's St. James Park across four seasonal dates (Mar, Jun, Sep, Dec 2026), with downloadable CSV/GeoJSON outputs and rerun instructions.",
+      "coverage": {
+        "scope": "downtown-core",
+        "area_notes": "St. James Park (13,113 m²) and surrounding buildings within a 3 km radius south of King Street East."
+      },
+      "access": "free-open",
+      "status": "static-snapshot",
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "Fetched full Neurba case study page (published Nov 18, 2026) and verified City of Toronto Open Data Gallery listing (both HTTP 200)."
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "swarm-sim-research",
+        "added_date": "2026-12-28"
+      },
+      "creators": [
+        "Neurba Ltd"
+      ],
+      "year_published": 2026,
+      "last_updated": "2026-11-18",
+      "related_urls": [
+        {
+          "label": "City of Toronto Open Data Gallery",
+          "url": "https://open.toronto.ca/gallery-item/how-an-8m-tower-stepback-changed-the-shadow-on-st-james-park/"
+        }
+      ],
+      "formats": [
+        "CSV",
+        "GeoJSON (EPSG:32617)",
+        "Markdown"
+      ],
+      "data_sources": [
+        "City of Toronto 3D Massing (2025)",
+        "City of Toronto Parks",
+        "Toronto Centreline (TCL)"
+      ],
+      "key_metrics": "302,933 roof facets within 3 km; Sep 21 11:18 a.m. new shadow cut 39% (635 m² to 386 m², 4.8% to 2.9% of park); Dec 21 peak cut 17% (1,805 m² to 1,491 m²).",
+      "tags": [
+        "shadows",
+        "park",
+        "urban-design",
+        "stepback",
+        "massing"
+      ],
+      "notes": "Hypothetical illustration (not a development application), run independently of Neurba Canvas. Assumes flat terrain and excludes park trees and approved-but-unbuilt projects. Sun angles use NOAA Solar Calculator equations checked against NREL SPA (≤0.006° difference).",
+      "collection": "toronto-3d",
+      "collection_name": "Toronto 3D Index",
+      "jurisdiction": "ON",
+      "city": "Toronto",
+      "category_name": "Simulations & Analytical Models",
       "dimension": "environment-climate"
     },
     {
@@ -5393,10 +7000,13 @@
       "category": "simulations",
       "entry_type": [
         "web-app",
-        "simulation"
+        "simulation",
+        "source-code"
       ],
       "url": "https://devpost.com/software/suplex",
-      "summary": "Checks any Toronto residential address against Zoning By-law 569-2013 and the City's four free pre-approved multiplex designs (released Oct 2026), building the street and proposed multiplex on the lot in 3D via Three.js / react-three-fiber.",
+      "repo_url": "https://github.com/andrewl746/suplex",
+      "demo_url": "https://suplex.andrewli.app/",
+      "summary": "Checks any Toronto residential address against Zoning By-law 569-2013 and the City's four free pre-approved multiplex designs (released Oct 2026), building the street and proposed multiplex on the lot in 3D via Three.js / react-three-fiber alongside ward-level fit vs permit maps.",
       "coverage": {
         "scope": "city-of-toronto"
       },
@@ -5404,9 +7014,9 @@
       "status": "research-prototype",
       "last_verified": "2026-12-28",
       "verification": {
-        "method": "search-snippet",
+        "method": "fetched-page",
         "confidence": "high",
-        "notes": "Featured in City of Toronto Open Data Gallery; hackathon prototype seeking permanent public hosting per Devpost page."
+        "notes": "Verified Devpost page, GitHub repo via gh api, and Open Data Gallery entry; demo_url returned HTTP 503 on Dec 29, 2026 UTC with a monthly budget pause notice (\"back on the 1st\")."
       },
       "provenance": {
         "discovered_via": "open-data-portal",
@@ -5420,31 +7030,239 @@
         "Simone Tam"
       ],
       "year_published": 2026,
-      "last_updated": "2026-10-17",
+      "last_updated": "2026-11-17",
+      "open_source": true,
+      "related_urls": [
+        {
+          "label": "City of Toronto Open Data Gallery",
+          "url": "https://open.toronto.ca/gallery-item/suplex/"
+        },
+        {
+          "label": "Andrew Li Portfolio",
+          "url": "https://www.andrewli.app/"
+        }
+      ],
       "tech_stack": [
         "Python",
         "Shapely",
+        "pyproj",
         "GeoPandas",
         "FastAPI",
         "React",
+        "TypeScript",
+        "Vite",
         "Three.js",
+        "react-three-fiber",
         "MapLibre GL",
-        "TimescaleDB"
+        "OpenFreeMap",
+        "PostgreSQL",
+        "TimescaleDB",
+        "Gemini API"
       ],
       "data_sources": [
         "City of Toronto 3D Massing",
         "Property Boundaries",
         "Zoning By-law",
-        "Building Permits"
+        "Building Permits",
+        "Address Points (Municipal)",
+        "City Wards"
       ],
-      "key_metrics": "Screened 495,456 Toronto lots (421,204 house lots); <50 ms per address check.",
+      "key_metrics": "Screened 495,456 Toronto lots (421,204 house lots; up to 191,174 or 45.4% may fit a free design vs 1,447 multiplex permits since May 2023); <=43 ms check; 3 GitHub stars.",
       "tags": [
         "zoning",
         "multiplex",
         "housing",
         "threejs",
-        "civic-tech"
+        "civic-tech",
+        "hackathon"
       ],
+      "notes": "Built for Hack the Valley 11 (School of Cities challenge). Screening only, not a permit or legal advice; does not yet check site-specific zoning exceptions, heritage, or trees. Hosted demo on Fly.io pauses after hitting its monthly hosting budget. No explicit license declared in the GitHub repository.",
+      "collection": "toronto-3d",
+      "collection_name": "Toronto 3D Index",
+      "jurisdiction": "ON",
+      "city": "Toronto",
+      "category_name": "Simulations & Analytical Models",
+      "dimension": "environment-climate"
+    },
+    {
+      "id": "swapit-eccc-gem-mach-toronto",
+      "name": "SWAPIT — Study of Winter Air Pollution in Toronto (GEM / GEM-MACH)",
+      "category": "simulations",
+      "entry_type": [
+        "simulation",
+        "research-paper"
+      ],
+      "url": "https://www.canada.ca/en/environment-climate-change/services/air-pollution/research-science/applications/study-winter-air-pollution-toronto-science-plan/science-plan.html",
+      "summary": "Environment and Climate Change Canada's 90-page integrated winter air-quality study for Toronto and the GTHA, coupling a six-week 2024 intensive measurement campaign (including CN Tower vertical profiling and Doppler LiDAR mesonet) with 3D GEM meteorological and GEM-MACH chemical transport modelling.",
+      "coverage": {
+        "scope": "gta-gtha",
+        "area_notes": "Greater Toronto–Hamilton Area, centered on Toronto NAPS sites, High Park, Evergreen Brick Works, UTSC, York University, U of T St. George, and CN Tower."
+      },
+      "access": "free-open",
+      "status": "active",
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "Fetched full Canada.ca Science Plan page via google:browse (published Feb 9, 2024; curl timed out on canada.ca from sandbox)."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "swarm-sim-research",
+        "added_date": "2026-12-28"
+      },
+      "creators": [
+        "Environment and Climate Change Canada (ECCC)",
+        "Ontario MECP",
+        "University of Toronto",
+        "York University"
+      ],
+      "year_published": 2024,
+      "last_updated": "2024-02-09",
+      "tech_stack": [
+        "GEM",
+        "GEM-MACH",
+        "Doppler LiDAR",
+        "TEMPO / TROPOMI Satellites"
+      ],
+      "key_metrics": "90+ experts across 44 sub-projects; GEM-MACH at 2.5 × 2.5 km² grid (developing 0.25 × 0.25 km²); Doppler LiDAR to 4 km altitude and CN Tower sampling to 356 m.",
+      "tags": [
+        "air-quality",
+        "chemical-transport",
+        "atmospheric-transport",
+        "cn-tower",
+        "lidar",
+        "government"
+      ],
+      "notes": "Science Plan describes a public data archive planned for the Government of Canada Open Data portal.",
+      "collection": "toronto-3d",
+      "collection_name": "Toronto 3D Index",
+      "jurisdiction": "ON",
+      "city": "Toronto",
+      "category_name": "Simulations & Analytical Models",
+      "dimension": "environment-climate"
+    },
+    {
+      "id": "swmm-canada-toronto",
+      "name": "SWMMCanada (Open-Data Stormwater Network Builder incl. Toronto)",
+      "category": "simulations",
+      "entry_type": [
+        "web-app",
+        "simulation",
+        "source-code"
+      ],
+      "url": "https://github.com/Zhonghao1995/SWMMCanada",
+      "demo_url": "https://www.h2ox.me/",
+      "summary": "Open-source hydrological and urban-drainage web platform that builds runnable EPA SWMM, MIKE+, and InfoWorks ICM stormwater models anywhere in Canada from open data, including Toronto's municipal storm network and land cover.",
+      "coverage": {
+        "scope": "global-with-toronto",
+        "area_notes": "35 Canadian municipalities including Toronto, ON."
+      },
+      "access": "free-open",
+      "status": "active",
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "github-api",
+        "confidence": "high",
+        "notes": "Inspected GitHub metadata, README, and ASSUMPTIONS.md (Toronto row) via gh api; confirmed HTTP 200 on demo_url."
+      },
+      "provenance": {
+        "discovered_via": "github",
+        "added_by": "swarm-sim-research",
+        "added_date": "2026-12-28"
+      },
+      "creators": [
+        "Zhonghao1995"
+      ],
+      "year_published": 2026,
+      "last_updated": "2026-09-19",
+      "license": "MIT",
+      "open_source": true,
+      "tech_stack": [
+        "Python",
+        "FastAPI",
+        "React",
+        "EPA SWMM",
+        "MIKE+",
+        "InfoWorks ICM"
+      ],
+      "formats": [
+        "SWMM",
+        "MIKE+",
+        "ICM"
+      ],
+      "data_sources": [
+        "Municipal storm sewer open data (35 Canadian cities)",
+        "Digital Elevation Model (DEM)",
+        "Land cover"
+      ],
+      "key_metrics": "35 Canadian cities; Toronto graded B (~15%, typical error 0.8 m, geometry-inferred, catch-basin tessellation); 7 GitHub stars as of Dec 2026.",
+      "tags": [
+        "stormwater",
+        "flooding",
+        "swmm",
+        "hydrology",
+        "drainage"
+      ],
+      "notes": "First-pass uncalibrated stormwater models intended to be calibrated downstream. Repo reports Toronto uses geometry-inferred network topology, catch-basin tessellation, and land cover rather than explicit node IDs or real parcel lines.",
+      "collection": "toronto-3d",
+      "collection_name": "Toronto 3D Index",
+      "jurisdiction": "ON",
+      "city": "Toronto",
+      "category_name": "Simulations & Analytical Models",
+      "dimension": "environment-climate"
+    },
+    {
+      "id": "tesa-transit-equity-simulator",
+      "name": "TESA (Transit Equity Scenario Analyzer)",
+      "category": "simulations",
+      "entry_type": [
+        "simulation",
+        "web-app",
+        "source-code"
+      ],
+      "url": "https://github.com/AnitraRoy/TESA",
+      "demo_url": "https://transitequityscenarioanalyzer.streamlit.app/",
+      "summary": "Interactive Streamlit transit scenario dashboard built for the Transit Data Challenge 2026 that layers TTC infrastructure over Toronto neighbourhood census data and lets users sketch proposed freehand line extensions to estimate community equity impacts.",
+      "coverage": {
+        "scope": "city-of-toronto"
+      },
+      "access": "free-open",
+      "status": "research-prototype",
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "github-api",
+        "confidence": "high",
+        "notes": "Inspected GitHub metadata and README via gh api (created May 14, 2026; pushed May 31, 2026; no license declared). Demo URL returned HTTP 303 redirect to Streamlit Cloud auth/login endpoint."
+      },
+      "provenance": {
+        "discovered_via": "github",
+        "added_by": "swarm-sim-research",
+        "added_date": "2026-12-28"
+      },
+      "creators": [
+        "AnitraRoy"
+      ],
+      "year_published": 2026,
+      "last_updated": "2026-05-31",
+      "open_source": true,
+      "tech_stack": [
+        "Python",
+        "Streamlit"
+      ],
+      "data_sources": [
+        "TTC transit infrastructure",
+        "Toronto neighbourhood census data"
+      ],
+      "key_metrics": "0 GitHub stars as of Dec 2026.",
+      "tags": [
+        "ttc",
+        "transit",
+        "equity",
+        "scenario",
+        "streamlit"
+      ],
+      "notes": "Can be run locally via Python 3.10+ and Streamlit; hosted Streamlit Community Cloud demo redirects unauthenticated HEAD requests to sign-in/wake. No explicit license declared in the repository.",
       "collection": "toronto-3d",
       "collection_name": "Toronto 3D Index",
       "jurisdiction": "ON",
@@ -5501,6 +7319,68 @@
       "collection_name": "Canadian Environment, Wildfire, Hydrology & Wildlife",
       "city": "",
       "category_name": "Hydrology, Watersheds & Water Quality",
+      "dimension": "environment-climate"
+    },
+    {
+      "id": "toronto-nighttime-noise-surface-2018",
+      "name": "Toronto 24-Hour & Nighttime Road Traffic Noise Predictive Surface",
+      "category": "simulations",
+      "entry_type": [
+        "simulation",
+        "research-paper"
+      ],
+      "url": "https://www.tandfonline.com/doi/full/10.1080/15459624.2018.1442006",
+      "summary": "Public Health Ontario and U of T peer-reviewed spatiotemporal noise model built from 767 seasonal monitoring locations (2012–2013), producing a geocoded 24-hour predictive noise surface across Toronto to compare daytime and nighttime road traffic exposure against WHO and Ontario guidelines.",
+      "coverage": {
+        "scope": "city-of-toronto"
+      },
+      "access": "academic-request",
+      "status": "static-snapshot",
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "Fetched PubMed record (PMID 29494283; DOI 10.1080/15459624.2018.1442006) confirming authors, methods, and quantitative results."
+      },
+      "provenance": {
+        "discovered_via": "academic",
+        "added_by": "swarm-sim-research",
+        "added_date": "2026-12-28"
+      },
+      "creators": [
+        "Christopher Drudge",
+        "James Johnson",
+        "Elaina MacIntyre",
+        "Ye Li",
+        "Ray Copes",
+        "Stanley Ing",
+        "Steven Johnson",
+        "Sunil Varughese",
+        "Hong Chen",
+        "Public Health Ontario",
+        "Dalla Lana School of Public Health (University of Toronto)"
+      ],
+      "year_published": 2018,
+      "related_urls": [
+        {
+          "label": "PubMed Record",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/29494283/"
+        }
+      ],
+      "key_metrics": "767 locations across 3 seasonal campaigns (Jun 2012–Oct 2013); 100% of Toronto exceeded 40 dBA during 2:00–2:30 a.m. (mean 57 dBA, range 49–110 dBA).",
+      "tags": [
+        "noise",
+        "traffic",
+        "public-health",
+        "spatiotemporal",
+        "academic"
+      ],
+      "notes": "Published in Journal of Occupational and Environmental Hygiene 15(5):389–398 (May 2018).",
+      "collection": "toronto-3d",
+      "collection_name": "Toronto 3D Index",
+      "jurisdiction": "ON",
+      "city": "Toronto",
+      "category_name": "Simulations & Analytical Models",
       "dimension": "environment-climate"
     },
     {
@@ -5601,6 +7481,128 @@
       "dimension": "environment-climate"
     },
     {
+      "id": "uoft-near-road-air-quality-dispersion-2021",
+      "name": "Toronto Near-Road PM2.5 Emission–Dispersion Model (MOVES + RLINE)",
+      "category": "simulations",
+      "entry_type": [
+        "simulation",
+        "research-paper"
+      ],
+      "url": "https://pubmed.ncbi.nlm.nih.gov/33910134/",
+      "summary": "University of Toronto integrated traffic–emission–dispersion modelling chain combining MOVES emissions, the RLINE near-road line-source dispersion model, and Monte Carlo uncertainty analysis to simulate probabilistic PM2.5 concentrations along a major Toronto arterial corridor.",
+      "coverage": {
+        "scope": "neighbourhood-corridor",
+        "area_notes": "Major arterial road corridor in Toronto, validated at 18 near-road locations."
+      },
+      "access": "academic-request",
+      "status": "static-snapshot",
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "Fetched PubMed record (PMID 33910134; Environ Pollut. 2021 Sep 1:284:117145; DOI 10.1016/j.envpol.2021.117145)."
+      },
+      "provenance": {
+        "discovered_via": "academic",
+        "added_by": "swarm-sim-research",
+        "added_date": "2026-12-28"
+      },
+      "creators": [
+        "An Wang",
+        "Junshi Xu",
+        "Ran Tu",
+        "Mingqian Zhang",
+        "Matthew Adams",
+        "Marianne Hatzopoulou",
+        "University of Toronto"
+      ],
+      "year_published": 2021,
+      "last_updated": "2021-09-01",
+      "tech_stack": [
+        "MOVES",
+        "RLINE",
+        "Monte Carlo Simulation",
+        "Computer Vision"
+      ],
+      "key_metrics": "Daytime (7 a.m.–6 p.m.) traffic PM2.5 emissions estimated at 3,400 ± 117 g; upgrading ~55% of trucks cuts near-road PM2.5 by 30%.",
+      "tags": [
+        "air-quality",
+        "dispersion",
+        "pm25",
+        "traffic",
+        "emissions",
+        "academic"
+      ],
+      "notes": "Incorporates input variability and meteorological uncertainty rather than single-number dispersion estimates; tested speed-limit reductions across 18 roadside locations.",
+      "collection": "toronto-3d",
+      "collection_name": "Toronto 3D Index",
+      "jurisdiction": "ON",
+      "city": "Toronto",
+      "category_name": "Simulations & Analytical Models",
+      "dimension": "environment-climate"
+    },
+    {
+      "id": "toronto-pearson-nef-contours",
+      "name": "Toronto Pearson Airport NEF Noise Contours & Flight Tracking",
+      "category": "simulations",
+      "entry_type": [
+        "dataset",
+        "simulation",
+        "web-app"
+      ],
+      "url": "https://www.torontopearson.com/en/community/noise-management/noise-management-program/land-use-planning",
+      "summary": "Transport Canada Noise Exposure Forecast (NEF) cumulative aircraft noise contour model (25, 30, 35, and 40 NEF) and Airport Operating Area (AOA) surrounding Toronto Pearson International Airport, paired with WebTrak flight tracking, InsightFull portal, and noise monitoring reports.",
+      "coverage": {
+        "scope": "gta-gtha",
+        "area_notes": "Airport Operating Area spanning Toronto, Mississauga, Brampton, and Region of Peel."
+      },
+      "access": "free-open",
+      "status": "active",
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "Fetched Pearson Land Use Planning and Resources & Reports pages verifying NEF contour levels, municipal Official Plan integration, WebTrak, and InsightFull links."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "swarm-sim-research",
+        "added_date": "2026-12-28"
+      },
+      "creators": [
+        "Greater Toronto Airports Authority (GTAA)",
+        "Transport Canada"
+      ],
+      "related_urls": [
+        {
+          "label": "Noise Resources, AOA/NEF PDF & WebTrak",
+          "url": "https://www.torontopearson.com/en/community/noise-management/resources-reports"
+        },
+        {
+          "label": "Noise Monitoring Terminals",
+          "url": "https://www.torontopearson.com/en/community/noise-management/noise-management-program/noise-management-office/noise-monitoring"
+        }
+      ],
+      "formats": [
+        "PDF"
+      ],
+      "key_metrics": "Models 25, 30, 35, and 40 NEF contours; annual noise management statistical reports archived from 2003 through 2025.",
+      "tags": [
+        "noise",
+        "aircraft",
+        "nef",
+        "pearson-airport",
+        "land-use"
+      ],
+      "notes": "NEF models cumulative long-term noise annoyance based on forecasted flights (loudness, frequency, duration, time of day), not individual flight decibel readings.",
+      "collection": "toronto-3d",
+      "collection_name": "Toronto 3D Index",
+      "jurisdiction": "ON",
+      "city": "Toronto",
+      "category_name": "Simulations & Analytical Models",
+      "dimension": "environment-climate"
+    },
+    {
       "id": "toronto-shadow-mapper",
       "name": "Toronto Shadow Mapper (158 Neighbourhoods)",
       "category": "simulations",
@@ -5650,6 +7652,60 @@
         "neighbourhoods"
       ],
       "notes": "Forked from prashkan/city-shade-router (Chennai pilot), keeping the shadow engine while replacing routing with animated shade playback.",
+      "collection": "toronto-3d",
+      "collection_name": "Toronto 3D Index",
+      "jurisdiction": "ON",
+      "city": "Toronto",
+      "category_name": "Simulations & Analytical Models",
+      "dimension": "environment-climate"
+    },
+    {
+      "id": "wang-berardi-akbari-uhi-toronto-2016",
+      "name": "Toronto Urban Heat Island Mitigation ENVI-met Study (2016)",
+      "category": "simulations",
+      "entry_type": [
+        "simulation",
+        "research-paper"
+      ],
+      "url": "https://www.researchgate.net/publication/278847500_Comparing_the_effects_of_Urban_Heat_Island_Mitigation_Strategies_for_Toronto_Canada",
+      "summary": "3D ENVI-met microclimate simulation comparing vegetation, cool pavements, and cool roofs as urban heat island (UHI) mitigation strategies across Toronto urban morphologies, evaluating daytime and nighttime air temperature, mean radiant temperature, and outdoor comfort (PET).",
+      "coverage": {
+        "scope": "city-of-toronto"
+      },
+      "access": "academic-request",
+      "status": "static-snapshot",
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "Fetched ResearchGate record (Energy and Buildings 114, 2–19; DOI 10.1016/j.enbuild.2015.06.046)."
+      },
+      "provenance": {
+        "discovered_via": "academic",
+        "added_by": "swarm-sim-research",
+        "added_date": "2026-12-28"
+      },
+      "creators": [
+        "Yupeng Wang",
+        "Umberto Berardi",
+        "Hashem Akbari",
+        "Ryerson University",
+        "Concordia University"
+      ],
+      "year_published": 2016,
+      "tech_stack": [
+        "ENVI-met"
+      ],
+      "key_metrics": "Combined mitigation reduced summer air temperature by 0.8 °C at midday and 0.6 °C at midnight; 583 citations listed on ResearchGate as of Dec 2026.",
+      "tags": [
+        "urban-heat-island",
+        "microclimate",
+        "envi-met",
+        "vegetation",
+        "cool-roofs",
+        "academic"
+      ],
+      "notes": "Published online June 2015, print issue Energy and Buildings Vol. 114 (2016). Full text requires publisher access or author request.",
       "collection": "toronto-3d",
       "collection_name": "Toronto 3D Index",
       "jurisdiction": "ON",
@@ -5724,7 +7780,7 @@
         "dataset"
       ],
       "url": "https://github.com/d-hasan/ToSTS",
-      "summary": "Open GitHub repository providing a ready-to-adapt SUMO traffic simulation scenario for Toronto.",
+      "summary": "Open GitHub repository providing a Python/SUMO traffic simulation scenario for Toronto using Transportation Tomorrow Survey (TTS) origin–destination data, the Ontario Road Network, and a Poisson-based dynamic trip sampler (`TripSampler`).",
       "coverage": {
         "scope": "city-of-toronto"
       },
@@ -5733,7 +7789,8 @@
       "last_verified": "2026-12-28",
       "verification": {
         "method": "github-api",
-        "confidence": "medium"
+        "confidence": "high",
+        "notes": "Inspected GitHub repository metadata and README via gh api (created May 19, 2020; pushed Nov 16, 2020; 0 stars; no license declared)."
       },
       "provenance": {
         "discovered_via": "github",
@@ -5743,16 +7800,267 @@
       "creators": [
         "d-hasan"
       ],
+      "year_published": 2020,
       "last_updated": "2020-11-16",
       "open_source": true,
       "tech_stack": [
-        "Eclipse SUMO"
+        "Eclipse SUMO",
+        "Python",
+        "Conda",
+        "Jupyter"
+      ],
+      "data_sources": [
+        "Toronto Transit Survey / Transportation Tomorrow Survey (TTS)",
+        "Ontario Road Network (external download required)"
       ],
       "tags": [
         "sumo",
         "traffic",
         "scenario"
       ],
+      "notes": "Dynamic trip-pool generation (`generate_trip_samples.py`) documented at ~4 h single-threaded on Ryzen 2700X, after which `TripSampler` writes Poisson-sampled trips in <1 min. No explicit license declared.",
+      "collection": "toronto-3d",
+      "collection_name": "Toronto 3D Index",
+      "jurisdiction": "ON",
+      "city": "Toronto",
+      "category_name": "Simulations & Analytical Models",
+      "dimension": "environment-climate"
+    },
+    {
+      "id": "school-of-cities-fifa-2026-r5r-isochrones",
+      "name": "Transit-Oriented Stadiums — r5r Multimodal Isochrones (incl. BMO Field Toronto)",
+      "category": "simulations",
+      "entry_type": [
+        "simulation",
+        "web-app",
+        "source-code"
+      ],
+      "url": "https://schoolofcities.github.io/fifa-world-cup-2026/transit-oriented-stadiums",
+      "repo_url": "https://github.com/schoolofcities/fifa-world-cup-2026",
+      "summary": "U of T School of Cities multimodal transit-and-walk routing simulation using r5r, OpenStreetMap, and GTFS feeds to compute 15/30/45/60-minute travel-time isochrones and WorldPop R2025A catchment populations for FIFA World Cup 2026 host stadiums including Toronto's BMO Field.",
+      "coverage": {
+        "scope": "global-with-toronto",
+        "area_notes": "50 km network buffer around BMO Field (Toronto) alongside other 2026 World Cup host stadiums in Canada, the US, and Mexico."
+      },
+      "access": "free-open",
+      "status": "active",
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "search-snippet",
+        "confidence": "high",
+        "notes": "Confirmed HTTP 200 on live page, inspected GitHub repo metadata via gh api (pushed Aug 6, 2026; no explicit license), and verified full r5r/isochrone methodology via search snippets."
+      },
+      "provenance": {
+        "discovered_via": "academic",
+        "added_by": "swarm-sim-research",
+        "added_date": "2026-12-28"
+      },
+      "creators": [
+        "School of Cities (University of Toronto)"
+      ],
+      "year_published": 2026,
+      "last_updated": "2026-08-06",
+      "open_source": true,
+      "tech_stack": [
+        "r5r",
+        "R",
+        "OpenStreetMap",
+        "GTFS"
+      ],
+      "data_sources": [
+        "OpenStreetMap (Geofabrik PBF, 50 km buffer)",
+        "Regional GTFS feeds",
+        "WorldPop R2025A (100 m population grid)"
+      ],
+      "key_metrics": "15, 30, 45, and 60-min isochrones (5 p.m. local departure, Jun 9, 2026, 120-min window, 33rd percentile, 4.5 km/h walk); 25 km metro denominators.",
+      "tags": [
+        "transit",
+        "accessibility",
+        "isochrone",
+        "r5r",
+        "bmo-field",
+        "academic"
+      ],
+      "notes": "No explicit license declared in the GitHub repository. Population estimates use areal interpolation against WorldPop 2025 100 m modeled grid cells.",
+      "collection": "toronto-3d",
+      "collection_name": "Toronto 3D Index",
+      "jurisdiction": "ON",
+      "city": "Toronto",
+      "category_name": "Simulations & Analytical Models",
+      "dimension": "environment-climate"
+    },
+    {
+      "id": "ttc-subway-benchmark",
+      "name": "TTC Subway Benchmark (30-Year Simulator & AI Operator Benchmark)",
+      "category": "simulations",
+      "entry_type": [
+        "simulation",
+        "source-code",
+        "web-app"
+      ],
+      "url": "https://github.com/faizm10/toronto-benchmark",
+      "summary": "Open-source map-first simulator of Toronto's subway network (TTC Lines 1 and 2) across a 30-year horizon (2027–2056). Built on TTC open data to compare built-in policies and optional AI/LLM operators on service levels, repairs, new trains, and line expansions across six scoring metrics.",
+      "coverage": {
+        "scope": "city-of-toronto",
+        "area_notes": "TTC subway Lines 1 and 2 (with Ontario Line assumption documented in docs)."
+      },
+      "access": "free-open",
+      "status": "beta-wip",
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "github-api",
+        "confidence": "high",
+        "notes": "Inspected GitHub metadata, README, docs/ listing, and methodology header via gh api (MIT, created Dec 15, 2026, pushed Dec 22, 2026, 0 stars)."
+      },
+      "provenance": {
+        "discovered_via": "github",
+        "added_by": "swarm-sim-research",
+        "added_date": "2026-12-28"
+      },
+      "creators": [
+        "faizm10"
+      ],
+      "year_published": 2026,
+      "last_updated": "2026-12-22",
+      "license": "MIT",
+      "open_source": true,
+      "tech_stack": [
+        "TypeScript",
+        "Next.js",
+        "Node.js 22",
+        "OpenFreeMap",
+        "Mapbox"
+      ],
+      "data_sources": [
+        "TTC Merged GTFS (Open Government Licence – Toronto)",
+        "TTC subway delay data",
+        "Ontario Builds project data (OGL – Ontario)"
+      ],
+      "key_metrics": "30-year annual simulation (2027–2056); 6 score dimensions (trips, service, crowding, reliability, finance, maintenance); 0 GitHub stars as of Dec 2026.",
+      "tags": [
+        "ttc",
+        "subway",
+        "transit",
+        "ai-agents",
+        "benchmark",
+        "open-source"
+      ],
+      "notes": "Runs locally with zero API keys needed using built-in non-AI policies or checked-in example runs; optional Ollama/Claude/OpenAI/Gemini/xAI operators. Not affiliated with TTC, City of Toronto, or Metrolinx.",
+      "collection": "toronto-3d",
+      "collection_name": "Toronto 3D Index",
+      "jurisdiction": "ON",
+      "city": "Toronto",
+      "category_name": "Simulations & Analytical Models",
+      "dimension": "environment-climate"
+    },
+    {
+      "id": "union-station-opentrack-massmotion-nexus",
+      "name": "Union Station Integrated Rail & Crowd Simulation (OpenTrack + MassMotion)",
+      "category": "simulations",
+      "entry_type": [
+        "simulation",
+        "research-paper"
+      ],
+      "url": "https://journal.hep.com.cn/urt/EN/10.1007/s40864-021-00162-7",
+      "summary": "Coupled railway operations and 3D pedestrian crowd simulation of Toronto's Union Station linking OpenTrack and Oasys MassMotion through the Nexus platform to model two-way interactions between platform crowding, passenger dwell times, and train on-time performance.",
+      "coverage": {
+        "scope": "landmark-site",
+        "area_notes": "Union Station rail corridor and passenger platforms, downtown Toronto."
+      },
+      "access": "academic-request",
+      "status": "static-snapshot",
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "Fetched full Urban Rail Transit abstract and metadata (Vol. 8, Issue 1, pp. 1–15, 2022; DOI 10.1007/s40864-021-00162-7; online Apr 15, 2025)."
+      },
+      "provenance": {
+        "discovered_via": "academic",
+        "added_by": "swarm-sim-research",
+        "added_date": "2026-12-28"
+      },
+      "creators": [
+        "Y. S. Pu",
+        "S. Srikukenthiran",
+        "E. Morrow",
+        "A. Shalaby",
+        "W. Klumpenhouwer",
+        "University of Toronto",
+        "Arup Canada"
+      ],
+      "year_published": 2022,
+      "last_updated": "2025-04-15",
+      "tech_stack": [
+        "OpenTrack",
+        "Oasys MassMotion",
+        "Nexus"
+      ],
+      "key_metrics": "Increased train and passenger volume scenarios produced a 9% drop in train on-time performance driven by dwell-time variability from platform crowding.",
+      "tags": [
+        "crowd-simulation",
+        "rail",
+        "union-station",
+        "massmotion",
+        "opentrack",
+        "academic"
+      ],
+      "notes": "Builds on Y. S. Pu's 2017 U of T PhD thesis and earlier MassMotion revitalization models; funded by Arup Canada and NSERC.",
+      "collection": "toronto-3d",
+      "collection_name": "Toronto 3D Index",
+      "jurisdiction": "ON",
+      "city": "Toronto",
+      "category_name": "Simulations & Analytical Models",
+      "dimension": "environment-climate"
+    },
+    {
+      "id": "union-station-massmotion-crowd-sim",
+      "name": "Union Station Pedestrian Crowd Microsimulation (MassMotion, 2016)",
+      "category": "simulations",
+      "entry_type": [
+        "simulation",
+        "research-paper"
+      ],
+      "url": "https://www.worldtransitresearch.info/research/6234/",
+      "summary": "High-fidelity 3D agent-based pedestrian microsimulation models of Toronto's Union Station built in Oasys MassMotion to plan station revitalization, calibrated with passenger counts and transit surveys and stress-tested against 2031 transit demand projections.",
+      "coverage": {
+        "scope": "landmark-site",
+        "area_notes": "Union Station intermodal transit hub, downtown Toronto."
+      },
+      "access": "academic-request",
+      "status": "static-snapshot",
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "search-snippet",
+        "confidence": "high",
+        "notes": "Verified full abstract and citation (Transportation Research Record 2540:20–29, 2016) via World Transit Research snippet and confirmed HTTP 200."
+      },
+      "provenance": {
+        "discovered_via": "academic",
+        "added_by": "swarm-sim-research",
+        "added_date": "2026-12-28"
+      },
+      "creators": [
+        "Gregory Hoy",
+        "Erin Morrow",
+        "Amer Shalaby",
+        "Arup Canada",
+        "University of Toronto"
+      ],
+      "year_published": 2016,
+      "tech_stack": [
+        "Oasys MassMotion"
+      ],
+      "key_metrics": "2031 demand stress tests found a 10% inbound passenger surge above projections triggers severe congestion in constrained station sections.",
+      "tags": [
+        "crowd-simulation",
+        "pedestrian",
+        "union-station",
+        "transit",
+        "massmotion",
+        "academic"
+      ],
+      "notes": "Evaluated both during-construction and post-revitalization layouts at Canada's busiest transit facility.",
       "collection": "toronto-3d",
       "collection_name": "Toronto 3D Index",
       "jurisdiction": "ON",
@@ -5800,6 +8108,68 @@
       "jurisdiction": "PE",
       "city": "Charlottetown",
       "category_name": "Coastal Erosion, Watersheds & Climate Risk",
+      "dimension": "environment-climate"
+    },
+    {
+      "id": "bosselmann-toronto-urban-form-climate-1995",
+      "name": "Urban Form and Climate — Case Study, Toronto (1995)",
+      "category": "simulations",
+      "entry_type": [
+        "simulation",
+        "research-paper"
+      ],
+      "url": "https://www.tandfonline.com/doi/abs/10.1080/01944369508975635",
+      "summary": "Landmark joint study by the Berkeley Environmental Stimulation Laboratory and U of T's Centre for Landscape Research analyzing cumulative effects of downtown Toronto development on street-level sun, shadows, wind tunnel conditions, and pedestrian thermal comfort.",
+      "coverage": {
+        "scope": "downtown-core",
+        "area_notes": "Central Area of downtown Toronto."
+      },
+      "access": "academic-request",
+      "status": "static-snapshot",
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "search-snippet",
+        "confidence": "high",
+        "notes": "Verified title, authors, abstract, and publication details (J. Am. Plan. Assoc. 61(2):226–239) via Taylor & Francis, eScholarship, and ResearchGate search snippets."
+      },
+      "provenance": {
+        "discovered_via": "academic",
+        "added_by": "swarm-sim-research",
+        "added_date": "2026-12-28"
+      },
+      "creators": [
+        "Peter Bosselmann",
+        "Edward Arens",
+        "Klaus Dunker",
+        "Robert Wright",
+        "UC Berkeley Environmental Stimulation Laboratory",
+        "University of Toronto — Centre for Landscape Research"
+      ],
+      "year_published": 1995,
+      "related_urls": [
+        {
+          "label": "UC eScholarship Record",
+          "url": "https://escholarship.org/uc/item/5c3460r1"
+        },
+        {
+          "label": "ResearchGate Record",
+          "url": "https://www.researchgate.net/publication/233040235_Urban_Form_and_Climate_Case_Study_Toronto"
+        }
+      ],
+      "tags": [
+        "shadows",
+        "wind",
+        "thermal-comfort",
+        "wind-tunnel",
+        "urban-design",
+        "academic"
+      ],
+      "notes": "Foundational historical study supporting Toronto's sunlight-preservation and pedestrian wind comfort planning policies following May 1993 City Council implementation measures.",
+      "collection": "toronto-3d",
+      "collection_name": "Toronto 3D Index",
+      "jurisdiction": "ON",
+      "city": "Toronto",
+      "category_name": "Simulations & Analytical Models",
       "dimension": "environment-climate"
     },
     {
@@ -6044,6 +8414,58 @@
       "dimension": "environment-climate"
     },
     {
+      "id": "weston-utci-outdoor-comfort-2025",
+      "name": "Weston In Gear Planning Study — Outdoor Thermal Comfort Report (UTCI)",
+      "category": "simulations",
+      "entry_type": [
+        "simulation",
+        "research-paper"
+      ],
+      "url": "https://www.toronto.ca/wp-content/uploads/2026/04/8f3b-weston-in-gear-planning-study-thermal-comfort-report.pdf",
+      "summary": "City of Toronto and Transsolar microclimate modelling report mapping Universal Thermal Climate Index (UTCI) pedestrian comfort across a 10 m grid (1.5 m height) for the Weston planning study site using future 2050 weather data, integrating air temperature, wind, humidity, and mean radiant temperature.",
+      "coverage": {
+        "scope": "neighbourhood-corridor",
+        "area_notes": "Weston planning study site, City of Toronto."
+      },
+      "access": "free-open",
+      "status": "static-snapshot",
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "search-snippet",
+        "confidence": "medium",
+        "notes": "PDF URL returned HTTP 200 and metadata/text confirmed via search snippets; full PDF body not parsed."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "swarm-sim-research",
+        "added_date": "2026-12-28"
+      },
+      "creators": [
+        "Transsolar Inc.",
+        "City of Toronto — City Planning"
+      ],
+      "year_published": 2025,
+      "last_updated": "2025-12-12",
+      "formats": [
+        "PDF"
+      ],
+      "key_metrics": "10 m spatial grid at 1.5 m pedestrian height; future 2050 weather scenario.",
+      "tags": [
+        "thermal-comfort",
+        "utci",
+        "microclimate",
+        "wind",
+        "municipal"
+      ],
+      "notes": "Pilot application of Toronto's 2025 Thermal Comfort Guidelines (Revision 1, Dec 12, 2025).",
+      "collection": "toronto-3d",
+      "collection_name": "Toronto 3D Index",
+      "jurisdiction": "ON",
+      "city": "Toronto",
+      "category_name": "Simulations & Analytical Models",
+      "dimension": "environment-climate"
+    },
+    {
       "id": "winnipeg-river-water-levels",
       "name": "Winnipeg River Water Levels (Red & Assiniboine)",
       "category": "flood-hydrology-climate",
@@ -6172,6 +8594,67 @@
       "jurisdiction": "SK",
       "city": "Regina",
       "category_name": "Hydrology, Flood Mapping & Agricultural Soils",
+      "dimension": "environment-climate"
+    },
+    {
+      "id": "yonge-tomorrow-aimsun-model",
+      "name": "yongeTOmorrow EA — Aimsun Next Corridor Traffic Model (incl. King St EA)",
+      "category": "simulations",
+      "entry_type": [
+        "simulation",
+        "research-paper"
+      ],
+      "url": "https://www.toronto.ca/wp-content/uploads/2021/11/988e-yonge-tomorrow-esr-appendix-n-traffic-model-round2.pdf",
+      "summary": "City of Toronto / Steer Aimsun Next traffic microsimulation technical reports supporting the yongeTOmorrow Environmental Assessment (Queen to College), built upon the calibrated October 2017 King Street EA Study Aimsun Next AM-peak model.",
+      "coverage": {
+        "scope": "downtown-core",
+        "area_notes": "Downtown Yonge Street corridor (yongeTOmorrow EA) and connected King Street EA network."
+      },
+      "access": "free-open",
+      "status": "static-snapshot",
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "search-snippet",
+        "confidence": "high",
+        "notes": "Verified HTTP 200 and PDF metadata/sizes on both Appendix N (2.87 MB, Sept 2019) and Appendix O (May 2021); text confirmed via search snippets."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "swarm-sim-research",
+        "added_date": "2026-12-28"
+      },
+      "creators": [
+        "Steer",
+        "City of Toronto"
+      ],
+      "year_published": 2019,
+      "last_updated": "2021-11",
+      "related_urls": [
+        {
+          "label": "Appendix O — Design Concept Evaluation Report (PDF)",
+          "url": "https://www.toronto.ca/wp-content/uploads/2021/11/976c-yonge-tomorrow-esr-appendix-o-traffic-model-round3.pdf"
+        }
+      ],
+      "tech_stack": [
+        "Aimsun Next"
+      ],
+      "formats": [
+        "PDF"
+      ],
+      "tags": [
+        "traffic",
+        "aimsun",
+        "microsimulation",
+        "yonge-street",
+        "king-street",
+        "municipal"
+      ],
+      "notes": "Technical report only; the underlying proprietary Aimsun Next model files are not publicly downloadable. Follows the City of Toronto Methodology for Aimsun Modeling.",
+      "collection": "toronto-3d",
+      "collection_name": "Toronto 3D Index",
+      "jurisdiction": "ON",
+      "city": "Toronto",
+      "category_name": "Simulations & Analytical Models",
       "dimension": "environment-climate"
     },
     {

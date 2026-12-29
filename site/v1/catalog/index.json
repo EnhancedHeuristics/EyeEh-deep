@@ -6,10 +6,10 @@
   "counts": {
     "collections": 27,
     "categories": 156,
-    "entries": 1116,
-    "free_open": 1042,
-    "open_source": 142,
-    "high_confidence": 1066,
+    "entries": 1371,
+    "free_open": 1207,
+    "open_source": 182,
+    "high_confidence": 1312,
     "active_jurisdictions": 14,
     "active_dimensions": 12
   },
@@ -264,7 +264,7 @@
       "summary": "Curated, schema-validated index of 3D models, interactive maps, digital twins, simulations, point clouds, underground networks, virtual worlds, and physical scale models of Toronto, Ontario, Canada.",
       "jurisdiction": "ON",
       "city": "Toronto",
-      "entry_count": 98,
+      "entry_count": 353,
       "category_count": 11,
       "api_url": "https://deep.eyeeh.ca/v1/collections/toronto-3d.json"
     },
@@ -321,7 +321,7 @@
       "name_fr": "Modèles 3D, jumeaux numériques et médias spatiaux",
       "description_en": "Interactive 3D web viewers, real-time digital twins, printable city models, architectural assets, and commercial spatial platforms.",
       "description_fr": "Visionneuses web 3D interactives, jumeaux numériques en temps réel, modèles imprimables en 3D, actifs architecturaux et plateformes spatiales.",
-      "entry_count": 91,
+      "entry_count": 182,
       "api_url": "https://deep.eyeeh.ca/v1/dimensions/3d-spatial.json"
     },
     {
@@ -331,7 +331,7 @@
       "name_fr": "Géospatial, LiDAR et cartographie",
       "description_en": "Authoritative municipal, provincial, and federal open geospatial layers, LiDAR elevation models, point clouds, photogrammetry, and Gaussian splats.",
       "description_fr": "Couches géospatiales ouvertes officielles, modèles d'élévation LiDAR, nuages de points, photogrammétrie et éclaboussures gaussiennes.",
-      "entry_count": 188,
+      "entry_count": 231,
       "api_url": "https://deep.eyeeh.ca/v1/dimensions/geospatial-maps.json"
     },
     {
@@ -341,7 +341,7 @@
       "name_fr": "Transport collectif, infrastructures et civique",
       "description_en": "Underground networks, PATH and indoor station models, GTFS/transit visualizations, corridor planning, and open civic-tech tools.",
       "description_fr": "Réseaux souterrains, modèles PATH et gares intérieures, visualisations GTFS, planification de corridors et outils civiques ouverts.",
-      "entry_count": 108,
+      "entry_count": 123,
       "api_url": "https://deep.eyeeh.ca/v1/dimensions/civic-transit.json"
     },
     {
@@ -351,7 +351,7 @@
       "name_fr": "Reconstitutions historiques et archives ouvertes",
       "description_en": "Multi-decade urban evolution timelines, lost-landmark reconstructions, archival imagery, and temporal change analyses.",
       "description_fr": "Chronologies d'évolution urbaine multi-décennales, reconstitutions de sites disparus, archives visuelles et analyses temporelles.",
-      "entry_count": 86,
+      "entry_count": 108,
       "api_url": "https://deep.eyeeh.ca/v1/dimensions/heritage-archives.json"
     },
     {
@@ -361,7 +361,7 @@
       "name_fr": "Environnement, hydrologie et climat",
       "description_en": "Floodplain, solar, shadow, wind, thermal, mobility, and urban-systems analytical simulations grounded in Canadian data.",
       "description_fr": "Simulations analytiques de zones inondables, d'ensoleillement, d'ombre, de vent, de chaleur, de mobilité et de systèmes urbains.",
-      "entry_count": 135,
+      "entry_count": 174,
       "api_url": "https://deep.eyeeh.ca/v1/dimensions/environment-climate.json"
     },
     {
@@ -371,7 +371,7 @@
       "name_fr": "Médias ouverts, mondes virtuels et communauté",
       "description_en": "Scale Minecraft builds, city-builder maps, flight-sim scenery, indie virtual worlds, and publicly viewable physical scale models.",
       "description_fr": "Reconstructions Minecraft à l'échelle, cartes de simulateurs urbains et de vol, mondes virtuels indépendants et maquettes physiques.",
-      "entry_count": 49,
+      "entry_count": 94,
       "api_url": "https://deep.eyeeh.ca/v1/dimensions/culture-community.json"
     },
     {
@@ -670,10 +670,10 @@
       "row": 2,
       "col": 5,
       "collection_count": 13,
-      "entry_count": 196,
-      "free_open_count": 159,
-      "open_source_count": 44,
-      "high_confidence_count": 174,
+      "entry_count": 451,
+      "free_open_count": 324,
+      "open_source_count": 84,
+      "high_confidence_count": 420,
       "active_dimensions": [
         "3d-spatial",
         "arts-culture-media",

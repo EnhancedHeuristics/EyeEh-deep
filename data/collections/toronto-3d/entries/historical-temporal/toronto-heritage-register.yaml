@@ -8,6 +8,8 @@ url: https://open.toronto.ca/dataset/heritage-register/
 related_urls:
   - label: City of Toronto Archives
     url: https://www.toronto.ca/city-government/accountability-operations-customer-service/access-city-information-or-records/city-of-toronto-archives/
+  - label: Heritage Formerly Listed Dataset
+    url: https://open.toronto.ca/dataset/heritage-formerly-listed/
 summary: Authoritative City of Toronto open dataset documenting designated and listed cultural heritage properties under the Ontario Heritage Act across all Toronto districts.
 creators:
   - City of Toronto — Heritage Planning
@@ -15,6 +17,9 @@ coverage:
   scope: city-of-toronto
 access: free-open
 status: active
+last_updated: '2026-12-16'
+license: Open Government Licence – Toronto
+key_metrics: ~10,000 properties; 1.7 MB Shapefile download; refreshed quarterly.
 formats:
   - GeoJSON
   - CSV
