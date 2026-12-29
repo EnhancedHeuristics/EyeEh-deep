@@ -75,6 +75,7 @@ python3 scripts/validate.py
 python3 scripts/build_catalog.py --check
 python3 scripts/build_site.py --check
 python3 scripts/verify_repo.py
+node --test tests/js/deep.test.mjs
 python3 -m unittest discover -s tests -v
 python3 -O -m unittest discover -s tests
 python3 scripts/verify_live.py --dry-run

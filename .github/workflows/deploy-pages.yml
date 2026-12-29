@@ -45,6 +45,9 @@ jobs:
           test ! -e site/_worker.js
           test ! -d site/functions
 
+      - name: Run frontend JS unit tests
+        run: node --test tests/js/deep.test.mjs
+
       - name: Deploy Pages (eyeeh-deep)
         env:
           CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}

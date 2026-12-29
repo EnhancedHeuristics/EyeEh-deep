@@ -127,8 +127,12 @@
     if (/[\x00-\x1f\x7f]/.test(raw)) {
       return null;
     }
+    var trimmed = raw.trim();
+    if (!/^https?:\/\//i.test(trimmed)) {
+      return null;
+    }
     try {
-      var parsed = new URL(raw.trim(), window.location.origin);
+      var parsed = new URL(trimmed);
       if (parsed.protocol !== "https:" && parsed.protocol !== "http:") {
         return null;
       }
@@ -850,10 +854,20 @@
     });
   }
 
-  document.addEventListener("DOMContentLoaded", function () {
-    initHeaderControls();
-    initHomeCollectionFilter();
-    initQuickCardFilter();
-    initExplorer();
-  });
+  if (typeof globalThis !== "undefined") {
+    globalThis.__EYEEH_DEEP_PURE__ = {
+      safeHttpUrl: safeHttpUrl,
+      csvCell: csvCell,
+      buildCsv: buildCsv
+    };
+  }
+
+  if (typeof document !== "undefined") {
+    document.addEventListener("DOMContentLoaded", function () {
+      initHeaderControls();
+      initHomeCollectionFilter();
+      initQuickCardFilter();
+      initExplorer();
+    });
+  }
 })();
