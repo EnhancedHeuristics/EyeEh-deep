@@ -17,7 +17,7 @@ tags:
 - heritage
 - museum
 - new-brunswick
-last_verified: '2026-12-28'
+last_verified: '2026-12-29'
 verification:
   method: fetched-page
   confidence: high
@@ -25,3 +25,13 @@ provenance:
   discovered_via: web-search
   added_by: antigravity-agent
   added_date: '2026-12-28'
+pricing:
+  model: ticket-admission
+  summary: "Seasonal admission (15% HST incl.): CAD$25.56 adult (19+), $19.87 senior (65+), $18.75 student (5–18 or ID), $55.23 family (2 adults + children 18 and under); group 10% off (15+), school visits $5.30/student. On-site 25% NB resident discount (seasonal)."
+  currency: CAD
+  free_tier: "Children 4 and under free; admission ticket/bracelet allows a second visit during the same summer season. Seasonal Canada Strong Pass youth discounts on-site."
+  pricing_url: https://villagehistoriqueacadien.com/en/rates/
+terms:
+  summary: "Regular admission tickets remain valid for a return visit during the same summer season (keep bracelet intact); optional electric scooter ($35/day) and cart ($15/day) rentals. Commercial filming/photography and archival reproduction terms are not published online."
+  commercial_use: unknown
+  redistribution: unknown

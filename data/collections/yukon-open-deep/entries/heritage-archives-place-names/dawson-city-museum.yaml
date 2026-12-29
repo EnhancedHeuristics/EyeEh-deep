@@ -17,7 +17,7 @@ tags:
 - dawson-city
 - klondike
 - yukon
-last_verified: '2026-12-28'
+last_verified: '2026-12-29'
 verification:
   method: fetched-page
   confidence: high
@@ -25,3 +25,14 @@ provenance:
   discovered_via: web-search
   added_by: antigravity-agent
   added_date: '2026-12-28'
+pricing:
+  model: ticket-admission
+  summary: "General museum admission: CAD$10 adult, $8 senior/student. Open daily 9 am–5 pm in summer; Mon–Fri 9 am–5 pm mid-September to mid-May. Archival staff digitization/reproduction services priced per item (e.g. $5–$10)."
+  currency: CAD
+  free_tier: "Children under 12 free; community self-serve multimedia digitization equipment is free to use (bring storage). Online archival photo catalog browsable free."
+  pricing_url: https://dawsonmuseum.ca/pages/visit
+terms:
+  summary: "Reference library accessible during regular museum hours; original archival materials require an appointment with the archivist. Some historical photographs carry legacy copyright notices; confirm reproduction and publication rights with museum staff."
+  commercial_use: varies-by-item
+  redistribution: varies-by-item
+  terms_url: https://dawsonmuseum.ca/pages/archives

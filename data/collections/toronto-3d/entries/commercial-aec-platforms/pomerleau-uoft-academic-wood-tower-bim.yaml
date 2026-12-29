@@ -15,7 +15,7 @@ coverage:
     to Munk School and ROM), downtown Toronto.
 access: paid-commercial
 status: active
-last_verified: '2026-12-28'
+last_verified: '2026-12-29'
 verification:
   method: fetched-page
   confidence: high
@@ -49,3 +49,11 @@ tags:
 - iot
 notes: Specific software brand names for BIM/VDC and AI quality monitoring are not
   publicly disclosed on the Pomerleau project page (flagged independently by BIMTA).
+pricing:
+  model: project-internal
+  summary: "Commissioned construction-phase BIM/VDC and reality-capture delivery by Pomerleau for the University of Toronto Academic Wood Tower; not sold as a standalone SKU."
+  currency: unspecified
+terms:
+  summary: "Project-internal digital construction data held under the Pomerleau and U of T project contract; no public license or download terms are published."
+  commercial_use: project-only
+  redistribution: prohibited

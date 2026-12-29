@@ -13,7 +13,7 @@ coverage:
   area_notes: Canadian Tire Motorsport Park, Bowmanville (~50 miles / 75 km east of Toronto).
 access: paid-commercial
 status: active
-last_verified: '2026-12-28'
+last_verified: '2026-12-29'
 verification:
   method: fetched-page
   confidence: high
@@ -31,3 +31,13 @@ tags:
 - ctmp
 - commercial
 notes: GTA-adjacent (~50 miles east of Toronto); requires paid iRacing membership and track content.
+pricing:
+  model: subscription
+  summary: Requires an active iRacing membership (regular US$14.75/mo, US$37.50/3 mo, US$124.50/yr, or US$222.50/2 yr; new-member promos lower) plus a US$14.95 one-time track license fee. Volume discounts apply (10%–15%).
+  currency: USD
+  pricing_url: https://www.iracing.com/membership/
+terms:
+  summary: Licensed under iRacing Terms of Use and EULA for personal account play while subscribed; no ownership transfer, account sharing, or asset redistribution permitted. Canadian taxes apply at checkout.
+  commercial_use: prohibited
+  redistribution: prohibited
+  terms_url: https://www.iracing.com/legal/

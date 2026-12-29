@@ -1652,7 +1652,7 @@
         "scope": "quebec-city"
       },
       "access": "in-person-ticketed",
-      "status": "active",
+      "status": "unknown",
       "tags": [
         "quebec-city",
         "diorama",
@@ -1660,7 +1660,7 @@
         "old-quebec",
         "museum"
       ],
-      "last_verified": "2026-12-28",
+      "last_verified": "2026-12-29",
       "verification": {
         "method": "fetched-page",
         "confidence": "high"
@@ -1669,6 +1669,17 @@
         "discovered_via": "web-search",
         "added_by": "antigravity-agent",
         "added_date": "2026-12-28"
+      },
+      "pricing": {
+        "model": "ticket-admission",
+        "summary": "Official site reports Musée du Fort is closed for an indefinite period; individual daily ticket rates are not currently published or sold online. Group reservations previously required 15+ attendees.",
+        "currency": "CAD",
+        "pricing_url": "https://museedufort.com/en/"
+      },
+      "terms": {
+        "summary": "No active visitor ticketing, photography, or reproduction terms are published during the indefinite closure notice on museedufort.com. Historical media photos carry photographer credit; verify reopening status directly before visiting.",
+        "commercial_use": "unknown",
+        "redistribution": "unknown"
       },
       "collection": "quebec-montreal-3d",
       "collection_name": "Québec & Montréal 3D Index",
@@ -2136,7 +2147,7 @@
         "landmarks",
         "assets"
       ],
-      "last_verified": "2026-12-28",
+      "last_verified": "2026-12-29",
       "verification": {
         "method": "fetched-page",
         "confidence": "high"
@@ -2147,6 +2158,19 @@
         "added_date": "2026-12-28"
       },
       "notes": "Individual model licenses and pricing vary by creator.",
+      "pricing": {
+        "model": "freemium-tiered",
+        "summary": "Community gallery is free to browse; downloadable models are free under creator-selected licenses or sold via Epic Games' Fab marketplace after the standalone Sketchfab Store retired.",
+        "currency": "USD",
+        "free_tier": "Free browsing, basic public uploads, and Creative Commons downloadable models; paid Pro, Premium, and Enterprise plans apply to creators.",
+        "pricing_url": "https://sketchfab.com/plans"
+      },
+      "terms": {
+        "summary": "Operated by KitBash SF Operations LLC (Terms effective Oct 27, 2026). Each Montréal-tagged model carries its creator's chosen license, including Creative Commons terms or Fab Standard License tiers.",
+        "commercial_use": "varies-by-item",
+        "redistribution": "varies-by-item",
+        "terms_url": "https://sketchfab.com/terms"
+      },
       "collection": "quebec-montreal-3d",
       "collection_name": "Québec & Montréal 3D Index",
       "jurisdiction": "QC",

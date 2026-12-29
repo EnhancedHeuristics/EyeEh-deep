@@ -23,7 +23,7 @@ tags:
   - ocul
   - ontario
   - scholars-portal
-last_verified: '2026-12-28'
+last_verified: '2026-12-29'
 verification:
   method: fetched-page
   confidence: high
@@ -32,3 +32,14 @@ provenance:
   discovered_via: web-search
   added_by: col-education-oer
   added_date: '2026-12-28'
+pricing:
+  model: freemium-tiered
+  summary: "OCUL shared repository serving Ontario research libraries. Open-access journals and metadata are free; full text of commercial subscribed journals requires institutional login via OCUL/CRKN library licensing."
+  currency: unspecified
+  free_tier: "All article metadata and the dedicated Open Access journal collection are free to search and read without login."
+  pricing_url: "https://journals.scholarsportal.info/openAccess/search"
+terms:
+  summary: "Licensed content permits teaching, research, and private study for authorized member institutions under OCUL Usage Rights; hosted open-access journals follow their publisher-assigned licenses."
+  commercial_use: restricted
+  redistribution: restricted
+  terms_url: "https://journals.scholarsportal.info/terms"

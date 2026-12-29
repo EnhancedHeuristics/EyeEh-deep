@@ -12,7 +12,7 @@ coverage:
   area_notes: 1.366 km × 0.954 km centred on 43.642, -79.388 (CN Tower / Rogers Centre).
 access: paid-commercial
 status: static-snapshot
-last_verified: '2026-12-28'
+last_verified: '2026-12-29'
 verification:
   method: fetched-page
   confidence: high
@@ -39,3 +39,11 @@ tags:
 - miniature
 notes: Requires Printables Club membership ($7/month observed Dec 2026). Underlying OSM data © OpenStreetMap
   contributors (ODbL).
+pricing:
+  model: subscription
+  summary: Requires a paid Printables Club membership (US$7/month observed Dec 2026) to download the 9 STL/3MF files.
+  currency: USD
+terms:
+  summary: Subject to Printables Club creator tier license terms and Prusa Terms of Service; underlying OpenStreetMap map data is © OpenStreetMap contributors under ODbL.
+  commercial_use: unknown
+  redistribution: restricted

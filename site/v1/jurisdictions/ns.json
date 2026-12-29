@@ -107,7 +107,7 @@
         "halifax",
         "nova-scotia"
       ],
-      "last_verified": "2026-12-28",
+      "last_verified": "2026-12-29",
       "verification": {
         "method": "fetched-page",
         "confidence": "high"
@@ -116,6 +116,19 @@
         "discovered_via": "web-search",
         "added_by": "antigravity-agent",
         "added_date": "2026-12-28"
+      },
+      "pricing": {
+        "model": "ticket-admission",
+        "summary": "General admission (HST incl.): CAD$15 adult, $13 senior (65+)/youth (7–17), or $28 Annual Access Pass. USD bills accepted at par.",
+        "currency": "CAD",
+        "free_tier": "Children under 7, Indigenous Peoples, and registered NS residents under 25 free; BMO Free Access Thursday Nights 5–9 pm and Heritage Day free.",
+        "pricing_url": "https://agns.ca/visit/plan-your-visit/"
+      },
+      "terms": {
+        "summary": "Passes and memberships are non-refundable and non-transferable; registered program cancellations require 14 days notice ($20 fee). Non-flash personal photography is permitted in most galleries unless posted; commercial use and artwork reproductions require permission.",
+        "commercial_use": "restricted",
+        "redistribution": "restricted",
+        "terms_url": "https://agns.ca/policies/"
       },
       "collection": "nova-scotia-halifax-3d",
       "collection_name": "Nova Scotia & Halifax 3D & Open Data Index",
@@ -192,7 +205,7 @@
         "halifax",
         "heritage"
       ],
-      "last_verified": "2026-12-28",
+      "last_verified": "2026-12-29",
       "verification": {
         "method": "fetched-page",
         "confidence": "high"
@@ -201,6 +214,19 @@
         "discovered_via": "web-search",
         "added_by": "antigravity-agent",
         "added_date": "2026-12-28"
+      },
+      "pricing": {
+        "model": "ticket-admission",
+        "summary": "General admission (tax incl.): CAD$19.00 adult, $15.00 senior (60+), $13.00 student (ID) or group rate; scavenger hunt $2.00. Archival digital image repro: $25 reference, $75 commercial; first 30 min research free then $15/30 min.",
+        "currency": "CAD",
+        "free_tier": "Children and youth under 25 (excl. group tours), Indigenous Peoples, and one disability attendant free year-round; free for everyone on Canada Day (July 1). Online archives free.",
+        "pricing_url": "https://pier21.ca/visit/hours-and-admission-prices"
+      },
+      "terms": {
+        "summary": "Published fee schedule governs collection use: unrestricted public-domain items incur no commercial fee (admin/copy fees apply); non-public-domain commercial digital image licence is CAD$75 (8x10, 300 dpi), noncommercial adds no extra fee. Donor/ethical restrictions apply.",
+        "commercial_use": "paid-license-required",
+        "redistribution": "varies-by-item",
+        "terms_url": "https://pier21.ca/collections/reproductions-use-and-loans"
       },
       "collection": "nova-scotia-halifax-3d",
       "collection_name": "Nova Scotia & Halifax 3D & Open Data Index",
@@ -940,7 +966,7 @@
         "heritage",
         "harbour"
       ],
-      "last_verified": "2026-12-28",
+      "last_verified": "2026-12-29",
       "verification": {
         "method": "fetched-page",
         "confidence": "high"
@@ -949,6 +975,19 @@
         "discovered_via": "web-search",
         "added_by": "antigravity-agent",
         "added_date": "2026-12-28"
+      },
+      "pricing": {
+        "model": "ticket-admission",
+        "summary": "Seasonal rates: May–Oct CAD$11 adult, $10 senior (65+), $6.50 youth (6–17), $27 family; Nov–Apr $5.15 adult, $4.35 senior, $3 youth, $11.90 family. Annual pass $24.30 adult / $42.15 family (NS Museum pass $46.45 / $91.85). CSS Acadia closed 2026 season.",
+        "currency": "CAD",
+        "free_tier": "Children 5 and under, Indigenous Peoples, accessibility support persons, and CMA/ICOM/ICMM/CAMM members free; free Tuesdays 4–8 pm. Online collection browsing free.",
+        "pricing_url": "https://maritimemuseum.novascotia.ca/visit"
+      },
+      "terms": {
+        "summary": "Website and collections are governed by Government of Nova Scotia Terms of Use; CAA/AAA/CAF/CF One ($1 off) and student ($0.50 off) discounts require valid ID. Archival photo and artifact reproductions require staff clearance and copyright compliance.",
+        "commercial_use": "varies-by-item",
+        "redistribution": "varies-by-item",
+        "terms_url": "https://www.novascotia.ca/terms"
       },
       "collection": "nova-scotia-halifax-3d",
       "collection_name": "Nova Scotia & Halifax 3D & Open Data Index",

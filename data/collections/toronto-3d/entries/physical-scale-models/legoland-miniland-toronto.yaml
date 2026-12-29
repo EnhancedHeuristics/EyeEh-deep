@@ -10,7 +10,7 @@ coverage:
   area_notes: Physically located at Vaughan Mills (north of Toronto); depicts downtown Toronto landmarks including CN Tower, Rogers Centre, and CNE/airport scenes.
 access: in-person-ticketed
 status: active
-last_verified: '2026-12-28'
+last_verified: '2026-12-29'
 verification:
   method: fetched-page
   confidence: high
@@ -32,3 +32,14 @@ tags:
 - vaughan
 - miniland
 notes: Brick-count discrepancy noted between the main web page ("half a million") and the downloadable education packet PDF ("over 1.5 Million"). Note there is no official retail LEGO Architecture Toronto Skyline set as of Dec 2026.
+pricing:
+  model: ticket-admission
+  summary: "Timed-entry tickets from CAD$21.99 advance online or $24.99 on the day (+ taxes and $3.99 transaction fee; VR excluded). Annual Pass $59 new / $44.25 renewal (+ taxes and $4.99 fee). Activity pack $7.50."
+  currency: CAD
+  free_tier: "Children under 2 enter free; all adults (18+) must be accompanied by a child aged 17 or younger."
+  pricing_url: https://www.legolanddiscoverycentre.com/toronto/tickets-passes/
+terms:
+  summary: "One-time timed entry only; adults (18+) must be accompanied by a child 17 or younger. Operated under LEGO Discovery Center Holding A/S Booking Terms. Personal photography is allowed; press/commercial filming requires prior authorization."
+  commercial_use: restricted
+  redistribution: prohibited
+  terms_url: https://www.legolanddiscoverycentre.com/toronto/security-privacy/booking-terms/

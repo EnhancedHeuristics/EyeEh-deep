@@ -14,7 +14,7 @@ coverage:
     Station).
 access: paid-commercial
 status: active
-last_verified: '2026-12-28'
+last_verified: '2026-12-29'
 verification:
   method: fetched-page
   confidence: high
@@ -41,3 +41,12 @@ tags:
 - gtha
 notes: Covers western GTHA (Hamilton–Oakville) rather than downtown Toronto. Base game ships CN freight
   only; community Toronto Commuter 2024 pack adds GO Transit/VIA liveries and timetable.
+pricing:
+  model: one-time
+  summary: US$24.99 / CDN$32.50 regular Steam DLC price (frequently discounted, e.g. US$7.49 / CDN$9.75 at 70% off observed Dec 2026). Requires base Train Sim World game.
+  currency: mixed
+terms:
+  summary: Licensed under the Steam Subscriber Agreement and Dovetail Games terms as a personal, non-transferable, non-commercial DLC subscription license; no resale or asset redistribution.
+  commercial_use: prohibited
+  redistribution: prohibited
+  terms_url: https://store.steampowered.com/subscriber_agreement/

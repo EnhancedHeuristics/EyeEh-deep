@@ -13,7 +13,7 @@ coverage:
   area_notes: Casa Loma (1 Austin Terrace).
 access: paid-commercial
 status: static-snapshot
-last_verified: '2026-12-28'
+last_verified: '2026-12-29'
 verification:
   method: fetched-page
   confidence: high
@@ -38,3 +38,11 @@ tags:
 - architecture
 - model-kit
 notes: Stylized printable kit rather than surveyed replica; fits 256 × 256 mm beds without supports.
+pricing:
+  model: one-time
+  summary: US$8.59 one-time digital download on Cults3D (observed Dec 2026) for 13 STL files (20 pieces).
+  currency: USD
+terms:
+  summary: Cults3D Commercial Use (CULTS CU, No AI) license allows selling physical 3D prints with designer credit; sharing, reselling, or redistributing digital files and AI training use are prohibited.
+  commercial_use: allowed
+  redistribution: prohibited

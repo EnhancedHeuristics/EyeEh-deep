@@ -13,7 +13,7 @@ coverage:
   area_notes: Toronto cityscapes (e.g., 25 × 25 km and 50 × 50 km tiles), Pearson YYZ, and landmarks.
 access: freemium
 status: active
-last_verified: '2026-12-28'
+last_verified: '2026-12-29'
 verification:
   method: search-snippet
   confidence: high
@@ -43,3 +43,13 @@ tags:
 - mesh-model
 notes: Quality varies by seller; individual cityscape listings are commonly derived from OSM/DEM data
   and marked non-3D-printable.
+pricing:
+  model: freemium-tiered
+  summary: Marketplace mixing free downloads and seller-set one-time USD prices (sample Toronto cityscape listings range from US$5 to US$95).
+  currency: USD
+  free_tier: Free account and selected free Toronto 3D models alongside paid listings.
+terms:
+  summary: Governed per listing by CGTrader Royalty-Free (commercial use inside incorporated products; no standalone resale/redistribution), Editorial (non-commercial only), No-AI variants, or custom seller licenses.
+  commercial_use: varies-by-item
+  redistribution: prohibited
+  terms_url: https://www.cgtrader.com/pages/terms-and-conditions

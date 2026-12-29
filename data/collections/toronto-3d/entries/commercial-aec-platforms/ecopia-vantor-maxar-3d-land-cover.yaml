@@ -14,7 +14,7 @@ coverage:
     features sample captures outside Canada without a dedicated Toronto tile sheet.
 access: paid-commercial
 status: active
-last_verified: '2026-12-28'
+last_verified: '2026-12-29'
 verification:
   method: fetched-page
   confidence: high
@@ -42,3 +42,12 @@ tags:
 notes: Included because Ecopia AI is Toronto-based and Vantor (formerly Maxar) maintains
   Canadian trademark filings and global satellite 3D coverage; verify Toronto-specific
   vintage and delivery format directly with vendor.
+pricing:
+  model: enterprise-quote
+  summary: "Global 3D vector land cover dataset licensed commercially by custom quote based on geographic extent, layers, and delivery terms; no public list price is published."
+  currency: unspecified
+terms:
+  summary: "Governed by Ecopia Standard Internal Use EULA (non-exclusive, non-transferable internal business license; public derivatives limited to view-only non-downloadable display unless separately licensed)."
+  commercial_use: paid-license-required
+  redistribution: prohibited
+  terms_url: https://www.ecopiatech.com/eula

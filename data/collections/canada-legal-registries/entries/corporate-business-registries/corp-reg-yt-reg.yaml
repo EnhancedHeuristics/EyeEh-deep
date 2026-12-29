@@ -10,7 +10,7 @@ coverage:
   scope: "provincial-territorial"
 access: "paid-commercial"
 status: "active"
-last_verified: "2026-12-28"
+last_verified: "2026-12-29"
 verification:
   method: "search-snippet"
   confidence: "high"
@@ -25,3 +25,13 @@ tags:
   - "corporate-registry"
   - "yt-ca"
 notes: "Request official corporate searches or certificates directly through Yukon Corporate Affairs."
+pricing:
+  model: fee-schedule
+  summary: "Yukon Corporate Affairs / YCOR fee schedule: basic guest lookup is free; profile/advanced searches are approx. CAD $20 ($10 business names/partnerships), Certificate of Status/Compliance $25, and priority service $100."
+  currency: CAD
+  free_tier: "Basic guest search on Yukon Corporate Online Registry (YCOR) is free without an account."
+terms:
+  summary: "Official Yukon corporate records are governed by Government of Yukon disclaimer, copyright, and territorial corporate statutes; official certificates are ordered through Corporate Affairs or YCOR."
+  commercial_use: restricted
+  redistribution: restricted
+  terms_url: "https://yukon.ca/en/disclaimer"

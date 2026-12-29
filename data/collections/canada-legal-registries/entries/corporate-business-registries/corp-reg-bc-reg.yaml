@@ -10,7 +10,7 @@ coverage:
   scope: "provincial-territorial"
 access: "paid-commercial"
 status: "active"
-last_verified: "2026-12-28"
+last_verified: "2026-12-29"
 verification:
   method: "fetched-page"
   confidence: "high"
@@ -24,3 +24,14 @@ tags:
   - "corporate-registry"
   - "bc-ca"
 notes: "Free name lookup via Canada's Business Registries; detailed filings require a BC Registries account and statutory fee."
+pricing:
+  model: fee-schedule
+  summary: "Statutory BC Registries fees: CAD $7 basic search (+$1.50 BC OnLine service fee), $10 document search (+$0.50/page copies), $35 Certificate of Good Standing, and $100 optional priority fee."
+  currency: CAD
+  free_tier: "Basic name, legal status, and business number lookup is free via OrgBook BC and Canada's Business Registries."
+  pricing_url: "https://www.bcregistry.gov.bc.ca/"
+terms:
+  summary: "BC Registries records are published under Province of British Columbia copyright and statutory registry terms. Account login is required for filings and certificates; bulk redistribution requires permission."
+  commercial_use: restricted
+  redistribution: restricted
+  terms_url: "https://www2.gov.bc.ca/gov/content/home/copyright"

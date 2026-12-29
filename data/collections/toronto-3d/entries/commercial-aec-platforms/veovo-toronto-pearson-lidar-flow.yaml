@@ -15,7 +15,7 @@ coverage:
     International Airport (YYZ), Mississauga / GTA.
 access: paid-commercial
 status: active
-last_verified: '2026-12-28'
+last_verified: '2026-12-29'
 verification:
   method: fetched-page
   confidence: high
@@ -50,3 +50,11 @@ tags:
 - digital-twin
 notes: Privacy-preserving LiDAR tracks people, staff, children, and objects without
   video identification. Operational airport system, not a publicly accessible 3D viewer.
+pricing:
+  model: project-internal
+  summary: "Enterprise airport operations system procured by GTAA for Toronto Pearson under the Pearson LIFT modernization program; not sold as a standalone public dataset or SKU."
+  currency: unspecified
+terms:
+  summary: "Operational privacy-preserving LiDAR passenger-flow system internal to GTAA and Veovo; no public viewer, data access, or redistribution terms are published."
+  commercial_use: project-only
+  redistribution: prohibited

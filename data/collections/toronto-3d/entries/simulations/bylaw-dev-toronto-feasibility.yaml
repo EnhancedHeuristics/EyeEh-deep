@@ -13,7 +13,7 @@ coverage:
   scope: city-of-toronto
 access: paid-commercial
 status: beta-wip
-last_verified: '2026-12-28'
+last_verified: '2026-12-29'
 verification:
   method: fetched-page
   confidence: medium
@@ -36,3 +36,12 @@ tags:
 notes: Advertised as a capped Toronto pilot (50 licenses) with Starter ($799/mo billed annually) and
   Professional ($1,999/mo billed annually) tiers. Distinct from ratio.city (commercial-aec-platforms)
   and open-source Suplex (suplex-3d-multiplex).
+pricing:
+  model: subscription
+  summary: "Capped Toronto pilot (50 licenses) advertised Starter at $799/mo and Professional at $1,999/mo billed annually (SPA landing page lacks static price text). Verify live rates and currency at signup."
+  currency: unspecified
+  pricing_url: https://bylawapp.ca/
+terms:
+  summary: "No standalone public terms or license URL was readable from the static SPA landing page; commercial subscription and data reuse terms are provided during pilot onboarding or login."
+  commercial_use: paid-license-required
+  redistribution: unknown

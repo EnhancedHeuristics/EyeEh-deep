@@ -12,7 +12,7 @@ coverage:
   scope: city-of-toronto
 access: freemium
 status: active
-last_verified: '2026-12-28'
+last_verified: '2026-12-29'
 verification:
   method: fetched-page
   confidence: high
@@ -41,3 +41,14 @@ tags:
 notes: Page displays icons for Civil 3D, CAD, Revit, SketchUp, and Bentley MicroStation;
   LandXML, TIN, and XYZ point cloud exports are listed as "Coming Soon". Sample preview
   captions on the page contain an apparent template typo referencing "Gwinnett County".
+pricing:
+  model: freemium-tiered
+  summary: "Basic $67 USD/mo (5 sites/mo, 1 user), Plus $109 USD/mo (8 sites/mo, 3 users), Pro $169 USD/mo (15 sites/mo, 5 users); annual saves ~10% ($62/$98/$152/mo). Pay-per-use $30 USD/site."
+  currency: USD
+  free_tier: "Free starter tier advertised via Get Started Free; paid plans unlock higher monthly site quotas, parcel/imagery layers, premium formats, and multi-user access."
+  pricing_url: https://equatorstudios.com/pricing/
+terms:
+  summary: "Governed by Equator Studios Terms of Service (updated Oct 30, 2025): licensed Company/User access, personal non-transferable credentials, and proprietary platform IP; municipal source layers carry separate terms."
+  commercial_use: paid-license-required
+  redistribution: restricted
+  terms_url: https://equatorstudios.com/terms/

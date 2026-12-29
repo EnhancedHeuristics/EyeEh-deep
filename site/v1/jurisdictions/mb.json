@@ -829,7 +829,7 @@
       },
       "access": "paid-commercial",
       "status": "active",
-      "last_verified": "2026-12-28",
+      "last_verified": "2026-12-29",
       "verification": {
         "method": "fetched-page",
         "confidence": "high"
@@ -847,6 +847,19 @@
         "mb-ca"
       ],
       "notes": "Online account required for full profile extracts; basic summary appears in Canada's Business Registries.",
+      "pricing": {
+        "model": "fee-schedule",
+        "summary": "Manitoba Companies Office fee schedule: CAD $5 for Current File Summary or Historical File Summary Event, and CAD $40 for Certificate of Status or Certificate of Search.",
+        "currency": "CAD",
+        "free_tier": "Basic entity name lookup is free on Companies Online (free user account required) and Canada's Business Registries.",
+        "pricing_url": "https://companiesoffice.gov.mb.ca/forms.html"
+      },
+      "terms": {
+        "summary": "Published under Government of Manitoba copyright terms for informational and statutory business verification. Online account and payment are required for summaries and certificates; unauthorized resale is restricted.",
+        "commercial_use": "restricted",
+        "redistribution": "restricted",
+        "terms_url": "https://www.gov.mb.ca/legal/copyright.html"
+      },
       "collection": "canada-legal-registries",
       "collection_name": "Canadian Corporate Registries, Regulators & Legal Intelligence",
       "city": "",

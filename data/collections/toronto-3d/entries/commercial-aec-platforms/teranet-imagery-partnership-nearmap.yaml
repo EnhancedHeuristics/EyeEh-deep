@@ -17,7 +17,7 @@ coverage:
     product page.
 access: paid-commercial
 status: active
-last_verified: '2026-12-28'
+last_verified: '2026-12-29'
 verification:
   method: search-snippet
   confidence: medium
@@ -55,3 +55,13 @@ tags:
 notes: Nearmap expanded into Canada in 2019 and supports SLPK (ArcGIS Urban) and OGC
   3D Tiles delivery. Verify city-specific Toronto 3D textured mesh availability and
   current Canadian GSD directly with Teranet/Nearmap before procurement.
+pricing:
+  model: enterprise-quote
+  summary: "Annual or multi-year Imagery-as-a-Service subscription priced by geography, organization type, seats, and products via Teranet sales; no public list prices."
+  currency: unspecified
+  pricing_url: https://www.teranet.ca/geospatial-solutions/teranet-imagery-partnership-program/
+terms:
+  summary: "Governed by Teranet commercial agreements and Nearmap Master Subscription Agreement and Product-Specific Terms (Canada territory). Licensed for authorized internal users; unauthorized redistribution is prohibited."
+  commercial_use: paid-license-required
+  redistribution: prohibited
+  terms_url: https://www.nearmap.com/legal

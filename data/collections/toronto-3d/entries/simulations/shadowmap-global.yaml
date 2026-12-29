@@ -13,7 +13,7 @@ coverage:
   scope: global-with-toronto
 access: freemium
 status: active
-last_verified: '2026-12-28'
+last_verified: '2026-12-29'
 verification:
   method: fetched-page
   confidence: high
@@ -40,3 +40,14 @@ tags:
 - ifc
 notes: Launched in 2021 (Explorer, Home, Studio, and API tiers). Includes optional Google Photorealistic
   3D Buildings layer in covered cities.
+pricing:
+  model: freemium-tiered
+  summary: "Free tier; paid plans in USD/EUR (~$2.50/mo Explorer annual, ~$8.33/mo Home annual, ~$65/mo or $650/yr Studio with 1 project & Google 3D buildings); API/Enterprise custom priced. Verify current checkout rates."
+  currency: mixed
+  free_tier: "Free tier ($0/€0, no signup required) offers basic 3D map, compass, and current-day sun and shadow simulation."
+  pricing_url: https://shadowmap.org/pricing
+terms:
+  summary: "Shadowmap Technologies GmbH Terms (Feb 20, 2025, Austrian law): SaaS subscriptions auto-bill and generally have no refunds; platform content remains exclusive Owner property; provided AS IS. Account credentials may not be shared."
+  commercial_use: paid-license-required
+  redistribution: prohibited
+  terms_url: https://shadowmap.org/terms-and-conditions

@@ -16,7 +16,7 @@ coverage:
     Edmonton, Winnipeg, and Ottawa.
 access: paid-commercial
 status: active
-last_verified: '2026-12-28'
+last_verified: '2026-12-29'
 verification:
   method: fetched-page
   confidence: high
@@ -44,3 +44,13 @@ tags:
 - textured-mesh
 notes: Delivered on-prem; complemented in Canada by Vexcel 7.5 cm TrueOrtho, 4-direction
   Oblique imagery, Multispectral/CIR, and Elevate Digital Surface Models (DSM).
+pricing:
+  model: enterprise-quote
+  summary: "Enterprise licensing priced by metro area/km2, delivery mode, and use-case add-ons via Vexcel sales or authorized resellers; no public list rates."
+  currency: unspecified
+  pricing_url: https://vexceldata.com/products/3d-cities/
+terms:
+  summary: "Vexcel EULA (Sept 2025) grants a non-exclusive, non-transferable license for Licensee Internal Use only. Redistribution, public or commercial-purpose publication, affiliate sharing, and competing dataset creation are prohibited without separate agreement."
+  commercial_use: paid-license-required
+  redistribution: prohibited
+  terms_url: https://vexceldata.com/eula/

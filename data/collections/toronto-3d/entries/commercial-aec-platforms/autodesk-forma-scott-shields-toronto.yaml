@@ -15,7 +15,7 @@ coverage:
     mixed-use and master plan projects (up to 2M sq ft).
 access: paid-commercial
 status: active
-last_verified: '2026-12-28'
+last_verified: '2026-12-29'
 verification:
   method: fetched-page
   confidence: high
@@ -45,3 +45,11 @@ tags:
 notes: Autodesk Forma incorporates technology from the former Spacemaker platform
   (acquired by Autodesk in 2020). Commercial SaaS included with Autodesk AEC Collection;
   vendor-published customer story.
+pricing:
+  model: project-internal
+  summary: "Firm-internal project workflow case study (not sold standalone). Underlying Autodesk Forma Site Design is a commercial subscription starting around $59 USD/month billed annually ($85/month monthly, $700/year), or bundled in the AEC Collection."
+  currency: unspecified
+terms:
+  summary: "Published vendor customer story describing Scott Shields Architects' internal design projects; client models are private. Underlying Autodesk software is governed by Autodesk General Terms and Special Terms."
+  commercial_use: project-only
+  redistribution: prohibited

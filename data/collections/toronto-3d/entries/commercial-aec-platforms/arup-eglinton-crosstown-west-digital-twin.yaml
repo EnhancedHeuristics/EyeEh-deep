@@ -13,7 +13,7 @@ coverage:
     guideway, and seven stations in west Toronto/Etobicoke/Mississauga).
 access: paid-commercial
 status: active
-last_verified: '2026-12-28'
+last_verified: '2026-12-29'
 verification:
   method: fetched-page
   confidence: high
@@ -48,3 +48,11 @@ tags:
 notes: Featured as a Toronto case study in the February 2026 Future of Infrastructure
   Group (FIG) and Arup white paper "Unlocking Digital Twins in Canada," unveiled in
   Arup's downtown Toronto office. Internal construction-delivery pilot.
+pricing:
+  model: project-internal
+  summary: "Commissioned construction-phase digital twin pilot delivered by Arup with Infrastructure Ontario and Metrolinx; not sold as a standalone commercial SKU and no software list pricing is published."
+  currency: unspecified
+terms:
+  summary: "Internal infrastructure-delivery pilot; the accompanying FIG/Arup white paper PDF is published publicly for reading, while the underlying project digital twin, schedules, and property records remain private."
+  commercial_use: project-only
+  redistribution: prohibited

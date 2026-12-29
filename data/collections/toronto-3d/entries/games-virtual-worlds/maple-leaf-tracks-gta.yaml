@@ -13,7 +13,7 @@ coverage:
   area_notes: 'Greater Toronto Area: Union Station Rail Corridor, Oakville Sub, 8 subdivisions, 43 stations.'
 access: paid-commercial
 status: static-snapshot
-last_verified: '2026-12-28'
+last_verified: '2026-12-29'
 verification:
   method: fetched-page
   confidence: high
@@ -36,3 +36,11 @@ tags:
 - train-sim
 - commercial
 notes: Requires Microsoft Train Simulator or free Open Rails simulator plus Xtracks (Windows).
+pricing:
+  model: one-time
+  summary: US$25.00 one-time digital download from Maple Leaf Tracks (requires MSTS or free Open Rails simulator).
+  currency: USD
+terms:
+  summary: Single-user personal non-commercial license for MSTS or Open Rails; redistributing, reselling, or bundling original shapes, textures, or route files into public downloads is prohibited.
+  commercial_use: prohibited
+  redistribution: prohibited

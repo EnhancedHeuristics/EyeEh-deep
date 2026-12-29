@@ -15,7 +15,7 @@ coverage:
     waterfront) plus an unnamed large commercial tower in the GTA.
 access: paid-commercial
 status: static-snapshot
-last_verified: '2026-12-28'
+last_verified: '2026-12-29'
 verification:
   method: fetched-page
   confidence: high
@@ -49,3 +49,11 @@ tags:
 notes: Vendor/contractor feature story; commercial tower address for the Spot pilot
   is not publicly named. Pairs with PCL's Job Site Insights (JSI) IoT platform (also
   deployed at 16 York office building in Toronto for smart water monitoring).
+pricing:
+  model: project-internal
+  summary: "Contractor-led construction-phase robotics and reality-capture pilots by PCL Construction in Toronto and the GTA; not sold as a standalone public dataset or SKU."
+  currency: unspecified
+terms:
+  summary: "Internal project records described in a PCL Construction insight article; no public data license or third-party reuse terms are published."
+  commercial_use: project-only
+  redistribution: prohibited

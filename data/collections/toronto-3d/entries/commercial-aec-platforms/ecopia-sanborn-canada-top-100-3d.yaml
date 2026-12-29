@@ -15,7 +15,7 @@ coverage:
     also established Sanborn Geophysics near Toronto in 2024.
 access: paid-commercial
 status: active
-last_verified: '2026-12-28'
+last_verified: '2026-12-29'
 verification:
   method: fetched-page
   confidence: high
@@ -49,3 +49,12 @@ tags:
 notes: Announcement names Canada's top 100 cities collectively rather than releasing
   a standalone Toronto tile specification or public sample viewer. Separate from Ecopia's
   2021-2023 OVIN-funded City of Toronto AV HD map.
+pricing:
+  model: enterprise-quote
+  summary: "Commercial 3D vector and imagery data licensed via custom quote from Ecopia AI and Sanborn based on municipality, coverage area, and layer selection; no public list price is published."
+  currency: unspecified
+terms:
+  summary: "Governed by Ecopia Standard Internal Use EULA (non-exclusive, non-transferable internal business license; derivatives restricted to view-only non-downloadable public display unless separately agreed)."
+  commercial_use: paid-license-required
+  redistribution: prohibited
+  terms_url: https://www.ecopiatech.com/eula

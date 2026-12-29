@@ -17440,7 +17440,7 @@
         "transit",
         "api"
       ],
-      "last_verified": "2026-12-28",
+      "last_verified": "2026-12-29",
       "verification": {
         "method": "fetched-page",
         "confidence": "high",
@@ -17450,6 +17450,19 @@
         "discovered_via": "web-search",
         "added_by": "col-transit",
         "added_date": "2026-12-28"
+      },
+      "pricing": {
+        "model": "freemium-tiered",
+        "summary": "Pay As You Go is metered with 10,000 free REST API and 10,000 free routing req/mo (example rates: $1.50/1k REST, $2.00/1k routing units) plus commercial use; Enterprise adds custom volume pricing and SLAs.",
+        "currency": "USD",
+        "free_tier": "Explorer: 5,000 REST API and 1,000 routing req/mo (non-commercial). Hobbyist/Academic: 50,000 REST / 100,000 routing by application.",
+        "pricing_url": "https://www.transit.land/plans-pricing"
+      },
+      "terms": {
+        "summary": "Operated by Interline Technologies LLC. Free Explorer and Hobbyist/Academic tiers exclude commercial use; commercial apps require Pay As You Go or Enterprise. Requires Interline Terms and agency attribution.",
+        "commercial_use": "paid-license-required",
+        "redistribution": "allowed-with-attribution",
+        "terms_url": "https://www.transit.land/terms"
       },
       "collection": "canada-transit-mobility",
       "collection_name": "Canadian Transit, Aviation, Marine, Rail & 511 Mobility",
@@ -18504,7 +18517,7 @@
         "humanities",
         "bilingual"
       ],
-      "last_verified": "2026-12-28",
+      "last_verified": "2026-12-29",
       "verification": {
         "method": "fetched-page",
         "confidence": "high",
@@ -18514,6 +18527,17 @@
         "discovered_via": "web-search",
         "added_by": "col-education-oer",
         "added_date": "2026-12-28"
+      },
+      "pricing": {
+        "model": "freemium-tiered",
+        "summary": "Most content is free open access; recent issues of select active journals use a moving wall (12 months scholarly, 36 months cultural) funded by calendar-year institutional subscriptions priced by institution size/type.",
+        "currency": "unspecified",
+        "free_tier": "Over 95% of Érudit content is open access, including back issues, books, theses, proceedings, and ceased journals."
+      },
+      "terms": {
+        "summary": "Non-profit inter-university consortium platform (UdeM, ULaval, UQAM). Open-access and IP-authenticated moving-wall content remain subject to individual journal and publisher copyright and reuse terms.",
+        "commercial_use": "varies-by-item",
+        "redistribution": "varies-by-item"
       },
       "collection": "canada-open-education",
       "collection_name": "Canada Open Education, Publishing & Repositories",

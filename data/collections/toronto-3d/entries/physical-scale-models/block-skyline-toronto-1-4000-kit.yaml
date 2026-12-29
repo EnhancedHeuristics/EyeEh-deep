@@ -11,7 +11,7 @@ coverage:
   area_notes: Downtown core, harbourfront, ROM, Billy Bishop Airport terminal, and Gibraltar Point Lighthouse at 1:4,000 scale.
 access: paid-commercial
 status: active
-last_verified: '2026-12-28'
+last_verified: '2026-12-29'
 verification:
   method: fetched-page
   confidence: high
@@ -30,3 +30,13 @@ tags:
 - pla
 - commercial-kit
 notes: Commercial physical miniature kit manufactured from corn-derived PLA; includes magnetic (+Mag) and display-case variants.
+pricing:
+  model: one-time
+  summary: "One-time USD purchase (no subscription): Mini+Mag $19.00, Mini+Box $29.00, Basic $59.00, Basic+Mag $79.00. North America shipping $12.90 (free at $99+). Import duties/VAT are recipient's responsibility."
+  currency: USD
+  pricing_url: https://blockskyline.com/product/toronto-city-building-set/
+terms:
+  summary: "Independently produced by Changzhou Quwan Mocheng Toys Co., Ltd. (unaffiliated with building owners or third-party toy brands). 14-day unused returns and free replacement parts for transit damage. Designs, photos, and guides belong to Block Skyline; all rights reserved."
+  commercial_use: prohibited
+  redistribution: prohibited
+  terms_url: https://blockskyline.com/terms-of-service/

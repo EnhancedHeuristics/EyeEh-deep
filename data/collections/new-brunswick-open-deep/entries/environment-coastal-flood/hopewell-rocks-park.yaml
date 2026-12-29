@@ -18,7 +18,7 @@ tags:
 - bay-of-fundy
 - geology
 - new-brunswick
-last_verified: '2026-12-28'
+last_verified: '2026-12-29'
 verification:
   method: fetched-page
   confidence: high
@@ -26,3 +26,14 @@ provenance:
   discovered_via: web-search
   added_by: antigravity-agent
   added_date: '2026-12-28'
+pricing:
+  model: ticket-admission
+  summary: "Two-consecutive-day Parks NB pass (plus HST): CAD$18.15 adult (19+), $15.56 senior (65+)/student (19+), $10.37 youth (5–18), $45.37 family. Optional shuttle $2.00 tax incl. per ride; All Parks Season Pass $162.00. Open seasonally May–October."
+  currency: CAD
+  free_tier: "Children 4 and under receive free park admission; official online tide tables and visitor FAQs are free to browse."
+  pricing_url: https://www.parcsnbparks.ca/parks/hopewell-rocks/fees-passes/
+terms:
+  summary: "Passes cover two consecutive days to view low and high tides; swimming and private watercraft launches are prohibited for safety. Parks NB website content is provided by the Government of New Brunswick as an informational guide without warranty; leashed pets only."
+  commercial_use: unknown
+  redistribution: unknown
+  terms_url: https://www.parcsnbparks.ca/terms-of-use/

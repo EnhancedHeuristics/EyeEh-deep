@@ -19,7 +19,7 @@ tags:
 - museum
 - halifax
 - heritage
-last_verified: '2026-12-28'
+last_verified: '2026-12-29'
 verification:
   method: fetched-page
   confidence: high
@@ -27,3 +27,14 @@ provenance:
   discovered_via: web-search
   added_by: antigravity-agent
   added_date: '2026-12-28'
+pricing:
+  model: ticket-admission
+  summary: "General admission (tax incl.): CAD$19.00 adult, $15.00 senior (60+), $13.00 student (ID) or group rate; scavenger hunt $2.00. Archival digital image repro: $25 reference, $75 commercial; first 30 min research free then $15/30 min."
+  currency: CAD
+  free_tier: "Children and youth under 25 (excl. group tours), Indigenous Peoples, and one disability attendant free year-round; free for everyone on Canada Day (July 1). Online archives free."
+  pricing_url: https://pier21.ca/visit/hours-and-admission-prices
+terms:
+  summary: "Published fee schedule governs collection use: unrestricted public-domain items incur no commercial fee (admin/copy fees apply); non-public-domain commercial digital image licence is CAD$75 (8x10, 300 dpi), noncommercial adds no extra fee. Donor/ethical restrictions apply."
+  commercial_use: paid-license-required
+  redistribution: varies-by-item
+  terms_url: https://pier21.ca/collections/reproductions-use-and-loans

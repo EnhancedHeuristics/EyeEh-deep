@@ -11,7 +11,7 @@ coverage:
   scope: global-with-toronto
 access: freemium
 status: active
-last_verified: '2026-12-28'
+last_verified: '2026-12-29'
 verification:
   method: search-snippet
   confidence: high
@@ -34,3 +34,13 @@ tags:
 - cn-tower
 - community-models
 - hub
+pricing:
+  model: freemium-tiered
+  summary: Free community web viewing and downloadable CC models alongside paid Store listings set individually by sellers.
+  currency: USD
+  free_tier: Free web-based 3D inspection and downloads for creator-enabled free models.
+terms:
+  summary: Free models carry creator-selected Creative Commons licenses; Store assets use Sketchfab Standard (royalty-free commercial use; no standalone resale) or Editorial (non-commercial) licenses.
+  commercial_use: varies-by-item
+  redistribution: varies-by-item
+  terms_url: https://sketchfab.com/licenses

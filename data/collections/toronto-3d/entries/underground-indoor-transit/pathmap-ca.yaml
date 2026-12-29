@@ -9,7 +9,7 @@ coverage:
   scope: downtown-core
 access: freemium
 status: active
-last_verified: '2026-12-28'
+last_verified: '2026-12-29'
 verification:
   method: fetched-page
   confidence: high
@@ -26,3 +26,13 @@ tags:
 - android
 - wayfinding
 notes: Distinct from pathmap.to (Mappedin's multi-level web map).
+pricing:
+  model: freemium-tiered
+  summary: "Free-to-download mobile app with optional in-app purchases/passes (short-term navigation passes and annual subscriptions reported around $3.99-$12.99 on app storefronts) for full live routing features."
+  currency: CAD
+  free_tier: "Free download on iOS App Store and Google Play with core Toronto PATH map browsing."
+terms:
+  summary: "Published by NovaRate Inc. Privacy policy and embedded terms at pathmap.ca/privacy describe location, device identifier, and crash log handling via Apple/Google services; maps are for personal navigation."
+  commercial_use: restricted
+  redistribution: prohibited
+  terms_url: "https://pathmap.ca/privacy"

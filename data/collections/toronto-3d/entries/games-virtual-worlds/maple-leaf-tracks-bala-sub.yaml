@@ -13,7 +13,7 @@ coverage:
     to Washago/Parry Sound.
 access: paid-commercial
 status: static-snapshot
-last_verified: '2026-12-28'
+last_verified: '2026-12-29'
 verification:
   method: fetched-page
   confidence: high
@@ -31,3 +31,11 @@ tags:
 - train-sim
 - commercial
 notes: Requires MSTS or Open Rails plus Xtracks, NewRoads, and MSTSBin.
+pricing:
+  model: one-time
+  summary: US$30.00 one-time digital download from Maple Leaf Tracks (Update 1.2 sold separately for US$10.00).
+  currency: USD
+terms:
+  summary: Single-user personal non-commercial license for MSTS or free Open Rails; redistributing, reselling, or packaging original shapes, textures, or route files in third-party downloads is prohibited.
+  commercial_use: prohibited
+  redistribution: prohibited

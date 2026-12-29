@@ -12,7 +12,7 @@ coverage:
   area_notes: Buttonville Municipal Airport (Markham, north GTA).
 access: paid-commercial
 status: static-snapshot
-last_verified: '2026-12-28'
+last_verified: '2026-12-29'
 verification:
   method: fetched-page
   confidence: high
@@ -36,3 +36,11 @@ tags:
 - commercial
 notes: Serves as a digital preservation snapshot of the longtime GTA general aviation airport (control
   tower previously closed IRL; airport subsequently closed).
+pricing:
+  model: one-time
+  summary: CAD$16.00 one-time direct download from Roman Design store (also sold via Orbx Partner storefront).
+  currency: CAD
+terms:
+  summary: Licensed for personal non-commercial MSFS entertainment use with all digital sales final (no refunds); unauthorized modification, repacking, commercial use, or redistribution is prohibited.
+  commercial_use: prohibited
+  redistribution: prohibited

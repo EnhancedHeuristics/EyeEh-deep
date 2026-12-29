@@ -904,7 +904,7 @@
         "granville-island",
         "physical-model"
       ],
-      "last_verified": "2026-12-28",
+      "last_verified": "2026-12-29",
       "verification": {
         "method": "fetched-page",
         "confidence": "high",
@@ -914,6 +914,19 @@
         "discovered_via": "web-search",
         "added_by": "antigravity-agent",
         "added_date": "2026-12-28"
+      },
+      "pricing": {
+        "model": "ticket-admission",
+        "summary": "General museum admission (includes O-gauge model railway): CAD$8.00 adult, $6.00 ages 18 and under, plus GST; historic railcar guided tours priced separately (Trans-Canada Limited $22.25 adult, $18.00 senior/student).",
+        "currency": "CAD",
+        "free_tier": "Children 5 and under and support workers accompanying visitors receive free general admission; free on-site parking.",
+        "pricing_url": "https://www.cranbrookhistorycentre.com/visit/hours-information/"
+      },
+      "terms": {
+        "summary": "Website terms allow single temporary personal non-commercial download only (no copying, commercial use, or public display). Archival photographs are digitized and sold via CBIRH for research/private study; publication requires permission and credit to CHC and CBIRH.",
+        "commercial_use": "restricted",
+        "redistribution": "restricted",
+        "terms_url": "https://www.cranbrookhistorycentre.com/terms-of-service/"
       },
       "collection": "bc-vancouver-3d",
       "collection_name": "BC & Vancouver 3D Index",
@@ -1691,7 +1704,7 @@
         "vancouver",
         "landmarks"
       ],
-      "last_verified": "2026-12-28",
+      "last_verified": "2026-12-29",
       "verification": {
         "method": "fetched-page",
         "confidence": "high",
@@ -1701,6 +1714,19 @@
         "discovered_via": "web-search",
         "added_by": "antigravity-agent",
         "added_date": "2026-12-28"
+      },
+      "pricing": {
+        "model": "freemium-tiered",
+        "summary": "Community gallery is free to browse; downloadable models are free under creator-selected licenses or sold via Epic Games' Fab marketplace after the standalone Sketchfab Store retired.",
+        "currency": "USD",
+        "free_tier": "Free browsing, basic public uploads, and Creative Commons downloadable models; paid Pro, Premium, and Enterprise plans apply to creators.",
+        "pricing_url": "https://sketchfab.com/plans"
+      },
+      "terms": {
+        "summary": "Operated by KitBash SF Operations LLC (Terms effective Oct 27, 2026). Each Vancouver-tagged model carries its creator's chosen license, including Creative Commons terms or Fab Standard License tiers.",
+        "commercial_use": "varies-by-item",
+        "redistribution": "varies-by-item",
+        "terms_url": "https://sketchfab.com/terms"
       },
       "collection": "bc-vancouver-3d",
       "collection_name": "BC & Vancouver 3D Index",

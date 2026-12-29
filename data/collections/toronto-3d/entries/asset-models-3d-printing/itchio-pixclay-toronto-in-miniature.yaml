@@ -13,7 +13,7 @@ coverage:
   area_notes: 158 Toronto neighbourhoods organized into 1,212 map tiles.
 access: paid-commercial
 status: active
-last_verified: '2026-12-28'
+last_verified: '2026-12-29'
 verification:
   method: fetched-page
   confidence: high
@@ -44,3 +44,12 @@ tags:
 notes: Tagged as using AI-assisted graphics on itch.io. Primary URL points to the bundle page listing
   both standalone ($10) and bundled ($18) packs; original artwork allows commercial finished projects
   without source resale.
+pricing:
+  model: one-time
+  summary: US$10 standalone Toronto pack or US$18 bundled with Tokyo pack on itch.io (observed Dec 2026).
+  currency: USD
+terms:
+  summary: Creator grants commercial use inside finished projects without source file resale or redistribution; subject to itch.io Terms of Service. Listing notes AI-assisted graphics.
+  commercial_use: allowed
+  redistribution: prohibited
+  terms_url: https://itch.io/docs/legal/terms

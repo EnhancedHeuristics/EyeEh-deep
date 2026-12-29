@@ -3963,7 +3963,7 @@
       },
       "access": "freemium",
       "status": "active",
-      "last_verified": "2026-12-28",
+      "last_verified": "2026-12-29",
       "verification": {
         "method": "fetched-page",
         "confidence": "high",
@@ -3983,6 +3983,18 @@
         "wayfinding"
       ],
       "notes": "Distinct from pathmap.to (Mappedin's multi-level web map).",
+      "pricing": {
+        "model": "freemium-tiered",
+        "summary": "Free-to-download mobile app with optional in-app purchases/passes (short-term navigation passes and annual subscriptions reported around $3.99-$12.99 on app storefronts) for full live routing features.",
+        "currency": "CAD",
+        "free_tier": "Free download on iOS App Store and Google Play with core Toronto PATH map browsing."
+      },
+      "terms": {
+        "summary": "Published by NovaRate Inc. Privacy policy and embedded terms at pathmap.ca/privacy describe location, device identifier, and crash log handling via Apple/Google services; maps are for personal navigation.",
+        "commercial_use": "restricted",
+        "redistribution": "prohibited",
+        "terms_url": "https://pathmap.ca/privacy"
+      },
       "collection": "toronto-3d",
       "collection_name": "Toronto 3D Index",
       "jurisdiction": "ON",
@@ -4638,7 +4650,7 @@
       },
       "access": "freemium",
       "status": "active",
-      "last_verified": "2026-12-28",
+      "last_verified": "2026-12-29",
       "verification": {
         "method": "fetched-page",
         "confidence": "high",
@@ -4662,6 +4674,18 @@
         "android"
       ],
       "notes": "Covered by Global News, CP24, and CTV News Toronto according to the publisher's site.",
+      "pricing": {
+        "model": "freemium-tiered",
+        "summary": "Free-to-download mobile app by Area 43 Labs Inc. offering optional in-app purchases billed via Apple App Store or Google Play; exact tier pricing varies by storefront and is not itemized on the public site.",
+        "currency": "unspecified",
+        "free_tier": "Free download on iOS App Store and Google Play for downtown Toronto PATH mapping."
+      },
+      "terms": {
+        "summary": "Area 43 Labs Inc. grants a non-exclusive, revocable license strictly for general Toronto PATH navigation. Copying, redistributing, or creating derivatives requires written permission; governed by Ontario law.",
+        "commercial_use": "restricted",
+        "redistribution": "prohibited",
+        "terms_url": "https://torontopathapp.com/terms"
+      },
       "collection": "toronto-3d",
       "collection_name": "Toronto 3D Index",
       "jurisdiction": "ON",
@@ -4982,7 +5006,7 @@
         "transit",
         "api"
       ],
-      "last_verified": "2026-12-28",
+      "last_verified": "2026-12-29",
       "verification": {
         "method": "fetched-page",
         "confidence": "high",
@@ -4992,6 +5016,19 @@
         "discovered_via": "web-search",
         "added_by": "col-transit",
         "added_date": "2026-12-28"
+      },
+      "pricing": {
+        "model": "freemium-tiered",
+        "summary": "Pay As You Go is metered with 10,000 free REST API and 10,000 free routing req/mo (example rates: $1.50/1k REST, $2.00/1k routing units) plus commercial use; Enterprise adds custom volume pricing and SLAs.",
+        "currency": "USD",
+        "free_tier": "Explorer: 5,000 REST API and 1,000 routing req/mo (non-commercial). Hobbyist/Academic: 50,000 REST / 100,000 routing by application.",
+        "pricing_url": "https://www.transit.land/plans-pricing"
+      },
+      "terms": {
+        "summary": "Operated by Interline Technologies LLC. Free Explorer and Hobbyist/Academic tiers exclude commercial use; commercial apps require Pay As You Go or Enterprise. Requires Interline Terms and agency attribution.",
+        "commercial_use": "paid-license-required",
+        "redistribution": "allowed-with-attribution",
+        "terms_url": "https://www.transit.land/terms"
       },
       "collection": "canada-transit-mobility",
       "collection_name": "Canadian Transit, Aviation, Marine, Rail & 511 Mobility",

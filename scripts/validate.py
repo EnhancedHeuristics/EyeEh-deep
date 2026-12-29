@@ -28,6 +28,7 @@ JURISDICTIONS_PATH = REPO_ROOT / "config" / "jurisdictions.json"
 
 TRACKING_PARAMS_PREFIX = ("utm_", "fbclid", "gclid", "mc_cid", "mc_eid")
 PLACEHOLDER_TOKENS = ("TODO", "TBD", "FIXME", "example.com", "example.org")
+PAID_ACCESS_TYPES = frozenset({"paid-commercial", "freemium", "in-person-ticketed"})
 USER_AGENT = "EyeEh-DeepLinkCheck/1.0 (+https://deep.eyeeh.ca)"
 
 
@@ -230,6 +231,31 @@ def validate_all(
                     code, msg = probe_url(url, timeout=timeout)
                     if code is None or code >= 400:
                         warnings.append(f"[{rel}] URL probe {code or 'ERR'} ({msg}): {url}")
+
+            access = entry.get("access")
+            pricing = entry.get("pricing")
+            terms = entry.get("terms")
+            if access in PAID_ACCESS_TYPES:
+                if not isinstance(pricing, dict):
+                    errors.append(f"[{rel}] access {access!r} requires a 'pricing' object")
+                if not isinstance(terms, dict):
+                    errors.append(f"[{rel}] access {access!r} requires a 'terms' object")
+
+            for field_name, field_url in (
+                ("pricing.pricing_url", pricing.get("pricing_url") if isinstance(pricing, dict) else None),
+                ("terms.terms_url", terms.get("terms_url") if isinstance(terms, dict) else None),
+            ):
+                if not isinstance(field_url, str):
+                    continue
+                if field_url.startswith("http://"):
+                    warnings.append(f"[{rel}] {field_name} uses http:// rather than https://: {field_url}")
+                for token in PLACEHOLDER_TOKENS:
+                    if token in field_url:
+                        warnings.append(f"[{rel}] {field_name} contains placeholder token {token!r}: {field_url}")
+                if check_urls:
+                    code, msg = probe_url(field_url, timeout=timeout)
+                    if code is None or code >= 400:
+                        warnings.append(f"[{rel}] {field_name} probe {code or 'ERR'} ({msg}): {field_url}")
 
             last_verified = entry.get("last_verified")
             if isinstance(last_verified, str):

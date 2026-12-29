@@ -24,3 +24,14 @@ tags:
   - "corporate-registry"
   - "ab-ca"
 notes: "Official Alberta corporate search products are fulfilled via authorized Alberta registry agents; basic cross-Canada name lookup is free via Canada's Business Registries."
+pricing:
+  model: fee-schedule
+  summary: "Official searches, status certificates, and certified copies are fulfilled by authorized private registry agents charging a fixed Alberta government fee plus an uncapped agent service fee; see product catalogue."
+  currency: CAD
+  free_tier: "Basic cross-Canada corporation name and status lookup is free via Canada's Business Registries."
+  pricing_url: "https://open.alberta.ca/publications/6041328"
+terms:
+  summary: "Official Alberta corporate records are Crown-copyrighted and provided for public-record verification under Alberta.ca disclaimer and statutory registry agent rules; total cost varies by product and agent."
+  commercial_use: restricted
+  redistribution: restricted
+  terms_url: "https://www.alberta.ca/disclaimer"

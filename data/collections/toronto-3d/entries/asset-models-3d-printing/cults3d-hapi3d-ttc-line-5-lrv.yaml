@@ -12,7 +12,7 @@ coverage:
   area_notes: TTC Line 5 Eglinton Crosstown LRV rolling stock.
 access: paid-commercial
 status: static-snapshot
-last_verified: '2026-12-28'
+last_verified: '2026-12-29'
 verification:
   method: fetched-page
   confidence: high
@@ -35,3 +35,11 @@ tags:
 - line-5
 - eglinton-crosstown
 - lrv
+pricing:
+  model: one-time
+  summary: US$2.82 one-time digital download on Cults3D (observed Dec 2026) for the articulated 3MF file.
+  currency: USD
+terms:
+  summary: Cults3D Private Use (CULTS PU, No AI) license permits personal non-commercial printing only; selling physical prints, redistributing digital files, and AI training use are prohibited.
+  commercial_use: prohibited
+  redistribution: prohibited

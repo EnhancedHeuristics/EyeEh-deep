@@ -12,7 +12,7 @@ coverage:
   scope: downtown-core
 access: freemium
 status: active
-last_verified: '2026-12-28'
+last_verified: '2026-12-29'
 verification:
   method: fetched-page
   confidence: high
@@ -41,3 +41,11 @@ tags:
 - traffic
 - aviation
 - billy-bishop
+pricing:
+  model: enterprise-quote
+  summary: "No public pricing or self-serve tier is published for the Living Digital Twin of Toronto showcase. Flybits licenses its spatial agentic platform via custom enterprise proposals and confidential order forms."
+  currency: unspecified
+terms:
+  summary: "Research and enterprise showcase by Flybits Inc. (Toronto). Commercial platform access is governed by bespoke customer order forms and Flybits legal terms under Ontario law; the article cites open data sources."
+  commercial_use: paid-license-required
+  redistribution: prohibited

@@ -21,7 +21,7 @@ tags:
   - open-access
   - ontario
   - uottawa
-last_verified: '2026-12-28'
+last_verified: '2026-12-29'
 verification:
   method: fetched-page
   confidence: high
@@ -30,3 +30,14 @@ provenance:
   discovered_via: web-search
   added_by: col-education-oer
   added_date: '2026-12-28'
+pricing:
+  model: freemium-tiered
+  summary: "Open-access digital editions (OA-PDF) are free online via the uOttawa Library partnership; print copies, commercial ePub editions, and non-OA titles are sold via the UOP store and book retailers."
+  currency: CAD
+  free_tier: "Over 100 frontlist and backlist open-access titles are free to read online or download as PDF."
+  pricing_url: "https://press.uottawa.ca/en/open-access-policy/"
+terms:
+  summary: "Open-access titles published since 2014 use Creative Commons CC BY-NC-ND 4.0 (attribution required, non-commercial, no derivatives). Non-OA books and site content remain All Rights Reserved."
+  commercial_use: restricted
+  redistribution: allowed-with-attribution
+  terms_url: "https://press.uottawa.ca/en/terms-of-use/"

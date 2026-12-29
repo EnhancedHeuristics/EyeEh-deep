@@ -10,7 +10,7 @@ coverage:
   scope: downtown-core
 access: freemium
 status: active
-last_verified: '2026-12-28'
+last_verified: '2026-12-29'
 verification:
   method: fetched-page
   confidence: high
@@ -30,3 +30,13 @@ tags:
 - ios
 - android
 notes: Covered by Global News, CP24, and CTV News Toronto according to the publisher's site.
+pricing:
+  model: freemium-tiered
+  summary: "Free-to-download mobile app by Area 43 Labs Inc. offering optional in-app purchases billed via Apple App Store or Google Play; exact tier pricing varies by storefront and is not itemized on the public site."
+  currency: unspecified
+  free_tier: "Free download on iOS App Store and Google Play for downtown Toronto PATH mapping."
+terms:
+  summary: "Area 43 Labs Inc. grants a non-exclusive, revocable license strictly for general Toronto PATH navigation. Copying, redistributing, or creating derivatives requires written permission; governed by Ontario law."
+  commercial_use: restricted
+  redistribution: prohibited
+  terms_url: "https://torontopathapp.com/terms"

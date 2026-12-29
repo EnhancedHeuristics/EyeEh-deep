@@ -23,7 +23,7 @@ tags:
   - journals
   - humanities
   - bilingual
-last_verified: '2026-12-28'
+last_verified: '2026-12-29'
 verification:
   method: fetched-page
   confidence: high
@@ -32,3 +32,12 @@ provenance:
   discovered_via: web-search
   added_by: col-education-oer
   added_date: '2026-12-28'
+pricing:
+  model: freemium-tiered
+  summary: "Most content is free open access; recent issues of select active journals use a moving wall (12 months scholarly, 36 months cultural) funded by calendar-year institutional subscriptions priced by institution size/type."
+  currency: unspecified
+  free_tier: "Over 95% of Érudit content is open access, including back issues, books, theses, proceedings, and ceased journals."
+terms:
+  summary: "Non-profit inter-university consortium platform (UdeM, ULaval, UQAM). Open-access and IP-authenticated moving-wall content remain subject to individual journal and publisher copyright and reuse terms."
+  commercial_use: varies-by-item
+  redistribution: varies-by-item

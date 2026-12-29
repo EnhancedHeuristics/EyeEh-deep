@@ -14,7 +14,7 @@ coverage:
     Station Rail Corridor (USRC).
 access: paid-commercial
 status: active
-last_verified: '2026-12-28'
+last_verified: '2026-12-29'
 verification:
   method: fetched-page
   confidence: high
@@ -55,3 +55,14 @@ tags:
 notes: Integrates automated monitoring prisms, drone timelapse reality meshes, and
   subsurface borehole logs migrated from sensemetrics. Proof-of-concept metrics are
   vendor/contractor-reported.
+pricing:
+  model: project-internal
+  summary: "Commissioned excavation and rail monitoring pilot; not sold standalone. Underlying Bentley iTwin Platform uses credit-based tiers (Standard ~$199 USD/month, Premium ~$499 USD/month, Enterprise custom) and OpenGround uses cloud location bands."
+  currency: unspecified
+  free_tier: "Underlying Bentley iTwin Platform offers a Community free tier for personal, non-commercial, non-production use."
+  pricing_url: https://www.bentley.com/en/products/itwin-platform/
+terms:
+  summary: "Private geotechnical monitoring twin and sensor dataset owned by project stakeholders. Underlying Bentley iTwin, OpenGround, and cloud services are governed by Bentley Cloud Services and Developer Terms."
+  commercial_use: project-only
+  redistribution: prohibited
+  terms_url: https://www.bentley.com/en/legal/overview/

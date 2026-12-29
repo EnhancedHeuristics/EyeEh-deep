@@ -13,7 +13,7 @@ coverage:
     CNW8 & CTM4 hospital heliports.
 access: paid-commercial
 status: active
-last_verified: '2026-12-28'
+last_verified: '2026-12-29'
 verification:
   method: fetched-page
   confidence: high
@@ -36,3 +36,12 @@ tags:
 - commercial
 notes: Requires disabling default Asobo CYTZ. Delete bundled CNTower.bgl for compatibility with Roman
   Design's GTA pack.
+pricing:
+  model: one-time
+  summary: €17.32 one-time digital download on Flightsim.to Store (regional VAT/taxes may apply).
+  currency: EUR
+terms:
+  summary: Sold under Flightsim.to Store Terms of Service and developer license for personal non-commercial MSFS use; no unauthorized resale, sharing, or redistribution of add-on files.
+  commercial_use: prohibited
+  redistribution: prohibited
+  terms_url: https://flightsim.to/terms

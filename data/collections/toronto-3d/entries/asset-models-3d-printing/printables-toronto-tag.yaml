@@ -14,7 +14,7 @@ coverage:
     World, Pearson ATC), and non-spatial logos.
 access: freemium
 status: active
-last_verified: '2026-12-28'
+last_verified: '2026-12-29'
 verification:
   method: fetched-page
   confidence: high
@@ -38,3 +38,12 @@ tags:
 - community-models
 notes: Mixes architectural/city models with sports logos and coasters; filter or check individual landmark
   entries for spatial accuracy.
+pricing:
+  model: freemium-tiered
+  summary: Mostly free community downloads alongside optional creator-priced Printables Club memberships and Store items billed via Stripe.
+  currency: mixed
+  free_tier: Free account and free downloading for standard community-uploaded STL and 3MF models.
+terms:
+  summary: License terms are chosen per upload by each creator (commonly Creative Commons variants or Printables Club commercial/personal tiers); check each model page before commercial use or redistribution.
+  commercial_use: varies-by-item
+  redistribution: varies-by-item

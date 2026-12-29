@@ -18,7 +18,7 @@ tags:
 - 3d-models
 - landmarks
 - assets
-last_verified: "2026-12-28"
+last_verified: "2026-12-29"
 verification:
   method: fetched-page
   confidence: high
@@ -27,3 +27,14 @@ provenance:
   added_by: antigravity-agent
   added_date: "2026-12-28"
 notes: Individual model licenses and pricing vary by creator.
+pricing:
+  model: freemium-tiered
+  summary: "Community gallery is free to browse; downloadable models are free under creator-selected licenses or sold via Epic Games' Fab marketplace after the standalone Sketchfab Store retired."
+  currency: USD
+  free_tier: "Free browsing, basic public uploads, and Creative Commons downloadable models; paid Pro, Premium, and Enterprise plans apply to creators."
+  pricing_url: "https://sketchfab.com/plans"
+terms:
+  summary: "Operated by KitBash SF Operations LLC (Terms effective Oct 27, 2026). Each Montréal-tagged model carries its creator's chosen license, including Creative Commons terms or Fab Standard License tiers."
+  commercial_use: varies-by-item
+  redistribution: varies-by-item
+  terms_url: "https://sketchfab.com/terms"

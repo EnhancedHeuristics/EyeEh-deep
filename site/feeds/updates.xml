@@ -9,6 +9,27 @@
     <name>EyeEh-deep</name>
   </author>
   <entry>
+    <id>https://deep.eyeeh.ca/collections/canada-open-education/open-publishing-journals/#erudit-scholarly-platform</id>
+    <title>[canada-open-education] Érudit</title>
+    <updated>2026-12-29T00:00:00Z</updated>
+    <link href="https://www.erudit.org/en/" rel="alternate" />
+    <summary type="text">Non-profit inter-university consortium platform (UdeM, ULaval, UQAM) providing digital dissemination and open-access hosting for Canadian social sciences and humanities journals, books, theses, and proceedings.</summary>
+  </entry>
+  <entry>
+    <id>https://deep.eyeeh.ca/collections/toronto-3d/games-virtual-worlds/#iracing-ctmp-mosport</id>
+    <title>[toronto-3d] iRacing — Canadian Tire Motorsport Park (Mosport)</title>
+    <updated>2026-12-29T00:00:00Z</updated>
+    <link href="https://www.iracing.com/tracks/canadian-tire-motorsport-park/" rel="alternate" />
+    <summary type="text">Official commercial sim-racing digital recreation of Canadian Tire Motorsport Park's 2.459-mile, 10-turn Grand Prix road course east of Toronto for iRacing, used in Porsche Esports Supercup and eNASCAR events.</summary>
+  </entry>
+  <entry>
+    <id>https://deep.eyeeh.ca/collections/toronto-3d/simulations/#bylaw-dev-toronto-feasibility</id>
+    <title>[toronto-3d] bylaw.dev (Toronto By-law 569-2013 Feasibility &amp; 2.5D Envelope Sandbox)</title>
+    <updated>2026-12-29T00:00:00Z</updated>
+    <link href="https://bylawapp.ca/" rel="alternate" />
+    <summary type="text">Commercial Toronto zoning feasibility platform featuring an interactive WebGL 2.5D massing and By-law 569-2013 setback/FSI yield sandbox, parcel assembly calculator, Committee of Adjustment minor variance auditor, and automated PDF feasibility flyer exports.</summary>
+  </entry>
+  <entry>
     <id>https://deep.eyeeh.ca/collections/yukon-open-deep/environment-climate-permafrost/#yukon-snow-surveys-water-supply</id>
     <title>[yukon-open-deep] Yukon Snow Surveys &amp; Water Supply Forecasts</title>
     <updated>2026-12-29T00:00:00Z</updated>
@@ -23,11 +44,277 @@
     <summary type="text">Yukon Economic Development (Grant / 15% Refundable Tax Credit, Up to CAD 75K/yr (ETF/RED) + 15% refundable Yukon R&amp;D tax credit (20% with YukonU)): Territorial business growth, trade, and R&amp;D incentives serving Yukon enterprises.</summary>
   </entry>
   <entry>
+    <id>https://deep.eyeeh.ca/collections/canada-legal-registries/corporate-business-registries/#corp-reg-yt-reg</id>
+    <title>[canada-legal-registries] Yukon Corporate Affairs</title>
+    <updated>2026-12-29T00:00:00Z</updated>
+    <link href="https://yukon.ca/en/doing-business/corporate-affairs" rel="alternate" />
+    <summary type="text">Yukon corporate registry operated by Government of Yukon. Verifies: Corporations, societies, business names, partnerships, and extra-territorial registrations.</summary>
+  </entry>
+  <entry>
+    <id>https://deep.eyeeh.ca/collections/yukon-open-deep/heritage-archives-place-names/#yukon-beringia-centre</id>
+    <title>[yukon-open-deep] Yukon Beringia Interpretive Centre</title>
+    <updated>2026-12-29T00:00:00Z</updated>
+    <link href="https://beringia.com/" rel="alternate" />
+    <summary type="text">Official portal for the Yukon Beringia Interpretive Centre in Whitehorse, presenting Ice Age archaeology, paleontology, First Nations heritage, and ancient Beringian ecosystems.</summary>
+  </entry>
+  <entry>
+    <id>https://deep.eyeeh.ca/collections/toronto-3d/asset-models-3d-printing/#cults3d-ttc-peter-witt-streetcar</id>
+    <title>[toronto-3d] Vintage TTC Peter Witt 2890 Streetcar (Cults3D)</title>
+    <updated>2026-12-29T00:00:00Z</updated>
+    <link href="https://cults3d.com/en/3d-model/various/peter-witt-toronto-streetcar-vintage-ttc-transit-commission-2890-tram-car-train" rel="alternate" />
+    <summary type="text">Multi-part 3D-printable model of Toronto's historic TTC Peter Witt streetcar (#2890), split into body halves, wheels, and glazing parts with STL, OBJ, and MTL files.</summary>
+  </entry>
+  <entry>
+    <id>https://deep.eyeeh.ca/collections/new-brunswick-open-deep/heritage-archives/#village-historique-acadien</id>
+    <title>[new-brunswick-open-deep] Village Historique Acadien</title>
+    <updated>2026-12-29T00:00:00Z</updated>
+    <link href="https://villagehistoriqueacadien.com/" rel="alternate" />
+    <summary type="text">Official site for the Acadian living history village in Bertrand near Caraquet, preserving historic Acadian architecture, crafts, and cultural heritage in New Brunswick.</summary>
+  </entry>
+  <entry>
+    <id>https://deep.eyeeh.ca/collections/toronto-3d/commercial-aec-platforms/#vexcel-3d-cities-toronto</id>
+    <title>[toronto-3d] Vexcel 3D Cities (Toronto)</title>
+    <updated>2026-12-29T00:00:00Z</updated>
+    <link href="https://vexceldata.com/products/3d-cities/" rel="alternate" />
+    <summary type="text">Commercial aerial photogrammetry 3D textured mesh city model of Toronto and 60+ global metro areas, packaged in Cesium OGC 3D Tiles 1.1 for digital twins, urban planning, telecom line-of-sight, and simulation workflows.</summary>
+  </entry>
+  <entry>
+    <id>https://deep.eyeeh.ca/collections/toronto-3d/commercial-aec-platforms/#buildingpoint-via-rail-tmc-trimble</id>
+    <title>[toronto-3d] VIA Rail Toronto Maintenance Centre Modernization (Buttcon / Trimble AR)</title>
+    <updated>2026-12-29T00:00:00Z</updated>
+    <link href="https://buildingpoint.ca/buttcon-via-rail-modernization-project/" rel="alternate" />
+    <summary type="text">Construction reality-capture and AR BIM overlay case study by Buttcon Limited and BuildingPoint Canada for the modernization of VIA Rail's Toronto Maintenance Centre (Etobicoke), using Trimble Ri, X7 laser scanning, and Trimble Connect AR to validate as-built conditions for 32 new corridor trainsets.</summary>
+  </entry>
+  <entry>
+    <id>https://deep.eyeeh.ca/collections/toronto-3d/commercial-aec-platforms/#urbantoronto-utpro-gtha</id>
+    <title>[toronto-3d] UrbanToronto Pro (UTPro) GTHA Development Intelligence Platform</title>
+    <updated>2026-12-29T00:00:00Z</updated>
+    <link href="https://urbantoronto.ca/Pro/" rel="alternate" />
+    <summary type="text">Commercial real estate development mapping and intelligence SaaS tracking building proposals through completion across 73 GTHA municipalities, featuring an updated interactive map with zoom-in 3D tilt view, clustered project hotspots, custom area reports, and zoning/transit layers.</summary>
+  </entry>
+  <entry>
+    <id>https://deep.eyeeh.ca/collections/toronto-3d/commercial-aec-platforms/#pomerleau-uoft-academic-wood-tower-bim</id>
+    <title>[toronto-3d] University of Toronto Academic Wood Tower — BIM/VDC &amp; Reality Capture (Pomerleau)</title>
+    <updated>2026-12-29T00:00:00Z</updated>
+    <link href="https://pomerleau.ca/en/projects/project/university-toronto-academic-wood-tower" rel="alternate" />
+    <summary type="text">Construction-phase BIM/VDC, existing-conditions reality capture, IoT moisture monitoring, and AI quality prevention deployed by Pomerleau for the 14-storey, 77 m hybrid mass-timber Academic Wood Tower cantilevered over U of T's occupied Goldring Centre in downtown Toronto.</summary>
+  </entry>
+  <entry>
+    <id>https://deep.eyeeh.ca/collections/canada-open-education/open-publishing-journals/#university-of-ottawa-press</id>
+    <title>[canada-open-education] University of Ottawa Press</title>
+    <updated>2026-12-29T00:00:00Z</updated>
+    <link href="https://press.uottawa.ca/en/" rel="alternate" />
+    <summary type="text">North America's only fully bilingual university press, publishing peer-reviewed English and French scholarly books including open-access editions deposited via uO Research and open directories.</summary>
+  </entry>
+  <entry>
+    <id>https://deep.eyeeh.ca/collections/toronto-3d/commercial-aec-platforms/#ontrack-usep-union-station-bim</id>
+    <title>[toronto-3d] Union Station Enhancement Project (USEP) BIM &amp; VR Model (ONTrack Alliance)</title>
+    <updated>2026-12-29T00:00:00Z</updated>
+    <link href="https://www.renewcanada.net/using-bim-to-explore-design-virtually/" rel="alternate" />
+    <summary type="text">Federated BIM, Common Data Environment, and interactive public virtual-reality walkthrough created by the ONTrack Alliance (WSP Canada, Kiewit &amp; Alberici JV, Mass. Electric) for Metrolinx and Infrastructure Ontario's Union Station Enhancement Project in downtown Toronto.</summary>
+  </entry>
+  <entry>
+    <id>https://deep.eyeeh.ca/collections/toronto-3d/commercial-aec-platforms/#autodesk-tandem-turner-fleischer-toronto</id>
+    <title>[toronto-3d] Turner Fleischer Architects — Toronto Studio Digital Twin (Autodesk Tandem)</title>
+    <updated>2026-12-29T00:00:00Z</updated>
+    <link href="https://aecmag.com/features/digital-twins-tandem-at-turner-fleischer-architects/" rel="alternate" />
+    <summary type="text">Operational facility digital twin built by Toronto-based Turner Fleischer Architects in Autodesk Tandem from its studio Revit model, streaming IoT indoor air quality sensors alongside desk metadata, SharePoint O&amp;M manuals, and Sortly QR inventory tracking.</summary>
+  </entry>
+  <entry>
+    <id>https://deep.eyeeh.ca/collections/toronto-3d/asset-models-3d-printing/#turbosquid-toronto-hub</id>
+    <title>[toronto-3d] TurboSquid: Toronto 3D Models Hub</title>
+    <updated>2026-12-29T00:00:00Z</updated>
+    <link href="https://www.turbosquid.com/Search/3D-Models/toronto" rel="alternate" />
+    <summary type="text">Commercial and free 3D asset catalog offering 300+ Toronto models—including downtown cityscapes, scans, and landmarks—for film, VFX, games, and visualization in FBX, OBJ, Blender, and Maya formats.</summary>
+  </entry>
+  <entry>
+    <id>https://deep.eyeeh.ca/collections/canada-transit-mobility/public-transit-gtfs/#transitland-open-catalog</id>
+    <title>[canada-transit-mobility] Transitland</title>
+    <updated>2026-12-29T00:00:00Z</updated>
+    <link href="https://www.transit.land/" rel="alternate" />
+    <summary type="text">Open transit data platform aggregating GTFS Schedule and GTFS Realtime feeds from agencies worldwide, including Canadian municipal and regional operators, for mapping, routing, and research.</summary>
+  </entry>
+  <entry>
+    <id>https://deep.eyeeh.ca/collections/toronto-3d/games-virtual-worlds/#tsw-cn-oakville-subdivision</id>
+    <title>[toronto-3d] Train Sim World: CN Oakville Subdivision (Hamilton–Oakville)</title>
+    <updated>2026-12-29T00:00:00Z</updated>
+    <link href="https://store.steampowered.com/app/3662350/Train_Sim_World_6_Canadian_National_Oakville_Subdivision_Hamilton_Oakville_Route_AddOn/" rel="alternate" />
+    <summary type="text">Official Unreal Engine 4 rail-simulation route recreating 41 km of Canadian National's Oakville Subdivision along Lake Ontario between Hamilton and Oakville (western GTHA commuter corridor), with a popular community pack adding 88 playable GO Transit services.</summary>
+  </entry>
+  <entry>
+    <id>https://deep.eyeeh.ca/collections/toronto-3d/asset-models-3d-printing/#itchio-pixclay-toronto-in-miniature</id>
+    <title>[toronto-3d] Toronto in Miniature — 3D City Map &amp; 421 Models (pixclay, itch.io)</title>
+    <updated>2026-12-29T00:00:00Z</updated>
+    <link href="https://itch.io/s/250487/tokyo-toronto-in-miniature-two-cities-one-ticket" rel="alternate" />
+    <summary type="text">Commercial Blender/GLB miniature city kit by pixclay covering 158 Toronto neighbourhoods across 1,212 tiles and 421 reusable models (including an articulated streetcar, railway turntable, and retractable stadium roof) plus an offline map tool.</summary>
+  </entry>
+  <entry>
+    <id>https://deep.eyeeh.ca/collections/toronto-3d/physical-scale-models/#block-skyline-toronto-1-4000-kit</id>
+    <title>[toronto-3d] Toronto Skyline 1:4,000 Architectural Model Kit (Block Skyline)</title>
+    <updated>2026-12-29T00:00:00Z</updated>
+    <link href="https://blockskyline.com/product/toronto-city-building-set/" rel="alternate" />
+    <summary type="text">Commercial 1:4,000 scale PLA architectural model kit of downtown Toronto featuring modular street/waterfront base tiles and 17 miniature landmarks including CN Tower (13.8 cm), First Canadian Place, Sky Tower, One Bloor West, Aura, Brookfield Place, ROM, Union Station, and Gibraltar Point Lighthouse.</summary>
+  </entry>
+  <entry>
+    <id>https://deep.eyeeh.ca/collections/toronto-3d/asset-models-3d-printing/#printables-skydome-cn-tower-miniature</id>
+    <title>[toronto-3d] Toronto SkyDome &amp; CN Tower Topographic Miniature (hgross)</title>
+    <updated>2026-12-29T00:00:00Z</updated>
+    <link href="https://www.printables.com/model/1587659-toronto-skydome-and-cn-tower-canada-3d-miniature" rel="alternate" />
+    <summary type="text">Framed 3D-printable topographic miniature covering ~1.3 km² around SkyDome (Rogers Centre) and the CN Tower, built from OpenStreetMap data with engraved frame options and multi-colour profiles.</summary>
+  </entry>
+  <entry>
+    <id>https://deep.eyeeh.ca/collections/toronto-3d/commercial-aec-platforms/#niricson-toronto-pearson-runway-3d</id>
+    <title>[toronto-3d] Toronto Pearson Runway 3D Condition Model (Niricson AUTOSPEX)</title>
+    <updated>2026-12-29T00:00:00Z</updated>
+    <link href="https://www.niricson.com/project/toronto-pearson-airport/" rel="alternate" />
+    <summary type="text">Drone-captured 3D runway surface model and AI-quantified pavement defect map delivered by Niricson to the Greater Toronto Airports Authority (GTAA) at Toronto Pearson International Airport using its DRONIC capture architecture and AUTOSPEX cloud platform.</summary>
+  </entry>
+  <entry>
+    <id>https://deep.eyeeh.ca/collections/toronto-3d/commercial-aec-platforms/#veovo-toronto-pearson-lidar-flow</id>
+    <title>[toronto-3d] Toronto Pearson LiDAR Passenger Flow Management (Veovo)</title>
+    <updated>2026-12-29T00:00:00Z</updated>
+    <link href="https://veovo.com/insights/news/veovo-selected-for-lidar-powered-passenger-flow-management-at-toronto-pearson" rel="alternate" />
+    <summary type="text">Operational LiDAR-based spatial analytics and passenger flow management system selected by Toronto Pearson International Airport (Oct 2026) under the Pearson LIFT modernization program to track real-time movement, wait times, and queues across security and border control.</summary>
+  </entry>
+  <entry>
+    <id>https://deep.eyeeh.ca/collections/toronto-3d/underground-indoor-transit/#toronto-path-app</id>
+    <title>[toronto-3d] Toronto Path App</title>
+    <updated>2026-12-29T00:00:00Z</updated>
+    <link href="https://torontopathapp.com/" rel="alternate" />
+    <summary type="text">Interactive 2D and 3D PATH navigation app by Area 43 Labs Inc. mapping 170+ entry doors and optimizing walking routes across downtown Toronto's underground and above-ground pathways to maximize time indoors or minimize distance.</summary>
+  </entry>
+  <entry>
+    <id>https://deep.eyeeh.ca/collections/toronto-3d/games-virtual-worlds/#msfs-samscene3d-toronto-city-times</id>
+    <title>[toronto-3d] Toronto City Times by SamScene3D (MSFS)</title>
+    <updated>2026-12-29T00:00:00Z</updated>
+    <link href="https://flightsim.to/store/product/toronto-city-times" rel="alternate" />
+    <summary type="text">Commercial Microsoft Flight Simulator city pack adding over 200 handcrafted iconic Toronto buildings to enhance default photogrammetry.</summary>
+  </entry>
+  <entry>
+    <id>https://deep.eyeeh.ca/collections/toronto-3d/asset-models-3d-printing/#cults3d-toronto-3d-city-relief</id>
+    <title>[toronto-3d] Toronto 3D City Backlit Relief Map (Cults3D)</title>
+    <updated>2026-12-29T00:00:00Z</updated>
+    <link href="https://cults3d.com/en/3d-model/architecture/toronto-3d-city" rel="alternate" />
+    <summary type="text">Compact downtown Toronto skyline and Lake Ontario shoreline relief STL designed to act as a negative-relief backlit lithophane-style print at 8 × 8 cm or scaled up to 18 × 18 cm.</summary>
+  </entry>
+  <entry>
+    <id>https://deep.eyeeh.ca/collections/newfoundland-labrador-open-deep/heritage-digital-archives/#the-rooms-nl</id>
+    <title>[newfoundland-labrador-open-deep] The Rooms (Provincial Archives, Museum &amp; Art Gallery)</title>
+    <updated>2026-12-29T00:00:00Z</updated>
+    <link href="https://therooms.ca/" rel="alternate" />
+    <summary type="text">Newfoundland and Labrador's provincial museum, art gallery, and archives housing historical maps, charts, manuscripts, and cultural collections in St. John's.</summary>
+  </entry>
+  <entry>
+    <id>https://deep.eyeeh.ca/collections/alberta-calgary-edmonton-3d/physical-scale-models/#calgary-model-railway-society</id>
+    <title>[alberta-calgary-edmonton-3d] The Calgary Model Railway Society (CMRS)</title>
+    <updated>2026-12-29T00:00:00Z</updated>
+    <link href="https://www.calgarymodelrailway.ca/" rel="alternate" />
+    <summary type="text">Community organization connecting model railway clubs, layouts, and public miniature exhibitions across Calgary and southern Alberta.</summary>
+  </entry>
+  <entry>
+    <id>https://deep.eyeeh.ca/collections/toronto-3d/commercial-aec-platforms/#teranet-imagery-partnership-nearmap</id>
+    <title>[toronto-3d] Teranet Imagery Partnership Program (Nearmap Canada)</title>
+    <updated>2026-12-29T00:00:00Z</updated>
+    <link href="https://www.teranet.ca/geospatial-solutions/teranet-imagery-partnership-program/" rel="alternate" />
+    <summary type="text">Subscription imagery-as-a-service (IAAS) program from Toronto-headquartered Teranet distributing biannual leaf-on/leaf-off Nearmap aerial imagery for Canadian urban centres alongside citywide 15 cm textured mesh/3D models, LOD building creation, and mobile/aerial LiDAR services.</summary>
+  </entry>
+  <entry>
     <id>https://deep.eyeeh.ca/collections/canada-public-funding/federal-grants-tax-credits/#funding-fed-srf-sif</id>
     <title>[canada-public-funding] Strategic Innovation Fund (SIF)</title>
     <updated>2026-12-29T00:00:00Z</updated>
     <link href="https://ised-isde.canada.ca/site/strategic-innovation-fund/en" rel="alternate" />
     <summary type="text">Innovation, Science and Economic Development Canada (ISED) flagship funding program offering repayable and non-repayable contributions for large-scale R&amp;D, commercialization, industrial transformation, and clean-technology investments in Canada.</summary>
+  </entry>
+  <entry>
+    <id>https://deep.eyeeh.ca/collections/toronto-3d/games-virtual-worlds/#xplane-skyline-cytz-xp12</id>
+    <title>[toronto-3d] Skyline Simulations CYTZ Billy Bishop &amp; City Pack (X-Plane 12)</title>
+    <updated>2026-12-29T00:00:00Z</updated>
+    <link href="https://store.x-plane.org/CYTZ--Billy-Bishop-Toronto-City-Airport-XP12_p_1785.html" rel="alternate" />
+    <summary type="text">Commercial X-Plane 12 airport and downtown scenery package recreating Billy Bishop Toronto City Airport (CYTZ), Toronto Islands, and surrounding OSM-based city buildings with 7 km ultra-high-resolution orthoimagery, PBR materials, and animated radar.</summary>
+  </entry>
+  <entry>
+    <id>https://deep.eyeeh.ca/collections/toronto-3d/asset-models-3d-printing/#sketchfab-toronto-tag</id>
+    <title>[toronto-3d] Sketchfab: Toronto 3D Models Hub</title>
+    <updated>2026-12-29T00:00:00Z</updated>
+    <link href="https://sketchfab.com/tags/toronto" rel="alternate" />
+    <summary type="text">Community catalog of interactive web-viewable and downloadable 3D models tagged Toronto, spanning downtown scenes (e.g., Yonge &amp; Dundas), CN Tower models, and photogrammetry scans.</summary>
+  </entry>
+  <entry>
+    <id>https://deep.eyeeh.ca/collections/quebec-montreal-3d/asset-models-3d-printing/#sketchfab-montreal-tag</id>
+    <title>[quebec-montreal-3d] Sketchfab — Montréal 3D Models Tag</title>
+    <updated>2026-12-29T00:00:00Z</updated>
+    <link href="https://sketchfab.com/tags/montreal" rel="alternate" />
+    <summary type="text">Community-contributed catalogue of downloadable and inspectable 3D models tagged Montréal on Sketchfab, including Old Montréal landmarks, métro stations, and architectural assets.</summary>
+  </entry>
+  <entry>
+    <id>https://deep.eyeeh.ca/collections/bc-vancouver-3d/asset-models-3d-printing/#sketchfab-vancouver-tag</id>
+    <title>[bc-vancouver-3d] Sketchfab Vancouver 3D Models Gallery</title>
+    <updated>2026-12-29T00:00:00Z</updated>
+    <link href="https://sketchfab.com/tags/vancouver" rel="alternate" />
+    <summary type="text">Community-contributed gallery of downloadable and browser-viewable 3D models tagged Vancouver, featuring local arenas, buildings, landmarks, and stylized cityscapes.</summary>
+  </entry>
+  <entry>
+    <id>https://deep.eyeeh.ca/collections/alberta-calgary-edmonton-3d/asset-models-3d-printing/#sketchfab-calgary-tag</id>
+    <title>[alberta-calgary-edmonton-3d] Sketchfab Calgary 3D Models Gallery</title>
+    <updated>2026-12-29T00:00:00Z</updated>
+    <link href="https://sketchfab.com/tags/calgary" rel="alternate" />
+    <summary type="text">Community-contributed gallery of interactive 3D models tagged Calgary, including downtown landmarks, venues, and urban architecture.</summary>
+  </entry>
+  <entry>
+    <id>https://deep.eyeeh.ca/collections/toronto-3d/simulations/#shadowmap-global</id>
+    <title>[toronto-3d] Shadowmap (3D Sun &amp; Shadow Simulator)</title>
+    <updated>2026-12-29T00:00:00Z</updated>
+    <link href="https://shadowmap.org/" rel="alternate" />
+    <summary type="text">Global interactive 3D sunlight, shadow, and solar irradiance simulation platform covering Toronto, supporting real-time time/date sliders, optional Google 3D Buildings, and custom IFC/OBJ/FBX/DAE/GLB uploads for urban design and solar studies.</summary>
+  </entry>
+  <entry>
+    <id>https://deep.eyeeh.ca/collections/canada-legal-registries/corporate-business-registries/#corp-reg-nb-snb</id>
+    <title>[canada-legal-registries] Service New Brunswick Corporate Registry</title>
+    <updated>2026-12-29T00:00:00Z</updated>
+    <link href="https://www.snb.ca/" rel="alternate" />
+    <summary type="text">New Brunswick corporate registry operated by Service New Brunswick (SNB). Verifies: Corporation reference number, active/dissolved status, registered office, and annual returns.</summary>
+  </entry>
+  <entry>
+    <id>https://deep.eyeeh.ca/collections/canada-open-education/open-publishing-journals/#scholars-portal-journals</id>
+    <title>[canada-open-education] Scholars Portal Journals</title>
+    <updated>2026-12-29T00:00:00Z</updated>
+    <link href="https://journals.scholarsportal.info/" rel="alternate" />
+    <summary type="text">OCUL digital repository service providing long-term preservation and search access to peer-reviewed scholarly journals, including open-access collections, for Ontario research libraries.</summary>
+  </entry>
+  <entry>
+    <id>https://deep.eyeeh.ca/collections/toronto-3d/games-virtual-worlds/#msfs-romandesign-cyoo-oshawa</id>
+    <title>[toronto-3d] Roman Design CYOO Oshawa Executive Airport (MSFS)</title>
+    <updated>2026-12-29T00:00:00Z</updated>
+    <link href="https://flightsim.to/store/product/cyoo-oshawa-executive-airport" rel="alternate" />
+    <summary type="text">Commercial hand-crafted MSFS scenery of Oshawa Executive Airport (CYOO) in the eastern GTA featuring 50+ custom buildings, 4 open interior-modeled hangars, sloped runways, custom PBR pavement, and dynamic parking.</summary>
+  </entry>
+  <entry>
+    <id>https://deep.eyeeh.ca/collections/toronto-3d/games-virtual-worlds/#msfs-romandesign-cykz-buttonville</id>
+    <title>[toronto-3d] Roman Design CYKZ Toronto Buttonville Municipal Airport (MSFS)</title>
+    <updated>2026-12-29T00:00:00Z</updated>
+    <link href="https://flightsimulation.romandesign.ca/product/cykz-toronto-buttonville-municipal-airport/" rel="alternate" />
+    <summary type="text">Commercial hand-crafted MSFS 2020 scenery preserving Markham's Toronto Buttonville Municipal Airport (CYKZ) with two interior-modeled towers, open hangars, custom aprons, night lighting, and surrounding TTC/GO buses.</summary>
+  </entry>
+  <entry>
+    <id>https://deep.eyeeh.ca/collections/canada-legal-registries/corporate-business-registries/#corp-reg-nl-reg</id>
+    <title>[canada-legal-registries] Registry of Companies</title>
+    <updated>2026-12-29T00:00:00Z</updated>
+    <link href="https://www.gov.nl.ca/dgsnl/registries/" rel="alternate" />
+    <summary type="text">Newfoundland and Labrador corporate registry operated by Digital Government and Service NL. Verifies: Company number, incorporation date, status, annual filing currency, and extra-provincial registrations.</summary>
+  </entry>
+  <entry>
+    <id>https://deep.eyeeh.ca/collections/toronto-3d/games-virtual-worlds/#msfs-regdesigns-cyyz-pearson</id>
+    <title>[toronto-3d] RegDesigns CYYZ Toronto Pearson Intl. Airport (MSFS)</title>
+    <updated>2026-12-29T00:00:00Z</updated>
+    <link href="https://secure.simmarket.com/products/regdesigns-cyyz-toronto-pearson-intl.-airport-msfs" rel="alternate" />
+    <summary type="text">Commercial MSFS rendition of Toronto Pearson International Airport (CYYZ) built by Toronto-based studio RegDesigns with terminal and hangar interiors, custom animated jetways, ground markings, surrounding roads, and plane-spotting areas.</summary>
+  </entry>
+  <entry>
+    <id>https://deep.eyeeh.ca/collections/toronto-3d/commercial-aec-platforms/#ratio-city</id>
+    <title>[toronto-3d] Ratio.City (Esri Canada)</title>
+    <updated>2026-12-29T00:00:00Z</updated>
+    <link href="https://www.ratio.city/" rel="alternate" />
+    <summary type="text">Toronto-founded web-based GIS planning and 3D massing SaaS (acquired by Esri Canada in 2023) that aggregates zoning by-laws, planning policies, development activity, and municipal assets across 50+ Canadian cities to run early-stage feasibility, shadow, and scenario studies.</summary>
   </entry>
   <entry>
     <id>https://deep.eyeeh.ca/collections/canada-public-funding/provincial-territorial-funding/#funding-qc-meie</id>
@@ -44,318 +331,31 @@
     <summary type="text">Revenu Québec refundable tax-credit suite for scientific research and experimental development (R&amp;D) and IT/digital innovation firms with an establishment in Québec, transitioning under Québec's 2025 R&amp;D tax-credit reforms.</summary>
   </entry>
   <entry>
-    <id>https://deep.eyeeh.ca/collections/toronto-3d/games-virtual-worlds/#open-city-streets-toronto</id>
-    <title>[toronto-3d] Open City Streets — The 6ix (Toronto Edition)</title>
+    <id>https://deep.eyeeh.ca/collections/toronto-3d/asset-models-3d-printing/#printables-toronto-tag</id>
+    <title>[toronto-3d] Printables: Toronto 3D Printable Models Hub</title>
     <updated>2026-12-29T00:00:00Z</updated>
-    <link href="https://playthe6ix.com/" rel="alternate" />
-    <summary type="text">Open-source multiplayer browser game where players drive, race, and fly past the CN Tower and downtown Toronto, part of the multi-city Open City Streets engine.</summary>
+    <link href="https://www.printables.com/tag/toronto" rel="alternate" />
+    <summary type="text">Community tag hub on Printables aggregating free and Club-exclusive 3D-printable models tagged Toronto, including CN Tower builds, city miniatures, Pearson ATC tower, ROM, and sports memorabilia.</summary>
   </entry>
   <entry>
-    <id>https://deep.eyeeh.ca/collections/canada-legal-registries/sector-regulatory-registers/#entity-src-osfi-frfi</id>
-    <title>[canada-legal-registries] Office of the Superintendent of Financial Institutions (OSFI)</title>
+    <id>https://deep.eyeeh.ca/collections/toronto-3d/physical-scale-models/#pocket-planet-canada</id>
+    <title>[toronto-3d] Pocket Planet Canada (formerly Little Canada)</title>
     <updated>2026-12-29T00:00:00Z</updated>
-    <link href="https://www.osfi-bsif.gc.ca/en" rel="alternate" />
-    <summary type="text">Official federal prudential regulator portal overseeing federally regulated financial institutions (FRFIs) and private pension plans in Canada, providing supervisory notices, regulatory guidance, and institutional oversight resources.</summary>
+    <link href="https://pocketplanet.ca/toronto/" rel="alternate" />
+    <summary type="text">North America's largest animated indoor miniature world (45,000 sq ft across B1/B2 at 10 Dundas St E), built primarily at 1:87 HO scale across 8 Canadian zones including Little Toronto with animated GO trains, streetcars, a retractable-roof Rogers Centre, and a 10-minute day-to-night cycle.</summary>
   </entry>
   <entry>
-    <id>https://deep.eyeeh.ca/collections/nwt-open-deep/official-open-data/#nwt-centre-for-geomatics</id>
-    <title>[nwt-open-deep] NWT Centre for Geomatics</title>
+    <id>https://deep.eyeeh.ca/collections/toronto-3d/underground-indoor-transit/#pathmap-ca</id>
+    <title>[toronto-3d] Pathmap (Toronto PATH + 360° Views)</title>
     <updated>2026-12-29T00:00:00Z</updated>
-    <link href="https://www.geomatics.gov.nt.ca/en" rel="alternate" />
-    <summary type="text">Central Government of the Northwest Territories hub for geospatial services, remote sensing, web-mapping applications, and downloadable territorial spatial data.</summary>
+    <link href="https://pathmap.ca/" rel="alternate" />
+    <summary type="text">Mobile wayfinding app for downtown Toronto's underground PATH network (iOS and Android) offering destination search, saved favourites, walking route maps between buildings and Union Station concourses, and 360° corridor panoramas with directional turn markers.</summary>
   </entry>
   <entry>
-    <id>https://deep.eyeeh.ca/collections/canada-digital-infrastructure/power-grids-satellites-policy/#atlas-res-nrcan-sat</id>
-    <title>[canada-digital-infrastructure] NRCan Satellite Station Facilities</title>
+    <id>https://deep.eyeeh.ca/collections/toronto-3d/commercial-aec-platforms/#pcl-gta-robotics-reality-capture</id>
+    <title>[toronto-3d] PCL Construction — Limberlost Place &amp; GTA Tower Robotics / Reality Capture Pilots</title>
     <updated>2026-12-29T00:00:00Z</updated>
-    <link href="https://natural-resources.canada.ca/science-and-data/science-and-research/earth-observations/canada-centre-for-mapping-and-earth-observation/satellite-station-facilities" rel="alternate" />
-    <summary type="text">Official overview of Canada's three federal Earth-observation ground stations (Inuvik, Prince Albert, Gatineau).</summary>
-  </entry>
-  <entry>
-    <id>https://deep.eyeeh.ca/collections/canada-public-funding/federal-grants-tax-credits/#funding-fed-nrcan-eip</id>
-    <title>[canada-public-funding] NRCan Energy Innovation Program &amp; SREPs</title>
-    <updated>2026-12-29T00:00:00Z</updated>
-    <link href="https://natural-resources.canada.ca/science-and-data/funding-partnerships/funding-opportunities/grants-incentives/energy-innovation-program/18876" rel="alternate" />
-    <summary type="text">Natural Resources Canada (NRCan) (Non-Repayable Contribution, Project-dependent (CAD 100K–CAD 15M+ CAD)): Federal energy R&amp;D, smart-grid, storage, and renewable electricity deployment funding.</summary>
-  </entry>
-  <entry>
-    <id>https://deep.eyeeh.ca/collections/canada-legal-registries/sector-regulatory-registers/#sector-reg-hc-mdall</id>
-    <title>[canada-legal-registries] Medical Devices Active Licence Listing (MDALL)</title>
-    <updated>2026-12-29T00:00:00Z</updated>
-    <link href="https://dhpp.hpfb-dgpsa.ca/medical-devices" rel="alternate" />
-    <summary type="text">Statutory register by Health Canada (healthcare): Active Class II, III, and IV medical devices and Software as a Medical Device (SaMD) licensed for sale in Canada.</summary>
-  </entry>
-  <entry>
-    <id>https://deep.eyeeh.ca/collections/canada-public-funding/provincial-territorial-funding/#funding-mb-tax-rd</id>
-    <title>[canada-public-funding] Manitoba R&amp;D Tax Credit &amp; Small Business Venture Capital Credit</title>
-    <updated>2026-12-29T00:00:00Z</updated>
-    <link href="https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/corporations/provincial-territorial-corporation-tax/manitoba-provincial-corporation-tax/manitoba-research-development-tax-credit.html" rel="alternate" />
-    <summary type="text">Government of Manitoba (Tax Credit (Partially Refundable), 15% R&amp;D tax credit (50% refundable for in-house; 100% if eligible institute contract)): Provincial R&amp;D incentive supporting corporate and university-partnered innovation in Manitoba.</summary>
-  </entry>
-  <entry>
-    <id>https://deep.eyeeh.ca/collections/canada-public-funding/federal-grants-tax-credits/#funding-fed-isc</id>
-    <title>[canada-public-funding] Innovative Solutions Canada (ISC)</title>
-    <updated>2026-12-29T00:00:00Z</updated>
-    <link href="https://ised-isde.canada.ca/site/innovative-solutions-canada/en" rel="alternate" />
-    <summary type="text">Federal R&amp;D procurement program operated by ISED that funds Canadian small businesses through grants and contracts to develop, test, and prototype pre-commercial solutions for Government of Canada challenges.</summary>
-  </entry>
-  <entry>
-    <id>https://deep.eyeeh.ca/collections/canada-public-funding/federal-grants-tax-credits/#funding-fed-raii</id>
-    <title>[canada-public-funding] Innovation Canada — Business Benefits &amp; Program Finder</title>
-    <updated>2026-12-29T00:00:00Z</updated>
-    <link href="https://ised-isde.canada.ca/site/innovation-canada/en" rel="alternate" />
-    <summary type="text">Innovation, Science and Economic Development Canada (ISED) hub connecting Canadian businesses to federal and provincial grants, loans, tax credits, wage subsidies, and regional innovation programs.</summary>
-  </entry>
-  <entry>
-    <id>https://deep.eyeeh.ca/collections/canada-legal-registries/corporate-business-registries/#corp-reg-sk-isc</id>
-    <title>[canada-legal-registries] Information Services Corporation (ISC) — Saskatchewan Corporate Registry</title>
-    <updated>2026-12-29T00:00:00Z</updated>
-    <link href="https://www.isc.ca/" rel="alternate" />
-    <summary type="text">Official Saskatchewan registry operator delivering the Saskatchewan Corporate Registry, land titles, and personal property registry services on behalf of the Government of Saskatchewan.</summary>
-  </entry>
-  <entry>
-    <id>https://deep.eyeeh.ca/collections/canada-digital-infrastructure/power-grids-satellites-policy/#atlas-res-ised-sms-search</id>
-    <title>[canada-digital-infrastructure] ISED Spectrum Management System (SMS) Data Search</title>
-    <updated>2026-12-29T00:00:00Z</updated>
-    <link href="https://ised-isde.canada.ca/site/spectrum-management-system/en/search-sms-data" rel="alternate" />
-    <summary type="text">Official ISED Canada search interface for Spectrum Management System (SMS) radio-frequency licence assignments, station locations, technical parameters, and telecommunications infrastructure records across Canada.</summary>
-  </entry>
-  <entry>
-    <id>https://deep.eyeeh.ca/collections/canada-govdata-portals/legislation-parliament-open-data/#govdata-portal-ca-ourcommons</id>
-    <title>[canada-govdata-portals] House of Commons of Canada — Open Data &amp; Parliamentary Records</title>
-    <updated>2026-12-29T00:00:00Z</updated>
-    <link href="https://www.ourcommons.ca/en" rel="alternate" />
-    <summary type="text">Official website of the House of Commons of Canada providing parliamentary proceedings, Hansard debates, committee evidence, recorded votes, Members of Parliament directories, and downloadable structured datasets.</summary>
-  </entry>
-  <entry>
-    <id>https://deep.eyeeh.ca/collections/canada-legal-registries/corporate-business-registries/#corp-reg-nt-reg</id>
-    <title>[canada-legal-registries] GNWT Corporate Registries</title>
-    <updated>2026-12-29T00:00:00Z</updated>
-    <link href="https://gnwt.ca/business-and-economy/business-licences-taxes-and-regulations/business-names-and-partnerships/corporate-registries-and-registry-search" rel="alternate" />
-    <summary type="text">Northwest Territories corporate registry operated by Department of Justice, Government of the Northwest Territories. Verifies: Territorial and extra-territorial corporations, business names, societies, and cooperative associations.</summary>
-  </entry>
-  <entry>
-    <id>https://deep.eyeeh.ca/collections/nwt-open-deep/environment-climate-permafrost/#gnwt-climate-change-archive</id>
-    <title>[nwt-open-deep] GNWT Climate Change Legacy Portal (ECC)</title>
-    <updated>2026-12-29T00:00:00Z</updated>
-    <link href="https://climatelibrary.ecc.gov.nt.ca/" rel="alternate" />
-    <summary type="text">NWT Climate Change Library preserving climate change impact documentation, research, and the NWT Climate Change Strategic Framework following retirement of the legacy ECC web subsite.</summary>
-  </entry>
-  <entry>
-    <id>https://deep.eyeeh.ca/collections/canada-legal-registries/sector-regulatory-registers/#entity-src-donnees-qc-rena</id>
-    <title>[canada-legal-registries] Données Québec — Registre des entreprises non admissibles aux contrats publics (RENA)</title>
-    <updated>2026-12-29T00:00:00Z</updated>
-    <link href="https://www.donneesquebec.ca/recherche/dataset/registre-des-entreprises-non-admissibles-aux-contrats-publics-rena" rel="alternate" />
-    <summary type="text">Open-data dataset on Données Québec publishing Québec's Register of Enterprises Ineligible for Public Contracts (RENA), listing firms barred from provincial and municipal public procurement.</summary>
-  </entry>
-  <entry>
-    <id>https://deep.eyeeh.ca/collections/canada-digital-infrastructure/datacentre-cloud-directories/#atlas-res-datacenters-com</id>
-    <title>[canada-digital-infrastructure] Datacenters.com — Canada</title>
-    <updated>2026-12-29T00:00:00Z</updated>
-    <link href="https://www.datacenters.com/locations/canada" rel="alternate" />
-    <summary type="text">Commercial marketplace and technical spec comparisons for Canadian colocation and interconnection facilities.</summary>
-  </entry>
-  <entry>
-    <id>https://deep.eyeeh.ca/collections/canada-digital-infrastructure/datacentre-cloud-directories/#atlas-res-dcm-ca</id>
-    <title>[canada-digital-infrastructure] Data Center Map — Canada</title>
-    <updated>2026-12-29T00:00:00Z</updated>
-    <link href="https://www.datacentermap.com/canada/" rel="alternate" />
-    <summary type="text">Comprehensive crowdsourced directory of Canadian colocation, carrier hotel, and enterprise data centres by province and city.</summary>
-  </entry>
-  <entry>
-    <id>https://deep.eyeeh.ca/collections/canada-legal-registries/corporate-business-registries/#corp-reg-ca-federal</id>
-    <title>[canada-legal-registries] Corporations Canada</title>
-    <updated>2026-12-29T00:00:00Z</updated>
-    <link href="https://ised-isde.canada.ca/site/corporations-canada/en" rel="alternate" />
-    <summary type="text">Federal corporate registry operated by Innovation, Science and Economic Development Canada (ISED). Administers incorporations, filings, and public corporation searches under the Canada Business Corporations Act (CBCA), Canada Not-for-profit Corporations Act, and Canada Cooperatives Act.</summary>
-  </entry>
-  <entry>
-    <id>https://deep.eyeeh.ca/collections/canada-legal-registries/corporate-business-registries/#corp-reg-pe-reg</id>
-    <title>[canada-legal-registries] Corporate and Business Names Registry</title>
-    <updated>2026-12-29T00:00:00Z</updated>
-    <link href="https://www.princeedwardisland.ca/en/topic/corporate-and-business-names-registry" rel="alternate" />
-    <summary type="text">Prince Edward Island corporate registry operated by Government of Prince Edward Island. Verifies: Registered business names, PEI corporations, partnerships, and active status.</summary>
-  </entry>
-  <entry>
-    <id>https://deep.eyeeh.ca/collections/canada-legal-registries/sector-regulatory-registers/#sector-reg-csa-nrs</id>
-    <title>[canada-legal-registries] Canadian Securities Administrators (CSA)</title>
-    <updated>2026-12-29T00:00:00Z</updated>
-    <link href="https://www.securities-administrators.ca/" rel="alternate" />
-    <summary type="text">Umbrella council of Canada's provincial and territorial securities regulators coordinating capital-markets rules, national registration search links, disciplined persons lists, and investor protection notices.</summary>
-  </entry>
-  <entry>
-    <id>https://deep.eyeeh.ca/collections/canada-public-funding/federal-grants-tax-credits/#funding-fed-cannor</id>
-    <title>[canada-public-funding] CanNor (YT, NT &amp; NU RDA)</title>
-    <updated>2026-12-29T00:00:00Z</updated>
-    <link href="https://www.canada.ca/en/northern-economic-development.html" rel="alternate" />
-    <summary type="text">Canadian Northern Economic Development Agency (CanNor): Federal regional development agency delivering business development, community diversification, and IDEANorth contributions across Yukon, the Northwest Territories, and Nunavut.</summary>
-  </entry>
-  <entry>
-    <id>https://deep.eyeeh.ca/collections/canada-public-funding/federal-grants-tax-credits/#funding-fed-cedq</id>
-    <title>[canada-public-funding] CED-Q / DEC (Québec RDA)</title>
-    <updated>2026-12-29T00:00:00Z</updated>
-    <link href="https://www.canada.ca/en/economic-development-quebec-regions.html" rel="alternate" />
-    <summary type="text">Canada Economic Development for Quebec Regions (Repayable / Non-Repayable Contribution, CAD 50K–CAD 5M+ CAD (REGI / RAII streams)): Federal RDA supporting productivity, digital transition, clean growth, and AI adoption across Québec.</summary>
-  </entry>
-  <entry>
-    <id>https://deep.eyeeh.ca/collections/canada-legal-registries/sector-regulatory-registers/#entity-src-boc-rpaa</id>
-    <title>[canada-legal-registries] Bank of Canada RPAA Payment Service Providers Registry</title>
-    <updated>2026-12-29T00:00:00Z</updated>
-    <link href="https://www.bankofcanada.ca/core-functions/retail-payments-supervision/psp-registry/" rel="alternate" />
-    <summary type="text">Bank of Canada public registry of payment service providers (PSPs) registered under the Retail Payment Activities Act (RPAA). Used as an entity registry and enrichment source in EyeEh Entity Impact Intelligence.</summary>
-  </entry>
-  <entry>
-    <id>https://deep.eyeeh.ca/collections/canada-legal-registries/corporate-business-registries/#corp-reg-ab-alberta</id>
-    <title>[canada-legal-registries] Alberta Corporate Registry — Find Corporation Details</title>
-    <updated>2026-12-29T00:00:00Z</updated>
-    <link href="https://www.alberta.ca/find-corporation-details" rel="alternate" />
-    <summary type="text">Government of Alberta portal explaining how to obtain official corporate registry searches, certified current searches, and corporation profile records for Alberta corporations, non-profits, partnerships, and trade names.</summary>
-  </entry>
-  <entry>
-    <id>https://deep.eyeeh.ca/collections/canada-open-education/open-publishing-journals/#erudit-scholarly-platform</id>
-    <title>[canada-open-education] Érudit</title>
-    <updated>2026-12-28T00:00:00Z</updated>
-    <link href="https://www.erudit.org/en/" rel="alternate" />
-    <summary type="text">Non-profit inter-university consortium platform (UdeM, ULaval, UQAM) providing digital dissemination and open-access hosting for Canadian social sciences and humanities journals, books, theses, and proceedings.</summary>
-  </entry>
-  <entry>
-    <id>https://deep.eyeeh.ca/collections/toronto-3d/simulations/#yonge-tomorrow-aimsun-model</id>
-    <title>[toronto-3d] yongeTOmorrow EA — Aimsun Next Corridor Traffic Model (incl. King St EA)</title>
-    <updated>2026-12-28T00:00:00Z</updated>
-    <link href="https://www.toronto.ca/wp-content/uploads/2021/11/988e-yonge-tomorrow-esr-appendix-n-traffic-model-round2.pdf" rel="alternate" />
-    <summary type="text">City of Toronto / Steer Aimsun Next traffic microsimulation technical reports supporting the yongeTOmorrow Environmental Assessment (Queen to College), built upon the calibrated October 2017 King Street EA Study Aimsun Next AM-peak model.</summary>
-  </entry>
-  <entry>
-    <id>https://deep.eyeeh.ca/collections/manitoba-winnipeg-3d/culture-community-media/#wpg-weatherchan</id>
-    <title>[manitoba-winnipeg-3d] wpg-weatherchan — 1990s Winnipeg Cable Weather Channel</title>
-    <updated>2026-12-28T00:00:00Z</updated>
-    <link href="https://github.com/probnot/wpg-weatherchan" rel="alternate" />
-    <summary type="text">Open-source Python recreation of the classic retro Winnipeg cable television weather channel broadcast into the 1990s.</summary>
-  </entry>
-  <entry>
-    <id>https://deep.eyeeh.ca/collections/canada-open-education/institutional-repositories/#ruor-uottawa</id>
-    <title>[canada-open-education] uO Research / RUOR (University of Ottawa)</title>
-    <updated>2026-12-28T00:00:00Z</updated>
-    <link href="https://ruor.uottawa.ca/" rel="alternate" />
-    <summary type="text">Bilingual institutional repository of the University of Ottawa preserving and providing open access to theses, dissertations, faculty publications, and open-access books.</summary>
-  </entry>
-  <entry>
-    <id>https://deep.eyeeh.ca/collections/toronto-3d/underground-indoor-transit/#ttc-mcp-server</id>
-    <title>[toronto-3d] ttc-mcp — TTC Model Context Protocol Server</title>
-    <updated>2026-12-28T00:00:00Z</updated>
-    <link href="https://github.com/EmilSoleymani/ttc-mcp" rel="alternate" />
-    <summary type="text">Open-source TypeScript Model Context Protocol (MCP) server exposing TTC subway, streetcar, and bus schedules, live vehicle positions, and trip planning from official open feeds.</summary>
-  </entry>
-  <entry>
-    <id>https://deep.eyeeh.ca/collections/toronto-3d/official-open-data/#toronto-streets-layer-osm</id>
-    <title>[toronto-3d] toronto-streets-layer — TCL Tile Pipeline</title>
-    <updated>2026-12-28T00:00:00Z</updated>
-    <link href="https://github.com/toronto-maps/toronto-streets-layer" rel="alternate" />
-    <summary type="text">Open-source Python pipeline converting the City of Toronto Centreline (TCL) dataset into labelled map-tile layers for OpenStreetMap editors (iD and JOSM).</summary>
-  </entry>
-  <entry>
-    <id>https://deep.eyeeh.ca/collections/toronto-3d/games-virtual-worlds/#dwhiffing-toronto-drive</id>
-    <title>[toronto-3d] toronto-drive (Unfinished Toronto 3D Prototype)</title>
-    <updated>2026-12-28T00:00:00Z</updated>
-    <link href="https://github.com/dwhiffing/unfinished-toronto-3d" rel="alternate" />
-    <summary type="text">Experimental browser driving game prototype set in 3D Toronto built with React Three Fiber, Koota state management, Vite, and TypeScript.</summary>
-  </entry>
-  <entry>
-    <id>https://deep.eyeeh.ca/collections/canada-environment-wildlife/hydrology-water-quality/#tidyhydat-r-package</id>
-    <title>[canada-environment-wildlife] tidyhydat — R Package for Water Survey of Canada Data</title>
-    <updated>2026-12-28T00:00:00Z</updated>
-    <link href="https://github.com/ropensci/tidyhydat" rel="alternate" />
-    <summary type="text">rOpenSci R package providing clean functions to download, query, and tidy real-time and historical Canadian hydrometric data directly from the Water Survey of Canada HYDAT database.</summary>
-  </entry>
-  <entry>
-    <id>https://deep.eyeeh.ca/collections/toronto-3d/games-virtual-worlds/#rfactor2-ctmp-mosport-lidar</id>
-    <title>[toronto-3d] rFactor 2 — Canadian Tire Motorsport Park (Mosport GP, LiDAR)</title>
-    <updated>2026-12-28T00:00:00Z</updated>
-    <link href="https://steamcommunity.com/workshop/filedetails/?id=1885152462" rel="alternate" />
-    <summary type="text">Steam Workshop conversion of John Ramos's high-resolution aerial-LiDAR Grand Prix circuit model of Canadian Tire Motorsport Park (Mosport) for rFactor 2.</summary>
-  </entry>
-  <entry>
-    <id>https://deep.eyeeh.ca/collections/quebec-montreal-3d/lidar-photogrammetry/#quebec-lidar-3d-forest</id>
-    <title>[quebec-montreal-3d] quebec-lidar-3d — Southern Québec 3D Forest Structure Pipeline</title>
-    <updated>2026-12-28T00:00:00Z</updated>
-    <link href="https://github.com/tofunori/quebec-lidar-3d" rel="alternate" />
-    <summary type="text">HPC/cloud pipeline computing 3D topography, vertical forest structure metrics, and WebGL point-cloud scenes from open Québec LiDAR for pilot zones in Parc national de la Mauricie (132 km²) and Chibougamau (289 km²).</summary>
-  </entry>
-  <entry>
-    <id>https://deep.eyeeh.ca/collections/canada-civic-tech-oss/open-gov-oss-tools/#pypostalcode</id>
-    <title>[canada-civic-tech-oss] pypostalcode — Canadian Postal Code Lookup</title>
-    <updated>2026-12-28T00:00:00Z</updated>
-    <link href="https://github.com/inkjet/pypostalcode" rel="alternate" />
-    <summary type="text">Lightweight MIT-licensed Python library supporting Canadian postal-code lookup and radius-based geographic queries for civic-tech mapping and open-data tooling.</summary>
-  </entry>
-  <entry>
-    <id>https://deep.eyeeh.ca/collections/pei-open-deep/academic-community-tools/#pei-schools-map</id>
-    <title>[pei-open-deep] pei-schools (Map of Schools on PEI)</title>
-    <updated>2026-12-28T00:00:00Z</updated>
-    <link href="https://github.com/reinvented/pei-schools" rel="alternate" />
-    <summary type="text">Open-source repository hosting mapping resources for schools across Prince Edward Island.</summary>
-  </entry>
-  <entry>
-    <id>https://deep.eyeeh.ca/collections/pei-open-deep/academic-community-tools/#pei-gis-grabber</id>
-    <title>[pei-open-deep] pei-gis-grabber (PEI Open GIS Downloader)</title>
-    <updated>2026-12-28T00:00:00Z</updated>
-    <link href="https://github.com/reinvented/pei-gis-grabber" rel="alternate" />
-    <summary type="text">Open-source PHP utility designed to automatically download free GIS datasets published for Prince Edward Island.</summary>
-  </entry>
-  <entry>
-    <id>https://deep.eyeeh.ca/collections/pei-open-deep/academic-community-tools/#pei-energy-monitor</id>
-    <title>[pei-open-deep] pei-energy (PEI Energy Generation &amp; Demand Code)</title>
-    <updated>2026-12-28T00:00:00Z</updated>
-    <link href="https://github.com/reinvented/pei-energy" rel="alternate" />
-    <summary type="text">Open-source PHP code repository for monitoring and distributing electricity generation and demand data for Prince Edward Island.</summary>
-  </entry>
-  <entry>
-    <id>https://deep.eyeeh.ca/collections/toronto-3d/official-open-data/#opendatatoronto-r-package</id>
-    <title>[toronto-3d] opendatatoronto — R Client for Toronto Open Data</title>
-    <updated>2026-12-28T00:00:00Z</updated>
-    <link href="https://github.com/sharlagelfand/opendatatoronto" rel="alternate" />
-    <summary type="text">Open-source R package offering programmatic discovery and download of datasets from the City of Toronto Open Data Portal for reproducible spatial and civic analysis.</summary>
-  </entry>
-  <entry>
-    <id>https://deep.eyeeh.ca/collections/toronto-3d/digital-twins/#mygta-transit-map-3d</id>
-    <title>[toronto-3d] myGTA.ca Live Transit Map (3D Mode)</title>
-    <updated>2026-12-28T00:00:00Z</updated>
-    <link href="https://mygta.ca/transit/map" rel="alternate" />
-    <summary type="text">Regional GTA live Mapbox transit map covering TTC, YRT/Viva, MiWay, Brampton Transit, and Durham Region Transit buses and streetcars, subway lines, elevator outages, service alerts, road closures, and highway events, with an explicit "Show in 3D" toggle.</summary>
-  </entry>
-  <entry>
-    <id>https://deep.eyeeh.ca/collections/quebec-montreal-3d/lidar-photogrammetry/#mtl-roofs-lod2-benchmark</id>
-    <title>[quebec-montreal-3d] mtl-roofs — LOD2 Roof Reconstruction Benchmark for Montréal</title>
-    <updated>2026-12-28T00:00:00Z</updated>
-    <link href="https://grigorybaluev.github.io/mtl-roofs/" rel="alternate" />
-    <summary type="text">Reconstructs LOD2 building roofs across Montréal from 2015 aerial LiDAR and building footprints, then scores every reconstructed roof (vertical RMSE, plane orientation, coverage) against the city's 2016 LOD2 CityGML model.</summary>
-  </entry>
-  <entry>
-    <id>https://deep.eyeeh.ca/collections/quebec-montreal-3d/lidar-photogrammetry/#rlidar-lidr-ulaval</id>
-    <title>[quebec-montreal-3d] lidR — Airborne LiDAR Analysis Package (ULaval)</title>
-    <updated>2026-12-28T00:00:00Z</updated>
-    <link href="https://github.com/r-lidar/lidR" rel="alternate" />
-    <summary type="text">Open-source R package originating from forestry geomatics research at Université Laval for reading, classifying, normalizing, and visualizing airborne LiDAR point clouds.</summary>
-  </entry>
-  <entry>
-    <id>https://deep.eyeeh.ca/collections/canada-indigenous-languages/dictionaries-tools/#itwewina-plains-cree</id>
-    <title>[canada-indigenous-languages] itwêwina Plains Cree Intelligent Dictionary</title>
-    <updated>2026-12-28T00:00:00Z</updated>
-    <link href="https://itwewina.altlab.app/" rel="alternate" />
-    <summary type="text">Morphologically aware Plains Cree (nēhiyawēwin / ᓀᐦᐃᔭᐍᐏᐣ) online dictionary developed by the Alberta Language Technology Lab with Indigenous language keepers, supporting inflected word analysis, full paradigms, and syllabics.</summary>
-  </entry>
-  <entry>
-    <id>https://deep.eyeeh.ca/collections/toronto-3d/games-virtual-worlds/#iracing-ctmp-mosport</id>
-    <title>[toronto-3d] iRacing — Canadian Tire Motorsport Park (Mosport)</title>
-    <updated>2026-12-28T00:00:00Z</updated>
-    <link href="https://www.iracing.com/tracks/canadian-tire-motorsport-park/" rel="alternate" />
-    <summary type="text">Official commercial sim-racing digital recreation of Canadian Tire Motorsport Park's 2.459-mile, 10-turn Grand Prix road course east of Toronto for iRacing, used in Porsche Esports Supercup and eNASCAR events.</summary>
-  </entry>
-  <entry>
-    <id>https://deep.eyeeh.ca/collections/canada-open-science-health/biodiversity-agriculture-forestry/#inaturalist-canada</id>
-    <title>[canada-open-science-health] iNaturalist.ca</title>
-    <updated>2026-12-28T00:00:00Z</updated>
-    <link href="https://www.inaturalist.ca/" rel="alternate" />
-    <summary type="text">Canadian citizen-science biodiversity observation platform operated in partnership with the Canadian Wildlife Federation, NatureServe Canada, Parks Canada, and the Royal Ontario Museum.</summary>
+    <link href="https://www.pcl.com/us/en/insights/leveraging-advanced-construction-technology-to-better-serve-clients" rel="alternate" />
+    <summary type="text">Field robotics and BIM reality-capture pilots published by PCL Construction in Toronto and the GTA, including early HP SitePrint robotic BIM layout at George Brown College's Limberlost Place (Waterfront) and Boston Dynamics Spot + Intel laser scanning on a large GTA commercial tower.</summary>
   </entry>
 </feed>

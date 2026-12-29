@@ -15,7 +15,7 @@ coverage:
     Mississauga / GTA.
 access: paid-commercial
 status: static-snapshot
-last_verified: '2026-12-28'
+last_verified: '2026-12-29'
 verification:
   method: fetched-page
   confidence: high
@@ -44,3 +44,11 @@ tags:
 notes: Supports long-term maintenance planning, safety inspections, repair quantity
   estimation, and Pavement Condition Index (PCI) calculations. Internal GTAA dataset;
   vendor-published case study.
+pricing:
+  model: project-internal
+  summary: "Commissioned runway inspection and 3D modeling delivery by Niricson for GTAA at Toronto Pearson; not offered as a publicly priced dataset or standalone SKU."
+  currency: unspecified
+terms:
+  summary: "Client-specific GTAA airfield condition dataset and AUTOSPEX deliverable; no public licensing or redistribution rights are published."
+  commercial_use: project-only
+  redistribution: prohibited

@@ -196,7 +196,7 @@
         "halifax",
         "nova-scotia"
       ],
-      "last_verified": "2026-12-28",
+      "last_verified": "2026-12-29",
       "verification": {
         "method": "fetched-page",
         "confidence": "high"
@@ -205,6 +205,19 @@
         "discovered_via": "web-search",
         "added_by": "antigravity-agent",
         "added_date": "2026-12-28"
+      },
+      "pricing": {
+        "model": "ticket-admission",
+        "summary": "General admission (HST incl.): CAD$15 adult, $13 senior (65+)/youth (7–17), or $28 Annual Access Pass. USD bills accepted at par.",
+        "currency": "CAD",
+        "free_tier": "Children under 7, Indigenous Peoples, and registered NS residents under 25 free; BMO Free Access Thursday Nights 5–9 pm and Heritage Day free.",
+        "pricing_url": "https://agns.ca/visit/plan-your-visit/"
+      },
+      "terms": {
+        "summary": "Passes and memberships are non-refundable and non-transferable; registered program cancellations require 14 days notice ($20 fee). Non-flash personal photography is permitted in most galleries unless posted; commercial use and artwork reproductions require permission.",
+        "commercial_use": "restricted",
+        "redistribution": "restricted",
+        "terms_url": "https://agns.ca/policies/"
       },
       "collection": "nova-scotia-halifax-3d",
       "collection_name": "Nova Scotia & Halifax 3D & Open Data Index",
@@ -373,7 +386,7 @@
         "halifax",
         "heritage"
       ],
-      "last_verified": "2026-12-28",
+      "last_verified": "2026-12-29",
       "verification": {
         "method": "fetched-page",
         "confidence": "high"
@@ -382,6 +395,19 @@
         "discovered_via": "web-search",
         "added_by": "antigravity-agent",
         "added_date": "2026-12-28"
+      },
+      "pricing": {
+        "model": "ticket-admission",
+        "summary": "General admission (tax incl.): CAD$19.00 adult, $15.00 senior (60+), $13.00 student (ID) or group rate; scavenger hunt $2.00. Archival digital image repro: $25 reference, $75 commercial; first 30 min research free then $15/30 min.",
+        "currency": "CAD",
+        "free_tier": "Children and youth under 25 (excl. group tours), Indigenous Peoples, and one disability attendant free year-round; free for everyone on Canada Day (July 1). Online archives free.",
+        "pricing_url": "https://pier21.ca/visit/hours-and-admission-prices"
+      },
+      "terms": {
+        "summary": "Published fee schedule governs collection use: unrestricted public-domain items incur no commercial fee (admin/copy fees apply); non-public-domain commercial digital image licence is CAD$75 (8x10, 300 dpi), noncommercial adds no extra fee. Donor/ethical restrictions apply.",
+        "commercial_use": "paid-license-required",
+        "redistribution": "varies-by-item",
+        "terms_url": "https://pier21.ca/collections/reproductions-use-and-loans"
       },
       "collection": "nova-scotia-halifax-3d",
       "collection_name": "Nova Scotia & Halifax 3D & Open Data Index",
@@ -902,7 +928,7 @@
         "klondike",
         "yukon"
       ],
-      "last_verified": "2026-12-28",
+      "last_verified": "2026-12-29",
       "verification": {
         "method": "fetched-page",
         "confidence": "high"
@@ -911,6 +937,19 @@
         "discovered_via": "web-search",
         "added_by": "antigravity-agent",
         "added_date": "2026-12-28"
+      },
+      "pricing": {
+        "model": "ticket-admission",
+        "summary": "General museum admission: CAD$10 adult, $8 senior/student. Open daily 9 am–5 pm in summer; Mon–Fri 9 am–5 pm mid-September to mid-May. Archival staff digitization/reproduction services priced per item (e.g. $5–$10).",
+        "currency": "CAD",
+        "free_tier": "Children under 12 free; community self-serve multimedia digitization equipment is free to use (bring storage). Online archival photo catalog browsable free.",
+        "pricing_url": "https://dawsonmuseum.ca/pages/visit"
+      },
+      "terms": {
+        "summary": "Reference library accessible during regular museum hours; original archival materials require an appointment with the archivist. Some historical photographs carry legacy copyright notices; confirm reproduction and publication rights with museum staff.",
+        "commercial_use": "varies-by-item",
+        "redistribution": "varies-by-item",
+        "terms_url": "https://dawsonmuseum.ca/pages/archives"
       },
       "collection": "yukon-open-deep",
       "collection_name": "Yukon Open Geospatial & Heritage Index",
@@ -2103,7 +2142,7 @@
         "heritage",
         "new-brunswick"
       ],
-      "last_verified": "2026-12-28",
+      "last_verified": "2026-12-29",
       "verification": {
         "method": "fetched-page",
         "confidence": "high"
@@ -2112,6 +2151,19 @@
         "discovered_via": "web-search",
         "added_by": "antigravity-agent",
         "added_date": "2026-12-28"
+      },
+      "pricing": {
+        "model": "ticket-admission",
+        "summary": "2026 seasonal general admission (tax incl.): CAD$19.55 adult (19–64), $16.62 senior (65+)/youth (6–18), $60.00 family (2 adults + children 18 and under); online booking fees may apply. Seasonal (June to mid-October; special winter events).",
+        "currency": "CAD",
+        "free_tier": "Children 5 and under, Indigenous Peoples (with valid ID/Chief letter), and Canadian military veterans/serving members (with ID) receive free general admission.",
+        "pricing_url": "https://kingslanding.nb.ca/hours-and-prices/"
+      },
+      "terms": {
+        "summary": "Free Indigenous admission covers general site entry only (excludes programs, food, and special events). Only documented service animals permitted on grounds. Kings Landing does not publish commercial photography or archival reproduction terms online.",
+        "commercial_use": "unknown",
+        "redistribution": "unknown",
+        "terms_url": "https://kingslanding.nb.ca/indigenous/"
       },
       "collection": "new-brunswick-open-deep",
       "collection_name": "New Brunswick Open & Geospatial Index",
@@ -2328,7 +2380,7 @@
         "whitehorse",
         "yukon"
       ],
-      "last_verified": "2026-12-28",
+      "last_verified": "2026-12-29",
       "verification": {
         "method": "fetched-page",
         "confidence": "high"
@@ -2337,6 +2389,18 @@
         "discovered_via": "web-search",
         "added_by": "antigravity-agent",
         "added_date": "2026-12-28"
+      },
+      "pricing": {
+        "model": "ticket-admission",
+        "summary": "MacBride Downtown (incl. Roundhouse Engine 51 tour): CAD$12 adult, $11 senior (65+)/student/youth (13+). Separate seasonal sites: Copperbelt Mining Museum $5 adult / $4 senior/youth / $15 family; Waterfront Trolley $3 all ages.",
+        "currency": "CAD",
+        "free_tier": "Children under 12 (with paying adult; excl. schools/camps) and MacBride Museum members receive free admission (free Trolley rides for members).",
+        "pricing_url": "https://macbridemuseum.com/visit/hours"
+      },
+      "terms": {
+        "summary": "Downtown museum open year-round (seasonal hours apply); Copperbelt Mining Museum and Waterfront Trolley operate seasonally. No public photography or archival reproduction licensing terms are published online; contact frontdesk@macbridemuseum.com.",
+        "commercial_use": "unknown",
+        "redistribution": "unknown"
       },
       "collection": "yukon-open-deep",
       "collection_name": "Yukon Open Geospatial & Heritage Index",
@@ -2580,7 +2644,7 @@
         "heritage",
         "harbour"
       ],
-      "last_verified": "2026-12-28",
+      "last_verified": "2026-12-29",
       "verification": {
         "method": "fetched-page",
         "confidence": "high"
@@ -2589,6 +2653,19 @@
         "discovered_via": "web-search",
         "added_by": "antigravity-agent",
         "added_date": "2026-12-28"
+      },
+      "pricing": {
+        "model": "ticket-admission",
+        "summary": "Seasonal rates: May–Oct CAD$11 adult, $10 senior (65+), $6.50 youth (6–17), $27 family; Nov–Apr $5.15 adult, $4.35 senior, $3 youth, $11.90 family. Annual pass $24.30 adult / $42.15 family (NS Museum pass $46.45 / $91.85). CSS Acadia closed 2026 season.",
+        "currency": "CAD",
+        "free_tier": "Children 5 and under, Indigenous Peoples, accessibility support persons, and CMA/ICOM/ICMM/CAMM members free; free Tuesdays 4–8 pm. Online collection browsing free.",
+        "pricing_url": "https://maritimemuseum.novascotia.ca/visit"
+      },
+      "terms": {
+        "summary": "Website and collections are governed by Government of Nova Scotia Terms of Use; CAA/AAA/CAF/CF One ($1 off) and student ($0.50 off) discounts require valid ID. Archival photo and artifact reproductions require staff clearance and copyright compliance.",
+        "commercial_use": "varies-by-item",
+        "redistribution": "varies-by-item",
+        "terms_url": "https://www.novascotia.ca/terms"
       },
       "collection": "nova-scotia-halifax-3d",
       "collection_name": "Nova Scotia & Halifax 3D & Open Data Index",
@@ -3984,7 +4061,7 @@
         "st-johns",
         "heritage"
       ],
-      "last_verified": "2026-12-28",
+      "last_verified": "2026-12-29",
       "verification": {
         "method": "fetched-page",
         "confidence": "high"
@@ -3993,6 +4070,19 @@
         "discovered_via": "web-search",
         "added_by": "antigravity-agent",
         "added_date": "2026-12-28"
+      },
+      "pricing": {
+        "model": "ticket-admission",
+        "summary": "Gallery admission (HST incl.): CAD$13.80 adult (18+), $8.97 senior (60+)/student/Canadian military, $6.90 youth (6–17), $35.88 household (2 adults + up to 4 youth). Prices may change without notice.",
+        "currency": "CAD",
+        "free_tier": "Children 5 and under free; online Archives Search, Art Search, and military/vital statistics databases are free to browse. Periodic free youth promotions (e.g. Dec 27–30, 2026).",
+        "pricing_url": "https://therooms.ca/visitor-information/admission-fees"
+      },
+      "terms": {
+        "summary": "Onsite photography sessions (amateur and professional) require advance booking and pass (handheld only, no tripods, 30-min max; studio sittings prohibited). Online archives and collections are subject to visitor/copyright policies; reproduction requires clearance.",
+        "commercial_use": "restricted",
+        "redistribution": "varies-by-item",
+        "terms_url": "https://therooms.ca/visitor-information/photography"
       },
       "collection": "newfoundland-labrador-open-deep",
       "collection_name": "Newfoundland & Labrador Open & Marine Index",
@@ -4699,7 +4789,7 @@
         "museum",
         "new-brunswick"
       ],
-      "last_verified": "2026-12-28",
+      "last_verified": "2026-12-29",
       "verification": {
         "method": "fetched-page",
         "confidence": "high"
@@ -4708,6 +4798,18 @@
         "discovered_via": "web-search",
         "added_by": "antigravity-agent",
         "added_date": "2026-12-28"
+      },
+      "pricing": {
+        "model": "ticket-admission",
+        "summary": "Seasonal admission (15% HST incl.): CAD$25.56 adult (19+), $19.87 senior (65+), $18.75 student (5–18 or ID), $55.23 family (2 adults + children 18 and under); group 10% off (15+), school visits $5.30/student. On-site 25% NB resident discount (seasonal).",
+        "currency": "CAD",
+        "free_tier": "Children 4 and under free; admission ticket/bracelet allows a second visit during the same summer season. Seasonal Canada Strong Pass youth discounts on-site.",
+        "pricing_url": "https://villagehistoriqueacadien.com/en/rates/"
+      },
+      "terms": {
+        "summary": "Regular admission tickets remain valid for a return visit during the same summer season (keep bracelet intact); optional electric scooter ($35/day) and cart ($15/day) rentals. Commercial filming/photography and archival reproduction terms are not published online.",
+        "commercial_use": "unknown",
+        "redistribution": "unknown"
       },
       "collection": "new-brunswick-open-deep",
       "collection_name": "New Brunswick Open & Geospatial Index",
@@ -5037,7 +5139,7 @@
         "whitehorse",
         "yukon"
       ],
-      "last_verified": "2026-12-28",
+      "last_verified": "2026-12-29",
       "verification": {
         "method": "fetched-page",
         "confidence": "high"
@@ -5046,6 +5148,19 @@
         "discovered_via": "web-search",
         "added_by": "antigravity-agent",
         "added_date": "2026-12-28"
+      },
+      "pricing": {
+        "model": "ticket-admission",
+        "summary": "Regular admission: CAD$6.00 adult (18–64), $5.00 senior (65+), $4.00 student/child (4+) or group (8+). Combo pass with Yukon Transportation Museum $12.00; Annual Membership $25.00. Seasonal hours apply.",
+        "currency": "CAD",
+        "free_tier": "Toddlers 3 and under, Beringia members, and reciprocal Alliance of Natural History Museums of Canada members receive free general admission.",
+        "pricing_url": "https://beringia.com/visit/hours-admissions"
+      },
+      "terms": {
+        "summary": "Personal photography and videography permitted in galleries without flash; prohibited in theatre during films/presentations. Commercial photography/videography requires management approval. Site content copyright Government of Yukon, Dept. of Tourism and Culture.",
+        "commercial_use": "restricted",
+        "redistribution": "restricted",
+        "terms_url": "https://beringia.com/visit/visitor-policy"
       },
       "collection": "yukon-open-deep",
       "collection_name": "Yukon Open Geospatial & Heritage Index",

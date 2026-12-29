@@ -10,7 +10,7 @@ coverage:
   area_notes: Physically located at 11 Curity Ave, East York, Toronto; depicts central Ontario railway scenes (formerly housed at Union Station and 171 East Liberty St).
 access: in-person-ticketed
 status: active
-last_verified: '2026-12-28'
+last_verified: '2026-12-29'
 verification:
   method: fetched-page
   confidence: high
@@ -36,3 +36,12 @@ tags:
 - east-york
 - liberty-village
 notes: Rebuilt at roughly two-thirds the size of the original Liberty Village basement layout after its 2013 move. Check the club website for public show ticket/schedule dates; founder/club president David MacLean later helped initiate Little Canada (now Pocket Planet Canada).
+pricing:
+  model: ticket-admission
+  summary: "Public open-house shows (Dec, Feb, Family Day): recent published rates CAD$15.00 adult, $12.00 senior, $10.00 child (3–15), $45.00 family (max 5, up to 2 adults), at the door (cash/debit/credit). Verify current show dates."
+  currency: CAD
+  pricing_url: https://www.modelrailroadclub.com/
+terms:
+  summary: "Open-house tickets are purchased at the door with free on-site parking; venue is upstairs and not wheelchair accessible. No formal photography or reproduction licence terms are published on the club website."
+  commercial_use: unknown
+  redistribution: unknown

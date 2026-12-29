@@ -12,7 +12,7 @@ coverage:
   scope: global-with-toronto
 access: freemium
 status: active
-last_verified: '2026-12-28'
+last_verified: '2026-12-29'
 verification:
   method: fetched-page
   confidence: high
@@ -54,3 +54,14 @@ notes: Timed session tokens allow up to 3 hours of uncharged renderer tile reque
   per root tileset request. Google's $200 monthly credit ended Feb 28, 2025; EEA billing
   terms changed July 8, 2025. Visualization-only use (no offline export, caching,
   or ML feature extraction).
+pricing:
+  model: usage-based
+  summary: "Enterprise SKU C6E1-98B2-DBD0 bills per 1,000 root tileset requests: $6.00 (1K-100K), $5.10 (100K-500K), $4.20 (500K-1M), $3.30 (1M-5M), $2.40 (5M+). Timed session tokens cover renderer sub-tile requests up to 3 hours."
+  currency: USD
+  free_tier: "1,000 free root tileset requests per month (legacy $200 monthly credit ended Feb 28, 2025)."
+  pricing_url: https://developers.google.com/maps/billing-and-pricing/pricing
+terms:
+  summary: "Governed by Google Maps Platform Terms of Service and Map Tiles API Policies. Requires live streaming with visible Google attribution; offline caching, persistent storage, mesh export, scraping, and ML feature extraction are prohibited."
+  commercial_use: paid-license-required
+  redistribution: prohibited
+  terms_url: https://cloud.google.com/maps-platform/terms

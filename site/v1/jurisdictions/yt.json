@@ -197,7 +197,7 @@
         "klondike",
         "yukon"
       ],
-      "last_verified": "2026-12-28",
+      "last_verified": "2026-12-29",
       "verification": {
         "method": "fetched-page",
         "confidence": "high"
@@ -206,6 +206,19 @@
         "discovered_via": "web-search",
         "added_by": "antigravity-agent",
         "added_date": "2026-12-28"
+      },
+      "pricing": {
+        "model": "ticket-admission",
+        "summary": "General museum admission: CAD$10 adult, $8 senior/student. Open daily 9 am–5 pm in summer; Mon–Fri 9 am–5 pm mid-September to mid-May. Archival staff digitization/reproduction services priced per item (e.g. $5–$10).",
+        "currency": "CAD",
+        "free_tier": "Children under 12 free; community self-serve multimedia digitization equipment is free to use (bring storage). Online archival photo catalog browsable free.",
+        "pricing_url": "https://dawsonmuseum.ca/pages/visit"
+      },
+      "terms": {
+        "summary": "Reference library accessible during regular museum hours; original archival materials require an appointment with the archivist. Some historical photographs carry legacy copyright notices; confirm reproduction and publication rights with museum staff.",
+        "commercial_use": "varies-by-item",
+        "redistribution": "varies-by-item",
+        "terms_url": "https://dawsonmuseum.ca/pages/archives"
       },
       "collection": "yukon-open-deep",
       "collection_name": "Yukon Open Geospatial & Heritage Index",
@@ -554,7 +567,7 @@
         "whitehorse",
         "yukon"
       ],
-      "last_verified": "2026-12-28",
+      "last_verified": "2026-12-29",
       "verification": {
         "method": "fetched-page",
         "confidence": "high"
@@ -563,6 +576,18 @@
         "discovered_via": "web-search",
         "added_by": "antigravity-agent",
         "added_date": "2026-12-28"
+      },
+      "pricing": {
+        "model": "ticket-admission",
+        "summary": "MacBride Downtown (incl. Roundhouse Engine 51 tour): CAD$12 adult, $11 senior (65+)/student/youth (13+). Separate seasonal sites: Copperbelt Mining Museum $5 adult / $4 senior/youth / $15 family; Waterfront Trolley $3 all ages.",
+        "currency": "CAD",
+        "free_tier": "Children under 12 (with paying adult; excl. schools/camps) and MacBride Museum members receive free admission (free Trolley rides for members).",
+        "pricing_url": "https://macbridemuseum.com/visit/hours"
+      },
+      "terms": {
+        "summary": "Downtown museum open year-round (seasonal hours apply); Copperbelt Mining Museum and Waterfront Trolley operate seasonally. No public photography or archival reproduction licensing terms are published online; contact frontdesk@macbridemuseum.com.",
+        "commercial_use": "unknown",
+        "redistribution": "unknown"
       },
       "collection": "yukon-open-deep",
       "collection_name": "Yukon Open Geospatial & Heritage Index",
@@ -724,7 +749,7 @@
         "whitehorse",
         "yukon"
       ],
-      "last_verified": "2026-12-28",
+      "last_verified": "2026-12-29",
       "verification": {
         "method": "fetched-page",
         "confidence": "high"
@@ -733,6 +758,19 @@
         "discovered_via": "web-search",
         "added_by": "antigravity-agent",
         "added_date": "2026-12-28"
+      },
+      "pricing": {
+        "model": "ticket-admission",
+        "summary": "Regular admission: CAD$6.00 adult (18–64), $5.00 senior (65+), $4.00 student/child (4+) or group (8+). Combo pass with Yukon Transportation Museum $12.00; Annual Membership $25.00. Seasonal hours apply.",
+        "currency": "CAD",
+        "free_tier": "Toddlers 3 and under, Beringia members, and reciprocal Alliance of Natural History Museums of Canada members receive free general admission.",
+        "pricing_url": "https://beringia.com/visit/hours-admissions"
+      },
+      "terms": {
+        "summary": "Personal photography and videography permitted in galleries without flash; prohibited in theatre during films/presentations. Commercial photography/videography requires management approval. Site content copyright Government of Yukon, Dept. of Tourism and Culture.",
+        "commercial_use": "restricted",
+        "redistribution": "restricted",
+        "terms_url": "https://beringia.com/visit/visitor-policy"
       },
       "collection": "yukon-open-deep",
       "collection_name": "Yukon Open Geospatial & Heritage Index",
@@ -756,7 +794,7 @@
       },
       "access": "paid-commercial",
       "status": "active",
-      "last_verified": "2026-12-28",
+      "last_verified": "2026-12-29",
       "verification": {
         "method": "search-snippet",
         "confidence": "high",
@@ -775,6 +813,18 @@
         "yt-ca"
       ],
       "notes": "Request official corporate searches or certificates directly through Yukon Corporate Affairs.",
+      "pricing": {
+        "model": "fee-schedule",
+        "summary": "Yukon Corporate Affairs / YCOR fee schedule: basic guest lookup is free; profile/advanced searches are approx. CAD $20 ($10 business names/partnerships), Certificate of Status/Compliance $25, and priority service $100.",
+        "currency": "CAD",
+        "free_tier": "Basic guest search on Yukon Corporate Online Registry (YCOR) is free without an account."
+      },
+      "terms": {
+        "summary": "Official Yukon corporate records are governed by Government of Yukon disclaimer, copyright, and territorial corporate statutes; official certificates are ordered through Corporate Affairs or YCOR.",
+        "commercial_use": "restricted",
+        "redistribution": "restricted",
+        "terms_url": "https://yukon.ca/en/disclaimer"
+      },
       "collection": "canada-legal-registries",
       "collection_name": "Canadian Corporate Registries, Regulators & Legal Intelligence",
       "city": "",

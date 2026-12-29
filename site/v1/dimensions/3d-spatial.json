@@ -463,7 +463,7 @@
       },
       "access": "paid-commercial",
       "status": "active",
-      "last_verified": "2026-12-28",
+      "last_verified": "2026-12-29",
       "verification": {
         "method": "fetched-page",
         "confidence": "high",
@@ -495,6 +495,16 @@
         "architecture"
       ],
       "notes": "Autodesk Forma incorporates technology from the former Spacemaker platform (acquired by Autodesk in 2020). Commercial SaaS included with Autodesk AEC Collection; vendor-published customer story.",
+      "pricing": {
+        "model": "project-internal",
+        "summary": "Firm-internal project workflow case study (not sold standalone). Underlying Autodesk Forma Site Design is a commercial subscription starting around $59 USD/month billed annually ($85/month monthly, $700/year), or bundled in the AEC Collection.",
+        "currency": "unspecified"
+      },
+      "terms": {
+        "summary": "Published vendor customer story describing Scott Shields Architects' internal design projects; client models are private. Underlying Autodesk software is governed by Autodesk General Terms and Special Terms.",
+        "commercial_use": "project-only",
+        "redistribution": "prohibited"
+      },
       "collection": "toronto-3d",
       "collection_name": "Toronto 3D Index",
       "jurisdiction": "ON",
@@ -517,7 +527,7 @@
       },
       "access": "paid-commercial",
       "status": "active",
-      "last_verified": "2026-12-28",
+      "last_verified": "2026-12-29",
       "verification": {
         "method": "fetched-page",
         "confidence": "high",
@@ -554,6 +564,17 @@
         "digital-twin"
       ],
       "notes": "Used internally as Autodesk Tandem's primary proof-of-concept and live product demo before expanding to Boston, Birmingham (UK), and San Francisco offices. Links directly to O&M manuals, warranties, and Matterport 360 scans.",
+      "pricing": {
+        "model": "project-internal",
+        "summary": "Internal Autodesk Toronto office digital twin testbed (not sold as a dataset). Underlying Autodesk Tandem SaaS offers a free tier and a paid tier priced at $405 USD/month for up to 10,000 assets and 1B data points.",
+        "currency": "unspecified",
+        "free_tier": "Underlying Autodesk Tandem free tier covers up to 500 assets, 100M data points, 3 facilities, and unlimited users without paid add-ons."
+      },
+      "terms": {
+        "summary": "Internal corporate demonstration facility twin; telemetry and office BIM models are not publicly accessible or licensed. Underlying Tandem SaaS use is governed by Autodesk Terms of Use.",
+        "commercial_use": "project-only",
+        "redistribution": "prohibited"
+      },
       "collection": "toronto-3d",
       "collection_name": "Toronto 3D Index",
       "jurisdiction": "ON",
@@ -1072,7 +1093,7 @@
       },
       "access": "paid-commercial",
       "status": "static-snapshot",
-      "last_verified": "2026-12-28",
+      "last_verified": "2026-12-29",
       "verification": {
         "method": "fetched-page",
         "confidence": "high"
@@ -1102,6 +1123,16 @@
         "model-kit"
       ],
       "notes": "Stylized printable kit rather than surveyed replica; fits 256 × 256 mm beds without supports.",
+      "pricing": {
+        "model": "one-time",
+        "summary": "US$8.59 one-time digital download on Cults3D (observed Dec 2026) for 13 STL files (20 pieces).",
+        "currency": "USD"
+      },
+      "terms": {
+        "summary": "Cults3D Commercial Use (CULTS CU, No AI) license allows selling physical 3D prints with designer credit; sharing, reselling, or redistributing digital files and AI training use are prohibited.",
+        "commercial_use": "allowed",
+        "redistribution": "prohibited"
+      },
       "collection": "toronto-3d",
       "collection_name": "Toronto 3D Index",
       "jurisdiction": "ON",
@@ -1126,7 +1157,7 @@
       },
       "access": "freemium",
       "status": "active",
-      "last_verified": "2026-12-28",
+      "last_verified": "2026-12-29",
       "verification": {
         "method": "search-snippet",
         "confidence": "high",
@@ -1165,6 +1196,18 @@
         "mesh-model"
       ],
       "notes": "Quality varies by seller; individual cityscape listings are commonly derived from OSM/DEM data and marked non-3D-printable.",
+      "pricing": {
+        "model": "freemium-tiered",
+        "summary": "Marketplace mixing free downloads and seller-set one-time USD prices (sample Toronto cityscape listings range from US$5 to US$95).",
+        "currency": "USD",
+        "free_tier": "Free account and selected free Toronto 3D models alongside paid listings."
+      },
+      "terms": {
+        "summary": "Governed per listing by CGTrader Royalty-Free (commercial use inside incorporated products; no standalone resale/redistribution), Editorial (non-commercial only), No-AI variants, or custom seller licenses.",
+        "commercial_use": "varies-by-item",
+        "redistribution": "prohibited",
+        "terms_url": "https://www.cgtrader.com/pages/terms-and-conditions"
+      },
       "collection": "toronto-3d",
       "collection_name": "Toronto 3D Index",
       "jurisdiction": "ON",
@@ -1914,7 +1957,7 @@
       },
       "access": "freemium",
       "status": "active",
-      "last_verified": "2026-12-28",
+      "last_verified": "2026-12-29",
       "verification": {
         "method": "search-snippet",
         "confidence": "medium"
@@ -1940,6 +1983,17 @@
         "thangs",
         "reddit"
       ],
+      "pricing": {
+        "model": "freemium-tiered",
+        "summary": "Free small-edition downtown Toronto STL on Thangs, with larger or expanded versions offered separately by creator jcav258 (Thangs memberships typically start at US$2+/month).",
+        "currency": "USD",
+        "free_tier": "Free download of the small-edition Toronto STL model via Thangs."
+      },
+      "terms": {
+        "summary": "Governed by Thangs Terms and Conditions and creator-specific license terms attached to the model or membership tier; verify commercial print permissions directly on the Thangs listing.",
+        "commercial_use": "unknown",
+        "redistribution": "restricted"
+      },
       "collection": "toronto-3d",
       "collection_name": "Toronto 3D Index",
       "jurisdiction": "ON",
@@ -2235,7 +2289,7 @@
       },
       "access": "paid-commercial",
       "status": "active",
-      "last_verified": "2026-12-28",
+      "last_verified": "2026-12-29",
       "verification": {
         "method": "fetched-page",
         "confidence": "high",
@@ -2263,6 +2317,17 @@
         "commercial"
       ],
       "notes": "Included because Ecopia AI is Toronto-based and Vantor (formerly Maxar) maintains Canadian trademark filings and global satellite 3D coverage; verify Toronto-specific vintage and delivery format directly with vendor.",
+      "pricing": {
+        "model": "enterprise-quote",
+        "summary": "Global 3D vector land cover dataset licensed commercially by custom quote based on geographic extent, layers, and delivery terms; no public list price is published.",
+        "currency": "unspecified"
+      },
+      "terms": {
+        "summary": "Governed by Ecopia Standard Internal Use EULA (non-exclusive, non-transferable internal business license; public derivatives limited to view-only non-downloadable display unless separately licensed).",
+        "commercial_use": "paid-license-required",
+        "redistribution": "prohibited",
+        "terms_url": "https://www.ecopiatech.com/eula"
+      },
       "collection": "toronto-3d",
       "collection_name": "Toronto 3D Index",
       "jurisdiction": "ON",
@@ -2286,7 +2351,7 @@
       },
       "access": "paid-commercial",
       "status": "active",
-      "last_verified": "2026-12-28",
+      "last_verified": "2026-12-29",
       "verification": {
         "method": "fetched-page",
         "confidence": "high",
@@ -2325,6 +2390,17 @@
         "sdtc"
       ],
       "notes": "Announcement names Canada's top 100 cities collectively rather than releasing a standalone Toronto tile specification or public sample viewer. Separate from Ecopia's 2021-2023 OVIN-funded City of Toronto AV HD map.",
+      "pricing": {
+        "model": "enterprise-quote",
+        "summary": "Commercial 3D vector and imagery data licensed via custom quote from Ecopia AI and Sanborn based on municipality, coverage area, and layer selection; no public list price is published.",
+        "currency": "unspecified"
+      },
+      "terms": {
+        "summary": "Governed by Ecopia Standard Internal Use EULA (non-exclusive, non-transferable internal business license; derivatives restricted to view-only non-downloadable public display unless separately agreed).",
+        "commercial_use": "paid-license-required",
+        "redistribution": "prohibited",
+        "terms_url": "https://www.ecopiatech.com/eula"
+      },
       "collection": "toronto-3d",
       "collection_name": "Toronto 3D Index",
       "jurisdiction": "ON",
@@ -2347,7 +2423,7 @@
       },
       "access": "paid-commercial",
       "status": "active",
-      "last_verified": "2026-12-28",
+      "last_verified": "2026-12-29",
       "verification": {
         "method": "fetched-page",
         "confidence": "high",
@@ -2387,6 +2463,17 @@
         "ai-mapping"
       ],
       "notes": "Toronto-headquartered Ecopia AI (founded 2013) delivered the completed map in November 2023 into post-delivery testing with the City of Toronto. Includes lane delineation, pedestrian features, land cover, and 3D buildings; available for commercial licensing via Ecopia's platform or API.",
+      "pricing": {
+        "model": "enterprise-quote",
+        "summary": "Licensed commercially via Ecopia AI's platform or API by quote based on coverage area and layers; no public list price is published for the Toronto HD map dataset.",
+        "currency": "unspecified"
+      },
+      "terms": {
+        "summary": "Governed by Ecopia Standard Internal Use EULA (non-exclusive, non-transferable license for internal business operations; public display of derivatives limited to view-only non-downloadable format unless agreed).",
+        "commercial_use": "paid-license-required",
+        "redistribution": "prohibited",
+        "terms_url": "https://www.ecopiatech.com/eula"
+      },
       "collection": "toronto-3d",
       "collection_name": "Toronto 3D Index",
       "jurisdiction": "ON",
@@ -2463,7 +2550,7 @@
       },
       "access": "paid-commercial",
       "status": "active",
-      "last_verified": "2026-12-28",
+      "last_verified": "2026-12-29",
       "verification": {
         "method": "fetched-page",
         "confidence": "high",
@@ -2508,6 +2595,16 @@
         "4d-bim"
       ],
       "notes": "Featured as a Toronto case study in the February 2026 Future of Infrastructure Group (FIG) and Arup white paper \"Unlocking Digital Twins in Canada,\" unveiled in Arup's downtown Toronto office. Internal construction-delivery pilot.",
+      "pricing": {
+        "model": "project-internal",
+        "summary": "Commissioned construction-phase digital twin pilot delivered by Arup with Infrastructure Ontario and Metrolinx; not sold as a standalone commercial SKU and no software list pricing is published.",
+        "currency": "unspecified"
+      },
+      "terms": {
+        "summary": "Internal infrastructure-delivery pilot; the accompanying FIG/Arup white paper PDF is published publicly for reading, while the underlying project digital twin, schedules, and property records remain private.",
+        "commercial_use": "project-only",
+        "redistribution": "prohibited"
+      },
       "collection": "toronto-3d",
       "collection_name": "Toronto 3D Index",
       "jurisdiction": "ON",
@@ -2531,7 +2628,7 @@
       },
       "access": "paid-commercial",
       "status": "active",
-      "last_verified": "2026-12-28",
+      "last_verified": "2026-12-29",
       "verification": {
         "method": "fetched-page",
         "confidence": "high",
@@ -2565,6 +2662,16 @@
         "facilities-management"
       ],
       "notes": "Toronto's West Park Healthcare Centre is a LEED Silver rehabilitation facility with 30-year facility services managed by EllisDon. Public marketing site provides platform overview and client testimonial without disclosing technical architecture or pricing.",
+      "pricing": {
+        "model": "enterprise-quote",
+        "summary": "Bespoke enterprise building digital twin scoped per facility or portfolio (deployed at West Park under EllisDon's 30-year facility services agreement); no public pricing is disclosed.",
+        "currency": "unspecified"
+      },
+      "terms": {
+        "summary": "Proprietary commercial platform and hospital operations deployment with no public SaaS license agreement or open data terms published online.",
+        "commercial_use": "paid-license-required",
+        "redistribution": "prohibited"
+      },
       "collection": "toronto-3d",
       "collection_name": "Toronto 3D Index",
       "jurisdiction": "ON",
@@ -2587,7 +2694,7 @@
       },
       "access": "freemium",
       "status": "active",
-      "last_verified": "2026-12-28",
+      "last_verified": "2026-12-29",
       "verification": {
         "method": "fetched-page",
         "confidence": "high",
@@ -2618,6 +2725,19 @@
         "lidar"
       ],
       "notes": "Page displays icons for Civil 3D, CAD, Revit, SketchUp, and Bentley MicroStation; LandXML, TIN, and XYZ point cloud exports are listed as \"Coming Soon\". Sample preview captions on the page contain an apparent template typo referencing \"Gwinnett County\".",
+      "pricing": {
+        "model": "freemium-tiered",
+        "summary": "Basic $67 USD/mo (5 sites/mo, 1 user), Plus $109 USD/mo (8 sites/mo, 3 users), Pro $169 USD/mo (15 sites/mo, 5 users); annual saves ~10% ($62/$98/$152/mo). Pay-per-use $30 USD/site.",
+        "currency": "USD",
+        "free_tier": "Free starter tier advertised via Get Started Free; paid plans unlock higher monthly site quotas, parcel/imagery layers, premium formats, and multi-user access.",
+        "pricing_url": "https://equatorstudios.com/pricing/"
+      },
+      "terms": {
+        "summary": "Governed by Equator Studios Terms of Service (updated Oct 30, 2025): licensed Company/User access, personal non-transferable credentials, and proprietary platform IP; municipal source layers carry separate terms.",
+        "commercial_use": "paid-license-required",
+        "redistribution": "restricted",
+        "terms_url": "https://equatorstudios.com/terms/"
+      },
       "collection": "toronto-3d",
       "collection_name": "Toronto 3D Index",
       "jurisdiction": "ON",
@@ -2819,7 +2939,7 @@
       },
       "access": "paid-commercial",
       "status": "active",
-      "last_verified": "2026-12-28",
+      "last_verified": "2026-12-29",
       "verification": {
         "method": "search-snippet",
         "confidence": "high",
@@ -2857,6 +2977,16 @@
         "bentley"
       ],
       "notes": "Operational technical twin maintained in-house by Toronto Water and York Region hydraulic specialists (not a public 3D viewer). Listed as part of Toronto Water's broader system supplying 7.3 million residents.",
+      "pricing": {
+        "model": "project-internal",
+        "summary": "Commissioned hydraulic digital twin built by WSP (with HydraTek) for Toronto Water and York Region; not offered as a standalone commercial product or dataset.",
+        "currency": "unspecified"
+      },
+      "terms": {
+        "summary": "Operational municipal water-transmission model maintained in-house by Toronto Water and York Region; no public viewer or external licensing terms are published.",
+        "commercial_use": "project-only",
+        "redistribution": "prohibited"
+      },
       "collection": "toronto-3d",
       "collection_name": "Toronto 3D Index",
       "jurisdiction": "ON",
@@ -2880,7 +3010,7 @@
       },
       "access": "paid-commercial",
       "status": "active",
-      "last_verified": "2026-12-28",
+      "last_verified": "2026-12-29",
       "verification": {
         "method": "fetched-page",
         "confidence": "high",
@@ -2921,6 +3051,17 @@
         "cad"
       ],
       "notes": "Support docs list per-tile pricing (e.g., $70/500 m or $150/1 km orthophoto tile, $100/tile LiDAR, $60/tile contours, VuMAP from $1,500/yr; verify current rates). First Base Solutions imagery also appears in Google Maps legal notices.",
+      "pricing": {
+        "model": "fee-schedule",
+        "summary": "MapWarehouse sells clipped tiles (e.g., $70/500 m or $150/1 km orthophoto, $100 LiDAR, $60 contours, $77 parcels); VuMAP starts around $1,500/user/yr plus tax. Support URL cert expired; verify current checkout rates.",
+        "currency": "CAD"
+      },
+      "terms": {
+        "summary": "First Base Solutions EULA grants a non-exclusive, non-transferable license for internal business use only. Copying, publishing online without written agreement, sublicensing, reselling, or third-party distribution is prohibited.",
+        "commercial_use": "paid-license-required",
+        "redistribution": "prohibited",
+        "terms_url": "https://maps.firstbasesolutions.com/legal.php"
+      },
       "collection": "toronto-3d",
       "collection_name": "Toronto 3D Index",
       "jurisdiction": "ON",
@@ -3497,7 +3638,7 @@
       },
       "access": "freemium",
       "status": "active",
-      "last_verified": "2026-12-28",
+      "last_verified": "2026-12-29",
       "verification": {
         "method": "fetched-page",
         "confidence": "high"
@@ -3545,6 +3686,19 @@
         "global-viewer"
       ],
       "notes": "Freemium platform: account required for free preview; full 3D globe, chase/cockpit views, live cameras, and 76+ extra layers require GodsView Plus ($10.99/mo or $99.99/yr as of Dec 2026).",
+      "pricing": {
+        "model": "freemium-tiered",
+        "summary": "USD plans: Plus $10.99/mo ($99.99/yr), Pro $129.99/mo ($1,499.99/yr), and Agent $30.99/mo ($1,999.99/yr) for MCP tools; Enterprise is custom. Billed via Stripe or app stores.",
+        "currency": "USD",
+        "free_tier": "Free plan ($0) includes live flights, ships, satellites, earthquakes, wildfires, and alerts with banner ads and 30-minute viewing pauses.",
+        "pricing_url": "https://godsviewai.com/pricing"
+      },
+      "terms": {
+        "summary": "Auto-renewing subscriptions (cancel 24h prior on app stores). Public and licensed feeds are for informational awareness only—not for aviation, navigation, emergency, safety, legal, or financial decisions.",
+        "commercial_use": "restricted",
+        "redistribution": "prohibited",
+        "terms_url": "https://godsviewai.com/terms"
+      },
       "collection": "toronto-3d",
       "collection_name": "Toronto 3D Index",
       "jurisdiction": "ON",
@@ -3612,7 +3766,7 @@
       },
       "access": "freemium",
       "status": "active",
-      "last_verified": "2026-12-28",
+      "last_verified": "2026-12-29",
       "verification": {
         "method": "fetched-page",
         "confidence": "high",
@@ -3664,6 +3818,19 @@
         "cesium"
       ],
       "notes": "Timed session tokens allow up to 3 hours of uncharged renderer tile requests per root tileset request. Google's $200 monthly credit ended Feb 28, 2025; EEA billing terms changed July 8, 2025. Visualization-only use (no offline export, caching, or ML feature extraction).",
+      "pricing": {
+        "model": "usage-based",
+        "summary": "Enterprise SKU C6E1-98B2-DBD0 bills per 1,000 root tileset requests: $6.00 (1K-100K), $5.10 (100K-500K), $4.20 (500K-1M), $3.30 (1M-5M), $2.40 (5M+). Timed session tokens cover renderer sub-tile requests up to 3 hours.",
+        "currency": "USD",
+        "free_tier": "1,000 free root tileset requests per month (legacy $200 monthly credit ended Feb 28, 2025).",
+        "pricing_url": "https://developers.google.com/maps/billing-and-pricing/pricing"
+      },
+      "terms": {
+        "summary": "Governed by Google Maps Platform Terms of Service and Map Tiles API Policies. Requires live streaming with visible Google attribution; offline caching, persistent storage, mesh export, scraping, and ML feature extraction are prohibited.",
+        "commercial_use": "paid-license-required",
+        "redistribution": "prohibited",
+        "terms_url": "https://cloud.google.com/maps-platform/terms"
+      },
       "collection": "toronto-3d",
       "collection_name": "Toronto 3D Index",
       "jurisdiction": "ON",
@@ -3799,7 +3966,7 @@
       },
       "access": "paid-commercial",
       "status": "active",
-      "last_verified": "2026-12-28",
+      "last_verified": "2026-12-29",
       "verification": {
         "method": "fetched-page",
         "confidence": "high",
@@ -3845,6 +4012,18 @@
         "digital-twin"
       ],
       "notes": "Internal airport technical/asset-management platform; not publicly browsable. SOC 2 Type 2 and ISO 27001 certified platform.",
+      "pricing": {
+        "model": "project-internal",
+        "summary": "Internal GTAA airport asset-management deployment (not sold standalone). Underlying Cintoo Cloud is quote-based annual SaaS scaled by scan capacity with unlimited users (BIM and Twin Editions); no fixed list price is published on cintoo.com.",
+        "currency": "unspecified",
+        "free_tier": "Cintoo offers a 30-day evaluation trial for prospective commercial teams."
+      },
+      "terms": {
+        "summary": "Private Toronto Pearson airport scan repository; not publicly accessible. Underlying Cintoo Cloud platform is governed by Cintoo Terms and Conditions (fees non-refundable; no scraping or unauthorized access).",
+        "commercial_use": "project-only",
+        "redistribution": "prohibited",
+        "terms_url": "https://cintoo.com/en/terms-and-conditions"
+      },
       "collection": "toronto-3d",
       "collection_name": "Toronto 3D Index",
       "jurisdiction": "ON",
@@ -3868,7 +4047,7 @@
       },
       "access": "paid-commercial",
       "status": "static-snapshot",
-      "last_verified": "2026-12-28",
+      "last_verified": "2026-12-29",
       "verification": {
         "method": "fetched-page",
         "confidence": "high"
@@ -3902,6 +4081,17 @@
         "toronto-rocket",
         "articulated"
       ],
+      "pricing": {
+        "model": "one-time",
+        "summary": "US$0.70 one-time digital download on Cults3D (observed Dec 2026) for the multicolour 3MF file.",
+        "currency": "USD",
+        "free_tier": "Free basic non-multicolour proof-of-concept preview published separately on Printables."
+      },
+      "terms": {
+        "summary": "Cults3D Private Use (CULTS PU, No AI) license permits personal non-commercial printing only; selling physical prints, redistributing digital files, and AI training use are prohibited.",
+        "commercial_use": "prohibited",
+        "redistribution": "prohibited"
+      },
       "collection": "toronto-3d",
       "collection_name": "Toronto 3D Index",
       "jurisdiction": "ON",
@@ -3925,7 +4115,7 @@
       },
       "access": "paid-commercial",
       "status": "static-snapshot",
-      "last_verified": "2026-12-28",
+      "last_verified": "2026-12-29",
       "verification": {
         "method": "fetched-page",
         "confidence": "high"
@@ -3953,6 +4143,16 @@
         "eglinton-crosstown",
         "lrv"
       ],
+      "pricing": {
+        "model": "one-time",
+        "summary": "US$2.82 one-time digital download on Cults3D (observed Dec 2026) for the articulated 3MF file.",
+        "currency": "USD"
+      },
+      "terms": {
+        "summary": "Cults3D Private Use (CULTS PU, No AI) license permits personal non-commercial printing only; selling physical prints, redistributing digital files, and AI training use are prohibited.",
+        "commercial_use": "prohibited",
+        "redistribution": "prohibited"
+      },
       "collection": "toronto-3d",
       "collection_name": "Toronto 3D Index",
       "jurisdiction": "ON",
@@ -4044,7 +4244,7 @@
       },
       "access": "paid-commercial",
       "status": "active",
-      "last_verified": "2026-12-28",
+      "last_verified": "2026-12-29",
       "verification": {
         "method": "fetched-page",
         "confidence": "high",
@@ -4078,6 +4278,18 @@
         "bim"
       ],
       "notes": "Sponsored by Bentley Systems on Mass Transit magazine. IBI Group was later acquired by Arcadis (note article predates full integration). Noise and vibration mitigation was also digitally modeled during pandemic access constraints.",
+      "pricing": {
+        "model": "project-internal",
+        "summary": "Commissioned Hurontario LRT project delivery; not sold as a standalone SKU. Underlying Bentley OpenRail Designer Virtuoso starts around $9,383 USD/year and ProjectWise starts at $960 USD/year (Connect $312 USD/year).",
+        "currency": "unspecified",
+        "pricing_url": "https://www.bentley.com/en/products/openrail-designer/"
+      },
+      "terms": {
+        "summary": "Proprietary project deliverables created for the transit corridor joint venture and Metrolinx; not licensed for public use. Underlying Bentley software is governed by Bentley EULA and Cloud Services Terms.",
+        "commercial_use": "project-only",
+        "redistribution": "prohibited",
+        "terms_url": "https://www.bentley.com/en/legal/overview/"
+      },
       "collection": "toronto-3d",
       "collection_name": "Toronto 3D Index",
       "jurisdiction": "ON",
@@ -4528,7 +4740,7 @@
       },
       "access": "freemium",
       "status": "active",
-      "last_verified": "2026-12-28",
+      "last_verified": "2026-12-29",
       "verification": {
         "method": "fetched-page",
         "confidence": "high",
@@ -4563,6 +4775,16 @@
         "aviation",
         "billy-bishop"
       ],
+      "pricing": {
+        "model": "enterprise-quote",
+        "summary": "No public pricing or self-serve tier is published for the Living Digital Twin of Toronto showcase. Flybits licenses its spatial agentic platform via custom enterprise proposals and confidential order forms.",
+        "currency": "unspecified"
+      },
+      "terms": {
+        "summary": "Research and enterprise showcase by Flybits Inc. (Toronto). Commercial platform access is governed by bespoke customer order forms and Flybits legal terms under Ontario law; the article cites open data sources.",
+        "commercial_use": "paid-license-required",
+        "redistribution": "prohibited"
+      },
       "collection": "toronto-3d",
       "collection_name": "Toronto 3D Index",
       "jurisdiction": "ON",
@@ -4846,7 +5068,7 @@
       },
       "access": "paid-commercial",
       "status": "active",
-      "last_verified": "2026-12-28",
+      "last_verified": "2026-12-29",
       "verification": {
         "method": "fetched-page",
         "confidence": "high",
@@ -4894,6 +5116,19 @@
         "geotechnical"
       ],
       "notes": "Integrates automated monitoring prisms, drone timelapse reality meshes, and subsurface borehole logs migrated from sensemetrics. Proof-of-concept metrics are vendor/contractor-reported.",
+      "pricing": {
+        "model": "project-internal",
+        "summary": "Commissioned excavation and rail monitoring pilot; not sold standalone. Underlying Bentley iTwin Platform uses credit-based tiers (Standard ~$199 USD/month, Premium ~$499 USD/month, Enterprise custom) and OpenGround uses cloud location bands.",
+        "currency": "unspecified",
+        "free_tier": "Underlying Bentley iTwin Platform offers a Community free tier for personal, non-commercial, non-production use.",
+        "pricing_url": "https://www.bentley.com/en/products/itwin-platform/"
+      },
+      "terms": {
+        "summary": "Private geotechnical monitoring twin and sensor dataset owned by project stakeholders. Underlying Bentley iTwin, OpenGround, and cloud services are governed by Bentley Cloud Services and Developer Terms.",
+        "commercial_use": "project-only",
+        "redistribution": "prohibited",
+        "terms_url": "https://www.bentley.com/en/legal/overview/"
+      },
       "collection": "toronto-3d",
       "collection_name": "Toronto 3D Index",
       "jurisdiction": "ON",
@@ -5208,7 +5443,7 @@
       },
       "access": "paid-commercial",
       "status": "active",
-      "last_verified": "2026-12-28",
+      "last_verified": "2026-12-29",
       "verification": {
         "method": "fetched-page",
         "confidence": "high",
@@ -5259,6 +5494,18 @@
         "digital-twin"
       ],
       "notes": "Technical advisory joint venture for Metrolinx and Infrastructure Ontario. Source article on TAC is sponsor-supplied by Bentley Systems; reported efficiency gains are project-team figures rather than independent audits.",
+      "pricing": {
+        "model": "project-internal",
+        "summary": "Commissioned Ontario Line program delivery platform (not sold standalone). Underlying Bentley ProjectWise starts at $960 USD/year via Virtuoso (Connect $312 USD/year); SYNCHRO 4D and iTwin use enterprise/usage-based E365 or subscription terms.",
+        "currency": "unspecified",
+        "pricing_url": "https://www.bentley.com/en/products/synchro-4d/"
+      },
+      "terms": {
+        "summary": "Proprietary Metrolinx and Infrastructure Ontario program deliverables; not open for public access. Underlying Bentley products are governed by Bentley EULA, Cloud Services Terms, and enterprise contracts.",
+        "commercial_use": "project-only",
+        "redistribution": "prohibited",
+        "terms_url": "https://www.bentley.com/en/legal/overview/"
+      },
       "collection": "toronto-3d",
       "collection_name": "Toronto 3D Index",
       "jurisdiction": "ON",
@@ -5283,7 +5530,7 @@
       },
       "access": "paid-commercial",
       "status": "active",
-      "last_verified": "2026-12-28",
+      "last_verified": "2026-12-29",
       "verification": {
         "method": "fetched-page",
         "confidence": "high",
@@ -5322,6 +5569,16 @@
         "digital-twin"
       ],
       "notes": "Distinct Esri-based 3D spatial hub complementing the Bentley ProjectWise/iTwin/SYNCHRO technical delivery stack used by the Ontario Line technical advisor JV. Internal/stakeholder platform rather than a public viewer.",
+      "pricing": {
+        "model": "project-internal",
+        "summary": "Commissioned project delivery built by HDR on Esri ArcGIS for Metrolinx's Ontario Line subway; not sold as a standalone public SKU or subscription.",
+        "currency": "unspecified"
+      },
+      "terms": {
+        "summary": "Internal Metrolinx and HDR project stakeholder platform; no public end-user license or open access terms are published.",
+        "commercial_use": "project-only",
+        "redistribution": "prohibited"
+      },
       "collection": "toronto-3d",
       "collection_name": "Toronto 3D Index",
       "jurisdiction": "ON",
@@ -5463,7 +5720,7 @@
       },
       "access": "paid-commercial",
       "status": "static-snapshot",
-      "last_verified": "2026-12-28",
+      "last_verified": "2026-12-29",
       "verification": {
         "method": "fetched-page",
         "confidence": "high",
@@ -5499,6 +5756,16 @@
         "mass-timber"
       ],
       "notes": "Vendor/contractor feature story; commercial tower address for the Spot pilot is not publicly named. Pairs with PCL's Job Site Insights (JSI) IoT platform (also deployed at 16 York office building in Toronto for smart water monitoring).",
+      "pricing": {
+        "model": "project-internal",
+        "summary": "Contractor-led construction-phase robotics and reality-capture pilots by PCL Construction in Toronto and the GTA; not sold as a standalone public dataset or SKU.",
+        "currency": "unspecified"
+      },
+      "terms": {
+        "summary": "Internal project records described in a PCL Construction insight article; no public data license or third-party reuse terms are published.",
+        "commercial_use": "project-only",
+        "redistribution": "prohibited"
+      },
       "collection": "toronto-3d",
       "collection_name": "Toronto 3D Index",
       "jurisdiction": "ON",
@@ -5523,7 +5790,7 @@
       },
       "access": "freemium",
       "status": "active",
-      "last_verified": "2026-12-28",
+      "last_verified": "2026-12-29",
       "verification": {
         "method": "fetched-page",
         "confidence": "high"
@@ -5554,6 +5821,17 @@
         "community-models"
       ],
       "notes": "Mixes architectural/city models with sports logos and coasters; filter or check individual landmark entries for spatial accuracy.",
+      "pricing": {
+        "model": "freemium-tiered",
+        "summary": "Mostly free community downloads alongside optional creator-priced Printables Club memberships and Store items billed via Stripe.",
+        "currency": "mixed",
+        "free_tier": "Free account and free downloading for standard community-uploaded STL and 3MF models."
+      },
+      "terms": {
+        "summary": "License terms are chosen per upload by each creator (commonly Creative Commons variants or Printables Club commercial/personal tiers); check each model page before commercial use or redistribution.",
+        "commercial_use": "varies-by-item",
+        "redistribution": "varies-by-item"
+      },
       "collection": "toronto-3d",
       "collection_name": "Toronto 3D Index",
       "jurisdiction": "ON",
@@ -5663,7 +5941,7 @@
       },
       "access": "paid-commercial",
       "status": "active",
-      "last_verified": "2026-12-28",
+      "last_verified": "2026-12-29",
       "verification": {
         "method": "fetched-page",
         "confidence": "high",
@@ -5714,6 +5992,19 @@
         "3d-massing"
       ],
       "notes": "Founded in Toronto in 2017; acquired by Esri Canada Limited effective June 16, 2023 (announced September 6, 2023) and operates as Ratio.City, a division of Esri Canada. Paid SaaS with a free trial offered on the site; ISO 27001, 27017, and 27018 certified.",
+      "pricing": {
+        "model": "freemium-tiered",
+        "summary": "Per-user SaaS: Explorer $100 CAD/user/mo annual ($110 monthly, 1 region); Builder $300 CAD/user/mo annual ($330 monthly, 3D massing & projects); Custom quotes for multi-region, Canada-wide data, SSO, and 5+ user discounts.",
+        "currency": "CAD",
+        "free_tier": "Free Guest tier to join shared projects as a viewer and add comments to Stories.",
+        "pricing_url": "https://www.ratio.city/plans-and-pricing"
+      },
+      "terms": {
+        "summary": "Ratio.City Platform License Agreement with Ratio.City, a division of Esri Canada Limited (Toronto). Covers authorized End Users under commercial ordering terms; Customer Data remains customer-owned.",
+        "commercial_use": "paid-license-required",
+        "redistribution": "restricted",
+        "terms_url": "https://www.ratio.city/terms-of-service"
+      },
       "collection": "toronto-3d",
       "collection_name": "Toronto 3D Index",
       "jurisdiction": "ON",
@@ -6251,7 +6542,7 @@
         "calgary",
         "landmarks"
       ],
-      "last_verified": "2026-12-28",
+      "last_verified": "2026-12-29",
       "verification": {
         "method": "fetched-page",
         "confidence": "high",
@@ -6261,6 +6552,19 @@
         "discovered_via": "web-search",
         "added_by": "antigravity-agent",
         "added_date": "2026-12-28"
+      },
+      "pricing": {
+        "model": "freemium-tiered",
+        "summary": "Community gallery is free to browse; downloadable models are free under creator-selected licenses or sold via Epic Games' Fab marketplace after the standalone Sketchfab Store retired.",
+        "currency": "USD",
+        "free_tier": "Free browsing, basic public uploads, and Creative Commons downloadable models; paid Pro, Premium, and Enterprise plans apply to creators.",
+        "pricing_url": "https://sketchfab.com/plans"
+      },
+      "terms": {
+        "summary": "Operated by KitBash SF Operations LLC (Terms effective Oct 27, 2026). Each Calgary-tagged model carries its creator's chosen license, including Creative Commons terms or Fab Standard License tiers.",
+        "commercial_use": "varies-by-item",
+        "redistribution": "varies-by-item",
+        "terms_url": "https://sketchfab.com/terms"
       },
       "collection": "alberta-calgary-edmonton-3d",
       "collection_name": "Alberta, Calgary & Edmonton 3D Index",
@@ -6293,7 +6597,7 @@
         "vancouver",
         "landmarks"
       ],
-      "last_verified": "2026-12-28",
+      "last_verified": "2026-12-29",
       "verification": {
         "method": "fetched-page",
         "confidence": "high",
@@ -6303,6 +6607,19 @@
         "discovered_via": "web-search",
         "added_by": "antigravity-agent",
         "added_date": "2026-12-28"
+      },
+      "pricing": {
+        "model": "freemium-tiered",
+        "summary": "Community gallery is free to browse; downloadable models are free under creator-selected licenses or sold via Epic Games' Fab marketplace after the standalone Sketchfab Store retired.",
+        "currency": "USD",
+        "free_tier": "Free browsing, basic public uploads, and Creative Commons downloadable models; paid Pro, Premium, and Enterprise plans apply to creators.",
+        "pricing_url": "https://sketchfab.com/plans"
+      },
+      "terms": {
+        "summary": "Operated by KitBash SF Operations LLC (Terms effective Oct 27, 2026). Each Vancouver-tagged model carries its creator's chosen license, including Creative Commons terms or Fab Standard License tiers.",
+        "commercial_use": "varies-by-item",
+        "redistribution": "varies-by-item",
+        "terms_url": "https://sketchfab.com/terms"
       },
       "collection": "bc-vancouver-3d",
       "collection_name": "BC & Vancouver 3D Index",
@@ -6336,7 +6653,7 @@
         "landmarks",
         "assets"
       ],
-      "last_verified": "2026-12-28",
+      "last_verified": "2026-12-29",
       "verification": {
         "method": "fetched-page",
         "confidence": "high"
@@ -6347,6 +6664,19 @@
         "added_date": "2026-12-28"
       },
       "notes": "Individual model licenses and pricing vary by creator.",
+      "pricing": {
+        "model": "freemium-tiered",
+        "summary": "Community gallery is free to browse; downloadable models are free under creator-selected licenses or sold via Epic Games' Fab marketplace after the standalone Sketchfab Store retired.",
+        "currency": "USD",
+        "free_tier": "Free browsing, basic public uploads, and Creative Commons downloadable models; paid Pro, Premium, and Enterprise plans apply to creators.",
+        "pricing_url": "https://sketchfab.com/plans"
+      },
+      "terms": {
+        "summary": "Operated by KitBash SF Operations LLC (Terms effective Oct 27, 2026). Each Montréal-tagged model carries its creator's chosen license, including Creative Commons terms or Fab Standard License tiers.",
+        "commercial_use": "varies-by-item",
+        "redistribution": "varies-by-item",
+        "terms_url": "https://sketchfab.com/terms"
+      },
       "collection": "quebec-montreal-3d",
       "collection_name": "Québec & Montréal 3D Index",
       "jurisdiction": "QC",
@@ -6412,7 +6742,7 @@
       },
       "access": "freemium",
       "status": "active",
-      "last_verified": "2026-12-28",
+      "last_verified": "2026-12-29",
       "verification": {
         "method": "search-snippet",
         "confidence": "high"
@@ -6443,6 +6773,18 @@
         "community-models",
         "hub"
       ],
+      "pricing": {
+        "model": "freemium-tiered",
+        "summary": "Free community web viewing and downloadable CC models alongside paid Store listings set individually by sellers.",
+        "currency": "USD",
+        "free_tier": "Free web-based 3D inspection and downloads for creator-enabled free models."
+      },
+      "terms": {
+        "summary": "Free models carry creator-selected Creative Commons licenses; Store assets use Sketchfab Standard (royalty-free commercial use; no standalone resale) or Editorial (non-commercial) licenses.",
+        "commercial_use": "varies-by-item",
+        "redistribution": "varies-by-item",
+        "terms_url": "https://sketchfab.com/licenses"
+      },
       "collection": "toronto-3d",
       "collection_name": "Toronto 3D Index",
       "jurisdiction": "ON",
@@ -6833,7 +7175,7 @@
       },
       "access": "paid-commercial",
       "status": "active",
-      "last_verified": "2026-12-28",
+      "last_verified": "2026-12-29",
       "verification": {
         "method": "search-snippet",
         "confidence": "medium",
@@ -6880,6 +7222,18 @@
         "commercial"
       ],
       "notes": "Nearmap expanded into Canada in 2019 and supports SLPK (ArcGIS Urban) and OGC 3D Tiles delivery. Verify city-specific Toronto 3D textured mesh availability and current Canadian GSD directly with Teranet/Nearmap before procurement.",
+      "pricing": {
+        "model": "enterprise-quote",
+        "summary": "Annual or multi-year Imagery-as-a-Service subscription priced by geography, organization type, seats, and products via Teranet sales; no public list prices.",
+        "currency": "unspecified",
+        "pricing_url": "https://www.teranet.ca/geospatial-solutions/teranet-imagery-partnership-program/"
+      },
+      "terms": {
+        "summary": "Governed by Teranet commercial agreements and Nearmap Master Subscription Agreement and Product-Specific Terms (Canada territory). Licensed for authorized internal users; unauthorized redistribution is prohibited.",
+        "commercial_use": "paid-license-required",
+        "redistribution": "prohibited",
+        "terms_url": "https://www.nearmap.com/legal"
+      },
       "collection": "toronto-3d",
       "collection_name": "Toronto 3D Index",
       "jurisdiction": "ON",
@@ -7227,7 +7581,7 @@
       },
       "access": "paid-commercial",
       "status": "static-snapshot",
-      "last_verified": "2026-12-28",
+      "last_verified": "2026-12-29",
       "verification": {
         "method": "fetched-page",
         "confidence": "high"
@@ -7255,6 +7609,17 @@
         "waterfront"
       ],
       "notes": "Paid listing despite creator noting personal-use CC BY-NC-ND license.",
+      "pricing": {
+        "model": "one-time",
+        "summary": "US$0.79 one-time digital download on Cults3D (observed Dec 2026) for 2 STL relief files.",
+        "currency": "USD"
+      },
+      "terms": {
+        "summary": "Listed under CC BY-NC-ND (No AI) on a paid listing; allows personal non-commercial use with attribution, forbids commercial use and derivatives, and Cults3D notes prohibit AI training use.",
+        "commercial_use": "prohibited",
+        "redistribution": "restricted",
+        "terms_url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+      },
       "collection": "toronto-3d",
       "collection_name": "Toronto 3D Index",
       "jurisdiction": "ON",
@@ -7962,7 +8327,7 @@
       },
       "access": "paid-commercial",
       "status": "active",
-      "last_verified": "2026-12-28",
+      "last_verified": "2026-12-29",
       "verification": {
         "method": "fetched-page",
         "confidence": "high"
@@ -7999,6 +8364,17 @@
         "miniature"
       ],
       "notes": "Tagged as using AI-assisted graphics on itch.io. Primary URL points to the bundle page listing both standalone ($10) and bundled ($18) packs; original artwork allows commercial finished projects without source resale.",
+      "pricing": {
+        "model": "one-time",
+        "summary": "US$10 standalone Toronto pack or US$18 bundled with Tokyo pack on itch.io (observed Dec 2026).",
+        "currency": "USD"
+      },
+      "terms": {
+        "summary": "Creator grants commercial use inside finished projects without source file resale or redistribution; subject to itch.io Terms of Service. Listing notes AI-assisted graphics.",
+        "commercial_use": "allowed",
+        "redistribution": "prohibited",
+        "terms_url": "https://itch.io/docs/legal/terms"
+      },
       "collection": "toronto-3d",
       "collection_name": "Toronto 3D Index",
       "jurisdiction": "ON",
@@ -8250,7 +8626,7 @@
       },
       "access": "paid-commercial",
       "status": "active",
-      "last_verified": "2026-12-28",
+      "last_verified": "2026-12-29",
       "verification": {
         "method": "fetched-page",
         "confidence": "high",
@@ -8292,6 +8668,16 @@
         "digital-twin"
       ],
       "notes": "Privacy-preserving LiDAR tracks people, staff, children, and objects without video identification. Operational airport system, not a publicly accessible 3D viewer.",
+      "pricing": {
+        "model": "project-internal",
+        "summary": "Enterprise airport operations system procured by GTAA for Toronto Pearson under the Pearson LIFT modernization program; not sold as a standalone public dataset or SKU.",
+        "currency": "unspecified"
+      },
+      "terms": {
+        "summary": "Operational privacy-preserving LiDAR passenger-flow system internal to GTAA and Veovo; no public viewer, data access, or redistribution terms are published.",
+        "commercial_use": "project-only",
+        "redistribution": "prohibited"
+      },
       "collection": "toronto-3d",
       "collection_name": "Toronto 3D Index",
       "jurisdiction": "ON",
@@ -8315,7 +8701,7 @@
       },
       "access": "paid-commercial",
       "status": "static-snapshot",
-      "last_verified": "2026-12-28",
+      "last_verified": "2026-12-29",
       "verification": {
         "method": "fetched-page",
         "confidence": "high",
@@ -8346,6 +8732,16 @@
         "ai-inspection"
       ],
       "notes": "Supports long-term maintenance planning, safety inspections, repair quantity estimation, and Pavement Condition Index (PCI) calculations. Internal GTAA dataset; vendor-published case study.",
+      "pricing": {
+        "model": "project-internal",
+        "summary": "Commissioned runway inspection and 3D modeling delivery by Niricson for GTAA at Toronto Pearson; not offered as a publicly priced dataset or standalone SKU.",
+        "currency": "unspecified"
+      },
+      "terms": {
+        "summary": "Client-specific GTAA airfield condition dataset and AUTOSPEX deliverable; no public licensing or redistribution rights are published.",
+        "commercial_use": "project-only",
+        "redistribution": "prohibited"
+      },
       "collection": "toronto-3d",
       "collection_name": "Toronto 3D Index",
       "jurisdiction": "ON",
@@ -8429,7 +8825,7 @@
       },
       "access": "paid-commercial",
       "status": "static-snapshot",
-      "last_verified": "2026-12-28",
+      "last_verified": "2026-12-29",
       "verification": {
         "method": "fetched-page",
         "confidence": "high"
@@ -8461,6 +8857,16 @@
         "miniature"
       ],
       "notes": "Requires Printables Club membership ($7/month observed Dec 2026). Underlying OSM data © OpenStreetMap contributors (ODbL).",
+      "pricing": {
+        "model": "subscription",
+        "summary": "Requires a paid Printables Club membership (US$7/month observed Dec 2026) to download the 9 STL/3MF files.",
+        "currency": "USD"
+      },
+      "terms": {
+        "summary": "Subject to Printables Club creator tier license terms and Prusa Terms of Service; underlying OpenStreetMap map data is © OpenStreetMap contributors under ODbL.",
+        "commercial_use": "unknown",
+        "redistribution": "restricted"
+      },
       "collection": "toronto-3d",
       "collection_name": "Toronto 3D Index",
       "jurisdiction": "ON",
@@ -9110,7 +9516,7 @@
       },
       "access": "freemium",
       "status": "active",
-      "last_verified": "2026-12-28",
+      "last_verified": "2026-12-29",
       "verification": {
         "method": "search-snippet",
         "confidence": "high"
@@ -9139,6 +9545,18 @@
         "cityscape",
         "mesh-model"
       ],
+      "pricing": {
+        "model": "freemium-tiered",
+        "summary": "Catalog of 300+ Toronto 3D models combining free assets and seller-priced commercial one-time purchases in USD.",
+        "currency": "USD",
+        "free_tier": "Free account and filterable free Toronto 3D models alongside premium listings."
+      },
+      "terms": {
+        "summary": "Governed by the TurboSquid 3D Model License (royalty-free commercial use within derivative media/products; no raw model redistribution) unless a listing specifies an Editorial (non-commercial) license.",
+        "commercial_use": "varies-by-item",
+        "redistribution": "prohibited",
+        "terms_url": "https://blog.turbosquid.com/turbosquid-3d-model-license/"
+      },
       "collection": "toronto-3d",
       "collection_name": "Toronto 3D Index",
       "jurisdiction": "ON",
@@ -9161,7 +9579,7 @@
       },
       "access": "paid-commercial",
       "status": "active",
-      "last_verified": "2026-12-28",
+      "last_verified": "2026-12-29",
       "verification": {
         "method": "fetched-page",
         "confidence": "high",
@@ -9194,6 +9612,17 @@
         "digital-twin"
       ],
       "notes": "Case study presented at Autodesk University 2023 demonstrating Revit-to-Tandem facility operations for a single-studio practice, exploring future digital twin client services.",
+      "pricing": {
+        "model": "project-internal",
+        "summary": "Internal studio digital twin built by Turner Fleischer Architects (not sold standalone). Underlying Autodesk Tandem SaaS offers a free tier and a paid tier priced at $405 USD/month for up to 10,000 assets and 1B data points.",
+        "currency": "unspecified",
+        "free_tier": "Underlying Autodesk Tandem free tier covers up to 500 assets, 100M data points, 3 facilities, and unlimited users without paid add-ons."
+      },
+      "terms": {
+        "summary": "Private studio operations model and sensor feed described in a trade press feature; not publicly licensed or downloadable. Underlying Tandem SaaS use is governed by Autodesk Terms of Use.",
+        "commercial_use": "project-only",
+        "redistribution": "prohibited"
+      },
       "collection": "toronto-3d",
       "collection_name": "Toronto 3D Index",
       "jurisdiction": "ON",
@@ -9275,7 +9704,7 @@
       },
       "access": "paid-commercial",
       "status": "active",
-      "last_verified": "2026-12-28",
+      "last_verified": "2026-12-29",
       "verification": {
         "method": "fetched-page",
         "confidence": "high",
@@ -9317,6 +9746,16 @@
         "wsp"
       ],
       "notes": "Canada's first major infrastructure project procured under the alliance contracting model. Live BIM walkthrough was showcased publicly on a large screen inside Union Station during community engagement.",
+      "pricing": {
+        "model": "project-internal",
+        "summary": "Commissioned alliance project delivery (ONTrack Alliance for Metrolinx and Infrastructure Ontario); not sold as a standalone commercial product or dataset.",
+        "currency": "unspecified"
+      },
+      "terms": {
+        "summary": "Internal alliance and agency BIM/VR project model showcased publicly for community engagement only; no public license or model download terms are published.",
+        "commercial_use": "project-only",
+        "redistribution": "prohibited"
+      },
       "collection": "toronto-3d",
       "collection_name": "Toronto 3D Index",
       "jurisdiction": "ON",
@@ -9440,7 +9879,7 @@
       },
       "access": "paid-commercial",
       "status": "active",
-      "last_verified": "2026-12-28",
+      "last_verified": "2026-12-29",
       "verification": {
         "method": "fetched-page",
         "confidence": "high",
@@ -9480,6 +9919,16 @@
         "iot"
       ],
       "notes": "Specific software brand names for BIM/VDC and AI quality monitoring are not publicly disclosed on the Pomerleau project page (flagged independently by BIMTA).",
+      "pricing": {
+        "model": "project-internal",
+        "summary": "Commissioned construction-phase BIM/VDC and reality-capture delivery by Pomerleau for the University of Toronto Academic Wood Tower; not sold as a standalone SKU.",
+        "currency": "unspecified"
+      },
+      "terms": {
+        "summary": "Project-internal digital construction data held under the Pomerleau and U of T project contract; no public license or download terms are published.",
+        "commercial_use": "project-only",
+        "redistribution": "prohibited"
+      },
       "collection": "toronto-3d",
       "collection_name": "Toronto 3D Index",
       "jurisdiction": "ON",
@@ -9571,7 +10020,7 @@
       },
       "access": "paid-commercial",
       "status": "active",
-      "last_verified": "2026-12-28",
+      "last_verified": "2026-12-29",
       "verification": {
         "method": "fetched-page",
         "confidence": "high",
@@ -9603,6 +10052,19 @@
         "saas"
       ],
       "notes": "Basic map view and project database are publicly browsable; UTPro unlocks downloadable spreadsheets, custom polygon area reports, and full 144-field project records. Zooming in supports Shift+Up 3D tilt view of buildings (noted in launch discussion).",
+      "pricing": {
+        "model": "subscription",
+        "summary": "Instant Report $199 one-time (1 km radius, 38 fields); Lite $599/mo (5 reports/mo, preset layers, filters); All Access (annual, 144 fields, full GTHA), Enterprise, and Custom Reports by quote. Currency not labelled on page.",
+        "currency": "unspecified",
+        "free_tier": "Basic UrbanToronto map view and project database are publicly browsable without UTPro exports or full 144-field records.",
+        "pricing_url": "https://urbantoronto.ca/Pro/"
+      },
+      "terms": {
+        "summary": "UrbanToronto publishes general site Terms and Rules covering community use and content; UTPro commercial data subscription agreements and export redistribution terms are arranged via direct order or sales inquiry.",
+        "commercial_use": "paid-license-required",
+        "redistribution": "restricted",
+        "terms_url": "https://urbantoronto.ca/forum/help/terms/"
+      },
       "collection": "toronto-3d",
       "collection_name": "Toronto 3D Index",
       "jurisdiction": "ON",
@@ -9806,7 +10268,7 @@
       },
       "access": "paid-commercial",
       "status": "active",
-      "last_verified": "2026-12-28",
+      "last_verified": "2026-12-29",
       "verification": {
         "method": "fetched-page",
         "confidence": "high",
@@ -9839,6 +10301,18 @@
         "textured-mesh"
       ],
       "notes": "Delivered on-prem; complemented in Canada by Vexcel 7.5 cm TrueOrtho, 4-direction Oblique imagery, Multispectral/CIR, and Elevate Digital Surface Models (DSM).",
+      "pricing": {
+        "model": "enterprise-quote",
+        "summary": "Enterprise licensing priced by metro area/km2, delivery mode, and use-case add-ons via Vexcel sales or authorized resellers; no public list rates.",
+        "currency": "unspecified",
+        "pricing_url": "https://vexceldata.com/products/3d-cities/"
+      },
+      "terms": {
+        "summary": "Vexcel EULA (Sept 2025) grants a non-exclusive, non-transferable license for Licensee Internal Use only. Redistribution, public or commercial-purpose publication, affiliate sharing, and competing dataset creation are prohibited without separate agreement.",
+        "commercial_use": "paid-license-required",
+        "redistribution": "prohibited",
+        "terms_url": "https://vexceldata.com/eula/"
+      },
       "collection": "toronto-3d",
       "collection_name": "Toronto 3D Index",
       "jurisdiction": "ON",
@@ -9862,7 +10336,7 @@
       },
       "access": "paid-commercial",
       "status": "active",
-      "last_verified": "2026-12-28",
+      "last_verified": "2026-12-29",
       "verification": {
         "method": "fetched-page",
         "confidence": "high",
@@ -9902,6 +10376,19 @@
         "bim"
       ],
       "notes": "Vendor/distributor case study published by BuildingPoint Canada; qualitative outcomes reported without numeric error-reduction percentages.",
+      "pricing": {
+        "model": "project-internal",
+        "summary": "Commissioned VIA Rail facility modernization project (not sold standalone). Underlying Trimble Ri/X7 hardware and Trimble Connect AR subscriptions are quoted through authorized dealers such as BuildingPoint Canada.",
+        "currency": "unspecified",
+        "free_tier": "Underlying Trimble Connect includes a limited free Personal plan; AR and hardware bundles require paid dealer-quoted licenses.",
+        "pricing_url": "https://www.trimble.com/en/products/trimble-connect"
+      },
+      "terms": {
+        "summary": "Private construction reality-capture scans and BIM overlays for VIA Rail. Underlying Trimble Connect and cloud software are governed by Trimble Offering Terms.",
+        "commercial_use": "project-only",
+        "redistribution": "prohibited",
+        "terms_url": "https://www.trimble.com/en/legal/offering-terms"
+      },
       "collection": "toronto-3d",
       "collection_name": "Toronto 3D Index",
       "jurisdiction": "ON",
@@ -9925,7 +10412,7 @@
       },
       "access": "paid-commercial",
       "status": "static-snapshot",
-      "last_verified": "2026-12-28",
+      "last_verified": "2026-12-29",
       "verification": {
         "method": "fetched-page",
         "confidence": "high"
@@ -9954,6 +10441,16 @@
         "streetcar",
         "peter-witt"
       ],
+      "pricing": {
+        "model": "one-time",
+        "summary": "US$10.83 one-time digital download on Cults3D (observed Dec 2026) for 9 STL, OBJ, and MTL files.",
+        "currency": "USD"
+      },
+      "terms": {
+        "summary": "Cults3D Private Use (CULTS PU, No AI) license permits personal non-commercial printing only; selling physical prints, redistributing digital files, and AI training use are prohibited.",
+        "commercial_use": "prohibited",
+        "redistribution": "prohibited"
+      },
       "collection": "toronto-3d",
       "collection_name": "Toronto 3D Index",
       "jurisdiction": "ON",

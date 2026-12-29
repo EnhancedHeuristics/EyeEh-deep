@@ -768,7 +768,7 @@
         "geology",
         "new-brunswick"
       ],
-      "last_verified": "2026-12-28",
+      "last_verified": "2026-12-29",
       "verification": {
         "method": "fetched-page",
         "confidence": "high"
@@ -777,6 +777,19 @@
         "discovered_via": "web-search",
         "added_by": "antigravity-agent",
         "added_date": "2026-12-28"
+      },
+      "pricing": {
+        "model": "ticket-admission",
+        "summary": "Two-consecutive-day Parks NB pass (plus HST): CAD$18.15 adult (19+), $15.56 senior (65+)/student (19+), $10.37 youth (5–18), $45.37 family. Optional shuttle $2.00 tax incl. per ride; All Parks Season Pass $162.00. Open seasonally May–October.",
+        "currency": "CAD",
+        "free_tier": "Children 4 and under receive free park admission; official online tide tables and visitor FAQs are free to browse.",
+        "pricing_url": "https://www.parcsnbparks.ca/parks/hopewell-rocks/fees-passes/"
+      },
+      "terms": {
+        "summary": "Passes cover two consecutive days to view low and high tides; swimming and private watercraft launches are prohibited for safety. Parks NB website content is provided by the Government of New Brunswick as an informational guide without warranty; leashed pets only.",
+        "commercial_use": "unknown",
+        "redistribution": "unknown",
+        "terms_url": "https://www.parcsnbparks.ca/terms-of-use/"
       },
       "collection": "new-brunswick-open-deep",
       "collection_name": "New Brunswick Open & Geospatial Index",
@@ -809,7 +822,7 @@
         "heritage",
         "new-brunswick"
       ],
-      "last_verified": "2026-12-28",
+      "last_verified": "2026-12-29",
       "verification": {
         "method": "fetched-page",
         "confidence": "high"
@@ -818,6 +831,19 @@
         "discovered_via": "web-search",
         "added_by": "antigravity-agent",
         "added_date": "2026-12-28"
+      },
+      "pricing": {
+        "model": "ticket-admission",
+        "summary": "2026 seasonal general admission (tax incl.): CAD$19.55 adult (19–64), $16.62 senior (65+)/youth (6–18), $60.00 family (2 adults + children 18 and under); online booking fees may apply. Seasonal (June to mid-October; special winter events).",
+        "currency": "CAD",
+        "free_tier": "Children 5 and under, Indigenous Peoples (with valid ID/Chief letter), and Canadian military veterans/serving members (with ID) receive free general admission.",
+        "pricing_url": "https://kingslanding.nb.ca/hours-and-prices/"
+      },
+      "terms": {
+        "summary": "Free Indigenous admission covers general site entry only (excludes programs, food, and special events). Only documented service animals permitted on grounds. Kings Landing does not publish commercial photography or archival reproduction terms online.",
+        "commercial_use": "unknown",
+        "redistribution": "unknown",
+        "terms_url": "https://kingslanding.nb.ca/indigenous/"
       },
       "collection": "new-brunswick-open-deep",
       "collection_name": "New Brunswick Open & Geospatial Index",
@@ -1221,7 +1247,7 @@
       },
       "access": "paid-commercial",
       "status": "active",
-      "last_verified": "2026-12-28",
+      "last_verified": "2026-12-29",
       "verification": {
         "method": "fetched-page",
         "confidence": "high"
@@ -1239,6 +1265,18 @@
         "nb-ca"
       ],
       "notes": "Not yet in Canada's Business Registries multi-search; query SNB Corporate Affairs directly.",
+      "pricing": {
+        "model": "fee-schedule",
+        "summary": "SNB Corporate Registry fees: CAD $3 per internet name search by credit card (or $50/month unlimited subscriber access), $10 uncertified copy, $20 certified copy, and $20 Certificate of Fact/Status.",
+        "currency": "CAD",
+        "free_tier": "Searching by 15-digit New Brunswick Business Number (BN) online is free.",
+        "pricing_url": "https://www.snb.ca/"
+      },
+      "terms": {
+        "summary": "Official Service New Brunswick corporate records are subject to provincial Crown copyright and statutory registry service conditions; no open-data bulk redistribution license is provided on the portal.",
+        "commercial_use": "restricted",
+        "redistribution": "restricted"
+      },
       "collection": "canada-legal-registries",
       "collection_name": "Canadian Corporate Registries, Regulators & Legal Intelligence",
       "city": "",
@@ -1397,7 +1435,7 @@
         "museum",
         "new-brunswick"
       ],
-      "last_verified": "2026-12-28",
+      "last_verified": "2026-12-29",
       "verification": {
         "method": "fetched-page",
         "confidence": "high"
@@ -1406,6 +1444,18 @@
         "discovered_via": "web-search",
         "added_by": "antigravity-agent",
         "added_date": "2026-12-28"
+      },
+      "pricing": {
+        "model": "ticket-admission",
+        "summary": "Seasonal admission (15% HST incl.): CAD$25.56 adult (19+), $19.87 senior (65+), $18.75 student (5–18 or ID), $55.23 family (2 adults + children 18 and under); group 10% off (15+), school visits $5.30/student. On-site 25% NB resident discount (seasonal).",
+        "currency": "CAD",
+        "free_tier": "Children 4 and under free; admission ticket/bracelet allows a second visit during the same summer season. Seasonal Canada Strong Pass youth discounts on-site.",
+        "pricing_url": "https://villagehistoriqueacadien.com/en/rates/"
+      },
+      "terms": {
+        "summary": "Regular admission tickets remain valid for a return visit during the same summer season (keep bracelet intact); optional electric scooter ($35/day) and cart ($15/day) rentals. Commercial filming/photography and archival reproduction terms are not published online.",
+        "commercial_use": "unknown",
+        "redistribution": "unknown"
       },
       "collection": "new-brunswick-open-deep",
       "collection_name": "New Brunswick Open & Geospatial Index",

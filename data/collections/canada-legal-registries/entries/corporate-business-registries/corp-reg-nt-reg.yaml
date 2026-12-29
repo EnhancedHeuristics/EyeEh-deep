@@ -24,3 +24,14 @@ tags:
   - "corporate-registry"
   - "nt-ca"
 notes: "Official status searches and certificates processed by GNWT Legal Registries. Note: CROS online system was temporarily offline for security improvements as of Dec 2026; manual requests are handled via email, phone, mail, or in person."
+pricing:
+  model: fee-schedule
+  summary: "GNWT Business Corporations Act fees: CAD $4 full entity profile/document search, $20 Certificate of Status/Good Standing/Compliance, $1/page email or photocopy ($2/page fax), and $5 certified copy plus page fees."
+  currency: CAD
+  free_tier: "Basic name and status checks on the GNWT registry system are normally free when online."
+  pricing_url: "https://gnwt.ca/business-and-economy/business-licences-taxes-and-regulations/business-names-and-partnerships/corporate-registries-and-registry-search"
+terms:
+  summary: "Official territorial records administered by GNWT Department of Justice under statutory registry rules. With CROS temporarily offline for security upgrades as of Dec 2026, manual requests use the v4.1 search form."
+  commercial_use: restricted
+  redistribution: restricted
+  terms_url: "https://gnwt.ca/business-and-economy/business-licences-taxes-and-regulations/business-names-and-partnerships/corporate-registries-and-registry-search"

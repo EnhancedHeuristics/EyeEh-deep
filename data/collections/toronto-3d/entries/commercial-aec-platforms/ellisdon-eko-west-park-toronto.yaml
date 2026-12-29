@@ -15,7 +15,7 @@ coverage:
     also serves broader Canadian healthcare, transit, and commercial facilities).
 access: paid-commercial
 status: active
-last_verified: '2026-12-28'
+last_verified: '2026-12-29'
 verification:
   method: fetched-page
   confidence: high
@@ -44,3 +44,11 @@ notes: Toronto's West Park Healthcare Centre is a LEED Silver rehabilitation fac
   with 30-year facility services managed by EllisDon. Public marketing site provides
   platform overview and client testimonial without disclosing technical architecture
   or pricing.
+pricing:
+  model: enterprise-quote
+  summary: "Bespoke enterprise building digital twin scoped per facility or portfolio (deployed at West Park under EllisDon's 30-year facility services agreement); no public pricing is disclosed."
+  currency: unspecified
+terms:
+  summary: "Proprietary commercial platform and hospital operations deployment with no public SaaS license agreement or open data terms published online."
+  commercial_use: paid-license-required
+  redistribution: prohibited

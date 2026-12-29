@@ -14,7 +14,7 @@ coverage:
     km2) north from Lake Ontario.
 access: paid-commercial
 status: active
-last_verified: '2026-12-28'
+last_verified: '2026-12-29'
 verification:
   method: search-snippet
   confidence: high
@@ -48,3 +48,11 @@ tags:
 notes: Operational technical twin maintained in-house by Toronto Water and York
   Region hydraulic specialists (not a public 3D viewer). Listed as part of Toronto Water's
   broader system supplying 7.3 million residents.
+pricing:
+  model: project-internal
+  summary: "Commissioned hydraulic digital twin built by WSP (with HydraTek) for Toronto Water and York Region; not offered as a standalone commercial product or dataset."
+  currency: unspecified
+terms:
+  summary: "Operational municipal water-transmission model maintained in-house by Toronto Water and York Region; no public viewer or external licensing terms are published."
+  commercial_use: project-only
+  redistribution: prohibited

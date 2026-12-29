@@ -12,7 +12,7 @@ coverage:
   area_notes: Oshawa Executive Airport (CYOO, Durham Region / eastern GTA).
 access: paid-commercial
 status: static-snapshot
-last_verified: '2026-12-28'
+last_verified: '2026-12-29'
 verification:
   method: fetched-page
   confidence: high
@@ -31,3 +31,12 @@ tags:
 - cyoo
 - oshawa
 - commercial
+pricing:
+  model: one-time
+  summary: €16.12 one-time digital download on Flightsim.to Store (regional VAT/taxes may apply).
+  currency: EUR
+terms:
+  summary: Sold under Flightsim.to Store Terms of Service and developer license for personal non-commercial MSFS use; no unauthorized resale, sharing, or redistribution of add-on files.
+  commercial_use: prohibited
+  redistribution: prohibited
+  terms_url: https://flightsim.to/terms

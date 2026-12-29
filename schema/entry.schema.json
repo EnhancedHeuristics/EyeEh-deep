@@ -187,6 +187,81 @@
         "source-build-only"
       ]
     },
+    "pricing": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["model", "summary"],
+      "properties": {
+        "model": {
+          "type": "string",
+          "enum": [
+            "one-time",
+            "subscription",
+            "usage-based",
+            "freemium-tiered",
+            "enterprise-quote",
+            "ticket-admission",
+            "fee-schedule",
+            "project-internal"
+          ]
+        },
+        "summary": {
+          "type": "string",
+          "minLength": 10,
+          "maxLength": 260
+        },
+        "currency": {
+          "type": "string",
+          "enum": ["CAD", "USD", "EUR", "GBP", "AUD", "mixed", "unspecified"]
+        },
+        "free_tier": {
+          "type": "string",
+          "maxLength": 180
+        },
+        "pricing_url": {
+          "type": "string",
+          "pattern": "^https?://[^\\s]+$"
+        }
+      }
+    },
+    "terms": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["summary"],
+      "properties": {
+        "summary": {
+          "type": "string",
+          "minLength": 10,
+          "maxLength": 280
+        },
+        "commercial_use": {
+          "type": "string",
+          "enum": [
+            "allowed",
+            "paid-license-required",
+            "restricted",
+            "prohibited",
+            "project-only",
+            "varies-by-item",
+            "unknown"
+          ]
+        },
+        "redistribution": {
+          "type": "string",
+          "enum": [
+            "allowed-with-attribution",
+            "restricted",
+            "prohibited",
+            "varies-by-item",
+            "unknown"
+          ]
+        },
+        "terms_url": {
+          "type": "string",
+          "pattern": "^https?://[^\\s]+$"
+        }
+      }
+    },
     "status": {
       "type": "string",
       "enum": [

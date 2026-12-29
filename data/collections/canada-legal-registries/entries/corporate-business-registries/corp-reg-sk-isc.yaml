@@ -24,3 +24,14 @@ tags:
   - "corporate-registry"
   - "sk-ca"
 notes: "Official Saskatchewan entity filings and certified profile reports carry statutory fees; basic cross-Canada lookup is available via Canada's Business Registries."
+pricing:
+  model: fee-schedule
+  summary: "ISC Saskatchewan Corporate Registry fees: CAD $10 Profile Report, $15 Certificate of Status, $12 per supporting document order, $5 electronic certification ($40 manual), and $75 optional priority processing."
+  currency: CAD
+  free_tier: "Basic cross-Canada entity lookup is free via Canada's Business Registries."
+  pricing_url: "https://www.saskregistries.ca/fees/corporateregistryfees"
+terms:
+  summary: "Operated by Information Services Corporation (ISC) under Government of Saskatchewan statutory authority and legal terms. Official reports and certificates require an account and per-transaction statutory fees."
+  commercial_use: restricted
+  redistribution: restricted
+  terms_url: "https://www.saskregistries.ca/about/legal"

@@ -14,7 +14,7 @@ coverage:
   area_notes: 16 km Ontario Line corridor and 15 proposed stations across Toronto.
 access: paid-commercial
 status: active
-last_verified: '2026-12-28'
+last_verified: '2026-12-29'
 verification:
   method: fetched-page
   confidence: high
@@ -49,3 +49,11 @@ tags:
 notes: Distinct Esri-based 3D spatial hub complementing the Bentley ProjectWise/iTwin/SYNCHRO
   technical delivery stack used by the Ontario Line technical advisor JV. Internal/stakeholder
   platform rather than a public viewer.
+pricing:
+  model: project-internal
+  summary: "Commissioned project delivery built by HDR on Esri ArcGIS for Metrolinx's Ontario Line subway; not sold as a standalone public SKU or subscription."
+  currency: unspecified
+terms:
+  summary: "Internal Metrolinx and HDR project stakeholder platform; no public end-user license or open access terms are published."
+  commercial_use: project-only
+  redistribution: prohibited

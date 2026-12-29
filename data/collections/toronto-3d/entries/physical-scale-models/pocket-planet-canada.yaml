@@ -10,7 +10,7 @@ coverage:
   area_notes: Little Toronto covers downtown landmarks (CN Tower, Union Station, Rogers Centre, AGO, City Hall, Distillery District, St. Lawrence Market) within a wider Canada-wide exhibit.
 access: in-person-ticketed
 status: active
-last_verified: '2026-12-28'
+last_verified: '2026-12-29'
 verification:
   method: fetched-page
   confidence: high
@@ -39,3 +39,13 @@ tags:
 - yonge-dundas
 - ho-scale
 notes: Opened August 5, 2021 as Little Canada (originally Our Home and Miniature Land); acquired by UK company Pocket Planet and rebranded in 2026. Features 3D-printed buildings, a 128-camera photogrammetry booth for 1:87 Pocket Minis, Rogers Centre (5×5 ft, ~2,500 hrs, working retractable roof), Distillery District (~500 hrs), St. Lawrence Market with open interior roof, and Little Sankofa Square (renamed Aug 2025).
+pricing:
+  model: ticket-admission
+  summary: "Timed-entry tickets via Fever (CAD; dynamic pricing by slot, from CAD$34.00 observed on Fever; typical child and late-afternoon discounts apply). School/large-group bookings separate; 3D Pocket Mini booth priced extra."
+  currency: CAD
+  free_tier: "Young children/infants enter free with ticket booking (verify current age cutoff at checkout)."
+  pricing_url: https://feverup.com/m/703810
+terms:
+  summary: "Tickets are valid for single timed entry (no re-entry) via Fever platform terms; children under 13 require adult supervision. Handheld personal photography allowed; tripods, selfie sticks, and commercial filming are restricted. Official Terms PDF linked from site footer."
+  commercial_use: restricted
+  redistribution: prohibited

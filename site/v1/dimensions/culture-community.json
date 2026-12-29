@@ -1456,7 +1456,7 @@
         "granville-island",
         "physical-model"
       ],
-      "last_verified": "2026-12-28",
+      "last_verified": "2026-12-29",
       "verification": {
         "method": "fetched-page",
         "confidence": "high",
@@ -1466,6 +1466,19 @@
         "discovered_via": "web-search",
         "added_by": "antigravity-agent",
         "added_date": "2026-12-28"
+      },
+      "pricing": {
+        "model": "ticket-admission",
+        "summary": "General museum admission (includes O-gauge model railway): CAD$8.00 adult, $6.00 ages 18 and under, plus GST; historic railcar guided tours priced separately (Trans-Canada Limited $22.25 adult, $18.00 senior/student).",
+        "currency": "CAD",
+        "free_tier": "Children 5 and under and support workers accompanying visitors receive free general admission; free on-site parking.",
+        "pricing_url": "https://www.cranbrookhistorycentre.com/visit/hours-information/"
+      },
+      "terms": {
+        "summary": "Website terms allow single temporary personal non-commercial download only (no copying, commercial use, or public display). Archival photographs are digitized and sold via CBIRH for research/private study; publication requires permission and credit to CHC and CBIRH.",
+        "commercial_use": "restricted",
+        "redistribution": "restricted",
+        "terms_url": "https://www.cranbrookhistorycentre.com/terms-of-service/"
       },
       "collection": "bc-vancouver-3d",
       "collection_name": "BC & Vancouver 3D Index",
@@ -1573,7 +1586,7 @@
       },
       "access": "paid-commercial",
       "status": "active",
-      "last_verified": "2026-12-28",
+      "last_verified": "2026-12-29",
       "verification": {
         "method": "fetched-page",
         "confidence": "high"
@@ -1601,6 +1614,16 @@
         "commercial"
       ],
       "notes": "Represents 2021–22 airport layout. Installed via Orbx Central (Windows) or simMarket.",
+      "pricing": {
+        "model": "one-time",
+        "summary": "AUD$24.99 one-time list price on OrbxDirect (free upgrade to MSFS 2024 native edition for MSFS 2020 owners); also distributed via simMarket.",
+        "currency": "AUD"
+      },
+      "terms": {
+        "summary": "Standard OrbxDirect EULA grants a single-user, non-exclusive, non-transferable license for personal non-commercial simulation use; separate Commercial Use License required for business use. No redistribution.",
+        "commercial_use": "paid-license-required",
+        "redistribution": "prohibited"
+      },
       "collection": "toronto-3d",
       "collection_name": "Toronto 3D Index",
       "jurisdiction": "ON",
@@ -1623,7 +1646,7 @@
       },
       "access": "paid-commercial",
       "status": "active",
-      "last_verified": "2026-12-28",
+      "last_verified": "2026-12-29",
       "verification": {
         "method": "fetched-page",
         "confidence": "high"
@@ -1648,6 +1671,17 @@
         "commercial"
       ],
       "notes": "Requires disabling default Asobo CYTZ. Delete bundled CNTower.bgl for compatibility with Roman Design's GTA pack.",
+      "pricing": {
+        "model": "one-time",
+        "summary": "€17.32 one-time digital download on Flightsim.to Store (regional VAT/taxes may apply).",
+        "currency": "EUR"
+      },
+      "terms": {
+        "summary": "Sold under Flightsim.to Store Terms of Service and developer license for personal non-commercial MSFS use; no unauthorized resale, sharing, or redistribution of add-on files.",
+        "commercial_use": "prohibited",
+        "redistribution": "prohibited",
+        "terms_url": "https://flightsim.to/terms"
+      },
       "collection": "toronto-3d",
       "collection_name": "Toronto 3D Index",
       "jurisdiction": "ON",
@@ -1670,7 +1704,7 @@
       },
       "access": "paid-commercial",
       "status": "active",
-      "last_verified": "2026-12-28",
+      "last_verified": "2026-12-29",
       "verification": {
         "method": "fetched-page",
         "confidence": "high"
@@ -1704,6 +1738,17 @@
         "commercial"
       ],
       "notes": "Supports Windows, macOS, and Linux (8 GB+ VRAM recommended).",
+      "pricing": {
+        "model": "one-time",
+        "summary": "US$24.95 regular one-time price on X-Plane.org Store (US$14.97 sale observed Dec 2026); also listed on Steam.",
+        "currency": "USD"
+      },
+      "terms": {
+        "summary": "X-Plane.org Store license grants personal private use only (no ownership transfer, all sales final); reselling, sharing download links/serial keys, or uploading files is prohibited.",
+        "commercial_use": "prohibited",
+        "redistribution": "prohibited",
+        "terms_url": "https://store.x-plane.org/Terms-and-Conditions_ep_2-1.html"
+      },
       "collection": "toronto-3d",
       "collection_name": "Toronto 3D Index",
       "jurisdiction": "ON",
@@ -1925,7 +1970,7 @@
       },
       "access": "paid-commercial",
       "status": "active",
-      "last_verified": "2026-12-28",
+      "last_verified": "2026-12-29",
       "verification": {
         "method": "fetched-page",
         "confidence": "high"
@@ -1947,6 +1992,18 @@
         "commercial"
       ],
       "notes": "GTA-adjacent (~50 miles east of Toronto); requires paid iRacing membership and track content.",
+      "pricing": {
+        "model": "subscription",
+        "summary": "Requires an active iRacing membership (regular US$14.75/mo, US$37.50/3 mo, US$124.50/yr, or US$222.50/2 yr; new-member promos lower) plus a US$14.95 one-time track license fee. Volume discounts apply (10%–15%).",
+        "currency": "USD",
+        "pricing_url": "https://www.iracing.com/membership/"
+      },
+      "terms": {
+        "summary": "Licensed under iRacing Terms of Use and EULA for personal account play while subscribed; no ownership transfer, account sharing, or asset redistribution permitted. Canadian taxes apply at checkout.",
+        "commercial_use": "prohibited",
+        "redistribution": "prohibited",
+        "terms_url": "https://www.iracing.com/legal/"
+      },
       "collection": "toronto-3d",
       "collection_name": "Toronto 3D Index",
       "jurisdiction": "ON",
@@ -2136,7 +2193,7 @@
       },
       "access": "paid-commercial",
       "status": "static-snapshot",
-      "last_verified": "2026-12-28",
+      "last_verified": "2026-12-29",
       "verification": {
         "method": "fetched-page",
         "confidence": "high"
@@ -2158,6 +2215,16 @@
         "commercial"
       ],
       "notes": "Requires MSTS or Open Rails plus Xtracks, NewRoads, and MSTSBin.",
+      "pricing": {
+        "model": "one-time",
+        "summary": "US$30.00 one-time digital download from Maple Leaf Tracks (Update 1.2 sold separately for US$10.00).",
+        "currency": "USD"
+      },
+      "terms": {
+        "summary": "Single-user personal non-commercial license for MSTS or free Open Rails; redistributing, reselling, or packaging original shapes, textures, or route files in third-party downloads is prohibited.",
+        "commercial_use": "prohibited",
+        "redistribution": "prohibited"
+      },
       "collection": "toronto-3d",
       "collection_name": "Toronto 3D Index",
       "jurisdiction": "ON",
@@ -2230,7 +2297,7 @@
       },
       "access": "paid-commercial",
       "status": "static-snapshot",
-      "last_verified": "2026-12-28",
+      "last_verified": "2026-12-29",
       "verification": {
         "method": "fetched-page",
         "confidence": "high"
@@ -2260,6 +2327,16 @@
         "commercial"
       ],
       "notes": "Requires Microsoft Train Simulator or free Open Rails simulator plus Xtracks (Windows).",
+      "pricing": {
+        "model": "one-time",
+        "summary": "US$25.00 one-time digital download from Maple Leaf Tracks (requires MSTS or free Open Rails simulator).",
+        "currency": "USD"
+      },
+      "terms": {
+        "summary": "Single-user personal non-commercial license for MSTS or Open Rails; redistributing, reselling, or bundling original shapes, textures, or route files into public downloads is prohibited.",
+        "commercial_use": "prohibited",
+        "redistribution": "prohibited"
+      },
       "collection": "toronto-3d",
       "collection_name": "Toronto 3D Index",
       "jurisdiction": "ON",
@@ -2394,7 +2471,7 @@
       },
       "access": "in-person-ticketed",
       "status": "active",
-      "last_verified": "2026-12-28",
+      "last_verified": "2026-12-29",
       "verification": {
         "method": "fetched-page",
         "confidence": "high",
@@ -2423,6 +2500,19 @@
         "miniland"
       ],
       "notes": "Brick-count discrepancy noted between the main web page (\"half a million\") and the downloadable education packet PDF (\"over 1.5 Million\"). Note there is no official retail LEGO Architecture Toronto Skyline set as of Dec 2026.",
+      "pricing": {
+        "model": "ticket-admission",
+        "summary": "Timed-entry tickets from CAD$21.99 advance online or $24.99 on the day (+ taxes and $3.99 transaction fee; VR excluded). Annual Pass $59 new / $44.25 renewal (+ taxes and $4.99 fee). Activity pack $7.50.",
+        "currency": "CAD",
+        "free_tier": "Children under 2 enter free; all adults (18+) must be accompanied by a child aged 17 or younger.",
+        "pricing_url": "https://www.legolanddiscoverycentre.com/toronto/tickets-passes/"
+      },
+      "terms": {
+        "summary": "One-time timed entry only; adults (18+) must be accompanied by a child 17 or younger. Operated under LEGO Discovery Center Holding A/S Booking Terms. Personal photography is allowed; press/commercial filming requires prior authorization.",
+        "commercial_use": "restricted",
+        "redistribution": "prohibited",
+        "terms_url": "https://www.legolanddiscoverycentre.com/toronto/security-privacy/booking-terms/"
+      },
       "collection": "toronto-3d",
       "collection_name": "Toronto 3D Index",
       "jurisdiction": "ON",
@@ -2486,7 +2576,7 @@
       },
       "access": "in-person-ticketed",
       "status": "active",
-      "last_verified": "2026-12-28",
+      "last_verified": "2026-12-29",
       "verification": {
         "method": "fetched-page",
         "confidence": "high",
@@ -2521,6 +2611,17 @@
         "liberty-village"
       ],
       "notes": "Rebuilt at roughly two-thirds the size of the original Liberty Village basement layout after its 2013 move. Check the club website for public show ticket/schedule dates; founder/club president David MacLean later helped initiate Little Canada (now Pocket Planet Canada).",
+      "pricing": {
+        "model": "ticket-admission",
+        "summary": "Public open-house shows (Dec, Feb, Family Day): recent published rates CAD$15.00 adult, $12.00 senior, $10.00 child (3–15), $45.00 family (max 5, up to 2 adults), at the door (cash/debit/credit). Verify current show dates.",
+        "currency": "CAD",
+        "pricing_url": "https://www.modelrailroadclub.com/"
+      },
+      "terms": {
+        "summary": "Open-house tickets are purchased at the door with free on-site parking; venue is upstairs and not wheelchair accessible. No formal photography or reproduction licence terms are published on the club website.",
+        "commercial_use": "unknown",
+        "redistribution": "unknown"
+      },
       "collection": "toronto-3d",
       "collection_name": "Toronto 3D Index",
       "jurisdiction": "ON",
@@ -2588,7 +2689,7 @@
         "scope": "quebec-city"
       },
       "access": "in-person-ticketed",
-      "status": "active",
+      "status": "unknown",
       "tags": [
         "quebec-city",
         "diorama",
@@ -2596,7 +2697,7 @@
         "old-quebec",
         "museum"
       ],
-      "last_verified": "2026-12-28",
+      "last_verified": "2026-12-29",
       "verification": {
         "method": "fetched-page",
         "confidence": "high"
@@ -2605,6 +2706,17 @@
         "discovered_via": "web-search",
         "added_by": "antigravity-agent",
         "added_date": "2026-12-28"
+      },
+      "pricing": {
+        "model": "ticket-admission",
+        "summary": "Official site reports Musée du Fort is closed for an indefinite period; individual daily ticket rates are not currently published or sold online. Group reservations previously required 15+ attendees.",
+        "currency": "CAD",
+        "pricing_url": "https://museedufort.com/en/"
+      },
+      "terms": {
+        "summary": "No active visitor ticketing, photography, or reproduction terms are published during the indefinite closure notice on museedufort.com. Historical media photos carry photographer credit; verify reopening status directly before visiting.",
+        "commercial_use": "unknown",
+        "redistribution": "unknown"
       },
       "collection": "quebec-montreal-3d",
       "collection_name": "Québec & Montréal 3D Index",
@@ -3007,7 +3119,7 @@
       },
       "access": "in-person-ticketed",
       "status": "active",
-      "last_verified": "2026-12-28",
+      "last_verified": "2026-12-29",
       "verification": {
         "method": "fetched-page",
         "confidence": "high",
@@ -3047,6 +3159,18 @@
         "ho-scale"
       ],
       "notes": "Opened August 5, 2021 as Little Canada (originally Our Home and Miniature Land); acquired by UK company Pocket Planet and rebranded in 2026. Features 3D-printed buildings, a 128-camera photogrammetry booth for 1:87 Pocket Minis, Rogers Centre (5×5 ft, ~2,500 hrs, working retractable roof), Distillery District (~500 hrs), St. Lawrence Market with open interior roof, and Little Sankofa Square (renamed Aug 2025).",
+      "pricing": {
+        "model": "ticket-admission",
+        "summary": "Timed-entry tickets via Fever (CAD; dynamic pricing by slot, from CAD$34.00 observed on Fever; typical child and late-afternoon discounts apply). School/large-group bookings separate; 3D Pocket Mini booth priced extra.",
+        "currency": "CAD",
+        "free_tier": "Young children/infants enter free with ticket booking (verify current age cutoff at checkout).",
+        "pricing_url": "https://feverup.com/m/703810"
+      },
+      "terms": {
+        "summary": "Tickets are valid for single timed entry (no re-entry) via Fever platform terms; children under 13 require adult supervision. Handheld personal photography allowed; tripods, selfie sticks, and commercial filming are restricted. Official Terms PDF linked from site footer.",
+        "commercial_use": "restricted",
+        "redistribution": "prohibited"
+      },
       "collection": "toronto-3d",
       "collection_name": "Toronto 3D Index",
       "jurisdiction": "ON",
@@ -3111,7 +3235,7 @@
       },
       "access": "paid-commercial",
       "status": "static-snapshot",
-      "last_verified": "2026-12-28",
+      "last_verified": "2026-12-29",
       "verification": {
         "method": "fetched-page",
         "confidence": "high"
@@ -3134,6 +3258,16 @@
         "pearson-airport",
         "commercial"
       ],
+      "pricing": {
+        "model": "one-time",
+        "summary": "€17.95 one-time digital download on simMarket (observed Dec 2026; regional VAT/taxes may apply).",
+        "currency": "EUR"
+      },
+      "terms": {
+        "summary": "Sold via simMarket (simFlight GmbH) as vendor agent under General Terms of Business and developer license for personal non-commercial MSFS use; redistribution or resale of files is prohibited.",
+        "commercial_use": "prohibited",
+        "redistribution": "prohibited"
+      },
       "collection": "toronto-3d",
       "collection_name": "Toronto 3D Index",
       "jurisdiction": "ON",
@@ -3313,7 +3447,7 @@
       },
       "access": "paid-commercial",
       "status": "static-snapshot",
-      "last_verified": "2026-12-28",
+      "last_verified": "2026-12-29",
       "verification": {
         "method": "fetched-page",
         "confidence": "high"
@@ -3343,6 +3477,16 @@
         "commercial"
       ],
       "notes": "Serves as a digital preservation snapshot of the longtime GTA general aviation airport (control tower previously closed IRL; airport subsequently closed).",
+      "pricing": {
+        "model": "one-time",
+        "summary": "CAD$16.00 one-time direct download from Roman Design store (also sold via Orbx Partner storefront).",
+        "currency": "CAD"
+      },
+      "terms": {
+        "summary": "Licensed for personal non-commercial MSFS entertainment use with all digital sales final (no refunds); unauthorized modification, repacking, commercial use, or redistribution is prohibited.",
+        "commercial_use": "prohibited",
+        "redistribution": "prohibited"
+      },
       "collection": "toronto-3d",
       "collection_name": "Toronto 3D Index",
       "jurisdiction": "ON",
@@ -3365,7 +3509,7 @@
       },
       "access": "paid-commercial",
       "status": "static-snapshot",
-      "last_verified": "2026-12-28",
+      "last_verified": "2026-12-29",
       "verification": {
         "method": "fetched-page",
         "confidence": "high"
@@ -3388,6 +3532,17 @@
         "oshawa",
         "commercial"
       ],
+      "pricing": {
+        "model": "one-time",
+        "summary": "€16.12 one-time digital download on Flightsim.to Store (regional VAT/taxes may apply).",
+        "currency": "EUR"
+      },
+      "terms": {
+        "summary": "Sold under Flightsim.to Store Terms of Service and developer license for personal non-commercial MSFS use; no unauthorized resale, sharing, or redistribution of add-on files.",
+        "commercial_use": "prohibited",
+        "redistribution": "prohibited",
+        "terms_url": "https://flightsim.to/terms"
+      },
       "collection": "toronto-3d",
       "collection_name": "Toronto 3D Index",
       "jurisdiction": "ON",
@@ -3501,7 +3656,7 @@
       },
       "access": "paid-commercial",
       "status": "static-snapshot",
-      "last_verified": "2026-12-28",
+      "last_verified": "2026-12-29",
       "verification": {
         "method": "fetched-page",
         "confidence": "high"
@@ -3538,6 +3693,17 @@
         "commercial"
       ],
       "notes": "Compatible with Windows, macOS, and Linux (XP12 only; 45% upgrade discount noted for XP11 owners).",
+      "pricing": {
+        "model": "one-time",
+        "summary": "US$25.55 one-time price on X-Plane.org Store (45% upgrade discount noted for XP11 owners); also listed on Steam.",
+        "currency": "USD"
+      },
+      "terms": {
+        "summary": "X-Plane.org Store license grants personal private use only (no ownership transfer, all sales final); reselling, sharing download links/serial keys, or uploading files is prohibited. Underlying OSM data © OpenStreetMap contributors.",
+        "commercial_use": "prohibited",
+        "redistribution": "prohibited",
+        "terms_url": "https://store.x-plane.org/Terms-and-Conditions_ep_2-1.html"
+      },
       "collection": "toronto-3d",
       "collection_name": "Toronto 3D Index",
       "jurisdiction": "ON",
@@ -3623,7 +3789,7 @@
         "miniatures",
         "physical-model"
       ],
-      "last_verified": "2026-12-28",
+      "last_verified": "2026-12-29",
       "verification": {
         "method": "fetched-page",
         "confidence": "high",
@@ -3633,6 +3799,18 @@
         "discovered_via": "web-search",
         "added_by": "antigravity-agent",
         "added_date": "2026-12-28"
+      },
+      "pricing": {
+        "model": "ticket-admission",
+        "summary": "Annual SUPERTRAIN show admission CAD$15.00 adult (17+), $5.00 youth (7–16); 2-day online pass $24 adult / $8 youth. CMRS society membership is CAD$20.00/year (excludes SUPERTRAIN).",
+        "currency": "CAD",
+        "free_tier": "Children 6 and under free at SUPERTRAIN; Access2 caregivers, exhibitors, and volunteers free. Most non-SUPERTRAIN society events free to CMRS members.",
+        "pricing_url": "https://www.supertrain.ca/"
+      },
+      "terms": {
+        "summary": "SUPERTRAIN tickets available online or at the door (2-day passes online only); exhibitors and volunteers enter free. Website and newsletter submissions are managed by CMRS; formal photography or reproduction terms are not published online.",
+        "commercial_use": "unknown",
+        "redistribution": "unknown"
       },
       "collection": "alberta-calgary-edmonton-3d",
       "collection_name": "Alberta, Calgary & Edmonton 3D Index",
@@ -3851,7 +4029,7 @@
       },
       "access": "paid-commercial",
       "status": "active",
-      "last_verified": "2026-12-28",
+      "last_verified": "2026-12-29",
       "verification": {
         "method": "search-snippet",
         "confidence": "high"
@@ -3872,6 +4050,18 @@
         "landmarks",
         "commercial"
       ],
+      "pricing": {
+        "model": "one-time",
+        "summary": "US$12.99 one-time direct from SamScene3D (MSFS 2020/2024); also sold on Flightsim.to Store, Orbx, and simMarket where regional pricing applies.",
+        "currency": "USD",
+        "pricing_url": "https://samscene.com/products/toronto-city-times-for-msfs"
+      },
+      "terms": {
+        "summary": "Sold under Flightsim.to Store Terms of Service (and respective storefront EULAs) for personal non-commercial MSFS use; no unauthorized resale, sharing, or file redistribution.",
+        "commercial_use": "prohibited",
+        "redistribution": "prohibited",
+        "terms_url": "https://flightsim.to/terms"
+      },
       "collection": "toronto-3d",
       "collection_name": "Toronto 3D Index",
       "jurisdiction": "ON",
@@ -4050,7 +4240,7 @@
       },
       "access": "paid-commercial",
       "status": "active",
-      "last_verified": "2026-12-28",
+      "last_verified": "2026-12-29",
       "verification": {
         "method": "fetched-page",
         "confidence": "high",
@@ -4073,6 +4263,18 @@
         "commercial-kit"
       ],
       "notes": "Commercial physical miniature kit manufactured from corn-derived PLA; includes magnetic (+Mag) and display-case variants.",
+      "pricing": {
+        "model": "one-time",
+        "summary": "One-time USD purchase (no subscription): Mini+Mag $19.00, Mini+Box $29.00, Basic $59.00, Basic+Mag $79.00. North America shipping $12.90 (free at $99+). Import duties/VAT are recipient's responsibility.",
+        "currency": "USD",
+        "pricing_url": "https://blockskyline.com/product/toronto-city-building-set/"
+      },
+      "terms": {
+        "summary": "Independently produced by Changzhou Quwan Mocheng Toys Co., Ltd. (unaffiliated with building owners or third-party toy brands). 14-day unused returns and free replacement parts for transit damage. Designs, photos, and guides belong to Block Skyline; all rights reserved.",
+        "commercial_use": "prohibited",
+        "redistribution": "prohibited",
+        "terms_url": "https://blockskyline.com/terms-of-service/"
+      },
       "collection": "toronto-3d",
       "collection_name": "Toronto 3D Index",
       "jurisdiction": "ON",
@@ -4147,7 +4349,7 @@
       },
       "access": "paid-commercial",
       "status": "active",
-      "last_verified": "2026-12-28",
+      "last_verified": "2026-12-29",
       "verification": {
         "method": "fetched-page",
         "confidence": "high"
@@ -4181,6 +4383,17 @@
         "gtha"
       ],
       "notes": "Covers western GTHA (Hamilton–Oakville) rather than downtown Toronto. Base game ships CN freight only; community Toronto Commuter 2024 pack adds GO Transit/VIA liveries and timetable.",
+      "pricing": {
+        "model": "one-time",
+        "summary": "US$24.99 / CDN$32.50 regular Steam DLC price (frequently discounted, e.g. US$7.49 / CDN$9.75 at 70% off observed Dec 2026). Requires base Train Sim World game.",
+        "currency": "mixed"
+      },
+      "terms": {
+        "summary": "Licensed under the Steam Subscriber Agreement and Dovetail Games terms as a personal, non-transferable, non-commercial DLC subscription license; no resale or asset redistribution.",
+        "commercial_use": "prohibited",
+        "redistribution": "prohibited",
+        "terms_url": "https://store.steampowered.com/subscriber_agreement/"
+      },
       "collection": "toronto-3d",
       "collection_name": "Toronto 3D Index",
       "jurisdiction": "ON",

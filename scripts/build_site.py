@@ -20,7 +20,7 @@ from scripts.build_catalog import compute_stats, load_collections
 
 SITE_ORIGIN = "https://deep.eyeeh.ca"
 REPO_URL = "https://github.com/TitanHold/EyeEh-deep"
-ASSET_VERSION = "3"
+ASSET_VERSION = "4"
 SITE_DIR = REPO_ROOT / "site"
 
 BRAND_SVG = (
@@ -343,6 +343,8 @@ def _render_entry_card(entry: dict[str, Any], cat_name: str, *, show_collection:
     col_name = entry.get("_collection_name", entry.get("collection_name", ""))
     col_id = entry.get("_collection", entry.get("collection", ""))
     tags = entry.get("tags") or []
+    pricing = entry.get("pricing") if isinstance(entry.get("pricing"), dict) else {}
+    terms = entry.get("terms") if isinstance(entry.get("terms"), dict) else {}
     search_blob = " ".join(
         [
             str(entry.get("name", "")),
@@ -353,6 +355,12 @@ def _render_entry_card(entry: dict[str, Any], cat_name: str, *, show_collection:
             str(col_id),
             str(jur),
             str(entry.get("_city", entry.get("city", ""))),
+            str(pricing.get("model", "")),
+            str(pricing.get("summary", "")),
+            str(pricing.get("free_tier", "")),
+            str(terms.get("summary", "")),
+            str(terms.get("commercial_use", "")),
+            str(terms.get("redistribution", "")),
             " ".join(str(x) for x in tags),
             " ".join(str(x) for x in (entry.get("creators") or [])),
             " ".join(str(x) for x in (entry.get("tech_stack") or [])),
@@ -379,14 +387,23 @@ def _render_entry_card(entry: dict[str, Any], cat_name: str, *, show_collection:
     ]
     if entry.get("license"):
         meta_items.append(f'<div><dt>{_bi("License", "Licence")}</dt><dd>{_e(entry["license"])}</dd></div>')
+    if pricing.get("summary"):
+        meta_items.append(f'<div><dt>{_bi("Pricing", "Tarifs")}</dt><dd>{_e(pricing["summary"])}</dd></div>')
+    if terms.get("summary"):
+        meta_items.append(f'<div><dt>{_bi("Terms", "Conditions")}</dt><dd>{_e(terms["summary"])}</dd></div>')
     if entry.get("formats"):
         meta_items.append(f'<div><dt>{_bi("Formats", "Formats")}</dt><dd>{_e(", ".join(entry["formats"][:4]))}</dd></div>')
 
-    links = [f'<a class="btn btn-primary btn-small" href="{_e(entry["url"])}" rel="noopener noreferrer">{_bi("Open Resource", "Ouvrir")}</a>']
+    primary_url = entry["url"]
+    links = [f'<a class="btn btn-primary btn-small" href="{_e(primary_url)}" rel="noopener noreferrer">{_bi("Open Resource", "Ouvrir")}</a>']
     if entry.get("demo_url"):
         links.append(f'<a class="btn btn-secondary btn-small" href="{_e(entry["demo_url"])}" rel="noopener noreferrer">{_bi("Demo", "Démo")}</a>')
     if entry.get("repo_url"):
         links.append(f'<a class="btn btn-secondary btn-small" href="{_e(entry["repo_url"])}" rel="noopener noreferrer">{_bi("Repo", "Dépôt")}</a>')
+    if pricing.get("pricing_url") and pricing["pricing_url"] != primary_url:
+        links.append(f'<a class="btn btn-secondary btn-small" href="{_e(pricing["pricing_url"])}" rel="noopener noreferrer">{_bi("Pricing", "Tarifs")}</a>')
+    if terms.get("terms_url") and terms["terms_url"] != primary_url:
+        links.append(f'<a class="btn btn-secondary btn-small" href="{_e(terms["terms_url"])}" rel="noopener noreferrer">{_bi("Terms", "Conditions")}</a>')
 
     tags_html = ""
     if tags:
@@ -719,6 +736,64 @@ def _build_openapi_spec(
                         "access": {"type": "string"},
                         "status": {"type": "string"},
                         "open_source": {"type": "boolean"},
+                        "pricing": {
+                            "type": "object",
+                            "additionalProperties": False,
+                            "required": ["model", "summary"],
+                            "properties": {
+                                "model": {
+                                    "type": "string",
+                                    "enum": [
+                                        "one-time",
+                                        "subscription",
+                                        "usage-based",
+                                        "freemium-tiered",
+                                        "enterprise-quote",
+                                        "ticket-admission",
+                                        "fee-schedule",
+                                        "project-internal",
+                                    ],
+                                },
+                                "summary": {"type": "string", "minLength": 10, "maxLength": 260},
+                                "currency": {
+                                    "type": "string",
+                                    "enum": ["CAD", "USD", "EUR", "GBP", "AUD", "mixed", "unspecified"],
+                                },
+                                "free_tier": {"type": "string", "maxLength": 180},
+                                "pricing_url": {"type": "string", "format": "uri"},
+                            },
+                        },
+                        "terms": {
+                            "type": "object",
+                            "additionalProperties": False,
+                            "required": ["summary"],
+                            "properties": {
+                                "summary": {"type": "string", "minLength": 10, "maxLength": 280},
+                                "commercial_use": {
+                                    "type": "string",
+                                    "enum": [
+                                        "allowed",
+                                        "paid-license-required",
+                                        "restricted",
+                                        "prohibited",
+                                        "project-only",
+                                        "varies-by-item",
+                                        "unknown",
+                                    ],
+                                },
+                                "redistribution": {
+                                    "type": "string",
+                                    "enum": [
+                                        "allowed-with-attribution",
+                                        "restricted",
+                                        "prohibited",
+                                        "varies-by-item",
+                                        "unknown",
+                                    ],
+                                },
+                                "terms_url": {"type": "string", "format": "uri"},
+                            },
+                        },
                         "last_verified": {"type": "string"},
                     },
                 },

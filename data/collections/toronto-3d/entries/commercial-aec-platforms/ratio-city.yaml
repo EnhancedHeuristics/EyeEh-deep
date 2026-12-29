@@ -15,7 +15,7 @@ coverage:
     deep coverage of Toronto and the GTA.
 access: paid-commercial
 status: active
-last_verified: '2026-12-28'
+last_verified: '2026-12-29'
 verification:
   method: fetched-page
   confidence: high
@@ -56,3 +56,14 @@ notes: Founded in Toronto in 2017; acquired by Esri Canada Limited effective Jun
   2023 (announced September 6, 2023) and operates as Ratio.City, a division of Esri
   Canada. Paid SaaS with a free trial offered on the site; ISO 27001, 27017, and 27018
   certified.
+pricing:
+  model: freemium-tiered
+  summary: "Per-user SaaS: Explorer $100 CAD/user/mo annual ($110 monthly, 1 region); Builder $300 CAD/user/mo annual ($330 monthly, 3D massing & projects); Custom quotes for multi-region, Canada-wide data, SSO, and 5+ user discounts."
+  currency: CAD
+  free_tier: "Free Guest tier to join shared projects as a viewer and add comments to Stories."
+  pricing_url: https://www.ratio.city/plans-and-pricing
+terms:
+  summary: "Ratio.City Platform License Agreement with Ratio.City, a division of Esri Canada Limited (Toronto). Covers authorized End Users under commercial ordering terms; Customer Data remains customer-owned."
+  commercial_use: paid-license-required
+  redistribution: restricted
+  terms_url: https://www.ratio.city/terms-of-service

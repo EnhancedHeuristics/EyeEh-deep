@@ -12,7 +12,7 @@ coverage:
   area_notes: Toronto Pearson International Airport (CYYZ, Mississauga/Etobicoke border).
 access: paid-commercial
 status: active
-last_verified: '2026-12-28'
+last_verified: '2026-12-29'
 verification:
   method: fetched-page
   confidence: high
@@ -34,3 +34,11 @@ tags:
 - pearson-airport
 - commercial
 notes: Represents 2021–22 airport layout. Installed via Orbx Central (Windows) or simMarket.
+pricing:
+  model: one-time
+  summary: AUD$24.99 one-time list price on OrbxDirect (free upgrade to MSFS 2024 native edition for MSFS 2020 owners); also distributed via simMarket.
+  currency: AUD
+terms:
+  summary: Standard OrbxDirect EULA grants a single-user, non-exclusive, non-transferable license for personal non-commercial simulation use; separate Commercial Use License required for business use. No redistribution.
+  commercial_use: paid-license-required
+  redistribution: prohibited

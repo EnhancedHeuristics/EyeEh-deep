@@ -14,7 +14,7 @@ coverage:
     York / Toronto.
 access: paid-commercial
 status: active
-last_verified: '2026-12-28'
+last_verified: '2026-12-29'
 verification:
   method: fetched-page
   confidence: high
@@ -46,3 +46,12 @@ tags:
 notes: Case study presented at Autodesk University 2023 demonstrating Revit-to-Tandem
   facility operations for a single-studio practice, exploring future digital twin
   client services.
+pricing:
+  model: project-internal
+  summary: "Internal studio digital twin built by Turner Fleischer Architects (not sold standalone). Underlying Autodesk Tandem SaaS offers a free tier and a paid tier priced at $405 USD/month for up to 10,000 assets and 1B data points."
+  currency: unspecified
+  free_tier: "Underlying Autodesk Tandem free tier covers up to 500 assets, 100M data points, 3 facilities, and unlimited users without paid add-ons."
+terms:
+  summary: "Private studio operations model and sensor feed described in a trade press feature; not publicly licensed or downloadable. Underlying Tandem SaaS use is governed by Autodesk Terms of Use."
+  commercial_use: project-only
+  redistribution: prohibited

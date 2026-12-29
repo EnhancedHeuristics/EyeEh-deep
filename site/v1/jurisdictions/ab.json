@@ -344,6 +344,19 @@
         "ab-ca"
       ],
       "notes": "Official Alberta corporate search products are fulfilled via authorized Alberta registry agents; basic cross-Canada name lookup is free via Canada's Business Registries.",
+      "pricing": {
+        "model": "fee-schedule",
+        "summary": "Official searches, status certificates, and certified copies are fulfilled by authorized private registry agents charging a fixed Alberta government fee plus an uncapped agent service fee; see product catalogue.",
+        "currency": "CAD",
+        "free_tier": "Basic cross-Canada corporation name and status lookup is free via Canada's Business Registries.",
+        "pricing_url": "https://open.alberta.ca/publications/6041328"
+      },
+      "terms": {
+        "summary": "Official Alberta corporate records are Crown-copyrighted and provided for public-record verification under Alberta.ca disclaimer and statutory registry agent rules; total cost varies by product and agent.",
+        "commercial_use": "restricted",
+        "redistribution": "restricted",
+        "terms_url": "https://www.alberta.ca/disclaimer"
+      },
       "collection": "canada-legal-registries",
       "collection_name": "Canadian Corporate Registries, Regulators & Legal Intelligence",
       "city": "",
@@ -768,7 +781,7 @@
         "dem",
         "lidar"
       ],
-      "last_verified": "2026-12-28",
+      "last_verified": "2026-12-29",
       "verification": {
         "method": "fetched-page",
         "confidence": "high",
@@ -778,6 +791,19 @@
         "discovered_via": "open-data-portal",
         "added_by": "antigravity-agent",
         "added_date": "2026-12-28"
+      },
+      "pricing": {
+        "model": "freemium-tiered",
+        "summary": "Mix of free Alberta open data and paid commercial or subscription datasets (cadastral, title mapping, Crown dispositions, and high-resolution imagery or LiDAR) via the AltaLIS store.",
+        "currency": "CAD",
+        "free_tier": "Selected foundational Alberta base features, 1:20,000 terrain datasets, and DEM layers are available free as open data.",
+        "pricing_url": "https://www.altalis.com/"
+      },
+      "terms": {
+        "summary": "Open datasets are released under the Open Government Licence - Alberta with required attribution (commercial use allowed). Paid cadastral and commercial layers require AltaLIS end-user licenses.",
+        "commercial_use": "varies-by-item",
+        "redistribution": "varies-by-item",
+        "terms_url": "https://open.alberta.ca/licence"
       },
       "collection": "alberta-calgary-edmonton-3d",
       "collection_name": "Alberta, Calgary & Edmonton 3D Index",
@@ -3066,7 +3092,7 @@
         "calgary",
         "landmarks"
       ],
-      "last_verified": "2026-12-28",
+      "last_verified": "2026-12-29",
       "verification": {
         "method": "fetched-page",
         "confidence": "high",
@@ -3076,6 +3102,19 @@
         "discovered_via": "web-search",
         "added_by": "antigravity-agent",
         "added_date": "2026-12-28"
+      },
+      "pricing": {
+        "model": "freemium-tiered",
+        "summary": "Community gallery is free to browse; downloadable models are free under creator-selected licenses or sold via Epic Games' Fab marketplace after the standalone Sketchfab Store retired.",
+        "currency": "USD",
+        "free_tier": "Free browsing, basic public uploads, and Creative Commons downloadable models; paid Pro, Premium, and Enterprise plans apply to creators.",
+        "pricing_url": "https://sketchfab.com/plans"
+      },
+      "terms": {
+        "summary": "Operated by KitBash SF Operations LLC (Terms effective Oct 27, 2026). Each Calgary-tagged model carries its creator's chosen license, including Creative Commons terms or Fab Standard License tiers.",
+        "commercial_use": "varies-by-item",
+        "redistribution": "varies-by-item",
+        "terms_url": "https://sketchfab.com/terms"
       },
       "collection": "alberta-calgary-edmonton-3d",
       "collection_name": "Alberta, Calgary & Edmonton 3D Index",
@@ -3108,7 +3147,7 @@
         "miniatures",
         "physical-model"
       ],
-      "last_verified": "2026-12-28",
+      "last_verified": "2026-12-29",
       "verification": {
         "method": "fetched-page",
         "confidence": "high",
@@ -3118,6 +3157,18 @@
         "discovered_via": "web-search",
         "added_by": "antigravity-agent",
         "added_date": "2026-12-28"
+      },
+      "pricing": {
+        "model": "ticket-admission",
+        "summary": "Annual SUPERTRAIN show admission CAD$15.00 adult (17+), $5.00 youth (7–16); 2-day online pass $24 adult / $8 youth. CMRS society membership is CAD$20.00/year (excludes SUPERTRAIN).",
+        "currency": "CAD",
+        "free_tier": "Children 6 and under free at SUPERTRAIN; Access2 caregivers, exhibitors, and volunteers free. Most non-SUPERTRAIN society events free to CMRS members.",
+        "pricing_url": "https://www.supertrain.ca/"
+      },
+      "terms": {
+        "summary": "SUPERTRAIN tickets available online or at the door (2-day passes online only); exhibitors and volunteers enter free. Website and newsletter submissions are managed by CMRS; formal photography or reproduction terms are not published online.",
+        "commercial_use": "unknown",
+        "redistribution": "unknown"
       },
       "collection": "alberta-calgary-edmonton-3d",
       "collection_name": "Alberta, Calgary & Edmonton 3D Index",

@@ -17,7 +17,7 @@ tags:
 - paleontology
 - whitehorse
 - yukon
-last_verified: '2026-12-28'
+last_verified: '2026-12-29'
 verification:
   method: fetched-page
   confidence: high
@@ -25,3 +25,14 @@ provenance:
   discovered_via: web-search
   added_by: antigravity-agent
   added_date: '2026-12-28'
+pricing:
+  model: ticket-admission
+  summary: "Regular admission: CAD$6.00 adult (18–64), $5.00 senior (65+), $4.00 student/child (4+) or group (8+). Combo pass with Yukon Transportation Museum $12.00; Annual Membership $25.00. Seasonal hours apply."
+  currency: CAD
+  free_tier: "Toddlers 3 and under, Beringia members, and reciprocal Alliance of Natural History Museums of Canada members receive free general admission."
+  pricing_url: https://beringia.com/visit/hours-admissions
+terms:
+  summary: "Personal photography and videography permitted in galleries without flash; prohibited in theatre during films/presentations. Commercial photography/videography requires management approval. Site content copyright Government of Yukon, Dept. of Tourism and Culture."
+  commercial_use: restricted
+  redistribution: restricted
+  terms_url: https://beringia.com/visit/visitor-policy

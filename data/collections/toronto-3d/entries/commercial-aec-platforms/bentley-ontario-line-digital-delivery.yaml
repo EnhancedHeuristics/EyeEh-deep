@@ -15,7 +15,7 @@ coverage:
     Place to Ontario Science Centre).
 access: paid-commercial
 status: active
-last_verified: '2026-12-28'
+last_verified: '2026-12-29'
 verification:
   method: fetched-page
   confidence: high
@@ -58,3 +58,13 @@ tags:
 notes: Technical advisory joint venture for Metrolinx and Infrastructure Ontario.
   Source article on TAC is sponsor-supplied by Bentley Systems; reported efficiency
   gains are project-team figures rather than independent audits.
+pricing:
+  model: project-internal
+  summary: "Commissioned Ontario Line program delivery platform (not sold standalone). Underlying Bentley ProjectWise starts at $960 USD/year via Virtuoso (Connect $312 USD/year); SYNCHRO 4D and iTwin use enterprise/usage-based E365 or subscription terms."
+  currency: unspecified
+  pricing_url: https://www.bentley.com/en/products/synchro-4d/
+terms:
+  summary: "Proprietary Metrolinx and Infrastructure Ontario program deliverables; not open for public access. Underlying Bentley products are governed by Bentley EULA, Cloud Services Terms, and enterprise contracts."
+  commercial_use: project-only
+  redistribution: prohibited
+  terms_url: https://www.bentley.com/en/legal/overview/

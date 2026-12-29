@@ -12,7 +12,7 @@ coverage:
   area_notes: Toronto Pearson International Airport (CYYZ).
 access: paid-commercial
 status: static-snapshot
-last_verified: '2026-12-28'
+last_verified: '2026-12-29'
 verification:
   method: fetched-page
   confidence: high
@@ -31,3 +31,11 @@ tags:
 - cyyz
 - pearson-airport
 - commercial
+pricing:
+  model: one-time
+  summary: €17.95 one-time digital download on simMarket (observed Dec 2026; regional VAT/taxes may apply).
+  currency: EUR
+terms:
+  summary: Sold via simMarket (simFlight GmbH) as vendor agent under General Terms of Business and developer license for personal non-commercial MSFS use; redistribution or resale of files is prohibited.
+  commercial_use: prohibited
+  redistribution: prohibited

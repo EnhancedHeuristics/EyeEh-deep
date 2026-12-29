@@ -11,7 +11,7 @@ coverage:
   scope: downtown-core
 access: freemium
 status: active
-last_verified: '2026-12-28'
+last_verified: '2026-12-29'
 verification:
   method: search-snippet
   confidence: medium
@@ -31,3 +31,12 @@ tags:
 - stl
 - thangs
 - reddit
+pricing:
+  model: freemium-tiered
+  summary: Free small-edition downtown Toronto STL on Thangs, with larger or expanded versions offered separately by creator jcav258 (Thangs memberships typically start at US$2+/month).
+  currency: USD
+  free_tier: Free download of the small-edition Toronto STL model via Thangs.
+terms:
+  summary: Governed by Thangs Terms and Conditions and creator-specific license terms attached to the model or membership tier; verify commercial print permissions directly on the Thangs listing.
+  commercial_use: unknown
+  redistribution: restricted

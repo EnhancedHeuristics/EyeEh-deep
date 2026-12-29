@@ -3998,7 +3998,7 @@
         "ontario",
         "scholars-portal"
       ],
-      "last_verified": "2026-12-28",
+      "last_verified": "2026-12-29",
       "verification": {
         "method": "fetched-page",
         "confidence": "high",
@@ -4008,6 +4008,19 @@
         "discovered_via": "web-search",
         "added_by": "col-education-oer",
         "added_date": "2026-12-28"
+      },
+      "pricing": {
+        "model": "freemium-tiered",
+        "summary": "OCUL shared repository serving Ontario research libraries. Open-access journals and metadata are free; full text of commercial subscribed journals requires institutional login via OCUL/CRKN library licensing.",
+        "currency": "unspecified",
+        "free_tier": "All article metadata and the dedicated Open Access journal collection are free to search and read without login.",
+        "pricing_url": "https://journals.scholarsportal.info/openAccess/search"
+      },
+      "terms": {
+        "summary": "Licensed content permits teaching, research, and private study for authorized member institutions under OCUL Usage Rights; hosted open-access journals follow their publisher-assigned licenses.",
+        "commercial_use": "restricted",
+        "redistribution": "restricted",
+        "terms_url": "https://journals.scholarsportal.info/terms"
       },
       "collection": "canada-open-education",
       "collection_name": "Canada Open Education, Publishing & Repositories",
@@ -4608,7 +4621,7 @@
         "ontario",
         "uottawa"
       ],
-      "last_verified": "2026-12-28",
+      "last_verified": "2026-12-29",
       "verification": {
         "method": "fetched-page",
         "confidence": "high",
@@ -4618,6 +4631,19 @@
         "discovered_via": "web-search",
         "added_by": "col-education-oer",
         "added_date": "2026-12-28"
+      },
+      "pricing": {
+        "model": "freemium-tiered",
+        "summary": "Open-access digital editions (OA-PDF) are free online via the uOttawa Library partnership; print copies, commercial ePub editions, and non-OA titles are sold via the UOP store and book retailers.",
+        "currency": "CAD",
+        "free_tier": "Over 100 frontlist and backlist open-access titles are free to read online or download as PDF.",
+        "pricing_url": "https://press.uottawa.ca/en/open-access-policy/"
+      },
+      "terms": {
+        "summary": "Open-access titles published since 2014 use Creative Commons CC BY-NC-ND 4.0 (attribution required, non-commercial, no derivatives). Non-OA books and site content remain All Rights Reserved.",
+        "commercial_use": "restricted",
+        "redistribution": "allowed-with-attribution",
+        "terms_url": "https://press.uottawa.ca/en/terms-of-use/"
       },
       "collection": "canada-open-education",
       "collection_name": "Canada Open Education, Publishing & Repositories",
@@ -4938,7 +4964,7 @@
         "humanities",
         "bilingual"
       ],
-      "last_verified": "2026-12-28",
+      "last_verified": "2026-12-29",
       "verification": {
         "method": "fetched-page",
         "confidence": "high",
@@ -4948,6 +4974,17 @@
         "discovered_via": "web-search",
         "added_by": "col-education-oer",
         "added_date": "2026-12-28"
+      },
+      "pricing": {
+        "model": "freemium-tiered",
+        "summary": "Most content is free open access; recent issues of select active journals use a moving wall (12 months scholarly, 36 months cultural) funded by calendar-year institutional subscriptions priced by institution size/type.",
+        "currency": "unspecified",
+        "free_tier": "Over 95% of Érudit content is open access, including back issues, books, theses, proceedings, and ceased journals."
+      },
+      "terms": {
+        "summary": "Non-profit inter-university consortium platform (UdeM, ULaval, UQAM). Open-access and IP-authenticated moving-wall content remain subject to individual journal and publisher copyright and reuse terms.",
+        "commercial_use": "varies-by-item",
+        "redistribution": "varies-by-item"
       },
       "collection": "canada-open-education",
       "collection_name": "Canada Open Education, Publishing & Repositories",

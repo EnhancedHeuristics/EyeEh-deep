@@ -10,7 +10,7 @@ coverage:
   scope: "provincial-territorial"
 access: "paid-commercial"
 status: "active"
-last_verified: "2026-12-28"
+last_verified: "2026-12-29"
 verification:
   method: "fetched-page"
   confidence: "high"
@@ -24,3 +24,13 @@ tags:
   - "corporate-registry"
   - "nb-ca"
 notes: "Not yet in Canada's Business Registries multi-search; query SNB Corporate Affairs directly."
+pricing:
+  model: fee-schedule
+  summary: "SNB Corporate Registry fees: CAD $3 per internet name search by credit card (or $50/month unlimited subscriber access), $10 uncertified copy, $20 certified copy, and $20 Certificate of Fact/Status."
+  currency: CAD
+  free_tier: "Searching by 15-digit New Brunswick Business Number (BN) online is free."
+  pricing_url: "https://www.snb.ca/"
+terms:
+  summary: "Official Service New Brunswick corporate records are subject to provincial Crown copyright and statutory registry service conditions; no open-data bulk redistribution license is provided on the portal."
+  commercial_use: restricted
+  redistribution: restricted

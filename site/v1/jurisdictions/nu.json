@@ -728,7 +728,7 @@
       },
       "access": "paid-commercial",
       "status": "active",
-      "last_verified": "2026-12-28",
+      "last_verified": "2026-12-29",
       "verification": {
         "method": "search-snippet",
         "confidence": "high",
@@ -747,6 +747,19 @@
         "nu-ca"
       ],
       "notes": "Public corporate searches are submitted directly to Nunavut Legal Registries by request form.",
+      "pricing": {
+        "model": "fee-schedule",
+        "summary": "Nunavut Legal Registries fee schedule: basic name searches and inspections are NIL under Business Corporations Act and Partnership Act schedules; certificates of status (e.g., $10 Partnership Act) carry statutory fees.",
+        "currency": "CAD",
+        "free_tier": "Statutory name/database searches and document inspections carry no government fee (NIL).",
+        "pricing_url": "https://www.nunavutlegalregistries.ca/cr_index_en.shtml"
+      },
+      "terms": {
+        "summary": "Administered by Government of Nunavut Department of Justice under territorial corporate and partnership statutes. Public requests are submitted directly via Legal Registries forms and email with no bulk API.",
+        "commercial_use": "restricted",
+        "redistribution": "restricted",
+        "terms_url": "https://www.nunavutlegalregistries.ca/cr_index_en.shtml"
+      },
       "collection": "canada-legal-registries",
       "collection_name": "Canadian Corporate Registries, Regulators & Legal Intelligence",
       "city": "",

@@ -13,7 +13,7 @@ coverage:
   scope: city-of-toronto
 access: paid-commercial
 status: active
-last_verified: '2026-12-28'
+last_verified: '2026-12-29'
 verification:
   method: fetched-page
   confidence: high
@@ -47,3 +47,12 @@ notes: Toronto-headquartered Ecopia AI (founded 2013) delivered the completed ma
   in November 2023 into post-delivery testing with the City of Toronto. Includes lane
   delineation, pedestrian features, land cover, and 3D buildings; available for commercial
   licensing via Ecopia's platform or API.
+pricing:
+  model: enterprise-quote
+  summary: "Licensed commercially via Ecopia AI's platform or API by quote based on coverage area and layers; no public list price is published for the Toronto HD map dataset."
+  currency: unspecified
+terms:
+  summary: "Governed by Ecopia Standard Internal Use EULA (non-exclusive, non-transferable license for internal business operations; public display of derivatives limited to view-only non-downloadable format unless agreed)."
+  commercial_use: paid-license-required
+  redistribution: prohibited
+  terms_url: https://www.ecopiatech.com/eula

@@ -12,7 +12,7 @@ coverage:
   area_notes: Historic TTC Peter Witt streetcar rolling stock.
 access: paid-commercial
 status: static-snapshot
-last_verified: '2026-12-28'
+last_verified: '2026-12-29'
 verification:
   method: fetched-page
   confidence: high
@@ -36,3 +36,11 @@ tags:
 - ttc
 - streetcar
 - peter-witt
+pricing:
+  model: one-time
+  summary: US$10.83 one-time digital download on Cults3D (observed Dec 2026) for 9 STL, OBJ, and MTL files.
+  currency: USD
+terms:
+  summary: Cults3D Private Use (CULTS PU, No AI) license permits personal non-commercial printing only; selling physical prints, redistributing digital files, and AI training use are prohibited.
+  commercial_use: prohibited
+  redistribution: prohibited

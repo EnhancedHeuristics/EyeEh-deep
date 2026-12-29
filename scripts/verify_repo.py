@@ -49,7 +49,7 @@ REQUIRED_ROOT_FILES = (
 )
 
 NO_SCRIPT_HTML = frozenset({"404.html", "region-unavailable/index.html"})
-EXPECTED_ASSET_VERSION = "3"
+EXPECTED_ASSET_VERSION = "4"
 ALLOWED_SCRIPT_SRC_RE = re.compile(rf"^/assets/js/deep\.js\?v={EXPECTED_ASSET_VERSION}$")
 INLINE_STYLE_TAG_RE = re.compile(r"<style(?:\s|>|/)", re.IGNORECASE)
 INLINE_STYLE_ATTR_RE = re.compile(r"<[a-zA-Z][^>]*\s+style\s*=", re.IGNORECASE)

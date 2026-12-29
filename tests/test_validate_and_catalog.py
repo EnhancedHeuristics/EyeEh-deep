@@ -64,6 +64,27 @@ class TestValidateAndCatalog(unittest.TestCase):
             self.assertGreaterEqual(len(cols_by_jur[code]), 1, f"Jurisdiction {code} missing collection")
             self.assertGreaterEqual(entries_by_jur[code], 16, f"Jurisdiction {code} has < 16 entries: {entries_by_jur[code]}")
 
+    def test_commercial_paid_entries_have_pricing_and_terms(self) -> None:
+        paid_access = {"paid-commercial", "freemium", "in-person-ticketed"}
+        collections = load_collections(REPO_ROOT)
+        missing: list[str] = []
+        checked = 0
+        for col in collections:
+            col_id = col["meta"]["id"]
+            for entry in col["entries"]:
+                if entry.get("access") not in paid_access:
+                    continue
+                checked += 1
+                eid = f"{col_id}/{entry.get('category')}/{entry.get('id')}"
+                pricing = entry.get("pricing")
+                terms = entry.get("terms")
+                if not isinstance(pricing, dict) or not pricing.get("model") or not pricing.get("summary"):
+                    missing.append(f"{eid}: missing pricing.model/pricing.summary")
+                if not isinstance(terms, dict) or not terms.get("summary"):
+                    missing.append(f"{eid}: missing terms.summary")
+        self.assertGreater(checked, 0, "Expected at least one paid/freemium/ticketed entry")
+        self.assertEqual(missing, [], f"Paid/freemium/ticketed entries missing pricing/terms: {missing[:10]}")
+
     def test_catalog_render_matches_committed_file_with_unique_anchors(self) -> None:
         collections = load_collections(REPO_ROOT)
         stats = compute_stats(collections)

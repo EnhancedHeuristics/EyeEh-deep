@@ -12,7 +12,7 @@ coverage:
   area_notes: Billy Bishop Airport (CYTZ), Toronto Islands, and adjacent downtown skyline.
 access: paid-commercial
 status: static-snapshot
-last_verified: '2026-12-28'
+last_verified: '2026-12-29'
 verification:
   method: fetched-page
   confidence: high
@@ -39,3 +39,12 @@ tags:
 - billy-bishop
 - commercial
 notes: Compatible with Windows, macOS, and Linux (XP12 only; 45% upgrade discount noted for XP11 owners).
+pricing:
+  model: one-time
+  summary: US$25.55 one-time price on X-Plane.org Store (45% upgrade discount noted for XP11 owners); also listed on Steam.
+  currency: USD
+terms:
+  summary: X-Plane.org Store license grants personal private use only (no ownership transfer, all sales final); reselling, sharing download links/serial keys, or uploading files is prohibited. Underlying OSM data © OpenStreetMap contributors.
+  commercial_use: prohibited
+  redistribution: prohibited
+  terms_url: https://store.x-plane.org/Terms-and-Conditions_ep_2-1.html

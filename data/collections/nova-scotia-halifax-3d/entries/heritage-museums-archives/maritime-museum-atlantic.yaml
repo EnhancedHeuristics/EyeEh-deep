@@ -19,7 +19,7 @@ tags:
 - halifax
 - heritage
 - harbour
-last_verified: '2026-12-28'
+last_verified: '2026-12-29'
 verification:
   method: fetched-page
   confidence: high
@@ -27,3 +27,14 @@ provenance:
   discovered_via: web-search
   added_by: antigravity-agent
   added_date: '2026-12-28'
+pricing:
+  model: ticket-admission
+  summary: "Seasonal rates: May–Oct CAD$11 adult, $10 senior (65+), $6.50 youth (6–17), $27 family; Nov–Apr $5.15 adult, $4.35 senior, $3 youth, $11.90 family. Annual pass $24.30 adult / $42.15 family (NS Museum pass $46.45 / $91.85). CSS Acadia closed 2026 season."
+  currency: CAD
+  free_tier: "Children 5 and under, Indigenous Peoples, accessibility support persons, and CMA/ICOM/ICMM/CAMM members free; free Tuesdays 4–8 pm. Online collection browsing free."
+  pricing_url: https://maritimemuseum.novascotia.ca/visit
+terms:
+  summary: "Website and collections are governed by Government of Nova Scotia Terms of Use; CAA/AAA/CAF/CF One ($1 off) and student ($0.50 off) discounts require valid ID. Archival photo and artifact reproductions require staff clearance and copyright compliance."
+  commercial_use: varies-by-item
+  redistribution: varies-by-item
+  terms_url: https://www.novascotia.ca/terms

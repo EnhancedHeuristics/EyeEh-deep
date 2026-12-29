@@ -759,7 +759,7 @@
       },
       "access": "paid-commercial",
       "status": "beta-wip",
-      "last_verified": "2026-12-28",
+      "last_verified": "2026-12-29",
       "verification": {
         "method": "fetched-page",
         "confidence": "medium",
@@ -784,6 +784,17 @@
         "commercial"
       ],
       "notes": "Advertised as a capped Toronto pilot (50 licenses) with Starter ($799/mo billed annually) and Professional ($1,999/mo billed annually) tiers. Distinct from ratio.city (commercial-aec-platforms) and open-source Suplex (suplex-3d-multiplex).",
+      "pricing": {
+        "model": "subscription",
+        "summary": "Capped Toronto pilot (50 licenses) advertised Starter at $799/mo and Professional at $1,999/mo billed annually (SPA landing page lacks static price text). Verify live rates and currency at signup.",
+        "currency": "unspecified",
+        "pricing_url": "https://bylawapp.ca/"
+      },
+      "terms": {
+        "summary": "No standalone public terms or license URL was readable from the static SPA landing page; commercial subscription and data reuse terms are provided during pilot onboarding or login.",
+        "commercial_use": "paid-license-required",
+        "redistribution": "unknown"
+      },
       "collection": "toronto-3d",
       "collection_name": "Toronto 3D Index",
       "jurisdiction": "ON",
@@ -3670,7 +3681,7 @@
         "geology",
         "new-brunswick"
       ],
-      "last_verified": "2026-12-28",
+      "last_verified": "2026-12-29",
       "verification": {
         "method": "fetched-page",
         "confidence": "high"
@@ -3679,6 +3690,19 @@
         "discovered_via": "web-search",
         "added_by": "antigravity-agent",
         "added_date": "2026-12-28"
+      },
+      "pricing": {
+        "model": "ticket-admission",
+        "summary": "Two-consecutive-day Parks NB pass (plus HST): CAD$18.15 adult (19+), $15.56 senior (65+)/student (19+), $10.37 youth (5–18), $45.37 family. Optional shuttle $2.00 tax incl. per ride; All Parks Season Pass $162.00. Open seasonally May–October.",
+        "currency": "CAD",
+        "free_tier": "Children 4 and under receive free park admission; official online tide tables and visitor FAQs are free to browse.",
+        "pricing_url": "https://www.parcsnbparks.ca/parks/hopewell-rocks/fees-passes/"
+      },
+      "terms": {
+        "summary": "Passes cover two consecutive days to view low and high tides; swimming and private watercraft launches are prohibited for safety. Parks NB website content is provided by the Government of New Brunswick as an informational guide without warranty; leashed pets only.",
+        "commercial_use": "unknown",
+        "redistribution": "unknown",
+        "terms_url": "https://www.parcsnbparks.ca/terms-of-use/"
       },
       "collection": "new-brunswick-open-deep",
       "collection_name": "New Brunswick Open & Geospatial Index",
@@ -6466,7 +6490,7 @@
       },
       "access": "freemium",
       "status": "active",
-      "last_verified": "2026-12-28",
+      "last_verified": "2026-12-29",
       "verification": {
         "method": "fetched-page",
         "confidence": "high",
@@ -6496,6 +6520,19 @@
         "ifc"
       ],
       "notes": "Launched in 2021 (Explorer, Home, Studio, and API tiers). Includes optional Google Photorealistic 3D Buildings layer in covered cities.",
+      "pricing": {
+        "model": "freemium-tiered",
+        "summary": "Free tier; paid plans in USD/EUR (~$2.50/mo Explorer annual, ~$8.33/mo Home annual, ~$65/mo or $650/yr Studio with 1 project & Google 3D buildings); API/Enterprise custom priced. Verify current checkout rates.",
+        "currency": "mixed",
+        "free_tier": "Free tier ($0/€0, no signup required) offers basic 3D map, compass, and current-day sun and shadow simulation.",
+        "pricing_url": "https://shadowmap.org/pricing"
+      },
+      "terms": {
+        "summary": "Shadowmap Technologies GmbH Terms (Feb 20, 2025, Austrian law): SaaS subscriptions auto-bill and generally have no refunds; platform content remains exclusive Owner property; provided AS IS. Account credentials may not be shared.",
+        "commercial_use": "paid-license-required",
+        "redistribution": "prohibited",
+        "terms_url": "https://shadowmap.org/terms-and-conditions"
+      },
       "collection": "toronto-3d",
       "collection_name": "Toronto 3D Index",
       "jurisdiction": "ON",

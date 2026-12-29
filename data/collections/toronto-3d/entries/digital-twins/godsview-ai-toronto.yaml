@@ -16,7 +16,7 @@ coverage:
   area_notes: Includes a dedicated Toronto dashboard page and 3D ADS-B approach showcase for Toronto Pearson (YYZ).
 access: freemium
 status: active
-last_verified: '2026-12-28'
+last_verified: '2026-12-29'
 verification:
   method: fetched-page
   confidence: high
@@ -58,3 +58,14 @@ notes: >-
   Freemium platform: account required for free preview; full 3D globe, chase/cockpit
   views, live cameras, and 76+ extra layers require GodsView Plus ($10.99/mo or
   $99.99/yr as of Dec 2026).
+pricing:
+  model: freemium-tiered
+  summary: "USD plans: Plus $10.99/mo ($99.99/yr), Pro $129.99/mo ($1,499.99/yr), and Agent $30.99/mo ($1,999.99/yr) for MCP tools; Enterprise is custom. Billed via Stripe or app stores."
+  currency: USD
+  free_tier: "Free plan ($0) includes live flights, ships, satellites, earthquakes, wildfires, and alerts with banner ads and 30-minute viewing pauses."
+  pricing_url: "https://godsviewai.com/pricing"
+terms:
+  summary: "Auto-renewing subscriptions (cancel 24h prior on app stores). Public and licensed feeds are for informational awareness only—not for aviation, navigation, emergency, safety, legal, or financial decisions."
+  commercial_use: restricted
+  redistribution: prohibited
+  terms_url: "https://godsviewai.com/terms"

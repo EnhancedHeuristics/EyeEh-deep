@@ -10,7 +10,7 @@ coverage:
   scope: downtown-core
 access: paid-commercial
 status: active
-last_verified: '2026-12-28'
+last_verified: '2026-12-29'
 verification:
   method: search-snippet
   confidence: high
@@ -27,3 +27,13 @@ tags:
 - flight-sim
 - landmarks
 - commercial
+pricing:
+  model: one-time
+  summary: US$12.99 one-time direct from SamScene3D (MSFS 2020/2024); also sold on Flightsim.to Store, Orbx, and simMarket where regional pricing applies.
+  currency: USD
+  pricing_url: https://samscene.com/products/toronto-city-times-for-msfs
+terms:
+  summary: Sold under Flightsim.to Store Terms of Service (and respective storefront EULAs) for personal non-commercial MSFS use; no unauthorized resale, sharing, or file redistribution.
+  commercial_use: prohibited
+  redistribution: prohibited
+  terms_url: https://flightsim.to/terms

@@ -1153,7 +1153,7 @@
       },
       "access": "paid-commercial",
       "status": "active",
-      "last_verified": "2026-12-28",
+      "last_verified": "2026-12-29",
       "verification": {
         "method": "fetched-page",
         "confidence": "high"
@@ -1171,6 +1171,19 @@
         "nl-ca"
       ],
       "notes": "Use CADO (Companies and Deeds Online) portal linked from Digital Government and Service NL.",
+      "pricing": {
+        "model": "fee-schedule",
+        "summary": "Registry of Companies fees via CADO: CAD $10 Certificate of Good Standing, $20 certified copy, and $0.25/page uncertified copies; Registry of Deeds index searches carry separate $5 query/detail fees.",
+        "currency": "CAD",
+        "free_tier": "Basic public company name and core profile lookup on CADO (Companies and Deeds Online) is free.",
+        "pricing_url": "https://www.gov.nl.ca/gs/files/registries-companies-fees-corp.pdf"
+      },
+      "terms": {
+        "summary": "Governed by Government of Newfoundland and Labrador disclaimer, copyright, and privacy terms. Bulk/frequent users require a paid CADO licensed account ($1,100 first year, $350 annual renewal).",
+        "commercial_use": "restricted",
+        "redistribution": "restricted",
+        "terms_url": "https://www.gov.nl.ca/disclaimer/"
+      },
       "collection": "canada-legal-registries",
       "collection_name": "Canadian Corporate Registries, Regulators & Legal Intelligence",
       "city": "",
@@ -1247,7 +1260,7 @@
         "st-johns",
         "heritage"
       ],
-      "last_verified": "2026-12-28",
+      "last_verified": "2026-12-29",
       "verification": {
         "method": "fetched-page",
         "confidence": "high"
@@ -1256,6 +1269,19 @@
         "discovered_via": "web-search",
         "added_by": "antigravity-agent",
         "added_date": "2026-12-28"
+      },
+      "pricing": {
+        "model": "ticket-admission",
+        "summary": "Gallery admission (HST incl.): CAD$13.80 adult (18+), $8.97 senior (60+)/student/Canadian military, $6.90 youth (6–17), $35.88 household (2 adults + up to 4 youth). Prices may change without notice.",
+        "currency": "CAD",
+        "free_tier": "Children 5 and under free; online Archives Search, Art Search, and military/vital statistics databases are free to browse. Periodic free youth promotions (e.g. Dec 27–30, 2026).",
+        "pricing_url": "https://therooms.ca/visitor-information/admission-fees"
+      },
+      "terms": {
+        "summary": "Onsite photography sessions (amateur and professional) require advance booking and pass (handheld only, no tripods, 30-min max; studio sittings prohibited). Online archives and collections are subject to visitor/copyright policies; reproduction requires clearance.",
+        "commercial_use": "restricted",
+        "redistribution": "varies-by-item",
+        "terms_url": "https://therooms.ca/visitor-information/photography"
       },
       "collection": "newfoundland-labrador-open-deep",
       "collection_name": "Newfoundland & Labrador Open & Marine Index",

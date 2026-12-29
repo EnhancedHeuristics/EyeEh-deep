@@ -15,7 +15,7 @@ coverage:
     Toronto.
 access: paid-commercial
 status: active
-last_verified: '2026-12-28'
+last_verified: '2026-12-29'
 verification:
   method: fetched-page
   confidence: high
@@ -49,3 +49,14 @@ tags:
 - bim
 notes: Vendor/distributor case study published by BuildingPoint Canada; qualitative
   outcomes reported without numeric error-reduction percentages.
+pricing:
+  model: project-internal
+  summary: "Commissioned VIA Rail facility modernization project (not sold standalone). Underlying Trimble Ri/X7 hardware and Trimble Connect AR subscriptions are quoted through authorized dealers such as BuildingPoint Canada."
+  currency: unspecified
+  free_tier: "Underlying Trimble Connect includes a limited free Personal plan; AR and hardware bundles require paid dealer-quoted licenses."
+  pricing_url: https://www.trimble.com/en/products/trimble-connect
+terms:
+  summary: "Private construction reality-capture scans and BIM overlays for VIA Rail. Underlying Trimble Connect and cloud software are governed by Trimble Offering Terms."
+  commercial_use: project-only
+  redistribution: prohibited
+  terms_url: https://www.trimble.com/en/legal/offering-terms

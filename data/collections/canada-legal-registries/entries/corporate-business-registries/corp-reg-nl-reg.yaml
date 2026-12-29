@@ -10,7 +10,7 @@ coverage:
   scope: "provincial-territorial"
 access: "paid-commercial"
 status: "active"
-last_verified: "2026-12-28"
+last_verified: "2026-12-29"
 verification:
   method: "fetched-page"
   confidence: "high"
@@ -24,3 +24,14 @@ tags:
   - "corporate-registry"
   - "nl-ca"
 notes: "Use CADO (Companies and Deeds Online) portal linked from Digital Government and Service NL."
+pricing:
+  model: fee-schedule
+  summary: "Registry of Companies fees via CADO: CAD $10 Certificate of Good Standing, $20 certified copy, and $0.25/page uncertified copies; Registry of Deeds index searches carry separate $5 query/detail fees."
+  currency: CAD
+  free_tier: "Basic public company name and core profile lookup on CADO (Companies and Deeds Online) is free."
+  pricing_url: "https://www.gov.nl.ca/gs/files/registries-companies-fees-corp.pdf"
+terms:
+  summary: "Governed by Government of Newfoundland and Labrador disclaimer, copyright, and privacy terms. Bulk/frequent users require a paid CADO licensed account ($1,100 first year, $350 annual renewal)."
+  commercial_use: restricted
+  redistribution: restricted
+  terms_url: "https://www.gov.nl.ca/disclaimer/"

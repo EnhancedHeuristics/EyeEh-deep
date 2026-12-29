@@ -138,6 +138,19 @@
         "ab-ca"
       ],
       "notes": "Official Alberta corporate search products are fulfilled via authorized Alberta registry agents; basic cross-Canada name lookup is free via Canada's Business Registries.",
+      "pricing": {
+        "model": "fee-schedule",
+        "summary": "Official searches, status certificates, and certified copies are fulfilled by authorized private registry agents charging a fixed Alberta government fee plus an uncapped agent service fee; see product catalogue.",
+        "currency": "CAD",
+        "free_tier": "Basic cross-Canada corporation name and status lookup is free via Canada's Business Registries.",
+        "pricing_url": "https://open.alberta.ca/publications/6041328"
+      },
+      "terms": {
+        "summary": "Official Alberta corporate records are Crown-copyrighted and provided for public-record verification under Alberta.ca disclaimer and statutory registry agent rules; total cost varies by product and agent.",
+        "commercial_use": "restricted",
+        "redistribution": "restricted",
+        "terms_url": "https://www.alberta.ca/disclaimer"
+      },
       "collection": "canada-legal-registries",
       "collection_name": "Canadian Corporate Registries, Regulators & Legal Intelligence",
       "city": "",
@@ -319,7 +332,7 @@
       },
       "access": "paid-commercial",
       "status": "active",
-      "last_verified": "2026-12-28",
+      "last_verified": "2026-12-29",
       "verification": {
         "method": "fetched-page",
         "confidence": "high"
@@ -337,6 +350,19 @@
         "bc-ca"
       ],
       "notes": "Free name lookup via Canada's Business Registries; detailed filings require a BC Registries account and statutory fee.",
+      "pricing": {
+        "model": "fee-schedule",
+        "summary": "Statutory BC Registries fees: CAD $7 basic search (+$1.50 BC OnLine service fee), $10 document search (+$0.50/page copies), $35 Certificate of Good Standing, and $100 optional priority fee.",
+        "currency": "CAD",
+        "free_tier": "Basic name, legal status, and business number lookup is free via OrgBook BC and Canada's Business Registries.",
+        "pricing_url": "https://www.bcregistry.gov.bc.ca/"
+      },
+      "terms": {
+        "summary": "BC Registries records are published under Province of British Columbia copyright and statutory registry terms. Account login is required for filings and certificates; bulk redistribution requires permission.",
+        "commercial_use": "restricted",
+        "redistribution": "restricted",
+        "terms_url": "https://www2.gov.bc.ca/gov/content/home/copyright"
+      },
       "collection": "canada-legal-registries",
       "collection_name": "Canadian Corporate Registries, Regulators & Legal Intelligence",
       "city": "",
@@ -1509,6 +1535,19 @@
         "nt-ca"
       ],
       "notes": "Official status searches and certificates processed by GNWT Legal Registries. Note: CROS online system was temporarily offline for security improvements as of Dec 2026; manual requests are handled via email, phone, mail, or in person.",
+      "pricing": {
+        "model": "fee-schedule",
+        "summary": "GNWT Business Corporations Act fees: CAD $4 full entity profile/document search, $20 Certificate of Status/Good Standing/Compliance, $1/page email or photocopy ($2/page fax), and $5 certified copy plus page fees.",
+        "currency": "CAD",
+        "free_tier": "Basic name and status checks on the GNWT registry system are normally free when online.",
+        "pricing_url": "https://gnwt.ca/business-and-economy/business-licences-taxes-and-regulations/business-names-and-partnerships/corporate-registries-and-registry-search"
+      },
+      "terms": {
+        "summary": "Official territorial records administered by GNWT Department of Justice under statutory registry rules. With CROS temporarily offline for security upgrades as of Dec 2026, manual requests use the v4.1 search form.",
+        "commercial_use": "restricted",
+        "redistribution": "restricted",
+        "terms_url": "https://gnwt.ca/business-and-economy/business-licences-taxes-and-regulations/business-names-and-partnerships/corporate-registries-and-registry-search"
+      },
       "collection": "canada-legal-registries",
       "collection_name": "Canadian Corporate Registries, Regulators & Legal Intelligence",
       "city": "",
@@ -1548,6 +1587,19 @@
         "sk-ca"
       ],
       "notes": "Official Saskatchewan entity filings and certified profile reports carry statutory fees; basic cross-Canada lookup is available via Canada's Business Registries.",
+      "pricing": {
+        "model": "fee-schedule",
+        "summary": "ISC Saskatchewan Corporate Registry fees: CAD $10 Profile Report, $15 Certificate of Status, $12 per supporting document order, $5 electronic certification ($40 manual), and $75 optional priority processing.",
+        "currency": "CAD",
+        "free_tier": "Basic cross-Canada entity lookup is free via Canada's Business Registries.",
+        "pricing_url": "https://www.saskregistries.ca/fees/corporateregistryfees"
+      },
+      "terms": {
+        "summary": "Operated by Information Services Corporation (ISC) under Government of Saskatchewan statutory authority and legal terms. Official reports and certificates require an account and per-transaction statutory fees.",
+        "commercial_use": "restricted",
+        "redistribution": "restricted",
+        "terms_url": "https://www.saskregistries.ca/about/legal"
+      },
       "collection": "canada-legal-registries",
       "collection_name": "Canadian Corporate Registries, Regulators & Legal Intelligence",
       "city": "",
@@ -1686,7 +1738,7 @@
       },
       "access": "paid-commercial",
       "status": "active",
-      "last_verified": "2026-12-28",
+      "last_verified": "2026-12-29",
       "verification": {
         "method": "fetched-page",
         "confidence": "high"
@@ -1704,6 +1756,19 @@
         "mb-ca"
       ],
       "notes": "Online account required for full profile extracts; basic summary appears in Canada's Business Registries.",
+      "pricing": {
+        "model": "fee-schedule",
+        "summary": "Manitoba Companies Office fee schedule: CAD $5 for Current File Summary or Historical File Summary Event, and CAD $40 for Certificate of Status or Certificate of Search.",
+        "currency": "CAD",
+        "free_tier": "Basic entity name lookup is free on Companies Online (free user account required) and Canada's Business Registries.",
+        "pricing_url": "https://companiesoffice.gov.mb.ca/forms.html"
+      },
+      "terms": {
+        "summary": "Published under Government of Manitoba copyright terms for informational and statutory business verification. Online account and payment are required for summaries and certificates; unauthorized resale is restricted.",
+        "commercial_use": "restricted",
+        "redistribution": "restricted",
+        "terms_url": "https://www.gov.mb.ca/legal/copyright.html"
+      },
       "collection": "canada-legal-registries",
       "collection_name": "Canadian Corporate Registries, Regulators & Legal Intelligence",
       "city": "",
@@ -1811,7 +1876,7 @@
       },
       "access": "paid-commercial",
       "status": "active",
-      "last_verified": "2026-12-28",
+      "last_verified": "2026-12-29",
       "verification": {
         "method": "search-snippet",
         "confidence": "high",
@@ -1830,6 +1895,19 @@
         "nu-ca"
       ],
       "notes": "Public corporate searches are submitted directly to Nunavut Legal Registries by request form.",
+      "pricing": {
+        "model": "fee-schedule",
+        "summary": "Nunavut Legal Registries fee schedule: basic name searches and inspections are NIL under Business Corporations Act and Partnership Act schedules; certificates of status (e.g., $10 Partnership Act) carry statutory fees.",
+        "currency": "CAD",
+        "free_tier": "Statutory name/database searches and document inspections carry no government fee (NIL).",
+        "pricing_url": "https://www.nunavutlegalregistries.ca/cr_index_en.shtml"
+      },
+      "terms": {
+        "summary": "Administered by Government of Nunavut Department of Justice under territorial corporate and partnership statutes. Public requests are submitted directly via Legal Registries forms and email with no bulk API.",
+        "commercial_use": "restricted",
+        "redistribution": "restricted",
+        "terms_url": "https://www.nunavutlegalregistries.ca/cr_index_en.shtml"
+      },
       "collection": "canada-legal-registries",
       "collection_name": "Canadian Corporate Registries, Regulators & Legal Intelligence",
       "city": "",
@@ -2481,7 +2559,7 @@
       },
       "access": "paid-commercial",
       "status": "active",
-      "last_verified": "2026-12-28",
+      "last_verified": "2026-12-29",
       "verification": {
         "method": "fetched-page",
         "confidence": "high"
@@ -2499,6 +2577,19 @@
         "nl-ca"
       ],
       "notes": "Use CADO (Companies and Deeds Online) portal linked from Digital Government and Service NL.",
+      "pricing": {
+        "model": "fee-schedule",
+        "summary": "Registry of Companies fees via CADO: CAD $10 Certificate of Good Standing, $20 certified copy, and $0.25/page uncertified copies; Registry of Deeds index searches carry separate $5 query/detail fees.",
+        "currency": "CAD",
+        "free_tier": "Basic public company name and core profile lookup on CADO (Companies and Deeds Online) is free.",
+        "pricing_url": "https://www.gov.nl.ca/gs/files/registries-companies-fees-corp.pdf"
+      },
+      "terms": {
+        "summary": "Governed by Government of Newfoundland and Labrador disclaimer, copyright, and privacy terms. Bulk/frequent users require a paid CADO licensed account ($1,100 first year, $350 annual renewal).",
+        "commercial_use": "restricted",
+        "redistribution": "restricted",
+        "terms_url": "https://www.gov.nl.ca/disclaimer/"
+      },
       "collection": "canada-legal-registries",
       "collection_name": "Canadian Corporate Registries, Regulators & Legal Intelligence",
       "city": "",
@@ -2640,7 +2731,7 @@
       },
       "access": "paid-commercial",
       "status": "active",
-      "last_verified": "2026-12-28",
+      "last_verified": "2026-12-29",
       "verification": {
         "method": "fetched-page",
         "confidence": "high"
@@ -2658,6 +2749,18 @@
         "nb-ca"
       ],
       "notes": "Not yet in Canada's Business Registries multi-search; query SNB Corporate Affairs directly.",
+      "pricing": {
+        "model": "fee-schedule",
+        "summary": "SNB Corporate Registry fees: CAD $3 per internet name search by credit card (or $50/month unlimited subscriber access), $10 uncertified copy, $20 certified copy, and $20 Certificate of Fact/Status.",
+        "currency": "CAD",
+        "free_tier": "Searching by 15-digit New Brunswick Business Number (BN) online is free.",
+        "pricing_url": "https://www.snb.ca/"
+      },
+      "terms": {
+        "summary": "Official Service New Brunswick corporate records are subject to provincial Crown copyright and statutory registry service conditions; no open-data bulk redistribution license is provided on the portal.",
+        "commercial_use": "restricted",
+        "redistribution": "restricted"
+      },
       "collection": "canada-legal-registries",
       "collection_name": "Canadian Corporate Registries, Regulators & Legal Intelligence",
       "city": "",
@@ -2758,7 +2861,7 @@
       },
       "access": "paid-commercial",
       "status": "active",
-      "last_verified": "2026-12-28",
+      "last_verified": "2026-12-29",
       "verification": {
         "method": "search-snippet",
         "confidence": "high",
@@ -2777,6 +2880,18 @@
         "yt-ca"
       ],
       "notes": "Request official corporate searches or certificates directly through Yukon Corporate Affairs.",
+      "pricing": {
+        "model": "fee-schedule",
+        "summary": "Yukon Corporate Affairs / YCOR fee schedule: basic guest lookup is free; profile/advanced searches are approx. CAD $20 ($10 business names/partnerships), Certificate of Status/Compliance $25, and priority service $100.",
+        "currency": "CAD",
+        "free_tier": "Basic guest search on Yukon Corporate Online Registry (YCOR) is free without an account."
+      },
+      "terms": {
+        "summary": "Official Yukon corporate records are governed by Government of Yukon disclaimer, copyright, and territorial corporate statutes; official certificates are ordered through Corporate Affairs or YCOR.",
+        "commercial_use": "restricted",
+        "redistribution": "restricted",
+        "terms_url": "https://yukon.ca/en/disclaimer"
+      },
       "collection": "canada-legal-registries",
       "collection_name": "Canadian Corporate Registries, Regulators & Legal Intelligence",
       "city": "",

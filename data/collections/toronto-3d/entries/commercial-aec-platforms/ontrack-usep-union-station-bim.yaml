@@ -14,7 +14,7 @@ coverage:
     concourse linking York/Bay/VIA concourses, Union Square, and Scotiabank Galleria.
 access: paid-commercial
 status: active
-last_verified: '2026-12-28'
+last_verified: '2026-12-29'
 verification:
   method: fetched-page
   confidence: high
@@ -51,3 +51,11 @@ tags:
 notes: Canada's first major infrastructure project procured under the alliance contracting
   model. Live BIM walkthrough was showcased publicly on a large screen inside Union
   Station during community engagement.
+pricing:
+  model: project-internal
+  summary: "Commissioned alliance project delivery (ONTrack Alliance for Metrolinx and Infrastructure Ontario); not sold as a standalone commercial product or dataset."
+  currency: unspecified
+terms:
+  summary: "Internal alliance and agency BIM/VR project model showcased publicly for community engagement only; no public license or model download terms are published."
+  commercial_use: project-only
+  redistribution: prohibited

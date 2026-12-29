@@ -15,7 +15,7 @@ coverage:
   area_notes: Greater Toronto and Hamilton Area (GTHA) spanning 73 municipalities.
 access: paid-commercial
 status: active
-last_verified: '2026-12-28'
+last_verified: '2026-12-29'
 verification:
   method: fetched-page
   confidence: high
@@ -45,3 +45,14 @@ tags:
 notes: Basic map view and project database are publicly browsable; UTPro unlocks downloadable
   spreadsheets, custom polygon area reports, and full 144-field project records. Zooming
   in supports Shift+Up 3D tilt view of buildings (noted in launch discussion).
+pricing:
+  model: subscription
+  summary: "Instant Report $199 one-time (1 km radius, 38 fields); Lite $599/mo (5 reports/mo, preset layers, filters); All Access (annual, 144 fields, full GTHA), Enterprise, and Custom Reports by quote. Currency not labelled on page."
+  currency: unspecified
+  free_tier: "Basic UrbanToronto map view and project database are publicly browsable without UTPro exports or full 144-field records."
+  pricing_url: https://urbantoronto.ca/Pro/
+terms:
+  summary: "UrbanToronto publishes general site Terms and Rules covering community use and content; UTPro commercial data subscription agreements and export redistribution terms are arranged via direct order or sales inquiry."
+  commercial_use: paid-license-required
+  redistribution: restricted
+  terms_url: https://urbantoronto.ca/forum/help/terms/

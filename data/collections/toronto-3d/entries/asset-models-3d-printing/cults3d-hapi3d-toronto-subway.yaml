@@ -12,7 +12,7 @@ coverage:
   area_notes: TTC Toronto Rocket subway rolling stock.
 access: paid-commercial
 status: static-snapshot
-last_verified: '2026-12-28'
+last_verified: '2026-12-29'
 verification:
   method: fetched-page
   confidence: high
@@ -38,3 +38,12 @@ tags:
 - subway
 - toronto-rocket
 - articulated
+pricing:
+  model: one-time
+  summary: US$0.70 one-time digital download on Cults3D (observed Dec 2026) for the multicolour 3MF file.
+  currency: USD
+  free_tier: Free basic non-multicolour proof-of-concept preview published separately on Printables.
+terms:
+  summary: Cults3D Private Use (CULTS PU, No AI) license permits personal non-commercial printing only; selling physical prints, redistributing digital files, and AI training use are prohibited.
+  commercial_use: prohibited
+  redistribution: prohibited

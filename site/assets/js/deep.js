@@ -180,12 +180,18 @@
       "url",
       "repo_url",
       "demo_url",
+      "pricing_model",
+      "pricing_summary",
+      "terms_commercial_use",
+      "terms_summary",
       "summary"
     ];
     var lines = [cols.join(",")];
     for (var i = 0; i < entries.length; i += 1) {
       var e = entries[i];
       var ver = e.verification || {};
+      var pricing = e.pricing || {};
+      var terms = e.terms || {};
       var row = [
         e.id,
         e.name,
@@ -204,6 +210,10 @@
         e.url || "",
         e.repo_url || "",
         e.demo_url || "",
+        pricing.model || "",
+        pricing.summary || "",
+        terms.commercial_use || "",
+        terms.summary || "",
         e.summary || ""
       ];
       lines.push(row.map(csvCell).join(","));
@@ -391,6 +401,27 @@
     addMeta(t("Scope", "Portée"), (entry.coverage && entry.coverage.scope) || "");
     addMeta(t("Creators", "Créateurs"), Array.isArray(entry.creators) ? entry.creators.join(", ") : "");
     addMeta(t("License", "Licence"), entry.license || "");
+    if (entry.pricing && entry.pricing.summary) {
+      var pricingVal = entry.pricing.summary;
+      if (entry.pricing.free_tier) {
+        pricingVal += t(" (Free tier: ", " (Offre gratuite : ") + entry.pricing.free_tier + ")";
+      }
+      addMeta(t("Pricing", "Tarifs"), pricingVal);
+    }
+    if (entry.terms && entry.terms.summary) {
+      var termsParts = [];
+      if (entry.terms.commercial_use) {
+        termsParts.push(t("commercial use: ", "usage commercial : ") + entry.terms.commercial_use);
+      }
+      if (entry.terms.redistribution) {
+        termsParts.push(t("redistribution: ", "redistribution : ") + entry.terms.redistribution);
+      }
+      var termsVal = entry.terms.summary;
+      if (termsParts.length > 0) {
+        termsVal += " (" + termsParts.join("; ") + ")";
+      }
+      addMeta(t("Terms", "Conditions"), termsVal);
+    }
     addMeta(t("Formats", "Formats"), Array.isArray(entry.formats) ? entry.formats.join(", ") : "");
     addMeta(t("Tech Stack", "Technologies"), Array.isArray(entry.tech_stack) ? entry.tech_stack.join(", ") : "");
     addMeta(t("Data Sources", "Sources"), Array.isArray(entry.data_sources) ? entry.data_sources.join(", ") : "");
@@ -419,12 +450,25 @@
       a.setAttribute("rel", "noopener noreferrer");
       links.appendChild(a);
     }
+    var primaryHref = safeHttpUrl(entry.url);
     addLink(t("Open Primary Resource", "Ouvrir la ressource"), entry.url, true);
     if (entry.demo_url) {
       addLink(t("Live Demo", "Démo"), entry.demo_url, false);
     }
     if (entry.repo_url) {
       addLink(t("Source Repo", "Dépôt source"), entry.repo_url, false);
+    }
+    if (entry.pricing && entry.pricing.pricing_url) {
+      var pricingHref = safeHttpUrl(entry.pricing.pricing_url);
+      if (pricingHref && pricingHref !== primaryHref) {
+        addLink(t("Pricing", "Tarifs"), entry.pricing.pricing_url, false);
+      }
+    }
+    if (entry.terms && entry.terms.terms_url) {
+      var termsHref = safeHttpUrl(entry.terms.terms_url);
+      if (termsHref && termsHref !== primaryHref) {
+        addLink(t("Terms", "Conditions"), entry.terms.terms_url, false);
+      }
     }
     if (Array.isArray(entry.related_urls)) {
       for (var i = 0; i < entry.related_urls.length; i += 1) {
@@ -542,6 +586,11 @@
           var hay = [
             e.name, e.id, e.summary, e.category, e.category_name, e.collection, e.collection_name,
             e.dimension, e.jurisdiction, e.city,
+            e.pricing ? (e.pricing.summary || "") : "",
+            e.pricing ? (e.pricing.model || "") : "",
+            e.pricing ? (e.pricing.free_tier || "") : "",
+            e.terms ? (e.terms.summary || "") : "",
+            e.terms ? (e.terms.commercial_use || "") : "",
             Array.isArray(e.tags) ? e.tags.join(" ") : "",
             Array.isArray(e.creators) ? e.creators.join(" ") : "",
             Array.isArray(e.tech_stack) ? e.tech_stack.join(" ") : "",
@@ -635,6 +684,12 @@
           d2.appendChild(el("dd", "", (entry.verification && entry.verification.confidence) || ""));
           dl.appendChild(d1);
           dl.appendChild(d2);
+          if (entry.pricing && entry.pricing.summary) {
+            var d3 = el("div");
+            d3.appendChild(el("dt", "", t("Pricing", "Tarifs")));
+            d3.appendChild(el("dd", "", entry.pricing.summary));
+            dl.appendChild(d3);
+          }
           card.appendChild(dl);
 
           var actions = el("div", "card-link-row");

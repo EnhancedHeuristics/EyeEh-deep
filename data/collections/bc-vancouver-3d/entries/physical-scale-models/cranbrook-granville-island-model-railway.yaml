@@ -23,7 +23,7 @@ tags:
 - diorama
 - granville-island
 - physical-model
-last_verified: '2026-12-28'
+last_verified: '2026-12-29'
 verification:
   method: fetched-page
   confidence: high
@@ -32,3 +32,14 @@ provenance:
   discovered_via: web-search
   added_by: antigravity-agent
   added_date: '2026-12-28'
+pricing:
+  model: ticket-admission
+  summary: "General museum admission (includes O-gauge model railway): CAD$8.00 adult, $6.00 ages 18 and under, plus GST; historic railcar guided tours priced separately (Trans-Canada Limited $22.25 adult, $18.00 senior/student)."
+  currency: CAD
+  free_tier: "Children 5 and under and support workers accompanying visitors receive free general admission; free on-site parking."
+  pricing_url: https://www.cranbrookhistorycentre.com/visit/hours-information/
+terms:
+  summary: "Website terms allow single temporary personal non-commercial download only (no copying, commercial use, or public display). Archival photographs are digitized and sold via CBIRH for research/private study; publication requires permission and credit to CHC and CBIRH."
+  commercial_use: restricted
+  redistribution: restricted
+  terms_url: https://www.cranbrookhistorycentre.com/terms-of-service/

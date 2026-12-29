@@ -17,7 +17,7 @@ tags:
 - museum
 - halifax
 - nova-scotia
-last_verified: '2026-12-28'
+last_verified: '2026-12-29'
 verification:
   method: fetched-page
   confidence: high
@@ -25,3 +25,14 @@ provenance:
   discovered_via: web-search
   added_by: antigravity-agent
   added_date: '2026-12-28'
+pricing:
+  model: ticket-admission
+  summary: "General admission (HST incl.): CAD$15 adult, $13 senior (65+)/youth (7–17), or $28 Annual Access Pass. USD bills accepted at par."
+  currency: CAD
+  free_tier: "Children under 7, Indigenous Peoples, and registered NS residents under 25 free; BMO Free Access Thursday Nights 5–9 pm and Heritage Day free."
+  pricing_url: https://agns.ca/visit/plan-your-visit/
+terms:
+  summary: "Passes and memberships are non-refundable and non-transferable; registered program cancellations require 14 days notice ($20 fee). Non-flash personal photography is permitted in most galleries unless posted; commercial use and artwork reproductions require permission."
+  commercial_use: restricted
+  redistribution: restricted
+  terms_url: https://agns.ca/policies/

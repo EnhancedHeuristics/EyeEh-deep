@@ -15,7 +15,7 @@ coverage:
   area_notes: Toronto Pearson International Airport (YYZ), Mississauga / GTA.
 access: paid-commercial
 status: active
-last_verified: '2026-12-28'
+last_verified: '2026-12-29'
 verification:
   method: fetched-page
   confidence: high
@@ -55,3 +55,13 @@ tags:
 - digital-twin
 notes: Internal airport technical/asset-management platform; not publicly browsable.
   SOC 2 Type 2 and ISO 27001 certified platform.
+pricing:
+  model: project-internal
+  summary: "Internal GTAA airport asset-management deployment (not sold standalone). Underlying Cintoo Cloud is quote-based annual SaaS scaled by scan capacity with unlimited users (BIM and Twin Editions); no fixed list price is published on cintoo.com."
+  currency: unspecified
+  free_tier: "Cintoo offers a 30-day evaluation trial for prospective commercial teams."
+terms:
+  summary: "Private Toronto Pearson airport scan repository; not publicly accessible. Underlying Cintoo Cloud platform is governed by Cintoo Terms and Conditions (fees non-refundable; no scraping or unauthorized access)."
+  commercial_use: project-only
+  redistribution: prohibited
+  terms_url: https://cintoo.com/en/terms-and-conditions

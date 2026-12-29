@@ -14,7 +14,7 @@ coverage:
     (connecting GO Milton/Lakeshore West, Mississauga Transitway, MiWay, and Züm).
 access: paid-commercial
 status: active
-last_verified: '2026-12-28'
+last_verified: '2026-12-29'
 verification:
   method: fetched-page
   confidence: high
@@ -47,3 +47,13 @@ tags:
 notes: Sponsored by Bentley Systems on Mass Transit magazine. IBI Group was later acquired
   by Arcadis (note article predates full integration). Noise and vibration mitigation
   was also digitally modeled during pandemic access constraints.
+pricing:
+  model: project-internal
+  summary: "Commissioned Hurontario LRT project delivery; not sold as a standalone SKU. Underlying Bentley OpenRail Designer Virtuoso starts around $9,383 USD/year and ProjectWise starts at $960 USD/year (Connect $312 USD/year)."
+  currency: unspecified
+  pricing_url: https://www.bentley.com/en/products/openrail-designer/
+terms:
+  summary: "Proprietary project deliverables created for the transit corridor joint venture and Metrolinx; not licensed for public use. Underlying Bentley software is governed by Bentley EULA and Cloud Services Terms."
+  commercial_use: project-only
+  redistribution: prohibited
+  terms_url: https://www.bentley.com/en/legal/overview/

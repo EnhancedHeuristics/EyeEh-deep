@@ -2802,6 +2802,19 @@
         "ab-ca"
       ],
       "notes": "Official Alberta corporate search products are fulfilled via authorized Alberta registry agents; basic cross-Canada name lookup is free via Canada's Business Registries.",
+      "pricing": {
+        "model": "fee-schedule",
+        "summary": "Official searches, status certificates, and certified copies are fulfilled by authorized private registry agents charging a fixed Alberta government fee plus an uncapped agent service fee; see product catalogue.",
+        "currency": "CAD",
+        "free_tier": "Basic cross-Canada corporation name and status lookup is free via Canada's Business Registries.",
+        "pricing_url": "https://open.alberta.ca/publications/6041328"
+      },
+      "terms": {
+        "summary": "Official Alberta corporate records are Crown-copyrighted and provided for public-record verification under Alberta.ca disclaimer and statutory registry agent rules; total cost varies by product and agent.",
+        "commercial_use": "restricted",
+        "redistribution": "restricted",
+        "terms_url": "https://www.alberta.ca/disclaimer"
+      },
       "collection": "canada-legal-registries",
       "collection_name": "Canadian Corporate Registries, Regulators & Legal Intelligence",
       "city": "",
@@ -3327,7 +3340,7 @@
         "dem",
         "lidar"
       ],
-      "last_verified": "2026-12-28",
+      "last_verified": "2026-12-29",
       "verification": {
         "method": "fetched-page",
         "confidence": "high",
@@ -3337,6 +3350,19 @@
         "discovered_via": "open-data-portal",
         "added_by": "antigravity-agent",
         "added_date": "2026-12-28"
+      },
+      "pricing": {
+        "model": "freemium-tiered",
+        "summary": "Mix of free Alberta open data and paid commercial or subscription datasets (cadastral, title mapping, Crown dispositions, and high-resolution imagery or LiDAR) via the AltaLIS store.",
+        "currency": "CAD",
+        "free_tier": "Selected foundational Alberta base features, 1:20,000 terrain datasets, and DEM layers are available free as open data.",
+        "pricing_url": "https://www.altalis.com/"
+      },
+      "terms": {
+        "summary": "Open datasets are released under the Open Government Licence - Alberta with required attribution (commercial use allowed). Paid cadastral and commercial layers require AltaLIS end-user licenses.",
+        "commercial_use": "varies-by-item",
+        "redistribution": "varies-by-item",
+        "terms_url": "https://open.alberta.ca/licence"
       },
       "collection": "alberta-calgary-edmonton-3d",
       "collection_name": "Alberta, Calgary & Edmonton 3D Index",
@@ -3848,7 +3874,7 @@
         "halifax",
         "nova-scotia"
       ],
-      "last_verified": "2026-12-28",
+      "last_verified": "2026-12-29",
       "verification": {
         "method": "fetched-page",
         "confidence": "high"
@@ -3857,6 +3883,19 @@
         "discovered_via": "web-search",
         "added_by": "antigravity-agent",
         "added_date": "2026-12-28"
+      },
+      "pricing": {
+        "model": "ticket-admission",
+        "summary": "General admission (HST incl.): CAD$15 adult, $13 senior (65+)/youth (7–17), or $28 Annual Access Pass. USD bills accepted at par.",
+        "currency": "CAD",
+        "free_tier": "Children under 7, Indigenous Peoples, and registered NS residents under 25 free; BMO Free Access Thursday Nights 5–9 pm and Heritage Day free.",
+        "pricing_url": "https://agns.ca/visit/plan-your-visit/"
+      },
+      "terms": {
+        "summary": "Passes and memberships are non-refundable and non-transferable; registered program cancellations require 14 days notice ($20 fee). Non-flash personal photography is permitted in most galleries unless posted; commercial use and artwork reproductions require permission.",
+        "commercial_use": "restricted",
+        "redistribution": "restricted",
+        "terms_url": "https://agns.ca/policies/"
       },
       "collection": "nova-scotia-halifax-3d",
       "collection_name": "Nova Scotia & Halifax 3D & Open Data Index",
@@ -4744,7 +4783,7 @@
       },
       "access": "paid-commercial",
       "status": "active",
-      "last_verified": "2026-12-28",
+      "last_verified": "2026-12-29",
       "verification": {
         "method": "fetched-page",
         "confidence": "high",
@@ -4776,6 +4815,16 @@
         "architecture"
       ],
       "notes": "Autodesk Forma incorporates technology from the former Spacemaker platform (acquired by Autodesk in 2020). Commercial SaaS included with Autodesk AEC Collection; vendor-published customer story.",
+      "pricing": {
+        "model": "project-internal",
+        "summary": "Firm-internal project workflow case study (not sold standalone). Underlying Autodesk Forma Site Design is a commercial subscription starting around $59 USD/month billed annually ($85/month monthly, $700/year), or bundled in the AEC Collection.",
+        "currency": "unspecified"
+      },
+      "terms": {
+        "summary": "Published vendor customer story describing Scott Shields Architects' internal design projects; client models are private. Underlying Autodesk software is governed by Autodesk General Terms and Special Terms.",
+        "commercial_use": "project-only",
+        "redistribution": "prohibited"
+      },
       "collection": "toronto-3d",
       "collection_name": "Toronto 3D Index",
       "jurisdiction": "ON",
@@ -4798,7 +4847,7 @@
       },
       "access": "paid-commercial",
       "status": "active",
-      "last_verified": "2026-12-28",
+      "last_verified": "2026-12-29",
       "verification": {
         "method": "fetched-page",
         "confidence": "high",
@@ -4835,6 +4884,17 @@
         "digital-twin"
       ],
       "notes": "Used internally as Autodesk Tandem's primary proof-of-concept and live product demo before expanding to Boston, Birmingham (UK), and San Francisco offices. Links directly to O&M manuals, warranties, and Matterport 360 scans.",
+      "pricing": {
+        "model": "project-internal",
+        "summary": "Internal Autodesk Toronto office digital twin testbed (not sold as a dataset). Underlying Autodesk Tandem SaaS offers a free tier and a paid tier priced at $405 USD/month for up to 10,000 assets and 1B data points.",
+        "currency": "unspecified",
+        "free_tier": "Underlying Autodesk Tandem free tier covers up to 500 assets, 100M data points, 3 facilities, and unlimited users without paid add-ons."
+      },
+      "terms": {
+        "summary": "Internal corporate demonstration facility twin; telemetry and office BIM models are not publicly accessible or licensed. Underlying Tandem SaaS use is governed by Autodesk Terms of Use.",
+        "commercial_use": "project-only",
+        "redistribution": "prohibited"
+      },
       "collection": "toronto-3d",
       "collection_name": "Toronto 3D Index",
       "jurisdiction": "ON",
@@ -5853,7 +5913,7 @@
       },
       "access": "paid-commercial",
       "status": "active",
-      "last_verified": "2026-12-28",
+      "last_verified": "2026-12-29",
       "verification": {
         "method": "fetched-page",
         "confidence": "high"
@@ -5871,6 +5931,19 @@
         "bc-ca"
       ],
       "notes": "Free name lookup via Canada's Business Registries; detailed filings require a BC Registries account and statutory fee.",
+      "pricing": {
+        "model": "fee-schedule",
+        "summary": "Statutory BC Registries fees: CAD $7 basic search (+$1.50 BC OnLine service fee), $10 document search (+$0.50/page copies), $35 Certificate of Good Standing, and $100 optional priority fee.",
+        "currency": "CAD",
+        "free_tier": "Basic name, legal status, and business number lookup is free via OrgBook BC and Canada's Business Registries.",
+        "pricing_url": "https://www.bcregistry.gov.bc.ca/"
+      },
+      "terms": {
+        "summary": "BC Registries records are published under Province of British Columbia copyright and statutory registry terms. Account login is required for filings and certificates; bulk redistribution requires permission.",
+        "commercial_use": "restricted",
+        "redistribution": "restricted",
+        "terms_url": "https://www2.gov.bc.ca/gov/content/home/copyright"
+      },
       "collection": "canada-legal-registries",
       "collection_name": "Canadian Corporate Registries, Regulators & Legal Intelligence",
       "city": "",
@@ -7199,7 +7272,7 @@
       },
       "access": "paid-commercial",
       "status": "beta-wip",
-      "last_verified": "2026-12-28",
+      "last_verified": "2026-12-29",
       "verification": {
         "method": "fetched-page",
         "confidence": "medium",
@@ -7224,6 +7297,17 @@
         "commercial"
       ],
       "notes": "Advertised as a capped Toronto pilot (50 licenses) with Starter ($799/mo billed annually) and Professional ($1,999/mo billed annually) tiers. Distinct from ratio.city (commercial-aec-platforms) and open-source Suplex (suplex-3d-multiplex).",
+      "pricing": {
+        "model": "subscription",
+        "summary": "Capped Toronto pilot (50 licenses) advertised Starter at $799/mo and Professional at $1,999/mo billed annually (SPA landing page lacks static price text). Verify live rates and currency at signup.",
+        "currency": "unspecified",
+        "pricing_url": "https://bylawapp.ca/"
+      },
+      "terms": {
+        "summary": "No standalone public terms or license URL was readable from the static SPA landing page; commercial subscription and data reuse terms are provided during pilot onboarding or login.",
+        "commercial_use": "paid-license-required",
+        "redistribution": "unknown"
+      },
       "collection": "toronto-3d",
       "collection_name": "Toronto 3D Index",
       "jurisdiction": "ON",
@@ -9849,7 +9933,7 @@
         "halifax",
         "heritage"
       ],
-      "last_verified": "2026-12-28",
+      "last_verified": "2026-12-29",
       "verification": {
         "method": "fetched-page",
         "confidence": "high"
@@ -9858,6 +9942,19 @@
         "discovered_via": "web-search",
         "added_by": "antigravity-agent",
         "added_date": "2026-12-28"
+      },
+      "pricing": {
+        "model": "ticket-admission",
+        "summary": "General admission (tax incl.): CAD$19.00 adult, $15.00 senior (60+), $13.00 student (ID) or group rate; scavenger hunt $2.00. Archival digital image repro: $25 reference, $75 commercial; first 30 min research free then $15/30 min.",
+        "currency": "CAD",
+        "free_tier": "Children and youth under 25 (excl. group tours), Indigenous Peoples, and one disability attendant free year-round; free for everyone on Canada Day (July 1). Online archives free.",
+        "pricing_url": "https://pier21.ca/visit/hours-and-admission-prices"
+      },
+      "terms": {
+        "summary": "Published fee schedule governs collection use: unrestricted public-domain items incur no commercial fee (admin/copy fees apply); non-public-domain commercial digital image licence is CAD$75 (8x10, 300 dpi), noncommercial adds no extra fee. Donor/ethical restrictions apply.",
+        "commercial_use": "paid-license-required",
+        "redistribution": "varies-by-item",
+        "terms_url": "https://pier21.ca/collections/reproductions-use-and-loans"
       },
       "collection": "nova-scotia-halifax-3d",
       "collection_name": "Nova Scotia & Halifax 3D & Open Data Index",
@@ -11304,7 +11401,7 @@
       },
       "access": "paid-commercial",
       "status": "static-snapshot",
-      "last_verified": "2026-12-28",
+      "last_verified": "2026-12-29",
       "verification": {
         "method": "fetched-page",
         "confidence": "high"
@@ -11334,6 +11431,16 @@
         "model-kit"
       ],
       "notes": "Stylized printable kit rather than surveyed replica; fits 256 × 256 mm beds without supports.",
+      "pricing": {
+        "model": "one-time",
+        "summary": "US$8.59 one-time digital download on Cults3D (observed Dec 2026) for 13 STL files (20 pieces).",
+        "currency": "USD"
+      },
+      "terms": {
+        "summary": "Cults3D Commercial Use (CULTS CU, No AI) license allows selling physical 3D prints with designer credit; sharing, reselling, or redistributing digital files and AI training use are prohibited.",
+        "commercial_use": "allowed",
+        "redistribution": "prohibited"
+      },
       "collection": "toronto-3d",
       "collection_name": "Toronto 3D Index",
       "jurisdiction": "ON",
@@ -12158,7 +12265,7 @@
       },
       "access": "freemium",
       "status": "active",
-      "last_verified": "2026-12-28",
+      "last_verified": "2026-12-29",
       "verification": {
         "method": "search-snippet",
         "confidence": "high",
@@ -12197,6 +12304,18 @@
         "mesh-model"
       ],
       "notes": "Quality varies by seller; individual cityscape listings are commonly derived from OSM/DEM data and marked non-3D-printable.",
+      "pricing": {
+        "model": "freemium-tiered",
+        "summary": "Marketplace mixing free downloads and seller-set one-time USD prices (sample Toronto cityscape listings range from US$5 to US$95).",
+        "currency": "USD",
+        "free_tier": "Free account and selected free Toronto 3D models alongside paid listings."
+      },
+      "terms": {
+        "summary": "Governed per listing by CGTrader Royalty-Free (commercial use inside incorporated products; no standalone resale/redistribution), Editorial (non-commercial only), No-AI variants, or custom seller licenses.",
+        "commercial_use": "varies-by-item",
+        "redistribution": "prohibited",
+        "terms_url": "https://www.cgtrader.com/pages/terms-and-conditions"
+      },
       "collection": "toronto-3d",
       "collection_name": "Toronto 3D Index",
       "jurisdiction": "ON",
@@ -20203,7 +20322,7 @@
         "granville-island",
         "physical-model"
       ],
-      "last_verified": "2026-12-28",
+      "last_verified": "2026-12-29",
       "verification": {
         "method": "fetched-page",
         "confidence": "high",
@@ -20213,6 +20332,19 @@
         "discovered_via": "web-search",
         "added_by": "antigravity-agent",
         "added_date": "2026-12-28"
+      },
+      "pricing": {
+        "model": "ticket-admission",
+        "summary": "General museum admission (includes O-gauge model railway): CAD$8.00 adult, $6.00 ages 18 and under, plus GST; historic railcar guided tours priced separately (Trans-Canada Limited $22.25 adult, $18.00 senior/student).",
+        "currency": "CAD",
+        "free_tier": "Children 5 and under and support workers accompanying visitors receive free general admission; free on-site parking.",
+        "pricing_url": "https://www.cranbrookhistorycentre.com/visit/hours-information/"
+      },
+      "terms": {
+        "summary": "Website terms allow single temporary personal non-commercial download only (no copying, commercial use, or public display). Archival photographs are digitized and sold via CBIRH for research/private study; publication requires permission and credit to CHC and CBIRH.",
+        "commercial_use": "restricted",
+        "redistribution": "restricted",
+        "terms_url": "https://www.cranbrookhistorycentre.com/terms-of-service/"
       },
       "collection": "bc-vancouver-3d",
       "collection_name": "BC & Vancouver 3D Index",
@@ -20982,7 +21114,7 @@
         "klondike",
         "yukon"
       ],
-      "last_verified": "2026-12-28",
+      "last_verified": "2026-12-29",
       "verification": {
         "method": "fetched-page",
         "confidence": "high"
@@ -20991,6 +21123,19 @@
         "discovered_via": "web-search",
         "added_by": "antigravity-agent",
         "added_date": "2026-12-28"
+      },
+      "pricing": {
+        "model": "ticket-admission",
+        "summary": "General museum admission: CAD$10 adult, $8 senior/student. Open daily 9 am–5 pm in summer; Mon–Fri 9 am–5 pm mid-September to mid-May. Archival staff digitization/reproduction services priced per item (e.g. $5–$10).",
+        "currency": "CAD",
+        "free_tier": "Children under 12 free; community self-serve multimedia digitization equipment is free to use (bring storage). Online archival photo catalog browsable free.",
+        "pricing_url": "https://dawsonmuseum.ca/pages/visit"
+      },
+      "terms": {
+        "summary": "Reference library accessible during regular museum hours; original archival materials require an appointment with the archivist. Some historical photographs carry legacy copyright notices; confirm reproduction and publication rights with museum staff.",
+        "commercial_use": "varies-by-item",
+        "redistribution": "varies-by-item",
+        "terms_url": "https://dawsonmuseum.ca/pages/archives"
       },
       "collection": "yukon-open-deep",
       "collection_name": "Yukon Open Geospatial & Heritage Index",
@@ -21142,7 +21287,7 @@
       },
       "access": "freemium",
       "status": "active",
-      "last_verified": "2026-12-28",
+      "last_verified": "2026-12-29",
       "verification": {
         "method": "search-snippet",
         "confidence": "medium"
@@ -21168,6 +21313,17 @@
         "thangs",
         "reddit"
       ],
+      "pricing": {
+        "model": "freemium-tiered",
+        "summary": "Free small-edition downtown Toronto STL on Thangs, with larger or expanded versions offered separately by creator jcav258 (Thangs memberships typically start at US$2+/month).",
+        "currency": "USD",
+        "free_tier": "Free download of the small-edition Toronto STL model via Thangs."
+      },
+      "terms": {
+        "summary": "Governed by Thangs Terms and Conditions and creator-specific license terms attached to the model or membership tier; verify commercial print permissions directly on the Thangs listing.",
+        "commercial_use": "unknown",
+        "redistribution": "restricted"
+      },
       "collection": "toronto-3d",
       "collection_name": "Toronto 3D Index",
       "jurisdiction": "ON",
@@ -22826,7 +22982,7 @@
       },
       "access": "paid-commercial",
       "status": "active",
-      "last_verified": "2026-12-28",
+      "last_verified": "2026-12-29",
       "verification": {
         "method": "fetched-page",
         "confidence": "high",
@@ -22854,6 +23010,17 @@
         "commercial"
       ],
       "notes": "Included because Ecopia AI is Toronto-based and Vantor (formerly Maxar) maintains Canadian trademark filings and global satellite 3D coverage; verify Toronto-specific vintage and delivery format directly with vendor.",
+      "pricing": {
+        "model": "enterprise-quote",
+        "summary": "Global 3D vector land cover dataset licensed commercially by custom quote based on geographic extent, layers, and delivery terms; no public list price is published.",
+        "currency": "unspecified"
+      },
+      "terms": {
+        "summary": "Governed by Ecopia Standard Internal Use EULA (non-exclusive, non-transferable internal business license; public derivatives limited to view-only non-downloadable display unless separately licensed).",
+        "commercial_use": "paid-license-required",
+        "redistribution": "prohibited",
+        "terms_url": "https://www.ecopiatech.com/eula"
+      },
       "collection": "toronto-3d",
       "collection_name": "Toronto 3D Index",
       "jurisdiction": "ON",
@@ -22877,7 +23044,7 @@
       },
       "access": "paid-commercial",
       "status": "active",
-      "last_verified": "2026-12-28",
+      "last_verified": "2026-12-29",
       "verification": {
         "method": "fetched-page",
         "confidence": "high",
@@ -22916,6 +23083,17 @@
         "sdtc"
       ],
       "notes": "Announcement names Canada's top 100 cities collectively rather than releasing a standalone Toronto tile specification or public sample viewer. Separate from Ecopia's 2021-2023 OVIN-funded City of Toronto AV HD map.",
+      "pricing": {
+        "model": "enterprise-quote",
+        "summary": "Commercial 3D vector and imagery data licensed via custom quote from Ecopia AI and Sanborn based on municipality, coverage area, and layer selection; no public list price is published.",
+        "currency": "unspecified"
+      },
+      "terms": {
+        "summary": "Governed by Ecopia Standard Internal Use EULA (non-exclusive, non-transferable internal business license; derivatives restricted to view-only non-downloadable public display unless separately agreed).",
+        "commercial_use": "paid-license-required",
+        "redistribution": "prohibited",
+        "terms_url": "https://www.ecopiatech.com/eula"
+      },
       "collection": "toronto-3d",
       "collection_name": "Toronto 3D Index",
       "jurisdiction": "ON",
@@ -22938,7 +23116,7 @@
       },
       "access": "paid-commercial",
       "status": "active",
-      "last_verified": "2026-12-28",
+      "last_verified": "2026-12-29",
       "verification": {
         "method": "fetched-page",
         "confidence": "high",
@@ -22978,6 +23156,17 @@
         "ai-mapping"
       ],
       "notes": "Toronto-headquartered Ecopia AI (founded 2013) delivered the completed map in November 2023 into post-delivery testing with the City of Toronto. Includes lane delineation, pedestrian features, land cover, and 3D buildings; available for commercial licensing via Ecopia's platform or API.",
+      "pricing": {
+        "model": "enterprise-quote",
+        "summary": "Licensed commercially via Ecopia AI's platform or API by quote based on coverage area and layers; no public list price is published for the Toronto HD map dataset.",
+        "currency": "unspecified"
+      },
+      "terms": {
+        "summary": "Governed by Ecopia Standard Internal Use EULA (non-exclusive, non-transferable license for internal business operations; public display of derivatives limited to view-only non-downloadable format unless agreed).",
+        "commercial_use": "paid-license-required",
+        "redistribution": "prohibited",
+        "terms_url": "https://www.ecopiatech.com/eula"
+      },
       "collection": "toronto-3d",
       "collection_name": "Toronto 3D Index",
       "jurisdiction": "ON",
@@ -23243,7 +23432,7 @@
       },
       "access": "paid-commercial",
       "status": "active",
-      "last_verified": "2026-12-28",
+      "last_verified": "2026-12-29",
       "verification": {
         "method": "fetched-page",
         "confidence": "high",
@@ -23288,6 +23477,16 @@
         "4d-bim"
       ],
       "notes": "Featured as a Toronto case study in the February 2026 Future of Infrastructure Group (FIG) and Arup white paper \"Unlocking Digital Twins in Canada,\" unveiled in Arup's downtown Toronto office. Internal construction-delivery pilot.",
+      "pricing": {
+        "model": "project-internal",
+        "summary": "Commissioned construction-phase digital twin pilot delivered by Arup with Infrastructure Ontario and Metrolinx; not sold as a standalone commercial SKU and no software list pricing is published.",
+        "currency": "unspecified"
+      },
+      "terms": {
+        "summary": "Internal infrastructure-delivery pilot; the accompanying FIG/Arup white paper PDF is published publicly for reading, while the underlying project digital twin, schedules, and property records remain private.",
+        "commercial_use": "project-only",
+        "redistribution": "prohibited"
+      },
       "collection": "toronto-3d",
       "collection_name": "Toronto 3D Index",
       "jurisdiction": "ON",
@@ -23367,7 +23566,7 @@
       },
       "access": "paid-commercial",
       "status": "active",
-      "last_verified": "2026-12-28",
+      "last_verified": "2026-12-29",
       "verification": {
         "method": "fetched-page",
         "confidence": "high",
@@ -23401,6 +23600,16 @@
         "facilities-management"
       ],
       "notes": "Toronto's West Park Healthcare Centre is a LEED Silver rehabilitation facility with 30-year facility services managed by EllisDon. Public marketing site provides platform overview and client testimonial without disclosing technical architecture or pricing.",
+      "pricing": {
+        "model": "enterprise-quote",
+        "summary": "Bespoke enterprise building digital twin scoped per facility or portfolio (deployed at West Park under EllisDon's 30-year facility services agreement); no public pricing is disclosed.",
+        "currency": "unspecified"
+      },
+      "terms": {
+        "summary": "Proprietary commercial platform and hospital operations deployment with no public SaaS license agreement or open data terms published online.",
+        "commercial_use": "paid-license-required",
+        "redistribution": "prohibited"
+      },
       "collection": "toronto-3d",
       "collection_name": "Toronto 3D Index",
       "jurisdiction": "ON",
@@ -23701,7 +23910,7 @@
       },
       "access": "freemium",
       "status": "active",
-      "last_verified": "2026-12-28",
+      "last_verified": "2026-12-29",
       "verification": {
         "method": "fetched-page",
         "confidence": "high",
@@ -23732,6 +23941,19 @@
         "lidar"
       ],
       "notes": "Page displays icons for Civil 3D, CAD, Revit, SketchUp, and Bentley MicroStation; LandXML, TIN, and XYZ point cloud exports are listed as \"Coming Soon\". Sample preview captions on the page contain an apparent template typo referencing \"Gwinnett County\".",
+      "pricing": {
+        "model": "freemium-tiered",
+        "summary": "Basic $67 USD/mo (5 sites/mo, 1 user), Plus $109 USD/mo (8 sites/mo, 3 users), Pro $169 USD/mo (15 sites/mo, 5 users); annual saves ~10% ($62/$98/$152/mo). Pay-per-use $30 USD/site.",
+        "currency": "USD",
+        "free_tier": "Free starter tier advertised via Get Started Free; paid plans unlock higher monthly site quotas, parcel/imagery layers, premium formats, and multi-user access.",
+        "pricing_url": "https://equatorstudios.com/pricing/"
+      },
+      "terms": {
+        "summary": "Governed by Equator Studios Terms of Service (updated Oct 30, 2025): licensed Company/User access, personal non-transferable credentials, and proprietary platform IP; municipal source layers carry separate terms.",
+        "commercial_use": "paid-license-required",
+        "redistribution": "restricted",
+        "terms_url": "https://equatorstudios.com/terms/"
+      },
       "collection": "toronto-3d",
       "collection_name": "Toronto 3D Index",
       "jurisdiction": "ON",
@@ -24782,7 +25004,7 @@
       },
       "access": "paid-commercial",
       "status": "active",
-      "last_verified": "2026-12-28",
+      "last_verified": "2026-12-29",
       "verification": {
         "method": "search-snippet",
         "confidence": "high",
@@ -24820,6 +25042,16 @@
         "bentley"
       ],
       "notes": "Operational technical twin maintained in-house by Toronto Water and York Region hydraulic specialists (not a public 3D viewer). Listed as part of Toronto Water's broader system supplying 7.3 million residents.",
+      "pricing": {
+        "model": "project-internal",
+        "summary": "Commissioned hydraulic digital twin built by WSP (with HydraTek) for Toronto Water and York Region; not offered as a standalone commercial product or dataset.",
+        "currency": "unspecified"
+      },
+      "terms": {
+        "summary": "Operational municipal water-transmission model maintained in-house by Toronto Water and York Region; no public viewer or external licensing terms are published.",
+        "commercial_use": "project-only",
+        "redistribution": "prohibited"
+      },
       "collection": "toronto-3d",
       "collection_name": "Toronto 3D Index",
       "jurisdiction": "ON",
@@ -25411,7 +25643,7 @@
       },
       "access": "paid-commercial",
       "status": "active",
-      "last_verified": "2026-12-28",
+      "last_verified": "2026-12-29",
       "verification": {
         "method": "fetched-page",
         "confidence": "high",
@@ -25452,6 +25684,17 @@
         "cad"
       ],
       "notes": "Support docs list per-tile pricing (e.g., $70/500 m or $150/1 km orthophoto tile, $100/tile LiDAR, $60/tile contours, VuMAP from $1,500/yr; verify current rates). First Base Solutions imagery also appears in Google Maps legal notices.",
+      "pricing": {
+        "model": "fee-schedule",
+        "summary": "MapWarehouse sells clipped tiles (e.g., $70/500 m or $150/1 km orthophoto, $100 LiDAR, $60 contours, $77 parcels); VuMAP starts around $1,500/user/yr plus tax. Support URL cert expired; verify current checkout rates.",
+        "currency": "CAD"
+      },
+      "terms": {
+        "summary": "First Base Solutions EULA grants a non-exclusive, non-transferable license for internal business use only. Copying, publishing online without written agreement, sublicensing, reselling, or third-party distribution is prohibited.",
+        "commercial_use": "paid-license-required",
+        "redistribution": "prohibited",
+        "terms_url": "https://maps.firstbasesolutions.com/legal.php"
+      },
       "collection": "toronto-3d",
       "collection_name": "Toronto 3D Index",
       "jurisdiction": "ON",
@@ -25894,7 +26137,7 @@
       },
       "access": "paid-commercial",
       "status": "active",
-      "last_verified": "2026-12-28",
+      "last_verified": "2026-12-29",
       "verification": {
         "method": "fetched-page",
         "confidence": "high"
@@ -25922,6 +26165,16 @@
         "commercial"
       ],
       "notes": "Represents 2021–22 airport layout. Installed via Orbx Central (Windows) or simMarket.",
+      "pricing": {
+        "model": "one-time",
+        "summary": "AUD$24.99 one-time list price on OrbxDirect (free upgrade to MSFS 2024 native edition for MSFS 2020 owners); also distributed via simMarket.",
+        "currency": "AUD"
+      },
+      "terms": {
+        "summary": "Standard OrbxDirect EULA grants a single-user, non-exclusive, non-transferable license for personal non-commercial simulation use; separate Commercial Use License required for business use. No redistribution.",
+        "commercial_use": "paid-license-required",
+        "redistribution": "prohibited"
+      },
       "collection": "toronto-3d",
       "collection_name": "Toronto 3D Index",
       "jurisdiction": "ON",
@@ -26364,7 +26617,7 @@
       },
       "access": "paid-commercial",
       "status": "active",
-      "last_verified": "2026-12-28",
+      "last_verified": "2026-12-29",
       "verification": {
         "method": "fetched-page",
         "confidence": "high"
@@ -26389,6 +26642,17 @@
         "commercial"
       ],
       "notes": "Requires disabling default Asobo CYTZ. Delete bundled CNTower.bgl for compatibility with Roman Design's GTA pack.",
+      "pricing": {
+        "model": "one-time",
+        "summary": "€17.32 one-time digital download on Flightsim.to Store (regional VAT/taxes may apply).",
+        "currency": "EUR"
+      },
+      "terms": {
+        "summary": "Sold under Flightsim.to Store Terms of Service and developer license for personal non-commercial MSFS use; no unauthorized resale, sharing, or redistribution of add-on files.",
+        "commercial_use": "prohibited",
+        "redistribution": "prohibited",
+        "terms_url": "https://flightsim.to/terms"
+      },
       "collection": "toronto-3d",
       "collection_name": "Toronto 3D Index",
       "jurisdiction": "ON",
@@ -28524,7 +28788,7 @@
       },
       "access": "paid-commercial",
       "status": "active",
-      "last_verified": "2026-12-28",
+      "last_verified": "2026-12-29",
       "verification": {
         "method": "fetched-page",
         "confidence": "high"
@@ -28558,6 +28822,17 @@
         "commercial"
       ],
       "notes": "Supports Windows, macOS, and Linux (8 GB+ VRAM recommended).",
+      "pricing": {
+        "model": "one-time",
+        "summary": "US$24.95 regular one-time price on X-Plane.org Store (US$14.97 sale observed Dec 2026); also listed on Steam.",
+        "currency": "USD"
+      },
+      "terms": {
+        "summary": "X-Plane.org Store license grants personal private use only (no ownership transfer, all sales final); reselling, sharing download links/serial keys, or uploading files is prohibited.",
+        "commercial_use": "prohibited",
+        "redistribution": "prohibited",
+        "terms_url": "https://store.x-plane.org/Terms-and-Conditions_ep_2-1.html"
+      },
       "collection": "toronto-3d",
       "collection_name": "Toronto 3D Index",
       "jurisdiction": "ON",
@@ -28692,6 +28967,19 @@
         "nt-ca"
       ],
       "notes": "Official status searches and certificates processed by GNWT Legal Registries. Note: CROS online system was temporarily offline for security improvements as of Dec 2026; manual requests are handled via email, phone, mail, or in person.",
+      "pricing": {
+        "model": "fee-schedule",
+        "summary": "GNWT Business Corporations Act fees: CAD $4 full entity profile/document search, $20 Certificate of Status/Good Standing/Compliance, $1/page email or photocopy ($2/page fax), and $5 certified copy plus page fees.",
+        "currency": "CAD",
+        "free_tier": "Basic name and status checks on the GNWT registry system are normally free when online.",
+        "pricing_url": "https://gnwt.ca/business-and-economy/business-licences-taxes-and-regulations/business-names-and-partnerships/corporate-registries-and-registry-search"
+      },
+      "terms": {
+        "summary": "Official territorial records administered by GNWT Department of Justice under statutory registry rules. With CROS temporarily offline for security upgrades as of Dec 2026, manual requests use the v4.1 search form.",
+        "commercial_use": "restricted",
+        "redistribution": "restricted",
+        "terms_url": "https://gnwt.ca/business-and-economy/business-licences-taxes-and-regulations/business-names-and-partnerships/corporate-registries-and-registry-search"
+      },
       "collection": "canada-legal-registries",
       "collection_name": "Canadian Corporate Registries, Regulators & Legal Intelligence",
       "city": "",
@@ -28765,7 +29053,7 @@
       },
       "access": "freemium",
       "status": "active",
-      "last_verified": "2026-12-28",
+      "last_verified": "2026-12-29",
       "verification": {
         "method": "fetched-page",
         "confidence": "high"
@@ -28813,6 +29101,19 @@
         "global-viewer"
       ],
       "notes": "Freemium platform: account required for free preview; full 3D globe, chase/cockpit views, live cameras, and 76+ extra layers require GodsView Plus ($10.99/mo or $99.99/yr as of Dec 2026).",
+      "pricing": {
+        "model": "freemium-tiered",
+        "summary": "USD plans: Plus $10.99/mo ($99.99/yr), Pro $129.99/mo ($1,499.99/yr), and Agent $30.99/mo ($1,999.99/yr) for MCP tools; Enterprise is custom. Billed via Stripe or app stores.",
+        "currency": "USD",
+        "free_tier": "Free plan ($0) includes live flights, ships, satellites, earthquakes, wildfires, and alerts with banner ads and 30-minute viewing pauses.",
+        "pricing_url": "https://godsviewai.com/pricing"
+      },
+      "terms": {
+        "summary": "Auto-renewing subscriptions (cancel 24h prior on app stores). Public and licensed feeds are for informational awareness only—not for aviation, navigation, emergency, safety, legal, or financial decisions.",
+        "commercial_use": "restricted",
+        "redistribution": "prohibited",
+        "terms_url": "https://godsviewai.com/terms"
+      },
       "collection": "toronto-3d",
       "collection_name": "Toronto 3D Index",
       "jurisdiction": "ON",
@@ -28880,7 +29181,7 @@
       },
       "access": "freemium",
       "status": "active",
-      "last_verified": "2026-12-28",
+      "last_verified": "2026-12-29",
       "verification": {
         "method": "fetched-page",
         "confidence": "high",
@@ -28932,6 +29233,19 @@
         "cesium"
       ],
       "notes": "Timed session tokens allow up to 3 hours of uncharged renderer tile requests per root tileset request. Google's $200 monthly credit ended Feb 28, 2025; EEA billing terms changed July 8, 2025. Visualization-only use (no offline export, caching, or ML feature extraction).",
+      "pricing": {
+        "model": "usage-based",
+        "summary": "Enterprise SKU C6E1-98B2-DBD0 bills per 1,000 root tileset requests: $6.00 (1K-100K), $5.10 (100K-500K), $4.20 (500K-1M), $3.30 (1M-5M), $2.40 (5M+). Timed session tokens cover renderer sub-tile requests up to 3 hours.",
+        "currency": "USD",
+        "free_tier": "1,000 free root tileset requests per month (legacy $200 monthly credit ended Feb 28, 2025).",
+        "pricing_url": "https://developers.google.com/maps/billing-and-pricing/pricing"
+      },
+      "terms": {
+        "summary": "Governed by Google Maps Platform Terms of Service and Map Tiles API Policies. Requires live streaming with visible Google attribution; offline caching, persistent storage, mesh export, scraping, and ML feature extraction are prohibited.",
+        "commercial_use": "paid-license-required",
+        "redistribution": "prohibited",
+        "terms_url": "https://cloud.google.com/maps-platform/terms"
+      },
       "collection": "toronto-3d",
       "collection_name": "Toronto 3D Index",
       "jurisdiction": "ON",
@@ -29716,7 +30030,7 @@
       },
       "access": "paid-commercial",
       "status": "active",
-      "last_verified": "2026-12-28",
+      "last_verified": "2026-12-29",
       "verification": {
         "method": "fetched-page",
         "confidence": "high",
@@ -29762,6 +30076,18 @@
         "digital-twin"
       ],
       "notes": "Internal airport technical/asset-management platform; not publicly browsable. SOC 2 Type 2 and ISO 27001 certified platform.",
+      "pricing": {
+        "model": "project-internal",
+        "summary": "Internal GTAA airport asset-management deployment (not sold standalone). Underlying Cintoo Cloud is quote-based annual SaaS scaled by scan capacity with unlimited users (BIM and Twin Editions); no fixed list price is published on cintoo.com.",
+        "currency": "unspecified",
+        "free_tier": "Cintoo offers a 30-day evaluation trial for prospective commercial teams."
+      },
+      "terms": {
+        "summary": "Private Toronto Pearson airport scan repository; not publicly accessible. Underlying Cintoo Cloud platform is governed by Cintoo Terms and Conditions (fees non-refundable; no scraping or unauthorized access).",
+        "commercial_use": "project-only",
+        "redistribution": "prohibited",
+        "terms_url": "https://cintoo.com/en/terms-and-conditions"
+      },
       "collection": "toronto-3d",
       "collection_name": "Toronto 3D Index",
       "jurisdiction": "ON",
@@ -30433,7 +30759,7 @@
       },
       "access": "paid-commercial",
       "status": "static-snapshot",
-      "last_verified": "2026-12-28",
+      "last_verified": "2026-12-29",
       "verification": {
         "method": "fetched-page",
         "confidence": "high"
@@ -30467,6 +30793,17 @@
         "toronto-rocket",
         "articulated"
       ],
+      "pricing": {
+        "model": "one-time",
+        "summary": "US$0.70 one-time digital download on Cults3D (observed Dec 2026) for the multicolour 3MF file.",
+        "currency": "USD",
+        "free_tier": "Free basic non-multicolour proof-of-concept preview published separately on Printables."
+      },
+      "terms": {
+        "summary": "Cults3D Private Use (CULTS PU, No AI) license permits personal non-commercial printing only; selling physical prints, redistributing digital files, and AI training use are prohibited.",
+        "commercial_use": "prohibited",
+        "redistribution": "prohibited"
+      },
       "collection": "toronto-3d",
       "collection_name": "Toronto 3D Index",
       "jurisdiction": "ON",
@@ -30490,7 +30827,7 @@
       },
       "access": "paid-commercial",
       "status": "static-snapshot",
-      "last_verified": "2026-12-28",
+      "last_verified": "2026-12-29",
       "verification": {
         "method": "fetched-page",
         "confidence": "high"
@@ -30518,6 +30855,16 @@
         "eglinton-crosstown",
         "lrv"
       ],
+      "pricing": {
+        "model": "one-time",
+        "summary": "US$2.82 one-time digital download on Cults3D (observed Dec 2026) for the articulated 3MF file.",
+        "currency": "USD"
+      },
+      "terms": {
+        "summary": "Cults3D Private Use (CULTS PU, No AI) license permits personal non-commercial printing only; selling physical prints, redistributing digital files, and AI training use are prohibited.",
+        "commercial_use": "prohibited",
+        "redistribution": "prohibited"
+      },
       "collection": "toronto-3d",
       "collection_name": "Toronto 3D Index",
       "jurisdiction": "ON",
@@ -31543,7 +31890,7 @@
         "geology",
         "new-brunswick"
       ],
-      "last_verified": "2026-12-28",
+      "last_verified": "2026-12-29",
       "verification": {
         "method": "fetched-page",
         "confidence": "high"
@@ -31552,6 +31899,19 @@
         "discovered_via": "web-search",
         "added_by": "antigravity-agent",
         "added_date": "2026-12-28"
+      },
+      "pricing": {
+        "model": "ticket-admission",
+        "summary": "Two-consecutive-day Parks NB pass (plus HST): CAD$18.15 adult (19+), $15.56 senior (65+)/student (19+), $10.37 youth (5–18), $45.37 family. Optional shuttle $2.00 tax incl. per ride; All Parks Season Pass $162.00. Open seasonally May–October.",
+        "currency": "CAD",
+        "free_tier": "Children 4 and under receive free park admission; official online tide tables and visitor FAQs are free to browse.",
+        "pricing_url": "https://www.parcsnbparks.ca/parks/hopewell-rocks/fees-passes/"
+      },
+      "terms": {
+        "summary": "Passes cover two consecutive days to view low and high tides; swimming and private watercraft launches are prohibited for safety. Parks NB website content is provided by the Government of New Brunswick as an informational guide without warranty; leashed pets only.",
+        "commercial_use": "unknown",
+        "redistribution": "unknown",
+        "terms_url": "https://www.parcsnbparks.ca/terms-of-use/"
       },
       "collection": "new-brunswick-open-deep",
       "collection_name": "New Brunswick Open & Geospatial Index",
@@ -31671,7 +32031,7 @@
       },
       "access": "paid-commercial",
       "status": "active",
-      "last_verified": "2026-12-28",
+      "last_verified": "2026-12-29",
       "verification": {
         "method": "fetched-page",
         "confidence": "high",
@@ -31705,6 +32065,18 @@
         "bim"
       ],
       "notes": "Sponsored by Bentley Systems on Mass Transit magazine. IBI Group was later acquired by Arcadis (note article predates full integration). Noise and vibration mitigation was also digitally modeled during pandemic access constraints.",
+      "pricing": {
+        "model": "project-internal",
+        "summary": "Commissioned Hurontario LRT project delivery; not sold as a standalone SKU. Underlying Bentley OpenRail Designer Virtuoso starts around $9,383 USD/year and ProjectWise starts at $960 USD/year (Connect $312 USD/year).",
+        "currency": "unspecified",
+        "pricing_url": "https://www.bentley.com/en/products/openrail-designer/"
+      },
+      "terms": {
+        "summary": "Proprietary project deliverables created for the transit corridor joint venture and Metrolinx; not licensed for public use. Underlying Bentley software is governed by Bentley EULA and Cloud Services Terms.",
+        "commercial_use": "project-only",
+        "redistribution": "prohibited",
+        "terms_url": "https://www.bentley.com/en/legal/overview/"
+      },
       "collection": "toronto-3d",
       "collection_name": "Toronto 3D Index",
       "jurisdiction": "ON",
@@ -32467,6 +32839,19 @@
         "sk-ca"
       ],
       "notes": "Official Saskatchewan entity filings and certified profile reports carry statutory fees; basic cross-Canada lookup is available via Canada's Business Registries.",
+      "pricing": {
+        "model": "fee-schedule",
+        "summary": "ISC Saskatchewan Corporate Registry fees: CAD $10 Profile Report, $15 Certificate of Status, $12 per supporting document order, $5 electronic certification ($40 manual), and $75 optional priority processing.",
+        "currency": "CAD",
+        "free_tier": "Basic cross-Canada entity lookup is free via Canada's Business Registries.",
+        "pricing_url": "https://www.saskregistries.ca/fees/corporateregistryfees"
+      },
+      "terms": {
+        "summary": "Operated by Information Services Corporation (ISC) under Government of Saskatchewan statutory authority and legal terms. Official reports and certificates require an account and per-transaction statutory fees.",
+        "commercial_use": "restricted",
+        "redistribution": "restricted",
+        "terms_url": "https://www.saskregistries.ca/about/legal"
+      },
       "collection": "canada-legal-registries",
       "collection_name": "Canadian Corporate Registries, Regulators & Legal Intelligence",
       "city": "",
@@ -33671,7 +34056,7 @@
       },
       "access": "paid-commercial",
       "status": "active",
-      "last_verified": "2026-12-28",
+      "last_verified": "2026-12-29",
       "verification": {
         "method": "fetched-page",
         "confidence": "high"
@@ -33693,6 +34078,18 @@
         "commercial"
       ],
       "notes": "GTA-adjacent (~50 miles east of Toronto); requires paid iRacing membership and track content.",
+      "pricing": {
+        "model": "subscription",
+        "summary": "Requires an active iRacing membership (regular US$14.75/mo, US$37.50/3 mo, US$124.50/yr, or US$222.50/2 yr; new-member promos lower) plus a US$14.95 one-time track license fee. Volume discounts apply (10%–15%).",
+        "currency": "USD",
+        "pricing_url": "https://www.iracing.com/membership/"
+      },
+      "terms": {
+        "summary": "Licensed under iRacing Terms of Use and EULA for personal account play while subscribed; no ownership transfer, account sharing, or asset redistribution permitted. Canadian taxes apply at checkout.",
+        "commercial_use": "prohibited",
+        "redistribution": "prohibited",
+        "terms_url": "https://www.iracing.com/legal/"
+      },
       "collection": "toronto-3d",
       "collection_name": "Toronto 3D Index",
       "jurisdiction": "ON",
@@ -34797,7 +35194,7 @@
         "heritage",
         "new-brunswick"
       ],
-      "last_verified": "2026-12-28",
+      "last_verified": "2026-12-29",
       "verification": {
         "method": "fetched-page",
         "confidence": "high"
@@ -34806,6 +35203,19 @@
         "discovered_via": "web-search",
         "added_by": "antigravity-agent",
         "added_date": "2026-12-28"
+      },
+      "pricing": {
+        "model": "ticket-admission",
+        "summary": "2026 seasonal general admission (tax incl.): CAD$19.55 adult (19–64), $16.62 senior (65+)/youth (6–18), $60.00 family (2 adults + children 18 and under); online booking fees may apply. Seasonal (June to mid-October; special winter events).",
+        "currency": "CAD",
+        "free_tier": "Children 5 and under, Indigenous Peoples (with valid ID/Chief letter), and Canadian military veterans/serving members (with ID) receive free general admission.",
+        "pricing_url": "https://kingslanding.nb.ca/hours-and-prices/"
+      },
+      "terms": {
+        "summary": "Free Indigenous admission covers general site entry only (excludes programs, food, and special events). Only documented service animals permitted on grounds. Kings Landing does not publish commercial photography or archival reproduction terms online.",
+        "commercial_use": "unknown",
+        "redistribution": "unknown",
+        "terms_url": "https://kingslanding.nb.ca/indigenous/"
       },
       "collection": "new-brunswick-open-deep",
       "collection_name": "New Brunswick Open & Geospatial Index",
@@ -35903,7 +36313,7 @@
       },
       "access": "freemium",
       "status": "active",
-      "last_verified": "2026-12-28",
+      "last_verified": "2026-12-29",
       "verification": {
         "method": "fetched-page",
         "confidence": "high",
@@ -35938,6 +36348,16 @@
         "aviation",
         "billy-bishop"
       ],
+      "pricing": {
+        "model": "enterprise-quote",
+        "summary": "No public pricing or self-serve tier is published for the Living Digital Twin of Toronto showcase. Flybits licenses its spatial agentic platform via custom enterprise proposals and confidential order forms.",
+        "currency": "unspecified"
+      },
+      "terms": {
+        "summary": "Research and enterprise showcase by Flybits Inc. (Toronto). Commercial platform access is governed by bespoke customer order forms and Flybits legal terms under Ontario law; the article cites open data sources.",
+        "commercial_use": "paid-license-required",
+        "redistribution": "prohibited"
+      },
       "collection": "toronto-3d",
       "collection_name": "Toronto 3D Index",
       "jurisdiction": "ON",
@@ -36306,7 +36726,7 @@
         "whitehorse",
         "yukon"
       ],
-      "last_verified": "2026-12-28",
+      "last_verified": "2026-12-29",
       "verification": {
         "method": "fetched-page",
         "confidence": "high"
@@ -36315,6 +36735,18 @@
         "discovered_via": "web-search",
         "added_by": "antigravity-agent",
         "added_date": "2026-12-28"
+      },
+      "pricing": {
+        "model": "ticket-admission",
+        "summary": "MacBride Downtown (incl. Roundhouse Engine 51 tour): CAD$12 adult, $11 senior (65+)/student/youth (13+). Separate seasonal sites: Copperbelt Mining Museum $5 adult / $4 senior/youth / $15 family; Waterfront Trolley $3 all ages.",
+        "currency": "CAD",
+        "free_tier": "Children under 12 (with paying adult; excl. schools/camps) and MacBride Museum members receive free admission (free Trolley rides for members).",
+        "pricing_url": "https://macbridemuseum.com/visit/hours"
+      },
+      "terms": {
+        "summary": "Downtown museum open year-round (seasonal hours apply); Copperbelt Mining Museum and Waterfront Trolley operate seasonally. No public photography or archival reproduction licensing terms are published online; contact frontdesk@macbridemuseum.com.",
+        "commercial_use": "unknown",
+        "redistribution": "unknown"
       },
       "collection": "yukon-open-deep",
       "collection_name": "Yukon Open Geospatial & Heritage Index",
@@ -36618,7 +37050,7 @@
       },
       "access": "paid-commercial",
       "status": "active",
-      "last_verified": "2026-12-28",
+      "last_verified": "2026-12-29",
       "verification": {
         "method": "fetched-page",
         "confidence": "high"
@@ -36636,6 +37068,19 @@
         "mb-ca"
       ],
       "notes": "Online account required for full profile extracts; basic summary appears in Canada's Business Registries.",
+      "pricing": {
+        "model": "fee-schedule",
+        "summary": "Manitoba Companies Office fee schedule: CAD $5 for Current File Summary or Historical File Summary Event, and CAD $40 for Certificate of Status or Certificate of Search.",
+        "currency": "CAD",
+        "free_tier": "Basic entity name lookup is free on Companies Online (free user account required) and Canada's Business Registries.",
+        "pricing_url": "https://companiesoffice.gov.mb.ca/forms.html"
+      },
+      "terms": {
+        "summary": "Published under Government of Manitoba copyright terms for informational and statutory business verification. Online account and payment are required for summaries and certificates; unauthorized resale is restricted.",
+        "commercial_use": "restricted",
+        "redistribution": "restricted",
+        "terms_url": "https://www.gov.mb.ca/legal/copyright.html"
+      },
       "collection": "canada-legal-registries",
       "collection_name": "Canadian Corporate Registries, Regulators & Legal Intelligence",
       "city": "",
@@ -36967,7 +37412,7 @@
       },
       "access": "paid-commercial",
       "status": "static-snapshot",
-      "last_verified": "2026-12-28",
+      "last_verified": "2026-12-29",
       "verification": {
         "method": "fetched-page",
         "confidence": "high"
@@ -36989,6 +37434,16 @@
         "commercial"
       ],
       "notes": "Requires MSTS or Open Rails plus Xtracks, NewRoads, and MSTSBin.",
+      "pricing": {
+        "model": "one-time",
+        "summary": "US$30.00 one-time digital download from Maple Leaf Tracks (Update 1.2 sold separately for US$10.00).",
+        "currency": "USD"
+      },
+      "terms": {
+        "summary": "Single-user personal non-commercial license for MSTS or free Open Rails; redistributing, reselling, or packaging original shapes, textures, or route files in third-party downloads is prohibited.",
+        "commercial_use": "prohibited",
+        "redistribution": "prohibited"
+      },
       "collection": "toronto-3d",
       "collection_name": "Toronto 3D Index",
       "jurisdiction": "ON",
@@ -37061,7 +37516,7 @@
       },
       "access": "paid-commercial",
       "status": "static-snapshot",
-      "last_verified": "2026-12-28",
+      "last_verified": "2026-12-29",
       "verification": {
         "method": "fetched-page",
         "confidence": "high"
@@ -37091,6 +37546,16 @@
         "commercial"
       ],
       "notes": "Requires Microsoft Train Simulator or free Open Rails simulator plus Xtracks (Windows).",
+      "pricing": {
+        "model": "one-time",
+        "summary": "US$25.00 one-time digital download from Maple Leaf Tracks (requires MSTS or free Open Rails simulator).",
+        "currency": "USD"
+      },
+      "terms": {
+        "summary": "Single-user personal non-commercial license for MSTS or Open Rails; redistributing, reselling, or bundling original shapes, textures, or route files into public downloads is prohibited.",
+        "commercial_use": "prohibited",
+        "redistribution": "prohibited"
+      },
       "collection": "toronto-3d",
       "collection_name": "Toronto 3D Index",
       "jurisdiction": "ON",
@@ -37379,7 +37844,7 @@
         "heritage",
         "harbour"
       ],
-      "last_verified": "2026-12-28",
+      "last_verified": "2026-12-29",
       "verification": {
         "method": "fetched-page",
         "confidence": "high"
@@ -37388,6 +37853,19 @@
         "discovered_via": "web-search",
         "added_by": "antigravity-agent",
         "added_date": "2026-12-28"
+      },
+      "pricing": {
+        "model": "ticket-admission",
+        "summary": "Seasonal rates: May–Oct CAD$11 adult, $10 senior (65+), $6.50 youth (6–17), $27 family; Nov–Apr $5.15 adult, $4.35 senior, $3 youth, $11.90 family. Annual pass $24.30 adult / $42.15 family (NS Museum pass $46.45 / $91.85). CSS Acadia closed 2026 season.",
+        "currency": "CAD",
+        "free_tier": "Children 5 and under, Indigenous Peoples, accessibility support persons, and CMA/ICOM/ICMM/CAMM members free; free Tuesdays 4–8 pm. Online collection browsing free.",
+        "pricing_url": "https://maritimemuseum.novascotia.ca/visit"
+      },
+      "terms": {
+        "summary": "Website and collections are governed by Government of Nova Scotia Terms of Use; CAA/AAA/CAF/CF One ($1 off) and student ($0.50 off) discounts require valid ID. Archival photo and artifact reproductions require staff clearance and copyright compliance.",
+        "commercial_use": "varies-by-item",
+        "redistribution": "varies-by-item",
+        "terms_url": "https://www.novascotia.ca/terms"
       },
       "collection": "nova-scotia-halifax-3d",
       "collection_name": "Nova Scotia & Halifax 3D & Open Data Index",
@@ -38544,7 +39022,7 @@
       },
       "access": "in-person-ticketed",
       "status": "active",
-      "last_verified": "2026-12-28",
+      "last_verified": "2026-12-29",
       "verification": {
         "method": "fetched-page",
         "confidence": "high",
@@ -38573,6 +39051,19 @@
         "miniland"
       ],
       "notes": "Brick-count discrepancy noted between the main web page (\"half a million\") and the downloadable education packet PDF (\"over 1.5 Million\"). Note there is no official retail LEGO Architecture Toronto Skyline set as of Dec 2026.",
+      "pricing": {
+        "model": "ticket-admission",
+        "summary": "Timed-entry tickets from CAD$21.99 advance online or $24.99 on the day (+ taxes and $3.99 transaction fee; VR excluded). Annual Pass $59 new / $44.25 renewal (+ taxes and $4.99 fee). Activity pack $7.50.",
+        "currency": "CAD",
+        "free_tier": "Children under 2 enter free; all adults (18+) must be accompanied by a child aged 17 or younger.",
+        "pricing_url": "https://www.legolanddiscoverycentre.com/toronto/tickets-passes/"
+      },
+      "terms": {
+        "summary": "One-time timed entry only; adults (18+) must be accompanied by a child 17 or younger. Operated under LEGO Discovery Center Holding A/S Booking Terms. Personal photography is allowed; press/commercial filming requires prior authorization.",
+        "commercial_use": "restricted",
+        "redistribution": "prohibited",
+        "terms_url": "https://www.legolanddiscoverycentre.com/toronto/security-privacy/booking-terms/"
+      },
       "collection": "toronto-3d",
       "collection_name": "Toronto 3D Index",
       "jurisdiction": "ON",
@@ -38900,7 +39391,7 @@
       },
       "access": "in-person-ticketed",
       "status": "active",
-      "last_verified": "2026-12-28",
+      "last_verified": "2026-12-29",
       "verification": {
         "method": "fetched-page",
         "confidence": "high",
@@ -38935,6 +39426,17 @@
         "liberty-village"
       ],
       "notes": "Rebuilt at roughly two-thirds the size of the original Liberty Village basement layout after its 2013 move. Check the club website for public show ticket/schedule dates; founder/club president David MacLean later helped initiate Little Canada (now Pocket Planet Canada).",
+      "pricing": {
+        "model": "ticket-admission",
+        "summary": "Public open-house shows (Dec, Feb, Family Day): recent published rates CAD$15.00 adult, $12.00 senior, $10.00 child (3–15), $45.00 family (max 5, up to 2 adults), at the door (cash/debit/credit). Verify current show dates.",
+        "currency": "CAD",
+        "pricing_url": "https://www.modelrailroadclub.com/"
+      },
+      "terms": {
+        "summary": "Open-house tickets are purchased at the door with free on-site parking; venue is upstairs and not wheelchair accessible. No formal photography or reproduction licence terms are published on the club website.",
+        "commercial_use": "unknown",
+        "redistribution": "unknown"
+      },
       "collection": "toronto-3d",
       "collection_name": "Toronto 3D Index",
       "jurisdiction": "ON",
@@ -39107,7 +39609,7 @@
       },
       "access": "paid-commercial",
       "status": "active",
-      "last_verified": "2026-12-28",
+      "last_verified": "2026-12-29",
       "verification": {
         "method": "fetched-page",
         "confidence": "high",
@@ -39155,6 +39657,19 @@
         "geotechnical"
       ],
       "notes": "Integrates automated monitoring prisms, drone timelapse reality meshes, and subsurface borehole logs migrated from sensemetrics. Proof-of-concept metrics are vendor/contractor-reported.",
+      "pricing": {
+        "model": "project-internal",
+        "summary": "Commissioned excavation and rail monitoring pilot; not sold standalone. Underlying Bentley iTwin Platform uses credit-based tiers (Standard ~$199 USD/month, Premium ~$499 USD/month, Enterprise custom) and OpenGround uses cloud location bands.",
+        "currency": "unspecified",
+        "free_tier": "Underlying Bentley iTwin Platform offers a Community free tier for personal, non-commercial, non-production use.",
+        "pricing_url": "https://www.bentley.com/en/products/itwin-platform/"
+      },
+      "terms": {
+        "summary": "Private geotechnical monitoring twin and sensor dataset owned by project stakeholders. Underlying Bentley iTwin, OpenGround, and cloud services are governed by Bentley Cloud Services and Developer Terms.",
+        "commercial_use": "project-only",
+        "redistribution": "prohibited",
+        "terms_url": "https://www.bentley.com/en/legal/overview/"
+      },
       "collection": "toronto-3d",
       "collection_name": "Toronto 3D Index",
       "jurisdiction": "ON",
@@ -39869,7 +40384,7 @@
         "scope": "quebec-city"
       },
       "access": "in-person-ticketed",
-      "status": "active",
+      "status": "unknown",
       "tags": [
         "quebec-city",
         "diorama",
@@ -39877,7 +40392,7 @@
         "old-quebec",
         "museum"
       ],
-      "last_verified": "2026-12-28",
+      "last_verified": "2026-12-29",
       "verification": {
         "method": "fetched-page",
         "confidence": "high"
@@ -39886,6 +40401,17 @@
         "discovered_via": "web-search",
         "added_by": "antigravity-agent",
         "added_date": "2026-12-28"
+      },
+      "pricing": {
+        "model": "ticket-admission",
+        "summary": "Official site reports Musée du Fort is closed for an indefinite period; individual daily ticket rates are not currently published or sold online. Group reservations previously required 15+ attendees.",
+        "currency": "CAD",
+        "pricing_url": "https://museedufort.com/en/"
+      },
+      "terms": {
+        "summary": "No active visitor ticketing, photography, or reproduction terms are published during the indefinite closure notice on museedufort.com. Historical media photos carry photographer credit; verify reopening status directly before visiting.",
+        "commercial_use": "unknown",
+        "redistribution": "unknown"
       },
       "collection": "quebec-montreal-3d",
       "collection_name": "Québec & Montréal 3D Index",
@@ -42610,7 +43136,7 @@
       },
       "access": "paid-commercial",
       "status": "active",
-      "last_verified": "2026-12-28",
+      "last_verified": "2026-12-29",
       "verification": {
         "method": "search-snippet",
         "confidence": "high",
@@ -42629,6 +43155,19 @@
         "nu-ca"
       ],
       "notes": "Public corporate searches are submitted directly to Nunavut Legal Registries by request form.",
+      "pricing": {
+        "model": "fee-schedule",
+        "summary": "Nunavut Legal Registries fee schedule: basic name searches and inspections are NIL under Business Corporations Act and Partnership Act schedules; certificates of status (e.g., $10 Partnership Act) carry statutory fees.",
+        "currency": "CAD",
+        "free_tier": "Statutory name/database searches and document inspections carry no government fee (NIL).",
+        "pricing_url": "https://www.nunavutlegalregistries.ca/cr_index_en.shtml"
+      },
+      "terms": {
+        "summary": "Administered by Government of Nunavut Department of Justice under territorial corporate and partnership statutes. Public requests are submitted directly via Legal Registries forms and email with no bulk API.",
+        "commercial_use": "restricted",
+        "redistribution": "restricted",
+        "terms_url": "https://www.nunavutlegalregistries.ca/cr_index_en.shtml"
+      },
       "collection": "canada-legal-registries",
       "collection_name": "Canadian Corporate Registries, Regulators & Legal Intelligence",
       "city": "",
@@ -44635,7 +45174,7 @@
       },
       "access": "paid-commercial",
       "status": "active",
-      "last_verified": "2026-12-28",
+      "last_verified": "2026-12-29",
       "verification": {
         "method": "fetched-page",
         "confidence": "high",
@@ -44686,6 +45225,18 @@
         "digital-twin"
       ],
       "notes": "Technical advisory joint venture for Metrolinx and Infrastructure Ontario. Source article on TAC is sponsor-supplied by Bentley Systems; reported efficiency gains are project-team figures rather than independent audits.",
+      "pricing": {
+        "model": "project-internal",
+        "summary": "Commissioned Ontario Line program delivery platform (not sold standalone). Underlying Bentley ProjectWise starts at $960 USD/year via Virtuoso (Connect $312 USD/year); SYNCHRO 4D and iTwin use enterprise/usage-based E365 or subscription terms.",
+        "currency": "unspecified",
+        "pricing_url": "https://www.bentley.com/en/products/synchro-4d/"
+      },
+      "terms": {
+        "summary": "Proprietary Metrolinx and Infrastructure Ontario program deliverables; not open for public access. Underlying Bentley products are governed by Bentley EULA, Cloud Services Terms, and enterprise contracts.",
+        "commercial_use": "project-only",
+        "redistribution": "prohibited",
+        "terms_url": "https://www.bentley.com/en/legal/overview/"
+      },
       "collection": "toronto-3d",
       "collection_name": "Toronto 3D Index",
       "jurisdiction": "ON",
@@ -44710,7 +45261,7 @@
       },
       "access": "paid-commercial",
       "status": "active",
-      "last_verified": "2026-12-28",
+      "last_verified": "2026-12-29",
       "verification": {
         "method": "fetched-page",
         "confidence": "high",
@@ -44749,6 +45300,16 @@
         "digital-twin"
       ],
       "notes": "Distinct Esri-based 3D spatial hub complementing the Bentley ProjectWise/iTwin/SYNCHRO technical delivery stack used by the Ontario Line technical advisor JV. Internal/stakeholder platform rather than a public viewer.",
+      "pricing": {
+        "model": "project-internal",
+        "summary": "Commissioned project delivery built by HDR on Esri ArcGIS for Metrolinx's Ontario Line subway; not sold as a standalone public SKU or subscription.",
+        "currency": "unspecified"
+      },
+      "terms": {
+        "summary": "Internal Metrolinx and HDR project stakeholder platform; no public end-user license or open access terms are published.",
+        "commercial_use": "project-only",
+        "redistribution": "prohibited"
+      },
       "collection": "toronto-3d",
       "collection_name": "Toronto 3D Index",
       "jurisdiction": "ON",
@@ -47465,7 +48026,7 @@
       },
       "access": "freemium",
       "status": "active",
-      "last_verified": "2026-12-28",
+      "last_verified": "2026-12-29",
       "verification": {
         "method": "fetched-page",
         "confidence": "high",
@@ -47485,6 +48046,18 @@
         "wayfinding"
       ],
       "notes": "Distinct from pathmap.to (Mappedin's multi-level web map).",
+      "pricing": {
+        "model": "freemium-tiered",
+        "summary": "Free-to-download mobile app with optional in-app purchases/passes (short-term navigation passes and annual subscriptions reported around $3.99-$12.99 on app storefronts) for full live routing features.",
+        "currency": "CAD",
+        "free_tier": "Free download on iOS App Store and Google Play with core Toronto PATH map browsing."
+      },
+      "terms": {
+        "summary": "Published by NovaRate Inc. Privacy policy and embedded terms at pathmap.ca/privacy describe location, device identifier, and crash log handling via Apple/Google services; maps are for personal navigation.",
+        "commercial_use": "restricted",
+        "redistribution": "prohibited",
+        "terms_url": "https://pathmap.ca/privacy"
+      },
       "collection": "toronto-3d",
       "collection_name": "Toronto 3D Index",
       "jurisdiction": "ON",
@@ -47593,7 +48166,7 @@
       },
       "access": "paid-commercial",
       "status": "static-snapshot",
-      "last_verified": "2026-12-28",
+      "last_verified": "2026-12-29",
       "verification": {
         "method": "fetched-page",
         "confidence": "high",
@@ -47629,6 +48202,16 @@
         "mass-timber"
       ],
       "notes": "Vendor/contractor feature story; commercial tower address for the Spot pilot is not publicly named. Pairs with PCL's Job Site Insights (JSI) IoT platform (also deployed at 16 York office building in Toronto for smart water monitoring).",
+      "pricing": {
+        "model": "project-internal",
+        "summary": "Contractor-led construction-phase robotics and reality-capture pilots by PCL Construction in Toronto and the GTA; not sold as a standalone public dataset or SKU.",
+        "currency": "unspecified"
+      },
+      "terms": {
+        "summary": "Internal project records described in a PCL Construction insight article; no public data license or third-party reuse terms are published.",
+        "commercial_use": "project-only",
+        "redistribution": "prohibited"
+      },
       "collection": "toronto-3d",
       "collection_name": "Toronto 3D Index",
       "jurisdiction": "ON",
@@ -48415,7 +48998,7 @@
       },
       "access": "in-person-ticketed",
       "status": "active",
-      "last_verified": "2026-12-28",
+      "last_verified": "2026-12-29",
       "verification": {
         "method": "fetched-page",
         "confidence": "high",
@@ -48455,6 +49038,18 @@
         "ho-scale"
       ],
       "notes": "Opened August 5, 2021 as Little Canada (originally Our Home and Miniature Land); acquired by UK company Pocket Planet and rebranded in 2026. Features 3D-printed buildings, a 128-camera photogrammetry booth for 1:87 Pocket Minis, Rogers Centre (5×5 ft, ~2,500 hrs, working retractable roof), Distillery District (~500 hrs), St. Lawrence Market with open interior roof, and Little Sankofa Square (renamed Aug 2025).",
+      "pricing": {
+        "model": "ticket-admission",
+        "summary": "Timed-entry tickets via Fever (CAD; dynamic pricing by slot, from CAD$34.00 observed on Fever; typical child and late-afternoon discounts apply). School/large-group bookings separate; 3D Pocket Mini booth priced extra.",
+        "currency": "CAD",
+        "free_tier": "Young children/infants enter free with ticket booking (verify current age cutoff at checkout).",
+        "pricing_url": "https://feverup.com/m/703810"
+      },
+      "terms": {
+        "summary": "Tickets are valid for single timed entry (no re-entry) via Fever platform terms; children under 13 require adult supervision. Handheld personal photography allowed; tripods, selfie sticks, and commercial filming are restricted. Official Terms PDF linked from site footer.",
+        "commercial_use": "restricted",
+        "redistribution": "prohibited"
+      },
       "collection": "toronto-3d",
       "collection_name": "Toronto 3D Index",
       "jurisdiction": "ON",
@@ -49079,7 +49674,7 @@
       },
       "access": "freemium",
       "status": "active",
-      "last_verified": "2026-12-28",
+      "last_verified": "2026-12-29",
       "verification": {
         "method": "fetched-page",
         "confidence": "high"
@@ -49110,6 +49705,17 @@
         "community-models"
       ],
       "notes": "Mixes architectural/city models with sports logos and coasters; filter or check individual landmark entries for spatial accuracy.",
+      "pricing": {
+        "model": "freemium-tiered",
+        "summary": "Mostly free community downloads alongside optional creator-priced Printables Club memberships and Store items billed via Stripe.",
+        "currency": "mixed",
+        "free_tier": "Free account and free downloading for standard community-uploaded STL and 3MF models."
+      },
+      "terms": {
+        "summary": "License terms are chosen per upload by each creator (commonly Creative Commons variants or Printables Club commercial/personal tiers); check each model page before commercial use or redistribution.",
+        "commercial_use": "varies-by-item",
+        "redistribution": "varies-by-item"
+      },
       "collection": "toronto-3d",
       "collection_name": "Toronto 3D Index",
       "jurisdiction": "ON",
@@ -50237,7 +50843,7 @@
       },
       "access": "paid-commercial",
       "status": "active",
-      "last_verified": "2026-12-28",
+      "last_verified": "2026-12-29",
       "verification": {
         "method": "fetched-page",
         "confidence": "high",
@@ -50288,6 +50894,19 @@
         "3d-massing"
       ],
       "notes": "Founded in Toronto in 2017; acquired by Esri Canada Limited effective June 16, 2023 (announced September 6, 2023) and operates as Ratio.City, a division of Esri Canada. Paid SaaS with a free trial offered on the site; ISO 27001, 27017, and 27018 certified.",
+      "pricing": {
+        "model": "freemium-tiered",
+        "summary": "Per-user SaaS: Explorer $100 CAD/user/mo annual ($110 monthly, 1 region); Builder $300 CAD/user/mo annual ($330 monthly, 3D massing & projects); Custom quotes for multi-region, Canada-wide data, SSO, and 5+ user discounts.",
+        "currency": "CAD",
+        "free_tier": "Free Guest tier to join shared projects as a viewer and add comments to Stories.",
+        "pricing_url": "https://www.ratio.city/plans-and-pricing"
+      },
+      "terms": {
+        "summary": "Ratio.City Platform License Agreement with Ratio.City, a division of Esri Canada Limited (Toronto). Covers authorized End Users under commercial ordering terms; Customer Data remains customer-owned.",
+        "commercial_use": "paid-license-required",
+        "redistribution": "restricted",
+        "terms_url": "https://www.ratio.city/terms-of-service"
+      },
       "collection": "toronto-3d",
       "collection_name": "Toronto 3D Index",
       "jurisdiction": "ON",
@@ -50461,7 +51080,7 @@
       },
       "access": "paid-commercial",
       "status": "static-snapshot",
-      "last_verified": "2026-12-28",
+      "last_verified": "2026-12-29",
       "verification": {
         "method": "fetched-page",
         "confidence": "high"
@@ -50484,6 +51103,16 @@
         "pearson-airport",
         "commercial"
       ],
+      "pricing": {
+        "model": "one-time",
+        "summary": "€17.95 one-time digital download on simMarket (observed Dec 2026; regional VAT/taxes may apply).",
+        "currency": "EUR"
+      },
+      "terms": {
+        "summary": "Sold via simMarket (simFlight GmbH) as vendor agent under General Terms of Business and developer license for personal non-commercial MSFS use; redistribution or resale of files is prohibited.",
+        "commercial_use": "prohibited",
+        "redistribution": "prohibited"
+      },
       "collection": "toronto-3d",
       "collection_name": "Toronto 3D Index",
       "jurisdiction": "ON",
@@ -50649,7 +51278,7 @@
       },
       "access": "paid-commercial",
       "status": "active",
-      "last_verified": "2026-12-28",
+      "last_verified": "2026-12-29",
       "verification": {
         "method": "fetched-page",
         "confidence": "high"
@@ -50667,6 +51296,19 @@
         "nl-ca"
       ],
       "notes": "Use CADO (Companies and Deeds Online) portal linked from Digital Government and Service NL.",
+      "pricing": {
+        "model": "fee-schedule",
+        "summary": "Registry of Companies fees via CADO: CAD $10 Certificate of Good Standing, $20 certified copy, and $0.25/page uncertified copies; Registry of Deeds index searches carry separate $5 query/detail fees.",
+        "currency": "CAD",
+        "free_tier": "Basic public company name and core profile lookup on CADO (Companies and Deeds Online) is free.",
+        "pricing_url": "https://www.gov.nl.ca/gs/files/registries-companies-fees-corp.pdf"
+      },
+      "terms": {
+        "summary": "Governed by Government of Newfoundland and Labrador disclaimer, copyright, and privacy terms. Bulk/frequent users require a paid CADO licensed account ($1,100 first year, $350 annual renewal).",
+        "commercial_use": "restricted",
+        "redistribution": "restricted",
+        "terms_url": "https://www.gov.nl.ca/disclaimer/"
+      },
       "collection": "canada-legal-registries",
       "collection_name": "Canadian Corporate Registries, Regulators & Legal Intelligence",
       "city": "",
@@ -51341,7 +51983,7 @@
       },
       "access": "paid-commercial",
       "status": "static-snapshot",
-      "last_verified": "2026-12-28",
+      "last_verified": "2026-12-29",
       "verification": {
         "method": "fetched-page",
         "confidence": "high"
@@ -51371,6 +52013,16 @@
         "commercial"
       ],
       "notes": "Serves as a digital preservation snapshot of the longtime GTA general aviation airport (control tower previously closed IRL; airport subsequently closed).",
+      "pricing": {
+        "model": "one-time",
+        "summary": "CAD$16.00 one-time direct download from Roman Design store (also sold via Orbx Partner storefront).",
+        "currency": "CAD"
+      },
+      "terms": {
+        "summary": "Licensed for personal non-commercial MSFS entertainment use with all digital sales final (no refunds); unauthorized modification, repacking, commercial use, or redistribution is prohibited.",
+        "commercial_use": "prohibited",
+        "redistribution": "prohibited"
+      },
       "collection": "toronto-3d",
       "collection_name": "Toronto 3D Index",
       "jurisdiction": "ON",
@@ -51393,7 +52045,7 @@
       },
       "access": "paid-commercial",
       "status": "static-snapshot",
-      "last_verified": "2026-12-28",
+      "last_verified": "2026-12-29",
       "verification": {
         "method": "fetched-page",
         "confidence": "high"
@@ -51416,6 +52068,17 @@
         "oshawa",
         "commercial"
       ],
+      "pricing": {
+        "model": "one-time",
+        "summary": "€16.12 one-time digital download on Flightsim.to Store (regional VAT/taxes may apply).",
+        "currency": "EUR"
+      },
+      "terms": {
+        "summary": "Sold under Flightsim.to Store Terms of Service and developer license for personal non-commercial MSFS use; no unauthorized resale, sharing, or redistribution of add-on files.",
+        "commercial_use": "prohibited",
+        "redistribution": "prohibited",
+        "terms_url": "https://flightsim.to/terms"
+      },
       "collection": "toronto-3d",
       "collection_name": "Toronto 3D Index",
       "jurisdiction": "ON",
@@ -52793,7 +53456,7 @@
         "ontario",
         "scholars-portal"
       ],
-      "last_verified": "2026-12-28",
+      "last_verified": "2026-12-29",
       "verification": {
         "method": "fetched-page",
         "confidence": "high",
@@ -52803,6 +53466,19 @@
         "discovered_via": "web-search",
         "added_by": "col-education-oer",
         "added_date": "2026-12-28"
+      },
+      "pricing": {
+        "model": "freemium-tiered",
+        "summary": "OCUL shared repository serving Ontario research libraries. Open-access journals and metadata are free; full text of commercial subscribed journals requires institutional login via OCUL/CRKN library licensing.",
+        "currency": "unspecified",
+        "free_tier": "All article metadata and the dedicated Open Access journal collection are free to search and read without login.",
+        "pricing_url": "https://journals.scholarsportal.info/openAccess/search"
+      },
+      "terms": {
+        "summary": "Licensed content permits teaching, research, and private study for authorized member institutions under OCUL Usage Rights; hosted open-access journals follow their publisher-assigned licenses.",
+        "commercial_use": "restricted",
+        "redistribution": "restricted",
+        "terms_url": "https://journals.scholarsportal.info/terms"
       },
       "collection": "canada-open-education",
       "collection_name": "Canada Open Education, Publishing & Repositories",
@@ -53017,7 +53693,7 @@
       },
       "access": "paid-commercial",
       "status": "active",
-      "last_verified": "2026-12-28",
+      "last_verified": "2026-12-29",
       "verification": {
         "method": "fetched-page",
         "confidence": "high"
@@ -53035,6 +53711,18 @@
         "nb-ca"
       ],
       "notes": "Not yet in Canada's Business Registries multi-search; query SNB Corporate Affairs directly.",
+      "pricing": {
+        "model": "fee-schedule",
+        "summary": "SNB Corporate Registry fees: CAD $3 per internet name search by credit card (or $50/month unlimited subscriber access), $10 uncertified copy, $20 certified copy, and $20 Certificate of Fact/Status.",
+        "currency": "CAD",
+        "free_tier": "Searching by 15-digit New Brunswick Business Number (BN) online is free.",
+        "pricing_url": "https://www.snb.ca/"
+      },
+      "terms": {
+        "summary": "Official Service New Brunswick corporate records are subject to provincial Crown copyright and statutory registry service conditions; no open-data bulk redistribution license is provided on the portal.",
+        "commercial_use": "restricted",
+        "redistribution": "restricted"
+      },
       "collection": "canada-legal-registries",
       "collection_name": "Canadian Corporate Registries, Regulators & Legal Intelligence",
       "city": "",
@@ -53100,7 +53788,7 @@
       },
       "access": "freemium",
       "status": "active",
-      "last_verified": "2026-12-28",
+      "last_verified": "2026-12-29",
       "verification": {
         "method": "fetched-page",
         "confidence": "high",
@@ -53130,6 +53818,19 @@
         "ifc"
       ],
       "notes": "Launched in 2021 (Explorer, Home, Studio, and API tiers). Includes optional Google Photorealistic 3D Buildings layer in covered cities.",
+      "pricing": {
+        "model": "freemium-tiered",
+        "summary": "Free tier; paid plans in USD/EUR (~$2.50/mo Explorer annual, ~$8.33/mo Home annual, ~$65/mo or $650/yr Studio with 1 project & Google 3D buildings); API/Enterprise custom priced. Verify current checkout rates.",
+        "currency": "mixed",
+        "free_tier": "Free tier ($0/€0, no signup required) offers basic 3D map, compass, and current-day sun and shadow simulation.",
+        "pricing_url": "https://shadowmap.org/pricing"
+      },
+      "terms": {
+        "summary": "Shadowmap Technologies GmbH Terms (Feb 20, 2025, Austrian law): SaaS subscriptions auto-bill and generally have no refunds; platform content remains exclusive Owner property; provided AS IS. Account credentials may not be shared.",
+        "commercial_use": "paid-license-required",
+        "redistribution": "prohibited",
+        "terms_url": "https://shadowmap.org/terms-and-conditions"
+      },
       "collection": "toronto-3d",
       "collection_name": "Toronto 3D Index",
       "jurisdiction": "ON",
@@ -53436,7 +54137,7 @@
         "calgary",
         "landmarks"
       ],
-      "last_verified": "2026-12-28",
+      "last_verified": "2026-12-29",
       "verification": {
         "method": "fetched-page",
         "confidence": "high",
@@ -53446,6 +54147,19 @@
         "discovered_via": "web-search",
         "added_by": "antigravity-agent",
         "added_date": "2026-12-28"
+      },
+      "pricing": {
+        "model": "freemium-tiered",
+        "summary": "Community gallery is free to browse; downloadable models are free under creator-selected licenses or sold via Epic Games' Fab marketplace after the standalone Sketchfab Store retired.",
+        "currency": "USD",
+        "free_tier": "Free browsing, basic public uploads, and Creative Commons downloadable models; paid Pro, Premium, and Enterprise plans apply to creators.",
+        "pricing_url": "https://sketchfab.com/plans"
+      },
+      "terms": {
+        "summary": "Operated by KitBash SF Operations LLC (Terms effective Oct 27, 2026). Each Calgary-tagged model carries its creator's chosen license, including Creative Commons terms or Fab Standard License tiers.",
+        "commercial_use": "varies-by-item",
+        "redistribution": "varies-by-item",
+        "terms_url": "https://sketchfab.com/terms"
       },
       "collection": "alberta-calgary-edmonton-3d",
       "collection_name": "Alberta, Calgary & Edmonton 3D Index",
@@ -53478,7 +54192,7 @@
         "vancouver",
         "landmarks"
       ],
-      "last_verified": "2026-12-28",
+      "last_verified": "2026-12-29",
       "verification": {
         "method": "fetched-page",
         "confidence": "high",
@@ -53488,6 +54202,19 @@
         "discovered_via": "web-search",
         "added_by": "antigravity-agent",
         "added_date": "2026-12-28"
+      },
+      "pricing": {
+        "model": "freemium-tiered",
+        "summary": "Community gallery is free to browse; downloadable models are free under creator-selected licenses or sold via Epic Games' Fab marketplace after the standalone Sketchfab Store retired.",
+        "currency": "USD",
+        "free_tier": "Free browsing, basic public uploads, and Creative Commons downloadable models; paid Pro, Premium, and Enterprise plans apply to creators.",
+        "pricing_url": "https://sketchfab.com/plans"
+      },
+      "terms": {
+        "summary": "Operated by KitBash SF Operations LLC (Terms effective Oct 27, 2026). Each Vancouver-tagged model carries its creator's chosen license, including Creative Commons terms or Fab Standard License tiers.",
+        "commercial_use": "varies-by-item",
+        "redistribution": "varies-by-item",
+        "terms_url": "https://sketchfab.com/terms"
       },
       "collection": "bc-vancouver-3d",
       "collection_name": "BC & Vancouver 3D Index",
@@ -53521,7 +54248,7 @@
         "landmarks",
         "assets"
       ],
-      "last_verified": "2026-12-28",
+      "last_verified": "2026-12-29",
       "verification": {
         "method": "fetched-page",
         "confidence": "high"
@@ -53532,6 +54259,19 @@
         "added_date": "2026-12-28"
       },
       "notes": "Individual model licenses and pricing vary by creator.",
+      "pricing": {
+        "model": "freemium-tiered",
+        "summary": "Community gallery is free to browse; downloadable models are free under creator-selected licenses or sold via Epic Games' Fab marketplace after the standalone Sketchfab Store retired.",
+        "currency": "USD",
+        "free_tier": "Free browsing, basic public uploads, and Creative Commons downloadable models; paid Pro, Premium, and Enterprise plans apply to creators.",
+        "pricing_url": "https://sketchfab.com/plans"
+      },
+      "terms": {
+        "summary": "Operated by KitBash SF Operations LLC (Terms effective Oct 27, 2026). Each Montréal-tagged model carries its creator's chosen license, including Creative Commons terms or Fab Standard License tiers.",
+        "commercial_use": "varies-by-item",
+        "redistribution": "varies-by-item",
+        "terms_url": "https://sketchfab.com/terms"
+      },
       "collection": "quebec-montreal-3d",
       "collection_name": "Québec & Montréal 3D Index",
       "jurisdiction": "QC",
@@ -53597,7 +54337,7 @@
       },
       "access": "freemium",
       "status": "active",
-      "last_verified": "2026-12-28",
+      "last_verified": "2026-12-29",
       "verification": {
         "method": "search-snippet",
         "confidence": "high"
@@ -53628,6 +54368,18 @@
         "community-models",
         "hub"
       ],
+      "pricing": {
+        "model": "freemium-tiered",
+        "summary": "Free community web viewing and downloadable CC models alongside paid Store listings set individually by sellers.",
+        "currency": "USD",
+        "free_tier": "Free web-based 3D inspection and downloads for creator-enabled free models."
+      },
+      "terms": {
+        "summary": "Free models carry creator-selected Creative Commons licenses; Store assets use Sketchfab Standard (royalty-free commercial use; no standalone resale) or Editorial (non-commercial) licenses.",
+        "commercial_use": "varies-by-item",
+        "redistribution": "varies-by-item",
+        "terms_url": "https://sketchfab.com/licenses"
+      },
       "collection": "toronto-3d",
       "collection_name": "Toronto 3D Index",
       "jurisdiction": "ON",
@@ -53650,7 +54402,7 @@
       },
       "access": "paid-commercial",
       "status": "static-snapshot",
-      "last_verified": "2026-12-28",
+      "last_verified": "2026-12-29",
       "verification": {
         "method": "fetched-page",
         "confidence": "high"
@@ -53687,6 +54439,17 @@
         "commercial"
       ],
       "notes": "Compatible with Windows, macOS, and Linux (XP12 only; 45% upgrade discount noted for XP11 owners).",
+      "pricing": {
+        "model": "one-time",
+        "summary": "US$25.55 one-time price on X-Plane.org Store (45% upgrade discount noted for XP11 owners); also listed on Steam.",
+        "currency": "USD"
+      },
+      "terms": {
+        "summary": "X-Plane.org Store license grants personal private use only (no ownership transfer, all sales final); reselling, sharing download links/serial keys, or uploading files is prohibited. Underlying OSM data © OpenStreetMap contributors.",
+        "commercial_use": "prohibited",
+        "redistribution": "prohibited",
+        "terms_url": "https://store.x-plane.org/Terms-and-Conditions_ep_2-1.html"
+      },
       "collection": "toronto-3d",
       "collection_name": "Toronto 3D Index",
       "jurisdiction": "ON",
@@ -55912,7 +56675,7 @@
       },
       "access": "paid-commercial",
       "status": "active",
-      "last_verified": "2026-12-28",
+      "last_verified": "2026-12-29",
       "verification": {
         "method": "search-snippet",
         "confidence": "medium",
@@ -55959,6 +56722,18 @@
         "commercial"
       ],
       "notes": "Nearmap expanded into Canada in 2019 and supports SLPK (ArcGIS Urban) and OGC 3D Tiles delivery. Verify city-specific Toronto 3D textured mesh availability and current Canadian GSD directly with Teranet/Nearmap before procurement.",
+      "pricing": {
+        "model": "enterprise-quote",
+        "summary": "Annual or multi-year Imagery-as-a-Service subscription priced by geography, organization type, seats, and products via Teranet sales; no public list prices.",
+        "currency": "unspecified",
+        "pricing_url": "https://www.teranet.ca/geospatial-solutions/teranet-imagery-partnership-program/"
+      },
+      "terms": {
+        "summary": "Governed by Teranet commercial agreements and Nearmap Master Subscription Agreement and Product-Specific Terms (Canada territory). Licensed for authorized internal users; unauthorized redistribution is prohibited.",
+        "commercial_use": "paid-license-required",
+        "redistribution": "prohibited",
+        "terms_url": "https://www.nearmap.com/legal"
+      },
       "collection": "toronto-3d",
       "collection_name": "Toronto 3D Index",
       "jurisdiction": "ON",
@@ -56211,7 +56986,7 @@
         "miniatures",
         "physical-model"
       ],
-      "last_verified": "2026-12-28",
+      "last_verified": "2026-12-29",
       "verification": {
         "method": "fetched-page",
         "confidence": "high",
@@ -56221,6 +56996,18 @@
         "discovered_via": "web-search",
         "added_by": "antigravity-agent",
         "added_date": "2026-12-28"
+      },
+      "pricing": {
+        "model": "ticket-admission",
+        "summary": "Annual SUPERTRAIN show admission CAD$15.00 adult (17+), $5.00 youth (7–16); 2-day online pass $24 adult / $8 youth. CMRS society membership is CAD$20.00/year (excludes SUPERTRAIN).",
+        "currency": "CAD",
+        "free_tier": "Children 6 and under free at SUPERTRAIN; Access2 caregivers, exhibitors, and volunteers free. Most non-SUPERTRAIN society events free to CMRS members.",
+        "pricing_url": "https://www.supertrain.ca/"
+      },
+      "terms": {
+        "summary": "SUPERTRAIN tickets available online or at the door (2-day passes online only); exhibitors and volunteers enter free. Website and newsletter submissions are managed by CMRS; formal photography or reproduction terms are not published online.",
+        "commercial_use": "unknown",
+        "redistribution": "unknown"
       },
       "collection": "alberta-calgary-edmonton-3d",
       "collection_name": "Alberta, Calgary & Edmonton 3D Index",
@@ -56683,7 +57470,7 @@
         "st-johns",
         "heritage"
       ],
-      "last_verified": "2026-12-28",
+      "last_verified": "2026-12-29",
       "verification": {
         "method": "fetched-page",
         "confidence": "high"
@@ -56692,6 +57479,19 @@
         "discovered_via": "web-search",
         "added_by": "antigravity-agent",
         "added_date": "2026-12-28"
+      },
+      "pricing": {
+        "model": "ticket-admission",
+        "summary": "Gallery admission (HST incl.): CAD$13.80 adult (18+), $8.97 senior (60+)/student/Canadian military, $6.90 youth (6–17), $35.88 household (2 adults + up to 4 youth). Prices may change without notice.",
+        "currency": "CAD",
+        "free_tier": "Children 5 and under free; online Archives Search, Art Search, and military/vital statistics databases are free to browse. Periodic free youth promotions (e.g. Dec 27–30, 2026).",
+        "pricing_url": "https://therooms.ca/visitor-information/admission-fees"
+      },
+      "terms": {
+        "summary": "Onsite photography sessions (amateur and professional) require advance booking and pass (handheld only, no tripods, 30-min max; studio sittings prohibited). Online archives and collections are subject to visitor/copyright policies; reproduction requires clearance.",
+        "commercial_use": "restricted",
+        "redistribution": "varies-by-item",
+        "terms_url": "https://therooms.ca/visitor-information/photography"
       },
       "collection": "newfoundland-labrador-open-deep",
       "collection_name": "Newfoundland & Labrador Open & Marine Index",
@@ -57762,7 +58562,7 @@
       },
       "access": "paid-commercial",
       "status": "static-snapshot",
-      "last_verified": "2026-12-28",
+      "last_verified": "2026-12-29",
       "verification": {
         "method": "fetched-page",
         "confidence": "high"
@@ -57790,6 +58590,17 @@
         "waterfront"
       ],
       "notes": "Paid listing despite creator noting personal-use CC BY-NC-ND license.",
+      "pricing": {
+        "model": "one-time",
+        "summary": "US$0.79 one-time digital download on Cults3D (observed Dec 2026) for 2 STL relief files.",
+        "currency": "USD"
+      },
+      "terms": {
+        "summary": "Listed under CC BY-NC-ND (No AI) on a paid listing; allows personal non-commercial use with attribution, forbids commercial use and derivatives, and Cults3D notes prohibit AI training use.",
+        "commercial_use": "prohibited",
+        "redistribution": "restricted",
+        "terms_url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+      },
       "collection": "toronto-3d",
       "collection_name": "Toronto 3D Index",
       "jurisdiction": "ON",
@@ -58497,7 +59308,7 @@
       },
       "access": "paid-commercial",
       "status": "active",
-      "last_verified": "2026-12-28",
+      "last_verified": "2026-12-29",
       "verification": {
         "method": "search-snippet",
         "confidence": "high"
@@ -58518,6 +59329,18 @@
         "landmarks",
         "commercial"
       ],
+      "pricing": {
+        "model": "one-time",
+        "summary": "US$12.99 one-time direct from SamScene3D (MSFS 2020/2024); also sold on Flightsim.to Store, Orbx, and simMarket where regional pricing applies.",
+        "currency": "USD",
+        "pricing_url": "https://samscene.com/products/toronto-city-times-for-msfs"
+      },
+      "terms": {
+        "summary": "Sold under Flightsim.to Store Terms of Service (and respective storefront EULAs) for personal non-commercial MSFS use; no unauthorized resale, sharing, or file redistribution.",
+        "commercial_use": "prohibited",
+        "redistribution": "prohibited",
+        "terms_url": "https://flightsim.to/terms"
+      },
       "collection": "toronto-3d",
       "collection_name": "Toronto 3D Index",
       "jurisdiction": "ON",
@@ -59208,7 +60031,7 @@
       },
       "access": "paid-commercial",
       "status": "active",
-      "last_verified": "2026-12-28",
+      "last_verified": "2026-12-29",
       "verification": {
         "method": "fetched-page",
         "confidence": "high"
@@ -59245,6 +60068,17 @@
         "miniature"
       ],
       "notes": "Tagged as using AI-assisted graphics on itch.io. Primary URL points to the bundle page listing both standalone ($10) and bundled ($18) packs; original artwork allows commercial finished projects without source resale.",
+      "pricing": {
+        "model": "one-time",
+        "summary": "US$10 standalone Toronto pack or US$18 bundled with Tokyo pack on itch.io (observed Dec 2026).",
+        "currency": "USD"
+      },
+      "terms": {
+        "summary": "Creator grants commercial use inside finished projects without source file resale or redistribution; subject to itch.io Terms of Service. Listing notes AI-assisted graphics.",
+        "commercial_use": "allowed",
+        "redistribution": "prohibited",
+        "terms_url": "https://itch.io/docs/legal/terms"
+      },
       "collection": "toronto-3d",
       "collection_name": "Toronto 3D Index",
       "jurisdiction": "ON",
@@ -59505,7 +60339,7 @@
       },
       "access": "freemium",
       "status": "active",
-      "last_verified": "2026-12-28",
+      "last_verified": "2026-12-29",
       "verification": {
         "method": "fetched-page",
         "confidence": "high",
@@ -59529,6 +60363,18 @@
         "android"
       ],
       "notes": "Covered by Global News, CP24, and CTV News Toronto according to the publisher's site.",
+      "pricing": {
+        "model": "freemium-tiered",
+        "summary": "Free-to-download mobile app by Area 43 Labs Inc. offering optional in-app purchases billed via Apple App Store or Google Play; exact tier pricing varies by storefront and is not itemized on the public site.",
+        "currency": "unspecified",
+        "free_tier": "Free download on iOS App Store and Google Play for downtown Toronto PATH mapping."
+      },
+      "terms": {
+        "summary": "Area 43 Labs Inc. grants a non-exclusive, revocable license strictly for general Toronto PATH navigation. Copying, redistributing, or creating derivatives requires written permission; governed by Ontario law.",
+        "commercial_use": "restricted",
+        "redistribution": "prohibited",
+        "terms_url": "https://torontopathapp.com/terms"
+      },
       "collection": "toronto-3d",
       "collection_name": "Toronto 3D Index",
       "jurisdiction": "ON",
@@ -59716,7 +60562,7 @@
       },
       "access": "paid-commercial",
       "status": "active",
-      "last_verified": "2026-12-28",
+      "last_verified": "2026-12-29",
       "verification": {
         "method": "fetched-page",
         "confidence": "high",
@@ -59758,6 +60604,16 @@
         "digital-twin"
       ],
       "notes": "Privacy-preserving LiDAR tracks people, staff, children, and objects without video identification. Operational airport system, not a publicly accessible 3D viewer.",
+      "pricing": {
+        "model": "project-internal",
+        "summary": "Enterprise airport operations system procured by GTAA for Toronto Pearson under the Pearson LIFT modernization program; not sold as a standalone public dataset or SKU.",
+        "currency": "unspecified"
+      },
+      "terms": {
+        "summary": "Operational privacy-preserving LiDAR passenger-flow system internal to GTAA and Veovo; no public viewer, data access, or redistribution terms are published.",
+        "commercial_use": "project-only",
+        "redistribution": "prohibited"
+      },
       "collection": "toronto-3d",
       "collection_name": "Toronto 3D Index",
       "jurisdiction": "ON",
@@ -59781,7 +60637,7 @@
       },
       "access": "paid-commercial",
       "status": "static-snapshot",
-      "last_verified": "2026-12-28",
+      "last_verified": "2026-12-29",
       "verification": {
         "method": "fetched-page",
         "confidence": "high",
@@ -59812,6 +60668,16 @@
         "ai-inspection"
       ],
       "notes": "Supports long-term maintenance planning, safety inspections, repair quantity estimation, and Pavement Condition Index (PCI) calculations. Internal GTAA dataset; vendor-published case study.",
+      "pricing": {
+        "model": "project-internal",
+        "summary": "Commissioned runway inspection and 3D modeling delivery by Niricson for GTAA at Toronto Pearson; not offered as a publicly priced dataset or standalone SKU.",
+        "currency": "unspecified"
+      },
+      "terms": {
+        "summary": "Client-specific GTAA airfield condition dataset and AUTOSPEX deliverable; no public licensing or redistribution rights are published.",
+        "commercial_use": "project-only",
+        "redistribution": "prohibited"
+      },
       "collection": "toronto-3d",
       "collection_name": "Toronto 3D Index",
       "jurisdiction": "ON",
@@ -59952,7 +60818,7 @@
       },
       "access": "paid-commercial",
       "status": "static-snapshot",
-      "last_verified": "2026-12-28",
+      "last_verified": "2026-12-29",
       "verification": {
         "method": "fetched-page",
         "confidence": "high"
@@ -59984,6 +60850,16 @@
         "miniature"
       ],
       "notes": "Requires Printables Club membership ($7/month observed Dec 2026). Underlying OSM data © OpenStreetMap contributors (ODbL).",
+      "pricing": {
+        "model": "subscription",
+        "summary": "Requires a paid Printables Club membership (US$7/month observed Dec 2026) to download the 9 STL/3MF files.",
+        "currency": "USD"
+      },
+      "terms": {
+        "summary": "Subject to Printables Club creator tier license terms and Prusa Terms of Service; underlying OpenStreetMap map data is © OpenStreetMap contributors under ODbL.",
+        "commercial_use": "unknown",
+        "redistribution": "restricted"
+      },
       "collection": "toronto-3d",
       "collection_name": "Toronto 3D Index",
       "jurisdiction": "ON",
@@ -60052,7 +60928,7 @@
       },
       "access": "paid-commercial",
       "status": "active",
-      "last_verified": "2026-12-28",
+      "last_verified": "2026-12-29",
       "verification": {
         "method": "fetched-page",
         "confidence": "high",
@@ -60075,6 +60951,18 @@
         "commercial-kit"
       ],
       "notes": "Commercial physical miniature kit manufactured from corn-derived PLA; includes magnetic (+Mag) and display-case variants.",
+      "pricing": {
+        "model": "one-time",
+        "summary": "One-time USD purchase (no subscription): Mini+Mag $19.00, Mini+Box $29.00, Basic $59.00, Basic+Mag $79.00. North America shipping $12.90 (free at $99+). Import duties/VAT are recipient's responsibility.",
+        "currency": "USD",
+        "pricing_url": "https://blockskyline.com/product/toronto-city-building-set/"
+      },
+      "terms": {
+        "summary": "Independently produced by Changzhou Quwan Mocheng Toys Co., Ltd. (unaffiliated with building owners or third-party toy brands). 14-day unused returns and free replacement parts for transit damage. Designs, photos, and guides belong to Block Skyline; all rights reserved.",
+        "commercial_use": "prohibited",
+        "redistribution": "prohibited",
+        "terms_url": "https://blockskyline.com/terms-of-service/"
+      },
       "collection": "toronto-3d",
       "collection_name": "Toronto 3D Index",
       "jurisdiction": "ON",
@@ -61602,7 +62490,7 @@
       },
       "access": "paid-commercial",
       "status": "active",
-      "last_verified": "2026-12-28",
+      "last_verified": "2026-12-29",
       "verification": {
         "method": "fetched-page",
         "confidence": "high"
@@ -61636,6 +62524,17 @@
         "gtha"
       ],
       "notes": "Covers western GTHA (Hamilton–Oakville) rather than downtown Toronto. Base game ships CN freight only; community Toronto Commuter 2024 pack adds GO Transit/VIA liveries and timetable.",
+      "pricing": {
+        "model": "one-time",
+        "summary": "US$24.99 / CDN$32.50 regular Steam DLC price (frequently discounted, e.g. US$7.49 / CDN$9.75 at 70% off observed Dec 2026). Requires base Train Sim World game.",
+        "currency": "mixed"
+      },
+      "terms": {
+        "summary": "Licensed under the Steam Subscriber Agreement and Dovetail Games terms as a personal, non-transferable, non-commercial DLC subscription license; no resale or asset redistribution.",
+        "commercial_use": "prohibited",
+        "redistribution": "prohibited",
+        "terms_url": "https://store.steampowered.com/subscriber_agreement/"
+      },
       "collection": "toronto-3d",
       "collection_name": "Toronto 3D Index",
       "jurisdiction": "ON",
@@ -61835,7 +62734,7 @@
         "transit",
         "api"
       ],
-      "last_verified": "2026-12-28",
+      "last_verified": "2026-12-29",
       "verification": {
         "method": "fetched-page",
         "confidence": "high",
@@ -61845,6 +62744,19 @@
         "discovered_via": "web-search",
         "added_by": "col-transit",
         "added_date": "2026-12-28"
+      },
+      "pricing": {
+        "model": "freemium-tiered",
+        "summary": "Pay As You Go is metered with 10,000 free REST API and 10,000 free routing req/mo (example rates: $1.50/1k REST, $2.00/1k routing units) plus commercial use; Enterprise adds custom volume pricing and SLAs.",
+        "currency": "USD",
+        "free_tier": "Explorer: 5,000 REST API and 1,000 routing req/mo (non-commercial). Hobbyist/Academic: 50,000 REST / 100,000 routing by application.",
+        "pricing_url": "https://www.transit.land/plans-pricing"
+      },
+      "terms": {
+        "summary": "Operated by Interline Technologies LLC. Free Explorer and Hobbyist/Academic tiers exclude commercial use; commercial apps require Pay As You Go or Enterprise. Requires Interline Terms and agency attribution.",
+        "commercial_use": "paid-license-required",
+        "redistribution": "allowed-with-attribution",
+        "terms_url": "https://www.transit.land/terms"
       },
       "collection": "canada-transit-mobility",
       "collection_name": "Canadian Transit, Aviation, Marine, Rail & 511 Mobility",
@@ -63054,7 +63966,7 @@
       },
       "access": "freemium",
       "status": "active",
-      "last_verified": "2026-12-28",
+      "last_verified": "2026-12-29",
       "verification": {
         "method": "search-snippet",
         "confidence": "high"
@@ -63083,6 +63995,18 @@
         "cityscape",
         "mesh-model"
       ],
+      "pricing": {
+        "model": "freemium-tiered",
+        "summary": "Catalog of 300+ Toronto 3D models combining free assets and seller-priced commercial one-time purchases in USD.",
+        "currency": "USD",
+        "free_tier": "Free account and filterable free Toronto 3D models alongside premium listings."
+      },
+      "terms": {
+        "summary": "Governed by the TurboSquid 3D Model License (royalty-free commercial use within derivative media/products; no raw model redistribution) unless a listing specifies an Editorial (non-commercial) license.",
+        "commercial_use": "varies-by-item",
+        "redistribution": "prohibited",
+        "terms_url": "https://blog.turbosquid.com/turbosquid-3d-model-license/"
+      },
       "collection": "toronto-3d",
       "collection_name": "Toronto 3D Index",
       "jurisdiction": "ON",
@@ -63105,7 +64029,7 @@
       },
       "access": "paid-commercial",
       "status": "active",
-      "last_verified": "2026-12-28",
+      "last_verified": "2026-12-29",
       "verification": {
         "method": "fetched-page",
         "confidence": "high",
@@ -63138,6 +64062,17 @@
         "digital-twin"
       ],
       "notes": "Case study presented at Autodesk University 2023 demonstrating Revit-to-Tandem facility operations for a single-studio practice, exploring future digital twin client services.",
+      "pricing": {
+        "model": "project-internal",
+        "summary": "Internal studio digital twin built by Turner Fleischer Architects (not sold standalone). Underlying Autodesk Tandem SaaS offers a free tier and a paid tier priced at $405 USD/month for up to 10,000 assets and 1B data points.",
+        "currency": "unspecified",
+        "free_tier": "Underlying Autodesk Tandem free tier covers up to 500 assets, 100M data points, 3 facilities, and unlimited users without paid add-ons."
+      },
+      "terms": {
+        "summary": "Private studio operations model and sensor feed described in a trade press feature; not publicly licensed or downloadable. Underlying Tandem SaaS use is governed by Autodesk Terms of Use.",
+        "commercial_use": "project-only",
+        "redistribution": "prohibited"
+      },
       "collection": "toronto-3d",
       "collection_name": "Toronto 3D Index",
       "jurisdiction": "ON",
@@ -63502,7 +64437,7 @@
       },
       "access": "paid-commercial",
       "status": "active",
-      "last_verified": "2026-12-28",
+      "last_verified": "2026-12-29",
       "verification": {
         "method": "fetched-page",
         "confidence": "high",
@@ -63544,6 +64479,16 @@
         "wsp"
       ],
       "notes": "Canada's first major infrastructure project procured under the alliance contracting model. Live BIM walkthrough was showcased publicly on a large screen inside Union Station during community engagement.",
+      "pricing": {
+        "model": "project-internal",
+        "summary": "Commissioned alliance project delivery (ONTrack Alliance for Metrolinx and Infrastructure Ontario); not sold as a standalone commercial product or dataset.",
+        "currency": "unspecified"
+      },
+      "terms": {
+        "summary": "Internal alliance and agency BIM/VR project model showcased publicly for community engagement only; no public license or model download terms are published.",
+        "commercial_use": "project-only",
+        "redistribution": "prohibited"
+      },
       "collection": "toronto-3d",
       "collection_name": "Toronto 3D Index",
       "jurisdiction": "ON",
@@ -63844,7 +64789,7 @@
         "ontario",
         "uottawa"
       ],
-      "last_verified": "2026-12-28",
+      "last_verified": "2026-12-29",
       "verification": {
         "method": "fetched-page",
         "confidence": "high",
@@ -63854,6 +64799,19 @@
         "discovered_via": "web-search",
         "added_by": "col-education-oer",
         "added_date": "2026-12-28"
+      },
+      "pricing": {
+        "model": "freemium-tiered",
+        "summary": "Open-access digital editions (OA-PDF) are free online via the uOttawa Library partnership; print copies, commercial ePub editions, and non-OA titles are sold via the UOP store and book retailers.",
+        "currency": "CAD",
+        "free_tier": "Over 100 frontlist and backlist open-access titles are free to read online or download as PDF.",
+        "pricing_url": "https://press.uottawa.ca/en/open-access-policy/"
+      },
+      "terms": {
+        "summary": "Open-access titles published since 2014 use Creative Commons CC BY-NC-ND 4.0 (attribution required, non-commercial, no derivatives). Non-OA books and site content remain All Rights Reserved.",
+        "commercial_use": "restricted",
+        "redistribution": "allowed-with-attribution",
+        "terms_url": "https://press.uottawa.ca/en/terms-of-use/"
       },
       "collection": "canada-open-education",
       "collection_name": "Canada Open Education, Publishing & Repositories",
@@ -63963,7 +64921,7 @@
       },
       "access": "paid-commercial",
       "status": "active",
-      "last_verified": "2026-12-28",
+      "last_verified": "2026-12-29",
       "verification": {
         "method": "fetched-page",
         "confidence": "high",
@@ -64003,6 +64961,16 @@
         "iot"
       ],
       "notes": "Specific software brand names for BIM/VDC and AI quality monitoring are not publicly disclosed on the Pomerleau project page (flagged independently by BIMTA).",
+      "pricing": {
+        "model": "project-internal",
+        "summary": "Commissioned construction-phase BIM/VDC and reality-capture delivery by Pomerleau for the University of Toronto Academic Wood Tower; not sold as a standalone SKU.",
+        "currency": "unspecified"
+      },
+      "terms": {
+        "summary": "Project-internal digital construction data held under the Pomerleau and U of T project contract; no public license or download terms are published.",
+        "commercial_use": "project-only",
+        "redistribution": "prohibited"
+      },
       "collection": "toronto-3d",
       "collection_name": "Toronto 3D Index",
       "jurisdiction": "ON",
@@ -64343,7 +65311,7 @@
       },
       "access": "paid-commercial",
       "status": "active",
-      "last_verified": "2026-12-28",
+      "last_verified": "2026-12-29",
       "verification": {
         "method": "fetched-page",
         "confidence": "high",
@@ -64375,6 +65343,19 @@
         "saas"
       ],
       "notes": "Basic map view and project database are publicly browsable; UTPro unlocks downloadable spreadsheets, custom polygon area reports, and full 144-field project records. Zooming in supports Shift+Up 3D tilt view of buildings (noted in launch discussion).",
+      "pricing": {
+        "model": "subscription",
+        "summary": "Instant Report $199 one-time (1 km radius, 38 fields); Lite $599/mo (5 reports/mo, preset layers, filters); All Access (annual, 144 fields, full GTHA), Enterprise, and Custom Reports by quote. Currency not labelled on page.",
+        "currency": "unspecified",
+        "free_tier": "Basic UrbanToronto map view and project database are publicly browsable without UTPro exports or full 144-field records.",
+        "pricing_url": "https://urbantoronto.ca/Pro/"
+      },
+      "terms": {
+        "summary": "UrbanToronto publishes general site Terms and Rules covering community use and content; UTPro commercial data subscription agreements and export redistribution terms are arranged via direct order or sales inquiry.",
+        "commercial_use": "paid-license-required",
+        "redistribution": "restricted",
+        "terms_url": "https://urbantoronto.ca/forum/help/terms/"
+      },
       "collection": "toronto-3d",
       "collection_name": "Toronto 3D Index",
       "jurisdiction": "ON",
@@ -64879,7 +65860,7 @@
       },
       "access": "paid-commercial",
       "status": "active",
-      "last_verified": "2026-12-28",
+      "last_verified": "2026-12-29",
       "verification": {
         "method": "fetched-page",
         "confidence": "high",
@@ -64912,6 +65893,18 @@
         "textured-mesh"
       ],
       "notes": "Delivered on-prem; complemented in Canada by Vexcel 7.5 cm TrueOrtho, 4-direction Oblique imagery, Multispectral/CIR, and Elevate Digital Surface Models (DSM).",
+      "pricing": {
+        "model": "enterprise-quote",
+        "summary": "Enterprise licensing priced by metro area/km2, delivery mode, and use-case add-ons via Vexcel sales or authorized resellers; no public list rates.",
+        "currency": "unspecified",
+        "pricing_url": "https://vexceldata.com/products/3d-cities/"
+      },
+      "terms": {
+        "summary": "Vexcel EULA (Sept 2025) grants a non-exclusive, non-transferable license for Licensee Internal Use only. Redistribution, public or commercial-purpose publication, affiliate sharing, and competing dataset creation are prohibited without separate agreement.",
+        "commercial_use": "paid-license-required",
+        "redistribution": "prohibited",
+        "terms_url": "https://vexceldata.com/eula/"
+      },
       "collection": "toronto-3d",
       "collection_name": "Toronto 3D Index",
       "jurisdiction": "ON",
@@ -65031,7 +66024,7 @@
       },
       "access": "paid-commercial",
       "status": "active",
-      "last_verified": "2026-12-28",
+      "last_verified": "2026-12-29",
       "verification": {
         "method": "fetched-page",
         "confidence": "high",
@@ -65071,6 +66064,19 @@
         "bim"
       ],
       "notes": "Vendor/distributor case study published by BuildingPoint Canada; qualitative outcomes reported without numeric error-reduction percentages.",
+      "pricing": {
+        "model": "project-internal",
+        "summary": "Commissioned VIA Rail facility modernization project (not sold standalone). Underlying Trimble Ri/X7 hardware and Trimble Connect AR subscriptions are quoted through authorized dealers such as BuildingPoint Canada.",
+        "currency": "unspecified",
+        "free_tier": "Underlying Trimble Connect includes a limited free Personal plan; AR and hardware bundles require paid dealer-quoted licenses.",
+        "pricing_url": "https://www.trimble.com/en/products/trimble-connect"
+      },
+      "terms": {
+        "summary": "Private construction reality-capture scans and BIM overlays for VIA Rail. Underlying Trimble Connect and cloud software are governed by Trimble Offering Terms.",
+        "commercial_use": "project-only",
+        "redistribution": "prohibited",
+        "terms_url": "https://www.trimble.com/en/legal/offering-terms"
+      },
       "collection": "toronto-3d",
       "collection_name": "Toronto 3D Index",
       "jurisdiction": "ON",
@@ -65156,7 +66162,7 @@
         "museum",
         "new-brunswick"
       ],
-      "last_verified": "2026-12-28",
+      "last_verified": "2026-12-29",
       "verification": {
         "method": "fetched-page",
         "confidence": "high"
@@ -65165,6 +66171,18 @@
         "discovered_via": "web-search",
         "added_by": "antigravity-agent",
         "added_date": "2026-12-28"
+      },
+      "pricing": {
+        "model": "ticket-admission",
+        "summary": "Seasonal admission (15% HST incl.): CAD$25.56 adult (19+), $19.87 senior (65+), $18.75 student (5–18 or ID), $55.23 family (2 adults + children 18 and under); group 10% off (15+), school visits $5.30/student. On-site 25% NB resident discount (seasonal).",
+        "currency": "CAD",
+        "free_tier": "Children 4 and under free; admission ticket/bracelet allows a second visit during the same summer season. Seasonal Canada Strong Pass youth discounts on-site.",
+        "pricing_url": "https://villagehistoriqueacadien.com/en/rates/"
+      },
+      "terms": {
+        "summary": "Regular admission tickets remain valid for a return visit during the same summer season (keep bracelet intact); optional electric scooter ($35/day) and cart ($15/day) rentals. Commercial filming/photography and archival reproduction terms are not published online.",
+        "commercial_use": "unknown",
+        "redistribution": "unknown"
       },
       "collection": "new-brunswick-open-deep",
       "collection_name": "New Brunswick Open & Geospatial Index",
@@ -65966,7 +66984,7 @@
       },
       "access": "paid-commercial",
       "status": "static-snapshot",
-      "last_verified": "2026-12-28",
+      "last_verified": "2026-12-29",
       "verification": {
         "method": "fetched-page",
         "confidence": "high"
@@ -65995,6 +67013,16 @@
         "streetcar",
         "peter-witt"
       ],
+      "pricing": {
+        "model": "one-time",
+        "summary": "US$10.83 one-time digital download on Cults3D (observed Dec 2026) for 9 STL, OBJ, and MTL files.",
+        "currency": "USD"
+      },
+      "terms": {
+        "summary": "Cults3D Private Use (CULTS PU, No AI) license permits personal non-commercial printing only; selling physical prints, redistributing digital files, and AI training use are prohibited.",
+        "commercial_use": "prohibited",
+        "redistribution": "prohibited"
+      },
       "collection": "toronto-3d",
       "collection_name": "Toronto 3D Index",
       "jurisdiction": "ON",
@@ -67895,7 +68923,7 @@
         "whitehorse",
         "yukon"
       ],
-      "last_verified": "2026-12-28",
+      "last_verified": "2026-12-29",
       "verification": {
         "method": "fetched-page",
         "confidence": "high"
@@ -67904,6 +68932,19 @@
         "discovered_via": "web-search",
         "added_by": "antigravity-agent",
         "added_date": "2026-12-28"
+      },
+      "pricing": {
+        "model": "ticket-admission",
+        "summary": "Regular admission: CAD$6.00 adult (18–64), $5.00 senior (65+), $4.00 student/child (4+) or group (8+). Combo pass with Yukon Transportation Museum $12.00; Annual Membership $25.00. Seasonal hours apply.",
+        "currency": "CAD",
+        "free_tier": "Toddlers 3 and under, Beringia members, and reciprocal Alliance of Natural History Museums of Canada members receive free general admission.",
+        "pricing_url": "https://beringia.com/visit/hours-admissions"
+      },
+      "terms": {
+        "summary": "Personal photography and videography permitted in galleries without flash; prohibited in theatre during films/presentations. Commercial photography/videography requires management approval. Site content copyright Government of Yukon, Dept. of Tourism and Culture.",
+        "commercial_use": "restricted",
+        "redistribution": "restricted",
+        "terms_url": "https://beringia.com/visit/visitor-policy"
       },
       "collection": "yukon-open-deep",
       "collection_name": "Yukon Open Geospatial & Heritage Index",
@@ -67927,7 +68968,7 @@
       },
       "access": "paid-commercial",
       "status": "active",
-      "last_verified": "2026-12-28",
+      "last_verified": "2026-12-29",
       "verification": {
         "method": "search-snippet",
         "confidence": "high",
@@ -67946,6 +68987,18 @@
         "yt-ca"
       ],
       "notes": "Request official corporate searches or certificates directly through Yukon Corporate Affairs.",
+      "pricing": {
+        "model": "fee-schedule",
+        "summary": "Yukon Corporate Affairs / YCOR fee schedule: basic guest lookup is free; profile/advanced searches are approx. CAD $20 ($10 business names/partnerships), Certificate of Status/Compliance $25, and priority service $100.",
+        "currency": "CAD",
+        "free_tier": "Basic guest search on Yukon Corporate Online Registry (YCOR) is free without an account."
+      },
+      "terms": {
+        "summary": "Official Yukon corporate records are governed by Government of Yukon disclaimer, copyright, and territorial corporate statutes; official certificates are ordered through Corporate Affairs or YCOR.",
+        "commercial_use": "restricted",
+        "redistribution": "restricted",
+        "terms_url": "https://yukon.ca/en/disclaimer"
+      },
       "collection": "canada-legal-registries",
       "collection_name": "Canadian Corporate Registries, Regulators & Legal Intelligence",
       "city": "",
@@ -68513,7 +69566,7 @@
         "humanities",
         "bilingual"
       ],
-      "last_verified": "2026-12-28",
+      "last_verified": "2026-12-29",
       "verification": {
         "method": "fetched-page",
         "confidence": "high",
@@ -68523,6 +69576,17 @@
         "discovered_via": "web-search",
         "added_by": "col-education-oer",
         "added_date": "2026-12-28"
+      },
+      "pricing": {
+        "model": "freemium-tiered",
+        "summary": "Most content is free open access; recent issues of select active journals use a moving wall (12 months scholarly, 36 months cultural) funded by calendar-year institutional subscriptions priced by institution size/type.",
+        "currency": "unspecified",
+        "free_tier": "Over 95% of Érudit content is open access, including back issues, books, theses, proceedings, and ceased journals."
+      },
+      "terms": {
+        "summary": "Non-profit inter-university consortium platform (UdeM, ULaval, UQAM). Open-access and IP-authenticated moving-wall content remain subject to individual journal and publisher copyright and reuse terms.",
+        "commercial_use": "varies-by-item",
+        "redistribution": "varies-by-item"
       },
       "collection": "canada-open-education",
       "collection_name": "Canada Open Education, Publishing & Repositories",

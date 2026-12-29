@@ -19,7 +19,7 @@ tags:
 - alberta
 - dem
 - lidar
-last_verified: '2026-12-28'
+last_verified: '2026-12-29'
 verification:
   method: fetched-page
   confidence: high
@@ -28,3 +28,14 @@ provenance:
   discovered_via: open-data-portal
   added_by: antigravity-agent
   added_date: '2026-12-28'
+pricing:
+  model: freemium-tiered
+  summary: "Mix of free Alberta open data and paid commercial or subscription datasets (cadastral, title mapping, Crown dispositions, and high-resolution imagery or LiDAR) via the AltaLIS store."
+  currency: CAD
+  free_tier: "Selected foundational Alberta base features, 1:20,000 terrain datasets, and DEM layers are available free as open data."
+  pricing_url: "https://www.altalis.com/"
+terms:
+  summary: "Open datasets are released under the Open Government Licence - Alberta with required attribution (commercial use allowed). Paid cadastral and commercial layers require AltaLIS end-user licenses."
+  commercial_use: varies-by-item
+  redistribution: varies-by-item
+  terms_url: "https://open.alberta.ca/licence"

@@ -17,7 +17,7 @@ tags:
 - history
 - whitehorse
 - yukon
-last_verified: '2026-12-28'
+last_verified: '2026-12-29'
 verification:
   method: fetched-page
   confidence: high
@@ -25,3 +25,13 @@ provenance:
   discovered_via: web-search
   added_by: antigravity-agent
   added_date: '2026-12-28'
+pricing:
+  model: ticket-admission
+  summary: "MacBride Downtown (incl. Roundhouse Engine 51 tour): CAD$12 adult, $11 senior (65+)/student/youth (13+). Separate seasonal sites: Copperbelt Mining Museum $5 adult / $4 senior/youth / $15 family; Waterfront Trolley $3 all ages."
+  currency: CAD
+  free_tier: "Children under 12 (with paying adult; excl. schools/camps) and MacBride Museum members receive free admission (free Trolley rides for members)."
+  pricing_url: https://macbridemuseum.com/visit/hours
+terms:
+  summary: "Downtown museum open year-round (seasonal hours apply); Copperbelt Mining Museum and Waterfront Trolley operate seasonally. No public photography or archival reproduction licensing terms are published online; contact frontdesk@macbridemuseum.com."
+  commercial_use: unknown
+  redistribution: unknown

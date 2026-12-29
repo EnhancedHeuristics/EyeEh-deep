@@ -199,9 +199,16 @@ def render_catalog(collections: list[dict[str, Any]]) -> str:
                 scope = (e.get("coverage") or {}).get("scope", "")
                 ver = e.get("verification") or {}
                 ver_label = f"{ver.get('confidence', '')} ({ver.get('method', '')})"
+                summary_cell = _md_escape(e.get("summary", ""))
+                pricing = e.get("pricing")
+                if isinstance(pricing, dict) and pricing.get("summary"):
+                    summary_cell += f" · **Pricing:** {_md_escape(pricing['summary'])}"
+                terms = e.get("terms")
+                if isinstance(terms, dict) and terms.get("summary"):
+                    summary_cell += f" · **Terms:** {_md_escape(terms['summary'])}"
                 lines.append(
                     f"| {name_link} | `{scope}` | `{e.get('access', '')}` | `{e.get('status', '')}` | "
-                    f"{_md_escape(ver_label)} | {_md_escape(e.get('summary', ''))} |"
+                    f"{_md_escape(ver_label)} | {summary_cell} |"
                 )
             lines.append("")
     return "\n".join(lines).rstrip() + "\n"
