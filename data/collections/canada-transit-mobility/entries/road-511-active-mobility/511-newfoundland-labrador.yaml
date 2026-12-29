@@ -1,0 +1,33 @@
+id: "511-newfoundland-labrador"
+name: "511 Newfoundland and Labrador"
+category: "road-511-active-mobility"
+jurisdiction: "NL"
+entry_type:
+  - "platform"
+  - "web-app"
+url: "https://511nl.ca/"
+summary: "Official Government of Newfoundland and Labrador 511 portal offering highway conditions, live road cameras, incidents, construction notices, and ferry status updates."
+creators:
+  - "Government of Newfoundland and Labrador"
+coverage:
+  scope: "provincial-territorial"
+  area_notes: "Newfoundland and Labrador highways"
+access: "free-open"
+status: "active"
+formats:
+  - "Interactive Map"
+  - "Web App"
+tags:
+  - "511"
+  - "newfoundland-labrador"
+  - "highways"
+  - "traffic"
+last_verified: "2026-12-28"
+verification:
+  method: "fetched-page"
+  confidence: "high"
+  notes: "Verified HTTP 200 OK directly."
+provenance:
+  discovered_via: "web-search"
+  added_by: "col-transit"
+  added_date: "2026-12-28"

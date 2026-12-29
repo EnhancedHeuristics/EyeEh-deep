@@ -1,0 +1,33 @@
+id: yrt-open-data
+name: York Region Transit (YRT) Open Data
+category: transit-civic-3d
+city: Newmarket
+entry_type:
+  - dataset
+  - telemetry-feed
+url: https://www.yrt.ca/about-yrt/open-data/
+summary: Official developer and open data page for York Region Transit providing static GTFS schedules and real-time transit feeds covering Viva bus rapid transit and local routes across York Region.
+creators:
+  - York Region Transit
+coverage:
+  scope: ontario-provincial
+access: free-open
+status: active
+formats:
+  - GTFS
+  - GTFS-RT
+tags:
+  - yrt
+  - viva
+  - york-region
+  - gtfs
+  - transit
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+  notes: Verified HTTP 200 on yrt.ca/about-yrt/open-data/.
+provenance:
+  discovered_via: open-data-portal
+  added_by: enrich-central-on-qc
+  added_date: '2026-12-28'

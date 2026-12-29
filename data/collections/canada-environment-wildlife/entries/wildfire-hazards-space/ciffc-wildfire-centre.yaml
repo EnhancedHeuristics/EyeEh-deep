@@ -1,0 +1,29 @@
+id: "ciffc-wildfire-centre"
+name: "Canadian Interagency Forest Fire Centre (CIFFC)"
+category: "wildfire-hazards-space"
+jurisdiction: "CA"
+entry_type:
+  - "platform"
+  - "scientific-portal"
+url: "https://ciffc.ca/"
+summary: "National non-profit coordinating centre jointly operated by Canada's federal, provincial, and territorial wildland fire agencies for mutual-aid resource sharing, national fire situation reporting, and FireSmart Canada."
+creators:
+  - "Canadian Interagency Forest Fire Centre"
+coverage:
+  scope: "canada-wide"
+access: "free-open"
+status: "active"
+tags:
+  - "wildfire"
+  - "emergency-management"
+  - "ciffc"
+  - "firesmart"
+last_verified: "2026-12-28"
+verification:
+  method: "fetched-page"
+  confidence: "high"
+  notes: "HTTP 200 verified at https://ciffc.ca/ (redirected from www.ciffc.ca)."
+provenance:
+  discovered_via: "web-search"
+  added_by: "col-climate-nature"
+  added_date: "2026-12-28"

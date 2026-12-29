@@ -1,0 +1,32 @@
+id: "eccc-aqhi"
+name: "Air Quality Health Index (AQHI)"
+category: "weather-air-ice"
+jurisdiction: "CA"
+entry_type:
+  - "scientific-portal"
+  - "telemetry-feed"
+url: "https://www.canada.ca/en/environment-climate-change/services/air-quality-health-index.html"
+summary: "Joint Environment and Climate Change Canada and Health Canada public health tool reporting cumulative local air-pollution risk on a 1 to 10+ scale from ground-level ozone, fine particulate matter (PM2.5/PM10), and nitrogen dioxide."
+creators:
+  - "Environment and Climate Change Canada"
+  - "Health Canada"
+coverage:
+  scope: "canada-wide"
+access: "free-open"
+status: "active"
+license: "Open Government Licence - Canada"
+tags:
+  - "air-quality"
+  - "aqhi"
+  - "pm25"
+  - "eccc"
+  - "public-health"
+last_verified: "2026-12-28"
+verification:
+  method: "fetched-page"
+  confidence: "high"
+  notes: "HTTP 200 verified; title 'Air Quality Health Index - Canada.ca'."
+provenance:
+  discovered_via: "web-search"
+  added_by: "col-climate-nature"
+  added_date: "2026-12-28"

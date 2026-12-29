@@ -1,0 +1,29 @@
+id: canada-council-data-tables
+name: Canada Council for the Arts — Research & Data Tables
+category: heritage-arts-open-data
+entry_type:
+  - dataset
+  - platform
+url: https://canadacouncil.ca/research/data-tables
+summary: 'Annual institutional funding tables, discipline breakdowns, regional distributions, and equity reporting datasets published by Canada''s national public arts funder.'
+creators:
+  - Canada Council for the Arts
+coverage:
+  scope: pan-canadian
+access: free-open
+status: active
+tags:
+  - canada-council
+  - arts
+  - research
+  - statistics
+  - canada
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+  notes: Verified HTTP 200 via direct GET check; title Data Tables | Canada Council for the Arts.
+provenance:
+  discovered_via: web-search
+  added_by: col-culture-libraries
+  added_date: '2026-12-28'

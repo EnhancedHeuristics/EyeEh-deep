@@ -1,0 +1,36 @@
+id: "opennorth-represent-canada-data"
+name: "Represent Canada Electoral Boundary Data"
+category: "open-gov-oss-tools"
+entry_type:
+  - "dataset"
+  - "source-code"
+url: "https://github.com/opennorth/represent-canada-data"
+summary: "Curated open-data repository maintained by Open North compiling digital electoral district boundary files for Canada, its provinces, territories, and participating municipalities."
+creators:
+  - "Open North"
+year_published: 2012
+last_updated: "2026-10-24"
+coverage:
+  scope: "canada-wide"
+access: "free-open"
+status: "active"
+open_source: true
+formats:
+  - "Shapefile"
+  - "GeoJSON"
+key_metrics: "GitHub stars: 56; forks: 20; primary language: Python."
+tags:
+  - "elections"
+  - "boundaries"
+  - "geospatial"
+  - "open-data"
+  - "civic-tech"
+last_verified: "2026-12-28"
+verification:
+  method: "github-api"
+  confidence: "high"
+  notes: "Verified repository via GitHub API; dataset compiles upstream public boundary files under varied licences."
+provenance:
+  discovered_via: "github"
+  added_by: "col-civic-open-source"
+  added_date: "2026-12-28"

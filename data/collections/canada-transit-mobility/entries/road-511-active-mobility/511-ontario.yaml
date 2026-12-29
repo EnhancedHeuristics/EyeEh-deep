@@ -1,0 +1,42 @@
+id: "511-ontario"
+name: "Ontario 511 & Developer API"
+category: "road-511-active-mobility"
+jurisdiction: "ON"
+entry_type:
+  - "platform"
+  - "web-app"
+  - "telemetry-feed"
+url: "https://511on.ca/"
+related_urls:
+  - label: "Ontario 511 API Documentation"
+    url: "https://511on.ca/developers/doc"
+summary: "Official Ontario Ministry of Transportation traveler information portal and REST API delivering highway incidents, construction, cameras, road conditions, carpool lots, ferries, and alerts in JSON and XML."
+creators:
+  - "Government of Ontario"
+  - "Ministry of Transportation Ontario"
+coverage:
+  scope: "provincial-territorial"
+  area_notes: "Ontario provincial highways"
+access: "free-account"
+status: "active"
+license: "Open Government Licence - Ontario"
+formats:
+  - "JSON"
+  - "XML"
+  - "REST API"
+  - "Interactive Map"
+tags:
+  - "511"
+  - "ontario"
+  - "highways"
+  - "api"
+  - "traffic"
+last_verified: "2026-12-28"
+verification:
+  method: "fetched-page"
+  confidence: "high"
+  notes: "Both portal and API documentation URLs returned HTTP 200 OK."
+provenance:
+  discovered_via: "web-search"
+  added_by: "col-transit"
+  added_date: "2026-12-28"

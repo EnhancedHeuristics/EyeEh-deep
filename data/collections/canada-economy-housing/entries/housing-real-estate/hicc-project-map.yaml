@@ -1,0 +1,35 @@
+id: "hicc-project-map"
+name: "Housing and Infrastructure Project Map"
+category: "housing-real-estate"
+jurisdiction: "CA"
+entry_type:
+  - "web-app"
+  - "platform"
+url: "https://housing-infrastructure.canada.ca/gmap-gcarte/index-eng.html"
+summary: "Interactive mapping portal operated by Housing, Infrastructure and Communities Canada allowing visitors to browse and filter federally funded housing, transit, and public infrastructure projects across provinces and territories."
+creators:
+  - "Housing, Infrastructure and Communities Canada"
+coverage:
+  scope: "canada-wide"
+access: "free-open"
+status: "active"
+license: "Open Government Licence - Canada"
+formats:
+  - "HTML"
+  - "GeoJSON"
+  - "CSV"
+tags:
+  - "infrastructure"
+  - "housing"
+  - "funding"
+  - "map"
+  - "federal"
+last_verified: "2026-12-28"
+verification:
+  method: "fetched-page"
+  confidence: "high"
+  notes: "Verified HTTP 200 via curl using system certificate store."
+provenance:
+  discovered_via: "open-data-portal"
+  added_by: "col-economy-housing"
+  added_date: "2026-12-28"

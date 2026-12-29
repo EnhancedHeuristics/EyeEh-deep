@@ -1,0 +1,32 @@
+id: "species-at-risk-public-registry"
+name: "Species at Risk Public Registry (SARA)"
+category: "protected-areas-biodiversity"
+jurisdiction: "CA"
+entry_type:
+  - "registry"
+  - "legal-feed"
+  - "document"
+url: "https://www.canada.ca/en/environment-climate-change/services/species-risk-public-registry.html"
+summary: "Official Government of Canada registry under the Species at Risk Act (SARA) publishing Schedule 1 legal listings, COSEWIC status reports, recovery strategies, action plans, permits, and public consultations."
+creators:
+  - "Environment and Climate Change Canada"
+coverage:
+  scope: "canada-wide"
+access: "free-open"
+status: "active"
+license: "Open Government Licence - Canada"
+tags:
+  - "species-at-risk"
+  - "sara"
+  - "biodiversity"
+  - "conservation"
+  - "registry"
+last_verified: "2026-12-28"
+verification:
+  method: "fetched-page"
+  confidence: "high"
+  notes: "HTTP 200 verified; title 'Species at risk public registry - Canada.ca'."
+provenance:
+  discovered_via: "web-search"
+  added_by: "col-climate-nature"
+  added_date: "2026-12-28"

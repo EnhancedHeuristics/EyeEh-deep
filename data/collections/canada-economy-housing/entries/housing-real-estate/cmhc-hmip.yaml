@@ -1,0 +1,38 @@
+id: "cmhc-hmip"
+name: "CMHC Housing Market Information Portal"
+category: "housing-real-estate"
+jurisdiction: "CA"
+entry_type:
+  - "web-app"
+  - "open-data-portal"
+  - "dataset"
+url: "https://www03.cmhc-schl.gc.ca/hmip-pimh/en"
+related_urls:
+  - label: "HMIP Direct Portal"
+    url: "https://www03.cmhc-schl.gc.ca/hmip-pimh/portal"
+summary: "Interactive portal from Canada Mortgage and Housing Corporation offering customizable charts, maps, and downloadable tables for housing starts, completions, absorptions, and primary rental market metrics across Canada."
+creators:
+  - "Canada Mortgage and Housing Corporation"
+coverage:
+  scope: "canada-wide"
+access: "free-open"
+status: "active"
+formats:
+  - "CSV"
+  - "XLSX"
+  - "HTML"
+tags:
+  - "housing"
+  - "cmhc"
+  - "rental-market"
+  - "housing-starts"
+  - "canada"
+last_verified: "2026-12-28"
+verification:
+  method: "fetched-page"
+  confidence: "high"
+  notes: "Verified HTTP 200 via curl; client-rendered portal interface."
+provenance:
+  discovered_via: "open-data-portal"
+  added_by: "col-economy-housing"
+  added_date: "2026-12-28"

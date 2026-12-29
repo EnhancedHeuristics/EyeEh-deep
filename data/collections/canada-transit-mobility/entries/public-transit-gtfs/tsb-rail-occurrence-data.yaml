@@ -1,0 +1,37 @@
+id: "tsb-rail-occurrence-data"
+name: "TSB Rail Occurrence Open Data (1983–Present)"
+category: "public-transit-gtfs"
+jurisdiction: "CA"
+entry_type:
+  - "dataset"
+  - "archive"
+url: "https://open.canada.ca/data/en/dataset/4f8d9b0d-c4af-4be2-b751-3f5a403993ff"
+related_urls:
+  - label: "Annual Rail Occurrence Statistics"
+    url: "https://open.canada.ca/data/en/dataset/3fe9e5ce-12ab-432e-b74a-aa3c5f82b402"
+summary: "Transportation Safety Board of Canada historical open dataset covering reported railway occurrences across Canada from January 1983 to present, paired with annual summary statistics."
+creators:
+  - "Transportation Safety Board of Canada"
+last_updated: "2026-03-06"
+coverage:
+  scope: "canada-wide"
+access: "free-open"
+status: "active"
+license: "Open Government Licence - Canada"
+formats:
+  - "CSV"
+  - "Open Data"
+tags:
+  - "rail"
+  - "safety"
+  - "tsb"
+  - "open-data"
+last_verified: "2026-12-28"
+verification:
+  method: "fetched-page"
+  confidence: "high"
+  notes: "Verified via Open Government CKAN API and direct HTTP 200 check."
+provenance:
+  discovered_via: "open-data-portal"
+  added_by: "col-transit"
+  added_date: "2026-12-28"

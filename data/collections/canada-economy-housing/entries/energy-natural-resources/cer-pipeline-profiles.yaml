@@ -1,0 +1,33 @@
+id: "cer-pipeline-profiles"
+name: "CER Pipeline Profiles"
+category: "energy-natural-resources"
+jurisdiction: "CA"
+entry_type:
+  - "web-app"
+  - "infrastructure-directory"
+url: "https://apps.cer-rec.gc.ca/PPS/en/pipeline-profiles"
+summary: "Interactive application from the Canada Energy Regulator displaying operational, toll, financial, and throughput profiles for federally regulated oil and natural gas pipeline systems across Canada."
+creators:
+  - "Canada Energy Regulator"
+coverage:
+  scope: "canada-wide"
+access: "free-open"
+status: "active"
+license: "Open Government Licence - Canada"
+formats:
+  - "HTML"
+  - "CSV"
+tags:
+  - "pipelines"
+  - "cer"
+  - "energy"
+  - "infrastructure"
+  - "throughput"
+last_verified: "2026-12-28"
+verification:
+  method: "fetched-page"
+  confidence: "high"
+provenance:
+  discovered_via: "open-data-portal"
+  added_by: "col-economy-housing"
+  added_date: "2026-12-28"

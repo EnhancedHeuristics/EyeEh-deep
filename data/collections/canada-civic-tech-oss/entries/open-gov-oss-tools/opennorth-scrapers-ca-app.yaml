@@ -1,0 +1,36 @@
+id: "opennorth-scrapers-ca-app"
+name: "Canadian Legislative Scrapers App (scrapers_ca_app)"
+category: "open-gov-oss-tools"
+entry_type:
+  - "source-code"
+  - "civic-tool"
+url: "https://github.com/opennorth/scrapers_ca_app"
+summary: "Open-source Django application maintained by Open North to run and serve Canadian municipal, provincial, and federal elected-representative scrapers feeding the Represent database."
+creators:
+  - "Open North"
+year_published: 2013
+last_updated: "2026-12-23"
+coverage:
+  scope: "canada-wide"
+access: "free-open"
+status: "active"
+license: "MIT"
+open_source: true
+tech_stack:
+  - "Python"
+  - "Django"
+key_metrics: "GitHub stars: 9; forks: 12; primary language: Python."
+tags:
+  - "scrapers"
+  - "legislatures"
+  - "representatives"
+  - "civic-tech"
+last_verified: "2026-12-28"
+verification:
+  method: "github-api"
+  confidence: "high"
+  notes: "Verified active repository via GitHub API (pushed December 2026)."
+provenance:
+  discovered_via: "github"
+  added_by: "col-civic-open-source"
+  added_date: "2026-12-28"

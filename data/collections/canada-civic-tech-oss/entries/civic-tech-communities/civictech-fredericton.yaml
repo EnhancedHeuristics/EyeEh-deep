@@ -1,0 +1,30 @@
+id: "civictech-fredericton"
+name: "Civic Tech Fredericton"
+category: "civic-tech-communities"
+jurisdiction: "NB"
+city: "Fredericton"
+entry_type:
+  - "civic-tool"
+  - "platform"
+url: "https://www.civictechfredericton.com/"
+summary: "New Brunswick civic-technology community connecting local developers, non-profits, and municipal partners to build open-source tools addressing regional transit, inclusion, and civic needs."
+creators:
+  - "Civic Tech Fredericton"
+coverage:
+  scope: "municipal"
+access: "free-open"
+status: "active"
+tags:
+  - "fredericton"
+  - "new-brunswick"
+  - "civic-tech"
+  - "community"
+last_verified: "2026-12-28"
+verification:
+  method: "fetched-page"
+  confidence: "high"
+  notes: "Verified HTTP 200 after canonical redirect from apex domain to www.civictechfredericton.com."
+provenance:
+  discovered_via: "web-search"
+  added_by: "col-civic-open-source"
+  added_date: "2026-12-28"

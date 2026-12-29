@@ -1,0 +1,31 @@
+id: "boc-monetary-policy-report"
+name: "Bank of Canada Monetary Policy Report"
+category: "macroeconomics-finance"
+jurisdiction: "CA"
+entry_type:
+  - "document"
+  - "archive"
+url: "https://www.bankofcanada.ca/publications/mpr/"
+summary: "Flagship quarterly publication presenting the Bank of Canada Governing Council's economic outlook, inflation projections, output gap assessments, and risk analysis supporting policy rate decisions."
+creators:
+  - "Bank of Canada"
+coverage:
+  scope: "canada-wide"
+access: "free-open"
+status: "active"
+formats:
+  - "HTML"
+  - "PDF"
+tags:
+  - "bank-of-canada"
+  - "monetary-policy"
+  - "inflation"
+  - "outlook"
+last_verified: "2026-12-28"
+verification:
+  method: "fetched-page"
+  confidence: "high"
+provenance:
+  discovered_via: "open-data-portal"
+  added_by: "col-economy-housing"
+  added_date: "2026-12-28"

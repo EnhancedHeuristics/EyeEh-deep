@@ -1,0 +1,30 @@
+id: "canadian-drought-monitor"
+name: "Canadian Drought Monitor (CDM)"
+category: "wildfire-hazards-space"
+jurisdiction: "CA"
+entry_type:
+  - "scientific-portal"
+  - "dataset"
+url: "https://agriculture.canada.ca/en/agricultural-production/weather/canadian-drought-monitor"
+summary: "Agriculture and Agri-Food Canada's national monthly drought assessment system classifying conditions from D0 (Abnormally Dry) to D4 (Exceptional Drought) using precipitation, streamflow, NDVI, and expert observations."
+creators:
+  - "Agriculture and Agri-Food Canada"
+coverage:
+  scope: "canada-wide"
+access: "free-open"
+status: "active"
+license: "Open Government Licence - Canada"
+tags:
+  - "drought"
+  - "agriculture"
+  - "climate"
+  - "aafc"
+last_verified: "2026-12-28"
+verification:
+  method: "fetched-page"
+  confidence: "high"
+  notes: "HTTP 200 verified; title 'Canadian Drought Monitor - agriculture.canada.ca'."
+provenance:
+  discovered_via: "web-search"
+  added_by: "col-climate-nature"
+  added_date: "2026-12-28"

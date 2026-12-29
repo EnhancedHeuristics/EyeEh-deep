@@ -1,0 +1,33 @@
+id: medicine-hat-open-data
+name: City of Medicine Hat Open Data Portal
+category: official-open-data
+city: Medicine Hat
+entry_type:
+  - open-data-portal
+  - dataset
+url: https://opendata.medicinehat.ca/
+summary: ArcGIS Hub open data portal for Medicine Hat, Alberta sharing municipal spatial layers including road centrelines, tree inventories, parks, and community facility locations.
+creators:
+  - City of Medicine Hat
+coverage:
+  scope: alberta-provincial
+  area_notes: City of Medicine Hat in southeastern Alberta.
+access: free-open
+status: active
+tech_stack:
+  - ArcGIS Hub
+tags:
+  - medicine-hat
+  - alberta
+  - open-data
+  - arcgis-hub
+  - gis
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+  notes: HTTP 200 verified ('Medicine Hat Open Data').
+provenance:
+  discovered_via: open-data-portal
+  added_by: enrich-west-prairies
+  added_date: '2026-12-28'

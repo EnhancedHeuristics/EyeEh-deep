@@ -1,0 +1,32 @@
+id: 'yellowhead-institute'
+name: Yellowhead Institute
+category: 'governance-data-sovereignty'
+jurisdiction: CA
+city: Toronto
+entry_type:
+  - platform
+  - 'research-paper'
+url: 'https://yellowheadinstitute.org/'
+summary: 'Indigenous-led research and education centre based at Toronto Metropolitan University publishing policy briefs, legal analyses, Land Back reports, and annual TRC Calls to Action accountability reviews.'
+creators:
+  - Yellowhead Institute
+coverage:
+  scope: 'pan-canadian'
+  area_notes: 'National policy scope; based in Toronto, Ontario.'
+access: 'free-open'
+status: active
+tags:
+  - policy
+  - research
+  - reconciliation
+  - 'land-rights'
+  - governance
+last_verified: '2026-12-28'
+verification:
+  method: 'fetched-page'
+  confidence: high
+  notes: 'HTTP 200 verified via urllib GET (title: Home - Yellowhead Institute).'
+provenance:
+  discovered_via: 'web-search'
+  added_by: 'col-indigenous-languages'
+  added_date: '2026-12-28'

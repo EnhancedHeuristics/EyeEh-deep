@@ -1,0 +1,31 @@
+id: museum-of-vancouver
+name: Museum of Vancouver
+category: provincial-civic-museums
+jurisdiction: BC
+city: Vancouver
+entry_type:
+  - museum-archive
+  - platform
+url: https://museumofvancouver.ca/
+summary: 'Largest civic museum in Canada exploring Vancouver''s social, urban, Indigenous, and natural history through exhibitions, community partnerships, and public collection access.'
+creators:
+  - Museum of Vancouver
+coverage:
+  scope: municipal-local
+access: free-open
+status: active
+tags:
+  - mov
+  - vancouver
+  - civic-museum
+  - history
+  - british-columbia
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+  notes: Verified HTTP 200 via direct GET check; title MOV | Museum of Vancouver.
+provenance:
+  discovered_via: web-search
+  added_by: col-culture-libraries
+  added_date: '2026-12-28'

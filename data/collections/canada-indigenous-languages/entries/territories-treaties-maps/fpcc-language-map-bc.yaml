@@ -1,0 +1,31 @@
+id: 'fpcc-language-map-bc'
+name: 'First Peoples'' Map of B.C.'
+category: 'territories-treaties-maps'
+jurisdiction: BC
+entry_type:
+  - 'web-app'
+  - 'language-resource'
+url: 'https://maps.fpcc.ca/'
+summary: 'Interactive map produced by the First Peoples'' Cultural Council displaying Indigenous language regions, communities, arts, and cultural heritage locations across British Columbia.'
+creators:
+  - 'First Peoples'' Cultural Council'
+coverage:
+  scope: 'provincial-territorial'
+  area_notes: British Columbia.
+access: 'free-open'
+status: active
+tags:
+  - bc
+  - languages
+  - arts
+  - heritage
+  - 'interactive-map'
+last_verified: '2026-12-28'
+verification:
+  method: 'fetched-page'
+  confidence: high
+  notes: 'HTTP 200 verified via urllib GET (title: First Peoples'' Map of B.C.).'
+provenance:
+  discovered_via: 'web-search'
+  added_by: 'col-indigenous-languages'
+  added_date: '2026-12-28'

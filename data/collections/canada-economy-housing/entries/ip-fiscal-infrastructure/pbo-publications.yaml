@@ -1,0 +1,33 @@
+id: "pbo-publications"
+name: "Parliamentary Budget Officer Publications and Costings"
+category: "ip-fiscal-infrastructure"
+jurisdiction: "CA"
+entry_type:
+  - "archive"
+  - "document"
+url: "https://www.pbo-dpb.ca/en/publications"
+summary: "Searchable publications archive from the Office of the Parliamentary Budget Officer featuring independent legislative costings, economic and fiscal outlooks, spending estimates reviews, and analytical notes."
+creators:
+  - "Office of the Parliamentary Budget Officer"
+coverage:
+  scope: "canada-wide"
+access: "free-open"
+status: "active"
+formats:
+  - "HTML"
+  - "PDF"
+  - "XLSX"
+tags:
+  - "fiscal"
+  - "pbo"
+  - "parliament"
+  - "budget"
+  - "costing"
+last_verified: "2026-12-28"
+verification:
+  method: "fetched-page"
+  confidence: "high"
+provenance:
+  discovered_via: "open-data-portal"
+  added_by: "col-economy-housing"
+  added_date: "2026-12-28"

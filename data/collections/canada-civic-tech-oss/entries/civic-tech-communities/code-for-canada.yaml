@@ -1,0 +1,28 @@
+id: "code-for-canada"
+name: "Code for Canada"
+category: "civic-tech-communities"
+entry_type:
+  - "civic-tool"
+  - "platform"
+url: "https://codefor.ca/"
+summary: "National non-profit organization partnering with governments and communities across Canada on digital public service design, user research, fellowships, and the civic-tech network."
+creators:
+  - "Code for Canada"
+coverage:
+  scope: "canada-wide"
+access: "free-open"
+status: "active"
+tags:
+  - "fellowship"
+  - "digital-government"
+  - "civic-tech"
+  - "non-profit"
+last_verified: "2026-12-28"
+verification:
+  method: "fetched-page"
+  confidence: "high"
+  notes: "Verified HTTP 200 on codefor.ca."
+provenance:
+  discovered_via: "web-search"
+  added_by: "col-civic-open-source"
+  added_date: "2026-12-28"

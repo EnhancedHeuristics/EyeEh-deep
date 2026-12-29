@@ -71,10 +71,18 @@
               "type": "string",
               "enum": [
                 "canada-open-deep",
+                "canada-open-education",
+                "canada-civic-tech-oss",
                 "canada-legal-registries",
+                "canada-culture-archives",
                 "canada-digital-infrastructure",
+                "canada-economy-housing",
+                "canada-environment-wildlife",
                 "canada-govdata-portals",
+                "canada-open-science-health",
                 "canada-public-funding",
+                "canada-transit-mobility",
+                "canada-indigenous-languages",
                 "alberta-calgary-edmonton-3d",
                 "bc-vancouver-3d",
                 "manitoba-winnipeg-3d",
@@ -130,7 +138,10 @@
                 "culture-community",
                 "government-open-data",
                 "legal-registries-funding",
-                "digital-infra-energy"
+                "digital-infra-energy",
+                "science-health-education",
+                "arts-culture-media",
+                "indigenous-language-civic"
               ]
             }
           }

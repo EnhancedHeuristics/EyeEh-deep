@@ -1,0 +1,35 @@
+id: "aafc-cansis-soil-data"
+name: "Canadian Soil Information Service (CanSIS)"
+category: "biodiversity-agriculture-forestry"
+entry_type:
+  - "scientific-portal"
+  - "dataset"
+  - "archive"
+url: "https://sis.agr.gc.ca/cansis/"
+summary: "Agriculture and Agri-Food Canada's authoritative online archive for Canadian soil surveys, national ecological frameworks, Soil Landscapes of Canada, and spatial soil-map datasets."
+creators:
+  - "Agriculture and Agri-Food Canada"
+coverage:
+  scope: "canada-wide"
+access: "free-open"
+status: "active"
+license: "Open Government Licence - Canada"
+formats:
+  - "HTML"
+  - "Shapefile"
+  - "PDF"
+  - "CSV"
+tags:
+  - "soil"
+  - "agriculture"
+  - "aafc"
+  - "gis"
+  - "canada"
+last_verified: "2026-12-28"
+verification:
+  method: "fetched-page"
+  confidence: "high"
+provenance:
+  discovered_via: "open-data-portal"
+  added_by: "col-science-health"
+  added_date: "2026-12-28"

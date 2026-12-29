@@ -1,0 +1,29 @@
+id: city-of-toronto-maps-hub
+name: 'City of Toronto Maps & Interactive Viewers'
+category: interactive-web-maps
+entry_type:
+  - platform
+  - web-app
+url: https://www.toronto.ca/city-government/data-research-maps/maps/
+summary: 'Central directory of official City of Toronto interactive web maps covering zoning, cycling, parks, construction, development applications, and neighbourhood boundaries.'
+creators:
+  - City of Toronto
+coverage:
+  scope: city-of-toronto
+access: free-open
+status: active
+tags:
+  - toronto
+  - maps
+  - zoning
+  - gis
+  - municipal
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+  notes: Verified HTTP 200 on toronto.ca/city-government/data-research-maps/maps/.
+provenance:
+  discovered_via: open-data-portal
+  added_by: enrich-central-on-qc
+  added_date: '2026-12-28'

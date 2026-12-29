@@ -1,0 +1,31 @@
+id: royal-ontario-museum-collections
+name: Royal Ontario Museum Online Collections
+category: provincial-civic-museums
+jurisdiction: 'ON'
+city: Toronto
+entry_type:
+  - museum-archive
+  - platform
+url: https://collections.rom.on.ca/
+summary: Digitized online collections portal for the Royal Ontario Museum in Toronto, showcasing natural history specimens, world cultures, archaeology, art, and Canadian historical objects.
+creators:
+  - Royal Ontario Museum
+coverage:
+  scope: provincial-regional
+access: free-open
+status: active
+tags:
+  - rom
+  - museum
+  - toronto
+  - natural-history
+  - collections
+last_verified: '2026-12-28'
+verification:
+  method: search-snippet
+  confidence: medium
+  notes: Official HTTPS URL confirmed via web search; automated HTTP requests receive WAF 403.
+provenance:
+  discovered_via: web-search
+  added_by: col-culture-libraries
+  added_date: '2026-12-28'

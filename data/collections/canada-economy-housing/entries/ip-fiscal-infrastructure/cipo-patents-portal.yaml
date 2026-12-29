@@ -1,0 +1,32 @@
+id: "cipo-patents-portal"
+name: "CIPO Patents Portal"
+category: "ip-fiscal-infrastructure"
+jurisdiction: "CA"
+entry_type:
+  - "registry"
+  - "platform"
+url: "https://ised-isde.canada.ca/site/canadian-intellectual-property-office/en/patents"
+summary: "Official Canadian Intellectual Property Office portal providing access to Canadian patent resources, application guidance, examination information, and links to public patent search records."
+creators:
+  - "Canadian Intellectual Property Office"
+coverage:
+  scope: "canada-wide"
+access: "free-open"
+status: "active"
+formats:
+  - "HTML"
+tags:
+  - "patents"
+  - "cipo"
+  - "intellectual-property"
+  - "ised"
+  - "canada"
+last_verified: "2026-12-28"
+verification:
+  method: "fetched-page"
+  confidence: "high"
+  notes: "Verified HTTP 200 on ISED portal; legacy ic.gc.ca CPD endpoint returned HTTP 429 during probing."
+provenance:
+  discovered_via: "open-data-portal"
+  added_by: "col-economy-housing"
+  added_date: "2026-12-28"

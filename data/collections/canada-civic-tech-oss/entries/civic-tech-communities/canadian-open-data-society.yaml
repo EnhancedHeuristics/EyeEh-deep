@@ -1,0 +1,28 @@
+id: "canadian-open-data-society"
+name: "Canadian Open Data Society"
+category: "civic-tech-communities"
+entry_type:
+  - "platform"
+  - "open-data-portal"
+url: "https://www.opendatasociety.ca/"
+summary: "National non-profit organization advocating for open government data across Canada and organizing the annual Canadian Open Data Summit for practitioners, researchers, and public servants."
+creators:
+  - "Canadian Open Data Society"
+coverage:
+  scope: "canada-wide"
+access: "free-open"
+status: "active"
+tags:
+  - "open-data"
+  - "summit"
+  - "advocacy"
+  - "non-profit"
+last_verified: "2026-12-28"
+verification:
+  method: "fetched-page"
+  confidence: "high"
+  notes: "Verified HTTP 200; confirmed page title 'Home | Canadian Open Data Society' in full HTML response."
+provenance:
+  discovered_via: "web-search"
+  added_by: "col-civic-open-source"
+  added_date: "2026-12-28"

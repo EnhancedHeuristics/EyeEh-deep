@@ -1,0 +1,36 @@
+id: bccampus-open-collection
+name: B.C. Open Collection (BCcampus)
+category: oer-open-textbooks
+jurisdiction: BC
+entry_type:
+  - open-textbook
+  - platform
+  - archive
+url: https://collection.bccampus.ca/
+related_urls:
+  - label: BCcampus OpenEd Resources
+    url: https://open.bccampus.ca/
+summary: Flagship British Columbia catalogue of openly licensed textbooks, course materials, modules, and ancillary resources curated by BCcampus for post-secondary, trades, and health disciplines.
+creators:
+  - BCcampus
+coverage:
+  scope: provincial-oer
+access: free-open
+status: active
+license: Creative Commons (varies by resource, primarily CC BY)
+key_metrics: Over 1,500 open textbooks and adaptable OER items reported by BCcampus.
+tags:
+  - oer
+  - open-textbooks
+  - british-columbia
+  - bccampus
+  - creative-commons
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+  notes: 'Verified HTTP 200 HTML (title: B.C. Open Collection | BCcampus) via curl.exe; Python urllib received HTTP 403.'
+provenance:
+  discovered_via: web-search
+  added_by: col-education-oer
+  added_date: '2026-12-28'

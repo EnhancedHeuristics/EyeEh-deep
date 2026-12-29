@@ -1,0 +1,35 @@
+id: 'korlcc-kahnawake'
+name: 'KORLCC Kanien''kehá:ka Language & Cultural Center'
+category: 'language-portals'
+jurisdiction: QC
+entry_type:
+  - platform
+  - 'language-resource'
+  - 'museum-archive'
+url: 'https://www.korkahnawake.org/'
+related_urls:
+  - label: 'Kanien''kéha Resource Hub'
+    url: 'https://www.kanienkeha.org/'
+summary: 'Kanien''kehá:ka Onkwawén:na Raotitióhkwa Language and Cultural Center in Kahnawà:ke providing community language programs, Kanien''kéha reference materials, and cultural programming.'
+creators:
+  - KORLCC
+coverage:
+  scope: 'provincial-territorial'
+  area_notes: 'Kahnawà:ke Mohawk Territory, Québec.'
+access: 'free-open'
+status: active
+tags:
+  - mohawk
+  - kanienkeha
+  - kahnawake
+  - quebec
+  - 'cultural-centre'
+last_verified: '2026-12-28'
+verification:
+  method: 'fetched-page'
+  confidence: high
+  notes: HTTP 200 verified via urllib GET (both korkahnawake.org and kanienkeha.org confirmed live).
+provenance:
+  discovered_via: 'web-search'
+  added_by: 'col-indigenous-languages'
+  added_date: '2026-12-28'

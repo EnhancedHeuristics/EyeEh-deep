@@ -9,12 +9,12 @@
     "col": 5
   },
   "counts": {
-    "collections": 6,
-    "entries": 124,
-    "free_open": 90,
-    "open_source": 36,
-    "high_confidence": 107,
-    "active_dimensions": 9
+    "collections": 13,
+    "entries": 196,
+    "free_open": 159,
+    "open_source": 44,
+    "high_confidence": 174,
+    "active_dimensions": 12
   },
   "collections": [
     {
@@ -22,7 +22,7 @@
       "name": "Ottawa-Gatineau & Regional Ontario 3D Index",
       "name_fr": "Index 3D d'Ottawa-Gatineau et des régions de l'Ontario",
       "city": "Ottawa",
-      "entry_count": 20,
+      "entry_count": 38,
       "api_url": "https://deep.eyeeh.ca/v1/collections/ontario-ottawa-3d.json"
     },
     {
@@ -30,12 +30,13 @@
       "name": "Toronto 3D Index",
       "name_fr": "Index 3D de Toronto",
       "city": "Toronto",
-      "entry_count": 84,
+      "entry_count": 98,
       "api_url": "https://deep.eyeeh.ca/v1/collections/toronto-3d.json"
     }
   ],
   "active_dimensions": [
     "3d-spatial",
+    "arts-culture-media",
     "civic-transit",
     "culture-community",
     "digital-infra-energy",
@@ -43,7 +44,9 @@
     "geospatial-maps",
     "government-open-data",
     "heritage-archives",
-    "legal-registries-funding"
+    "indigenous-language-civic",
+    "legal-registries-funding",
+    "science-health-education"
   ],
   "entries": [
     {
@@ -151,6 +154,49 @@
       "dimension": "environment-climate"
     },
     {
+      "id": "aga-khan-museum-collections",
+      "name": "Aga Khan Museum Online Collection",
+      "category": "provincial-civic-museums",
+      "jurisdiction": "ON",
+      "city": "Toronto",
+      "entry_type": [
+        "museum-archive",
+        "platform"
+      ],
+      "url": "https://collections.agakhanmuseum.org/collection/index.html",
+      "summary": "Searchable permanent collection database of the Aga Khan Museum in Toronto presenting Islamic arts, manuscripts, ceramics, textiles, and cultural heritage objects spanning over a millennium.",
+      "creators": [
+        "Aga Khan Museum"
+      ],
+      "coverage": {
+        "scope": "municipal-local"
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "aga-khan",
+        "museum",
+        "toronto",
+        "islamic-art",
+        "ontario"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "Verified HTTP 200 via direct GET check; title Aga Khan Museum."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "col-culture-libraries",
+        "added_date": "2026-12-28"
+      },
+      "collection": "canada-culture-archives",
+      "collection_name": "Canadian Culture, Museums, Libraries & Open Media",
+      "category_name": "Provincial, Regional & Civic Museums",
+      "dimension": "arts-culture-media"
+    },
+    {
       "id": "sector-reg-agco-on",
       "name": "AGCO Alcohol, Gaming & Cannabis Public Search",
       "category": "sector-regulatory-registers",
@@ -239,6 +285,137 @@
       "dimension": "3d-spatial"
     },
     {
+      "id": "archeion-ontario-archives",
+      "name": "Archeion (Ontario Archival Information Network)",
+      "category": "encyclopedias-biography",
+      "jurisdiction": "ON",
+      "entry_type": [
+        "platform",
+        "archive",
+        "museum-archive"
+      ],
+      "url": "https://www.archeion.ca/",
+      "summary": "Centralized province-wide discovery portal aggregating archival descriptions, fonds, photographs, and institutional profiles from museums and archives across Ontario.",
+      "creators": [
+        "Archives Association of Ontario"
+      ],
+      "coverage": {
+        "scope": "provincial-regional"
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "archives",
+        "ontario",
+        "discovery",
+        "heritage",
+        "catalog"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "Verified HTTP 200 via direct GET check; title Welcome - Archeion."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "col-culture-libraries",
+        "added_date": "2026-12-28"
+      },
+      "collection": "canada-culture-archives",
+      "collection_name": "Canadian Culture, Museums, Libraries & Open Media",
+      "city": "",
+      "category_name": "Encyclopedias, History & Biographical Reference",
+      "dimension": "arts-culture-media"
+    },
+    {
+      "id": "archives-of-ontario",
+      "name": "Archives of Ontario",
+      "category": "digital-libraries-books",
+      "jurisdiction": "ON",
+      "entry_type": [
+        "archive",
+        "museum-archive",
+        "platform"
+      ],
+      "url": "https://www.archives.gov.on.ca/",
+      "summary": "Official provincial archives of Ontario preserving government records, historical photographs, maps, genealogical indexes, visual art, and digitized online exhibits.",
+      "creators": [
+        "Government of Ontario"
+      ],
+      "coverage": {
+        "scope": "provincial-regional"
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "archives",
+        "ontario",
+        "government-records",
+        "genealogy",
+        "history"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "search-snippet",
+        "confidence": "medium",
+        "notes": "Official HTTPS URL confirmed via web search; automated requests redirect (302) to a Radware bot-challenge page (validate.perfdrive.com)."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "col-culture-libraries",
+        "added_date": "2026-12-28"
+      },
+      "collection": "canada-culture-archives",
+      "collection_name": "Canadian Culture, Museums, Libraries & Open Media",
+      "city": "",
+      "category_name": "Digital Libraries, Open Books & Archival Repositories",
+      "dimension": "arts-culture-media"
+    },
+    {
+      "id": "art-gallery-of-ontario-collection",
+      "name": "Art Gallery of Ontario (AGO) Collection",
+      "category": "provincial-civic-museums",
+      "jurisdiction": "ON",
+      "city": "Toronto",
+      "entry_type": [
+        "museum-archive",
+        "platform"
+      ],
+      "url": "https://ago.ca/collection",
+      "summary": "Online collection overview for the Art Gallery of Ontario in Toronto, featuring Canadian historical art, Indigenous works, European masters, photography, and contemporary art.",
+      "creators": [
+        "Art Gallery of Ontario"
+      ],
+      "coverage": {
+        "scope": "provincial-regional"
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "ago",
+        "art",
+        "gallery",
+        "toronto",
+        "ontario"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "search-snippet",
+        "confidence": "medium",
+        "notes": "Official HTTPS URL confirmed via web search; automated HTTP requests receive WAF 403."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "col-culture-libraries",
+        "added_date": "2026-12-28"
+      },
+      "collection": "canada-culture-archives",
+      "collection_name": "Canadian Culture, Museums, Libraries & Open Media",
+      "category_name": "Provincial, Regional & Civic Museums",
+      "dimension": "arts-culture-media"
+    },
+    {
       "id": "slop-cities-index",
       "name": "Awesome Slop Cities (Interactive World Map incl. Toronto)",
       "category": "interactive-web-maps",
@@ -284,6 +461,55 @@
       "city": "Toronto",
       "category_name": "Interactive 3D Web Maps & Viewers",
       "dimension": "3d-spatial"
+    },
+    {
+      "id": "brampton-geohub",
+      "name": "Brampton GeoHub",
+      "category": "provincial-regional-gis",
+      "city": "Brampton",
+      "entry_type": [
+        "open-data-portal",
+        "web-app"
+      ],
+      "url": "https://geohub.brampton.ca/",
+      "summary": "Official ArcGIS Hub geospatial portal for the City of Brampton offering downloadable municipal GIS datasets, zoning maps, transit schedules, StoryMaps, and interactive dashboards.",
+      "creators": [
+        "City of Brampton"
+      ],
+      "coverage": {
+        "scope": "ontario-provincial"
+      },
+      "access": "free-open",
+      "status": "active",
+      "formats": [
+        "GeoJSON",
+        "Shapefile",
+        "CSV",
+        "Esri REST"
+      ],
+      "tags": [
+        "brampton",
+        "peel-region",
+        "geohub",
+        "open-data",
+        "gis"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "Verified HTTP 200 on geohub.brampton.ca."
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "enrich-central-on-qc",
+        "added_date": "2026-12-28"
+      },
+      "collection": "ontario-ottawa-3d",
+      "collection_name": "Ottawa-Gatineau & Regional Ontario 3D Index",
+      "jurisdiction": "ON",
+      "category_name": "Regional Ontario Imagery & Open GIS (Outside Toronto)",
+      "dimension": "geospatial-maps"
     },
     {
       "id": "bte-canada-toronto",
@@ -432,6 +658,54 @@
       "dimension": "3d-spatial"
     },
     {
+      "id": "curve-carleton",
+      "name": "Carleton University Institutional Repository (CURVE)",
+      "category": "institutional-repositories",
+      "jurisdiction": "ON",
+      "city": "Ottawa",
+      "entry_type": [
+        "archive",
+        "platform",
+        "research-paper"
+      ],
+      "url": "https://carleton.scholaris.ca/home",
+      "summary": "Carleton University open-access institutional repository hosted on Scholaris collecting graduate theses, dissertations, faculty papers, and research publications.",
+      "creators": [
+        "Carleton University Library"
+      ],
+      "coverage": {
+        "scope": "university-repository"
+      },
+      "access": "free-open",
+      "status": "active",
+      "tech_stack": [
+        "DSpace",
+        "Scholaris"
+      ],
+      "tags": [
+        "repository",
+        "open-access",
+        "carleton",
+        "ontario",
+        "theses"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "Verified HTTP 200 via direct urllib GET check; legacy curve.carleton.ca redirects here."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "col-education-oer",
+        "added_date": "2026-12-28"
+      },
+      "collection": "canada-open-education",
+      "collection_name": "Canada Open Education, Publishing & Repositories",
+      "category_name": "Canadian University Institutional Repositories",
+      "dimension": "science-health-education"
+    },
+    {
       "id": "cities-skylines-toronto-collection",
       "name": "Cities: Skylines — Toronto Workshop Collection",
       "category": "games-virtual-worlds",
@@ -556,6 +830,159 @@
       "dimension": "3d-spatial"
     },
     {
+      "id": "barrie-open-data",
+      "name": "City of Barrie Open Data Portal",
+      "category": "provincial-regional-gis",
+      "city": "Barrie",
+      "entry_type": [
+        "open-data-portal",
+        "dataset"
+      ],
+      "url": "https://opendata.barrie.ca/",
+      "summary": "Official open data portal for the City of Barrie providing downloadable vector and raster GIS datasets covering wards, zoning, transit, parcels, and Lake Simcoe shoreline features.",
+      "creators": [
+        "City of Barrie"
+      ],
+      "coverage": {
+        "scope": "ontario-provincial"
+      },
+      "access": "free-open",
+      "status": "active",
+      "formats": [
+        "GeoJSON",
+        "Shapefile",
+        "CSV",
+        "Esri REST"
+      ],
+      "tags": [
+        "barrie",
+        "simcoe-county",
+        "open-data",
+        "gis",
+        "municipal"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "Verified HTTP 200 on opendata.barrie.ca."
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "enrich-central-on-qc",
+        "added_date": "2026-12-28"
+      },
+      "collection": "ontario-ottawa-3d",
+      "collection_name": "Ottawa-Gatineau & Regional Ontario 3D Index",
+      "jurisdiction": "ON",
+      "category_name": "Regional Ontario Imagery & Open GIS (Outside Toronto)",
+      "dimension": "geospatial-maps"
+    },
+    {
+      "id": "greater-sudbury-open-data",
+      "name": "City of Greater Sudbury Open Data",
+      "category": "provincial-regional-gis",
+      "city": "Greater Sudbury",
+      "entry_type": [
+        "open-data-portal",
+        "dataset"
+      ],
+      "url": "https://opendata.greatersudbury.ca/",
+      "summary": "Official open data portal for the City of Greater Sudbury distributing Northern Ontario spatial datasets including zoning, land use, parcel boundaries, survey control, and municipal assets.",
+      "creators": [
+        "City of Greater Sudbury"
+      ],
+      "coverage": {
+        "scope": "ontario-provincial"
+      },
+      "access": "free-open",
+      "status": "active",
+      "formats": [
+        "GeoJSON",
+        "Shapefile",
+        "CSV",
+        "Esri REST"
+      ],
+      "tags": [
+        "sudbury",
+        "northern-ontario",
+        "open-data",
+        "gis",
+        "municipal"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "Verified HTTP 200 on opendata.greatersudbury.ca."
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "enrich-central-on-qc",
+        "added_date": "2026-12-28"
+      },
+      "collection": "ontario-ottawa-3d",
+      "collection_name": "Ottawa-Gatineau & Regional Ontario 3D Index",
+      "jurisdiction": "ON",
+      "category_name": "Regional Ontario Imagery & Open GIS (Outside Toronto)",
+      "dimension": "geospatial-maps"
+    },
+    {
+      "id": "guelph-geodatahub",
+      "name": "City of Guelph Maps & GeoDataHub",
+      "category": "provincial-regional-gis",
+      "city": "Guelph",
+      "entry_type": [
+        "open-data-portal",
+        "web-app"
+      ],
+      "url": "https://guelph.ca/living/getting-around/mapping/",
+      "related_urls": [
+        {
+          "label": "Guelph ArcGIS Online Portal",
+          "url": "https://guelph.maps.arcgis.com/home/index.html"
+        }
+      ],
+      "summary": "Official mapping hub for the City of Guelph linking to its ArcGIS-powered GeoDataHub with downloadable property lines, contours, zoning, parks, trees, and aerial imagery.",
+      "creators": [
+        "City of Guelph"
+      ],
+      "coverage": {
+        "scope": "waterloo-region"
+      },
+      "access": "free-open",
+      "status": "active",
+      "formats": [
+        "GeoJSON",
+        "Shapefile",
+        "CSV",
+        "Esri REST"
+      ],
+      "tags": [
+        "guelph",
+        "open-data",
+        "arcgis",
+        "gis",
+        "maps"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "Verified HTTP 200 on guelph.ca/living/getting-around/mapping/ and guelph.maps.arcgis.com."
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "enrich-central-on-qc",
+        "added_date": "2026-12-28"
+      },
+      "collection": "ontario-ottawa-3d",
+      "collection_name": "Ottawa-Gatineau & Regional Ontario 3D Index",
+      "jurisdiction": "ON",
+      "category_name": "Regional Ontario Imagery & Open GIS (Outside Toronto)",
+      "dimension": "geospatial-maps"
+    },
+    {
       "id": "kitchener-downtown-3d-model",
       "name": "City of Kitchener - Downtown 3D Conceptual Models (SketchUp)",
       "category": "digital-twins-viewers",
@@ -659,6 +1086,61 @@
       "provenance": {
         "discovered_via": "open-data-portal",
         "added_by": "col-national-on",
+        "added_date": "2026-12-28"
+      },
+      "collection": "ontario-ottawa-3d",
+      "collection_name": "Ottawa-Gatineau & Regional Ontario 3D Index",
+      "jurisdiction": "ON",
+      "category_name": "Regional Ontario Imagery & Open GIS (Outside Toronto)",
+      "dimension": "geospatial-maps"
+    },
+    {
+      "id": "markham-open-data",
+      "name": "City of Markham Open Data Portal",
+      "category": "provincial-regional-gis",
+      "city": "Markham",
+      "entry_type": [
+        "open-data-portal",
+        "dataset"
+      ],
+      "url": "https://data-markham.opendata.arcgis.com/",
+      "related_urls": [
+        {
+          "label": "York Region Open Data Hub",
+          "url": "https://york-region-york.hub.arcgis.com/"
+        }
+      ],
+      "summary": "Official ArcGIS Hub open data portal for the City of Markham publishing civic addresses, single-line road networks, heritage conservation districts, parks, and survey control benchmarks.",
+      "creators": [
+        "City of Markham"
+      ],
+      "coverage": {
+        "scope": "ontario-provincial"
+      },
+      "access": "free-open",
+      "status": "active",
+      "formats": [
+        "GeoJSON",
+        "Shapefile",
+        "CSV",
+        "Esri REST"
+      ],
+      "tags": [
+        "markham",
+        "york-region",
+        "open-data",
+        "arcgis",
+        "gis"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "Verified HTTP 200 on data-markham.opendata.arcgis.com."
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "enrich-central-on-qc",
         "added_date": "2026-12-28"
       },
       "collection": "ontario-ottawa-3d",
@@ -807,6 +1289,104 @@
       "dimension": "3d-spatial"
     },
     {
+      "id": "peterborough-gis-open-data",
+      "name": "City of Peterborough GIS Open Data",
+      "category": "provincial-regional-gis",
+      "city": "Peterborough",
+      "entry_type": [
+        "open-data-portal",
+        "dataset"
+      ],
+      "url": "https://data-ptbo.opendata.arcgis.com/",
+      "summary": "Official ArcGIS Hub open data portal for the City of Peterborough publishing address points, property fabric lines, neighbourhood demographics, and municipal GIS layers.",
+      "creators": [
+        "City of Peterborough"
+      ],
+      "coverage": {
+        "scope": "ontario-provincial"
+      },
+      "access": "free-open",
+      "status": "active",
+      "formats": [
+        "Shapefile",
+        "GeoJSON",
+        "KML",
+        "CSV"
+      ],
+      "tags": [
+        "peterborough",
+        "open-data",
+        "arcgis",
+        "gis",
+        "municipal"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "Verified HTTP 200 on data-ptbo.opendata.arcgis.com."
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "enrich-central-on-qc",
+        "added_date": "2026-12-28"
+      },
+      "collection": "ontario-ottawa-3d",
+      "collection_name": "Ottawa-Gatineau & Regional Ontario 3D Index",
+      "jurisdiction": "ON",
+      "category_name": "Regional Ontario Imagery & Open GIS (Outside Toronto)",
+      "dimension": "geospatial-maps"
+    },
+    {
+      "id": "thunder-bay-open-data",
+      "name": "City of Thunder Bay Open Data Hub",
+      "category": "provincial-regional-gis",
+      "city": "Thunder Bay",
+      "entry_type": [
+        "open-data-portal",
+        "dataset"
+      ],
+      "url": "https://open-data-city-of-thunder-bay-thunderbay.hub.arcgis.com/",
+      "summary": "Official ArcGIS Hub open data portal for the City of Thunder Bay serving municipal geospatial features, zoning, infrastructure, and Lake Superior regional planning datasets.",
+      "creators": [
+        "City of Thunder Bay"
+      ],
+      "coverage": {
+        "scope": "ontario-provincial"
+      },
+      "access": "free-open",
+      "status": "active",
+      "formats": [
+        "GeoJSON",
+        "Shapefile",
+        "CSV",
+        "Esri REST"
+      ],
+      "tags": [
+        "thunder-bay",
+        "northern-ontario",
+        "open-data",
+        "arcgis",
+        "gis"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "Verified HTTP 200 on open-data-city-of-thunder-bay-thunderbay.hub.arcgis.com."
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "enrich-central-on-qc",
+        "added_date": "2026-12-28"
+      },
+      "collection": "ontario-ottawa-3d",
+      "collection_name": "Ottawa-Gatineau & Regional Ontario 3D Index",
+      "jurisdiction": "ON",
+      "category_name": "Regional Ontario Imagery & Open GIS (Outside Toronto)",
+      "dimension": "geospatial-maps"
+    },
+    {
       "id": "city-of-toronto-3d-massing",
       "name": "City of Toronto 3D Massing",
       "category": "official-open-data",
@@ -862,6 +1442,103 @@
       "dimension": "geospatial-maps"
     },
     {
+      "id": "toronto-heritage-register",
+      "name": "City of Toronto Heritage Register",
+      "category": "historical-temporal",
+      "entry_type": [
+        "dataset",
+        "registry"
+      ],
+      "url": "https://open.toronto.ca/dataset/heritage-register/",
+      "related_urls": [
+        {
+          "label": "City of Toronto Archives",
+          "url": "https://www.toronto.ca/city-government/accountability-operations-customer-service/access-city-information-or-records/city-of-toronto-archives/"
+        }
+      ],
+      "summary": "Authoritative City of Toronto open dataset documenting designated and listed cultural heritage properties under the Ontario Heritage Act across all Toronto districts.",
+      "creators": [
+        "City of Toronto — Heritage Planning"
+      ],
+      "coverage": {
+        "scope": "city-of-toronto"
+      },
+      "access": "free-open",
+      "status": "active",
+      "formats": [
+        "GeoJSON",
+        "CSV",
+        "Shapefile"
+      ],
+      "tags": [
+        "heritage",
+        "ontario-heritage-act",
+        "architecture",
+        "open-data",
+        "toronto"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "Verified HTTP 200 on open.toronto.ca/dataset/heritage-register/ and City of Toronto Archives page."
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "enrich-central-on-qc",
+        "added_date": "2026-12-28"
+      },
+      "collection": "toronto-3d",
+      "collection_name": "Toronto 3D Index",
+      "jurisdiction": "ON",
+      "city": "Toronto",
+      "category_name": "Historical & Time-Lapse 3D Models",
+      "dimension": "heritage-archives"
+    },
+    {
+      "id": "city-of-toronto-maps-hub",
+      "name": "City of Toronto Maps & Interactive Viewers",
+      "category": "interactive-web-maps",
+      "entry_type": [
+        "platform",
+        "web-app"
+      ],
+      "url": "https://www.toronto.ca/city-government/data-research-maps/maps/",
+      "summary": "Central directory of official City of Toronto interactive web maps covering zoning, cycling, parks, construction, development applications, and neighbourhood boundaries.",
+      "creators": [
+        "City of Toronto"
+      ],
+      "coverage": {
+        "scope": "city-of-toronto"
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "toronto",
+        "maps",
+        "zoning",
+        "gis",
+        "municipal"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "Verified HTTP 200 on toronto.ca/city-government/data-research-maps/maps/."
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "enrich-central-on-qc",
+        "added_date": "2026-12-28"
+      },
+      "collection": "toronto-3d",
+      "collection_name": "Toronto 3D Index",
+      "jurisdiction": "ON",
+      "city": "Toronto",
+      "category_name": "Interactive 3D Web Maps & Viewers",
+      "dimension": "3d-spatial"
+    },
+    {
       "id": "govdata-portal-muni-toronto",
       "name": "City of Toronto Open Data",
       "category": "provincial-territorial-portals",
@@ -915,6 +1592,49 @@
       "dimension": "government-open-data"
     },
     {
+      "id": "toronto-open-data-gallery",
+      "name": "City of Toronto Open Data Gallery",
+      "category": "interactive-web-maps",
+      "entry_type": [
+        "platform",
+        "web-app"
+      ],
+      "url": "https://open.toronto.ca/gallery/",
+      "summary": "Official City of Toronto Open Data showcase highlighting community-built interactive maps, 3D visualizations, transit explorers, and civic apps powered by municipal open datasets.",
+      "creators": [
+        "City of Toronto Open Data"
+      ],
+      "coverage": {
+        "scope": "city-of-toronto"
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "toronto",
+        "open-data",
+        "gallery",
+        "civic-tech",
+        "maps"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "Verified HTTP 200 on open.toronto.ca/gallery/."
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "enrich-central-on-qc",
+        "added_date": "2026-12-28"
+      },
+      "collection": "toronto-3d",
+      "collection_name": "Toronto 3D Index",
+      "jurisdiction": "ON",
+      "city": "Toronto",
+      "category_name": "Interactive 3D Web Maps & Viewers",
+      "dimension": "3d-spatial"
+    },
+    {
       "id": "city-of-toronto-web-map-services",
       "name": "City of Toronto Web Map Services (Hillshade & Orthoimagery)",
       "category": "official-open-data",
@@ -960,6 +1680,55 @@
       "jurisdiction": "ON",
       "city": "Toronto",
       "category_name": "Official & Open Geospatial Data",
+      "dimension": "geospatial-maps"
+    },
+    {
+      "id": "vaughan-open-data",
+      "name": "City of Vaughan Open Data Hub",
+      "category": "provincial-regional-gis",
+      "city": "Vaughan",
+      "entry_type": [
+        "open-data-portal",
+        "dataset"
+      ],
+      "url": "https://data-vaughan.opendata.arcgis.com/",
+      "summary": "ArcGIS Hub open data catalogue for the City of Vaughan providing municipal boundaries, parcel fabric, road networks, planning layers, and infrastructure datasets in York Region.",
+      "creators": [
+        "City of Vaughan"
+      ],
+      "coverage": {
+        "scope": "ontario-provincial"
+      },
+      "access": "free-open",
+      "status": "active",
+      "formats": [
+        "GeoJSON",
+        "Shapefile",
+        "CSV",
+        "Esri REST"
+      ],
+      "tags": [
+        "vaughan",
+        "york-region",
+        "open-data",
+        "arcgis",
+        "gis"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "Verified HTTP 200 on data-vaughan.opendata.arcgis.com."
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "enrich-central-on-qc",
+        "added_date": "2026-12-28"
+      },
+      "collection": "ontario-ottawa-3d",
+      "collection_name": "Ottawa-Gatineau & Regional Ontario 3D Index",
+      "jurisdiction": "ON",
+      "category_name": "Regional Ontario Imagery & Open GIS (Outside Toronto)",
       "dimension": "geospatial-maps"
     },
     {
@@ -1014,6 +1783,200 @@
       "dimension": "geospatial-maps"
     },
     {
+      "id": "windsor-open-data",
+      "name": "City of Windsor Open Data Catalogue",
+      "category": "provincial-regional-gis",
+      "city": "Windsor",
+      "entry_type": [
+        "open-data-portal",
+        "dataset"
+      ],
+      "url": "https://opendata.citywindsor.ca/",
+      "summary": "Official open data catalogue for the City of Windsor publishing downloadable spatial layers for transit routes, trails, sewers, parcels, zoning, and border-city infrastructure.",
+      "creators": [
+        "City of Windsor"
+      ],
+      "coverage": {
+        "scope": "london-southwestern-on"
+      },
+      "access": "free-open",
+      "status": "active",
+      "formats": [
+        "CSV",
+        "Shapefile",
+        "GeoJSON",
+        "KML"
+      ],
+      "tags": [
+        "windsor",
+        "southwestern-ontario",
+        "open-data",
+        "gis",
+        "municipal"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "Verified HTTP 200 on opendata.citywindsor.ca."
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "enrich-central-on-qc",
+        "added_date": "2026-12-28"
+      },
+      "collection": "ontario-ottawa-3d",
+      "collection_name": "Ottawa-Gatineau & Regional Ontario 3D Index",
+      "jurisdiction": "ON",
+      "category_name": "Regional Ontario Imagery & Open GIS (Outside Toronto)",
+      "dimension": "geospatial-maps"
+    },
+    {
+      "id": "civictech-toronto",
+      "name": "Civic Tech Toronto (CivicTechTO)",
+      "category": "civic-tech-communities",
+      "jurisdiction": "ON",
+      "city": "Toronto",
+      "entry_type": [
+        "civic-tool",
+        "platform",
+        "source-code"
+      ],
+      "url": "https://civictech.ca/",
+      "repo_url": "https://github.com/CivicTechTO/civictech.ca",
+      "related_urls": [
+        {
+          "label": "CivicTechTO Projects Directory",
+          "url": "https://civictech.ca/projects/"
+        }
+      ],
+      "summary": "Weekly volunteer civic-technology hacknight community in Toronto connecting designers, developers, researchers, and residents to collaborate on open public-interest projects.",
+      "creators": [
+        "Civic Tech Toronto"
+      ],
+      "year_published": 2024,
+      "last_updated": "2026-12-27",
+      "coverage": {
+        "scope": "municipal"
+      },
+      "access": "free-open",
+      "status": "active",
+      "open_source": true,
+      "key_metrics": "GitHub stars: 1; forks: 7; primary language: HTML.",
+      "tags": [
+        "toronto",
+        "hacknight",
+        "civic-tech",
+        "community",
+        "ontario"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "Verified HTTP 200 on civictech.ca and /projects/; GitHub API checked for site repo."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "col-civic-open-source",
+        "added_date": "2026-12-28"
+      },
+      "collection": "canada-civic-tech-oss",
+      "collection_name": "Canadian Civic Tech, Open Government Tooling & Public Cybersecurity",
+      "category_name": "Civic Tech Communities & Democratic Transparency",
+      "dimension": "indigenous-language-civic"
+    },
+    {
+      "id": "civictechto-archives",
+      "name": "Civic Tech Toronto Open Archives",
+      "category": "open-gov-oss-tools",
+      "jurisdiction": "ON",
+      "city": "Toronto",
+      "entry_type": [
+        "archive",
+        "source-code"
+      ],
+      "url": "https://github.com/CivicTechTO/archives",
+      "summary": "Open archive documenting Civic Tech Toronto hacknights, presentations, civic projects, and community-authored supporting resources maintained by volunteers.",
+      "creators": [
+        "Civic Tech Toronto"
+      ],
+      "year_published": 2025,
+      "last_updated": "2026-12-13",
+      "coverage": {
+        "scope": "municipal"
+      },
+      "access": "free-open",
+      "status": "active",
+      "open_source": true,
+      "key_metrics": "GitHub stars: 6; forks: 6.",
+      "tags": [
+        "toronto",
+        "archive",
+        "civic-tech",
+        "ontario",
+        "community"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "github-api",
+        "confidence": "high",
+        "notes": "Verified repository via GitHub API."
+      },
+      "provenance": {
+        "discovered_via": "github",
+        "added_by": "col-civic-open-source",
+        "added_date": "2026-12-28"
+      },
+      "collection": "canada-civic-tech-oss",
+      "collection_name": "Canadian Civic Tech, Open Government Tooling & Public Cybersecurity",
+      "category_name": "Open-Source Civic, Statistical & Policy Repositories",
+      "dimension": "indigenous-language-civic"
+    },
+    {
+      "id": "civictech-wr",
+      "name": "Civic Tech Waterloo Region",
+      "category": "civic-tech-communities",
+      "jurisdiction": "ON",
+      "city": "Waterloo Region",
+      "entry_type": [
+        "civic-tool",
+        "platform"
+      ],
+      "url": "https://civictechwr.org/",
+      "summary": "Weekly civic-tech hacknight group serving Kitchener, Waterloo, Cambridge, and surrounding townships to advance open data, local transparency, and community software projects.",
+      "creators": [
+        "Civic Tech Waterloo Region"
+      ],
+      "coverage": {
+        "scope": "municipal"
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "waterloo",
+        "kitchener",
+        "hacknight",
+        "civic-tech",
+        "ontario"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "Verified HTTP 200 on civictechwr.org."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "col-civic-open-source",
+        "added_date": "2026-12-28"
+      },
+      "collection": "canada-civic-tech-oss",
+      "collection_name": "Canadian Civic Tech, Open Government Tooling & Public Cybersecurity",
+      "category_name": "Civic Tech Communities & Democratic Transparency",
+      "dimension": "indigenous-language-civic"
+    },
+    {
       "id": "sector-reg-cpso-register",
       "name": "CPSO Public Doctor & Practice Register",
       "category": "sector-regulatory-registers",
@@ -1052,6 +2015,55 @@
       "city": "",
       "category_name": "Sector Licensing & Entity Registers",
       "dimension": "legal-registries-funding"
+    },
+    {
+      "id": "credit-valley-conservation-hub",
+      "name": "Credit Valley Conservation Open Data Hub",
+      "category": "watershed-flood-models",
+      "city": "Mississauga",
+      "entry_type": [
+        "open-data-portal",
+        "dataset"
+      ],
+      "url": "https://cvc-camaps.opendata.arcgis.com/",
+      "summary": "ArcGIS Hub open data portal from Credit Valley Conservation distributing Credit River watershed boundaries, regulated hazard areas, natural heritage systems, and monitoring layers.",
+      "creators": [
+        "Credit Valley Conservation"
+      ],
+      "coverage": {
+        "scope": "ontario-provincial"
+      },
+      "access": "free-open",
+      "status": "active",
+      "formats": [
+        "GeoJSON",
+        "Shapefile",
+        "CSV",
+        "Esri REST"
+      ],
+      "tags": [
+        "cvc",
+        "watershed",
+        "floodplain",
+        "conservation",
+        "arcgis"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "Verified HTTP 200 on cvc-camaps.opendata.arcgis.com."
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "enrich-central-on-qc",
+        "added_date": "2026-12-28"
+      },
+      "collection": "ontario-ottawa-3d",
+      "collection_name": "Ottawa-Gatineau & Regional Ontario 3D Index",
+      "jurisdiction": "ON",
+      "category_name": "Conservation Authority & Flood Hazard Mapping",
+      "dimension": "environment-climate"
     },
     {
       "id": "thangs-toronto-detailed-stl",
@@ -1100,6 +2112,52 @@
       "city": "Toronto",
       "category_name": "Downloadable 3D Assets & Printable Models",
       "dimension": "3d-spatial"
+    },
+    {
+      "id": "tpl-digital-archive-ontario",
+      "name": "Digital Archive Ontario (Toronto Public Library)",
+      "category": "digital-libraries-books",
+      "jurisdiction": "ON",
+      "city": "Toronto",
+      "entry_type": [
+        "archive",
+        "platform",
+        "museum-archive"
+      ],
+      "url": "https://www.digitalarchiveontario.ca/",
+      "summary": "Toronto Public Library's free public digital archive providing worldwide access to digitized historical photographs, maps, postcards, posters, rare books, and manuscripts from Toronto and Ontario.",
+      "creators": [
+        "Toronto Public Library"
+      ],
+      "coverage": {
+        "scope": "provincial-regional"
+      },
+      "access": "free-open",
+      "status": "active",
+      "key_metrics": "Over 100,000 digitized historical items.",
+      "tags": [
+        "tpl",
+        "toronto",
+        "ontario",
+        "digital-archive",
+        "photographs"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "search-snippet",
+        "confidence": "medium",
+        "notes": "Official HTTPS URL confirmed via web search; automated HTTP requests receive WAF 403."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "col-culture-libraries",
+        "added_date": "2026-12-28"
+      },
+      "notes": "Formerly served at digitalarchive.tpl.ca (also WAF-protected).",
+      "collection": "canada-culture-archives",
+      "collection_name": "Canadian Culture, Museums, Libraries & Open Media",
+      "category_name": "Digital Libraries, Open Books & Archival Repositories",
+      "dimension": "arts-culture-media"
     },
     {
       "id": "tmu-beacon-digital-twins",
@@ -1195,6 +2253,108 @@
       "city": "Toronto",
       "category_name": "Interactive 3D Web Maps & Viewers",
       "dimension": "3d-spatial"
+    },
+    {
+      "id": "ecampusontario-h5p-studio",
+      "name": "eCampusOntario H5P Studio",
+      "category": "oer-open-textbooks",
+      "jurisdiction": "ON",
+      "entry_type": [
+        "platform",
+        "open-textbook",
+        "web-app"
+      ],
+      "url": "https://h5pstudio.ecampusontario.ca/",
+      "summary": "Shared catalogue of reusable interactive H5P learning objects created by Ontario post-secondary educators for embedding into courses and open textbooks.",
+      "creators": [
+        "eCampusOntario"
+      ],
+      "coverage": {
+        "scope": "provincial-oer"
+      },
+      "access": "free-open",
+      "status": "active",
+      "tech_stack": [
+        "H5P"
+      ],
+      "tags": [
+        "oer",
+        "h5p",
+        "interactive-learning",
+        "ontario",
+        "ecampusontario"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "Verified HTTP 200 via direct urllib GET check."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "col-education-oer",
+        "added_date": "2026-12-28"
+      },
+      "collection": "canada-open-education",
+      "collection_name": "Canada Open Education, Publishing & Repositories",
+      "city": "",
+      "category_name": "Open Educational Resources & Open Textbooks",
+      "dimension": "science-health-education"
+    },
+    {
+      "id": "ecampusontario-open-library",
+      "name": "eCampusOntario Open Library",
+      "category": "oer-open-textbooks",
+      "jurisdiction": "ON",
+      "entry_type": [
+        "open-textbook",
+        "platform",
+        "archive"
+      ],
+      "url": "https://openlibrary.ecampusontario.ca/",
+      "related_urls": [
+        {
+          "label": "eCampusOntario Pressbooks Publishing Platform",
+          "url": "https://ecampusontario.pressbooks.pub/"
+        }
+      ],
+      "summary": "Ontario bilingual repository and discovery portal for free, openly licensed textbooks, interactive modules, and adaptable course materials supporting Ontario colleges and universities.",
+      "creators": [
+        "eCampusOntario"
+      ],
+      "coverage": {
+        "scope": "provincial-oer"
+      },
+      "access": "free-open",
+      "status": "active",
+      "license": "Creative Commons (varies by resource) or public domain",
+      "tech_stack": [
+        "Pressbooks"
+      ],
+      "key_metrics": "Over 1,900 free, adaptable educational resources listed in the library.",
+      "tags": [
+        "oer",
+        "open-textbooks",
+        "ontario",
+        "ecampusontario",
+        "bilingual"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "Verified HTTP 200 via direct urllib GET check."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "col-education-oer",
+        "added_date": "2026-12-28"
+      },
+      "collection": "canada-open-education",
+      "collection_name": "Canada Open Education, Publishing & Repositories",
+      "city": "",
+      "category_name": "Open Educational Resources & Open Textbooks",
+      "dimension": "science-health-education"
     },
     {
       "id": "ecopia-ai-toronto-hd-map",
@@ -1562,6 +2722,53 @@
       "dimension": "legal-registries-funding"
     },
     {
+      "id": "ontario-fao",
+      "name": "Financial Accountability Office of Ontario (FAO)",
+      "category": "ip-fiscal-infrastructure",
+      "jurisdiction": "ON",
+      "entry_type": [
+        "archive",
+        "document"
+      ],
+      "url": "https://fao-on.org/en/",
+      "summary": "Independent legislative office providing the Legislative Assembly of Ontario with non-partisan economic and financial analysis, provincial budget reviews, ministry spending reports, and housing and infrastructure assessments.",
+      "creators": [
+        "Financial Accountability Office of Ontario"
+      ],
+      "coverage": {
+        "scope": "provincial-territorial"
+      },
+      "access": "free-open",
+      "status": "active",
+      "formats": [
+        "HTML",
+        "PDF",
+        "XLSX"
+      ],
+      "tags": [
+        "ontario",
+        "fiscal",
+        "budget",
+        "oversight",
+        "economy"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "col-economy-housing",
+        "added_date": "2026-12-28"
+      },
+      "collection": "canada-economy-housing",
+      "collection_name": "Canadian Economy, Housing, Energy & Trade Open Data",
+      "city": "",
+      "category_name": "Intellectual Property & Fiscal Oversight",
+      "dimension": "government-open-data"
+    },
+    {
       "id": "flowto-nvidia-digital-twin",
       "name": "FlowTO (On-Device Traffic & Transit Digital Twin of Toronto)",
       "category": "digital-twins",
@@ -1922,6 +3129,55 @@
       "dimension": "culture-community"
     },
     {
+      "id": "heritage-toronto-portal",
+      "name": "Heritage Toronto",
+      "category": "historical-temporal",
+      "entry_type": [
+        "museum-archive",
+        "platform"
+      ],
+      "url": "https://www.heritagetoronto.org/",
+      "related_urls": [
+        {
+          "label": "Architectural Conservancy Ontario",
+          "url": "https://acontario.ca/"
+        }
+      ],
+      "summary": "Public heritage charity portal documenting Toronto’s architectural history, commemorative plaques, neighbourhood walking tours, and cultural storytelling initiatives.",
+      "creators": [
+        "Heritage Toronto"
+      ],
+      "coverage": {
+        "scope": "city-of-toronto"
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "heritage",
+        "toronto",
+        "plaques",
+        "architecture",
+        "history"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "Verified HTTP 200 on heritagetoronto.org and acontario.ca."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "enrich-central-on-qc",
+        "added_date": "2026-12-28"
+      },
+      "collection": "toronto-3d",
+      "collection_name": "Toronto 3D Index",
+      "jurisdiction": "ON",
+      "city": "Toronto",
+      "category_name": "Historical & Time-Lapse 3D Models",
+      "dimension": "heritage-archives"
+    },
+    {
       "id": "icity-3d-geovisualization",
       "name": "iCity: 3D Geovisualization for Toronto's Digital Future",
       "category": "digital-twins",
@@ -2011,6 +3267,51 @@
       "city": "",
       "category_name": "Power Grids, Satellites & Spectrum Policy",
       "dimension": "digital-infra-energy"
+    },
+    {
+      "id": "ia-toronto-public-collection",
+      "name": "Internet Archive — Toronto Digitization Collection",
+      "category": "digital-libraries-books",
+      "jurisdiction": "ON",
+      "city": "Toronto",
+      "entry_type": [
+        "archive",
+        "dataset",
+        "document"
+      ],
+      "url": "https://archive.org/details/toronto",
+      "summary": "Large open-access Internet Archive collection of historical books, city directories, civic publications, and Canadiana digitized by Toronto-area research libraries.",
+      "creators": [
+        "Internet Archive",
+        "Toronto Partner Libraries"
+      ],
+      "coverage": {
+        "scope": "municipal-local"
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "internet-archive",
+        "toronto",
+        "books",
+        "digitized",
+        "public-domain"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "Verified HTTP 200 via direct GET check on archive.org/details/toronto."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "col-culture-libraries",
+        "added_date": "2026-12-28"
+      },
+      "collection": "canada-culture-archives",
+      "collection_name": "Canadian Culture, Museums, Libraries & Open Media",
+      "category_name": "Digital Libraries, Open Books & Archival Repositories",
+      "dimension": "arts-culture-media"
     },
     {
       "id": "funding-on-invest-ontario",
@@ -2235,6 +3536,55 @@
       "dimension": "3d-spatial"
     },
     {
+      "id": "kitchener-geohub",
+      "name": "Kitchener GeoHub",
+      "category": "digital-twins-viewers",
+      "city": "Kitchener",
+      "entry_type": [
+        "open-data-portal",
+        "web-app"
+      ],
+      "url": "https://open-kitchenergis.opendata.arcgis.com/",
+      "summary": "Official ArcGIS Hub geospatial portal for the City of Kitchener uniting downloadable municipal GIS datasets, zoning viewers, infrastructure maps, and civic planning apps.",
+      "creators": [
+        "City of Kitchener"
+      ],
+      "coverage": {
+        "scope": "waterloo-region"
+      },
+      "access": "free-open",
+      "status": "active",
+      "formats": [
+        "GeoJSON",
+        "Shapefile",
+        "CSV",
+        "Esri REST"
+      ],
+      "tags": [
+        "kitchener",
+        "waterloo-region",
+        "geohub",
+        "arcgis",
+        "gis"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "Verified HTTP 200 on open-kitchenergis.opendata.arcgis.com."
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "enrich-central-on-qc",
+        "added_date": "2026-12-28"
+      },
+      "collection": "ontario-ottawa-3d",
+      "collection_name": "Ottawa-Gatineau & Regional Ontario 3D Index",
+      "jurisdiction": "ON",
+      "category_name": "Digital Twins, 3D Viewers & Conceptual Models",
+      "dimension": "3d-spatial"
+    },
+    {
       "id": "flybits-living-digital-twin",
       "name": "Living Digital Twin of Toronto (Flybits)",
       "category": "digital-twins",
@@ -2284,6 +3634,53 @@
       "city": "Toronto",
       "category_name": "Digital Twins & Real-Time City Dashboards",
       "dimension": "3d-spatial"
+    },
+    {
+      "id": "macsphere-mcmaster",
+      "name": "MacSphere (McMaster University)",
+      "category": "institutional-repositories",
+      "jurisdiction": "ON",
+      "city": "Hamilton",
+      "entry_type": [
+        "archive",
+        "platform",
+        "research-paper"
+      ],
+      "url": "https://macsphere.mcmaster.ca/",
+      "summary": "McMaster University open-access institutional repository archiving scholarly articles, working papers, technical reports, theses, and dissertations.",
+      "creators": [
+        "McMaster University Library"
+      ],
+      "coverage": {
+        "scope": "university-repository"
+      },
+      "access": "free-open",
+      "status": "active",
+      "tech_stack": [
+        "DSpace"
+      ],
+      "tags": [
+        "repository",
+        "open-access",
+        "mcmaster",
+        "ontario",
+        "theses"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "Verified HTTP 200 via direct urllib GET check."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "col-education-oer",
+        "added_date": "2026-12-28"
+      },
+      "collection": "canada-open-education",
+      "collection_name": "Canada Open Education, Publishing & Repositories",
+      "category_name": "Canadian University Institutional Repositories",
+      "dimension": "science-health-education"
     },
     {
       "id": "eglinton-crosstown-massing-change",
@@ -2449,6 +3846,154 @@
       "dimension": "environment-climate"
     },
     {
+      "id": "mcmichael-canadian-art-collection",
+      "name": "McMichael Canadian Art Collection",
+      "category": "provincial-civic-museums",
+      "jurisdiction": "ON",
+      "city": "Kleinburg",
+      "entry_type": [
+        "museum-archive",
+        "platform"
+      ],
+      "url": "https://mcmichael.com/",
+      "summary": "Major public gallery in Kleinburg dedicated exclusively to Canadian art, including the Group of Seven, Tom Thomson, Indigenous artists, and contemporary Canadian creators.",
+      "creators": [
+        "McMichael Canadian Art Collection"
+      ],
+      "coverage": {
+        "scope": "provincial-regional"
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "mcmichael",
+        "group-of-seven",
+        "art",
+        "ontario",
+        "gallery"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "Verified HTTP 200 via direct GET check; title Home to the Art of Canada | McMichael Canadian Art Collection."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "col-culture-libraries",
+        "added_date": "2026-12-28"
+      },
+      "collection": "canada-culture-archives",
+      "collection_name": "Canadian Culture, Museums, Libraries & Open Media",
+      "category_name": "Provincial, Regional & Civic Museums",
+      "dimension": "arts-culture-media"
+    },
+    {
+      "id": "ttc-merged-gtfs-open-data",
+      "name": "Merged GTFS — TTC Routes and Schedules",
+      "category": "underground-indoor-transit",
+      "entry_type": [
+        "dataset",
+        "telemetry-feed"
+      ],
+      "url": "https://open.toronto.ca/dataset/merged-gtfs-ttc-routes-and-schedules/",
+      "summary": "Official City of Toronto Open Data dataset bundling merged GTFS route definitions, stop coordinates, shapes, and schedules across TTC subway, streetcar, and bus services.",
+      "creators": [
+        "Toronto Transit Commission",
+        "City of Toronto"
+      ],
+      "coverage": {
+        "scope": "city-of-toronto"
+      },
+      "access": "free-open",
+      "status": "active",
+      "formats": [
+        "GTFS",
+        "CSV"
+      ],
+      "tags": [
+        "ttc",
+        "gtfs",
+        "transit",
+        "subway",
+        "streetcar"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "Verified HTTP 200 on open.toronto.ca/dataset/merged-gtfs-ttc-routes-and-schedules/."
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "enrich-central-on-qc",
+        "added_date": "2026-12-28"
+      },
+      "collection": "toronto-3d",
+      "collection_name": "Toronto 3D Index",
+      "jurisdiction": "ON",
+      "city": "Toronto",
+      "category_name": "Underground, PATH, Transit & Indoor 3D",
+      "dimension": "civic-transit"
+    },
+    {
+      "id": "metrolinx-go-transit-open-data",
+      "name": "Metrolinx / GO Transit Open Data & GTFS",
+      "category": "public-transit-gtfs",
+      "jurisdiction": "ON",
+      "entry_type": [
+        "open-data-portal",
+        "dataset"
+      ],
+      "url": "https://www.metrolinx.com/en/about-us/open-data",
+      "related_urls": [
+        {
+          "label": "GO Transit Software Developers",
+          "url": "https://www.gotransit.com/en/partner-with-us/software-developers"
+        }
+      ],
+      "summary": "Official Metrolinx open data portal and GO Transit developer hub providing regularly updated static GTFS feeds for GO Transit and UP Express alongside network shapefiles and API registration.",
+      "creators": [
+        "Metrolinx",
+        "GO Transit"
+      ],
+      "coverage": {
+        "scope": "regional-corridor",
+        "area_notes": "Greater Golden Horseshoe, Ontario"
+      },
+      "access": "free-open",
+      "status": "active",
+      "formats": [
+        "GTFS",
+        "GTFS-RT",
+        "SHP",
+        "REST API"
+      ],
+      "tags": [
+        "go-transit",
+        "metrolinx",
+        "gtfs",
+        "ontario",
+        "up-express"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "Both primary and related developer URLs returned HTTP 200 OK."
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "col-transit",
+        "added_date": "2026-12-28"
+      },
+      "collection": "canada-transit-mobility",
+      "collection_name": "Canadian Transit, Aviation, Marine, Rail & 511 Mobility",
+      "city": "",
+      "category_name": "Public Transit, Rail & GTFS Feeds",
+      "dimension": "civic-transit"
+    },
+    {
       "id": "building-toronto-minecraft",
       "name": "Minecraft Building Toronto Project (BuildingTO.ca)",
       "category": "games-virtual-worlds",
@@ -2566,6 +4111,61 @@
       "dimension": "3d-spatial"
     },
     {
+      "id": "mississauga-open-data",
+      "name": "Mississauga Open Data Hub",
+      "category": "provincial-regional-gis",
+      "city": "Mississauga",
+      "entry_type": [
+        "open-data-portal",
+        "dataset"
+      ],
+      "url": "https://data.mississauga.ca/",
+      "related_urls": [
+        {
+          "label": "Mississauga ArcGIS Online Portal",
+          "url": "https://mississauga.maps.arcgis.com/home/index.html"
+        }
+      ],
+      "summary": "Official ArcGIS Hub open data portal for the City of Mississauga publishing LOD2 3D building massing tiles, LiDAR-derived contours, parcels, transit, and municipal GIS layers.",
+      "creators": [
+        "City of Mississauga"
+      ],
+      "coverage": {
+        "scope": "ontario-provincial"
+      },
+      "access": "free-open",
+      "status": "active",
+      "formats": [
+        "GeoJSON",
+        "Shapefile",
+        "CSV",
+        "Esri REST"
+      ],
+      "tags": [
+        "mississauga",
+        "peel-region",
+        "open-data",
+        "3d-massing",
+        "gis"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "Verified HTTP 200 on data.mississauga.ca and mississauga.maps.arcgis.com."
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "enrich-central-on-qc",
+        "added_date": "2026-12-28"
+      },
+      "collection": "ontario-ottawa-3d",
+      "collection_name": "Ottawa-Gatineau & Regional Ontario 3D Index",
+      "jurisdiction": "ON",
+      "category_name": "Regional Ontario Imagery & Open GIS (Outside Toronto)",
+      "dimension": "geospatial-maps"
+    },
+    {
       "id": "msfs-gta-enhancement-pack",
       "name": "MSFS Greater Toronto Area Enhancement Pack",
       "category": "games-virtual-worlds",
@@ -2662,6 +4262,165 @@
       "dimension": "geospatial-maps"
     },
     {
+      "id": "burlington-navigate-geohub",
+      "name": "Navigate Burlington Open Data",
+      "category": "provincial-regional-gis",
+      "city": "Burlington",
+      "entry_type": [
+        "open-data-portal",
+        "web-app"
+      ],
+      "url": "https://navburl-burlington.opendata.arcgis.com/",
+      "related_urls": [
+        {
+          "label": "Burlington ArcGIS Online Portal",
+          "url": "https://burlington.maps.arcgis.com/home/index.html"
+        }
+      ],
+      "summary": "Official ArcGIS Hub portal for the City of Burlington uniting its open data catalogue, tree inventory apps, zoning viewers, and interactive municipal web maps.",
+      "creators": [
+        "City of Burlington"
+      ],
+      "coverage": {
+        "scope": "ontario-provincial"
+      },
+      "access": "free-open",
+      "status": "active",
+      "formats": [
+        "GeoJSON",
+        "Shapefile",
+        "CSV",
+        "Esri REST"
+      ],
+      "tags": [
+        "burlington",
+        "halton-region",
+        "open-data",
+        "arcgis",
+        "gis"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "Verified HTTP 200 on navburl-burlington.opendata.arcgis.com."
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "enrich-central-on-qc",
+        "added_date": "2026-12-28"
+      },
+      "collection": "ontario-ottawa-3d",
+      "collection_name": "Ottawa-Gatineau & Regional Ontario 3D Index",
+      "jurisdiction": "ON",
+      "category_name": "Regional Ontario Imagery & Open GIS (Outside Toronto)",
+      "dimension": "geospatial-maps"
+    },
+    {
+      "id": "niagara-open-data",
+      "name": "Niagara Open Data Portal",
+      "category": "provincial-regional-gis",
+      "city": "Thorold",
+      "entry_type": [
+        "open-data-portal",
+        "dataset"
+      ],
+      "url": "https://niagaraopendata.ca/",
+      "summary": "Collaborative regional open data portal for Niagara Region and participating local municipalities providing GIS layers, heritage properties, boundaries, and economic datasets.",
+      "creators": [
+        "Niagara Region"
+      ],
+      "coverage": {
+        "scope": "hamilton-niagara"
+      },
+      "access": "free-open",
+      "status": "active",
+      "formats": [
+        "Shapefile",
+        "GeoJSON",
+        "KML",
+        "CSV"
+      ],
+      "tags": [
+        "niagara",
+        "open-data",
+        "gis",
+        "regional",
+        "heritage"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "Verified HTTP 200 on niagaraopendata.ca."
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "enrich-central-on-qc",
+        "added_date": "2026-12-28"
+      },
+      "collection": "ontario-ottawa-3d",
+      "collection_name": "Ottawa-Gatineau & Regional Ontario 3D Index",
+      "jurisdiction": "ON",
+      "category_name": "Regional Ontario Imagery & Open GIS (Outside Toronto)",
+      "dimension": "geospatial-maps"
+    },
+    {
+      "id": "npca-open-data-hub",
+      "name": "Niagara Peninsula Conservation Authority Open Data",
+      "category": "watershed-flood-models",
+      "city": "Welland",
+      "entry_type": [
+        "open-data-portal",
+        "dataset"
+      ],
+      "url": "https://npca-camaps.opendata.arcgis.com/",
+      "related_urls": [
+        {
+          "label": "NPCA Official Site",
+          "url": "https://npca.ca/"
+        }
+      ],
+      "summary": "ArcGIS Hub open data portal operated by the Niagara Peninsula Conservation Authority providing natural hazard, natural heritage, watershed boundary, and terrain layers.",
+      "creators": [
+        "Niagara Peninsula Conservation Authority"
+      ],
+      "coverage": {
+        "scope": "hamilton-niagara"
+      },
+      "access": "free-open",
+      "status": "active",
+      "formats": [
+        "GeoJSON",
+        "Shapefile",
+        "CSV",
+        "Esri REST"
+      ],
+      "tags": [
+        "npca",
+        "niagara",
+        "watershed",
+        "flood-hazard",
+        "conservation"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "Verified HTTP 200 on npca-camaps.opendata.arcgis.com and npca.ca."
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "enrich-central-on-qc",
+        "added_date": "2026-12-28"
+      },
+      "collection": "ontario-ottawa-3d",
+      "collection_name": "Ottawa-Gatineau & Regional Ontario 3D Index",
+      "jurisdiction": "ON",
+      "category_name": "Conservation Authority & Flood Hazard Mapping",
+      "dimension": "environment-climate"
+    },
+    {
       "id": "oc-transpo-developer-gtfs",
       "name": "OC Transpo Developer Portal (GTFS & GTFS-RT)",
       "category": "transit-civic-3d",
@@ -2713,6 +4472,49 @@
       "dimension": "civic-transit"
     },
     {
+      "id": "ocul-ontario-university-libraries",
+      "name": "OCUL (Ontario Council of University Libraries)",
+      "category": "open-publishing-journals",
+      "jurisdiction": "ON",
+      "entry_type": [
+        "platform",
+        "scientific-portal"
+      ],
+      "url": "https://ocul.on.ca/",
+      "summary": "Consortium of Ontario's university libraries operating Scholars Portal, Borealis hosting partnerships, Scholaris shared repository infrastructure, and collaborative open scholarship initiatives.",
+      "creators": [
+        "Ontario Council of University Libraries (OCUL)"
+      ],
+      "coverage": {
+        "scope": "regional-academic"
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "consortium",
+        "libraries",
+        "ontario",
+        "ocul",
+        "scholars-portal"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "Verified HTTP 200 via direct urllib GET check."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "col-education-oer",
+        "added_date": "2026-12-28"
+      },
+      "collection": "canada-open-education",
+      "collection_name": "Canada Open Education, Publishing & Repositories",
+      "city": "",
+      "category_name": "Open Scholarly Publishing, Journals & Consortia",
+      "dimension": "science-health-education"
+    },
+    {
       "id": "sector-reg-oeb-ontario",
       "name": "OEB Licensed Electricity & Gas Utilities",
       "category": "sector-regulatory-registers",
@@ -2751,6 +4553,109 @@
       "city": "",
       "category_name": "Sector Licensing & Entity Registers",
       "dimension": "legal-registries-funding"
+    },
+    {
+      "id": "onkwawenna-kentyohkwa",
+      "name": "Onkwawenna Kentyohkwa",
+      "category": "language-portals",
+      "jurisdiction": "ON",
+      "entry_type": [
+        "platform",
+        "language-resource"
+      ],
+      "url": "https://onkwawenna.info/",
+      "summary": "Kanien'kéha (Mohawk) adult immersion school portal at Six Nations of the Grand River sharing root-word learning methodologies and interactive verb-building tools.",
+      "creators": [
+        "Onkwawenna Kentyohkwa"
+      ],
+      "coverage": {
+        "scope": "provincial-territorial",
+        "area_notes": "Six Nations of the Grand River Territory, Ontario."
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "mohawk",
+        "kanienkeha",
+        "immersion",
+        "ontario",
+        "six-nations"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "HTTP 200 verified via urllib GET (title: Onkwawenna Kentyohkwa)."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "col-indigenous-languages",
+        "added_date": "2026-12-28"
+      },
+      "collection": "canada-indigenous-languages",
+      "collection_name": "Indigenous Knowledge, Languages, Treaties & Archives",
+      "city": "",
+      "category_name": "Community Language Revitalization Portals",
+      "dimension": "indigenous-language-civic"
+    },
+    {
+      "id": "511-ontario",
+      "name": "Ontario 511 & Developer API",
+      "category": "road-511-active-mobility",
+      "jurisdiction": "ON",
+      "entry_type": [
+        "platform",
+        "web-app",
+        "telemetry-feed"
+      ],
+      "url": "https://511on.ca/",
+      "related_urls": [
+        {
+          "label": "Ontario 511 API Documentation",
+          "url": "https://511on.ca/developers/doc"
+        }
+      ],
+      "summary": "Official Ontario Ministry of Transportation traveler information portal and REST API delivering highway incidents, construction, cameras, road conditions, carpool lots, ferries, and alerts in JSON and XML.",
+      "creators": [
+        "Government of Ontario",
+        "Ministry of Transportation Ontario"
+      ],
+      "coverage": {
+        "scope": "provincial-territorial",
+        "area_notes": "Ontario provincial highways"
+      },
+      "access": "free-account",
+      "status": "active",
+      "license": "Open Government Licence - Ontario",
+      "formats": [
+        "JSON",
+        "XML",
+        "REST API",
+        "Interactive Map"
+      ],
+      "tags": [
+        "511",
+        "ontario",
+        "highways",
+        "api",
+        "traffic"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "Both portal and API documentation URLs returned HTTP 200 OK."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "col-transit",
+        "added_date": "2026-12-28"
+      },
+      "collection": "canada-transit-mobility",
+      "collection_name": "Canadian Transit, Aviation, Marine, Rail & 511 Mobility",
+      "city": "",
+      "category_name": "511 Road Conditions, Safety & Active Mobility",
+      "dimension": "civic-transit"
     },
     {
       "id": "corp-reg-on-obr",
@@ -3013,6 +4918,61 @@
       "dimension": "digital-infra-energy"
     },
     {
+      "id": "ontario-design-system",
+      "name": "Ontario Design System",
+      "category": "digital-services-design-systems",
+      "jurisdiction": "ON",
+      "entry_type": [
+        "tool-library",
+        "platform",
+        "source-code"
+      ],
+      "url": "https://designsystem.ontario.ca/",
+      "repo_url": "https://github.com/ongov/ontario-design-system",
+      "summary": "Official Government of Ontario design system offering accessible web components, framework wrappers, typography, icons, and global styles for consistent provincial digital services.",
+      "creators": [
+        "Government of Ontario"
+      ],
+      "year_published": 2024,
+      "last_updated": "2026-12-27",
+      "coverage": {
+        "scope": "provincial-territorial"
+      },
+      "access": "free-open",
+      "status": "active",
+      "license": "Apache-2.0",
+      "open_source": true,
+      "tech_stack": [
+        "TypeScript",
+        "Stencil",
+        "SCSS"
+      ],
+      "key_metrics": "GitHub stars: 12; forks: 3; primary language: TypeScript.",
+      "tags": [
+        "ontario",
+        "design-system",
+        "web-components",
+        "aoda",
+        "wcag"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "Verified HTTP 200 on designsystem.ontario.ca; repo metadata verified via GitHub API."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "col-civic-open-source",
+        "added_date": "2026-12-28"
+      },
+      "collection": "canada-civic-tech-oss",
+      "collection_name": "Canadian Civic Tech, Open Government Tooling & Public Cybersecurity",
+      "city": "",
+      "category_name": "Digital Services & Open Government Design Systems",
+      "dimension": "indigenous-language-civic"
+    },
+    {
       "id": "ontario-lidar-dsm",
       "name": "Ontario Digital Surface Model (LiDAR-Derived)",
       "category": "official-open-data",
@@ -3147,6 +5107,50 @@
       "jurisdiction": "ON",
       "category_name": "Regional Ontario Imagery & Open GIS (Outside Toronto)",
       "dimension": "geospatial-maps"
+    },
+    {
+      "id": "ontario-heritage-trust",
+      "name": "Ontario Heritage Trust",
+      "category": "heritage-arts-open-data",
+      "jurisdiction": "ON",
+      "entry_type": [
+        "registry",
+        "archive",
+        "platform"
+      ],
+      "url": "https://www.heritagetrust.on.ca/",
+      "summary": "Provincial heritage agency preserving and documenting Ontario's architectural, natural, and cultural heritage sites, provincial plaque database, and Doors Open Ontario listings.",
+      "creators": [
+        "Ontario Heritage Trust"
+      ],
+      "coverage": {
+        "scope": "provincial-regional"
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "heritage",
+        "ontario",
+        "plaques",
+        "historic-sites",
+        "doors-open"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "Verified HTTP 200 via direct GET check; title Ontario Heritage Trust | Home."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "col-culture-libraries",
+        "added_date": "2026-12-28"
+      },
+      "collection": "canada-culture-archives",
+      "collection_name": "Canadian Culture, Museums, Libraries & Open Media",
+      "city": "",
+      "category_name": "Cultural Heritage, Historic Places & Arts Open Data",
+      "dimension": "arts-culture-media"
     },
     {
       "id": "funding-on-oitc",
@@ -3554,6 +5558,56 @@
       "dimension": "geospatial-maps"
     },
     {
+      "id": "opendatatoronto-r-package",
+      "name": "opendatatoronto — R Client for Toronto Open Data",
+      "category": "official-open-data",
+      "entry_type": [
+        "source-code",
+        "tool-library"
+      ],
+      "url": "https://github.com/sharlagelfand/opendatatoronto",
+      "summary": "Open-source R package offering programmatic discovery and download of datasets from the City of Toronto Open Data Portal for reproducible spatial and civic analysis.",
+      "creators": [
+        "Sharla Gelfand"
+      ],
+      "last_updated": "2025-04-02",
+      "coverage": {
+        "scope": "city-of-toronto"
+      },
+      "access": "free-open",
+      "status": "active",
+      "open_source": true,
+      "tech_stack": [
+        "R",
+        "CKAN API"
+      ],
+      "key_metrics": "65 GitHub stars",
+      "tags": [
+        "toronto",
+        "open-data",
+        "r-package",
+        "ckan",
+        "api"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "github-api",
+        "confidence": "high",
+        "notes": "Verified via GitHub API (65 stars, pushed 2025-04-02)."
+      },
+      "provenance": {
+        "discovered_via": "github",
+        "added_by": "enrich-central-on-qc",
+        "added_date": "2026-12-28"
+      },
+      "collection": "toronto-3d",
+      "collection_name": "Toronto 3D Index",
+      "jurisdiction": "ON",
+      "city": "Toronto",
+      "category_name": "Official & Open Geospatial Data",
+      "dimension": "geospatial-maps"
+    },
+    {
       "id": "ottawa-3d-transit-maplibre",
       "name": "Ottawa 3D Transit (MapLibre Realtime Display)",
       "category": "transit-civic-3d",
@@ -3601,6 +5655,140 @@
       "collection_name": "Ottawa-Gatineau & Regional Ontario 3D Index",
       "jurisdiction": "ON",
       "category_name": "Transit Feeds & 3D Civic Visualizations",
+      "dimension": "civic-transit"
+    },
+    {
+      "id": "civictech-ottawa",
+      "name": "Ottawa Civic Tech",
+      "category": "civic-tech-communities",
+      "jurisdiction": "ON",
+      "city": "Ottawa",
+      "entry_type": [
+        "civic-tool",
+        "platform"
+      ],
+      "url": "https://www.ottawacivictech.ca/",
+      "summary": "Volunteer-run civic-technology community in Ottawa convening residents, public servants, and open-data advocates to prototype public-interest tools and share digital government lessons.",
+      "creators": [
+        "Ottawa Civic Tech"
+      ],
+      "coverage": {
+        "scope": "municipal"
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "ottawa",
+        "civic-tech",
+        "community",
+        "ontario"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "Verified HTTP 200 on www.ottawacivictech.ca."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "col-civic-open-source",
+        "added_date": "2026-12-28"
+      },
+      "collection": "canada-civic-tech-oss",
+      "collection_name": "Canadian Civic Tech, Open Government Tooling & Public Cybersecurity",
+      "category_name": "Civic Tech Communities & Democratic Transparency",
+      "dimension": "indigenous-language-civic"
+    },
+    {
+      "id": "ourdigitalworld-network",
+      "name": "OurDigitalWorld",
+      "category": "digital-libraries-books",
+      "jurisdiction": "ON",
+      "entry_type": [
+        "platform",
+        "archive"
+      ],
+      "url": "https://ourdigitalworld.org/",
+      "summary": "Canadian non-profit supporting libraries, archives, museums, and historical societies with open-access digital collection hosting, newspaper digitization, and cultural heritage tools.",
+      "creators": [
+        "OurDigitalWorld"
+      ],
+      "coverage": {
+        "scope": "provincial-regional"
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "digitization",
+        "newspapers",
+        "libraries",
+        "ontario",
+        "heritage"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "Verified HTTP 200 via curl check (urllib received WAF 403)."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "col-culture-libraries",
+        "added_date": "2026-12-28"
+      },
+      "collection": "canada-culture-archives",
+      "collection_name": "Canadian Culture, Museums, Libraries & Open Media",
+      "city": "",
+      "category_name": "Digital Libraries, Open Books & Archival Repositories",
+      "dimension": "arts-culture-media"
+    },
+    {
+      "id": "path-direction-finding",
+      "name": "PATH Direction Finding (Planning-Toronto)",
+      "category": "underground-indoor-transit",
+      "entry_type": [
+        "source-code",
+        "web-app"
+      ],
+      "url": "https://github.com/Planning-Toronto/path-direction-finding",
+      "summary": "Open-source Svelte wayfinding web application prototype exploring routing and pedestrian navigation concepts for Toronto’s downtown underground PATH network.",
+      "creators": [
+        "Planning-Toronto"
+      ],
+      "last_updated": "2026-12-05",
+      "coverage": {
+        "scope": "downtown-core"
+      },
+      "access": "free-open",
+      "status": "active",
+      "open_source": true,
+      "tech_stack": [
+        "Svelte"
+      ],
+      "key_metrics": "1 GitHub star",
+      "tags": [
+        "path",
+        "underground",
+        "wayfinding",
+        "downtown-toronto",
+        "svelte"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "github-api",
+        "confidence": "high",
+        "notes": "Verified via GitHub API (1 star, Svelte, pushed 2026-12-05)."
+      },
+      "provenance": {
+        "discovered_via": "github",
+        "added_by": "enrich-central-on-qc",
+        "added_date": "2026-12-28"
+      },
+      "collection": "toronto-3d",
+      "collection_name": "Toronto 3D Index",
+      "jurisdiction": "ON",
+      "city": "Toronto",
+      "category_name": "Underground, PATH, Transit & Indoor 3D",
       "dimension": "civic-transit"
     },
     {
@@ -3732,6 +5920,55 @@
       "dimension": "culture-community"
     },
     {
+      "id": "pirsa-perimeter-archive",
+      "name": "PIRSA — Perimeter Institute Recorded Seminar Archive",
+      "category": "physics-research-computing",
+      "jurisdiction": "ON",
+      "entry_type": [
+        "archive",
+        "audio-media",
+        "scientific-portal"
+      ],
+      "url": "https://pirsa.org/",
+      "summary": "Openly accessible video and audio archive of recorded theoretical physics seminars, workshops, conferences, and courses hosted by the Perimeter Institute in Waterloo, Ontario.",
+      "creators": [
+        "Perimeter Institute for Theoretical Physics"
+      ],
+      "coverage": {
+        "scope": "canada-wide"
+      },
+      "access": "free-open",
+      "status": "active",
+      "formats": [
+        "HTML",
+        "MP4",
+        "MP3"
+      ],
+      "tags": [
+        "physics",
+        "seminars",
+        "open-archive",
+        "video",
+        "ontario",
+        "canada"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "academic",
+        "added_by": "col-science-health",
+        "added_date": "2026-12-28"
+      },
+      "collection": "canada-open-science-health",
+      "collection_name": "Canadian Open Science, Health, Marine & Agricultural Data",
+      "city": "",
+      "category_name": "National Labs, Research Computing & Repositories",
+      "dimension": "science-health-education"
+    },
+    {
       "id": "pocket-planet-canada",
       "name": "Pocket Planet Canada (formerly Little Canada)",
       "category": "physical-scale-models",
@@ -3839,6 +6076,54 @@
       "dimension": "geospatial-maps"
     },
     {
+      "id": "qspace-queens",
+      "name": "QSpace (Queen's University)",
+      "category": "institutional-repositories",
+      "jurisdiction": "ON",
+      "city": "Kingston",
+      "entry_type": [
+        "archive",
+        "platform",
+        "research-paper"
+      ],
+      "url": "https://queensu.scholaris.ca/",
+      "summary": "Queen's University open-access institutional repository hosted on Scholaris preserving theses, dissertations, faculty articles, and research collections.",
+      "creators": [
+        "Queen's University Library"
+      ],
+      "coverage": {
+        "scope": "university-repository"
+      },
+      "access": "free-open",
+      "status": "active",
+      "tech_stack": [
+        "DSpace",
+        "Scholaris"
+      ],
+      "tags": [
+        "repository",
+        "open-access",
+        "queens",
+        "ontario",
+        "theses"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "Verified HTTP 200 via direct urllib GET check; legacy qspace.library.queensu.ca redirects here."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "col-education-oer",
+        "added_date": "2026-12-28"
+      },
+      "collection": "canada-open-education",
+      "collection_name": "Canada Open Education, Publishing & Repositories",
+      "category_name": "Canadian University Institutional Repositories",
+      "dimension": "science-health-education"
+    },
+    {
       "id": "ratio-city",
       "name": "Ratio.City",
       "category": "commercial-aec-platforms",
@@ -3929,6 +6214,152 @@
       "jurisdiction": "ON",
       "category_name": "Conservation Authority & Flood Hazard Mapping",
       "dimension": "environment-climate"
+    },
+    {
+      "id": "royal-ontario-museum-collections",
+      "name": "Royal Ontario Museum Online Collections",
+      "category": "provincial-civic-museums",
+      "jurisdiction": "ON",
+      "city": "Toronto",
+      "entry_type": [
+        "museum-archive",
+        "platform"
+      ],
+      "url": "https://collections.rom.on.ca/",
+      "summary": "Digitized online collections portal for the Royal Ontario Museum in Toronto, showcasing natural history specimens, world cultures, archaeology, art, and Canadian historical objects.",
+      "creators": [
+        "Royal Ontario Museum"
+      ],
+      "coverage": {
+        "scope": "provincial-regional"
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "rom",
+        "museum",
+        "toronto",
+        "natural-history",
+        "collections"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "search-snippet",
+        "confidence": "medium",
+        "notes": "Official HTTPS URL confirmed via web search; automated HTTP requests receive WAF 403."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "col-culture-libraries",
+        "added_date": "2026-12-28"
+      },
+      "collection": "canada-culture-archives",
+      "collection_name": "Canadian Culture, Museums, Libraries & Open Media",
+      "category_name": "Provincial, Regional & Civic Museums",
+      "dimension": "arts-culture-media"
+    },
+    {
+      "id": "sault-ste-marie-arcgis",
+      "name": "Sault Ste. Marie GIS & ArcGIS Portal",
+      "category": "provincial-regional-gis",
+      "city": "Sault Ste. Marie",
+      "entry_type": [
+        "web-app",
+        "platform"
+      ],
+      "url": "https://saultstemarie.maps.arcgis.com/home/index.html",
+      "related_urls": [
+        {
+          "label": "Sault Ste. Marie Region Conservation Authority",
+          "url": "https://ssmrca.ca/"
+        }
+      ],
+      "summary": "Municipal ArcGIS Online portal for the City of Sault Ste. Marie hosting interactive civic infrastructure, zoning, parcel, and environmental mapping layers in Algoma.",
+      "creators": [
+        "City of Sault Ste. Marie"
+      ],
+      "coverage": {
+        "scope": "ontario-provincial"
+      },
+      "access": "free-open",
+      "status": "active",
+      "formats": [
+        "Esri REST",
+        "Web Map"
+      ],
+      "tags": [
+        "sault-ste-marie",
+        "algoma",
+        "northern-ontario",
+        "arcgis",
+        "gis"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "Verified HTTP 200 on saultstemarie.maps.arcgis.com/home/index.html and ssmrca.ca."
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "enrich-central-on-qc",
+        "added_date": "2026-12-28"
+      },
+      "collection": "ontario-ottawa-3d",
+      "collection_name": "Ottawa-Gatineau & Regional Ontario 3D Index",
+      "jurisdiction": "ON",
+      "category_name": "Regional Ontario Imagery & Open GIS (Outside Toronto)",
+      "dimension": "geospatial-maps"
+    },
+    {
+      "id": "scholars-portal-journals",
+      "name": "Scholars Portal Journals",
+      "category": "open-publishing-journals",
+      "jurisdiction": "ON",
+      "entry_type": [
+        "platform",
+        "archive",
+        "scientific-portal"
+      ],
+      "url": "https://journals.scholarsportal.info/",
+      "related_urls": [
+        {
+          "label": "Scholars Portal",
+          "url": "https://scholarsportal.info/"
+        }
+      ],
+      "summary": "OCUL digital repository service providing long-term preservation and search access to peer-reviewed scholarly journals, including open-access collections, for Ontario research libraries.",
+      "creators": [
+        "Scholars Portal (OCUL)"
+      ],
+      "coverage": {
+        "scope": "regional-academic"
+      },
+      "access": "freemium",
+      "status": "active",
+      "tags": [
+        "journals",
+        "preservation",
+        "ocul",
+        "ontario",
+        "scholars-portal"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "Verified HTTP 200 via direct urllib GET check. Full-text licensed content requires member institution login."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "col-education-oer",
+        "added_date": "2026-12-28"
+      },
+      "collection": "canada-open-education",
+      "collection_name": "Canada Open Education, Publishing & Repositories",
+      "city": "",
+      "category_name": "Open Scholarly Publishing, Journals & Consortia",
+      "dimension": "science-health-education"
     },
     {
       "id": "shadowmap-global",
@@ -4257,6 +6688,52 @@
       "dimension": "culture-community"
     },
     {
+      "id": "snolab-underground-lab",
+      "name": "SNOLAB Underground Science Facility",
+      "category": "physics-research-computing",
+      "jurisdiction": "ON",
+      "entry_type": [
+        "scientific-portal",
+        "platform"
+      ],
+      "url": "https://www.snolab.ca/",
+      "summary": "Deep-underground astroparticle physics laboratory located near Sudbury, Ontario, hosting neutrino and dark-matter experiments with public science documentation and open outreach materials.",
+      "creators": [
+        "SNOLAB"
+      ],
+      "coverage": {
+        "scope": "canada-wide"
+      },
+      "access": "free-open",
+      "status": "active",
+      "formats": [
+        "HTML",
+        "PDF"
+      ],
+      "tags": [
+        "astroparticle",
+        "neutrino",
+        "dark-matter",
+        "ontario",
+        "canada"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "academic",
+        "added_by": "col-science-health",
+        "added_date": "2026-12-28"
+      },
+      "collection": "canada-open-science-health",
+      "collection_name": "Canadian Open Science, Health, Marine & Agricultural Data",
+      "city": "",
+      "category_name": "National Labs, Research Computing & Repositories",
+      "dimension": "science-health-education"
+    },
+    {
       "id": "city-of-toronto-solarto",
       "name": "SolarTO Map",
       "category": "official-open-data",
@@ -4481,6 +6958,139 @@
       "dimension": "3d-spatial"
     },
     {
+      "id": "textile-museum-of-canada",
+      "name": "Textile Museum of Canada — Collection Spotlight",
+      "category": "provincial-civic-museums",
+      "jurisdiction": "ON",
+      "city": "Toronto",
+      "entry_type": [
+        "museum-archive",
+        "archive"
+      ],
+      "url": "https://textilemuseum.ca/collection/",
+      "summary": "Specialized museum collection portal in Toronto documenting textiles, garments, weaving traditions, and material culture from Canada and across the globe.",
+      "creators": [
+        "Textile Museum of Canada"
+      ],
+      "coverage": {
+        "scope": "municipal-local"
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "textiles",
+        "museum",
+        "toronto",
+        "material-culture",
+        "ontario"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "Verified HTTP 200 via direct GET check; title Collection Spotlight Archives - Textile Museum of Canada."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "col-culture-libraries",
+        "added_date": "2026-12-28"
+      },
+      "collection": "canada-culture-archives",
+      "collection_name": "Canadian Culture, Museums, Libraries & Open Media",
+      "category_name": "Provincial, Regional & Civic Museums",
+      "dimension": "arts-culture-media"
+    },
+    {
+      "id": "atrium-guelph",
+      "name": "The Atrium (University of Guelph)",
+      "category": "institutional-repositories",
+      "jurisdiction": "ON",
+      "city": "Guelph",
+      "entry_type": [
+        "archive",
+        "platform",
+        "research-paper"
+      ],
+      "url": "https://atrium.lib.uoguelph.ca/",
+      "summary": "University of Guelph open-access institutional repository providing free public access to theses, dissertations, agricultural and veterinary research reports, and campus publications.",
+      "creators": [
+        "University of Guelph Library"
+      ],
+      "coverage": {
+        "scope": "university-repository"
+      },
+      "access": "free-open",
+      "status": "active",
+      "tech_stack": [
+        "DSpace"
+      ],
+      "tags": [
+        "repository",
+        "open-access",
+        "uoguelph",
+        "ontario",
+        "theses"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "Verified HTTP 200 via direct urllib GET check."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "col-education-oer",
+        "added_date": "2026-12-28"
+      },
+      "collection": "canada-open-education",
+      "collection_name": "Canada Open Education, Publishing & Repositories",
+      "category_name": "Canadian University Institutional Repositories",
+      "dimension": "science-health-education"
+    },
+    {
+      "id": "citizen-lab",
+      "name": "The Citizen Lab",
+      "category": "civic-tech-communities",
+      "jurisdiction": "ON",
+      "city": "Toronto",
+      "entry_type": [
+        "platform",
+        "document"
+      ],
+      "url": "https://citizenlab.ca/",
+      "summary": "Interdisciplinary research laboratory at the University of Toronto's Munk School studying digital security, privacy, surveillance, censorship, and human rights in Canada and globally.",
+      "creators": [
+        "The Citizen Lab, University of Toronto"
+      ],
+      "coverage": {
+        "scope": "municipal"
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "cybersecurity",
+        "digital-rights",
+        "privacy",
+        "research",
+        "toronto"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "Verified HTTP 200 on citizenlab.ca."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "col-civic-open-source",
+        "added_date": "2026-12-28"
+      },
+      "collection": "canada-civic-tech-oss",
+      "collection_name": "Canadian Civic Tech, Open Government Tooling & Public Cybersecurity",
+      "category_name": "Civic Tech Communities & Democratic Transparency",
+      "dimension": "indigenous-language-civic"
+    },
+    {
       "id": "evolution-of-toronto-1700-now",
       "name": "The Evolution of Toronto | 3D City Timelapse (1700–Now)",
       "category": "historical-temporal",
@@ -4518,6 +7128,51 @@
       "city": "Toronto",
       "category_name": "Historical & Time-Lapse 3D Models",
       "dimension": "heritage-archives"
+    },
+    {
+      "id": "ia-thomas-fisher-canadiana",
+      "name": "Thomas Fisher Canadiana Collection (Internet Archive)",
+      "category": "digital-libraries-books",
+      "jurisdiction": "ON",
+      "city": "Toronto",
+      "entry_type": [
+        "archive",
+        "document"
+      ],
+      "url": "https://archive.org/details/thomasfishercanadiana",
+      "summary": "Digitized early Canadian books, pamphlets, travelogues, and historical documents from the University of Toronto's Thomas Fisher Rare Book Library hosted on the Internet Archive.",
+      "creators": [
+        "Thomas Fisher Rare Book Library",
+        "University of Toronto",
+        "Internet Archive"
+      ],
+      "coverage": {
+        "scope": "pan-canadian"
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "canadiana",
+        "rare-books",
+        "uoft",
+        "internet-archive",
+        "history"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "Verified HTTP 200 via direct GET check on archive.org/details/thomasfishercanadiana."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "col-culture-libraries",
+        "added_date": "2026-12-28"
+      },
+      "collection": "canada-culture-archives",
+      "collection_name": "Canadian Culture, Museums, Libraries & Open Media",
+      "category_name": "Digital Libraries, Open Books & Archival Repositories",
+      "dimension": "arts-culture-media"
     },
     {
       "id": "tilewatch-toronto-3d-massing",
@@ -4625,6 +7280,54 @@
       "city": "Toronto",
       "category_name": "Physical Scale Models & Exhibitions",
       "dimension": "culture-community"
+    },
+    {
+      "id": "rshare-tmu",
+      "name": "TMU Institutional Repository / RShare (Toronto Metropolitan University)",
+      "category": "institutional-repositories",
+      "jurisdiction": "ON",
+      "city": "Toronto",
+      "entry_type": [
+        "archive",
+        "platform",
+        "research-paper"
+      ],
+      "url": "https://torontomu.scholaris.ca/",
+      "summary": "Toronto Metropolitan University open-access institutional repository hosted on Scholaris preserving theses, dissertations, and faculty research outputs.",
+      "creators": [
+        "Toronto Metropolitan University Libraries"
+      ],
+      "coverage": {
+        "scope": "university-repository"
+      },
+      "access": "free-open",
+      "status": "active",
+      "tech_stack": [
+        "DSpace",
+        "Scholaris"
+      ],
+      "tags": [
+        "repository",
+        "open-access",
+        "tmu",
+        "toronto",
+        "ontario"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "Verified HTTP 200 via direct urllib GET check; legacy rshare.library.torontomu.ca redirects here."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "col-education-oer",
+        "added_date": "2026-12-28"
+      },
+      "collection": "canada-open-education",
+      "collection_name": "Canada Open Education, Publishing & Repositories",
+      "category_name": "Canadian University Institutional Repositories",
+      "dimension": "science-health-education"
     },
     {
       "id": "city-of-toronto-topographic-trees",
@@ -5276,6 +7979,53 @@
       "dimension": "culture-community"
     },
     {
+      "id": "toronto-forest-land-cover",
+      "name": "Toronto Forest and Land Cover (Tree Canopy)",
+      "category": "simulations",
+      "entry_type": [
+        "dataset"
+      ],
+      "url": "https://open.toronto.ca/dataset/forest-and-land-cover/",
+      "summary": "High-resolution municipal land-cover and urban tree canopy dataset supporting shade, urban heat island, stormwater, and ecological modeling across the City of Toronto.",
+      "creators": [
+        "City of Toronto — Urban Forestry"
+      ],
+      "coverage": {
+        "scope": "city-of-toronto"
+      },
+      "access": "free-open",
+      "status": "active",
+      "formats": [
+        "GeoTIFF",
+        "Shapefile",
+        "GeoJSON"
+      ],
+      "tags": [
+        "tree-canopy",
+        "land-cover",
+        "urban-heat",
+        "climate",
+        "toronto"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "Verified HTTP 200 on open.toronto.ca/dataset/forest-and-land-cover/."
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "enrich-central-on-qc",
+        "added_date": "2026-12-28"
+      },
+      "collection": "toronto-3d",
+      "collection_name": "Toronto 3D Index",
+      "jurisdiction": "ON",
+      "city": "Toronto",
+      "category_name": "Simulations & Analytical Models",
+      "dimension": "environment-climate"
+    },
+    {
       "id": "makerworld-toronto-miniature",
       "name": "Toronto Ontario 3D Miniature (MakerWorld)",
       "category": "asset-models-3d-printing",
@@ -5319,6 +8069,49 @@
       "jurisdiction": "ON",
       "city": "Toronto",
       "category_name": "Downloadable 3D Assets & Printable Models",
+      "dimension": "3d-spatial"
+    },
+    {
+      "id": "toronto-parks-atlas",
+      "name": "Toronto Parks Atlas",
+      "category": "interactive-web-maps",
+      "entry_type": [
+        "web-app",
+        "platform"
+      ],
+      "url": "https://www.torontoparksatlas.ca/",
+      "summary": "Independent interactive spatial atlas exploring Toronto’s parks, tree canopy distribution, ravines, and green-space accessibility using municipal open data.",
+      "creators": [
+        "Toronto Parks Atlas"
+      ],
+      "coverage": {
+        "scope": "city-of-toronto"
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "toronto",
+        "parks",
+        "tree-canopy",
+        "atlas",
+        "green-space"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "Verified HTTP 200 on torontoparksatlas.ca."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "enrich-central-on-qc",
+        "added_date": "2026-12-28"
+      },
+      "collection": "toronto-3d",
+      "collection_name": "Toronto 3D Index",
+      "jurisdiction": "ON",
+      "city": "Toronto",
+      "category_name": "Interactive 3D Web Maps & Viewers",
       "dimension": "3d-spatial"
     },
     {
@@ -5589,6 +8382,100 @@
       "dimension": "heritage-archives"
     },
     {
+      "id": "toronto-building-footprints",
+      "name": "Toronto Topographic Mapping — Building Footprints",
+      "category": "official-open-data",
+      "entry_type": [
+        "dataset"
+      ],
+      "url": "https://open.toronto.ca/dataset/topographic-mapping-building-footprints/",
+      "summary": "Official City of Toronto 2D building footprint layer providing municipal structure outlines suitable for extrusion, GIS basemaps, urban morphology, and flood-exposure analysis.",
+      "creators": [
+        "City of Toronto"
+      ],
+      "coverage": {
+        "scope": "city-of-toronto"
+      },
+      "access": "free-open",
+      "status": "active",
+      "formats": [
+        "Shapefile",
+        "GeoJSON",
+        "CAD"
+      ],
+      "tags": [
+        "building-footprints",
+        "topography",
+        "gis",
+        "open-data",
+        "toronto"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "Verified HTTP 200 on open.toronto.ca/dataset/topographic-mapping-building-footprints/."
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "enrich-central-on-qc",
+        "added_date": "2026-12-28"
+      },
+      "collection": "toronto-3d",
+      "collection_name": "Toronto 3D Index",
+      "jurisdiction": "ON",
+      "city": "Toronto",
+      "category_name": "Official & Open Geospatial Data",
+      "dimension": "geospatial-maps"
+    },
+    {
+      "id": "toronto-topographic-contours",
+      "name": "Toronto Topographic Mapping — Contours",
+      "category": "official-open-data",
+      "entry_type": [
+        "dataset"
+      ],
+      "url": "https://open.toronto.ca/dataset/topographic-mapping-contours/",
+      "summary": "Municipal topographic elevation contour dataset from the City of Toronto supporting terrain modeling, drainage analysis, ravines visualization, and 3D base-map generation.",
+      "creators": [
+        "City of Toronto"
+      ],
+      "coverage": {
+        "scope": "city-of-toronto"
+      },
+      "access": "free-open",
+      "status": "active",
+      "formats": [
+        "Shapefile",
+        "GeoJSON",
+        "CAD"
+      ],
+      "tags": [
+        "contours",
+        "elevation",
+        "topography",
+        "ravines",
+        "toronto"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "Verified HTTP 200 on open.toronto.ca/dataset/topographic-mapping-contours/."
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "enrich-central-on-qc",
+        "added_date": "2026-12-28"
+      },
+      "collection": "toronto-3d",
+      "collection_name": "Toronto 3D Index",
+      "jurisdiction": "ON",
+      "city": "Toronto",
+      "category_name": "Official & Open Geospatial Data",
+      "dimension": "geospatial-maps"
+    },
+    {
       "id": "toronto-traffic-pulse-mwjoffe",
       "name": "Toronto Traffic Pulse (3D)",
       "category": "digital-twins",
@@ -5796,6 +8683,58 @@
       "dimension": "culture-community"
     },
     {
+      "id": "toronto-streets-layer-osm",
+      "name": "toronto-streets-layer — TCL Tile Pipeline",
+      "category": "official-open-data",
+      "entry_type": [
+        "source-code",
+        "tool-library"
+      ],
+      "url": "https://github.com/toronto-maps/toronto-streets-layer",
+      "summary": "Open-source Python pipeline converting the City of Toronto Centreline (TCL) dataset into labelled map-tile layers for OpenStreetMap editors (iD and JOSM).",
+      "creators": [
+        "toronto-maps"
+      ],
+      "last_updated": "2026-12-03",
+      "coverage": {
+        "scope": "city-of-toronto"
+      },
+      "access": "free-open",
+      "status": "active",
+      "license": "MIT",
+      "open_source": true,
+      "tech_stack": [
+        "Python",
+        "OpenStreetMap",
+        "Tiles"
+      ],
+      "key_metrics": "0 GitHub stars",
+      "tags": [
+        "toronto",
+        "openstreetmap",
+        "centreline",
+        "tiles",
+        "gis"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "github-api",
+        "confidence": "high",
+        "notes": "Verified via GitHub API (MIT, Python, pushed 2026-12-03)."
+      },
+      "provenance": {
+        "discovered_via": "github",
+        "added_by": "enrich-central-on-qc",
+        "added_date": "2026-12-28"
+      },
+      "collection": "toronto-3d",
+      "collection_name": "Toronto 3D Index",
+      "jurisdiction": "ON",
+      "city": "Toronto",
+      "category_name": "Official & Open Geospatial Data",
+      "dimension": "geospatial-maps"
+    },
+    {
       "id": "torontogis-blender-model",
       "name": "TorontoGIS 3D Model (BlenderGIS)",
       "category": "lidar-photogrammetry",
@@ -5905,6 +8844,55 @@
       "dimension": "environment-climate"
     },
     {
+      "id": "toronto-trees-lidar",
+      "name": "TorontoTrees — LiDAR Street Tree Analysis",
+      "category": "lidar-photogrammetry",
+      "entry_type": [
+        "source-code"
+      ],
+      "url": "https://github.com/cscarpon/TorontoTrees",
+      "summary": "Open-source R analysis repository applying aerial LiDAR workflows to quantify and examine street tree structure and urban canopy across Toronto.",
+      "creators": [
+        "cscarpon"
+      ],
+      "last_updated": "2023-05-11",
+      "coverage": {
+        "scope": "city-of-toronto"
+      },
+      "access": "free-open",
+      "status": "active",
+      "open_source": true,
+      "tech_stack": [
+        "R",
+        "LiDAR"
+      ],
+      "key_metrics": "1 GitHub star",
+      "tags": [
+        "toronto",
+        "lidar",
+        "street-trees",
+        "canopy",
+        "r-language"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "github-api",
+        "confidence": "high",
+        "notes": "Verified via GitHub API (1 star, R, pushed 2023-05-11)."
+      },
+      "provenance": {
+        "discovered_via": "github",
+        "added_by": "enrich-central-on-qc",
+        "added_date": "2026-12-28"
+      },
+      "collection": "toronto-3d",
+      "collection_name": "Toronto 3D Index",
+      "jurisdiction": "ON",
+      "city": "Toronto",
+      "category_name": "LiDAR, Point Clouds, Photogrammetry & Splats",
+      "dimension": "geospatial-maps"
+    },
+    {
       "id": "tosts-sumo-scenario",
       "name": "ToSTS (Toronto SUMO Traffic Scenario)",
       "category": "simulations",
@@ -5949,6 +8937,61 @@
       "city": "Toronto",
       "category_name": "Simulations & Analytical Models",
       "dimension": "environment-climate"
+    },
+    {
+      "id": "oakville-open-data",
+      "name": "Town of Oakville Open Data Portal",
+      "category": "provincial-regional-gis",
+      "city": "Oakville",
+      "entry_type": [
+        "open-data-portal",
+        "dataset"
+      ],
+      "url": "https://portal-exploreoakville.opendata.arcgis.com/",
+      "related_urls": [
+        {
+          "label": "Halton Region GeoHub",
+          "url": "https://geohub-halton.opendata.arcgis.com/"
+        }
+      ],
+      "summary": "Official ArcGIS Hub open data portal for the Town of Oakville covering municipal infrastructure, boundaries, parks, trails, planning, and environmental geospatial layers.",
+      "creators": [
+        "Town of Oakville"
+      ],
+      "coverage": {
+        "scope": "ontario-provincial"
+      },
+      "access": "free-open",
+      "status": "active",
+      "formats": [
+        "GeoJSON",
+        "Shapefile",
+        "CSV",
+        "Esri REST"
+      ],
+      "tags": [
+        "oakville",
+        "halton-region",
+        "open-data",
+        "arcgis",
+        "gis"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "Verified HTTP 200 on portal-exploreoakville.opendata.arcgis.com."
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "enrich-central-on-qc",
+        "added_date": "2026-12-28"
+      },
+      "collection": "ontario-ottawa-3d",
+      "collection_name": "Ottawa-Gatineau & Regional Ontario 3D Index",
+      "jurisdiction": "ON",
+      "category_name": "Regional Ontario Imagery & Open GIS (Outside Toronto)",
+      "dimension": "geospatial-maps"
     },
     {
       "id": "trca-open-data-floodplain",
@@ -6001,6 +9044,106 @@
       "city": "Toronto",
       "category_name": "Official & Open Geospatial Data",
       "dimension": "geospatial-maps"
+    },
+    {
+      "id": "tspace-utoronto",
+      "name": "TSpace (University of Toronto)",
+      "category": "institutional-repositories",
+      "jurisdiction": "ON",
+      "city": "Toronto",
+      "entry_type": [
+        "archive",
+        "platform",
+        "research-paper"
+      ],
+      "url": "https://utoronto.scholaris.ca/",
+      "summary": "Open-access institutional research repository of the University of Toronto preserving and sharing faculty publications, theses, dissertations, working papers, and datasets on Scholaris.",
+      "creators": [
+        "University of Toronto Libraries"
+      ],
+      "coverage": {
+        "scope": "university-repository"
+      },
+      "access": "free-open",
+      "status": "active",
+      "tech_stack": [
+        "DSpace",
+        "Scholaris"
+      ],
+      "tags": [
+        "repository",
+        "open-access",
+        "utoronto",
+        "ontario",
+        "theses"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "Verified HTTP 200 via direct urllib GET check; legacy tspace.library.utoronto.ca redirects here."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "col-education-oer",
+        "added_date": "2026-12-28"
+      },
+      "collection": "canada-open-education",
+      "collection_name": "Canada Open Education, Publishing & Repositories",
+      "category_name": "Canadian University Institutional Repositories",
+      "dimension": "science-health-education"
+    },
+    {
+      "id": "ttc-mcp-server",
+      "name": "ttc-mcp — TTC Model Context Protocol Server",
+      "category": "underground-indoor-transit",
+      "entry_type": [
+        "source-code",
+        "civic-tool"
+      ],
+      "url": "https://github.com/EmilSoleymani/ttc-mcp",
+      "summary": "Open-source TypeScript Model Context Protocol (MCP) server exposing TTC subway, streetcar, and bus schedules, live vehicle positions, and trip planning from official open feeds.",
+      "creators": [
+        "EmilSoleymani"
+      ],
+      "last_updated": "2026-09-20",
+      "coverage": {
+        "scope": "city-of-toronto"
+      },
+      "access": "free-open",
+      "status": "active",
+      "license": "MIT",
+      "open_source": true,
+      "tech_stack": [
+        "TypeScript",
+        "MCP",
+        "GTFS"
+      ],
+      "key_metrics": "1 GitHub star",
+      "tags": [
+        "ttc",
+        "mcp",
+        "gtfs",
+        "transit",
+        "open-source"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "github-api",
+        "confidence": "high",
+        "notes": "Verified via GitHub API (1 star, MIT, pushed 2026-09-20)."
+      },
+      "provenance": {
+        "discovered_via": "github",
+        "added_by": "enrich-central-on-qc",
+        "added_date": "2026-12-28"
+      },
+      "collection": "toronto-3d",
+      "collection_name": "Toronto 3D Index",
+      "jurisdiction": "ON",
+      "city": "Toronto",
+      "category_name": "Underground, PATH, Transit & Indoor 3D",
+      "dimension": "civic-transit"
     },
     {
       "id": "uoft-campus-3d",
@@ -6065,6 +9208,144 @@
       "dimension": "culture-community"
     },
     {
+      "id": "university-of-ottawa-press",
+      "name": "University of Ottawa Press",
+      "category": "open-publishing-journals",
+      "jurisdiction": "ON",
+      "city": "Ottawa",
+      "entry_type": [
+        "platform",
+        "document",
+        "archive"
+      ],
+      "url": "https://press.uottawa.ca/en/",
+      "summary": "North America's only fully bilingual university press, publishing peer-reviewed English and French scholarly books including open-access editions deposited via uO Research and open directories.",
+      "creators": [
+        "University of Ottawa Press"
+      ],
+      "coverage": {
+        "scope": "open-publishing"
+      },
+      "access": "freemium",
+      "status": "active",
+      "tags": [
+        "university-press",
+        "bilingual",
+        "open-access",
+        "ontario",
+        "uottawa"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "Verified HTTP 200 via direct urllib GET check. Offers open-access titles alongside print/commercial editions."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "col-education-oer",
+        "added_date": "2026-12-28"
+      },
+      "collection": "canada-open-education",
+      "collection_name": "Canada Open Education, Publishing & Repositories",
+      "category_name": "Open Scholarly Publishing, Journals & Consortia",
+      "dimension": "science-health-education"
+    },
+    {
+      "id": "ruor-uottawa",
+      "name": "uO Research / RUOR (University of Ottawa)",
+      "category": "institutional-repositories",
+      "jurisdiction": "ON",
+      "city": "Ottawa",
+      "entry_type": [
+        "archive",
+        "platform",
+        "research-paper"
+      ],
+      "url": "https://ruor.uottawa.ca/",
+      "summary": "Bilingual institutional repository of the University of Ottawa preserving and providing open access to theses, dissertations, faculty publications, and open-access books.",
+      "creators": [
+        "University of Ottawa Library"
+      ],
+      "coverage": {
+        "scope": "university-repository"
+      },
+      "access": "free-open",
+      "status": "active",
+      "tech_stack": [
+        "DSpace"
+      ],
+      "tags": [
+        "repository",
+        "open-access",
+        "uottawa",
+        "ontario",
+        "bilingual"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "Verified HTTP 200 via direct urllib GET check."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "col-education-oer",
+        "added_date": "2026-12-28"
+      },
+      "collection": "canada-open-education",
+      "collection_name": "Canada Open Education, Publishing & Repositories",
+      "category_name": "Canadian University Institutional Repositories",
+      "dimension": "science-health-education"
+    },
+    {
+      "id": "uwspace-uwaterloo",
+      "name": "UWSpace (University of Waterloo)",
+      "category": "institutional-repositories",
+      "jurisdiction": "ON",
+      "city": "Waterloo",
+      "entry_type": [
+        "archive",
+        "platform",
+        "research-paper"
+      ],
+      "url": "https://uwspace.uwaterloo.ca/",
+      "summary": "University of Waterloo open-access institutional repository providing permanent public access to electronic theses, dissertations, and scholarly research outputs.",
+      "creators": [
+        "University of Waterloo Library"
+      ],
+      "coverage": {
+        "scope": "university-repository"
+      },
+      "access": "free-open",
+      "status": "active",
+      "tech_stack": [
+        "DSpace"
+      ],
+      "tags": [
+        "repository",
+        "open-access",
+        "uwaterloo",
+        "ontario",
+        "theses"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "Verified HTTP 200 via direct urllib GET check."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "col-education-oer",
+        "added_date": "2026-12-28"
+      },
+      "collection": "canada-open-education",
+      "collection_name": "Canada Open Education, Publishing & Repositories",
+      "category_name": "Canadian University Institutional Repositories",
+      "dimension": "science-health-education"
+    },
+    {
       "id": "vexcel-3d-cities-toronto",
       "name": "Vexcel 3D Cities (Toronto)",
       "category": "commercial-aec-platforms",
@@ -6115,6 +9396,190 @@
       "city": "Toronto",
       "category_name": "Commercial, AEC & Enterprise Platforms",
       "dimension": "3d-spatial"
+    },
+    {
+      "id": "western-open-repository",
+      "name": "Western University Open Repository",
+      "category": "institutional-repositories",
+      "jurisdiction": "ON",
+      "city": "London",
+      "entry_type": [
+        "archive",
+        "platform",
+        "research-paper"
+      ],
+      "url": "https://uwo.scholaris.ca/",
+      "summary": "Western University open-access institutional repository hosted on Scholaris replacing legacy Scholarship@Western for theses, dissertations, and open-access publications.",
+      "creators": [
+        "Western Libraries"
+      ],
+      "coverage": {
+        "scope": "university-repository"
+      },
+      "access": "free-open",
+      "status": "active",
+      "tech_stack": [
+        "DSpace",
+        "Scholaris"
+      ],
+      "tags": [
+        "repository",
+        "open-access",
+        "western",
+        "ontario",
+        "theses"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "Verified HTTP 200 via direct urllib GET check. Legacy ir.lib.uwo.ca migrated to this Scholaris instance."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "col-education-oer",
+        "added_date": "2026-12-28"
+      },
+      "collection": "canada-open-education",
+      "collection_name": "Canada Open Education, Publishing & Repositories",
+      "category_name": "Canadian University Institutional Repositories",
+      "dimension": "science-health-education"
+    },
+    {
+      "id": "woodland-cultural-centre",
+      "name": "Woodland Cultural Centre",
+      "category": "archives-museums-reconciliation",
+      "jurisdiction": "ON",
+      "city": "Brantford",
+      "entry_type": [
+        "museum-archive",
+        "archive",
+        "platform"
+      ],
+      "url": "https://woodlandculturalcentre.ca/",
+      "summary": "Indigenous-run museum, gallery, and cultural centre in Brantford preserving Haudenosaunee art, language, history, and the former Mohawk Institute Residential School.",
+      "creators": [
+        "Woodland Cultural Centre"
+      ],
+      "coverage": {
+        "scope": "provincial-territorial",
+        "area_notes": "Brantford / Six Nations of the Grand River, Ontario."
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "haudenosaunee",
+        "ontario",
+        "museum",
+        "mohawk-institute",
+        "heritage"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "HTTP 200 verified via urllib GET (title: Woodland Cultural Centre - Indigenous Preservation Museum)."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "col-indigenous-languages",
+        "added_date": "2026-12-28"
+      },
+      "collection": "canada-indigenous-languages",
+      "collection_name": "Indigenous Knowledge, Languages, Treaties & Archives",
+      "category_name": "Archives, Virtual Museums & Reconciliation",
+      "dimension": "heritage-archives"
+    },
+    {
+      "id": "yrt-open-data",
+      "name": "York Region Transit (YRT) Open Data",
+      "category": "transit-civic-3d",
+      "city": "Newmarket",
+      "entry_type": [
+        "dataset",
+        "telemetry-feed"
+      ],
+      "url": "https://www.yrt.ca/about-yrt/open-data/",
+      "summary": "Official developer and open data page for York Region Transit providing static GTFS schedules and real-time transit feeds covering Viva bus rapid transit and local routes across York Region.",
+      "creators": [
+        "York Region Transit"
+      ],
+      "coverage": {
+        "scope": "ontario-provincial"
+      },
+      "access": "free-open",
+      "status": "active",
+      "formats": [
+        "GTFS",
+        "GTFS-RT"
+      ],
+      "tags": [
+        "yrt",
+        "viva",
+        "york-region",
+        "gtfs",
+        "transit"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "Verified HTTP 200 on yrt.ca/about-yrt/open-data/."
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "enrich-central-on-qc",
+        "added_date": "2026-12-28"
+      },
+      "collection": "ontario-ottawa-3d",
+      "collection_name": "Ottawa-Gatineau & Regional Ontario 3D Index",
+      "jurisdiction": "ON",
+      "category_name": "Transit Feeds & 3D Civic Visualizations",
+      "dimension": "civic-transit"
+    },
+    {
+      "id": "yorkspace-york",
+      "name": "YorkSpace (York University)",
+      "category": "institutional-repositories",
+      "jurisdiction": "ON",
+      "city": "Toronto",
+      "entry_type": [
+        "archive",
+        "platform",
+        "research-paper"
+      ],
+      "url": "https://yorkspace.library.yorku.ca/",
+      "summary": "York University open-access institutional repository collecting electronic theses, dissertations, faculty scholarship, and York research collections.",
+      "creators": [
+        "York University Libraries"
+      ],
+      "coverage": {
+        "scope": "university-repository"
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "repository",
+        "open-access",
+        "yorku",
+        "toronto",
+        "ontario"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "search-snippet",
+        "confidence": "medium",
+        "notes": "Automated urllib GET redirected to a browser challenge page (/challenge/); curl.exe -I returned HTTP 200. Confirmed active via search."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "col-education-oer",
+        "added_date": "2026-12-28"
+      },
+      "collection": "canada-open-education",
+      "collection_name": "Canada Open Education, Publishing & Repositories",
+      "category_name": "Canadian University Institutional Repositories",
+      "dimension": "science-health-education"
     }
   ]
 }

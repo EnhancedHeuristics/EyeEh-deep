@@ -10,10 +10,10 @@
   },
   "counts": {
     "collections": 4,
-    "entries": 19,
-    "free_open": 17,
+    "entries": 27,
+    "free_open": 25,
     "open_source": 2,
-    "high_confidence": 19,
+    "high_confidence": 27,
     "active_dimensions": 8
   },
   "collections": [
@@ -22,7 +22,7 @@
       "name": "Nunavut Open Geospatial, Ice & Heritage Index",
       "name_fr": "Index géospatial, des glaces et patrimonial ouvert du Nunavut",
       "city": "Iqaluit",
-      "entry_count": 16,
+      "entry_count": 24,
       "api_url": "https://deep.eyeeh.ca/v1/collections/nunavut-open-deep.json"
     }
   ],
@@ -81,6 +81,47 @@
       "city": "Iqaluit",
       "category_name": "Interactive Map Viewers & Marine Atlases",
       "dimension": "3d-spatial"
+    },
+    {
+      "id": "auyuittuq-national-park",
+      "name": "Auyuittuq National Park (Parks Canada)",
+      "category": "environment-climate-permafrost",
+      "entry_type": [
+        "platform",
+        "scientific-portal"
+      ],
+      "url": "https://parks.canada.ca/pn-np/nu/auyuittuq",
+      "summary": "Official Parks Canada portal for Auyuittuq National Park on Baffin Island, covering the Penny Ice Cap, Akshayuk Pass, glacial landscapes, and northern visitor safety.",
+      "creators": [
+        "Parks Canada"
+      ],
+      "coverage": {
+        "scope": "baffin-qikiqtaaluk"
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "parks",
+        "baffin-island",
+        "glaciers",
+        "nunavut"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "antigravity-agent",
+        "added_date": "2026-12-28"
+      },
+      "collection": "nunavut-open-deep",
+      "collection_name": "Nunavut Open Geospatial, Ice & Heritage Index",
+      "jurisdiction": "NU",
+      "city": "Iqaluit",
+      "category_name": "Sea Ice, Permafrost & Climate Research",
+      "dimension": "environment-climate"
     },
     {
       "id": "canada-nunavut-geoscience-office",
@@ -454,6 +495,89 @@
       "dimension": "heritage-archives"
     },
     {
+      "id": "kitikmeot-heritage-society",
+      "name": "Kitikmeot Heritage Society (Pitquhirnikkut Ilihautiniq)",
+      "category": "heritage-archives-place-names",
+      "entry_type": [
+        "museum-archive",
+        "language-resource"
+      ],
+      "url": "https://www.kitikmeotheritage.ca/",
+      "summary": "Inuit-led heritage organization based in Cambridge Bay preserving Inuinnait knowledge, Inuinnaqtun language revitalization, oral histories, and cultural collections in western Nunavut.",
+      "creators": [
+        "Pitquhirnikkut Ilihautiniq / Kitikmeot Heritage Society"
+      ],
+      "coverage": {
+        "scope": "nunavut-territorial"
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "inuit",
+        "heritage",
+        "language",
+        "cambridge-bay",
+        "nunavut"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "antigravity-agent",
+        "added_date": "2026-12-28"
+      },
+      "collection": "nunavut-open-deep",
+      "collection_name": "Nunavut Open Geospatial, Ice & Heritage Index",
+      "jurisdiction": "NU",
+      "city": "Iqaluit",
+      "category_name": "Inuit Place Names & Cultural Atlases",
+      "dimension": "heritage-archives"
+    },
+    {
+      "id": "nunavut-arctic-college",
+      "name": "Nunavut Arctic College",
+      "category": "research-community-media",
+      "entry_type": [
+        "platform",
+        "scientific-portal"
+      ],
+      "url": "https://www.arcticcollege.com/",
+      "summary": "Official portal for Nunavut's territorial post-secondary college with campuses in Iqaluit, Rankin Inlet, and Cambridge Bay, supporting education and northern research programs.",
+      "creators": [
+        "Nunavut Arctic College"
+      ],
+      "coverage": {
+        "scope": "city-of-iqaluit"
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "education",
+        "iqaluit",
+        "research",
+        "nunavut"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "academic",
+        "added_by": "antigravity-agent",
+        "added_date": "2026-12-28"
+      },
+      "collection": "nunavut-open-deep",
+      "collection_name": "Nunavut Open Geospatial, Ice & Heritage Index",
+      "jurisdiction": "NU",
+      "city": "Iqaluit",
+      "category_name": "Community Knowledge Apps & Research",
+      "dimension": "culture-community"
+    },
+    {
       "id": "govdata-portal-nu-stats",
       "name": "Nunavut Bureau of Statistics",
       "category": "provincial-territorial-portals",
@@ -718,6 +842,47 @@
       "dimension": "geospatial-maps"
     },
     {
+      "id": "nunavut-public-library-services",
+      "name": "Nunavut Public Library Services (NUPL)",
+      "category": "heritage-archives-place-names",
+      "entry_type": [
+        "platform",
+        "civic-tool"
+      ],
+      "url": "https://www.nupl.ca/",
+      "summary": "Territorial public library network serving communities across Nunavut with multilingual collections, shared catalogues, digital books, and literacy resources.",
+      "creators": [
+        "Nunavut Public Library Services"
+      ],
+      "coverage": {
+        "scope": "nunavut-territorial"
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "library",
+        "inuktut",
+        "public-access",
+        "nunavut"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "antigravity-agent",
+        "added_date": "2026-12-28"
+      },
+      "collection": "nunavut-open-deep",
+      "collection_name": "Nunavut Open Geospatial, Ice & Heritage Index",
+      "jurisdiction": "NU",
+      "city": "Iqaluit",
+      "category_name": "Inuit Place Names & Cultural Atlases",
+      "dimension": "heritage-archives"
+    },
+    {
       "id": "nunavut-research-institute",
       "name": "Nunavut Research Institute (NRI)",
       "category": "research-community-media",
@@ -804,6 +969,130 @@
       "dimension": "legal-registries-funding"
     },
     {
+      "id": "nunavut-tunngavik-inc",
+      "name": "Nunavut Tunngavik Incorporated (NTI)",
+      "category": "research-community-media",
+      "entry_type": [
+        "platform",
+        "civic-tool"
+      ],
+      "url": "https://tunngavik.com/",
+      "summary": "Official portal of the Inuit organization representing Inuit beneficiaries of the Nunavut Agreement, publishing treaty implementation reports, policies, and community resources.",
+      "creators": [
+        "Nunavut Tunngavik Incorporated"
+      ],
+      "coverage": {
+        "scope": "nunavut-territorial"
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "inuit",
+        "treaty",
+        "governance",
+        "nunavut"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "antigravity-agent",
+        "added_date": "2026-12-28"
+      },
+      "collection": "nunavut-open-deep",
+      "collection_name": "Nunavut Open Geospatial, Ice & Heritage Index",
+      "jurisdiction": "NU",
+      "city": "Iqaluit",
+      "category_name": "Community Knowledge Apps & Research",
+      "dimension": "culture-community"
+    },
+    {
+      "id": "nunavut-water-board",
+      "name": "Nunavut Water Board (NWB / OEN)",
+      "category": "official-open-data",
+      "entry_type": [
+        "registry",
+        "platform"
+      ],
+      "url": "https://www.nwb-oen.ca/",
+      "summary": "Public co-management institution regulating the use, management, and conservation of inland waters in Nunavut, with an open public registry of water licences and filings.",
+      "creators": [
+        "Nunavut Water Board"
+      ],
+      "coverage": {
+        "scope": "nunavut-territorial"
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "water",
+        "registry",
+        "governance",
+        "nunavut"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "antigravity-agent",
+        "added_date": "2026-12-28"
+      },
+      "collection": "nunavut-open-deep",
+      "collection_name": "Nunavut Open Geospatial, Ice & Heritage Index",
+      "jurisdiction": "NU",
+      "city": "Iqaluit",
+      "category_name": "Official Planning, Lands & Geoscience",
+      "dimension": "geospatial-maps"
+    },
+    {
+      "id": "chars-polar-knowledge-canada",
+      "name": "Polar Knowledge Canada (CHARS Campus)",
+      "category": "research-community-media",
+      "entry_type": [
+        "scientific-portal",
+        "platform"
+      ],
+      "url": "https://www.canada.ca/en/polar-knowledge.html",
+      "summary": "Federal agency headquartered at the Canadian High Arctic Research Station (CHARS) campus in Cambridge Bay, Nunavut, advancing polar science, technology, and Inuit knowledge.",
+      "creators": [
+        "Polar Knowledge Canada"
+      ],
+      "coverage": {
+        "scope": "nunavut-territorial"
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "arctic",
+        "chars",
+        "science",
+        "cambridge-bay",
+        "nunavut"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "antigravity-agent",
+        "added_date": "2026-12-28"
+      },
+      "collection": "nunavut-open-deep",
+      "collection_name": "Nunavut Open Geospatial, Ice & Heritage Index",
+      "jurisdiction": "NU",
+      "city": "Iqaluit",
+      "category_name": "Community Knowledge Apps & Research",
+      "dimension": "culture-community"
+    },
+    {
       "id": "siku-indigenous-knowledge-app",
       "name": "SIKU — The Indigenous Knowledge Social Network",
       "category": "research-community-media",
@@ -846,6 +1135,48 @@
       "city": "Iqaluit",
       "category_name": "Community Knowledge Apps & Research",
       "dimension": "culture-community"
+    },
+    {
+      "id": "sirmilik-national-park",
+      "name": "Sirmilik National Park (Parks Canada)",
+      "category": "environment-climate-permafrost",
+      "entry_type": [
+        "platform",
+        "scientific-portal"
+      ],
+      "url": "https://parks.canada.ca/pn-np/nu/sirmilik",
+      "summary": "Official Parks Canada portal for Sirmilik National Park on northern Baffin and Bylot islands in Nunavut, covering Arctic marine ecology, glaciers, and migratory seabird habitats.",
+      "creators": [
+        "Parks Canada"
+      ],
+      "coverage": {
+        "scope": "baffin-qikiqtaaluk"
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "parks",
+        "baffin-island",
+        "glaciers",
+        "wildlife",
+        "nunavut"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "antigravity-agent",
+        "added_date": "2026-12-28"
+      },
+      "collection": "nunavut-open-deep",
+      "collection_name": "Nunavut Open Geospatial, Ice & Heritage Index",
+      "jurisdiction": "NU",
+      "city": "Iqaluit",
+      "category_name": "Sea Ice, Permafrost & Climate Research",
+      "dimension": "environment-climate"
     },
     {
       "id": "smartice-sea-ice-monitoring",

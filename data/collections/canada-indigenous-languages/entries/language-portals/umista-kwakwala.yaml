@@ -1,0 +1,32 @@
+id: 'umista-kwakwala'
+name: 'U''mista Cultural Society Kwak̓wala Portal'
+category: 'language-portals'
+jurisdiction: BC
+city: Alert Bay
+entry_type:
+  - platform
+  - 'language-resource'
+  - 'audio-media'
+url: 'https://www.umistakwakwala.ca/'
+summary: 'Online Kwak̓wala language learning and cultural heritage portal maintained by the U''mista Cultural Society in Alert Bay supporting learners of Kwakwa̱ka̱''wakw language and traditions.'
+creators:
+  - 'U''mista Cultural Society'
+coverage:
+  scope: 'provincial-territorial'
+  area_notes: 'Alert Bay / northern Vancouver Island and adjacent mainland, British Columbia.'
+access: 'free-open'
+status: active
+tags:
+  - kwakwala
+  - kwakwakawakw
+  - bc
+  - 'language-learning'
+last_verified: '2026-12-28'
+verification:
+  method: 'fetched-page'
+  confidence: high
+  notes: 'HTTP 200 verified via curl.exe and urllib GET (title: Home | umistakwakwala U''mista Cultural Society Kwak̓wala).'
+provenance:
+  discovered_via: 'web-search'
+  added_by: 'col-indigenous-languages'
+  added_date: '2026-12-28'

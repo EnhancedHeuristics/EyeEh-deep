@@ -1,0 +1,38 @@
+id: oakville-open-data
+name: Town of Oakville Open Data Portal
+category: provincial-regional-gis
+city: Oakville
+entry_type:
+  - open-data-portal
+  - dataset
+url: https://portal-exploreoakville.opendata.arcgis.com/
+related_urls:
+  - label: Halton Region GeoHub
+    url: https://geohub-halton.opendata.arcgis.com/
+summary: 'Official ArcGIS Hub open data portal for the Town of Oakville covering municipal infrastructure, boundaries, parks, trails, planning, and environmental geospatial layers.'
+creators:
+  - Town of Oakville
+coverage:
+  scope: ontario-provincial
+access: free-open
+status: active
+formats:
+  - GeoJSON
+  - Shapefile
+  - CSV
+  - Esri REST
+tags:
+  - oakville
+  - halton-region
+  - open-data
+  - arcgis
+  - gis
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+  notes: Verified HTTP 200 on portal-exploreoakville.opendata.arcgis.com.
+provenance:
+  discovered_via: open-data-portal
+  added_by: enrich-central-on-qc
+  added_date: '2026-12-28'

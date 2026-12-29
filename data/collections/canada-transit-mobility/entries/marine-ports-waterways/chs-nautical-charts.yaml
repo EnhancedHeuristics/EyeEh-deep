@@ -1,0 +1,34 @@
+id: "chs-nautical-charts"
+name: "CHS Nautical Charts and Services"
+category: "marine-ports-waterways"
+jurisdiction: "CA"
+entry_type:
+  - "platform"
+  - "infrastructure-directory"
+url: "https://www.charts.gc.ca/index-eng.html"
+summary: "Official portal of the Canadian Hydrographic Service providing catalogues of electronic and paper nautical charts, sailing directions, and Canadian Tide and Current Tables for coastal and inland waterways."
+creators:
+  - "Canadian Hydrographic Service"
+  - "Fisheries and Oceans Canada"
+coverage:
+  scope: "canada-wide"
+access: "free-open"
+status: "active"
+formats:
+  - "Chart Catalogue"
+  - "Digital Charts"
+  - "Publications"
+tags:
+  - "marine"
+  - "hydrography"
+  - "nautical-charts"
+  - "navigation"
+last_verified: "2026-12-28"
+verification:
+  method: "fetched-page"
+  confidence: "high"
+  notes: "Verified HTTP 200 OK directly."
+provenance:
+  discovered_via: "web-search"
+  added_by: "col-transit"
+  added_date: "2026-12-28"

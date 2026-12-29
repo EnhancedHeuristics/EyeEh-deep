@@ -779,6 +779,79 @@
     border-block-end: none;
   }
 
+  .collection-filter-panel {
+    margin-block-end: 1.25rem;
+  }
+
+  .collection-filter-bar {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: flex-end;
+    justify-content: space-between;
+    gap: 0.75rem 1rem;
+  }
+
+  .collection-filter-bar .hint-line {
+    margin: 0;
+  }
+
+  .region-chip-row {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.45rem;
+    margin-block-start: 0.85rem;
+  }
+
+  .region-chip {
+    min-block-size: 32px;
+    border-radius: var(--radius-pill);
+    border: 1px solid var(--border-strong);
+    background: var(--surface-subtle);
+    color: var(--fg-secondary);
+    padding: 0.28rem 0.75rem;
+    font: inherit;
+    font-size: 0.82rem;
+    font-weight: 600;
+    cursor: pointer;
+  }
+
+  .region-chip:hover {
+    background: var(--accent-soft);
+    border-color: var(--accent);
+    color: var(--accent);
+  }
+
+  .region-chip[aria-pressed="true"] {
+    background: var(--accent);
+    border-color: var(--accent);
+    color: var(--accent-fg);
+  }
+
+  .region-section {
+    margin-block-start: 1.5rem;
+  }
+
+  .region-section:first-child {
+    margin-block-start: 0;
+  }
+
+  .region-section-header {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0.5rem 0.85rem;
+    padding-block-end: 0.45rem;
+    margin-block-end: 0.85rem;
+    border-block-end: 1px solid var(--border);
+  }
+
+  .region-heading {
+    margin: 0;
+    font-size: 1.15rem;
+    color: var(--fg);
+  }
+
   /* Canada 14-Jurisdiction Tile Cartogram */
   .cartogram-grid {
     display: grid;
@@ -1014,5 +1087,9 @@
 
   .muted {
     color: var(--muted);
+  }
+
+  [hidden] {
+    display: none !important;
   }
 }

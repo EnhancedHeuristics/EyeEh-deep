@@ -1,0 +1,41 @@
+id: "ontario-design-system"
+name: "Ontario Design System"
+category: "digital-services-design-systems"
+jurisdiction: "ON"
+entry_type:
+  - "tool-library"
+  - "platform"
+  - "source-code"
+url: "https://designsystem.ontario.ca/"
+repo_url: "https://github.com/ongov/ontario-design-system"
+summary: "Official Government of Ontario design system offering accessible web components, framework wrappers, typography, icons, and global styles for consistent provincial digital services."
+creators:
+  - "Government of Ontario"
+year_published: 2024
+last_updated: "2026-12-27"
+coverage:
+  scope: "provincial-territorial"
+access: "free-open"
+status: "active"
+license: "Apache-2.0"
+open_source: true
+tech_stack:
+  - "TypeScript"
+  - "Stencil"
+  - "SCSS"
+key_metrics: "GitHub stars: 12; forks: 3; primary language: TypeScript."
+tags:
+  - "ontario"
+  - "design-system"
+  - "web-components"
+  - "aoda"
+  - "wcag"
+last_verified: "2026-12-28"
+verification:
+  method: "fetched-page"
+  confidence: "high"
+  notes: "Verified HTTP 200 on designsystem.ontario.ca; repo metadata verified via GitHub API."
+provenance:
+  discovered_via: "web-search"
+  added_by: "col-civic-open-source"
+  added_date: "2026-12-28"

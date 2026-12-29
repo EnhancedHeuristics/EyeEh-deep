@@ -1,0 +1,32 @@
+id: heritage-toronto-portal
+name: Heritage Toronto
+category: historical-temporal
+entry_type:
+  - museum-archive
+  - platform
+url: https://www.heritagetoronto.org/
+related_urls:
+  - label: Architectural Conservancy Ontario
+    url: https://acontario.ca/
+summary: 'Public heritage charity portal documenting Toronto’s architectural history, commemorative plaques, neighbourhood walking tours, and cultural storytelling initiatives.'
+creators:
+  - Heritage Toronto
+coverage:
+  scope: city-of-toronto
+access: free-open
+status: active
+tags:
+  - heritage
+  - toronto
+  - plaques
+  - architecture
+  - history
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+  notes: Verified HTTP 200 on heritagetoronto.org and acontario.ca.
+provenance:
+  discovered_via: web-search
+  added_by: enrich-central-on-qc
+  added_date: '2026-12-28'

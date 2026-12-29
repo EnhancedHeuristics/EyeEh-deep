@@ -1,0 +1,26 @@
+id: canada-open-education
+name: Canada Open Education, Publishing & Repositories
+name_fr: Éducation ouverte, édition savante et dépôts canadiens
+summary: Curated index of Canadian open educational resources (OER), open textbook networks, scholarly open-access publishing platforms, library consortia, university presses, and institutional research repositories across provinces.
+summary_fr: Répertoire organisé des ressources éducatives libres (REL) canadiennes, réseaux de manuels ouverts, plateformes d'édition savante en libre accès, consortiums de bibliothèques, presses universitaires et dépôts institutionnels de recherche.
+jurisdiction: CA
+dimensions:
+  - science-health-education
+status: active
+coverage_scopes:
+  - pan-canadian
+  - provincial-oer
+  - university-repository
+  - open-publishing
+  - regional-academic
+maintainer: TitanHold / EyeEh-deep
+roadmap_doc: docs/ROADMAP.md
+created_date: '2026-12-28'
+tags:
+  - canada
+  - open-education
+  - oer
+  - open-access
+  - open-publishing
+  - repositories
+  - universities

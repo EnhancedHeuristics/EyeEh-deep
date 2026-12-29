@@ -17,6 +17,9 @@ Every collection category maps to one primary dimension:
 | `government-open-data` | Government Open Data, Statistics & Legislation | Federal, P/T, and municipal open-data portals, APIs, economic indicators, bills, statutes, recalls, immigration data |
 | `legal-registries-funding` | Legal Intelligence, Corporate Registries & Public Funding | Corporate registries, sector regulators, court/privacy feeds, federal & P/T grants, RDAs, R&D tax credits |
 | `digital-infra-energy` | Digital Infrastructure, Telecom, Energy & Space | Subsea/long-haul fibre maps, IXPs, routing telemetry, data centres, power grids, satellites, spectrum policy |
+| `science-health-education` | Open Science, Public Health & Education | Open scientific portals, public health surveillance, marine/polar research, biodiversity records, open textbooks, university repositories |
+| `arts-culture-media` | Canadian Culture, Museums, Libraries & Open Media | Museum collections, digital libraries, film/broadcast archives, public-domain imagery, open audio repositories, cultural heritage portals |
+| `indigenous-language-civic` | Indigenous Knowledge, Languages & Open Civic Tech | Indigenous-led language revitalization archives, dictionaries/audio corpora, Treaty mapping, parliamentary trackers, open civic-tech tools |
 
 ## 2. Collection #1: `toronto-3d` Coverage Scopes
 

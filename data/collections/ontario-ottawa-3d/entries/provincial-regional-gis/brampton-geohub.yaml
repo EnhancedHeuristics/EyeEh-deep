@@ -1,0 +1,35 @@
+id: brampton-geohub
+name: Brampton GeoHub
+category: provincial-regional-gis
+city: Brampton
+entry_type:
+  - open-data-portal
+  - web-app
+url: https://geohub.brampton.ca/
+summary: 'Official ArcGIS Hub geospatial portal for the City of Brampton offering downloadable municipal GIS datasets, zoning maps, transit schedules, StoryMaps, and interactive dashboards.'
+creators:
+  - City of Brampton
+coverage:
+  scope: ontario-provincial
+access: free-open
+status: active
+formats:
+  - GeoJSON
+  - Shapefile
+  - CSV
+  - Esri REST
+tags:
+  - brampton
+  - peel-region
+  - geohub
+  - open-data
+  - gis
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+  notes: Verified HTTP 200 on geohub.brampton.ca.
+provenance:
+  discovered_via: open-data-portal
+  added_by: enrich-central-on-qc
+  added_date: '2026-12-28'

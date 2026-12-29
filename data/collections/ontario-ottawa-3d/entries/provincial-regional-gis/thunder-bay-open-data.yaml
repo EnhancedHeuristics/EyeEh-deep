@@ -1,0 +1,35 @@
+id: thunder-bay-open-data
+name: City of Thunder Bay Open Data Hub
+category: provincial-regional-gis
+city: Thunder Bay
+entry_type:
+  - open-data-portal
+  - dataset
+url: https://open-data-city-of-thunder-bay-thunderbay.hub.arcgis.com/
+summary: 'Official ArcGIS Hub open data portal for the City of Thunder Bay serving municipal geospatial features, zoning, infrastructure, and Lake Superior regional planning datasets.'
+creators:
+  - City of Thunder Bay
+coverage:
+  scope: ontario-provincial
+access: free-open
+status: active
+formats:
+  - GeoJSON
+  - Shapefile
+  - CSV
+  - Esri REST
+tags:
+  - thunder-bay
+  - northern-ontario
+  - open-data
+  - arcgis
+  - gis
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+  notes: Verified HTTP 200 on open-data-city-of-thunder-bay-thunderbay.hub.arcgis.com.
+provenance:
+  discovered_via: open-data-portal
+  added_by: enrich-central-on-qc
+  added_date: '2026-12-28'

@@ -1,0 +1,33 @@
+id: "nrcan-neud-database"
+name: "Comprehensive Energy Use Database (NEUD)"
+category: "energy-natural-resources"
+jurisdiction: "CA"
+entry_type:
+  - "dataset"
+  - "platform"
+url: "https://oee.nrcan.gc.ca/corporate/statistics/neud/dpa/menus/trends/comprehensive_tables/list.cfm"
+summary: "Sectoral energy-use database maintained by Natural Resources Canada's Office of Energy Efficiency tracking secondary energy consumption, activity indices, and GHG emissions across residential, commercial, industrial, transport, and agriculture sectors."
+creators:
+  - "Natural Resources Canada"
+coverage:
+  scope: "canada-wide"
+access: "free-open"
+status: "active"
+license: "Open Government Licence - Canada"
+formats:
+  - "HTML"
+  - "XLSX"
+tags:
+  - "energy-efficiency"
+  - "nrcan"
+  - "emissions"
+  - "neud"
+  - "statistics"
+last_verified: "2026-12-28"
+verification:
+  method: "fetched-page"
+  confidence: "high"
+provenance:
+  discovered_via: "open-data-portal"
+  added_by: "col-economy-housing"
+  added_date: "2026-12-28"

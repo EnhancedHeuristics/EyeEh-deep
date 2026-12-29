@@ -1,0 +1,35 @@
+id: "nrcan-energy-fact-book"
+name: "NRCan Energy Fact Book"
+category: "energy-natural-resources"
+jurisdiction: "CA"
+entry_type:
+  - "document"
+  - "dataset"
+url: "https://energy-information.canada.ca/en/energy-facts"
+summary: "Annual reference published through the Canadian Centre for Energy Information summarizing Canada's energy production, trade, capital investments, clean power, efficiency trends, and economic indicators."
+creators:
+  - "Natural Resources Canada"
+  - "Statistics Canada"
+coverage:
+  scope: "canada-wide"
+access: "free-open"
+status: "active"
+license: "Open Government Licence - Canada"
+formats:
+  - "HTML"
+  - "PDF"
+  - "XLSX"
+tags:
+  - "energy"
+  - "nrcan"
+  - "fact-book"
+  - "renewables"
+  - "oil-gas"
+last_verified: "2026-12-28"
+verification:
+  method: "fetched-page"
+  confidence: "high"
+provenance:
+  discovered_via: "open-data-portal"
+  added_by: "col-economy-housing"
+  added_date: "2026-12-28"

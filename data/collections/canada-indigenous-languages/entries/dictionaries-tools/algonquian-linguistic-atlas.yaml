@@ -1,0 +1,33 @@
+id: 'algonquian-linguistic-atlas'
+name: Algonquian Linguistics Atlas
+category: 'dictionaries-tools'
+jurisdiction: CA
+entry_type:
+  - platform
+  - 'language-resource'
+  - 'api-tiles'
+url: 'https://atlas-ling.ca/'
+summary: 'Interactive linguistic atlas and hub linking collaborative multimedia dictionaries, conversation guides, and regional language maps across Algonquian languages including Cree, Innu, Naskapi, Ojibwe, and Blackfoot.'
+creators:
+  - Carleton University
+  - Algonquian community partners
+coverage:
+  scope: 'pan-canadian'
+  area_notes: Covers Algonquian languages across Canada and neighbouring regions.
+access: 'free-open'
+status: active
+tags:
+  - algonquian
+  - linguistics
+  - atlas
+  - dictionaries
+  - maps
+last_verified: '2026-12-28'
+verification:
+  method: 'fetched-page'
+  confidence: high
+  notes: 'HTTP 200 verified via urllib GET (title: Algonquian Linguistics Atlas).'
+provenance:
+  discovered_via: 'web-search'
+  added_by: 'col-indigenous-languages'
+  added_date: '2026-12-28'

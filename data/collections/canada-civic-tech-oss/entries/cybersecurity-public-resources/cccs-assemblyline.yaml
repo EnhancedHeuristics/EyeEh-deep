@@ -1,0 +1,40 @@
+id: "cccs-assemblyline"
+name: "Assemblyline 4 — Open-Source Malware Triage"
+category: "cybersecurity-public-resources"
+entry_type:
+  - "source-code"
+  - "tool-library"
+  - "platform"
+url: "https://cybercentrecanada.github.io/assemblyline4_docs/"
+repo_url: "https://github.com/CybercentreCanada/assemblyline"
+summary: "Scalable open-source file triage and malware-analysis framework developed by the Canadian Centre for Cyber Security to automate static and dynamic threat inspection across large volumes."
+creators:
+  - "Canadian Centre for Cyber Security"
+year_published: 2020
+last_updated: "2026-12-16"
+coverage:
+  scope: "canada-wide"
+access: "free-open"
+status: "active"
+license: "MIT"
+open_source: true
+tech_stack:
+  - "Python"
+  - "Docker"
+  - "Kubernetes"
+key_metrics: "GitHub stars: 589; forks: 47; primary language: Python."
+tags:
+  - "malware-analysis"
+  - "cybersecurity"
+  - "soc"
+  - "open-source"
+  - "federal"
+last_verified: "2026-12-28"
+verification:
+  method: "fetched-page"
+  confidence: "high"
+  notes: "Verified HTTP 200 on Assemblyline 4 docs; repo metadata verified via GitHub API."
+provenance:
+  discovered_via: "web-search"
+  added_by: "col-civic-open-source"
+  added_date: "2026-12-28"

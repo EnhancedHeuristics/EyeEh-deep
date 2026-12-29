@@ -1,0 +1,33 @@
+id: "bccdc-disease-control"
+name: "BC Centre for Disease Control (BCCDC)"
+category: "health-biomedical-data"
+jurisdiction: "BC"
+entry_type:
+  - "scientific-portal"
+  - "dataset"
+  - "platform"
+url: "https://www.bccdc.ca/"
+summary: "Provincial public health agency for British Columbia publishing communicable disease surveillance reports, laboratory guidance, environmental health alerts, and open population-health resources."
+creators:
+  - "BC Centre for Disease Control"
+coverage:
+  scope: "provincial-territorial"
+access: "free-open"
+status: "active"
+formats:
+  - "HTML"
+  - "PDF"
+  - "CSV"
+tags:
+  - "bc"
+  - "public-health"
+  - "surveillance"
+  - "communicable-disease"
+last_verified: "2026-12-28"
+verification:
+  method: "fetched-page"
+  confidence: "high"
+provenance:
+  discovered_via: "web-search"
+  added_by: "col-science-health"
+  added_date: "2026-12-28"

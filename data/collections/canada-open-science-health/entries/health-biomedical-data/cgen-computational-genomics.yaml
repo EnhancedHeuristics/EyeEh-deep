@@ -1,0 +1,30 @@
+id: "cgen-computational-genomics"
+name: "CGEn (Canadian Genomics Enterprise)"
+category: "health-biomedical-data"
+entry_type:
+  - "scientific-portal"
+  - "platform"
+url: "https://www.cgen.ca/"
+summary: "Canada's national platform for genome sequencing, bioinformatics tools, and genomics research infrastructure serving academic, public, and private-sector scientists."
+creators:
+  - "CGEn"
+coverage:
+  scope: "canada-wide"
+access: "academic-request"
+status: "active"
+formats:
+  - "HTML"
+tags:
+  - "genomics"
+  - "sequencing"
+  - "bioinformatics"
+  - "infrastructure"
+  - "canada"
+last_verified: "2026-12-28"
+verification:
+  method: "fetched-page"
+  confidence: "high"
+provenance:
+  discovered_via: "web-search"
+  added_by: "col-science-health"
+  added_date: "2026-12-28"

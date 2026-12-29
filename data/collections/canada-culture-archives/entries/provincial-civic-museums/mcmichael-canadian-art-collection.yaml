@@ -1,0 +1,31 @@
+id: mcmichael-canadian-art-collection
+name: McMichael Canadian Art Collection
+category: provincial-civic-museums
+jurisdiction: 'ON'
+city: Kleinburg
+entry_type:
+  - museum-archive
+  - platform
+url: https://mcmichael.com/
+summary: Major public gallery in Kleinburg dedicated exclusively to Canadian art, including the Group of Seven, Tom Thomson, Indigenous artists, and contemporary Canadian creators.
+creators:
+  - McMichael Canadian Art Collection
+coverage:
+  scope: provincial-regional
+access: free-open
+status: active
+tags:
+  - mcmichael
+  - group-of-seven
+  - art
+  - ontario
+  - gallery
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+  notes: Verified HTTP 200 via direct GET check; title Home to the Art of Canada | McMichael Canadian Art Collection.
+provenance:
+  discovered_via: web-search
+  added_by: col-culture-libraries
+  added_date: '2026-12-28'

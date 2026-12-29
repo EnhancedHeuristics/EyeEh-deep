@@ -1,0 +1,33 @@
+id: "inspq-quebec-public-health"
+name: "Institut national de santé publique du Québec (INSPQ)"
+category: "health-biomedical-data"
+jurisdiction: "QC"
+entry_type:
+  - "scientific-portal"
+  - "dataset"
+  - "platform"
+url: "https://www.inspq.qc.ca/"
+summary: "Québec's public health expertise and reference centre producing epidemiological surveillance, environmental health analyses, infectious-disease monitoring, and public research reports."
+creators:
+  - "Institut national de santé publique du Québec"
+coverage:
+  scope: "provincial-territorial"
+access: "free-open"
+status: "active"
+formats:
+  - "HTML"
+  - "PDF"
+tags:
+  - "quebec"
+  - "inspq"
+  - "public-health"
+  - "epidemiology"
+last_verified: "2026-12-28"
+verification:
+  method: "search-snippet"
+  confidence: "medium"
+  notes: "HTTP 403 bot/WAF protection observed on automated urllib and curl checks; official domain verified via web search."
+provenance:
+  discovered_via: "web-search"
+  added_by: "col-science-health"
+  added_date: "2026-12-28"

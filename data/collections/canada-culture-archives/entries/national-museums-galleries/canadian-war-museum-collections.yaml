@@ -1,0 +1,30 @@
+id: canadian-war-museum-collections
+name: Canadian War Museum Online Collections
+category: national-museums-galleries
+entry_type:
+  - museum-archive
+  - archive
+  - platform
+url: https://www.warmuseum.ca/collections/
+summary: Searchable national military history collection portal featuring digitized artifacts, photographs, posters, letters, artworks, and oral histories spanning Canadian conflicts.
+creators:
+  - Canadian War Museum
+coverage:
+  scope: pan-canadian
+access: free-open
+status: active
+tags:
+  - war-museum
+  - military-history
+  - artifacts
+  - archives
+  - canada
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+  notes: Verified HTTP 200 via direct GET check; title Search Collections.
+provenance:
+  discovered_via: web-search
+  added_by: col-culture-libraries
+  added_date: '2026-12-28'

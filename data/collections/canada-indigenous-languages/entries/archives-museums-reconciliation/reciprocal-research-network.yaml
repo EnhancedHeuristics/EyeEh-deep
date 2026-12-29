@@ -1,0 +1,36 @@
+id: 'reciprocal-research-network'
+name: Reciprocal Research Network (RRN)
+category: 'archives-museums-reconciliation'
+jurisdiction: BC
+city: Vancouver
+entry_type:
+  - platform
+  - 'museum-archive'
+  - archive
+url: 'https://www.rrncommunity.org/'
+summary: 'Collaborative research platform co-developed by First Nations communities and the UBC Museum of Anthropology enabling shared study and attribution of Northwest Coast and global Indigenous heritage collections.'
+creators:
+  - Musqueam Indian Band
+  - 'Stó:lō Nation'
+  - 'U''mista Cultural Society'
+  - UBC Museum of Anthropology
+coverage:
+  scope: 'global-with-canada'
+  area_notes: 'Co-developed in British Columbia with participating museums worldwide.'
+access: 'free-open'
+status: active
+tags:
+  - heritage
+  - collections
+  - bc
+  - 'collaborative-research'
+  - museums
+last_verified: '2026-12-28'
+verification:
+  method: 'fetched-page'
+  confidence: high
+  notes: 'HTTP 200 verified via urllib GET (title: RRN).'
+provenance:
+  discovered_via: 'web-search'
+  added_by: 'col-indigenous-languages'
+  added_date: '2026-12-28'

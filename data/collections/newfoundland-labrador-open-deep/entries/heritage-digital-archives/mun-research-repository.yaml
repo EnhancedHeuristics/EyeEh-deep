@@ -1,0 +1,27 @@
+id: mun-research-repository
+name: Memorial University Research Repository
+category: heritage-digital-archives
+entry_type:
+- archive
+- platform
+url: https://memorial.scholaris.ca/
+summary: Institutional open-access research repository of Memorial University of Newfoundland providing theses, scholarly publications, and research outputs from across the university.
+creators:
+- Memorial University Libraries
+coverage:
+  scope: nl-provincial
+access: free-open
+status: active
+tags:
+- repository
+- research
+- memorial-university
+- newfoundland
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+provenance:
+  discovered_via: academic
+  added_by: antigravity-agent
+  added_date: '2026-12-28'

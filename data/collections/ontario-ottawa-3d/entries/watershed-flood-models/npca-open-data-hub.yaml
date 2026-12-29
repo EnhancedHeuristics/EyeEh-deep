@@ -1,0 +1,38 @@
+id: npca-open-data-hub
+name: Niagara Peninsula Conservation Authority Open Data
+category: watershed-flood-models
+city: Welland
+entry_type:
+  - open-data-portal
+  - dataset
+url: https://npca-camaps.opendata.arcgis.com/
+related_urls:
+  - label: NPCA Official Site
+    url: https://npca.ca/
+summary: 'ArcGIS Hub open data portal operated by the Niagara Peninsula Conservation Authority providing natural hazard, natural heritage, watershed boundary, and terrain layers.'
+creators:
+  - Niagara Peninsula Conservation Authority
+coverage:
+  scope: hamilton-niagara
+access: free-open
+status: active
+formats:
+  - GeoJSON
+  - Shapefile
+  - CSV
+  - Esri REST
+tags:
+  - npca
+  - niagara
+  - watershed
+  - flood-hazard
+  - conservation
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+  notes: Verified HTTP 200 on npca-camaps.opendata.arcgis.com and npca.ca.
+provenance:
+  discovered_via: open-data-portal
+  added_by: enrich-central-on-qc
+  added_date: '2026-12-28'

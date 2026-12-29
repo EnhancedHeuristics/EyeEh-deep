@@ -1,0 +1,37 @@
+id: 'indigenous-peoples-atlas-canada'
+name: Indigenous Peoples Atlas of Canada
+category: 'territories-treaties-maps'
+jurisdiction: CA
+entry_type:
+  - 'web-app'
+  - 'museum-archive'
+  - platform
+url: 'https://indigenouspeoplesatlasofcanada.ca/'
+summary: 'Interactive national atlas created by the Royal Canadian Geographical Society in partnership with the Assembly of First Nations, Inuit Tapiriit Kanatami, Métis National Council, NCTR, and Indspire.'
+creators:
+  - Royal Canadian Geographical Society
+  - Assembly of First Nations
+  - Inuit Tapiriit Kanatami
+  - Métis National Council
+  - NCTR
+coverage:
+  scope: 'pan-canadian'
+  area_notes: 'Canada-wide coverage of First Nations, Inuit, and Métis histories, languages, and treaties.'
+access: 'free-open'
+status: active
+tags:
+  - atlas
+  - canada
+  - 'first-nations'
+  - inuit
+  - metis
+  - treaties
+last_verified: '2026-12-28'
+verification:
+  method: 'fetched-page'
+  confidence: high
+  notes: 'HTTP 200 verified via urllib GET (title: Indigenous Peoples Atlas of Canada).'
+provenance:
+  discovered_via: 'web-search'
+  added_by: 'col-indigenous-languages'
+  added_date: '2026-12-28'

@@ -1,0 +1,33 @@
+id: ecampusontario-h5p-studio
+name: eCampusOntario H5P Studio
+category: oer-open-textbooks
+jurisdiction: 'ON'
+entry_type:
+  - platform
+  - open-textbook
+  - web-app
+url: https://h5pstudio.ecampusontario.ca/
+summary: Shared catalogue of reusable interactive H5P learning objects created by Ontario post-secondary educators for embedding into courses and open textbooks.
+creators:
+  - eCampusOntario
+coverage:
+  scope: provincial-oer
+access: free-open
+status: active
+tech_stack:
+  - H5P
+tags:
+  - oer
+  - h5p
+  - interactive-learning
+  - ontario
+  - ecampusontario
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+  notes: Verified HTTP 200 via direct urllib GET check.
+provenance:
+  discovered_via: web-search
+  added_by: col-education-oer
+  added_date: '2026-12-28'

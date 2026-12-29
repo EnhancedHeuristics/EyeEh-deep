@@ -1,0 +1,34 @@
+id: "marine-atlantic-portal"
+name: "Marine Atlantic Ferry Service"
+category: "marine-ports-waterways"
+jurisdiction: "CA"
+entry_type:
+  - "platform"
+  - "infrastructure-directory"
+url: "https://www.marineatlantic.ca/"
+summary: "Federal Crown corporation portal for ferry crossings linking Nova Scotia and Newfoundland and Labrador, providing schedules, operational updates, and public corporate reporting."
+creators:
+  - "Marine Atlantic"
+coverage:
+  scope: "regional-corridor"
+  area_notes: "Nova Scotia to Newfoundland and Labrador"
+access: "free-open"
+status: "active"
+formats:
+  - "Web Portal"
+  - "Schedules"
+tags:
+  - "ferries"
+  - "marine"
+  - "atlantic-canada"
+  - "nl"
+  - "ns"
+last_verified: "2026-12-28"
+verification:
+  method: "fetched-page"
+  confidence: "medium"
+  notes: "HTTP 200 confirmed; client-side rendered page returned no HTML title tag."
+provenance:
+  discovered_via: "web-search"
+  added_by: "col-transit"
+  added_date: "2026-12-28"

@@ -1,0 +1,34 @@
+id: carl-abrc
+name: Canadian Association of Research Libraries (CARL / ABRC)
+category: open-publishing-journals
+jurisdiction: CA
+entry_type:
+  - platform
+  - document
+  - scientific-portal
+url: https://www.carl-abrc.ca/
+related_urls:
+  - label: CARL Open Access Portal
+    url: https://www.carl-abrc.ca/advancing-research/scholarly-communication/open-access/
+summary: "National leadership body for Canada's research libraries advancing open access, open science, scholarly communication, research data management, and shared repository infrastructure."
+creators:
+  - Canadian Association of Research Libraries (CARL / ABRC)
+coverage:
+  scope: pan-canadian
+access: free-open
+status: active
+tags:
+  - libraries
+  - open-access
+  - open-science
+  - policy
+  - bilingual
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+  notes: Verified HTTP 200 via direct urllib GET check.
+provenance:
+  discovered_via: web-search
+  added_by: col-education-oer
+  added_date: '2026-12-28'

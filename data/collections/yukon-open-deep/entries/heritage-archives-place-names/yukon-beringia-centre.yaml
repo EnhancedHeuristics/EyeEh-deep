@@ -1,0 +1,27 @@
+id: yukon-beringia-centre
+name: Yukon Beringia Interpretive Centre
+category: heritage-archives-place-names
+entry_type:
+- museum-archive
+- platform
+url: https://beringia.com/
+summary: Official portal for the Yukon Beringia Interpretive Centre in Whitehorse, presenting Ice Age archaeology, paleontology, First Nations heritage, and ancient Beringian ecosystems.
+creators:
+- Government of Yukon — Beringia Interpretive Centre
+coverage:
+  scope: city-of-whitehorse
+access: in-person-ticketed
+status: active
+tags:
+- museum
+- paleontology
+- whitehorse
+- yukon
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+provenance:
+  discovered_via: web-search
+  added_by: antigravity-agent
+  added_date: '2026-12-28'

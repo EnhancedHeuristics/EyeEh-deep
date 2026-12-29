@@ -1,0 +1,31 @@
+id: 'legacy-of-hope-foundation'
+name: Legacy of Hope Foundation
+category: 'archives-museums-reconciliation'
+jurisdiction: CA
+entry_type:
+  - 'museum-archive'
+  - platform
+  - document
+url: 'https://legacyofhope.ca/'
+summary: 'National Indigenous-led charitable organization publishing free educational exhibitions, oral histories, and learning toolkits on the history and impacts of the Residential and Day School systems.'
+creators:
+  - Legacy of Hope Foundation
+coverage:
+  scope: 'pan-canadian'
+  area_notes: 'Canada-wide educational resources.'
+access: 'free-open'
+status: active
+tags:
+  - reconciliation
+  - exhibitions
+  - education
+  - 'residential-schools'
+last_verified: '2026-12-28'
+verification:
+  method: 'fetched-page'
+  confidence: high
+  notes: 'HTTP 200 verified via urllib GET (title: Home - Legacy of Hope Foundation).'
+provenance:
+  discovered_via: 'web-search'
+  added_by: 'col-indigenous-languages'
+  added_date: '2026-12-28'

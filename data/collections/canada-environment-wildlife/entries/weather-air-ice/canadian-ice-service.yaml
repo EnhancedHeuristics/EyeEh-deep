@@ -1,0 +1,37 @@
+id: "canadian-ice-service"
+name: "Canadian Ice Service (CIS)"
+category: "weather-air-ice"
+jurisdiction: "CA"
+entry_type:
+  - "scientific-portal"
+  - "telemetry-feed"
+  - "dataset"
+url: "https://www.canada.ca/en/environment-climate-change/services/ice-forecasts-observations.html"
+related_urls:
+  - label: "Canadian Ice Service Legacy Portal"
+    url: "https://ice-glaces.ec.gc.ca"
+  - label: "CIS Historical Ice Archive"
+    url: "https://iceweb1.cis.ec.gc.ca/Archive/page1.xhtml"
+summary: "Canada's authoritative maritime ice monitoring and forecasting service covering Arctic waters, Hudson Bay, the East Coast, and the Great Lakes in partnership with the Canadian Coast Guard and North American Ice Service."
+creators:
+  - "Environment and Climate Change Canada (Canadian Ice Service)"
+coverage:
+  scope: "coastal-marine"
+access: "free-open"
+status: "active"
+license: "Open Government Licence - Canada"
+tags:
+  - "sea-ice"
+  - "icebergs"
+  - "arctic"
+  - "great-lakes"
+  - "navigation"
+last_verified: "2026-12-28"
+verification:
+  method: "fetched-page"
+  confidence: "high"
+  notes: "HTTP 200 verified across Canada.ca hub and both related CIS portals."
+provenance:
+  discovered_via: "web-search"
+  added_by: "col-climate-nature"
+  added_date: "2026-12-28"

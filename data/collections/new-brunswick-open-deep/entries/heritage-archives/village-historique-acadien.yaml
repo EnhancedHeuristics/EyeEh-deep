@@ -1,0 +1,27 @@
+id: village-historique-acadien
+name: Village Historique Acadien
+category: heritage-archives
+entry_type:
+- museum-archive
+- platform
+url: https://villagehistoriqueacadien.com/
+summary: Official site for the Acadian living history village in Bertrand near Caraquet, preserving historic Acadian architecture, crafts, and cultural heritage in New Brunswick.
+creators:
+- Village Historique Acadien
+coverage:
+  scope: new-brunswick-provincial
+access: in-person-ticketed
+status: active
+tags:
+- acadian
+- heritage
+- museum
+- new-brunswick
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+provenance:
+  discovered_via: web-search
+  added_by: antigravity-agent
+  added_date: '2026-12-28'

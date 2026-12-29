@@ -1,0 +1,40 @@
+id: "gc-forms"
+name: "GC Forms (Formulaires GC)"
+category: "digital-services-design-systems"
+entry_type:
+  - "civic-tool"
+  - "platform"
+  - "source-code"
+url: "https://forms-formulaires.alpha.canada.ca/"
+repo_url: "https://github.com/cds-snc/platform-forms-client"
+summary: "Bilingual, accessible form-building service developed by the Canadian Digital Service enabling federal departments to publish and collect online public forms with an open-source Next.js client."
+creators:
+  - "Canadian Digital Service"
+year_published: 2020
+last_updated: "2026-12-24"
+coverage:
+  scope: "canada-wide"
+access: "free-open"
+status: "active"
+license: "MIT"
+open_source: true
+tech_stack:
+  - "TypeScript"
+  - "Next.js"
+  - "React"
+key_metrics: "GitHub stars: 46; forks: 23; primary language: TypeScript."
+tags:
+  - "forms"
+  - "accessibility"
+  - "bilingual"
+  - "cds-snc"
+  - "digital-government"
+last_verified: "2026-12-28"
+verification:
+  method: "fetched-page"
+  confidence: "high"
+  notes: "Verified HTTP 200 on forms-formulaires.alpha.canada.ca; repo verified via GitHub API."
+provenance:
+  discovered_via: "web-search"
+  added_by: "col-civic-open-source"
+  added_date: "2026-12-28"

@@ -1,0 +1,30 @@
+id: manitoba-parks
+name: Manitoba Parks & Protected Spaces Portal
+category: flood-hydrology-climate
+entry_type:
+  - platform
+  - archive
+url: https://www.gov.mb.ca/sd/parks/
+summary: Official Government of Manitoba portal for provincial parks, ecological reserves, park maps, watershed conservation notices, and backcountry trail resources across the province.
+creators:
+  - Government of Manitoba
+  - Manitoba Parks
+coverage:
+  scope: manitoba-provincial
+  area_notes: Province-wide Manitoba provincial park system.
+access: free-open
+status: active
+tags:
+  - manitoba-parks
+  - protected-areas
+  - conservation
+  - maps
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+  notes: HTTP 200 verified ('Manitoba Parks | Parks and Protected Spaces').
+provenance:
+  discovered_via: web-search
+  added_by: enrich-west-prairies
+  added_date: '2026-12-28'

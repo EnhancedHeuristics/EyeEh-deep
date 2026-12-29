@@ -1,0 +1,31 @@
+id: agns-collections-online
+name: Art Gallery of Nova Scotia — Collections Online
+category: provincial-civic-museums
+jurisdiction: NS
+city: Halifax
+entry_type:
+  - museum-archive
+  - platform
+url: https://collections.artgalleryofnovascotia.ca/argusnet/
+summary: Online collections database (Argus) for the Art Gallery of Nova Scotia providing public access to Atlantic Canadian, folk art, contemporary, and historical artworks.
+creators:
+  - Art Gallery of Nova Scotia
+coverage:
+  scope: provincial-regional
+access: free-open
+status: active
+tags:
+  - agns
+  - art
+  - gallery
+  - nova-scotia
+  - halifax
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+  notes: Verified HTTP 200 via direct GET check; title Database Selector.
+provenance:
+  discovered_via: web-search
+  added_by: col-culture-libraries
+  added_date: '2026-12-28'

@@ -1,0 +1,32 @@
+id: unb-scholar
+name: UNB Scholar (University of New Brunswick)
+category: institutional-repositories
+jurisdiction: NB
+city: Fredericton
+entry_type:
+  - archive
+  - platform
+  - research-paper
+url: https://unbscholar.lib.unb.ca/
+summary: University of New Brunswick open-access institutional repository collecting graduate theses, dissertations, scholarly publications, and research outputs.
+creators:
+  - University of New Brunswick Libraries
+coverage:
+  scope: university-repository
+access: free-open
+status: active
+tags:
+  - repository
+  - open-access
+  - unb
+  - new-brunswick
+  - theses
+last_verified: '2026-12-28'
+verification:
+  method: search-snippet
+  confidence: medium
+  notes: Automated urllib and curl.exe checks received HTTP 401 gate. Confirmed active via search snippets.
+provenance:
+  discovered_via: web-search
+  added_by: col-education-oer
+  added_date: '2026-12-28'

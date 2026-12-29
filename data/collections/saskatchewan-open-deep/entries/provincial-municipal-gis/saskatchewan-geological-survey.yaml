@@ -1,0 +1,32 @@
+id: saskatchewan-geological-survey
+name: Saskatchewan Geological Survey
+category: provincial-municipal-gis
+entry_type:
+  - scientific-portal
+  - dataset
+  - archive
+url: https://www.saskatchewan.ca/business/agriculture-natural-resources-and-industry/mineral-exploration-and-mining/saskatchewan-geological-survey
+summary: Official provincial geological survey portal publishing bedrock and surficial geology maps, open-file reports, airborne geophysical surveys, and subsurface datasets across Saskatchewan.
+creators:
+  - Saskatchewan Geological Survey
+  - Government of Saskatchewan
+coverage:
+  scope: saskatchewan-provincial
+  area_notes: Province-wide geological coverage.
+access: free-open
+status: active
+tags:
+  - saskatchewan
+  - geology
+  - geophysics
+  - maps
+  - open-data
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+  notes: HTTP 200 verified ('Saskatchewan Geological Survey').
+provenance:
+  discovered_via: open-data-portal
+  added_by: enrich-west-prairies
+  added_date: '2026-12-28'

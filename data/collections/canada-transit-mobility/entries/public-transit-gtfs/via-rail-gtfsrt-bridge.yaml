@@ -1,0 +1,35 @@
+id: "via-rail-gtfsrt-bridge"
+name: "VIA Rail GTFS-Realtime Bridge"
+category: "public-transit-gtfs"
+jurisdiction: "CA"
+entry_type:
+  - "source-code"
+  - "telemetry-feed"
+url: "https://github.com/catenarytransit/via-rail-gtfsrt"
+summary: "Community open-source converter that pairs VIA Rail's official static GTFS schedule with live train telemetry to produce GTFS-Realtime vehicle position, trip update, and service alert feeds."
+creators:
+  - "Catenary Transit Initiative"
+coverage:
+  scope: "canada-wide"
+access: "free-open"
+status: "active"
+open_source: true
+formats:
+  - "GTFS-RT"
+  - "Protobuf"
+  - "Source Code"
+key_metrics: "Active repository pushed 2026-12-18 (1 GitHub star)."
+tags:
+  - "via-rail"
+  - "gtfs-rt"
+  - "open-source"
+  - "rail"
+last_verified: "2026-12-28"
+verification:
+  method: "github-api"
+  confidence: "high"
+  notes: "Verified via gh api; no SPDX license file declared in repo metadata."
+provenance:
+  discovered_via: "github"
+  added_by: "col-transit"
+  added_date: "2026-12-28"

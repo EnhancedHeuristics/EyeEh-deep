@@ -1,0 +1,30 @@
+id: "get-cyber-safe"
+name: "Get Cyber Safe (Pensez cybersécurité)"
+category: "cybersecurity-public-resources"
+entry_type:
+  - "platform"
+  - "document"
+url: "https://www.getcybersafe.gc.ca/en"
+summary: "Government of Canada public cybersecurity awareness campaign delivering plain-language guides, checklists, and toolkits covering phishing, multi-factor authentication, and device protection."
+creators:
+  - "Communications Security Establishment"
+  - "Canadian Centre for Cyber Security"
+coverage:
+  scope: "canada-wide"
+access: "free-open"
+status: "active"
+tags:
+  - "cybersecurity"
+  - "awareness"
+  - "education"
+  - "bilingual"
+  - "federal"
+last_verified: "2026-12-28"
+verification:
+  method: "fetched-page"
+  confidence: "high"
+  notes: "Verified HTTP 200 on www.getcybersafe.gc.ca/en."
+provenance:
+  discovered_via: "web-search"
+  added_by: "col-civic-open-source"
+  added_date: "2026-12-28"

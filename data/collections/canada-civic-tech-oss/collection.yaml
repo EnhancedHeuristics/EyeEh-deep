@@ -1,0 +1,22 @@
+id: "canada-civic-tech-oss"
+name: "Canadian Civic Tech, Open Government Tooling & Public Cybersecurity"
+name_fr: "Technologies civiques, outils de gouvernement ouvert et cybersécurité publique au Canada"
+summary: "Verified directory of Canadian civic-tech communities, parliamentary transparency platforms, federal and provincial open design systems, open-government source-code repositories, statistical libraries, and public-interest cybersecurity resources."
+summary_fr: "Répertoire vérifié de communautés de technologie civique, plateformes de transparence parlementaire, systèmes de conception gouvernementaux ouverts, dépôts de code source libre, bibliothèques statistiques et ressources publiques de cybersécurité au Canada."
+jurisdiction: "CA"
+dimensions:
+  - "indigenous-language-civic"
+status: "active"
+coverage_scopes:
+  - "canada-wide"
+  - "provincial-territorial"
+  - "municipal"
+maintainer: "TitanHold / EyeEh-deep"
+roadmap_doc: "docs/ROADMAP.md"
+created_date: "2026-12-28"
+tags:
+  - "civic-tech"
+  - "open-source"
+  - "open-government"
+  - "design-systems"
+  - "cybersecurity"

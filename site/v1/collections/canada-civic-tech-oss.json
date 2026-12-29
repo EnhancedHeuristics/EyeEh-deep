@@ -1,0 +1,2411 @@
+{
+  "schema_version": 1,
+  "collection": {
+    "id": "canada-civic-tech-oss",
+    "name": "Canadian Civic Tech, Open Government Tooling & Public Cybersecurity",
+    "name_fr": "Technologies civiques, outils de gouvernement ouvert et cybersécurité publique au Canada",
+    "summary": "Verified directory of Canadian civic-tech communities, parliamentary transparency platforms, federal and provincial open design systems, open-government source-code repositories, statistical libraries, and public-interest cybersecurity resources.",
+    "summary_fr": "Répertoire vérifié de communautés de technologie civique, plateformes de transparence parlementaire, systèmes de conception gouvernementaux ouverts, dépôts de code source libre, bibliothèques statistiques et ressources publiques de cybersécurité au Canada.",
+    "jurisdiction": "CA",
+    "dimensions": [
+      "indigenous-language-civic"
+    ],
+    "status": "active",
+    "coverage_scopes": [
+      "canada-wide",
+      "provincial-territorial",
+      "municipal"
+    ],
+    "maintainer": "TitanHold / EyeEh-deep",
+    "roadmap_doc": "docs/ROADMAP.md",
+    "created_date": "2026-12-28",
+    "tags": [
+      "civic-tech",
+      "open-source",
+      "open-government",
+      "design-systems",
+      "cybersecurity"
+    ]
+  },
+  "categories": [
+    {
+      "id": "civic-tech-communities",
+      "name": "Civic Tech Communities & Democratic Transparency",
+      "name_fr": "Communautés civiques et transparence démocratique",
+      "short_name": "Civic Tech",
+      "short_name_fr": "Civique",
+      "dimension": "indigenous-language-civic",
+      "description": "Independent civic-tech hacknight networks, parliamentary trackers, electoral APIs, digital rights labs, and open-data advocacy organizations across Canada.",
+      "description_fr": "Réseaux de soirées civiques, suivis parlementaires, API électorales, laboratoires de droits numériques et organismes de défense des données ouvertes au Canada.",
+      "order": 1
+    },
+    {
+      "id": "digital-services-design-systems",
+      "name": "Digital Services & Open Government Design Systems",
+      "name_fr": "Services numériques et systèmes de conception ouverts",
+      "short_name": "Design Systems",
+      "short_name_fr": "Systèmes de design",
+      "dimension": "indigenous-language-civic",
+      "description": "Federal and provincial digital service teams, accessible web toolkits, reusable design systems, component libraries, and template frameworks.",
+      "description_fr": "Équipes fédérales et provinciales de services numériques, boîtes à outils Web accessibles, systèmes de conception réutilisables et gabarits ouverts.",
+      "order": 2
+    },
+    {
+      "id": "open-gov-oss-tools",
+      "name": "Open-Source Civic, Statistical & Policy Repositories",
+      "name_fr": "Dépôts libres civiques, statistiques et de politiques publiques",
+      "short_name": "Open-Source Tools",
+      "short_name_fr": "Outils libres",
+      "dimension": "indigenous-language-civic",
+      "description": "Publicly maintained GitHub repositories for Canadian census/CANSIM access, electoral boundaries, legislative scrapers, algorithmic impact assessments, open-source guides, and digital credentials.",
+      "description_fr": "Dépôts GitHub publics pour le recensement et CANSIM, les limites électorales, les extracteurs législatifs, l'évaluation d'incidence algorithmique et les justificatifs numériques.",
+      "order": 3
+    },
+    {
+      "id": "cybersecurity-public-resources",
+      "name": "Public Cybersecurity Portals & Open Security Tooling",
+      "name_fr": "Portails publics de cybersécurité et outils de sécurité ouverts",
+      "short_name": "Cybersecurity",
+      "short_name_fr": "Cybersécurité",
+      "dimension": "indigenous-language-civic",
+      "description": "Public-interest Canadian cybersecurity advisories, free DNS threat protection, citizen awareness guides, and open-source malware analysis and domain-compliance tools.",
+      "description_fr": "Avis publics canadiens de cybersécurité, protection DNS gratuite, guides de sensibilisation citoyenne et outils libres d'analyse de logiciels malveillants et de conformité Web.",
+      "order": 4
+    }
+  ],
+  "count": 45,
+  "entries": [
+    {
+      "id": "canada-ca-aia-eia-js",
+      "name": "Algorithmic Impact Assessment (AIA / EIA) Tool",
+      "category": "open-gov-oss-tools",
+      "entry_type": [
+        "civic-tool",
+        "web-app",
+        "source-code"
+      ],
+      "url": "https://canada-ca.github.io/aia-eia-js/",
+      "repo_url": "https://github.com/canada-ca/aia-eia-js",
+      "summary": "Bilingual questionnaire web application supporting Canada's Directive on Automated Decision-Making by helping federal teams assess impact levels and mitigation obligations for AI systems.",
+      "creators": [
+        "Treasury Board of Canada Secretariat"
+      ],
+      "year_published": 2019,
+      "last_updated": "2026-12-10",
+      "coverage": {
+        "scope": "canada-wide"
+      },
+      "access": "free-open",
+      "status": "active",
+      "license": "MIT",
+      "open_source": true,
+      "tech_stack": [
+        "TypeScript",
+        "JavaScript",
+        "Vue"
+      ],
+      "key_metrics": "GitHub stars: 75; forks: 49; primary language: Vue.",
+      "tags": [
+        "ai-governance",
+        "policy",
+        "federal",
+        "bilingual",
+        "civic-tech"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "Verified HTTP 200 on GitHub Pages app; repo metadata verified via GitHub API."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "col-civic-open-source",
+        "added_date": "2026-12-28"
+      },
+      "collection": "canada-civic-tech-oss",
+      "collection_name": "Canadian Civic Tech, Open Government Tooling & Public Cybersecurity",
+      "jurisdiction": "CA",
+      "city": "",
+      "category_name": "Open-Source Civic, Statistical & Policy Repositories",
+      "dimension": "indigenous-language-civic"
+    },
+    {
+      "id": "cccs-assemblyline",
+      "name": "Assemblyline 4 — Open-Source Malware Triage",
+      "category": "cybersecurity-public-resources",
+      "entry_type": [
+        "source-code",
+        "tool-library",
+        "platform"
+      ],
+      "url": "https://cybercentrecanada.github.io/assemblyline4_docs/",
+      "repo_url": "https://github.com/CybercentreCanada/assemblyline",
+      "summary": "Scalable open-source file triage and malware-analysis framework developed by the Canadian Centre for Cyber Security to automate static and dynamic threat inspection across large volumes.",
+      "creators": [
+        "Canadian Centre for Cyber Security"
+      ],
+      "year_published": 2020,
+      "last_updated": "2026-12-16",
+      "coverage": {
+        "scope": "canada-wide"
+      },
+      "access": "free-open",
+      "status": "active",
+      "license": "MIT",
+      "open_source": true,
+      "tech_stack": [
+        "Python",
+        "Docker",
+        "Kubernetes"
+      ],
+      "key_metrics": "GitHub stars: 589; forks: 47; primary language: Python.",
+      "tags": [
+        "malware-analysis",
+        "cybersecurity",
+        "soc",
+        "open-source",
+        "federal"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "Verified HTTP 200 on Assemblyline 4 docs; repo metadata verified via GitHub API."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "col-civic-open-source",
+        "added_date": "2026-12-28"
+      },
+      "collection": "canada-civic-tech-oss",
+      "collection_name": "Canadian Civic Tech, Open Government Tooling & Public Cybersecurity",
+      "jurisdiction": "CA",
+      "city": "",
+      "category_name": "Public Cybersecurity Portals & Open Security Tooling",
+      "dimension": "indigenous-language-civic"
+    },
+    {
+      "id": "bc-design-system",
+      "name": "B.C. Design System",
+      "category": "digital-services-design-systems",
+      "jurisdiction": "BC",
+      "entry_type": [
+        "tool-library",
+        "platform",
+        "source-code"
+      ],
+      "url": "https://www2.gov.bc.ca/gov/content/digital/design-system",
+      "repo_url": "https://github.com/bcgov/design-system",
+      "summary": "Province of British Columbia open-source design system delivering design tokens, React Aria-based components, Storybook docs, and UI guidance for accessible public-sector services.",
+      "creators": [
+        "Connected Services BC",
+        "Government of British Columbia"
+      ],
+      "year_published": 2018,
+      "last_updated": "2026-12-28",
+      "coverage": {
+        "scope": "provincial-territorial"
+      },
+      "access": "free-open",
+      "status": "active",
+      "license": "Apache-2.0",
+      "open_source": true,
+      "tech_stack": [
+        "TypeScript",
+        "React",
+        "CSS"
+      ],
+      "key_metrics": "GitHub stars: 64; forks: 46; primary language: TypeScript.",
+      "tags": [
+        "british-columbia",
+        "design-system",
+        "react",
+        "tokens",
+        "wcag"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "Verified HTTP 200 after redirect from gov.bc.ca/designsystem; repo verified via GitHub API."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "col-civic-open-source",
+        "added_date": "2026-12-28"
+      },
+      "collection": "canada-civic-tech-oss",
+      "collection_name": "Canadian Civic Tech, Open Government Tooling & Public Cybersecurity",
+      "city": "",
+      "category_name": "Digital Services & Open Government Design Systems",
+      "dimension": "indigenous-language-civic"
+    },
+    {
+      "id": "bcgov-github-policy-framework",
+      "name": "BC Government Policy Framework for GitHub",
+      "category": "open-gov-oss-tools",
+      "jurisdiction": "BC",
+      "entry_type": [
+        "document",
+        "source-code"
+      ],
+      "url": "https://github.com/bcgov/BC-Policy-Framework-For-GitHub",
+      "summary": "Widely referenced public-sector governance guide created by the Government of British Columbia outlining open-source licensing, collaboration, and code-publishing standards on GitHub.",
+      "creators": [
+        "Government of British Columbia"
+      ],
+      "year_published": 2015,
+      "last_updated": "2026-05-29",
+      "coverage": {
+        "scope": "provincial-territorial"
+      },
+      "access": "free-open",
+      "status": "active",
+      "open_source": true,
+      "key_metrics": "GitHub stars: 182; forks: 62.",
+      "tags": [
+        "british-columbia",
+        "policy",
+        "open-source",
+        "governance"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "github-api",
+        "confidence": "high",
+        "notes": "Verified repository via GitHub API."
+      },
+      "provenance": {
+        "discovered_via": "github",
+        "added_by": "col-civic-open-source",
+        "added_date": "2026-12-28"
+      },
+      "collection": "canada-civic-tech-oss",
+      "collection_name": "Canadian Civic Tech, Open Government Tooling & Public Cybersecurity",
+      "city": "",
+      "category_name": "Open-Source Civic, Statistical & Policy Repositories",
+      "dimension": "indigenous-language-civic"
+    },
+    {
+      "id": "bcgov-bcdata",
+      "name": "bcdata — B.C. Data Catalogue R Package",
+      "category": "open-gov-oss-tools",
+      "jurisdiction": "BC",
+      "entry_type": [
+        "tool-library",
+        "source-code"
+      ],
+      "url": "https://bcgov.github.io/bcdata/",
+      "repo_url": "https://github.com/bcgov/bcdata",
+      "summary": "Open-source R package maintained by the Government of British Columbia to search, filter, and programmatically retrieve tabular and WFS geospatial layers from the B.C. Data Catalogue.",
+      "creators": [
+        "Government of British Columbia"
+      ],
+      "year_published": 2018,
+      "last_updated": "2026-11-18",
+      "coverage": {
+        "scope": "provincial-territorial"
+      },
+      "access": "free-open",
+      "status": "active",
+      "license": "Apache-2.0",
+      "open_source": true,
+      "tech_stack": [
+        "R",
+        "sf",
+        "WFS"
+      ],
+      "data_sources": [
+        "B.C. Data Catalogue"
+      ],
+      "key_metrics": "GitHub stars: 88; forks: 15; primary language: R.",
+      "tags": [
+        "british-columbia",
+        "r-package",
+        "wfs",
+        "open-data",
+        "geospatial"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "Verified HTTP 200 on bcdata docs; repo metadata verified via GitHub API."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "col-civic-open-source",
+        "added_date": "2026-12-28"
+      },
+      "collection": "canada-civic-tech-oss",
+      "collection_name": "Canadian Civic Tech, Open Government Tooling & Public Cybersecurity",
+      "city": "",
+      "category_name": "Open-Source Civic, Statistical & Policy Repositories",
+      "dimension": "indigenous-language-civic"
+    },
+    {
+      "id": "canada-ca-design-system",
+      "name": "Canada.ca Design System",
+      "category": "digital-services-design-systems",
+      "entry_type": [
+        "platform",
+        "document",
+        "source-code"
+      ],
+      "url": "https://design.canada.ca/",
+      "repo_url": "https://github.com/canada-ca/design-system",
+      "summary": "Official user-proven templates, interaction patterns, content style rules, and visual design specifications powering Canada.ca pages, maintained with public GitHub documentation.",
+      "creators": [
+        "Digital Transformation Office, Treasury Board of Canada Secretariat"
+      ],
+      "year_published": 2018,
+      "last_updated": "2026-12-29",
+      "coverage": {
+        "scope": "canada-wide"
+      },
+      "access": "free-open",
+      "status": "active",
+      "open_source": true,
+      "key_metrics": "GitHub stars: 40; forks: 18; primary language: HTML.",
+      "tags": [
+        "design-system",
+        "canada-ca",
+        "ux",
+        "templates",
+        "federal"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "Verified HTTP 200 on design.canada.ca; GitHub repo verified via GitHub API (no SPDX LICENSE file at repo root)."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "col-civic-open-source",
+        "added_date": "2026-12-28"
+      },
+      "collection": "canada-civic-tech-oss",
+      "collection_name": "Canadian Civic Tech, Open Government Tooling & Public Cybersecurity",
+      "jurisdiction": "CA",
+      "city": "",
+      "category_name": "Digital Services & Open Government Design Systems",
+      "dimension": "indigenous-language-civic"
+    },
+    {
+      "id": "canada-ca-tracker",
+      "name": "Canada.ca Security & Web Best-Practices Tracker",
+      "category": "cybersecurity-public-resources",
+      "entry_type": [
+        "source-code",
+        "civic-tool"
+      ],
+      "url": "https://github.com/canada-ca/tracker",
+      "summary": "Open-source monitoring platform used to scan Government of Canada domains for compliance with digital security standards including HTTPS/HSTS, TLS configuration, DMARC, and DKIM.",
+      "creators": [
+        "Treasury Board of Canada Secretariat",
+        "Canadian Digital Service"
+      ],
+      "year_published": 2020,
+      "last_updated": "2026-12-28",
+      "coverage": {
+        "scope": "canada-wide"
+      },
+      "access": "free-open",
+      "status": "active",
+      "open_source": true,
+      "tech_stack": [
+        "Python",
+        "JavaScript",
+        "GraphQL"
+      ],
+      "key_metrics": "GitHub stars: 43; forks: 16; primary language: JavaScript.",
+      "tags": [
+        "https",
+        "dmarc",
+        "security-compliance",
+        "federal",
+        "open-source"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "github-api",
+        "confidence": "high",
+        "notes": "Verified active repository via GitHub API (pushed December 2026)."
+      },
+      "provenance": {
+        "discovered_via": "github",
+        "added_by": "col-civic-open-source",
+        "added_date": "2026-12-28"
+      },
+      "collection": "canada-civic-tech-oss",
+      "collection_name": "Canadian Civic Tech, Open Government Tooling & Public Cybersecurity",
+      "jurisdiction": "CA",
+      "city": "",
+      "category_name": "Public Cybersecurity Portals & Open Security Tooling",
+      "dimension": "indigenous-language-civic"
+    },
+    {
+      "id": "canadian-digital-service",
+      "name": "Canadian Digital Service (CDS)",
+      "category": "digital-services-design-systems",
+      "entry_type": [
+        "platform",
+        "civic-tool"
+      ],
+      "url": "https://digital.canada.ca/",
+      "related_urls": [
+        {
+          "label": "CDS Products Directory",
+          "url": "https://digital.canada.ca/products/"
+        }
+      ],
+      "summary": "Federal digital service team within Employment and Social Development Canada building reusable open-source government platforms including GC Notify, GC Forms, and the GC Design System.",
+      "creators": [
+        "Canadian Digital Service"
+      ],
+      "coverage": {
+        "scope": "canada-wide"
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "digital-government",
+        "federal",
+        "cds-snc",
+        "public-service"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "Verified HTTP 200 on digital.canada.ca and /products/."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "col-civic-open-source",
+        "added_date": "2026-12-28"
+      },
+      "collection": "canada-civic-tech-oss",
+      "collection_name": "Canadian Civic Tech, Open Government Tooling & Public Cybersecurity",
+      "jurisdiction": "CA",
+      "city": "",
+      "category_name": "Digital Services & Open Government Design Systems",
+      "dimension": "indigenous-language-civic"
+    },
+    {
+      "id": "opennorth-scrapers-ca-app",
+      "name": "Canadian Legislative Scrapers App (scrapers_ca_app)",
+      "category": "open-gov-oss-tools",
+      "entry_type": [
+        "source-code",
+        "civic-tool"
+      ],
+      "url": "https://github.com/opennorth/scrapers_ca_app",
+      "summary": "Open-source Django application maintained by Open North to run and serve Canadian municipal, provincial, and federal elected-representative scrapers feeding the Represent database.",
+      "creators": [
+        "Open North"
+      ],
+      "year_published": 2013,
+      "last_updated": "2026-12-23",
+      "coverage": {
+        "scope": "canada-wide"
+      },
+      "access": "free-open",
+      "status": "active",
+      "license": "MIT",
+      "open_source": true,
+      "tech_stack": [
+        "Python",
+        "Django"
+      ],
+      "key_metrics": "GitHub stars: 9; forks: 12; primary language: Python.",
+      "tags": [
+        "scrapers",
+        "legislatures",
+        "representatives",
+        "civic-tech"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "github-api",
+        "confidence": "high",
+        "notes": "Verified active repository via GitHub API (pushed December 2026)."
+      },
+      "provenance": {
+        "discovered_via": "github",
+        "added_by": "col-civic-open-source",
+        "added_date": "2026-12-28"
+      },
+      "collection": "canada-civic-tech-oss",
+      "collection_name": "Canadian Civic Tech, Open Government Tooling & Public Cybersecurity",
+      "jurisdiction": "CA",
+      "city": "",
+      "category_name": "Open-Source Civic, Statistical & Policy Repositories",
+      "dimension": "indigenous-language-civic"
+    },
+    {
+      "id": "canadian-open-data-society",
+      "name": "Canadian Open Data Society",
+      "category": "civic-tech-communities",
+      "entry_type": [
+        "platform",
+        "open-data-portal"
+      ],
+      "url": "https://www.opendatasociety.ca/",
+      "summary": "National non-profit organization advocating for open government data across Canada and organizing the annual Canadian Open Data Summit for practitioners, researchers, and public servants.",
+      "creators": [
+        "Canadian Open Data Society"
+      ],
+      "coverage": {
+        "scope": "canada-wide"
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "open-data",
+        "summit",
+        "advocacy",
+        "non-profit"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "Verified HTTP 200; confirmed page title 'Home | Canadian Open Data Society' in full HTML response."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "col-civic-open-source",
+        "added_date": "2026-12-28"
+      },
+      "collection": "canada-civic-tech-oss",
+      "collection_name": "Canadian Civic Tech, Open Government Tooling & Public Cybersecurity",
+      "jurisdiction": "CA",
+      "city": "",
+      "category_name": "Civic Tech Communities & Democratic Transparency",
+      "dimension": "indigenous-language-civic"
+    },
+    {
+      "id": "mountainmath-cancensus",
+      "name": "cancensus — Canadian Census R Package",
+      "category": "open-gov-oss-tools",
+      "entry_type": [
+        "tool-library",
+        "source-code"
+      ],
+      "url": "https://mountainmath.github.io/cancensus/",
+      "repo_url": "https://github.com/mountainMath/cancensus",
+      "summary": "Popular open-source R package wrapping CensusMapper APIs to retrieve harmonized Statistics Canada census profiles and matching spatial dissemination boundaries for analysis.",
+      "creators": [
+        "Jens von Bergmann",
+        "Dmitry Shkolnik",
+        "Aaron Jacobs"
+      ],
+      "year_published": 2017,
+      "last_updated": "2026-12-24",
+      "coverage": {
+        "scope": "canada-wide"
+      },
+      "access": "free-open",
+      "status": "active",
+      "license": "MIT",
+      "open_source": true,
+      "tech_stack": [
+        "R",
+        "sf"
+      ],
+      "data_sources": [
+        "Statistics Canada Census",
+        "CensusMapper API"
+      ],
+      "key_metrics": "GitHub stars: 91; forks: 15; primary language: R.",
+      "tags": [
+        "census",
+        "r-package",
+        "statcan",
+        "geospatial",
+        "demographics"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "Verified HTTP 200 on pkgdown docs; MIT license confirmed in DESCRIPTION file; repo metadata via GitHub API."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "col-civic-open-source",
+        "added_date": "2026-12-28"
+      },
+      "collection": "canada-civic-tech-oss",
+      "collection_name": "Canadian Civic Tech, Open Government Tooling & Public Cybersecurity",
+      "jurisdiction": "CA",
+      "city": "",
+      "category_name": "Open-Source Civic, Statistical & Policy Repositories",
+      "dimension": "indigenous-language-civic"
+    },
+    {
+      "id": "mountainmath-cansim",
+      "name": "cansim — Statistics Canada Tables R Package",
+      "category": "open-gov-oss-tools",
+      "entry_type": [
+        "tool-library",
+        "source-code"
+      ],
+      "url": "https://mountainmath.github.io/cansim/",
+      "repo_url": "https://github.com/mountainMath/cansim",
+      "summary": "Open-source R client enabling programmatic download, caching, and tidying of public Statistics Canada data tables and vector time series from the Web Data Service.",
+      "creators": [
+        "Jens von Bergmann",
+        "Dmitry Shkolnik"
+      ],
+      "year_published": 2018,
+      "last_updated": "2026-11-21",
+      "coverage": {
+        "scope": "canada-wide"
+      },
+      "access": "free-open",
+      "status": "active",
+      "license": "MIT",
+      "open_source": true,
+      "tech_stack": [
+        "R"
+      ],
+      "data_sources": [
+        "Statistics Canada Web Data Service"
+      ],
+      "key_metrics": "GitHub stars: 51; forks: 7; primary language: R.",
+      "tags": [
+        "statcan",
+        "cansim",
+        "r-package",
+        "economics",
+        "open-data"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "Verified HTTP 200 on pkgdown docs; MIT license confirmed in DESCRIPTION file; repo metadata via GitHub API."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "col-civic-open-source",
+        "added_date": "2026-12-28"
+      },
+      "collection": "canada-civic-tech-oss",
+      "collection_name": "Canadian Civic Tech, Open Government Tooling & Public Cybersecurity",
+      "jurisdiction": "CA",
+      "city": "",
+      "category_name": "Open-Source Civic, Statistical & Policy Repositories",
+      "dimension": "indigenous-language-civic"
+    },
+    {
+      "id": "cccs-alerts-advisories",
+      "name": "CCCS Alerts and Advisories Feed",
+      "category": "cybersecurity-public-resources",
+      "entry_type": [
+        "telemetry-feed",
+        "platform",
+        "document"
+      ],
+      "url": "https://www.cyber.gc.ca/en/alerts-advisories",
+      "related_urls": [
+        {
+          "label": "CCCS Alerts Atom Feed (EN)",
+          "url": "https://www.cyber.gc.ca/api/cccs/rss/v1/get?feed=alerts_advisories&lang=en"
+        }
+      ],
+      "summary": "Official public alerts, vulnerability advisories, and threat bulletins issued by the Canadian Centre for Cyber Security, accompanied by a machine-readable Atom/RSS syndication feed.",
+      "creators": [
+        "Canadian Centre for Cyber Security"
+      ],
+      "coverage": {
+        "scope": "canada-wide"
+      },
+      "access": "free-open",
+      "status": "active",
+      "formats": [
+        "HTML",
+        "Atom XML"
+      ],
+      "tags": [
+        "cybersecurity",
+        "advisories",
+        "alerts",
+        "rss",
+        "federal"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "Verified HTTP 200 on advisories portal and Atom feed endpoint."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "col-civic-open-source",
+        "added_date": "2026-12-28"
+      },
+      "collection": "canada-civic-tech-oss",
+      "collection_name": "Canadian Civic Tech, Open Government Tooling & Public Cybersecurity",
+      "jurisdiction": "CA",
+      "city": "",
+      "category_name": "Public Cybersecurity Portals & Open Security Tooling",
+      "dimension": "indigenous-language-civic"
+    },
+    {
+      "id": "cdts-sgdc",
+      "name": "Centrally Deployed Templates Solution (CDTS / SGDC)",
+      "category": "digital-services-design-systems",
+      "entry_type": [
+        "tool-library",
+        "source-code",
+        "document"
+      ],
+      "url": "https://cenw-wscoe.github.io/sgdc-cdts/docs/index-en.html",
+      "repo_url": "https://github.com/wet-boew/cdts-sgdc",
+      "summary": "Reusable centrally hosted template solution allowing Government of Canada web applications to adopt consistent Canada.ca branding and WET-BOEW components without bundling static assets.",
+      "creators": [
+        "Web Standards Centre of Expertise",
+        "ESDC"
+      ],
+      "year_published": 2020,
+      "last_updated": "2026-12-28",
+      "coverage": {
+        "scope": "canada-wide"
+      },
+      "access": "free-open",
+      "status": "active",
+      "license": "MIT",
+      "open_source": true,
+      "tech_stack": [
+        "JavaScript",
+        "HTML"
+      ],
+      "key_metrics": "GitHub stars: 21; forks: 13; primary language: JavaScript.",
+      "tags": [
+        "cdts",
+        "wet-boew",
+        "templates",
+        "federal"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "Verified HTTP 200 on documentation index; GitHub repo verified via GitHub API."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "col-civic-open-source",
+        "added_date": "2026-12-28"
+      },
+      "collection": "canada-civic-tech-oss",
+      "collection_name": "Canadian Civic Tech, Open Government Tooling & Public Cybersecurity",
+      "jurisdiction": "CA",
+      "city": "",
+      "category_name": "Digital Services & Open Government Design Systems",
+      "dimension": "indigenous-language-civic"
+    },
+    {
+      "id": "cira-canadian-shield",
+      "name": "CIRA Canadian Shield",
+      "category": "cybersecurity-public-resources",
+      "entry_type": [
+        "platform",
+        "civic-tool"
+      ],
+      "url": "https://www.cira.ca/en/canadian-shield/",
+      "summary": "Free, Canadian-operated DNS privacy and cybersecurity service from the Canadian Internet Registration Authority offering malware, phishing, and optional content blocking for residents.",
+      "creators": [
+        "Canadian Internet Registration Authority (CIRA)"
+      ],
+      "coverage": {
+        "scope": "canada-wide"
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "dns",
+        "privacy",
+        "cybersecurity",
+        "phishing",
+        "cira"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "Verified HTTP 200 on www.cira.ca/en/canadian-shield/."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "col-civic-open-source",
+        "added_date": "2026-12-28"
+      },
+      "collection": "canada-civic-tech-oss",
+      "collection_name": "Canadian Civic Tech, Open Government Tooling & Public Cybersecurity",
+      "jurisdiction": "CA",
+      "city": "",
+      "category_name": "Public Cybersecurity Portals & Open Security Tooling",
+      "dimension": "indigenous-language-civic"
+    },
+    {
+      "id": "civictech-fredericton",
+      "name": "Civic Tech Fredericton",
+      "category": "civic-tech-communities",
+      "jurisdiction": "NB",
+      "city": "Fredericton",
+      "entry_type": [
+        "civic-tool",
+        "platform"
+      ],
+      "url": "https://www.civictechfredericton.com/",
+      "summary": "New Brunswick civic-technology community connecting local developers, non-profits, and municipal partners to build open-source tools addressing regional transit, inclusion, and civic needs.",
+      "creators": [
+        "Civic Tech Fredericton"
+      ],
+      "coverage": {
+        "scope": "municipal"
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "fredericton",
+        "new-brunswick",
+        "civic-tech",
+        "community"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "Verified HTTP 200 after canonical redirect from apex domain to www.civictechfredericton.com."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "col-civic-open-source",
+        "added_date": "2026-12-28"
+      },
+      "collection": "canada-civic-tech-oss",
+      "collection_name": "Canadian Civic Tech, Open Government Tooling & Public Cybersecurity",
+      "category_name": "Civic Tech Communities & Democratic Transparency",
+      "dimension": "indigenous-language-civic"
+    },
+    {
+      "id": "civictech-toronto",
+      "name": "Civic Tech Toronto (CivicTechTO)",
+      "category": "civic-tech-communities",
+      "jurisdiction": "ON",
+      "city": "Toronto",
+      "entry_type": [
+        "civic-tool",
+        "platform",
+        "source-code"
+      ],
+      "url": "https://civictech.ca/",
+      "repo_url": "https://github.com/CivicTechTO/civictech.ca",
+      "related_urls": [
+        {
+          "label": "CivicTechTO Projects Directory",
+          "url": "https://civictech.ca/projects/"
+        }
+      ],
+      "summary": "Weekly volunteer civic-technology hacknight community in Toronto connecting designers, developers, researchers, and residents to collaborate on open public-interest projects.",
+      "creators": [
+        "Civic Tech Toronto"
+      ],
+      "year_published": 2024,
+      "last_updated": "2026-12-27",
+      "coverage": {
+        "scope": "municipal"
+      },
+      "access": "free-open",
+      "status": "active",
+      "open_source": true,
+      "key_metrics": "GitHub stars: 1; forks: 7; primary language: HTML.",
+      "tags": [
+        "toronto",
+        "hacknight",
+        "civic-tech",
+        "community",
+        "ontario"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "Verified HTTP 200 on civictech.ca and /projects/; GitHub API checked for site repo."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "col-civic-open-source",
+        "added_date": "2026-12-28"
+      },
+      "collection": "canada-civic-tech-oss",
+      "collection_name": "Canadian Civic Tech, Open Government Tooling & Public Cybersecurity",
+      "category_name": "Civic Tech Communities & Democratic Transparency",
+      "dimension": "indigenous-language-civic"
+    },
+    {
+      "id": "civictechto-archives",
+      "name": "Civic Tech Toronto Open Archives",
+      "category": "open-gov-oss-tools",
+      "jurisdiction": "ON",
+      "city": "Toronto",
+      "entry_type": [
+        "archive",
+        "source-code"
+      ],
+      "url": "https://github.com/CivicTechTO/archives",
+      "summary": "Open archive documenting Civic Tech Toronto hacknights, presentations, civic projects, and community-authored supporting resources maintained by volunteers.",
+      "creators": [
+        "Civic Tech Toronto"
+      ],
+      "year_published": 2025,
+      "last_updated": "2026-12-13",
+      "coverage": {
+        "scope": "municipal"
+      },
+      "access": "free-open",
+      "status": "active",
+      "open_source": true,
+      "key_metrics": "GitHub stars: 6; forks: 6.",
+      "tags": [
+        "toronto",
+        "archive",
+        "civic-tech",
+        "ontario",
+        "community"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "github-api",
+        "confidence": "high",
+        "notes": "Verified repository via GitHub API."
+      },
+      "provenance": {
+        "discovered_via": "github",
+        "added_by": "col-civic-open-source",
+        "added_date": "2026-12-28"
+      },
+      "collection": "canada-civic-tech-oss",
+      "collection_name": "Canadian Civic Tech, Open Government Tooling & Public Cybersecurity",
+      "category_name": "Open-Source Civic, Statistical & Policy Repositories",
+      "dimension": "indigenous-language-civic"
+    },
+    {
+      "id": "civictech-wr",
+      "name": "Civic Tech Waterloo Region",
+      "category": "civic-tech-communities",
+      "jurisdiction": "ON",
+      "city": "Waterloo Region",
+      "entry_type": [
+        "civic-tool",
+        "platform"
+      ],
+      "url": "https://civictechwr.org/",
+      "summary": "Weekly civic-tech hacknight group serving Kitchener, Waterloo, Cambridge, and surrounding townships to advance open data, local transparency, and community software projects.",
+      "creators": [
+        "Civic Tech Waterloo Region"
+      ],
+      "coverage": {
+        "scope": "municipal"
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "waterloo",
+        "kitchener",
+        "hacknight",
+        "civic-tech",
+        "ontario"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "Verified HTTP 200 on civictechwr.org."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "col-civic-open-source",
+        "added_date": "2026-12-28"
+      },
+      "collection": "canada-civic-tech-oss",
+      "collection_name": "Canadian Civic Tech, Open Government Tooling & Public Cybersecurity",
+      "category_name": "Civic Tech Communities & Democratic Transparency",
+      "dimension": "indigenous-language-civic"
+    },
+    {
+      "id": "civictech-yyc",
+      "name": "CivicTechYYC",
+      "category": "civic-tech-communities",
+      "jurisdiction": "AB",
+      "city": "Calgary",
+      "entry_type": [
+        "civic-tool",
+        "platform"
+      ],
+      "url": "https://civictechyyc.ca/",
+      "summary": "Calgary-based volunteer civic-technology community bringing together residents, technologists, and public-sector partners to build open solutions for local urban and social challenges.",
+      "creators": [
+        "CivicTechYYC"
+      ],
+      "coverage": {
+        "scope": "municipal"
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "calgary",
+        "alberta",
+        "civic-tech",
+        "community"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "Verified HTTP 200 with title 'CivicTechYYC | Tech for Good'."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "col-civic-open-source",
+        "added_date": "2026-12-28"
+      },
+      "collection": "canada-civic-tech-oss",
+      "collection_name": "Canadian Civic Tech, Open Government Tooling & Public Cybersecurity",
+      "category_name": "Civic Tech Communities & Democratic Transparency",
+      "dimension": "indigenous-language-civic"
+    },
+    {
+      "id": "cccs-clue",
+      "name": "Clue — SOC Enrichment Platform",
+      "category": "cybersecurity-public-resources",
+      "entry_type": [
+        "source-code",
+        "tool-library"
+      ],
+      "url": "https://cybercentrecanada.github.io/clue/",
+      "repo_url": "https://github.com/CybercentreCanada/clue",
+      "summary": "Open-source security-operations enrichment platform created by the Canadian Centre for Cyber Security to unify threat-intelligence lookups and indicator context inside analyst workflows.",
+      "creators": [
+        "Canadian Centre for Cyber Security"
+      ],
+      "year_published": 2025,
+      "last_updated": "2026-12-29",
+      "coverage": {
+        "scope": "canada-wide"
+      },
+      "access": "free-open",
+      "status": "active",
+      "license": "MIT",
+      "open_source": true,
+      "tech_stack": [
+        "Python",
+        "TypeScript"
+      ],
+      "key_metrics": "GitHub stars: 23; forks: 6; primary language: Python.",
+      "tags": [
+        "threat-intel",
+        "soc",
+        "cybersecurity",
+        "open-source",
+        "federal"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "Verified HTTP 200 on Clue docs; repo metadata verified via GitHub API."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "col-civic-open-source",
+        "added_date": "2026-12-28"
+      },
+      "collection": "canada-civic-tech-oss",
+      "collection_name": "Canadian Civic Tech, Open Government Tooling & Public Cybersecurity",
+      "jurisdiction": "CA",
+      "city": "",
+      "category_name": "Public Cybersecurity Portals & Open Security Tooling",
+      "dimension": "indigenous-language-civic"
+    },
+    {
+      "id": "code-for-canada",
+      "name": "Code for Canada",
+      "category": "civic-tech-communities",
+      "entry_type": [
+        "civic-tool",
+        "platform"
+      ],
+      "url": "https://codefor.ca/",
+      "summary": "National non-profit organization partnering with governments and communities across Canada on digital public service design, user research, fellowships, and the civic-tech network.",
+      "creators": [
+        "Code for Canada"
+      ],
+      "coverage": {
+        "scope": "canada-wide"
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "fellowship",
+        "digital-government",
+        "civic-tech",
+        "non-profit"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "Verified HTTP 200 on codefor.ca."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "col-civic-open-source",
+        "added_date": "2026-12-28"
+      },
+      "collection": "canada-civic-tech-oss",
+      "collection_name": "Canadian Civic Tech, Open Government Tooling & Public Cybersecurity",
+      "jurisdiction": "CA",
+      "city": "",
+      "category_name": "Civic Tech Communities & Democratic Transparency",
+      "dimension": "indigenous-language-civic"
+    },
+    {
+      "id": "fair-vote-canada",
+      "name": "Fair Vote Canada",
+      "category": "civic-tech-communities",
+      "entry_type": [
+        "platform",
+        "document"
+      ],
+      "url": "https://www.fairvote.ca/",
+      "related_urls": [
+        {
+          "label": "Citizens' Assembly Campaign",
+          "url": "https://www.citizensassembly.ca/"
+        }
+      ],
+      "summary": "National non-partisan citizens' campaign publishing research, backgrounders, and electoral-reform analysis on proportional representation across Canadian federal and provincial elections.",
+      "creators": [
+        "Fair Vote Canada"
+      ],
+      "coverage": {
+        "scope": "canada-wide"
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "elections",
+        "electoral-reform",
+        "democracy",
+        "advocacy"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "Verified HTTP 200 on fairvote.ca and related citizensassembly.ca."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "col-civic-open-source",
+        "added_date": "2026-12-28"
+      },
+      "collection": "canada-civic-tech-oss",
+      "collection_name": "Canadian Civic Tech, Open Government Tooling & Public Cybersecurity",
+      "jurisdiction": "CA",
+      "city": "",
+      "category_name": "Civic Tech Communities & Democratic Transparency",
+      "dimension": "indigenous-language-civic"
+    },
+    {
+      "id": "gc-articles",
+      "name": "GC Articles Source Repository",
+      "category": "digital-services-design-systems",
+      "entry_type": [
+        "source-code",
+        "archive"
+      ],
+      "url": "https://github.com/cds-snc/gc-articles",
+      "summary": "Open-source WordPress-based bilingual web publishing codebase created by the Canadian Digital Service for rapid government content publication; hosted service retired in 2024.",
+      "creators": [
+        "Canadian Digital Service"
+      ],
+      "year_published": 2021,
+      "last_updated": "2026-12-28",
+      "coverage": {
+        "scope": "canada-wide"
+      },
+      "access": "free-open",
+      "status": "archived",
+      "license": "GPL-2.0",
+      "open_source": true,
+      "tech_stack": [
+        "PHP",
+        "WordPress",
+        "Docker"
+      ],
+      "key_metrics": "GitHub stars: 8; forks: 5; primary language: PHP.",
+      "tags": [
+        "publishing",
+        "wordpress",
+        "cds-snc",
+        "archived"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "github-api",
+        "confidence": "high",
+        "notes": "Verified repository via GitHub API and README; hosted GC Articles service discontinued August 2024 per web search."
+      },
+      "provenance": {
+        "discovered_via": "github",
+        "added_by": "col-civic-open-source",
+        "added_date": "2026-12-28"
+      },
+      "notes": "Hosted service shut down August 1, 2024; GitHub repository remains publicly accessible.",
+      "collection": "canada-civic-tech-oss",
+      "collection_name": "Canadian Civic Tech, Open Government Tooling & Public Cybersecurity",
+      "jurisdiction": "CA",
+      "city": "",
+      "category_name": "Digital Services & Open Government Design Systems",
+      "dimension": "indigenous-language-civic"
+    },
+    {
+      "id": "gc-design-system",
+      "name": "GC Design System (Système de design GC)",
+      "category": "digital-services-design-systems",
+      "entry_type": [
+        "tool-library",
+        "platform",
+        "source-code"
+      ],
+      "url": "https://design-system.canada.ca/",
+      "repo_url": "https://github.com/cds-snc/gcds-components",
+      "related_urls": [
+        {
+          "label": "GC Design System Docs Repository",
+          "url": "https://github.com/cds-snc/gcds-docs"
+        }
+      ],
+      "summary": "Modern bilingual Government of Canada design system providing accessible web components, design tokens, CSS shortcuts, and usage guidance maintained by the Canadian Digital Service.",
+      "creators": [
+        "Canadian Digital Service"
+      ],
+      "year_published": 2021,
+      "last_updated": "2026-12-28",
+      "coverage": {
+        "scope": "canada-wide"
+      },
+      "access": "free-open",
+      "status": "active",
+      "license": "MIT",
+      "open_source": true,
+      "tech_stack": [
+        "TypeScript",
+        "Web Components",
+        "CSS"
+      ],
+      "key_metrics": "GitHub stars: 97; forks: 40; primary language: TypeScript.",
+      "tags": [
+        "design-system",
+        "web-components",
+        "wcag",
+        "cds-snc",
+        "bilingual"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "Verified HTTP 200 on design-system.canada.ca; component and docs repos confirmed via GitHub API."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "col-civic-open-source",
+        "added_date": "2026-12-28"
+      },
+      "collection": "canada-civic-tech-oss",
+      "collection_name": "Canadian Civic Tech, Open Government Tooling & Public Cybersecurity",
+      "jurisdiction": "CA",
+      "city": "",
+      "category_name": "Digital Services & Open Government Design Systems",
+      "dimension": "indigenous-language-civic"
+    },
+    {
+      "id": "gc-forms",
+      "name": "GC Forms (Formulaires GC)",
+      "category": "digital-services-design-systems",
+      "entry_type": [
+        "civic-tool",
+        "platform",
+        "source-code"
+      ],
+      "url": "https://forms-formulaires.alpha.canada.ca/",
+      "repo_url": "https://github.com/cds-snc/platform-forms-client",
+      "summary": "Bilingual, accessible form-building service developed by the Canadian Digital Service enabling federal departments to publish and collect online public forms with an open-source Next.js client.",
+      "creators": [
+        "Canadian Digital Service"
+      ],
+      "year_published": 2020,
+      "last_updated": "2026-12-24",
+      "coverage": {
+        "scope": "canada-wide"
+      },
+      "access": "free-open",
+      "status": "active",
+      "license": "MIT",
+      "open_source": true,
+      "tech_stack": [
+        "TypeScript",
+        "Next.js",
+        "React"
+      ],
+      "key_metrics": "GitHub stars: 46; forks: 23; primary language: TypeScript.",
+      "tags": [
+        "forms",
+        "accessibility",
+        "bilingual",
+        "cds-snc",
+        "digital-government"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "Verified HTTP 200 on forms-formulaires.alpha.canada.ca; repo verified via GitHub API."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "col-civic-open-source",
+        "added_date": "2026-12-28"
+      },
+      "collection": "canada-civic-tech-oss",
+      "collection_name": "Canadian Civic Tech, Open Government Tooling & Public Cybersecurity",
+      "jurisdiction": "CA",
+      "city": "",
+      "category_name": "Digital Services & Open Government Design Systems",
+      "dimension": "indigenous-language-civic"
+    },
+    {
+      "id": "gc-notify",
+      "name": "GC Notify (Notification GC)",
+      "category": "digital-services-design-systems",
+      "entry_type": [
+        "civic-tool",
+        "platform",
+        "api-tiles",
+        "source-code"
+      ],
+      "url": "https://notification.canada.ca/",
+      "repo_url": "https://github.com/cds-snc/notification-api",
+      "summary": "Open-source federal notification platform operated by the Canadian Digital Service enabling public-sector teams to send transactional emails and SMS messages via API or web dashboard.",
+      "creators": [
+        "Canadian Digital Service"
+      ],
+      "year_published": 2019,
+      "last_updated": "2026-12-29",
+      "coverage": {
+        "scope": "canada-wide"
+      },
+      "access": "free-open",
+      "status": "active",
+      "license": "MIT",
+      "open_source": true,
+      "tech_stack": [
+        "Python",
+        "Flask"
+      ],
+      "formats": [
+        "JSON",
+        "REST API"
+      ],
+      "key_metrics": "GitHub stars: 59; forks: 20; primary language: Python.",
+      "tags": [
+        "notifications",
+        "api",
+        "cds-snc",
+        "digital-government"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "Verified HTTP 200 on notification.canada.ca; API repo verified via GitHub API."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "col-civic-open-source",
+        "added_date": "2026-12-28"
+      },
+      "notes": "Hosted service is available to eligible Canadian government teams; source code is openly reusable under MIT.",
+      "collection": "canada-civic-tech-oss",
+      "collection_name": "Canadian Civic Tech, Open Government Tooling & Public Cybersecurity",
+      "jurisdiction": "CA",
+      "city": "",
+      "category_name": "Digital Services & Open Government Design Systems",
+      "dimension": "indigenous-language-civic"
+    },
+    {
+      "id": "canada-ca-open-source-guide",
+      "name": "GC Open Source Software Requirements & Guidance",
+      "category": "open-gov-oss-tools",
+      "entry_type": [
+        "document",
+        "source-code"
+      ],
+      "url": "https://canada-ca.github.io/open-source-logiciel-libre/",
+      "repo_url": "https://github.com/canada-ca/open-source-logiciel-libre",
+      "related_urls": [
+        {
+          "label": "Canada.ca Open Source Software Page",
+          "url": "https://www.canada.ca/en/government/system/digital-government/digital-government-innovations/open-source-software.html"
+        }
+      ],
+      "summary": "Bilingual Government of Canada guidance portal detailing policies, licensing practices, security checks, and open-first publishing workflows for public-sector open-source software.",
+      "creators": [
+        "Treasury Board of Canada Secretariat"
+      ],
+      "year_published": 2018,
+      "last_updated": "2026-12-11",
+      "coverage": {
+        "scope": "canada-wide"
+      },
+      "access": "free-open",
+      "status": "active",
+      "open_source": true,
+      "key_metrics": "GitHub stars: 43; forks: 18; primary language: HTML.",
+      "tags": [
+        "open-source",
+        "policy",
+        "governance",
+        "federal",
+        "bilingual"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "Verified HTTP 200 on GitHub Pages guide and Canada.ca overview page; repo metadata via GitHub API."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "col-civic-open-source",
+        "added_date": "2026-12-28"
+      },
+      "collection": "canada-civic-tech-oss",
+      "collection_name": "Canadian Civic Tech, Open Government Tooling & Public Cybersecurity",
+      "jurisdiction": "CA",
+      "city": "",
+      "category_name": "Open-Source Civic, Statistical & Policy Repositories",
+      "dimension": "indigenous-language-civic"
+    },
+    {
+      "id": "gcweb-wet-boew-theme",
+      "name": "GCWeb Canada.ca Theme (WET-BOEW)",
+      "category": "digital-services-design-systems",
+      "entry_type": [
+        "tool-library",
+        "source-code"
+      ],
+      "url": "https://wet-boew.github.io/GCWeb/index-en.html",
+      "repo_url": "https://github.com/wet-boew/GCWeb",
+      "summary": "Reference WET-BOEW implementation of the Canada.ca Content and Information Architecture Specification, supplying compiled headers, footers, navigation menus, and page templates.",
+      "creators": [
+        "Government of Canada",
+        "WET-BOEW Community"
+      ],
+      "year_published": 2013,
+      "last_updated": "2026-12-23",
+      "coverage": {
+        "scope": "canada-wide"
+      },
+      "access": "free-open",
+      "status": "active",
+      "license": "MIT",
+      "open_source": true,
+      "tech_stack": [
+        "HTML",
+        "SCSS",
+        "JavaScript"
+      ],
+      "key_metrics": "GitHub stars: 122; forks: 139; primary language: HTML.",
+      "tags": [
+        "wet-boew",
+        "gcweb",
+        "canada-ca",
+        "theme",
+        "templates"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "Verified HTTP 200 on GCWeb Pages; repo metadata via GitHub API; LICENSE mirrors WET-BOEW MIT terms."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "col-civic-open-source",
+        "added_date": "2026-12-28"
+      },
+      "collection": "canada-civic-tech-oss",
+      "collection_name": "Canadian Civic Tech, Open Government Tooling & Public Cybersecurity",
+      "jurisdiction": "CA",
+      "city": "",
+      "category_name": "Digital Services & Open Government Design Systems",
+      "dimension": "indigenous-language-civic"
+    },
+    {
+      "id": "get-cyber-safe",
+      "name": "Get Cyber Safe (Pensez cybersécurité)",
+      "category": "cybersecurity-public-resources",
+      "entry_type": [
+        "platform",
+        "document"
+      ],
+      "url": "https://www.getcybersafe.gc.ca/en",
+      "summary": "Government of Canada public cybersecurity awareness campaign delivering plain-language guides, checklists, and toolkits covering phishing, multi-factor authentication, and device protection.",
+      "creators": [
+        "Communications Security Establishment",
+        "Canadian Centre for Cyber Security"
+      ],
+      "coverage": {
+        "scope": "canada-wide"
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "cybersecurity",
+        "awareness",
+        "education",
+        "bilingual",
+        "federal"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "Verified HTTP 200 on www.getcybersafe.gc.ca/en."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "col-civic-open-source",
+        "added_date": "2026-12-28"
+      },
+      "collection": "canada-civic-tech-oss",
+      "collection_name": "Canadian Civic Tech, Open Government Tooling & Public Cybersecurity",
+      "jurisdiction": "CA",
+      "city": "",
+      "category_name": "Public Cybersecurity Portals & Open Security Tooling",
+      "dimension": "indigenous-language-civic"
+    },
+    {
+      "id": "canada-ca-navigator",
+      "name": "Navigator — Collaborative Threat Modeling Tool",
+      "category": "cybersecurity-public-resources",
+      "entry_type": [
+        "source-code",
+        "civic-tool"
+      ],
+      "url": "https://github.com/canada-ca/navigator",
+      "summary": "Real-time collaborative threat-modeling application published under canada-ca on GitHub enabling public-sector teams to map system architecture risks and security controls together.",
+      "creators": [
+        "Government of Canada"
+      ],
+      "year_published": 2025,
+      "last_updated": "2026-12-17",
+      "coverage": {
+        "scope": "canada-wide"
+      },
+      "access": "free-open",
+      "status": "active",
+      "license": "MIT",
+      "open_source": true,
+      "tech_stack": [
+        "TypeScript"
+      ],
+      "key_metrics": "GitHub stars: 18; forks: 5; primary language: Elixir.",
+      "tags": [
+        "threat-modeling",
+        "cybersecurity",
+        "federal",
+        "open-source"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "github-api",
+        "confidence": "high",
+        "notes": "Verified active repository via GitHub API."
+      },
+      "provenance": {
+        "discovered_via": "github",
+        "added_by": "col-civic-open-source",
+        "added_date": "2026-12-28"
+      },
+      "collection": "canada-civic-tech-oss",
+      "collection_name": "Canadian Civic Tech, Open Government Tooling & Public Cybersecurity",
+      "jurisdiction": "CA",
+      "city": "",
+      "category_name": "Public Cybersecurity Portals & Open Security Tooling",
+      "dimension": "indigenous-language-civic"
+    },
+    {
+      "id": "ontario-design-system",
+      "name": "Ontario Design System",
+      "category": "digital-services-design-systems",
+      "jurisdiction": "ON",
+      "entry_type": [
+        "tool-library",
+        "platform",
+        "source-code"
+      ],
+      "url": "https://designsystem.ontario.ca/",
+      "repo_url": "https://github.com/ongov/ontario-design-system",
+      "summary": "Official Government of Ontario design system offering accessible web components, framework wrappers, typography, icons, and global styles for consistent provincial digital services.",
+      "creators": [
+        "Government of Ontario"
+      ],
+      "year_published": 2024,
+      "last_updated": "2026-12-27",
+      "coverage": {
+        "scope": "provincial-territorial"
+      },
+      "access": "free-open",
+      "status": "active",
+      "license": "Apache-2.0",
+      "open_source": true,
+      "tech_stack": [
+        "TypeScript",
+        "Stencil",
+        "SCSS"
+      ],
+      "key_metrics": "GitHub stars: 12; forks: 3; primary language: TypeScript.",
+      "tags": [
+        "ontario",
+        "design-system",
+        "web-components",
+        "aoda",
+        "wcag"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "Verified HTTP 200 on designsystem.ontario.ca; repo metadata verified via GitHub API."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "col-civic-open-source",
+        "added_date": "2026-12-28"
+      },
+      "collection": "canada-civic-tech-oss",
+      "collection_name": "Canadian Civic Tech, Open Government Tooling & Public Cybersecurity",
+      "city": "",
+      "category_name": "Digital Services & Open Government Design Systems",
+      "dimension": "indigenous-language-civic"
+    },
+    {
+      "id": "open-democracy-project",
+      "name": "Open Democracy Project & DemocracyXChange",
+      "category": "civic-tech-communities",
+      "entry_type": [
+        "civic-tool",
+        "platform"
+      ],
+      "url": "https://www.opendemocracy.ca/",
+      "related_urls": [
+        {
+          "label": "DemocracyXChange",
+          "url": "https://www.democracyxchange.org/"
+        }
+      ],
+      "summary": "Canadian civic-engagement initiative housing DemocracyXChange and public-interest democratic innovation programs. The legacy DemocracyKit domain now redirects to DemocracyXChange.",
+      "creators": [
+        "Open Democracy Project"
+      ],
+      "coverage": {
+        "scope": "canada-wide"
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "democracy",
+        "civic-engagement",
+        "summit",
+        "canada"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "Verified HTTP 200 on opendemocracy.ca and democracyxchange.org; confirmed democracykit.org redirects to democracyxchange.org."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "col-civic-open-source",
+        "added_date": "2026-12-28"
+      },
+      "notes": "Legacy domain democracykit.org issues a redirect to https://www.democracyxchange.org/.",
+      "collection": "canada-civic-tech-oss",
+      "collection_name": "Canadian Civic Tech, Open Government Tooling & Public Cybersecurity",
+      "jurisdiction": "CA",
+      "city": "",
+      "category_name": "Civic Tech Communities & Democratic Transparency",
+      "dimension": "indigenous-language-civic"
+    },
+    {
+      "id": "open-north",
+      "name": "Open North (Nord Ouvert)",
+      "category": "civic-tech-communities",
+      "entry_type": [
+        "platform",
+        "document"
+      ],
+      "url": "https://opennorth.ca/",
+      "related_urls": [
+        {
+          "label": "Research Publications & Articles",
+          "url": "https://opennorth.ca/resources/"
+        }
+      ],
+      "summary": "Canadian non-profit organization specializing in open data, data governance, digital rights, and civic technology research for municipalities, public institutions, and civil society.",
+      "creators": [
+        "Open North"
+      ],
+      "coverage": {
+        "scope": "canada-wide"
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "open-data",
+        "governance",
+        "civic-tech",
+        "non-profit"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "Verified HTTP 200 on main portal and resources page."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "col-civic-open-source",
+        "added_date": "2026-12-28"
+      },
+      "collection": "canada-civic-tech-oss",
+      "collection_name": "Canadian Civic Tech, Open Government Tooling & Public Cybersecurity",
+      "jurisdiction": "CA",
+      "city": "",
+      "category_name": "Civic Tech Communities & Democratic Transparency",
+      "dimension": "indigenous-language-civic"
+    },
+    {
+      "id": "canada-ca-ore-ero",
+      "name": "Open Resource Exchange (ORE / ERO)",
+      "category": "open-gov-oss-tools",
+      "entry_type": [
+        "platform",
+        "source-code",
+        "open-data-portal"
+      ],
+      "url": "https://code.open.canada.ca/",
+      "repo_url": "https://github.com/canada-ca/ore-ero",
+      "summary": "Federal bilingual catalogue aggregating open-source software repositories, open standards, and reusable digital code published by Canadian federal, provincial, territorial, and municipal bodies.",
+      "creators": [
+        "Treasury Board of Canada Secretariat"
+      ],
+      "year_published": 2017,
+      "last_updated": "2026-12-23",
+      "coverage": {
+        "scope": "canada-wide"
+      },
+      "access": "free-open",
+      "status": "active",
+      "license": "MIT",
+      "open_source": true,
+      "tech_stack": [
+        "JavaScript",
+        "Jekyll"
+      ],
+      "formats": [
+        "HTML",
+        "YAML",
+        "JSON"
+      ],
+      "key_metrics": "GitHub stars: 46; forks: 37; primary language: HTML.",
+      "tags": [
+        "open-source",
+        "catalogue",
+        "federal",
+        "code-reuse",
+        "bilingual"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "Verified HTTP 200 on code.open.canada.ca; repo metadata verified via GitHub API."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "col-civic-open-source",
+        "added_date": "2026-12-28"
+      },
+      "collection": "canada-civic-tech-oss",
+      "collection_name": "Canadian Civic Tech, Open Government Tooling & Public Cybersecurity",
+      "jurisdiction": "CA",
+      "city": "",
+      "category_name": "Open-Source Civic, Statistical & Policy Repositories",
+      "dimension": "indigenous-language-civic"
+    },
+    {
+      "id": "openparliament-ca",
+      "name": "OpenParliament.ca",
+      "category": "civic-tech-communities",
+      "entry_type": [
+        "civic-tool",
+        "web-app",
+        "api-tiles",
+        "source-code"
+      ],
+      "url": "https://openparliament.ca/",
+      "repo_url": "https://github.com/michaelmulley/openparliament",
+      "related_urls": [
+        {
+          "label": "OpenParliament JSON API",
+          "url": "https://api.openparliament.ca/"
+        }
+      ],
+      "summary": "Independent civic-tech platform tracking Canadian House of Commons debates, bills, votes, committees, and Members of Parliament with a public REST API and open-source Django codebase.",
+      "creators": [
+        "Michael Mulley"
+      ],
+      "year_published": 2010,
+      "last_updated": "2026-12-16",
+      "coverage": {
+        "scope": "canada-wide"
+      },
+      "access": "free-open",
+      "status": "active",
+      "license": "AGPL-3.0",
+      "open_source": true,
+      "tech_stack": [
+        "Python",
+        "Django"
+      ],
+      "formats": [
+        "HTML",
+        "JSON"
+      ],
+      "data_sources": [
+        "House of Commons Hansard",
+        "LEGISinfo"
+      ],
+      "key_metrics": "GitHub stars: 313; forks: 47; primary language: HTML.",
+      "tags": [
+        "parliament",
+        "democracy",
+        "hansard",
+        "api",
+        "civic-tech"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "Verified HTTP 200 on main site and API endpoint; repository metadata confirmed via GitHub API."
+      },
+      "provenance": {
+        "discovered_via": "github",
+        "added_by": "col-civic-open-source",
+        "added_date": "2026-12-28"
+      },
+      "collection": "canada-civic-tech-oss",
+      "collection_name": "Canadian Civic Tech, Open Government Tooling & Public Cybersecurity",
+      "jurisdiction": "CA",
+      "city": "",
+      "category_name": "Civic Tech Communities & Democratic Transparency",
+      "dimension": "indigenous-language-civic"
+    },
+    {
+      "id": "osm-can-bics",
+      "name": "OSM Can-BICS National Cycling Network",
+      "category": "open-gov-oss-tools",
+      "entry_type": [
+        "dataset",
+        "source-code",
+        "tool-library"
+      ],
+      "url": "https://github.com/streckereck/osm_can_bics",
+      "related_urls": [
+        {
+          "label": "CHATR Lab",
+          "url": "https://chatrlab.ca/"
+        }
+      ],
+      "summary": "Open research codebase classifying OpenStreetMap cycling infrastructure across Canada using the standardized Canadian Bikeway Comfort and Safety (Can-BICS) framework.",
+      "creators": [
+        "CHATR Lab",
+        "Simon Fraser University"
+      ],
+      "year_published": 2020,
+      "last_updated": "2024-04-29",
+      "coverage": {
+        "scope": "canada-wide"
+      },
+      "access": "free-open",
+      "status": "active",
+      "open_source": true,
+      "tech_stack": [
+        "R",
+        "PostGIS",
+        "OpenStreetMap"
+      ],
+      "data_sources": [
+        "OpenStreetMap",
+        "Can-BICS Classification"
+      ],
+      "key_metrics": "GitHub stars: 7; forks: 1; primary language: HTML.",
+      "tags": [
+        "cycling",
+        "active-transport",
+        "osm",
+        "geospatial",
+        "can-bics"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "Verified repo via GitHub API and HTTP 200 on chatrlab.ca."
+      },
+      "provenance": {
+        "discovered_via": "github",
+        "added_by": "col-civic-open-source",
+        "added_date": "2026-12-28"
+      },
+      "collection": "canada-civic-tech-oss",
+      "collection_name": "Canadian Civic Tech, Open Government Tooling & Public Cybersecurity",
+      "jurisdiction": "CA",
+      "city": "",
+      "category_name": "Open-Source Civic, Statistical & Policy Repositories",
+      "dimension": "indigenous-language-civic"
+    },
+    {
+      "id": "civictech-ottawa",
+      "name": "Ottawa Civic Tech",
+      "category": "civic-tech-communities",
+      "jurisdiction": "ON",
+      "city": "Ottawa",
+      "entry_type": [
+        "civic-tool",
+        "platform"
+      ],
+      "url": "https://www.ottawacivictech.ca/",
+      "summary": "Volunteer-run civic-technology community in Ottawa convening residents, public servants, and open-data advocates to prototype public-interest tools and share digital government lessons.",
+      "creators": [
+        "Ottawa Civic Tech"
+      ],
+      "coverage": {
+        "scope": "municipal"
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "ottawa",
+        "civic-tech",
+        "community",
+        "ontario"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "Verified HTTP 200 on www.ottawacivictech.ca."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "col-civic-open-source",
+        "added_date": "2026-12-28"
+      },
+      "collection": "canada-civic-tech-oss",
+      "collection_name": "Canadian Civic Tech, Open Government Tooling & Public Cybersecurity",
+      "category_name": "Civic Tech Communities & Democratic Transparency",
+      "dimension": "indigenous-language-civic"
+    },
+    {
+      "id": "pypostalcode",
+      "name": "pypostalcode — Canadian Postal Code Lookup",
+      "category": "open-gov-oss-tools",
+      "entry_type": [
+        "tool-library",
+        "source-code"
+      ],
+      "url": "https://github.com/inkjet/pypostalcode",
+      "summary": "Lightweight MIT-licensed Python library supporting Canadian postal-code lookup and radius-based geographic queries for civic-tech mapping and open-data tooling.",
+      "creators": [
+        "inkjet"
+      ],
+      "year_published": 2015,
+      "last_updated": "2021-06-19",
+      "coverage": {
+        "scope": "canada-wide"
+      },
+      "access": "free-open",
+      "status": "active",
+      "license": "MIT",
+      "open_source": true,
+      "tech_stack": [
+        "Python"
+      ],
+      "key_metrics": "GitHub stars: 44; forks: 12; primary language: Python.",
+      "tags": [
+        "postal-codes",
+        "python",
+        "geospatial",
+        "library"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "github-api",
+        "confidence": "high",
+        "notes": "Verified repository via GitHub API."
+      },
+      "provenance": {
+        "discovered_via": "github",
+        "added_by": "col-civic-open-source",
+        "added_date": "2026-12-28"
+      },
+      "notes": "Last repository push was 2021-06-19; verify bundled postal-code centroid freshness for production use.",
+      "collection": "canada-civic-tech-oss",
+      "collection_name": "Canadian Civic Tech, Open Government Tooling & Public Cybersecurity",
+      "jurisdiction": "CA",
+      "city": "",
+      "category_name": "Open-Source Civic, Statistical & Policy Repositories",
+      "dimension": "indigenous-language-civic"
+    },
+    {
+      "id": "opennorth-represent-boundaries",
+      "name": "Represent Boundaries (Django App)",
+      "category": "open-gov-oss-tools",
+      "entry_type": [
+        "tool-library",
+        "source-code",
+        "api-tiles"
+      ],
+      "url": "https://opennorth.github.io/represent-boundaries-docs/",
+      "repo_url": "https://github.com/opennorth/represent-boundaries",
+      "summary": "Reusable Django and GeoDjango web API application built by Open North for loading shapefile geographic boundaries and serving spatial point-in-polygon electoral lookups.",
+      "creators": [
+        "Open North"
+      ],
+      "year_published": 2011,
+      "last_updated": "2024-06-26",
+      "coverage": {
+        "scope": "canada-wide"
+      },
+      "access": "free-open",
+      "status": "active",
+      "open_source": true,
+      "tech_stack": [
+        "Python",
+        "Django",
+        "GeoDjango"
+      ],
+      "key_metrics": "GitHub stars: 27; forks: 17; primary language: Python.",
+      "tags": [
+        "boundaries",
+        "django",
+        "geospatial",
+        "api",
+        "civic-tech"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "Verified HTTP 200 on documentation site; repo metadata verified via GitHub API."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "col-civic-open-source",
+        "added_date": "2026-12-28"
+      },
+      "collection": "canada-civic-tech-oss",
+      "collection_name": "Canadian Civic Tech, Open Government Tooling & Public Cybersecurity",
+      "jurisdiction": "CA",
+      "city": "",
+      "category_name": "Open-Source Civic, Statistical & Policy Repositories",
+      "dimension": "indigenous-language-civic"
+    },
+    {
+      "id": "opennorth-represent-canada-data",
+      "name": "Represent Canada Electoral Boundary Data",
+      "category": "open-gov-oss-tools",
+      "entry_type": [
+        "dataset",
+        "source-code"
+      ],
+      "url": "https://github.com/opennorth/represent-canada-data",
+      "summary": "Curated open-data repository maintained by Open North compiling digital electoral district boundary files for Canada, its provinces, territories, and participating municipalities.",
+      "creators": [
+        "Open North"
+      ],
+      "year_published": 2012,
+      "last_updated": "2026-10-24",
+      "coverage": {
+        "scope": "canada-wide"
+      },
+      "access": "free-open",
+      "status": "active",
+      "open_source": true,
+      "formats": [
+        "Shapefile",
+        "GeoJSON"
+      ],
+      "key_metrics": "GitHub stars: 56; forks: 20; primary language: Python.",
+      "tags": [
+        "elections",
+        "boundaries",
+        "geospatial",
+        "open-data",
+        "civic-tech"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "github-api",
+        "confidence": "high",
+        "notes": "Verified repository via GitHub API; dataset compiles upstream public boundary files under varied licences."
+      },
+      "provenance": {
+        "discovered_via": "github",
+        "added_by": "col-civic-open-source",
+        "added_date": "2026-12-28"
+      },
+      "collection": "canada-civic-tech-oss",
+      "collection_name": "Canadian Civic Tech, Open Government Tooling & Public Cybersecurity",
+      "jurisdiction": "CA",
+      "city": "",
+      "category_name": "Open-Source Civic, Statistical & Policy Repositories",
+      "dimension": "indigenous-language-civic"
+    },
+    {
+      "id": "represent-civic-api",
+      "name": "Represent Civic Information API",
+      "category": "civic-tech-communities",
+      "entry_type": [
+        "civic-tool",
+        "api-tiles",
+        "source-code"
+      ],
+      "url": "https://represent.opennorth.ca/",
+      "repo_url": "https://github.com/opennorth/represent-canada",
+      "summary": "Free API maintained by Open North enabling postal-code and coordinate lookups for Canadian federal, provincial, territorial, and municipal electoral districts and elected representatives.",
+      "creators": [
+        "Open North"
+      ],
+      "year_published": 2011,
+      "last_updated": "2025-08-29",
+      "coverage": {
+        "scope": "canada-wide"
+      },
+      "access": "free-open",
+      "status": "active",
+      "license": "MIT",
+      "open_source": true,
+      "tech_stack": [
+        "Python",
+        "Django"
+      ],
+      "formats": [
+        "JSON",
+        "GeoJSON"
+      ],
+      "key_metrics": "GitHub stars: 70; forks: 9; primary language: HTML.",
+      "tags": [
+        "elections",
+        "representatives",
+        "postal-codes",
+        "api",
+        "civic-tech"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "Verified HTTP 200 on web portal and repository metadata via GitHub API."
+      },
+      "provenance": {
+        "discovered_via": "github",
+        "added_by": "col-civic-open-source",
+        "added_date": "2026-12-28"
+      },
+      "collection": "canada-civic-tech-oss",
+      "collection_name": "Canadian Civic Tech, Open Government Tooling & Public Cybersecurity",
+      "jurisdiction": "CA",
+      "city": "",
+      "category_name": "Civic Tech Communities & Democratic Transparency",
+      "dimension": "indigenous-language-civic"
+    },
+    {
+      "id": "statcan-gensol-banff",
+      "name": "Statistics Canada Banff Statistical Procedures",
+      "category": "open-gov-oss-tools",
+      "entry_type": [
+        "tool-library",
+        "source-code"
+      ],
+      "url": "https://statcan.github.io/gensol-banff/",
+      "repo_url": "https://github.com/StatCan/gensol-banff",
+      "summary": "Official open-source statistical editing and imputation software package developed and maintained by Statistics Canada for automated processing of large-scale survey datasets.",
+      "creators": [
+        "Statistics Canada"
+      ],
+      "year_published": 2024,
+      "last_updated": "2026-12-17",
+      "coverage": {
+        "scope": "canada-wide"
+      },
+      "access": "free-open",
+      "status": "active",
+      "license": "GPL-3.0",
+      "open_source": true,
+      "tech_stack": [
+        "Python",
+        "C"
+      ],
+      "key_metrics": "GitHub stars: 13; forks: 4; primary language: C.",
+      "tags": [
+        "statcan",
+        "statistics",
+        "imputation",
+        "open-source"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "Verified HTTP 200 on Banff documentation site; repo metadata verified via GitHub API."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "col-civic-open-source",
+        "added_date": "2026-12-28"
+      },
+      "collection": "canada-civic-tech-oss",
+      "collection_name": "Canadian Civic Tech, Open Government Tooling & Public Cybersecurity",
+      "jurisdiction": "CA",
+      "city": "",
+      "category_name": "Open-Source Civic, Statistical & Policy Repositories",
+      "dimension": "indigenous-language-civic"
+    },
+    {
+      "id": "citizen-lab",
+      "name": "The Citizen Lab",
+      "category": "civic-tech-communities",
+      "jurisdiction": "ON",
+      "city": "Toronto",
+      "entry_type": [
+        "platform",
+        "document"
+      ],
+      "url": "https://citizenlab.ca/",
+      "summary": "Interdisciplinary research laboratory at the University of Toronto's Munk School studying digital security, privacy, surveillance, censorship, and human rights in Canada and globally.",
+      "creators": [
+        "The Citizen Lab, University of Toronto"
+      ],
+      "coverage": {
+        "scope": "municipal"
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "cybersecurity",
+        "digital-rights",
+        "privacy",
+        "research",
+        "toronto"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "Verified HTTP 200 on citizenlab.ca."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "col-civic-open-source",
+        "added_date": "2026-12-28"
+      },
+      "collection": "canada-civic-tech-oss",
+      "collection_name": "Canadian Civic Tech, Open Government Tooling & Public Cybersecurity",
+      "category_name": "Civic Tech Communities & Democratic Transparency",
+      "dimension": "indigenous-language-civic"
+    },
+    {
+      "id": "wet-boew",
+      "name": "Web Experience Toolkit (WET-BOEW)",
+      "category": "digital-services-design-systems",
+      "entry_type": [
+        "tool-library",
+        "source-code",
+        "platform"
+      ],
+      "url": "https://wet-boew.github.io/wet-boew/index-en.html",
+      "repo_url": "https://github.com/wet-boew/wet-boew",
+      "summary": "Collaborative open-source front-end framework led by the Government of Canada for building accessible, mobile-friendly, multilingual, and interoperable websites conforming to WCAG standards.",
+      "creators": [
+        "Government of Canada",
+        "WET-BOEW Community"
+      ],
+      "year_published": 2012,
+      "last_updated": "2026-12-16",
+      "coverage": {
+        "scope": "canada-wide"
+      },
+      "access": "free-open",
+      "status": "active",
+      "license": "MIT",
+      "open_source": true,
+      "tech_stack": [
+        "HTML",
+        "CSS",
+        "JavaScript"
+      ],
+      "key_metrics": "GitHub stars: 1756; forks: 658; primary language: Handlebars.",
+      "tags": [
+        "accessibility",
+        "wcag",
+        "frontend",
+        "wet-boew",
+        "bilingual"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "Verified HTTP 200 on GitHub Pages examples; Crown Copyright MIT license confirmed in LICENSE file; repo metadata via GitHub API."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "col-civic-open-source",
+        "added_date": "2026-12-28"
+      },
+      "collection": "canada-civic-tech-oss",
+      "collection_name": "Canadian Civic Tech, Open Government Tooling & Public Cybersecurity",
+      "jurisdiction": "CA",
+      "city": "",
+      "category_name": "Digital Services & Open Government Design Systems",
+      "dimension": "indigenous-language-civic"
+    }
+  ]
+}

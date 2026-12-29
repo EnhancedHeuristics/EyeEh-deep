@@ -1,0 +1,34 @@
+id: mspace-umanitoba
+name: MSpace (University of Manitoba)
+category: institutional-repositories
+jurisdiction: MB
+city: Winnipeg
+entry_type:
+  - archive
+  - platform
+  - research-paper
+url: https://mspace.lib.umanitoba.ca/
+summary: University of Manitoba open-access institutional repository collecting graduate theses, dissertations, faculty scholarship, and Manitoba research publications.
+creators:
+  - University of Manitoba Libraries
+coverage:
+  scope: university-repository
+access: free-open
+status: active
+tech_stack:
+  - DSpace
+tags:
+  - repository
+  - open-access
+  - umanitoba
+  - manitoba
+  - theses
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+  notes: Verified HTTP 200 via direct urllib GET check.
+provenance:
+  discovered_via: web-search
+  added_by: col-education-oer
+  added_date: '2026-12-28'

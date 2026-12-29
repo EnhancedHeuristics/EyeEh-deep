@@ -1,0 +1,31 @@
+id: "civictech-wr"
+name: "Civic Tech Waterloo Region"
+category: "civic-tech-communities"
+jurisdiction: "ON"
+city: "Waterloo Region"
+entry_type:
+  - "civic-tool"
+  - "platform"
+url: "https://civictechwr.org/"
+summary: "Weekly civic-tech hacknight group serving Kitchener, Waterloo, Cambridge, and surrounding townships to advance open data, local transparency, and community software projects."
+creators:
+  - "Civic Tech Waterloo Region"
+coverage:
+  scope: "municipal"
+access: "free-open"
+status: "active"
+tags:
+  - "waterloo"
+  - "kitchener"
+  - "hacknight"
+  - "civic-tech"
+  - "ontario"
+last_verified: "2026-12-28"
+verification:
+  method: "fetched-page"
+  confidence: "high"
+  notes: "Verified HTTP 200 on civictechwr.org."
+provenance:
+  discovered_via: "web-search"
+  added_by: "col-civic-open-source"
+  added_date: "2026-12-28"

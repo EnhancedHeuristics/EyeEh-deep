@@ -1,0 +1,35 @@
+id: "mackenzie-datastream"
+name: "Mackenzie DataStream"
+category: "hydrology-water-quality"
+jurisdiction: "CA"
+entry_type:
+  - "open-data-portal"
+  - "web-app"
+  - "dataset"
+url: "https://mackenziedatastream.ca"
+summary: "Founding regional DataStream hub launched in partnership with the Government of the Northwest Territories providing open community, Indigenous, and scientific water-quality data across the Mackenzie River Basin."
+creators:
+  - "The Gordon Foundation"
+  - "Government of the Northwest Territories"
+coverage:
+  scope: "regional-basin"
+  area_notes: "Mackenzie River Basin (BC, AB, SK, YT, NT)."
+access: "free-open"
+status: "active"
+formats:
+  - "CSV"
+  - "WQX"
+tags:
+  - "water-quality"
+  - "mackenzie"
+  - "datastream"
+  - "arctic"
+last_verified: "2026-12-28"
+verification:
+  method: "fetched-page"
+  confidence: "high"
+  notes: "HTTP 200 verified; title 'Mackenzie DataStream'."
+provenance:
+  discovered_via: "web-search"
+  added_by: "col-climate-nature"
+  added_date: "2026-12-28"

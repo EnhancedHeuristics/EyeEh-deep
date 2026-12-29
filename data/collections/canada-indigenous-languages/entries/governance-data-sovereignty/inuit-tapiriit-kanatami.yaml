@@ -1,0 +1,35 @@
+id: 'inuit-tapiriit-kanatami'
+name: Inuit Tapiriit Kanatami (ITK)
+category: 'governance-data-sovereignty'
+jurisdiction: CA
+city: Ottawa
+entry_type:
+  - platform
+  - document
+url: 'https://itk.ca/'
+related_urls:
+  - label: National Inuit Strategy on Research Implementation Plan
+    url: 'https://itk.ca/national-inuit-strategy-on-research-implementation-plan/'
+summary: 'National representational organization for Inuit in Canada publishing Inuit Nunangat policy briefs, climate research, and the National Inuit Strategy on Research (NISR) advancing Inuit research governance.'
+creators:
+  - Inuit Tapiriit Kanatami
+coverage:
+  scope: 'pan-canadian'
+  area_notes: 'Inuit Nunangat (Inuvialuit, Nunavut, Nunavik, Nunatsiavut) and urban Inuit.'
+access: 'free-open'
+status: active
+tags:
+  - inuit
+  - 'inuit-nunangat'
+  - nisr
+  - 'research-governance'
+  - policy
+last_verified: '2026-12-28'
+verification:
+  method: 'fetched-page'
+  confidence: high
+  notes: HTTP 200 verified via urllib GET on both itk.ca and NISR implementation plan.
+provenance:
+  discovered_via: 'web-search'
+  added_by: 'col-indigenous-languages'
+  added_date: '2026-12-28'

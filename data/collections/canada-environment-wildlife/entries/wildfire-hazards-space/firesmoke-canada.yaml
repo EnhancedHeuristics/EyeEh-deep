@@ -1,0 +1,31 @@
+id: "firesmoke-canada"
+name: "FireSmoke Canada (BlueSky Smoke Forecasts)"
+category: "wildfire-hazards-space"
+jurisdiction: "CA"
+entry_type:
+  - "web-app"
+  - "simulation"
+  - "scientific-portal"
+url: "https://firesmoke.ca"
+summary: "Interactive national portal delivering BlueSky Canada fine particulate matter (PM2.5) wildfire smoke dispersion forecasts, fire weather guidance, and the BlueSky Playground scenario simulator."
+creators:
+  - "University of British Columbia Weather Forecast Research Team"
+coverage:
+  scope: "canada-wide"
+access: "free-open"
+status: "active"
+tags:
+  - "wildfire"
+  - "smoke"
+  - "pm25"
+  - "forecast"
+  - "bluesky"
+last_verified: "2026-12-28"
+verification:
+  method: "fetched-page"
+  confidence: "high"
+  notes: "HTTP 200 verified; title 'Home - FireSmoke.ca'."
+provenance:
+  discovered_via: "web-search"
+  added_by: "col-climate-nature"
+  added_date: "2026-12-28"

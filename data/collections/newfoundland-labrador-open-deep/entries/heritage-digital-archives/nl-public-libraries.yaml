@@ -1,0 +1,27 @@
+id: nl-public-libraries
+name: Newfoundland & Labrador Public Libraries (NLPL)
+category: heritage-digital-archives
+entry_type:
+- platform
+- civic-tool
+url: https://nlpl.ca/
+summary: Provincial public library network providing branch directories, catalogue search, digital collections, and community learning resources across Newfoundland and Labrador.
+creators:
+- Newfoundland & Labrador Public Libraries
+coverage:
+  scope: nl-provincial
+access: free-open
+status: active
+tags:
+- library
+- public-access
+- newfoundland
+- labrador
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+provenance:
+  discovered_via: web-search
+  added_by: antigravity-agent
+  added_date: '2026-12-28'

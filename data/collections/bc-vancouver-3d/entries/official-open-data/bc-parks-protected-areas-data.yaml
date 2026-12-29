@@ -1,0 +1,34 @@
+id: bc-parks-protected-areas-data
+name: BC Parks, Ecological Reserves, and Protected Areas Dataset
+category: official-open-data
+entry_type:
+  - dataset
+url: https://catalogue.data.gov.bc.ca/dataset/bc-parks-ecological-reserves-and-protected-areas
+related_urls:
+  - label: BC Parks Official Portal
+    url: https://bcparks.ca/
+summary: Authoritative BC Data Catalogue spatial dataset delineating provincial parks, ecological reserves, and protected areas managed for conservation, recreation, and research across British Columbia.
+creators:
+  - Government of British Columbia
+  - BC Parks
+coverage:
+  scope: bc-provincial
+  area_notes: Province-wide protected areas network.
+access: free-open
+status: active
+license: Open Government Licence - British Columbia
+tags:
+  - bc-parks
+  - protected-areas
+  - conservation
+  - open-data
+  - gis
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+  notes: HTTP 200 verified at catalogue.data.gov.bc.ca and bcparks.ca.
+provenance:
+  discovered_via: open-data-portal
+  added_by: enrich-west-prairies
+  added_date: '2026-12-28'

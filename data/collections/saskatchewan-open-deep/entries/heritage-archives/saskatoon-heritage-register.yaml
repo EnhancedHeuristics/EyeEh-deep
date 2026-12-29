@@ -1,0 +1,33 @@
+id: saskatoon-heritage-register
+name: City of Saskatoon Heritage Register
+category: heritage-archives
+city: Saskatoon
+entry_type:
+  - registry
+  - archive
+url: https://www.saskatoon.ca/community-culture-heritage/heritage-properties-programs/heritage-register
+related_urls:
+  - label: Saskatoon Heritage Society
+    url: https://saskatoonheritage.ca/
+summary: Official municipal register of historic places and designated heritage properties across Saskatoon, documenting architectural significance and conservation status.
+creators:
+  - City of Saskatoon
+coverage:
+  scope: saskatoon-city
+  area_notes: City of Saskatoon designated heritage properties.
+access: free-open
+status: active
+tags:
+  - saskatoon
+  - heritage
+  - historic-places
+  - registry
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+  notes: HTTP 200 verified ('Heritage Register | City of Saskatoon').
+provenance:
+  discovered_via: open-data-portal
+  added_by: enrich-west-prairies
+  added_date: '2026-12-28'

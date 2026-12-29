@@ -1,0 +1,35 @@
+id: curve-carleton
+name: Carleton University Institutional Repository (CURVE)
+category: institutional-repositories
+jurisdiction: 'ON'
+city: Ottawa
+entry_type:
+  - archive
+  - platform
+  - research-paper
+url: https://carleton.scholaris.ca/home
+summary: Carleton University open-access institutional repository hosted on Scholaris collecting graduate theses, dissertations, faculty papers, and research publications.
+creators:
+  - Carleton University Library
+coverage:
+  scope: university-repository
+access: free-open
+status: active
+tech_stack:
+  - DSpace
+  - Scholaris
+tags:
+  - repository
+  - open-access
+  - carleton
+  - ontario
+  - theses
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+  notes: Verified HTTP 200 via direct urllib GET check; legacy curve.carleton.ca redirects here.
+provenance:
+  discovered_via: web-search
+  added_by: col-education-oer
+  added_date: '2026-12-28'

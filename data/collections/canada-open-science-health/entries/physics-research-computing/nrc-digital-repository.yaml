@@ -1,0 +1,32 @@
+id: "nrc-digital-repository"
+name: "NRC Digital Repository"
+category: "physics-research-computing"
+entry_type:
+  - "archive"
+  - "research-paper"
+  - "scientific-portal"
+url: "https://nrc-digital-repository.canada.ca/eng/home/"
+summary: "Open institutional repository operated by the National Research Council Canada providing public access to scientific articles, technical reports, conference papers, and publications."
+creators:
+  - "National Research Council Canada"
+coverage:
+  scope: "canada-wide"
+access: "free-open"
+status: "active"
+formats:
+  - "HTML"
+  - "PDF"
+tags:
+  - "nrc"
+  - "repository"
+  - "open-access"
+  - "publications"
+  - "canada"
+last_verified: "2026-12-28"
+verification:
+  method: "fetched-page"
+  confidence: "high"
+provenance:
+  discovered_via: "academic"
+  added_by: "col-science-health"
+  added_date: "2026-12-28"

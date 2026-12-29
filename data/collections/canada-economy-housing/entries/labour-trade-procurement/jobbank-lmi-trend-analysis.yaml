@@ -1,0 +1,31 @@
+id: "jobbank-lmi-trend-analysis"
+name: "Job Bank Labour Market Information (LMI)"
+category: "labour-trade-procurement"
+jurisdiction: "CA"
+entry_type:
+  - "platform"
+  - "civic-tool"
+url: "https://www.jobbank.gc.ca/trend-analysis"
+summary: "Employment and Social Development Canada portal offering interactive labour market profiles, occupational demand outlooks, and regional employment trend analysis across Canadian provinces and territories."
+creators:
+  - "Employment and Social Development Canada"
+coverage:
+  scope: "canada-wide"
+access: "free-open"
+status: "active"
+formats:
+  - "HTML"
+tags:
+  - "labour"
+  - "job-bank"
+  - "occupations"
+  - "outlooks"
+  - "esdc"
+last_verified: "2026-12-28"
+verification:
+  method: "fetched-page"
+  confidence: "high"
+provenance:
+  discovered_via: "open-data-portal"
+  added_by: "col-economy-housing"
+  added_date: "2026-12-28"

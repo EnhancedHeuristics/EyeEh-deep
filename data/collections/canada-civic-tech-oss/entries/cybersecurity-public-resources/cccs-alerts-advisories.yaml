@@ -1,0 +1,36 @@
+id: "cccs-alerts-advisories"
+name: "CCCS Alerts and Advisories Feed"
+category: "cybersecurity-public-resources"
+entry_type:
+  - "telemetry-feed"
+  - "platform"
+  - "document"
+url: "https://www.cyber.gc.ca/en/alerts-advisories"
+related_urls:
+  - label: "CCCS Alerts Atom Feed (EN)"
+    url: "https://www.cyber.gc.ca/api/cccs/rss/v1/get?feed=alerts_advisories&lang=en"
+summary: "Official public alerts, vulnerability advisories, and threat bulletins issued by the Canadian Centre for Cyber Security, accompanied by a machine-readable Atom/RSS syndication feed."
+creators:
+  - "Canadian Centre for Cyber Security"
+coverage:
+  scope: "canada-wide"
+access: "free-open"
+status: "active"
+formats:
+  - "HTML"
+  - "Atom XML"
+tags:
+  - "cybersecurity"
+  - "advisories"
+  - "alerts"
+  - "rss"
+  - "federal"
+last_verified: "2026-12-28"
+verification:
+  method: "fetched-page"
+  confidence: "high"
+  notes: "Verified HTTP 200 on advisories portal and Atom feed endpoint."
+provenance:
+  discovered_via: "web-search"
+  added_by: "col-civic-open-source"
+  added_date: "2026-12-28"

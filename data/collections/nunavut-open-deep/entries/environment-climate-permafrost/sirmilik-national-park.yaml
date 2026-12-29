@@ -1,0 +1,28 @@
+id: sirmilik-national-park
+name: Sirmilik National Park (Parks Canada)
+category: environment-climate-permafrost
+entry_type:
+- platform
+- scientific-portal
+url: https://parks.canada.ca/pn-np/nu/sirmilik
+summary: Official Parks Canada portal for Sirmilik National Park on northern Baffin and Bylot islands in Nunavut, covering Arctic marine ecology, glaciers, and migratory seabird habitats.
+creators:
+- Parks Canada
+coverage:
+  scope: baffin-qikiqtaaluk
+access: free-open
+status: active
+tags:
+- parks
+- baffin-island
+- glaciers
+- wildlife
+- nunavut
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+provenance:
+  discovered_via: web-search
+  added_by: antigravity-agent
+  added_date: '2026-12-28'

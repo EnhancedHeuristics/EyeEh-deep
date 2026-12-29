@@ -1,0 +1,33 @@
+id: montreal-grands-parcs-donnees
+name: Grands parcs et espaces publics — Ville de Montréal
+category: official-open-data
+city: Montréal
+entry_type:
+  - dataset
+  - open-data-portal
+url: https://donnees.montreal.ca/dataset/grands-parcs-parcs-d-arrondissements-et-espaces-publics
+summary: 'Official City of Montréal open dataset mapping large urban parks, borough parks, and public green spaces across the Island of Montréal in downloadable geospatial formats.'
+creators:
+  - Ville de Montréal
+coverage:
+  scope: montreal-island
+access: free-open
+status: active
+formats:
+  - GeoJSON
+  - Shapefile
+tags:
+  - montreal
+  - parks
+  - green-space
+  - open-data
+  - geospatial
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+  notes: Verified HTTP 200 on donnees.montreal.ca dataset page.
+provenance:
+  discovered_via: open-data-portal
+  added_by: enrich-central-on-qc
+  added_date: '2026-12-28'

@@ -1,0 +1,37 @@
+id: "tidyhydat-r-package"
+name: "tidyhydat — R Package for Water Survey of Canada Data"
+category: "hydrology-water-quality"
+jurisdiction: "CA"
+entry_type:
+  - "source-code"
+  - "tool-library"
+url: "https://github.com/ropensci/tidyhydat"
+summary: "rOpenSci R package providing clean functions to download, query, and tidy real-time and historical Canadian hydrometric data directly from the Water Survey of Canada HYDAT database."
+creators:
+  - "rOpenSci"
+  - "Sam Albers"
+last_updated: "2026-12-07"
+coverage:
+  scope: "canada-wide"
+access: "free-open"
+status: "active"
+license: "Apache-2.0"
+open_source: true
+tech_stack:
+  - "R"
+  - "SQLite"
+key_metrics: "74 GitHub stars; pushed 2026-12-07"
+tags:
+  - "hydrology"
+  - "hydat"
+  - "r-package"
+  - "ropensci"
+last_verified: "2026-12-28"
+verification:
+  method: "github-api"
+  confidence: "high"
+  notes: "Verified via GitHub API (archived=false, license=Apache-2.0, stars=74, pushed_at=2026-12-07)."
+provenance:
+  discovered_via: "github"
+  added_by: "col-climate-nature"
+  added_date: "2026-12-28"

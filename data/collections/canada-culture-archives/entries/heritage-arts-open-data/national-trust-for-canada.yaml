@@ -1,0 +1,30 @@
+id: national-trust-for-canada
+name: National Trust for Canada
+category: heritage-arts-open-data
+entry_type:
+  - platform
+  - archive
+  - document
+url: https://nationaltrustcanada.ca/
+summary: National charitable heritage organization publishing endangered places lists, heritage conservation policy updates, regeneration resources, and national cultural site directories.
+creators:
+  - National Trust for Canada
+coverage:
+  scope: pan-canadian
+access: free-open
+status: active
+tags:
+  - heritage
+  - conservation
+  - historic-places
+  - nonprofit
+  - canada
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+  notes: Verified HTTP 200 via direct GET check; title Home - National Trust for Canada - Bringing heritage to life.
+provenance:
+  discovered_via: web-search
+  added_by: col-culture-libraries
+  added_date: '2026-12-28'

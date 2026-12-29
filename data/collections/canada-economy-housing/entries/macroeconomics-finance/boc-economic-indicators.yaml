@@ -1,0 +1,32 @@
+id: "boc-economic-indicators"
+name: "Bank of Canada Rates and Economic Indicators"
+category: "macroeconomics-finance"
+jurisdiction: "CA"
+entry_type:
+  - "dataset"
+  - "platform"
+url: "https://www.bankofcanada.ca/rates/indicators/"
+summary: "Central statistics hub aggregating Bank of Canada policy rates, core inflation gauges, capacity pressures, financial conditions, and links to key domestic macroeconomic indicator series."
+creators:
+  - "Bank of Canada"
+coverage:
+  scope: "canada-wide"
+access: "free-open"
+status: "active"
+formats:
+  - "HTML"
+  - "CSV"
+  - "JSON"
+tags:
+  - "bank-of-canada"
+  - "interest-rates"
+  - "inflation"
+  - "indicators"
+last_verified: "2026-12-28"
+verification:
+  method: "fetched-page"
+  confidence: "high"
+provenance:
+  discovered_via: "open-data-portal"
+  added_by: "col-economy-housing"
+  added_date: "2026-12-28"

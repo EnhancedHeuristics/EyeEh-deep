@@ -1,0 +1,32 @@
+id: toronto-topographic-contours
+name: Toronto Topographic Mapping — Contours
+category: official-open-data
+entry_type:
+  - dataset
+url: https://open.toronto.ca/dataset/topographic-mapping-contours/
+summary: 'Municipal topographic elevation contour dataset from the City of Toronto supporting terrain modeling, drainage analysis, ravines visualization, and 3D base-map generation.'
+creators:
+  - City of Toronto
+coverage:
+  scope: city-of-toronto
+access: free-open
+status: active
+formats:
+  - Shapefile
+  - GeoJSON
+  - CAD
+tags:
+  - contours
+  - elevation
+  - topography
+  - ravines
+  - toronto
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+  notes: Verified HTTP 200 on open.toronto.ca/dataset/topographic-mapping-contours/.
+provenance:
+  discovered_via: open-data-portal
+  added_by: enrich-central-on-qc
+  added_date: '2026-12-28'

@@ -1,0 +1,27 @@
+id: mackenzie-valley-review-board
+name: Mackenzie Valley Review Board
+category: environment-climate-permafrost
+entry_type:
+- registry
+- platform
+url: https://reviewboard.ca/en
+summary: Independent co-management board conducting environmental impact assessments across the Mackenzie Valley, hosting a searchable public registry of assessment records.
+creators:
+- Mackenzie Valley Review Board
+coverage:
+  scope: mackenzie-great-slave
+access: free-open
+status: active
+tags:
+- environment
+- registry
+- mackenzie-valley
+- nwt
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+provenance:
+  discovered_via: web-search
+  added_by: antigravity-agent
+  added_date: '2026-12-28'

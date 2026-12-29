@@ -1,0 +1,30 @@
+id: cpac-parliamentary-archive
+name: CPAC — Cable Public Affairs Channel
+category: media-broadcast-archives
+entry_type:
+  - archive
+  - audio-media
+  - platform
+url: https://www.cpac.ca/
+summary: 'Canada''s bilingual public-affairs broadcaster offering free streaming and archival video of parliamentary proceedings, committee hearings, political events, and civic documentaries.'
+creators:
+  - Cable Public Affairs Channel
+coverage:
+  scope: pan-canadian
+access: free-open
+status: active
+tags:
+  - cpac
+  - parliament
+  - video-archive
+  - public-affairs
+  - bilingual
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+  notes: Verified HTTP 200 via direct GET check; title CPAC - Watch for Democracy.
+provenance:
+  discovered_via: web-search
+  added_by: col-culture-libraries
+  added_date: '2026-12-28'

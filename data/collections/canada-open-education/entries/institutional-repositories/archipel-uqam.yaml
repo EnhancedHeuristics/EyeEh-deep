@@ -1,0 +1,34 @@
+id: archipel-uqam
+name: Archipel (UQAM)
+category: institutional-repositories
+jurisdiction: QC
+city: Montréal
+entry_type:
+  - archive
+  - platform
+  - research-paper
+url: https://archipel.uqam.ca/
+summary: Université du Québec à Montréal open-access institutional repository disseminating French-language theses, dissertations, research reports, and scholarly publications.
+creators:
+  - "Service des bibliothèques de l'UQAM"
+coverage:
+  scope: university-repository
+access: free-open
+status: active
+tech_stack:
+  - EPrints
+tags:
+  - repository
+  - open-access
+  - uqam
+  - quebec
+  - french
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+  notes: Verified HTTP 200 via direct urllib GET check.
+provenance:
+  discovered_via: web-search
+  added_by: col-education-oer
+  added_date: '2026-12-28'

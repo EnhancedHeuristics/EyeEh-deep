@@ -1,0 +1,27 @@
+id: halifax-municipal-archives
+name: Halifax Municipal Archives
+category: heritage-museums-archives
+entry_type:
+- museum-archive
+- archive
+url: https://www.halifax.ca/about-halifax/municipal-archives
+summary: Official repository for historical records, photographs, virtual exhibits, and finding aids documenting Halifax, Dartmouth, Bedford, and the former County of Halifax.
+creators:
+- Halifax Regional Municipality
+coverage:
+  scope: halifax-regional
+access: free-open
+status: active
+tags:
+- archives
+- halifax
+- history
+- nova-scotia
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+provenance:
+  discovered_via: web-search
+  added_by: antigravity-agent
+  added_date: '2026-12-28'

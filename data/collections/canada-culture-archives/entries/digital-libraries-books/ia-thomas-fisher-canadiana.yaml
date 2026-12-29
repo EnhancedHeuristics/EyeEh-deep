@@ -1,0 +1,33 @@
+id: ia-thomas-fisher-canadiana
+name: Thomas Fisher Canadiana Collection (Internet Archive)
+category: digital-libraries-books
+jurisdiction: 'ON'
+city: Toronto
+entry_type:
+  - archive
+  - document
+url: https://archive.org/details/thomasfishercanadiana
+summary: 'Digitized early Canadian books, pamphlets, travelogues, and historical documents from the University of Toronto''s Thomas Fisher Rare Book Library hosted on the Internet Archive.'
+creators:
+  - Thomas Fisher Rare Book Library
+  - University of Toronto
+  - Internet Archive
+coverage:
+  scope: pan-canadian
+access: free-open
+status: active
+tags:
+  - canadiana
+  - rare-books
+  - uoft
+  - internet-archive
+  - history
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+  notes: Verified HTTP 200 via direct GET check on archive.org/details/thomasfishercanadiana.
+provenance:
+  discovered_via: web-search
+  added_by: col-culture-libraries
+  added_date: '2026-12-28'

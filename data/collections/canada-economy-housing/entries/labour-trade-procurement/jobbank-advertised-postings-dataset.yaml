@@ -1,0 +1,34 @@
+id: "jobbank-advertised-postings-dataset"
+name: "Job Bank Advertised Job Postings Open Dataset"
+category: "labour-trade-procurement"
+jurisdiction: "CA"
+entry_type:
+  - "dataset"
+  - "open-data-portal"
+url: "https://open.canada.ca/data/en/dataset/ea639e28-c0fc-48bf-b5dd-b8899bd43072"
+summary: "Official Open Government Portal dataset compiling monthly advertised job postings from Canada's National Job Bank with occupational classifications, geographic regions, and posted compensation fields."
+creators:
+  - "Employment and Social Development Canada"
+coverage:
+  scope: "canada-wide"
+access: "free-open"
+status: "active"
+license: "Open Government Licence - Canada"
+formats:
+  - "CSV"
+  - "XML"
+  - "HTML"
+tags:
+  - "labour"
+  - "job-postings"
+  - "open-data"
+  - "noc"
+  - "esdc"
+last_verified: "2026-12-28"
+verification:
+  method: "fetched-page"
+  confidence: "high"
+provenance:
+  discovered_via: "open-data-portal"
+  added_by: "col-economy-housing"
+  added_date: "2026-12-28"

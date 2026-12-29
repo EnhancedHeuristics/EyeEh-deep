@@ -1,0 +1,35 @@
+id: "phac-open-data-catalogue"
+name: "PHAC Open Data Catalogue (Open Government Portal)"
+category: "health-biomedical-data"
+entry_type:
+  - "open-data-portal"
+  - "dataset"
+url: "https://search.open.canada.ca/opendata/?owner_org=phac-aspc"
+summary: "Official Government of Canada Open Government Portal search slice indexing Public Health Agency of Canada (PHAC) datasets covering epidemiology, vaccination coverage, outbreaks, and public health surveillance."
+creators:
+  - "Public Health Agency of Canada"
+coverage:
+  scope: "canada-wide"
+access: "free-open"
+status: "active"
+license: "Open Government Licence - Canada"
+formats:
+  - "CSV"
+  - "JSON"
+  - "XLSX"
+  - "HTML"
+key_metrics: "761 published CKAN datasets indexed under owner_org phac-aspc (verified via Open Canada API)."
+tags:
+  - "phac"
+  - "open-data"
+  - "ckan"
+  - "public-health"
+  - "canada"
+last_verified: "2026-12-28"
+verification:
+  method: "fetched-page"
+  confidence: "high"
+provenance:
+  discovered_via: "open-data-portal"
+  added_by: "col-science-health"
+  added_date: "2026-12-28"

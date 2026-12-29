@@ -1,0 +1,30 @@
+id: transit-regina-live
+name: Transit Regina Live Bus Map
+category: transit-civic-tech
+city: Regina
+entry_type:
+  - web-app
+  - civic-tool
+url: https://transitregina.ca/
+summary: Independent real-time bus tracker, interactive route map, and trip planner for Regina Transit riders built around live transit schedule and vehicle location feeds.
+creators:
+  - Transit Regina
+coverage:
+  scope: regina-city
+  area_notes: City of Regina bus routes.
+access: free-open
+status: active
+tags:
+  - regina
+  - transit
+  - live-map
+  - civic-tech
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+  notes: 'HTTP 200 verified (''Regina Bus Tracker: Live Map & Trip Planner | Transit Regina'').'
+provenance:
+  discovered_via: web-search
+  added_by: enrich-west-prairies
+  added_date: '2026-12-28'

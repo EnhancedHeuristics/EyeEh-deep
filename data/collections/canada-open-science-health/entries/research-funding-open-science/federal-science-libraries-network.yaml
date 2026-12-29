@@ -1,0 +1,33 @@
+id: "federal-science-libraries-network"
+name: "Federal Science Libraries Network (FSLN)"
+category: "research-funding-open-science"
+entry_type:
+  - "scientific-portal"
+  - "archive"
+  - "platform"
+url: "https://science-libraries.canada.ca/eng/home/"
+summary: "Unified discovery portal connecting library collections, institutional repositories, and scientific information services across participating Government of Canada science-based departments."
+creators:
+  - "Federal Science Libraries Network"
+  - "National Research Council Canada"
+coverage:
+  scope: "canada-wide"
+access: "free-open"
+status: "active"
+formats:
+  - "HTML"
+  - "PDF"
+tags:
+  - "libraries"
+  - "open-science"
+  - "federal"
+  - "repositories"
+  - "canada"
+last_verified: "2026-12-28"
+verification:
+  method: "fetched-page"
+  confidence: "high"
+provenance:
+  discovered_via: "web-search"
+  added_by: "col-science-health"
+  added_date: "2026-12-28"

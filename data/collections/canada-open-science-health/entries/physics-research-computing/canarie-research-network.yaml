@@ -1,0 +1,30 @@
+id: "canarie-research-network"
+name: "CANARIE"
+category: "physics-research-computing"
+entry_type:
+  - "scientific-portal"
+  - "platform"
+url: "https://www.canarie.ca/"
+summary: "National ultra-high-speed research and education network organization connecting Canadian universities, colleges, government labs, and innovation hubs, alongside research-software and identity programs."
+creators:
+  - "CANARIE"
+coverage:
+  scope: "canada-wide"
+access: "free-open"
+status: "active"
+formats:
+  - "HTML"
+  - "PDF"
+tags:
+  - "research-network"
+  - "nren"
+  - "cybersecurity"
+  - "canada"
+last_verified: "2026-12-28"
+verification:
+  method: "fetched-page"
+  confidence: "high"
+provenance:
+  discovered_via: "web-search"
+  added_by: "col-science-health"
+  added_date: "2026-12-28"

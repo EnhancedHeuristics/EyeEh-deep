@@ -1,0 +1,27 @@
+id: mapping-the-way-yukon
+name: Mapping the Way — Yukon First Nations Self-Government
+category: interactive-web-maps
+entry_type:
+- web-app
+- civic-tool
+url: https://www.mappingtheway.ca/
+summary: Public education and interactive mapping resource documenting Yukon First Nations traditional territories, modern treaties, final agreements, and self-government milestones.
+creators:
+- Mapping the Way
+coverage:
+  scope: yukon-territorial
+access: free-open
+status: active
+tags:
+- indigenous
+- treaties
+- maps
+- yukon
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+provenance:
+  discovered_via: web-search
+  added_by: antigravity-agent
+  added_date: '2026-12-28'

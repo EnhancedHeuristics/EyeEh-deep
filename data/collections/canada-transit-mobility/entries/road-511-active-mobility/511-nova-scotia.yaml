@@ -1,0 +1,33 @@
+id: "511-nova-scotia"
+name: "511 Nova Scotia"
+category: "road-511-active-mobility"
+jurisdiction: "NS"
+entry_type:
+  - "platform"
+  - "web-app"
+url: "https://511.novascotia.ca/"
+summary: "Official Government of Nova Scotia 511 traveler information map delivering live highway conditions, traffic cameras, incidents, construction, ferries, and winter road status."
+creators:
+  - "Government of Nova Scotia"
+coverage:
+  scope: "provincial-territorial"
+  area_notes: "Nova Scotia highways"
+access: "free-open"
+status: "active"
+formats:
+  - "Interactive Map"
+  - "Web App"
+tags:
+  - "511"
+  - "nova-scotia"
+  - "highways"
+  - "traffic"
+last_verified: "2026-12-28"
+verification:
+  method: "fetched-page"
+  confidence: "high"
+  notes: "Verified HTTP 200 OK directly."
+provenance:
+  discovered_via: "web-search"
+  added_by: "col-transit"
+  added_date: "2026-12-28"

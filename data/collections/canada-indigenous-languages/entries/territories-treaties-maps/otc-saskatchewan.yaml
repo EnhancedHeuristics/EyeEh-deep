@@ -1,0 +1,30 @@
+id: 'otc-saskatchewan'
+name: Office of the Treaty Commissioner (Saskatchewan)
+category: 'territories-treaties-maps'
+jurisdiction: SK
+entry_type:
+  - platform
+  - document
+url: 'https://otc.ca/'
+summary: 'Independent office advancing treaty education, historical maps, facilitation, and reconciliation initiatives across Saskatchewan in partnership with First Nations and Crown stakeholders.'
+creators:
+  - Office of the Treaty Commissioner
+coverage:
+  scope: 'provincial-territorial'
+  area_notes: 'Saskatchewan treaty territories (Treaties 2, 4, 5, 6, 8, and 10).'
+access: 'free-open'
+status: active
+tags:
+  - saskatchewan
+  - treaties
+  - education
+  - reconciliation
+last_verified: '2026-12-28'
+verification:
+  method: 'fetched-page'
+  confidence: high
+  notes: 'HTTP 200 verified via urllib GET (title: Office of the Treaty Commissioner in Saskatchewan).'
+provenance:
+  discovered_via: 'web-search'
+  added_by: 'col-indigenous-languages'
+  added_date: '2026-12-28'

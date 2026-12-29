@@ -1,0 +1,31 @@
+id: wikimedia-commons-canada
+name: Wikimedia Commons — Category:Canada
+category: media-broadcast-archives
+entry_type:
+  - archive
+  - audio-media
+  - platform
+url: https://commons.wikimedia.org/wiki/Category:Canada
+summary: Open-licensed repository of photographs, historical scans, maps, audio recordings, and video media depicting Canadian geography, culture, architecture, and history.
+creators:
+  - Wikimedia Commons Contributors
+coverage:
+  scope: global-with-canada
+access: free-open
+status: active
+license: Creative Commons / Public Domain (per file)
+tags:
+  - wikimedia
+  - open-media
+  - creative-commons
+  - photos
+  - canada
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+  notes: Verified HTTP 200 via direct GET check; title Category:Canada - Wikimedia Commons.
+provenance:
+  discovered_via: web-search
+  added_by: col-culture-libraries
+  added_date: '2026-12-28'

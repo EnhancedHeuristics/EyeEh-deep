@@ -1,0 +1,33 @@
+id: 'mikmaq-online'
+name: 'Mi''gmaq/Mi''kmaq Online Talking Dictionary'
+category: 'dictionaries-tools'
+jurisdiction: CA
+entry_type:
+  - 'web-app'
+  - 'language-resource'
+  - 'audio-media'
+url: 'https://mikmaqonline.org/'
+summary: 'Community-driven online talking dictionary for Mi''gmaq/Mi''kmaq featuring thousands of searchable entries with audio recordings by fluent speakers from across Mi''kma''ki.'
+creators:
+  - 'Mi''gmaq/Mi''kmaq Online contributors'
+coverage:
+  scope: 'regional-multi-province'
+  area_notes: 'Mi''kma''ki covering Nova Scotia, New Brunswick, Prince Edward Island, Newfoundland, and eastern Québec.'
+access: 'free-open'
+status: active
+tags:
+  - mikmaq
+  - migmaq
+  - mikmaki
+  - dictionary
+  - audio
+  - atlantic
+last_verified: '2026-12-28'
+verification:
+  method: 'fetched-page'
+  confidence: high
+  notes: 'HTTP 200 verified via urllib GET (title: Mi''gmaq/Mi''kmaq Online Talking Dictionary).'
+provenance:
+  discovered_via: 'web-search'
+  added_by: 'col-indigenous-languages'
+  added_date: '2026-12-28'

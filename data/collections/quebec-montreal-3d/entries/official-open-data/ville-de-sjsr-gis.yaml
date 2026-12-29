@@ -1,0 +1,36 @@
+id: ville-de-sjsr-gis
+name: Ville de Saint-Jean-sur-Richelieu — Portail SIG
+category: official-open-data
+city: Saint-Jean-sur-Richelieu
+entry_type:
+  - web-app
+  - open-data-portal
+url: https://sjsr.maps.arcgis.com/home/index.html
+related_urls:
+  - label: Ville de Saint-Jean-sur-Richelieu
+    url: https://sjsr.ca/
+summary: 'Municipal ArcGIS Online portal for Saint-Jean-sur-Richelieu hosting public zoning, district, planning, and civic infrastructure maps in the Haut-Richelieu region.'
+creators:
+  - Ville de Saint-Jean-sur-Richelieu
+coverage:
+  scope: greater-montreal
+access: free-open
+status: active
+formats:
+  - Esri REST
+  - Web Map
+tags:
+  - saint-jean-sur-richelieu
+  - monteregie
+  - arcgis
+  - gis
+  - municipal
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+  notes: Verified HTTP 200 on sjsr.maps.arcgis.com/home/index.html and sjsr.ca.
+provenance:
+  discovered_via: open-data-portal
+  added_by: enrich-central-on-qc
+  added_date: '2026-12-28'

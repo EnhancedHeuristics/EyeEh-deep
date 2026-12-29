@@ -1,0 +1,33 @@
+id: "bcgov-github-policy-framework"
+name: "BC Government Policy Framework for GitHub"
+category: "open-gov-oss-tools"
+jurisdiction: "BC"
+entry_type:
+  - "document"
+  - "source-code"
+url: "https://github.com/bcgov/BC-Policy-Framework-For-GitHub"
+summary: "Widely referenced public-sector governance guide created by the Government of British Columbia outlining open-source licensing, collaboration, and code-publishing standards on GitHub."
+creators:
+  - "Government of British Columbia"
+year_published: 2015
+last_updated: "2026-05-29"
+coverage:
+  scope: "provincial-territorial"
+access: "free-open"
+status: "active"
+open_source: true
+key_metrics: "GitHub stars: 182; forks: 62."
+tags:
+  - "british-columbia"
+  - "policy"
+  - "open-source"
+  - "governance"
+last_verified: "2026-12-28"
+verification:
+  method: "github-api"
+  confidence: "high"
+  notes: "Verified repository via GitHub API."
+provenance:
+  discovered_via: "github"
+  added_by: "col-civic-open-source"
+  added_date: "2026-12-28"

@@ -1,0 +1,34 @@
+id: "ducks-unlimited-canada"
+name: "Ducks Unlimited Canada & GIS Wetland Mapping"
+category: "protected-areas-biodiversity"
+jurisdiction: "CA"
+entry_type:
+  - "scientific-portal"
+  - "platform"
+  - "dataset"
+url: "https://www.ducks.ca"
+related_urls:
+  - label: "GIS Mapping & Applications"
+    url: "https://www.ducks.ca/initiatives/gis-mapping-applications/"
+summary: "National wetland conservation organization leading the Canadian Wetland Inventory (CWI) and Boreal Enhanced Wetland Classification, with interactive GIS mapping applications supporting habitat stewardship."
+creators:
+  - "Ducks Unlimited Canada"
+coverage:
+  scope: "canada-wide"
+access: "free-open"
+status: "active"
+tags:
+  - "wetlands"
+  - "gis"
+  - "conservation"
+  - "boreal"
+  - "cwi"
+last_verified: "2026-12-28"
+verification:
+  method: "fetched-page"
+  confidence: "high"
+  notes: "HTTP 200 verified for both ducks.ca and initiatives/gis-mapping-applications/."
+provenance:
+  discovered_via: "web-search"
+  added_by: "col-climate-nature"
+  added_date: "2026-12-28"

@@ -1,0 +1,35 @@
+id: era-ualberta
+name: 'ERA: Education and Research Archive (University of Alberta)'
+category: institutional-repositories
+jurisdiction: AB
+city: Edmonton
+entry_type:
+  - archive
+  - platform
+  - research-paper
+url: https://ualberta.scholaris.ca/
+summary: University of Alberta open-access institutional repository hosted on Scholaris preserving theses, dissertations, research articles, reports, and creative works.
+creators:
+  - University of Alberta Library
+coverage:
+  scope: university-repository
+access: free-open
+status: active
+tech_stack:
+  - DSpace
+  - Scholaris
+tags:
+  - repository
+  - open-access
+  - ualberta
+  - alberta
+  - theses
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+  notes: Verified HTTP 200 via direct urllib GET check; legacy era.library.ualberta.ca redirects here.
+provenance:
+  discovered_via: web-search
+  added_by: col-education-oer
+  added_date: '2026-12-28'

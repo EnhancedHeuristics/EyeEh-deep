@@ -1,0 +1,36 @@
+id: "cfia-open-data-catalogue"
+name: "CFIA Open Data Catalogue (Open Government Portal)"
+category: "biodiversity-agriculture-forestry"
+entry_type:
+  - "open-data-portal"
+  - "dataset"
+url: "https://search.open.canada.ca/opendata/?owner_org=cfia-acia"
+summary: "Official Government of Canada Open Government Portal search slice indexing Canadian Food Inspection Agency (CFIA) datasets covering food safety, plant health, animal health, and regulatory inspections."
+creators:
+  - "Canadian Food Inspection Agency"
+coverage:
+  scope: "canada-wide"
+access: "free-open"
+status: "active"
+license: "Open Government Licence - Canada"
+formats:
+  - "CSV"
+  - "JSON"
+  - "XLSX"
+  - "HTML"
+key_metrics: "292 published CKAN datasets indexed under owner_org cfia-acia (verified via Open Canada API)."
+tags:
+  - "cfia"
+  - "food-safety"
+  - "agriculture"
+  - "open-data"
+  - "ckan"
+  - "canada"
+last_verified: "2026-12-28"
+verification:
+  method: "fetched-page"
+  confidence: "high"
+provenance:
+  discovered_via: "open-data-portal"
+  added_by: "col-science-health"
+  added_date: "2026-12-28"

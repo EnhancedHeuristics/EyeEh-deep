@@ -1,0 +1,35 @@
+id: "great-lakes-st-lawrence-seaway"
+name: "Great Lakes St. Lawrence Seaway System"
+category: "marine-ports-waterways"
+jurisdiction: "CA"
+entry_type:
+  - "platform"
+  - "infrastructure-directory"
+url: "https://greatlakes-seaway.com/en/"
+summary: "Binational operational portal for the Great Lakes and St. Lawrence Seaway System offering navigation updates, lock conditions, transit information, and waterway notices for commercial shipping."
+creators:
+  - "St. Lawrence Seaway Management Corporation"
+  - "Great Lakes St. Lawrence Seaway Development Corporation"
+coverage:
+  scope: "regional-corridor"
+  area_notes: "Great Lakes and St. Lawrence River corridor (ON, QC, US)"
+access: "free-open"
+status: "active"
+formats:
+  - "Web Portal"
+  - "Operational Bulletins"
+tags:
+  - "marine"
+  - "seaway"
+  - "st-lawrence"
+  - "great-lakes"
+  - "shipping"
+last_verified: "2026-12-28"
+verification:
+  method: "fetched-page"
+  confidence: "high"
+  notes: "Verified HTTP 200 OK directly."
+provenance:
+  discovered_via: "web-search"
+  added_by: "col-transit"
+  added_date: "2026-12-28"

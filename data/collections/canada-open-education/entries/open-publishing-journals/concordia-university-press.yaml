@@ -1,0 +1,31 @@
+id: concordia-university-press
+name: Concordia University Press
+category: open-publishing-journals
+jurisdiction: QC
+city: Montréal
+entry_type:
+  - platform
+  - document
+url: https://www.concordia.ca/press.html
+summary: Non-profit scholarly publisher at Concordia University producing open-access digital monographs and peer-reviewed academic books in the humanities, arts, and social sciences.
+creators:
+  - Concordia University
+coverage:
+  scope: open-publishing
+access: free-open
+status: active
+tags:
+  - university-press
+  - open-access
+  - quebec
+  - concordia
+  - montreal
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+  notes: Verified HTTP 200 via direct urllib GET check.
+provenance:
+  discovered_via: web-search
+  added_by: col-education-oer
+  added_date: '2026-12-28'

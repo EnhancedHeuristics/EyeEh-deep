@@ -1,0 +1,33 @@
+id: ville-de-saguenay-cartes
+name: Ville de Saguenay — Portail et cartographie
+category: official-open-data
+city: Saguenay
+entry_type:
+  - platform
+  - open-data-portal
+url: https://ville.saguenay.ca/
+related_urls:
+  - label: Données Québec — Saguenay
+    url: https://www.donneesquebec.ca/recherche/organization/ville-de-saguenay
+summary: 'Official portal of the City of Saguenay giving citizens access to its JMapWeb interactive map, zoning plans across Chicoutimi, Jonquière, and La Baie, and regional datasets.'
+creators:
+  - Ville de Saguenay
+coverage:
+  scope: quebec-provincial
+access: free-open
+status: active
+tags:
+  - saguenay
+  - chicoutimi
+  - gis
+  - zoning
+  - open-data
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+  notes: Verified HTTP 200 on ville.saguenay.ca; Données Québec org URL returned WAF HTTP 405.
+provenance:
+  discovered_via: open-data-portal
+  added_by: enrich-central-on-qc
+  added_date: '2026-12-28'

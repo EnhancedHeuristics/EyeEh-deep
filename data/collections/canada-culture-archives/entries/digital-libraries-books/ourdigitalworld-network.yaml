@@ -1,0 +1,30 @@
+id: ourdigitalworld-network
+name: OurDigitalWorld
+category: digital-libraries-books
+jurisdiction: 'ON'
+entry_type:
+  - platform
+  - archive
+url: https://ourdigitalworld.org/
+summary: Canadian non-profit supporting libraries, archives, museums, and historical societies with open-access digital collection hosting, newspaper digitization, and cultural heritage tools.
+creators:
+  - OurDigitalWorld
+coverage:
+  scope: provincial-regional
+access: free-open
+status: active
+tags:
+  - digitization
+  - newspapers
+  - libraries
+  - ontario
+  - heritage
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+  notes: Verified HTTP 200 via curl check (urllib received WAF 403).
+provenance:
+  discovered_via: web-search
+  added_by: col-culture-libraries
+  added_date: '2026-12-28'

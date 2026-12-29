@@ -1,0 +1,34 @@
+id: "cfs-opendata-nfis"
+name: "NFIS Open Data Portal (Canadian Forest Service)"
+category: "biodiversity-agriculture-forestry"
+entry_type:
+  - "open-data-portal"
+  - "dataset"
+url: "https://opendata.nfis.org/"
+summary: "Open data download hub operated under the National Forest Information System providing raster and geospatial datasets from Canadian Forest Service monitoring programs."
+creators:
+  - "Canadian Forest Service"
+  - "Natural Resources Canada"
+coverage:
+  scope: "canada-wide"
+access: "free-open"
+status: "active"
+formats:
+  - "GeoTIFF"
+  - "Shapefile"
+  - "CSV"
+  - "HTML"
+tags:
+  - "forestry"
+  - "cfs"
+  - "open-data"
+  - "raster"
+  - "canada"
+last_verified: "2026-12-28"
+verification:
+  method: "fetched-page"
+  confidence: "high"
+provenance:
+  discovered_via: "open-data-portal"
+  added_by: "col-science-health"
+  added_date: "2026-12-28"

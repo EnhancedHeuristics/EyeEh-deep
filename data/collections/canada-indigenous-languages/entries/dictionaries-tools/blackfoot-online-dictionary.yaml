@@ -1,0 +1,31 @@
+id: 'blackfoot-online-dictionary'
+name: Blackfoot Online Dictionary
+category: 'dictionaries-tools'
+jurisdiction: AB
+entry_type:
+  - 'web-app'
+  - 'language-resource'
+url: 'https://dictionary.blackfoot.atlas-ling.ca/'
+summary: 'Searchable online dictionary for Blackfoot (Niitsítapi / Siksiká, Káínaa, Piikani) hosted through the Algonquian Dictionaries Project at Carleton University.'
+creators:
+  - Algonquian Dictionaries Project
+  - Blackfoot language contributors
+coverage:
+  scope: 'cross-border-turtle-island'
+  area_notes: Blackfoot Confederacy territory in southern Alberta and northern Montana.
+access: 'free-open'
+status: active
+tags:
+  - blackfoot
+  - siksika
+  - dictionary
+  - alberta
+last_verified: '2026-12-28'
+verification:
+  method: 'fetched-page'
+  confidence: high
+  notes: 'HTTP 200 verified via urllib GET (title: Blackfoot: online dictionary: Pages).'
+provenance:
+  discovered_via: 'web-search'
+  added_by: 'col-indigenous-languages'
+  added_date: '2026-12-28'

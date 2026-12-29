@@ -1,0 +1,45 @@
+id: "osm-can-bics"
+name: "OSM Can-BICS National Cycling Network"
+category: "open-gov-oss-tools"
+entry_type:
+  - "dataset"
+  - "source-code"
+  - "tool-library"
+url: "https://github.com/streckereck/osm_can_bics"
+related_urls:
+  - label: "CHATR Lab"
+    url: "https://chatrlab.ca/"
+summary: "Open research codebase classifying OpenStreetMap cycling infrastructure across Canada using the standardized Canadian Bikeway Comfort and Safety (Can-BICS) framework."
+creators:
+  - "CHATR Lab"
+  - "Simon Fraser University"
+year_published: 2020
+last_updated: "2024-04-29"
+coverage:
+  scope: "canada-wide"
+access: "free-open"
+status: "active"
+open_source: true
+tech_stack:
+  - "R"
+  - "PostGIS"
+  - "OpenStreetMap"
+data_sources:
+  - "OpenStreetMap"
+  - "Can-BICS Classification"
+key_metrics: "GitHub stars: 7; forks: 1; primary language: HTML."
+tags:
+  - "cycling"
+  - "active-transport"
+  - "osm"
+  - "geospatial"
+  - "can-bics"
+last_verified: "2026-12-28"
+verification:
+  method: "fetched-page"
+  confidence: "high"
+  notes: "Verified repo via GitHub API and HTTP 200 on chatrlab.ca."
+provenance:
+  discovered_via: "github"
+  added_by: "col-civic-open-source"
+  added_date: "2026-12-28"

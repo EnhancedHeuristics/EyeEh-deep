@@ -1,0 +1,37 @@
+id: "canada-ca-open-source-guide"
+name: "GC Open Source Software Requirements & Guidance"
+category: "open-gov-oss-tools"
+entry_type:
+  - "document"
+  - "source-code"
+url: "https://canada-ca.github.io/open-source-logiciel-libre/"
+repo_url: "https://github.com/canada-ca/open-source-logiciel-libre"
+related_urls:
+  - label: "Canada.ca Open Source Software Page"
+    url: "https://www.canada.ca/en/government/system/digital-government/digital-government-innovations/open-source-software.html"
+summary: "Bilingual Government of Canada guidance portal detailing policies, licensing practices, security checks, and open-first publishing workflows for public-sector open-source software."
+creators:
+  - "Treasury Board of Canada Secretariat"
+year_published: 2018
+last_updated: "2026-12-11"
+coverage:
+  scope: "canada-wide"
+access: "free-open"
+status: "active"
+open_source: true
+key_metrics: "GitHub stars: 43; forks: 18; primary language: HTML."
+tags:
+  - "open-source"
+  - "policy"
+  - "governance"
+  - "federal"
+  - "bilingual"
+last_verified: "2026-12-28"
+verification:
+  method: "fetched-page"
+  confidence: "high"
+  notes: "Verified HTTP 200 on GitHub Pages guide and Canada.ca overview page; repo metadata via GitHub API."
+provenance:
+  discovered_via: "web-search"
+  added_by: "col-civic-open-source"
+  added_date: "2026-12-28"

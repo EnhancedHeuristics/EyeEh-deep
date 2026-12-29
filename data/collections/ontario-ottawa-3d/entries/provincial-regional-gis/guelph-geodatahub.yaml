@@ -1,0 +1,38 @@
+id: guelph-geodatahub
+name: 'City of Guelph Maps & GeoDataHub'
+category: provincial-regional-gis
+city: Guelph
+entry_type:
+  - open-data-portal
+  - web-app
+url: https://guelph.ca/living/getting-around/mapping/
+related_urls:
+  - label: Guelph ArcGIS Online Portal
+    url: https://guelph.maps.arcgis.com/home/index.html
+summary: 'Official mapping hub for the City of Guelph linking to its ArcGIS-powered GeoDataHub with downloadable property lines, contours, zoning, parks, trees, and aerial imagery.'
+creators:
+  - City of Guelph
+coverage:
+  scope: waterloo-region
+access: free-open
+status: active
+formats:
+  - GeoJSON
+  - Shapefile
+  - CSV
+  - Esri REST
+tags:
+  - guelph
+  - open-data
+  - arcgis
+  - gis
+  - maps
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+  notes: Verified HTTP 200 on guelph.ca/living/getting-around/mapping/ and guelph.maps.arcgis.com.
+provenance:
+  discovered_via: open-data-portal
+  added_by: enrich-central-on-qc
+  added_date: '2026-12-28'

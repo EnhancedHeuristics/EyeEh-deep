@@ -1,0 +1,31 @@
+id: archives-of-ontario
+name: Archives of Ontario
+category: digital-libraries-books
+jurisdiction: 'ON'
+entry_type:
+  - archive
+  - museum-archive
+  - platform
+url: https://www.archives.gov.on.ca/
+summary: Official provincial archives of Ontario preserving government records, historical photographs, maps, genealogical indexes, visual art, and digitized online exhibits.
+creators:
+  - Government of Ontario
+coverage:
+  scope: provincial-regional
+access: free-open
+status: active
+tags:
+  - archives
+  - ontario
+  - government-records
+  - genealogy
+  - history
+last_verified: '2026-12-28'
+verification:
+  method: search-snippet
+  confidence: medium
+  notes: Official HTTPS URL confirmed via web search; automated requests redirect (302) to a Radware bot-challenge page (validate.perfdrive.com).
+provenance:
+  discovered_via: web-search
+  added_by: col-culture-libraries
+  added_date: '2026-12-28'

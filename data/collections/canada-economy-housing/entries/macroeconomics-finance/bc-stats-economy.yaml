@@ -1,0 +1,35 @@
+id: "bc-stats-economy"
+name: "BC Stats Economic Statistics"
+category: "macroeconomics-finance"
+jurisdiction: "BC"
+entry_type:
+  - "open-data-portal"
+  - "dataset"
+url: "https://www2.gov.bc.ca/gov/content/data/statistics/economy"
+summary: "Provincial statistical hub maintained by BC Stats providing official data, releases, and analytical summaries covering British Columbia GDP, business activity, inflation, labour markets, and trade."
+creators:
+  - "BC Stats"
+  - "Government of British Columbia"
+coverage:
+  scope: "provincial-territorial"
+access: "free-open"
+status: "active"
+license: "Open Government Licence - British Columbia"
+formats:
+  - "HTML"
+  - "CSV"
+  - "XLSX"
+tags:
+  - "bc"
+  - "bc-stats"
+  - "economy"
+  - "provincial"
+  - "trade"
+last_verified: "2026-12-28"
+verification:
+  method: "fetched-page"
+  confidence: "high"
+provenance:
+  discovered_via: "open-data-portal"
+  added_by: "col-economy-housing"
+  added_date: "2026-12-28"

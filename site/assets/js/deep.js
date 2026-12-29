@@ -255,6 +255,71 @@
     applyLang(readPref(LANG_KEY, "en"));
   }
 
+  function initHomeCollectionFilter() {
+    var input = document.getElementById("home-collection-filter");
+    var container = document.querySelector("[data-collection-region-groups]");
+    var status = document.getElementById("home-collection-filter-status");
+    if (!input || !container) {
+      return;
+    }
+    var sections = Array.prototype.slice.call(container.querySelectorAll(".region-section[data-region]"));
+    var cards = Array.prototype.slice.call(container.querySelectorAll("[data-collection-search]"));
+    var chips = Array.prototype.slice.call(document.querySelectorAll(".region-chip[data-region-choice]"));
+    var activeRegion = "all";
+
+    function update() {
+      var q = input.value.trim().toLowerCase();
+      var shownTotal = 0;
+
+      for (var i = 0; i < cards.length; i += 1) {
+        var card = cards[i];
+        var hay = (card.getAttribute("data-collection-search") || "").toLowerCase();
+        var cardRegion = card.getAttribute("data-region") || "";
+        var matchRegion = activeRegion === "all" || cardRegion === activeRegion;
+        var matchQuery = !q || hay.indexOf(q) !== -1;
+        var show = matchRegion && matchQuery;
+        card.hidden = !show;
+        if (show) {
+          shownTotal += 1;
+        }
+      }
+
+      for (var j = 0; j < sections.length; j += 1) {
+        var section = sections[j];
+        var sectionCards = section.querySelectorAll("[data-collection-search]");
+        var anyVisible = false;
+        for (var k = 0; k < sectionCards.length; k += 1) {
+          if (!sectionCards[k].hidden) {
+            anyVisible = true;
+            break;
+          }
+        }
+        section.hidden = !anyVisible;
+      }
+
+      if (status) {
+        status.textContent = t(
+          "Showing " + shownTotal + " of " + cards.length + " collections",
+          "Affichage de " + shownTotal + " sur " + cards.length + " collections"
+        );
+      }
+    }
+
+    for (var c = 0; c < chips.length; c += 1) {
+      chips[c].addEventListener("click", function (ev) {
+        activeRegion = ev.currentTarget.getAttribute("data-region-choice") || "all";
+        for (var m = 0; m < chips.length; m += 1) {
+          chips[m].setAttribute("aria-pressed", chips[m] === ev.currentTarget ? "true" : "false");
+        }
+        update();
+      });
+    }
+
+    input.addEventListener("input", update);
+    langListeners.push(update);
+    update();
+  }
+
   function initQuickCardFilter() {
     var input = document.getElementById("quick-filter-input");
     var grid = document.querySelector("[data-filterable-cards]");
@@ -712,6 +777,7 @@
 
   document.addEventListener("DOMContentLoaded", function () {
     initHeaderControls();
+    initHomeCollectionFilter();
     initQuickCardFilter();
     initExplorer();
   });

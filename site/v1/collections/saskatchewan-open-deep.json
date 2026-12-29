@@ -91,7 +91,7 @@
       "order": 5
     }
   ],
-  "count": 22,
+  "count": 34,
   "entries": [
     {
       "id": "buskatoon-live-bus-map",
@@ -142,6 +142,49 @@
       "jurisdiction": "SK",
       "category_name": "Transit Feeds & Civic Tech",
       "dimension": "civic-transit"
+    },
+    {
+      "id": "moose-jaw-maps",
+      "name": "City of Moose Jaw Maps Portal",
+      "category": "provincial-municipal-gis",
+      "city": "Moose Jaw",
+      "entry_type": [
+        "web-app",
+        "civic-tool"
+      ],
+      "url": "https://moosejaw.ca/maps/",
+      "summary": "Official City of Moose Jaw maps hub providing municipal neighbourhood maps, snow priority routes, historical flood references, transit maps, and recreational trail guides.",
+      "creators": [
+        "City of Moose Jaw"
+      ],
+      "coverage": {
+        "scope": "saskatchewan-provincial",
+        "area_notes": "City of Moose Jaw, Saskatchewan."
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "moose-jaw",
+        "maps",
+        "gis",
+        "saskatchewan"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "HTTP 200 verified ('Maps | City of Moose Jaw')."
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "enrich-west-prairies",
+        "added_date": "2026-12-28"
+      },
+      "collection": "saskatchewan-open-deep",
+      "collection_name": "Saskatchewan Open Geospatial & Heritage Index",
+      "jurisdiction": "SK",
+      "category_name": "Provincial & Municipal Geospatial Data",
+      "dimension": "geospatial-maps"
     },
     {
       "id": "regina-lidar-contours-2016",
@@ -349,6 +392,98 @@
       "dimension": "geospatial-maps"
     },
     {
+      "id": "regina-transit-portal",
+      "name": "City of Regina Transit Portal",
+      "category": "transit-civic-tech",
+      "city": "Regina",
+      "entry_type": [
+        "civic-tool",
+        "platform"
+      ],
+      "url": "https://www.regina.ca/transportation-roads-parking/transit/",
+      "summary": "Official City of Regina transit hub detailing fixed-route schedules, route maps, service advisories, and rider resources supplementing Regina's open GTFS feed.",
+      "creators": [
+        "City of Regina"
+      ],
+      "coverage": {
+        "scope": "regina-city",
+        "area_notes": "City of Regina transit network."
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "regina",
+        "transit",
+        "bus",
+        "maps"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "HTTP 200 verified ('City of Regina | Transit')."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "enrich-west-prairies",
+        "added_date": "2026-12-28"
+      },
+      "collection": "saskatchewan-open-deep",
+      "collection_name": "Saskatchewan Open Geospatial & Heritage Index",
+      "jurisdiction": "SK",
+      "category_name": "Transit Feeds & Civic Tech",
+      "dimension": "civic-transit"
+    },
+    {
+      "id": "saskatoon-heritage-register",
+      "name": "City of Saskatoon Heritage Register",
+      "category": "heritage-archives",
+      "city": "Saskatoon",
+      "entry_type": [
+        "registry",
+        "archive"
+      ],
+      "url": "https://www.saskatoon.ca/community-culture-heritage/heritage-properties-programs/heritage-register",
+      "related_urls": [
+        {
+          "label": "Saskatoon Heritage Society",
+          "url": "https://saskatoonheritage.ca/"
+        }
+      ],
+      "summary": "Official municipal register of historic places and designated heritage properties across Saskatoon, documenting architectural significance and conservation status.",
+      "creators": [
+        "City of Saskatoon"
+      ],
+      "coverage": {
+        "scope": "saskatoon-city",
+        "area_notes": "City of Saskatoon designated heritage properties."
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "saskatoon",
+        "heritage",
+        "historic-places",
+        "registry"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "HTTP 200 verified ('Heritage Register | City of Saskatoon')."
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "enrich-west-prairies",
+        "added_date": "2026-12-28"
+      },
+      "collection": "saskatchewan-open-deep",
+      "collection_name": "Saskatchewan Open Geospatial & Heritage Index",
+      "jurisdiction": "SK",
+      "category_name": "Provincial Heritage, Museums & Archives",
+      "dimension": "heritage-archives"
+    },
+    {
       "id": "city-of-saskatoon-interactive-maps",
       "name": "City of Saskatoon Interactive Maps",
       "category": "provincial-municipal-gis",
@@ -440,6 +575,95 @@
       "collection": "saskatchewan-open-deep",
       "collection_name": "Saskatchewan Open Geospatial & Heritage Index",
       "jurisdiction": "SK",
+      "category_name": "Provincial & Municipal Geospatial Data",
+      "dimension": "geospatial-maps"
+    },
+    {
+      "id": "swift-current-maps",
+      "name": "City of Swift Current Municipal Maps",
+      "category": "provincial-municipal-gis",
+      "city": "Swift Current",
+      "entry_type": [
+        "civic-tool",
+        "web-app"
+      ],
+      "url": "https://www.swiftcurrent.ca/city-services/maps",
+      "summary": "Official City of Swift Current maps directory hosting zoning layouts, municipal street maps, downtown directories, and community service maps for southwestern Saskatchewan.",
+      "creators": [
+        "City of Swift Current"
+      ],
+      "coverage": {
+        "scope": "saskatchewan-provincial",
+        "area_notes": "City of Swift Current, Saskatchewan."
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "swift-current",
+        "maps",
+        "zoning",
+        "saskatchewan"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "search-snippet",
+        "confidence": "medium",
+        "notes": "Live probe returned Akamai HTTP 403 WAF; verified via search snippet."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "enrich-west-prairies",
+        "added_date": "2026-12-28"
+      },
+      "collection": "saskatchewan-open-deep",
+      "collection_name": "Saskatchewan Open Geospatial & Heritage Index",
+      "jurisdiction": "SK",
+      "category_name": "Provincial & Municipal Geospatial Data",
+      "dimension": "geospatial-maps"
+    },
+    {
+      "id": "geoexplore-saskatchewan",
+      "name": "GeoExplore Saskatchewan",
+      "category": "provincial-municipal-gis",
+      "entry_type": [
+        "web-app",
+        "scientific-portal"
+      ],
+      "url": "https://sgshome.ca/educational/geoexplore-saskatchewan",
+      "summary": "Interactive digital successor to Saskatchewan's Geological Highway Map using ArcGIS StoryMaps to present mapped geological formations, landscapes, and earth science sites across the province.",
+      "creators": [
+        "Saskatchewan Geological Society"
+      ],
+      "coverage": {
+        "scope": "saskatchewan-provincial",
+        "area_notes": "Province-wide Saskatchewan geology sites."
+      },
+      "access": "free-open",
+      "status": "active",
+      "tech_stack": [
+        "ArcGIS StoryMaps"
+      ],
+      "tags": [
+        "saskatchewan",
+        "geology",
+        "storymap",
+        "gis"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "HTTP 200 verified ('GeoExplore Saskatchewan')."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "enrich-west-prairies",
+        "added_date": "2026-12-28"
+      },
+      "collection": "saskatchewan-open-deep",
+      "collection_name": "Saskatchewan Open Geospatial & Heritage Index",
+      "jurisdiction": "SK",
+      "city": "Regina",
       "category_name": "Provincial & Municipal Geospatial Data",
       "dimension": "geospatial-maps"
     },
@@ -584,6 +808,92 @@
       "dimension": "civic-transit"
     },
     {
+      "id": "prince-albert-historical-society",
+      "name": "Prince Albert Historical Society & Museum",
+      "category": "heritage-archives",
+      "city": "Prince Albert",
+      "entry_type": [
+        "museum-archive",
+        "archive"
+      ],
+      "url": "https://historypa.com/",
+      "summary": "Community heritage society and historical museum preserving archival photographs, local history records, and exhibits documenting Prince Albert and northern Saskatchewan settlements.",
+      "creators": [
+        "Prince Albert Historical Society"
+      ],
+      "coverage": {
+        "scope": "saskatchewan-provincial",
+        "area_notes": "Prince Albert and surrounding region."
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "prince-albert",
+        "museum",
+        "heritage",
+        "archives"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "HTTP 200 verified ('Prince Albert Historical Society')."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "enrich-west-prairies",
+        "added_date": "2026-12-28"
+      },
+      "collection": "saskatchewan-open-deep",
+      "collection_name": "Saskatchewan Open Geospatial & Heritage Index",
+      "jurisdiction": "SK",
+      "category_name": "Provincial Heritage, Museums & Archives",
+      "dimension": "heritage-archives"
+    },
+    {
+      "id": "prince-albert-national-park",
+      "name": "Prince Albert National Park — Parks Canada Portal",
+      "category": "heritage-archives",
+      "city": "Prince Albert",
+      "entry_type": [
+        "platform",
+        "archive"
+      ],
+      "url": "https://parks.canada.ca/pn-np/sk/princealbert",
+      "summary": "Official Parks Canada portal for Prince Albert National Park documenting boreal forest ecosystems, protected lake watersheds, visitor maps, and regional cultural history in northern Saskatchewan.",
+      "creators": [
+        "Parks Canada"
+      ],
+      "coverage": {
+        "scope": "saskatchewan-provincial",
+        "area_notes": "Prince Albert National Park and Waskesiu area."
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "prince-albert",
+        "parks-canada",
+        "boreal",
+        "saskatchewan"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "HTTP 200 verified ('Prince Albert National Park')."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "enrich-west-prairies",
+        "added_date": "2026-12-28"
+      },
+      "collection": "saskatchewan-open-deep",
+      "collection_name": "Saskatchewan Open Geospatial & Heritage Index",
+      "jurisdiction": "SK",
+      "category_name": "Provincial Heritage, Museums & Archives",
+      "dimension": "heritage-archives"
+    },
+    {
       "id": "provincial-archives-of-saskatchewan",
       "name": "Provincial Archives of Saskatchewan",
       "category": "heritage-archives",
@@ -721,6 +1031,52 @@
       "city": "Regina",
       "category_name": "Provincial Heritage, Museums & Archives",
       "dimension": "heritage-archives"
+    },
+    {
+      "id": "saskatchewan-geological-survey",
+      "name": "Saskatchewan Geological Survey",
+      "category": "provincial-municipal-gis",
+      "entry_type": [
+        "scientific-portal",
+        "dataset",
+        "archive"
+      ],
+      "url": "https://www.saskatchewan.ca/business/agriculture-natural-resources-and-industry/mineral-exploration-and-mining/saskatchewan-geological-survey",
+      "summary": "Official provincial geological survey portal publishing bedrock and surficial geology maps, open-file reports, airborne geophysical surveys, and subsurface datasets across Saskatchewan.",
+      "creators": [
+        "Saskatchewan Geological Survey",
+        "Government of Saskatchewan"
+      ],
+      "coverage": {
+        "scope": "saskatchewan-provincial",
+        "area_notes": "Province-wide geological coverage."
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "saskatchewan",
+        "geology",
+        "geophysics",
+        "maps",
+        "open-data"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "HTTP 200 verified ('Saskatchewan Geological Survey')."
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "enrich-west-prairies",
+        "added_date": "2026-12-28"
+      },
+      "collection": "saskatchewan-open-deep",
+      "collection_name": "Saskatchewan Open Geospatial & Heritage Index",
+      "jurisdiction": "SK",
+      "city": "Regina",
+      "category_name": "Provincial & Municipal Geospatial Data",
+      "dimension": "geospatial-maps"
     },
     {
       "id": "saskatchewan-mining-petroleum-geoatlas",
@@ -915,6 +1271,93 @@
       "dimension": "civic-transit"
     },
     {
+      "id": "saskatoon-transit-portal",
+      "name": "Saskatoon Transit Official Portal",
+      "category": "transit-civic-tech",
+      "city": "Saskatoon",
+      "entry_type": [
+        "civic-tool",
+        "platform"
+      ],
+      "url": "https://saskatoontransit.ca/",
+      "summary": "Official public transit portal for Saskatoon providing route schedules, system maps, trip planning links, and service updates complementing the city's open GTFS feed.",
+      "creators": [
+        "City of Saskatoon",
+        "Saskatoon Transit"
+      ],
+      "coverage": {
+        "scope": "saskatoon-city",
+        "area_notes": "City of Saskatoon transit network."
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "saskatoon",
+        "transit",
+        "bus",
+        "maps"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "HTTP 200 verified via transit.saskatoon.ca redirect ('Home | Saskatoon Transit')."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "enrich-west-prairies",
+        "added_date": "2026-12-28"
+      },
+      "collection": "saskatchewan-open-deep",
+      "collection_name": "Saskatchewan Open Geospatial & Heritage Index",
+      "jurisdiction": "SK",
+      "category_name": "Transit Feeds & Civic Tech",
+      "dimension": "civic-transit"
+    },
+    {
+      "id": "transit-regina-live",
+      "name": "Transit Regina Live Bus Map",
+      "category": "transit-civic-tech",
+      "city": "Regina",
+      "entry_type": [
+        "web-app",
+        "civic-tool"
+      ],
+      "url": "https://transitregina.ca/",
+      "summary": "Independent real-time bus tracker, interactive route map, and trip planner for Regina Transit riders built around live transit schedule and vehicle location feeds.",
+      "creators": [
+        "Transit Regina"
+      ],
+      "coverage": {
+        "scope": "regina-city",
+        "area_notes": "City of Regina bus routes."
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "regina",
+        "transit",
+        "live-map",
+        "civic-tech"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "HTTP 200 verified ('Regina Bus Tracker: Live Map & Trip Planner | Transit Regina')."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "enrich-west-prairies",
+        "added_date": "2026-12-28"
+      },
+      "collection": "saskatchewan-open-deep",
+      "collection_name": "Saskatchewan Open Geospatial & Heritage Index",
+      "jurisdiction": "SK",
+      "category_name": "Transit Feeds & Civic Tech",
+      "dimension": "civic-transit"
+    },
+    {
       "id": "uregina-ourspace-repository",
       "name": "University of Regina oURspace Repository",
       "category": "heritage-archives",
@@ -956,6 +1399,50 @@
       "city": "Regina",
       "category_name": "Provincial Heritage, Museums & Archives",
       "dimension": "heritage-archives"
+    },
+    {
+      "id": "usask-hgis-lab",
+      "name": "University of Saskatchewan Historical GIS Lab (HGIS)",
+      "category": "spatial-research-3d",
+      "city": "Saskatoon",
+      "entry_type": [
+        "scientific-portal",
+        "archive"
+      ],
+      "url": "https://hgis.usask.ca/",
+      "summary": "Academic research lab at the University of Saskatchewan combining historical archives with Geographic Information Systems to map Prairie agricultural, environmental, and settlement change.",
+      "creators": [
+        "University of Saskatchewan"
+      ],
+      "coverage": {
+        "scope": "prairie-basin",
+        "area_notes": "Saskatchewan and Western Canadian Prairie basin."
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "usask",
+        "hgis",
+        "agriculture",
+        "archives",
+        "saskatoon"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "HTTP 200 verified ('HGIS Lab | University of Saskatchewan')."
+      },
+      "provenance": {
+        "discovered_via": "academic",
+        "added_by": "enrich-west-prairies",
+        "added_date": "2026-12-28"
+      },
+      "collection": "saskatchewan-open-deep",
+      "collection_name": "Saskatchewan Open Geospatial & Heritage Index",
+      "jurisdiction": "SK",
+      "category_name": "Academic Spatial Research & 3D Labs",
+      "dimension": "3d-spatial"
     },
     {
       "id": "usask-gig-cities-lab",
@@ -1044,6 +1531,48 @@
       "jurisdiction": "SK",
       "category_name": "Academic Spatial Research & 3D Labs",
       "dimension": "3d-spatial"
+    },
+    {
+      "id": "wakamow-valley-moose-jaw",
+      "name": "Wakamow Valley Authority",
+      "category": "hydrology-flood-soils",
+      "city": "Moose Jaw",
+      "entry_type": [
+        "platform"
+      ],
+      "url": "https://wakamow.ca/",
+      "summary": "Urban river valley park authority managing Moose Jaw River riparian habitats, trail maps, restored prairie ecosystems, and flood-prone parkland along the valley corridor.",
+      "creators": [
+        "Wakamow Valley Authority"
+      ],
+      "coverage": {
+        "scope": "saskatchewan-provincial",
+        "area_notes": "Moose Jaw River valley in Moose Jaw, SK."
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "moose-jaw",
+        "river-valley",
+        "parks",
+        "hydrology"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "HTTP 200 verified at wakamow.ca."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "enrich-west-prairies",
+        "added_date": "2026-12-28"
+      },
+      "collection": "saskatchewan-open-deep",
+      "collection_name": "Saskatchewan Open Geospatial & Heritage Index",
+      "jurisdiction": "SK",
+      "category_name": "Hydrology, Flood Mapping & Agricultural Soils",
+      "dimension": "environment-climate"
     },
     {
       "id": "western-development-museum-collections",

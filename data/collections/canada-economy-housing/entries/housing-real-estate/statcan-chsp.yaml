@@ -1,0 +1,32 @@
+id: "statcan-chsp"
+name: "Canadian Housing Statistics Program (CHSP) Documentation"
+category: "housing-real-estate"
+jurisdiction: "CA"
+entry_type:
+  - "document"
+  - "dataset"
+url: "https://www23.statcan.gc.ca/imdb/p2SV.pl?Function=getSurvey&SDDS=5257"
+summary: "Official Statistics Canada Integrated Metadatabase record for the Canadian Housing Statistics Program (SDDS 5257), documenting definitions, administrative data sources, and methodology for residential property and owner statistics."
+creators:
+  - "Statistics Canada"
+coverage:
+  scope: "canada-wide"
+access: "free-open"
+status: "active"
+license: "Statistics Canada Open Licence"
+formats:
+  - "HTML"
+tags:
+  - "housing"
+  - "chsp"
+  - "statcan"
+  - "metadata"
+  - "property"
+last_verified: "2026-12-28"
+verification:
+  method: "fetched-page"
+  confidence: "high"
+provenance:
+  discovered_via: "open-data-portal"
+  added_by: "col-economy-housing"
+  added_date: "2026-12-28"

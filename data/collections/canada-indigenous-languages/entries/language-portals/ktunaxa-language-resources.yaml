@@ -1,0 +1,32 @@
+id: 'ktunaxa-language-resources'
+name: Ktunaxa Nation Language Resources
+category: 'language-portals'
+jurisdiction: BC
+entry_type:
+  - platform
+  - 'language-resource'
+  - 'audio-media'
+url: 'https://ktunaxa.org/tkl/language-revitalization/language-resources/'
+summary: 'Official Ktunaxa Nation Council portal sharing community-stewarded Ktunaxa language audio, picture books, pronunciation aids, and revitalization materials for this unique language isolate.'
+creators:
+  - Ktunaxa Nation Council
+coverage:
+  scope: 'provincial-territorial'
+  area_notes: Ktunaxa territory (ʔamakʔis Ktunaxa) in southeastern British Columbia.
+access: 'free-open'
+status: active
+tags:
+  - ktunaxa
+  - bc
+  - 'language-isolate'
+  - audio
+  - revitalization
+last_verified: '2026-12-28'
+verification:
+  method: 'fetched-page'
+  confidence: high
+  notes: 'HTTP 200 verified via urllib GET (redirect from /our-culture/language/ to /tkl/language-revitalization/language-resources/).'
+provenance:
+  discovered_via: 'web-search'
+  added_by: 'col-indigenous-languages'
+  added_date: '2026-12-28'

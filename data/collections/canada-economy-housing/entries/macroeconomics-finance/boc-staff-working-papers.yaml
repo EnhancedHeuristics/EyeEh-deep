@@ -1,0 +1,31 @@
+id: "boc-staff-working-papers"
+name: "Bank of Canada Staff Working Papers"
+category: "macroeconomics-finance"
+jurisdiction: "CA"
+entry_type:
+  - "research-paper"
+  - "archive"
+url: "https://www.bankofcanada.ca/research/working-papers/"
+summary: "Open-access research series from Bank of Canada staff presenting work-in-progress empirical and theoretical studies on monetary policy, inflation, financial stability, housing, and macroeconomics."
+creators:
+  - "Bank of Canada"
+coverage:
+  scope: "canada-wide"
+access: "free-open"
+status: "active"
+formats:
+  - "HTML"
+  - "PDF"
+tags:
+  - "bank-of-canada"
+  - "macroeconomics"
+  - "research"
+  - "monetary-policy"
+last_verified: "2026-12-28"
+verification:
+  method: "fetched-page"
+  confidence: "high"
+provenance:
+  discovered_via: "open-data-portal"
+  added_by: "col-economy-housing"
+  added_date: "2026-12-28"

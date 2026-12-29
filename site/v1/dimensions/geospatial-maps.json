@@ -8,10 +8,11 @@
     "description_en": "Authoritative municipal, provincial, and federal open geospatial layers, LiDAR elevation models, point clouds, photogrammetry, and Gaussian splats.",
     "description_fr": "Couches géospatiales ouvertes officielles, modèles d'élévation LiDAR, nuages de points, photogrammétrie et éclaboussures gaussiennes."
   },
-  "count": 128,
+  "count": 188,
   "collections": [
     "alberta-calgary-edmonton-3d",
     "bc-vancouver-3d",
+    "canada-indigenous-languages",
     "canada-open-deep",
     "manitoba-winnipeg-3d",
     "new-brunswick-open-deep",
@@ -93,6 +94,150 @@
       "jurisdiction": "ON",
       "city": "Toronto",
       "category_name": "LiDAR, Point Clouds, Photogrammetry & Splats",
+      "dimension": "geospatial-maps"
+    },
+    {
+      "id": "cirnac-atris",
+      "name": "Aboriginal and Treaty Rights Information System (ATRIS)",
+      "category": "territories-treaties-maps",
+      "jurisdiction": "CA",
+      "entry_type": [
+        "web-app",
+        "platform",
+        "registry"
+      ],
+      "url": "https://sidait-atris.rcaanc-cirnac.gc.ca/SIDAIT-GEO-ATRIS/",
+      "summary": "Federal web-based geographic information system mapping Indigenous communities, nations, and organizations alongside records of potential or established Aboriginal and treaty rights.",
+      "creators": [
+        "Crown-Indigenous Relations and Northern Affairs Canada"
+      ],
+      "coverage": {
+        "scope": "pan-canadian",
+        "area_notes": "Canada-wide Section 35 consultation reference map."
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "atris",
+        "gis",
+        "treaty-rights",
+        "federal",
+        "consultation"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "HTTP 200 verified via urllib GET (resolved redirect to SIDAIT-GEO-ATRIS)."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "col-indigenous-languages",
+        "added_date": "2026-12-28"
+      },
+      "collection": "canada-indigenous-languages",
+      "collection_name": "Indigenous Knowledge, Languages, Treaties & Archives",
+      "city": "",
+      "category_name": "Territories, Treaties & Interactive Maps",
+      "dimension": "geospatial-maps"
+    },
+    {
+      "id": "aboriginal-lands-legislative-boundaries",
+      "name": "Aboriginal Lands of Canada Legislative Boundaries",
+      "category": "territories-treaties-maps",
+      "jurisdiction": "CA",
+      "entry_type": [
+        "dataset",
+        "open-data-portal"
+      ],
+      "url": "https://open.canada.ca/data/en/dataset/522b07b9-78e2-4819-b736-ad9208eb1067",
+      "summary": "Open Government Portal geospatial dataset from Natural Resources Canada delineating legislative boundaries for Indian reserves, Sechelt lands, and comprehensive land-claim settlement lands across Canada.",
+      "creators": [
+        "Natural Resources Canada"
+      ],
+      "coverage": {
+        "scope": "pan-canadian",
+        "area_notes": "Canada-wide legislative land boundaries."
+      },
+      "access": "free-open",
+      "status": "active",
+      "license": "Open Government Licence - Canada",
+      "formats": [
+        "SHP",
+        "FGDB",
+        "WMS"
+      ],
+      "tags": [
+        "open-data",
+        "geospatial",
+        "boundaries",
+        "reserves",
+        "settlement-lands"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "HTTP 200 verified via urllib GET (title: Aboriginal Lands of Canada Legislative Boundaries - Open Government Portal)."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "col-indigenous-languages",
+        "added_date": "2026-12-28"
+      },
+      "collection": "canada-indigenous-languages",
+      "collection_name": "Indigenous Knowledge, Languages, Treaties & Archives",
+      "city": "",
+      "category_name": "Territories, Treaties & Interactive Maps",
+      "dimension": "geospatial-maps"
+    },
+    {
+      "id": "alberta-parks-data",
+      "name": "Alberta Parks Downloadable Geospatial Data Sets",
+      "category": "official-open-data",
+      "entry_type": [
+        "dataset",
+        "open-data-portal"
+      ],
+      "url": "https://www.albertaparks.ca/albertaparksca/library/downloadable-data-sets/",
+      "summary": "Official Alberta Parks library offering downloadable polygon and boundary datasets for provincial parks, wildland parks, ecological reserves, natural areas, and recreation sites.",
+      "creators": [
+        "Alberta Parks",
+        "Government of Alberta"
+      ],
+      "coverage": {
+        "scope": "alberta-provincial",
+        "area_notes": "Province-wide Alberta Parks protected areas."
+      },
+      "access": "free-open",
+      "status": "active",
+      "formats": [
+        "Shapefile",
+        "FileGDB",
+        "KML"
+      ],
+      "tags": [
+        "alberta-parks",
+        "protected-areas",
+        "gis",
+        "open-data"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "HTTP 200 verified ('Downloadable Data Sets | Alberta Parks')."
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "enrich-west-prairies",
+        "added_date": "2026-12-28"
+      },
+      "collection": "alberta-calgary-edmonton-3d",
+      "collection_name": "Alberta, Calgary & Edmonton 3D Index",
+      "jurisdiction": "AB",
+      "city": "Calgary",
+      "category_name": "Official & Open Geospatial Data",
       "dimension": "geospatial-maps"
     },
     {
@@ -289,6 +434,57 @@
       "dimension": "geospatial-maps"
     },
     {
+      "id": "bc-parks-protected-areas-data",
+      "name": "BC Parks, Ecological Reserves, and Protected Areas Dataset",
+      "category": "official-open-data",
+      "entry_type": [
+        "dataset"
+      ],
+      "url": "https://catalogue.data.gov.bc.ca/dataset/bc-parks-ecological-reserves-and-protected-areas",
+      "related_urls": [
+        {
+          "label": "BC Parks Official Portal",
+          "url": "https://bcparks.ca/"
+        }
+      ],
+      "summary": "Authoritative BC Data Catalogue spatial dataset delineating provincial parks, ecological reserves, and protected areas managed for conservation, recreation, and research across British Columbia.",
+      "creators": [
+        "Government of British Columbia",
+        "BC Parks"
+      ],
+      "coverage": {
+        "scope": "bc-provincial",
+        "area_notes": "Province-wide protected areas network."
+      },
+      "access": "free-open",
+      "status": "active",
+      "license": "Open Government Licence - British Columbia",
+      "tags": [
+        "bc-parks",
+        "protected-areas",
+        "conservation",
+        "open-data",
+        "gis"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "HTTP 200 verified at catalogue.data.gov.bc.ca and bcparks.ca."
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "enrich-west-prairies",
+        "added_date": "2026-12-28"
+      },
+      "collection": "bc-vancouver-3d",
+      "collection_name": "BC & Vancouver 3D Index",
+      "jurisdiction": "BC",
+      "city": "Vancouver",
+      "category_name": "Official & Open Geospatial Data",
+      "dimension": "geospatial-maps"
+    },
+    {
       "id": "fatiando-bc-lidar-trail-islands",
       "name": "BC Trail Islands LiDAR Point Cloud Sample",
       "category": "lidar-photogrammetry",
@@ -384,6 +580,55 @@
       "jurisdiction": "NB",
       "city": "Fredericton",
       "category_name": "Academic Geomatics & Open-Source Tools",
+      "dimension": "geospatial-maps"
+    },
+    {
+      "id": "brampton-geohub",
+      "name": "Brampton GeoHub",
+      "category": "provincial-regional-gis",
+      "city": "Brampton",
+      "entry_type": [
+        "open-data-portal",
+        "web-app"
+      ],
+      "url": "https://geohub.brampton.ca/",
+      "summary": "Official ArcGIS Hub geospatial portal for the City of Brampton offering downloadable municipal GIS datasets, zoning maps, transit schedules, StoryMaps, and interactive dashboards.",
+      "creators": [
+        "City of Brampton"
+      ],
+      "coverage": {
+        "scope": "ontario-provincial"
+      },
+      "access": "free-open",
+      "status": "active",
+      "formats": [
+        "GeoJSON",
+        "Shapefile",
+        "CSV",
+        "Esri REST"
+      ],
+      "tags": [
+        "brampton",
+        "peel-region",
+        "geohub",
+        "open-data",
+        "gis"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "Verified HTTP 200 on geohub.brampton.ca."
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "enrich-central-on-qc",
+        "added_date": "2026-12-28"
+      },
+      "collection": "ontario-ottawa-3d",
+      "collection_name": "Ottawa-Gatineau & Regional Ontario 3D Index",
+      "jurisdiction": "ON",
+      "category_name": "Regional Ontario Imagery & Open GIS (Outside Toronto)",
       "dimension": "geospatial-maps"
     },
     {
@@ -629,6 +874,100 @@
       "jurisdiction": "CA",
       "city": "",
       "category_name": "National Elevation, LiDAR & Bathymetry",
+      "dimension": "geospatial-maps"
+    },
+    {
+      "id": "cirnac-treaties-agreements",
+      "name": "CIRNAC Treaties, Agreements and Negotiations",
+      "category": "territories-treaties-maps",
+      "jurisdiction": "CA",
+      "entry_type": [
+        "platform",
+        "document",
+        "registry"
+      ],
+      "url": "https://www.rcaanc-cirnac.gc.ca/eng/1100100028574/1529354437231",
+      "summary": "Official Government of Canada reference hub publishing texts, summaries, and policy frameworks for historic treaties, modern treaties, self-government agreements, and ongoing negotiations.",
+      "creators": [
+        "Crown-Indigenous Relations and Northern Affairs Canada"
+      ],
+      "coverage": {
+        "scope": "pan-canadian",
+        "area_notes": "Canada-wide Crown-Indigenous treaties and agreements."
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "treaties",
+        "federal",
+        "historic-treaties",
+        "modern-treaties",
+        "self-government"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "HTTP 200 verified via urllib GET (title: About treaties)."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "col-indigenous-languages",
+        "added_date": "2026-12-28"
+      },
+      "collection": "canada-indigenous-languages",
+      "collection_name": "Indigenous Knowledge, Languages, Treaties & Archives",
+      "city": "",
+      "category_name": "Territories, Treaties & Interactive Maps",
+      "dimension": "geospatial-maps"
+    },
+    {
+      "id": "barrie-open-data",
+      "name": "City of Barrie Open Data Portal",
+      "category": "provincial-regional-gis",
+      "city": "Barrie",
+      "entry_type": [
+        "open-data-portal",
+        "dataset"
+      ],
+      "url": "https://opendata.barrie.ca/",
+      "summary": "Official open data portal for the City of Barrie providing downloadable vector and raster GIS datasets covering wards, zoning, transit, parcels, and Lake Simcoe shoreline features.",
+      "creators": [
+        "City of Barrie"
+      ],
+      "coverage": {
+        "scope": "ontario-provincial"
+      },
+      "access": "free-open",
+      "status": "active",
+      "formats": [
+        "GeoJSON",
+        "Shapefile",
+        "CSV",
+        "Esri REST"
+      ],
+      "tags": [
+        "barrie",
+        "simcoe-county",
+        "open-data",
+        "gis",
+        "municipal"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "Verified HTTP 200 on opendata.barrie.ca."
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "enrich-central-on-qc",
+        "added_date": "2026-12-28"
+      },
+      "collection": "ontario-ottawa-3d",
+      "collection_name": "Ottawa-Gatineau & Regional Ontario 3D Index",
+      "jurisdiction": "ON",
+      "category_name": "Regional Ontario Imagery & Open GIS (Outside Toronto)",
       "dimension": "geospatial-maps"
     },
     {
@@ -1141,6 +1480,163 @@
       "dimension": "geospatial-maps"
     },
     {
+      "id": "greater-sudbury-open-data",
+      "name": "City of Greater Sudbury Open Data",
+      "category": "provincial-regional-gis",
+      "city": "Greater Sudbury",
+      "entry_type": [
+        "open-data-portal",
+        "dataset"
+      ],
+      "url": "https://opendata.greatersudbury.ca/",
+      "summary": "Official open data portal for the City of Greater Sudbury distributing Northern Ontario spatial datasets including zoning, land use, parcel boundaries, survey control, and municipal assets.",
+      "creators": [
+        "City of Greater Sudbury"
+      ],
+      "coverage": {
+        "scope": "ontario-provincial"
+      },
+      "access": "free-open",
+      "status": "active",
+      "formats": [
+        "GeoJSON",
+        "Shapefile",
+        "CSV",
+        "Esri REST"
+      ],
+      "tags": [
+        "sudbury",
+        "northern-ontario",
+        "open-data",
+        "gis",
+        "municipal"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "Verified HTTP 200 on opendata.greatersudbury.ca."
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "enrich-central-on-qc",
+        "added_date": "2026-12-28"
+      },
+      "collection": "ontario-ottawa-3d",
+      "collection_name": "Ottawa-Gatineau & Regional Ontario 3D Index",
+      "jurisdiction": "ON",
+      "category_name": "Regional Ontario Imagery & Open GIS (Outside Toronto)",
+      "dimension": "geospatial-maps"
+    },
+    {
+      "id": "guelph-geodatahub",
+      "name": "City of Guelph Maps & GeoDataHub",
+      "category": "provincial-regional-gis",
+      "city": "Guelph",
+      "entry_type": [
+        "open-data-portal",
+        "web-app"
+      ],
+      "url": "https://guelph.ca/living/getting-around/mapping/",
+      "related_urls": [
+        {
+          "label": "Guelph ArcGIS Online Portal",
+          "url": "https://guelph.maps.arcgis.com/home/index.html"
+        }
+      ],
+      "summary": "Official mapping hub for the City of Guelph linking to its ArcGIS-powered GeoDataHub with downloadable property lines, contours, zoning, parks, trees, and aerial imagery.",
+      "creators": [
+        "City of Guelph"
+      ],
+      "coverage": {
+        "scope": "waterloo-region"
+      },
+      "access": "free-open",
+      "status": "active",
+      "formats": [
+        "GeoJSON",
+        "Shapefile",
+        "CSV",
+        "Esri REST"
+      ],
+      "tags": [
+        "guelph",
+        "open-data",
+        "arcgis",
+        "gis",
+        "maps"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "Verified HTTP 200 on guelph.ca/living/getting-around/mapping/ and guelph.maps.arcgis.com."
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "enrich-central-on-qc",
+        "added_date": "2026-12-28"
+      },
+      "collection": "ontario-ottawa-3d",
+      "collection_name": "Ottawa-Gatineau & Regional Ontario 3D Index",
+      "jurisdiction": "ON",
+      "category_name": "Regional Ontario Imagery & Open GIS (Outside Toronto)",
+      "dimension": "geospatial-maps"
+    },
+    {
+      "id": "lethbridge-open-data",
+      "name": "City of Lethbridge Open Data Catalogue",
+      "category": "official-open-data",
+      "city": "Lethbridge",
+      "entry_type": [
+        "open-data-portal",
+        "dataset"
+      ],
+      "url": "https://opendata.lethbridge.ca/",
+      "summary": "Official ArcGIS Hub open data catalogue for Lethbridge, Alberta offering geospatial datasets across aerial imagery, property assessment, parks, transit, and civic infrastructure.",
+      "creators": [
+        "City of Lethbridge"
+      ],
+      "coverage": {
+        "scope": "alberta-provincial",
+        "area_notes": "City of Lethbridge in southern Alberta."
+      },
+      "access": "free-open",
+      "status": "active",
+      "tech_stack": [
+        "ArcGIS Hub"
+      ],
+      "formats": [
+        "CSV",
+        "GeoJSON",
+        "KML",
+        "Shapefile"
+      ],
+      "tags": [
+        "lethbridge",
+        "alberta",
+        "open-data",
+        "arcgis-hub",
+        "gis"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "HTTP 200 verified via curl HEAD at opendata.lethbridge.ca (67 KB ArcGIS Hub page)."
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "enrich-west-prairies",
+        "added_date": "2026-12-28"
+      },
+      "collection": "alberta-calgary-edmonton-3d",
+      "collection_name": "Alberta, Calgary & Edmonton 3D Index",
+      "jurisdiction": "AB",
+      "category_name": "Official & Open Geospatial Data",
+      "dimension": "geospatial-maps"
+    },
+    {
       "id": "london-contours-open-data",
       "name": "City of London - Topographic Contours",
       "category": "provincial-regional-gis",
@@ -1192,6 +1688,194 @@
       "dimension": "geospatial-maps"
     },
     {
+      "id": "markham-open-data",
+      "name": "City of Markham Open Data Portal",
+      "category": "provincial-regional-gis",
+      "city": "Markham",
+      "entry_type": [
+        "open-data-portal",
+        "dataset"
+      ],
+      "url": "https://data-markham.opendata.arcgis.com/",
+      "related_urls": [
+        {
+          "label": "York Region Open Data Hub",
+          "url": "https://york-region-york.hub.arcgis.com/"
+        }
+      ],
+      "summary": "Official ArcGIS Hub open data portal for the City of Markham publishing civic addresses, single-line road networks, heritage conservation districts, parks, and survey control benchmarks.",
+      "creators": [
+        "City of Markham"
+      ],
+      "coverage": {
+        "scope": "ontario-provincial"
+      },
+      "access": "free-open",
+      "status": "active",
+      "formats": [
+        "GeoJSON",
+        "Shapefile",
+        "CSV",
+        "Esri REST"
+      ],
+      "tags": [
+        "markham",
+        "york-region",
+        "open-data",
+        "arcgis",
+        "gis"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "Verified HTTP 200 on data-markham.opendata.arcgis.com."
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "enrich-central-on-qc",
+        "added_date": "2026-12-28"
+      },
+      "collection": "ontario-ottawa-3d",
+      "collection_name": "Ottawa-Gatineau & Regional Ontario 3D Index",
+      "jurisdiction": "ON",
+      "category_name": "Regional Ontario Imagery & Open GIS (Outside Toronto)",
+      "dimension": "geospatial-maps"
+    },
+    {
+      "id": "medicine-hat-open-data",
+      "name": "City of Medicine Hat Open Data Portal",
+      "category": "official-open-data",
+      "city": "Medicine Hat",
+      "entry_type": [
+        "open-data-portal",
+        "dataset"
+      ],
+      "url": "https://opendata.medicinehat.ca/",
+      "summary": "ArcGIS Hub open data portal for Medicine Hat, Alberta sharing municipal spatial layers including road centrelines, tree inventories, parks, and community facility locations.",
+      "creators": [
+        "City of Medicine Hat"
+      ],
+      "coverage": {
+        "scope": "alberta-provincial",
+        "area_notes": "City of Medicine Hat in southeastern Alberta."
+      },
+      "access": "free-open",
+      "status": "active",
+      "tech_stack": [
+        "ArcGIS Hub"
+      ],
+      "tags": [
+        "medicine-hat",
+        "alberta",
+        "open-data",
+        "arcgis-hub",
+        "gis"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "HTTP 200 verified ('Medicine Hat Open Data')."
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "enrich-west-prairies",
+        "added_date": "2026-12-28"
+      },
+      "collection": "alberta-calgary-edmonton-3d",
+      "collection_name": "Alberta, Calgary & Edmonton 3D Index",
+      "jurisdiction": "AB",
+      "category_name": "Official & Open Geospatial Data",
+      "dimension": "geospatial-maps"
+    },
+    {
+      "id": "moose-jaw-maps",
+      "name": "City of Moose Jaw Maps Portal",
+      "category": "provincial-municipal-gis",
+      "city": "Moose Jaw",
+      "entry_type": [
+        "web-app",
+        "civic-tool"
+      ],
+      "url": "https://moosejaw.ca/maps/",
+      "summary": "Official City of Moose Jaw maps hub providing municipal neighbourhood maps, snow priority routes, historical flood references, transit maps, and recreational trail guides.",
+      "creators": [
+        "City of Moose Jaw"
+      ],
+      "coverage": {
+        "scope": "saskatchewan-provincial",
+        "area_notes": "City of Moose Jaw, Saskatchewan."
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "moose-jaw",
+        "maps",
+        "gis",
+        "saskatchewan"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "HTTP 200 verified ('Maps | City of Moose Jaw')."
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "enrich-west-prairies",
+        "added_date": "2026-12-28"
+      },
+      "collection": "saskatchewan-open-deep",
+      "collection_name": "Saskatchewan Open Geospatial & Heritage Index",
+      "jurisdiction": "SK",
+      "category_name": "Provincial & Municipal Geospatial Data",
+      "dimension": "geospatial-maps"
+    },
+    {
+      "id": "nanaimo-open-data-portal",
+      "name": "City of Nanaimo Maps & Open Data Catalogue",
+      "category": "official-open-data",
+      "city": "Nanaimo",
+      "entry_type": [
+        "open-data-portal",
+        "dataset"
+      ],
+      "url": "https://www.nanaimo.ca/your-government/maps-data",
+      "summary": "Municipal maps and open data hub for Nanaimo, BC offering downloadable geospatial packages, property parcels, municipal utilities, bikeways, and web map links for central Vancouver Island.",
+      "creators": [
+        "City of Nanaimo"
+      ],
+      "coverage": {
+        "scope": "bc-provincial",
+        "area_notes": "City of Nanaimo on Vancouver Island."
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "nanaimo",
+        "vancouver-island",
+        "open-data",
+        "gis"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "HTTP 200 verified via data.nanaimo.ca redirect to nanaimo.ca/your-government/maps-data."
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "enrich-west-prairies",
+        "added_date": "2026-12-28"
+      },
+      "collection": "bc-vancouver-3d",
+      "collection_name": "BC & Vancouver 3D Index",
+      "jurisdiction": "BC",
+      "category_name": "Official & Open Geospatial Data",
+      "dimension": "geospatial-maps"
+    },
+    {
       "id": "city-of-ottawa-3d-buildings-lod1",
       "name": "City of Ottawa - 3D Buildings LOD1",
       "category": "ottawa-3d-data",
@@ -1240,6 +1924,103 @@
       "collection_name": "Ottawa-Gatineau & Regional Ontario 3D Index",
       "jurisdiction": "ON",
       "category_name": "Ottawa-Gatineau & NCR Open 3D & GIS Data",
+      "dimension": "geospatial-maps"
+    },
+    {
+      "id": "peterborough-gis-open-data",
+      "name": "City of Peterborough GIS Open Data",
+      "category": "provincial-regional-gis",
+      "city": "Peterborough",
+      "entry_type": [
+        "open-data-portal",
+        "dataset"
+      ],
+      "url": "https://data-ptbo.opendata.arcgis.com/",
+      "summary": "Official ArcGIS Hub open data portal for the City of Peterborough publishing address points, property fabric lines, neighbourhood demographics, and municipal GIS layers.",
+      "creators": [
+        "City of Peterborough"
+      ],
+      "coverage": {
+        "scope": "ontario-provincial"
+      },
+      "access": "free-open",
+      "status": "active",
+      "formats": [
+        "Shapefile",
+        "GeoJSON",
+        "KML",
+        "CSV"
+      ],
+      "tags": [
+        "peterborough",
+        "open-data",
+        "arcgis",
+        "gis",
+        "municipal"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "Verified HTTP 200 on data-ptbo.opendata.arcgis.com."
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "enrich-central-on-qc",
+        "added_date": "2026-12-28"
+      },
+      "collection": "ontario-ottawa-3d",
+      "collection_name": "Ottawa-Gatineau & Regional Ontario 3D Index",
+      "jurisdiction": "ON",
+      "category_name": "Regional Ontario Imagery & Open GIS (Outside Toronto)",
+      "dimension": "geospatial-maps"
+    },
+    {
+      "id": "red-deer-open-data",
+      "name": "City of Red Deer Open Data Catalogue",
+      "category": "official-open-data",
+      "city": "Red Deer",
+      "entry_type": [
+        "open-data-portal",
+        "dataset"
+      ],
+      "url": "https://data.reddeer.ca/",
+      "summary": "Official municipal open data portal for Red Deer, Alberta providing downloadable spatial and civic datasets including neighbourhood boundaries, parcel addresses, and road networks.",
+      "creators": [
+        "City of Red Deer"
+      ],
+      "coverage": {
+        "scope": "alberta-provincial",
+        "area_notes": "City of Red Deer in central Alberta."
+      },
+      "access": "free-open",
+      "status": "active",
+      "formats": [
+        "Shapefile",
+        "KMZ",
+        "API"
+      ],
+      "tags": [
+        "red-deer",
+        "alberta",
+        "open-data",
+        "gis"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "HTTP 200 verified ('Datasets List - Red Deer Open Data')."
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "enrich-west-prairies",
+        "added_date": "2026-12-28"
+      },
+      "collection": "alberta-calgary-edmonton-3d",
+      "collection_name": "Alberta, Calgary & Edmonton 3D Index",
+      "jurisdiction": "AB",
+      "category_name": "Official & Open Geospatial Data",
       "dimension": "geospatial-maps"
     },
     {
@@ -1539,6 +2320,98 @@
       "dimension": "geospatial-maps"
     },
     {
+      "id": "swift-current-maps",
+      "name": "City of Swift Current Municipal Maps",
+      "category": "provincial-municipal-gis",
+      "city": "Swift Current",
+      "entry_type": [
+        "civic-tool",
+        "web-app"
+      ],
+      "url": "https://www.swiftcurrent.ca/city-services/maps",
+      "summary": "Official City of Swift Current maps directory hosting zoning layouts, municipal street maps, downtown directories, and community service maps for southwestern Saskatchewan.",
+      "creators": [
+        "City of Swift Current"
+      ],
+      "coverage": {
+        "scope": "saskatchewan-provincial",
+        "area_notes": "City of Swift Current, Saskatchewan."
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "swift-current",
+        "maps",
+        "zoning",
+        "saskatchewan"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "search-snippet",
+        "confidence": "medium",
+        "notes": "Live probe returned Akamai HTTP 403 WAF; verified via search snippet."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "enrich-west-prairies",
+        "added_date": "2026-12-28"
+      },
+      "collection": "saskatchewan-open-deep",
+      "collection_name": "Saskatchewan Open Geospatial & Heritage Index",
+      "jurisdiction": "SK",
+      "category_name": "Provincial & Municipal Geospatial Data",
+      "dimension": "geospatial-maps"
+    },
+    {
+      "id": "thunder-bay-open-data",
+      "name": "City of Thunder Bay Open Data Hub",
+      "category": "provincial-regional-gis",
+      "city": "Thunder Bay",
+      "entry_type": [
+        "open-data-portal",
+        "dataset"
+      ],
+      "url": "https://open-data-city-of-thunder-bay-thunderbay.hub.arcgis.com/",
+      "summary": "Official ArcGIS Hub open data portal for the City of Thunder Bay serving municipal geospatial features, zoning, infrastructure, and Lake Superior regional planning datasets.",
+      "creators": [
+        "City of Thunder Bay"
+      ],
+      "coverage": {
+        "scope": "ontario-provincial"
+      },
+      "access": "free-open",
+      "status": "active",
+      "formats": [
+        "GeoJSON",
+        "Shapefile",
+        "CSV",
+        "Esri REST"
+      ],
+      "tags": [
+        "thunder-bay",
+        "northern-ontario",
+        "open-data",
+        "arcgis",
+        "gis"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "Verified HTTP 200 on open-data-city-of-thunder-bay-thunderbay.hub.arcgis.com."
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "enrich-central-on-qc",
+        "added_date": "2026-12-28"
+      },
+      "collection": "ontario-ottawa-3d",
+      "collection_name": "Ottawa-Gatineau & Regional Ontario 3D Index",
+      "jurisdiction": "ON",
+      "category_name": "Regional Ontario Imagery & Open GIS (Outside Toronto)",
+      "dimension": "geospatial-maps"
+    },
+    {
       "id": "city-of-toronto-3d-massing",
       "name": "City of Toronto 3D Massing",
       "category": "official-open-data",
@@ -1793,6 +2666,55 @@
       "dimension": "geospatial-maps"
     },
     {
+      "id": "vaughan-open-data",
+      "name": "City of Vaughan Open Data Hub",
+      "category": "provincial-regional-gis",
+      "city": "Vaughan",
+      "entry_type": [
+        "open-data-portal",
+        "dataset"
+      ],
+      "url": "https://data-vaughan.opendata.arcgis.com/",
+      "summary": "ArcGIS Hub open data catalogue for the City of Vaughan providing municipal boundaries, parcel fabric, road networks, planning layers, and infrastructure datasets in York Region.",
+      "creators": [
+        "City of Vaughan"
+      ],
+      "coverage": {
+        "scope": "ontario-provincial"
+      },
+      "access": "free-open",
+      "status": "active",
+      "formats": [
+        "GeoJSON",
+        "Shapefile",
+        "CSV",
+        "Esri REST"
+      ],
+      "tags": [
+        "vaughan",
+        "york-region",
+        "open-data",
+        "arcgis",
+        "gis"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "Verified HTTP 200 on data-vaughan.opendata.arcgis.com."
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "enrich-central-on-qc",
+        "added_date": "2026-12-28"
+      },
+      "collection": "ontario-ottawa-3d",
+      "collection_name": "Ottawa-Gatineau & Regional Ontario 3D Index",
+      "jurisdiction": "ON",
+      "category_name": "Regional Ontario Imagery & Open GIS (Outside Toronto)",
+      "dimension": "geospatial-maps"
+    },
+    {
       "id": "city-of-victoria-open-data",
       "name": "City of Victoria Open Data Portal",
       "category": "official-open-data",
@@ -1933,6 +2855,55 @@
       "jurisdiction": "YT",
       "city": "Whitehorse",
       "category_name": "Official & Open Geospatial Data",
+      "dimension": "geospatial-maps"
+    },
+    {
+      "id": "windsor-open-data",
+      "name": "City of Windsor Open Data Catalogue",
+      "category": "provincial-regional-gis",
+      "city": "Windsor",
+      "entry_type": [
+        "open-data-portal",
+        "dataset"
+      ],
+      "url": "https://opendata.citywindsor.ca/",
+      "summary": "Official open data catalogue for the City of Windsor publishing downloadable spatial layers for transit routes, trails, sewers, parcels, zoning, and border-city infrastructure.",
+      "creators": [
+        "City of Windsor"
+      ],
+      "coverage": {
+        "scope": "london-southwestern-on"
+      },
+      "access": "free-open",
+      "status": "active",
+      "formats": [
+        "CSV",
+        "Shapefile",
+        "GeoJSON",
+        "KML"
+      ],
+      "tags": [
+        "windsor",
+        "southwestern-ontario",
+        "open-data",
+        "gis",
+        "municipal"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "Verified HTTP 200 on opendata.citywindsor.ca."
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "enrich-central-on-qc",
+        "added_date": "2026-12-28"
+      },
+      "collection": "ontario-ottawa-3d",
+      "collection_name": "Ottawa-Gatineau & Regional Ontario 3D Index",
+      "jurisdiction": "ON",
+      "category_name": "Regional Ontario Imagery & Open GIS (Outside Toronto)",
       "dimension": "geospatial-maps"
     },
     {
@@ -2314,6 +3285,95 @@
       "dimension": "geospatial-maps"
     },
     {
+      "id": "first-nation-profiles",
+      "name": "First Nation Profiles",
+      "category": "territories-treaties-maps",
+      "jurisdiction": "CA",
+      "entry_type": [
+        "registry",
+        "open-data-portal"
+      ],
+      "url": "https://fnp-ppn.aadnc-aandc.gc.ca/fnp/Main/index.aspx?lang=eng",
+      "summary": "Searchable federal directory providing individual First Nation profiles including governance structures, reserve lands, tribal council affiliations, registered population figures, and census summaries.",
+      "creators": [
+        "Indigenous Services Canada",
+        "Crown-Indigenous Relations and Northern Affairs Canada"
+      ],
+      "coverage": {
+        "scope": "pan-canadian",
+        "area_notes": "All recognized First Nations across Canada."
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "first-nations",
+        "directory",
+        "governance",
+        "reserves",
+        "census"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "HTTP 200 verified via urllib GET (title: First Nation Profiles)."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "col-indigenous-languages",
+        "added_date": "2026-12-28"
+      },
+      "collection": "canada-indigenous-languages",
+      "collection_name": "Indigenous Knowledge, Languages, Treaties & Archives",
+      "city": "",
+      "category_name": "Territories, Treaties & Interactive Maps",
+      "dimension": "geospatial-maps"
+    },
+    {
+      "id": "fpcc-language-map-bc",
+      "name": "First Peoples' Map of B.C.",
+      "category": "territories-treaties-maps",
+      "jurisdiction": "BC",
+      "entry_type": [
+        "web-app",
+        "language-resource"
+      ],
+      "url": "https://maps.fpcc.ca/",
+      "summary": "Interactive map produced by the First Peoples' Cultural Council displaying Indigenous language regions, communities, arts, and cultural heritage locations across British Columbia.",
+      "creators": [
+        "First Peoples' Cultural Council"
+      ],
+      "coverage": {
+        "scope": "provincial-territorial",
+        "area_notes": "British Columbia."
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "bc",
+        "languages",
+        "arts",
+        "heritage",
+        "interactive-map"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "HTTP 200 verified via urllib GET (title: First Peoples' Map of B.C.)."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "col-indigenous-languages",
+        "added_date": "2026-12-28"
+      },
+      "collection": "canada-indigenous-languages",
+      "collection_name": "Indigenous Knowledge, Languages, Treaties & Archives",
+      "city": "",
+      "category_name": "Territories, Treaties & Interactive Maps",
+      "dimension": "geospatial-maps"
+    },
+    {
       "id": "foret-ouverte-gouv-qc",
       "name": "Forêt ouverte — Carte interactive LiDAR & écoforestière du Québec",
       "category": "lidar-photogrammetry",
@@ -2357,6 +3417,101 @@
       "jurisdiction": "QC",
       "city": "Montréal",
       "category_name": "LiDAR, Point Clouds & Canopy Modeling",
+      "dimension": "geospatial-maps"
+    },
+    {
+      "id": "geoexplore-saskatchewan",
+      "name": "GeoExplore Saskatchewan",
+      "category": "provincial-municipal-gis",
+      "entry_type": [
+        "web-app",
+        "scientific-portal"
+      ],
+      "url": "https://sgshome.ca/educational/geoexplore-saskatchewan",
+      "summary": "Interactive digital successor to Saskatchewan's Geological Highway Map using ArcGIS StoryMaps to present mapped geological formations, landscapes, and earth science sites across the province.",
+      "creators": [
+        "Saskatchewan Geological Society"
+      ],
+      "coverage": {
+        "scope": "saskatchewan-provincial",
+        "area_notes": "Province-wide Saskatchewan geology sites."
+      },
+      "access": "free-open",
+      "status": "active",
+      "tech_stack": [
+        "ArcGIS StoryMaps"
+      ],
+      "tags": [
+        "saskatchewan",
+        "geology",
+        "storymap",
+        "gis"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "HTTP 200 verified ('GeoExplore Saskatchewan')."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "enrich-west-prairies",
+        "added_date": "2026-12-28"
+      },
+      "collection": "saskatchewan-open-deep",
+      "collection_name": "Saskatchewan Open Geospatial & Heritage Index",
+      "jurisdiction": "SK",
+      "city": "Regina",
+      "category_name": "Provincial & Municipal Geospatial Data",
+      "dimension": "geospatial-maps"
+    },
+    {
+      "id": "geohub-ville-de-longueuil",
+      "name": "GeoHub — Ville de Longueuil",
+      "category": "official-open-data",
+      "city": "Longueuil",
+      "entry_type": [
+        "open-data-portal",
+        "web-app"
+      ],
+      "url": "https://geohub.longueuil.quebec/",
+      "summary": "Official ArcGIS Hub geospatial portal for the City of Longueuil centralizing South Shore open datasets, zoning grids, cycling networks, property assessment layers, and interactive maps.",
+      "creators": [
+        "Ville de Longueuil"
+      ],
+      "coverage": {
+        "scope": "greater-montreal"
+      },
+      "access": "free-open",
+      "status": "active",
+      "formats": [
+        "GeoJSON",
+        "Shapefile",
+        "CSV",
+        "Esri REST"
+      ],
+      "tags": [
+        "longueuil",
+        "monteregie",
+        "geohub",
+        "arcgis",
+        "open-data"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "Verified HTTP 200 on geohub.longueuil.quebec."
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "enrich-central-on-qc",
+        "added_date": "2026-12-28"
+      },
+      "collection": "quebec-montreal-3d",
+      "collection_name": "Québec & Montréal 3D Index",
+      "jurisdiction": "QC",
+      "category_name": "Official & Open Geospatial Data",
       "dimension": "geospatial-maps"
     },
     {
@@ -2954,6 +4109,53 @@
       "dimension": "geospatial-maps"
     },
     {
+      "id": "montreal-grands-parcs-donnees",
+      "name": "Grands parcs et espaces publics — Ville de Montréal",
+      "category": "official-open-data",
+      "city": "Montréal",
+      "entry_type": [
+        "dataset",
+        "open-data-portal"
+      ],
+      "url": "https://donnees.montreal.ca/dataset/grands-parcs-parcs-d-arrondissements-et-espaces-publics",
+      "summary": "Official City of Montréal open dataset mapping large urban parks, borough parks, and public green spaces across the Island of Montréal in downloadable geospatial formats.",
+      "creators": [
+        "Ville de Montréal"
+      ],
+      "coverage": {
+        "scope": "montreal-island"
+      },
+      "access": "free-open",
+      "status": "active",
+      "formats": [
+        "GeoJSON",
+        "Shapefile"
+      ],
+      "tags": [
+        "montreal",
+        "parks",
+        "green-space",
+        "open-data",
+        "geospatial"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "Verified HTTP 200 on donnees.montreal.ca dataset page."
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "enrich-central-on-qc",
+        "added_date": "2026-12-28"
+      },
+      "collection": "quebec-montreal-3d",
+      "collection_name": "Québec & Montréal 3D Index",
+      "jurisdiction": "QC",
+      "category_name": "Official & Open Geospatial Data",
+      "dimension": "geospatial-maps"
+    },
+    {
       "id": "habisask-viewer",
       "name": "HABISask Interactive Biodiversity & Land Viewer",
       "category": "provincial-municipal-gis",
@@ -3162,6 +4364,192 @@
       "dimension": "geospatial-maps"
     },
     {
+      "id": "historic-treaties-open-data",
+      "name": "Historic Treaties (Pre-1975) Open Dataset",
+      "category": "territories-treaties-maps",
+      "jurisdiction": "CA",
+      "entry_type": [
+        "dataset",
+        "open-data-portal"
+      ],
+      "url": "https://open.canada.ca/data/en/dataset/f281b150-0645-48e4-9c30-01f55f93f78e",
+      "summary": "Federal open geospatial dataset documenting pre-1975 historic treaties signed between the Crown and Indigenous peoples in Canada, including Peace and Friendship, Robinson, Douglas, and Numbered Treaties.",
+      "creators": [
+        "Crown-Indigenous Relations and Northern Affairs Canada"
+      ],
+      "coverage": {
+        "scope": "pan-canadian",
+        "area_notes": "Pre-1975 historic treaty areas across Canada."
+      },
+      "access": "free-open",
+      "status": "active",
+      "license": "Open Government Licence - Canada",
+      "formats": [
+        "SHP",
+        "FGDB",
+        "WMS"
+      ],
+      "tags": [
+        "open-data",
+        "treaties",
+        "historic-treaties",
+        "geospatial"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "HTTP 200 verified via urllib GET (title: Historic treaties - Open Government Portal)."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "col-indigenous-languages",
+        "added_date": "2026-12-28"
+      },
+      "collection": "canada-indigenous-languages",
+      "collection_name": "Indigenous Knowledge, Languages, Treaties & Archives",
+      "city": "",
+      "category_name": "Territories, Treaties & Interactive Maps",
+      "dimension": "geospatial-maps"
+    },
+    {
+      "id": "indigenous-mapping-collective",
+      "name": "Indigenous Mapping Collective",
+      "category": "territories-treaties-maps",
+      "jurisdiction": "CA",
+      "entry_type": [
+        "platform",
+        "civic-tool"
+      ],
+      "url": "https://www.indigenousmaps.com/",
+      "summary": "Hub connecting Indigenous mappers, trainers, and community GIS teams across Canada and globally through workshops, open mapping guides, and geospatial sovereignty resources.",
+      "creators": [
+        "Indigenous Mapping Collective"
+      ],
+      "coverage": {
+        "scope": "global-with-canada",
+        "area_notes": "Originated in Canada with global Indigenous mapping community participation."
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "gis",
+        "mapping",
+        "workshops",
+        "data-sovereignty"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "HTTP 200 verified via urllib GET (title: Indigenous Maps - Indigenous Mapping Collective)."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "col-indigenous-languages",
+        "added_date": "2026-12-28"
+      },
+      "collection": "canada-indigenous-languages",
+      "collection_name": "Indigenous Knowledge, Languages, Treaties & Archives",
+      "city": "",
+      "category_name": "Territories, Treaties & Interactive Maps",
+      "dimension": "geospatial-maps"
+    },
+    {
+      "id": "indigenous-peoples-atlas-canada",
+      "name": "Indigenous Peoples Atlas of Canada",
+      "category": "territories-treaties-maps",
+      "jurisdiction": "CA",
+      "entry_type": [
+        "web-app",
+        "museum-archive",
+        "platform"
+      ],
+      "url": "https://indigenouspeoplesatlasofcanada.ca/",
+      "summary": "Interactive national atlas created by the Royal Canadian Geographical Society in partnership with the Assembly of First Nations, Inuit Tapiriit Kanatami, Métis National Council, NCTR, and Indspire.",
+      "creators": [
+        "Royal Canadian Geographical Society",
+        "Assembly of First Nations",
+        "Inuit Tapiriit Kanatami",
+        "Métis National Council",
+        "NCTR"
+      ],
+      "coverage": {
+        "scope": "pan-canadian",
+        "area_notes": "Canada-wide coverage of First Nations, Inuit, and Métis histories, languages, and treaties."
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "atlas",
+        "canada",
+        "first-nations",
+        "inuit",
+        "metis",
+        "treaties"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "HTTP 200 verified via urllib GET (title: Indigenous Peoples Atlas of Canada)."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "col-indigenous-languages",
+        "added_date": "2026-12-28"
+      },
+      "collection": "canada-indigenous-languages",
+      "collection_name": "Indigenous Knowledge, Languages, Treaties & Archives",
+      "city": "",
+      "category_name": "Territories, Treaties & Interactive Maps",
+      "dimension": "geospatial-maps"
+    },
+    {
+      "id": "islandora-digital-framework",
+      "name": "Islandora Open-Source Digital Asset Management",
+      "category": "academic-community-tools",
+      "entry_type": [
+        "source-code",
+        "tool-library",
+        "platform"
+      ],
+      "url": "https://www.islandora.ca/",
+      "summary": "Open-source digital asset management framework originally created at the University of Prince Edward Island's Robertson Library in Charlottetown and widely used for digital archives.",
+      "creators": [
+        "Islandora Foundation"
+      ],
+      "coverage": {
+        "scope": "charlottetown"
+      },
+      "access": "free-open",
+      "status": "active",
+      "open_source": true,
+      "tags": [
+        "open-source",
+        "archives",
+        "upei",
+        "charlottetown",
+        "pei"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "antigravity-agent",
+        "added_date": "2026-12-28"
+      },
+      "collection": "pei-open-deep",
+      "collection_name": "Prince Edward Island Open & Coastal Index",
+      "jurisdiction": "PE",
+      "city": "Charlottetown",
+      "category_name": "Open-Source Civic & Geospatial Repositories",
+      "dimension": "geospatial-maps"
+    },
+    {
       "id": "nrcan-lidar-point-clouds",
       "name": "LiDAR Point Clouds - CanElevation Series",
       "category": "elevation-lidar",
@@ -3259,6 +4647,172 @@
       "jurisdiction": "BC",
       "city": "Vancouver",
       "category_name": "Official & Open Geospatial Data",
+      "dimension": "geospatial-maps"
+    },
+    {
+      "id": "stac-pointcloud-bc",
+      "name": "LidarBC STAC Point Cloud Catalogue",
+      "category": "lidar-photogrammetry",
+      "entry_type": [
+        "point-cloud",
+        "dataset",
+        "source-code"
+      ],
+      "url": "https://github.com/NewGraphEnvironment/stac_pointcloud_bc",
+      "repo_url": "https://github.com/NewGraphEnvironment/stac_pointcloud_bc",
+      "summary": "SpatioTemporal Asset Catalog (STAC) indexing British Columbia's LidarBC .laz point clouds with linked NRCan CanElevation COPC assets for spatial queries from QGIS, rstac, or pystac-client.",
+      "creators": [
+        "New Graph Environment"
+      ],
+      "last_updated": "2026-12-29",
+      "coverage": {
+        "scope": "bc-provincial",
+        "area_notes": "Province-wide LidarBC coverage."
+      },
+      "access": "free-open",
+      "status": "active",
+      "license": "MIT",
+      "open_source": true,
+      "formats": [
+        "STAC",
+        "LAZ",
+        "COPC"
+      ],
+      "key_metrics": "MIT license; pushed 2026-12-29",
+      "tags": [
+        "lidarbc",
+        "stac",
+        "point-cloud",
+        "copc",
+        "qgis"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "github-api",
+        "confidence": "high",
+        "notes": "Verified via GitHub API (MIT, pushed 2026-12-29)."
+      },
+      "provenance": {
+        "discovered_via": "github",
+        "added_by": "enrich-west-prairies",
+        "added_date": "2026-12-28"
+      },
+      "collection": "bc-vancouver-3d",
+      "collection_name": "BC & Vancouver 3D Index",
+      "jurisdiction": "BC",
+      "city": "Vancouver",
+      "category_name": "LiDAR Tooling, Point Clouds & Research",
+      "dimension": "geospatial-maps"
+    },
+    {
+      "id": "rlidar-lidr-ulaval",
+      "name": "lidR — Airborne LiDAR Analysis Package (ULaval)",
+      "category": "lidar-photogrammetry",
+      "city": "Québec",
+      "entry_type": [
+        "source-code",
+        "tool-library"
+      ],
+      "url": "https://github.com/r-lidar/lidR",
+      "related_urls": [
+        {
+          "label": "The lidR Package Book",
+          "url": "https://r-lidar.github.io/lidRbook/"
+        }
+      ],
+      "summary": "Open-source R package originating from forestry geomatics research at Université Laval for reading, classifying, normalizing, and visualizing airborne LiDAR point clouds.",
+      "creators": [
+        "r-lidar",
+        "Université Laval"
+      ],
+      "last_updated": "2026-11-18",
+      "coverage": {
+        "scope": "quebec-provincial"
+      },
+      "access": "free-open",
+      "status": "active",
+      "license": "GPL-3.0",
+      "open_source": true,
+      "tech_stack": [
+        "R",
+        "C++",
+        "LAS/LAZ"
+      ],
+      "key_metrics": "725 GitHub stars",
+      "tags": [
+        "lidar",
+        "r-package",
+        "ulaval",
+        "forestry",
+        "point-cloud"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "github-api",
+        "confidence": "high",
+        "notes": "Verified via GitHub API (725 stars, GPL-3.0, pushed 2026-11-18) and HTTP 200 on lidRbook."
+      },
+      "provenance": {
+        "discovered_via": "github",
+        "added_by": "enrich-central-on-qc",
+        "added_date": "2026-12-28"
+      },
+      "collection": "quebec-montreal-3d",
+      "collection_name": "Québec & Montréal 3D Index",
+      "jurisdiction": "QC",
+      "category_name": "LiDAR, Point Clouds & Canopy Modeling",
+      "dimension": "geospatial-maps"
+    },
+    {
+      "id": "manitoba-geological-survey",
+      "name": "Manitoba Geoscience & Geological Survey Portal",
+      "category": "official-open-data",
+      "entry_type": [
+        "scientific-portal",
+        "dataset",
+        "open-data-portal"
+      ],
+      "url": "https://www.gov.mb.ca/iem/geo/",
+      "related_urls": [
+        {
+          "label": "Manitoba GIS User Group",
+          "url": "https://www.mgug.ca/"
+        }
+      ],
+      "summary": "Provincial geoscience portal publishing geological maps, mineral assessment databases, Precambrian Shield and Williston Basin studies, and GIS spatial layers for Manitoba.",
+      "creators": [
+        "Manitoba Geological Survey",
+        "Government of Manitoba"
+      ],
+      "coverage": {
+        "scope": "manitoba-provincial",
+        "area_notes": "Province-wide Manitoba geoscience coverage."
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "manitoba",
+        "geology",
+        "gis",
+        "open-data",
+        "maps"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "HTTP 200 verified for gov.mb.ca/iem/geo/ and mgug.ca."
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "enrich-west-prairies",
+        "added_date": "2026-12-28"
+      },
+      "collection": "manitoba-winnipeg-3d",
+      "collection_name": "Manitoba & Winnipeg 3D, Geospatial & Heritage Index",
+      "jurisdiction": "MB",
+      "city": "Winnipeg",
+      "category_name": "Official & Municipal Open Geospatial Data",
       "dimension": "geospatial-maps"
     },
     {
@@ -3401,6 +4955,152 @@
       "jurisdiction": "BC",
       "city": "Vancouver",
       "category_name": "Official & Open Geospatial Data",
+      "dimension": "geospatial-maps"
+    },
+    {
+      "id": "mississauga-open-data",
+      "name": "Mississauga Open Data Hub",
+      "category": "provincial-regional-gis",
+      "city": "Mississauga",
+      "entry_type": [
+        "open-data-portal",
+        "dataset"
+      ],
+      "url": "https://data.mississauga.ca/",
+      "related_urls": [
+        {
+          "label": "Mississauga ArcGIS Online Portal",
+          "url": "https://mississauga.maps.arcgis.com/home/index.html"
+        }
+      ],
+      "summary": "Official ArcGIS Hub open data portal for the City of Mississauga publishing LOD2 3D building massing tiles, LiDAR-derived contours, parcels, transit, and municipal GIS layers.",
+      "creators": [
+        "City of Mississauga"
+      ],
+      "coverage": {
+        "scope": "ontario-provincial"
+      },
+      "access": "free-open",
+      "status": "active",
+      "formats": [
+        "GeoJSON",
+        "Shapefile",
+        "CSV",
+        "Esri REST"
+      ],
+      "tags": [
+        "mississauga",
+        "peel-region",
+        "open-data",
+        "3d-massing",
+        "gis"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "Verified HTTP 200 on data.mississauga.ca and mississauga.maps.arcgis.com."
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "enrich-central-on-qc",
+        "added_date": "2026-12-28"
+      },
+      "collection": "ontario-ottawa-3d",
+      "collection_name": "Ottawa-Gatineau & Regional Ontario 3D Index",
+      "jurisdiction": "ON",
+      "category_name": "Regional Ontario Imagery & Open GIS (Outside Toronto)",
+      "dimension": "geospatial-maps"
+    },
+    {
+      "id": "modern-treaties-open-data",
+      "name": "Modern Treaties (Post-1975) Open Dataset",
+      "category": "territories-treaties-maps",
+      "jurisdiction": "CA",
+      "entry_type": [
+        "dataset",
+        "open-data-portal"
+      ],
+      "url": "https://open.canada.ca/data/en/dataset/be54680b-ea62-46f3-aaa9-7644ed970aef",
+      "summary": "Federal open geospatial dataset delineating post-1975 modern treaties and comprehensive land-claim agreements, including overall treaty areas and settlement lands.",
+      "creators": [
+        "Crown-Indigenous Relations and Northern Affairs Canada"
+      ],
+      "coverage": {
+        "scope": "pan-canadian",
+        "area_notes": "Post-1975 modern treaty regions across northern, western, and eastern Canada."
+      },
+      "access": "free-open",
+      "status": "active",
+      "license": "Open Government Licence - Canada",
+      "formats": [
+        "SHP",
+        "FGDB",
+        "WMS"
+      ],
+      "tags": [
+        "open-data",
+        "treaties",
+        "modern-treaties",
+        "land-claims",
+        "geospatial"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "HTTP 200 verified via urllib GET (title: Modern treaties - Open Government Portal)."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "col-indigenous-languages",
+        "added_date": "2026-12-28"
+      },
+      "collection": "canada-indigenous-languages",
+      "collection_name": "Indigenous Knowledge, Languages, Treaties & Archives",
+      "city": "",
+      "category_name": "Territories, Treaties & Interactive Maps",
+      "dimension": "geospatial-maps"
+    },
+    {
+      "id": "mta-university-archives",
+      "name": "Mount Allison University Archives",
+      "category": "academic-research-tools",
+      "entry_type": [
+        "museum-archive",
+        "archive"
+      ],
+      "url": "https://libraryguides.mta.ca/archives",
+      "summary": "Research guide and gateway to Mount Allison University Archives in Sackville, New Brunswick, indexing regional documentary collections, institutional records, and historical materials.",
+      "creators": [
+        "Mount Allison University Libraries & Archives"
+      ],
+      "coverage": {
+        "scope": "new-brunswick-provincial"
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "archives",
+        "university",
+        "sackville",
+        "new-brunswick"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "academic",
+        "added_by": "antigravity-agent",
+        "added_date": "2026-12-28"
+      },
+      "collection": "new-brunswick-open-deep",
+      "collection_name": "New Brunswick Open & Geospatial Index",
+      "jurisdiction": "NB",
+      "city": "Fredericton",
+      "category_name": "Academic Geomatics & Open-Source Tools",
       "dimension": "geospatial-maps"
     },
     {
@@ -3671,6 +5371,117 @@
       "dimension": "geospatial-maps"
     },
     {
+      "id": "native-land-ca",
+      "name": "Native-Land.ca",
+      "category": "territories-treaties-maps",
+      "jurisdiction": "CA",
+      "entry_type": [
+        "web-app",
+        "api-tiles",
+        "dataset"
+      ],
+      "url": "https://native-land.ca/",
+      "related_urls": [
+        {
+          "label": "Native Land Digital API Documentation",
+          "url": "https://api-docs.native-land.ca/"
+        }
+      ],
+      "summary": "Interactive community-driven map visualizing Indigenous territories, treaties, and languages across Canada and worldwide, paired with a documented GeoJSON API for attribution-respecting civic and educational use.",
+      "creators": [
+        "Native Land Digital"
+      ],
+      "coverage": {
+        "scope": "global-with-canada",
+        "area_notes": "Global coverage rooted in Canada with extensive First Nations, Inuit, and Métis territorial layers."
+      },
+      "access": "free-open",
+      "status": "active",
+      "formats": [
+        "GeoJSON",
+        "Web Map"
+      ],
+      "tags": [
+        "territories",
+        "treaties",
+        "languages",
+        "maps",
+        "api"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "HTTP 200 verified on both native-land.ca and api-docs.native-land.ca via urllib GET."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "col-indigenous-languages",
+        "added_date": "2026-12-28"
+      },
+      "notes": "API provides non-binding educational representations; verify directly with local Indigenous nations for legal or consultation purposes.",
+      "collection": "canada-indigenous-languages",
+      "collection_name": "Indigenous Knowledge, Languages, Treaties & Archives",
+      "city": "",
+      "category_name": "Territories, Treaties & Interactive Maps",
+      "dimension": "geospatial-maps"
+    },
+    {
+      "id": "burlington-navigate-geohub",
+      "name": "Navigate Burlington Open Data",
+      "category": "provincial-regional-gis",
+      "city": "Burlington",
+      "entry_type": [
+        "open-data-portal",
+        "web-app"
+      ],
+      "url": "https://navburl-burlington.opendata.arcgis.com/",
+      "related_urls": [
+        {
+          "label": "Burlington ArcGIS Online Portal",
+          "url": "https://burlington.maps.arcgis.com/home/index.html"
+        }
+      ],
+      "summary": "Official ArcGIS Hub portal for the City of Burlington uniting its open data catalogue, tree inventory apps, zoning viewers, and interactive municipal web maps.",
+      "creators": [
+        "City of Burlington"
+      ],
+      "coverage": {
+        "scope": "ontario-provincial"
+      },
+      "access": "free-open",
+      "status": "active",
+      "formats": [
+        "GeoJSON",
+        "Shapefile",
+        "CSV",
+        "Esri REST"
+      ],
+      "tags": [
+        "burlington",
+        "halton-region",
+        "open-data",
+        "arcgis",
+        "gis"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "Verified HTTP 200 on navburl-burlington.opendata.arcgis.com."
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "enrich-central-on-qc",
+        "added_date": "2026-12-28"
+      },
+      "collection": "ontario-ottawa-3d",
+      "collection_name": "Ottawa-Gatineau & Regional Ontario 3D Index",
+      "jurisdiction": "ON",
+      "category_name": "Regional Ontario Imagery & Open GIS (Outside Toronto)",
+      "dimension": "geospatial-maps"
+    },
+    {
       "id": "nl-geoscience-atlas",
       "name": "Newfoundland and Labrador GeoScience Atlas",
       "category": "official-open-data",
@@ -3710,6 +5521,55 @@
       "jurisdiction": "NL",
       "city": "St. John's",
       "category_name": "Official & Open Geospatial Data",
+      "dimension": "geospatial-maps"
+    },
+    {
+      "id": "niagara-open-data",
+      "name": "Niagara Open Data Portal",
+      "category": "provincial-regional-gis",
+      "city": "Thorold",
+      "entry_type": [
+        "open-data-portal",
+        "dataset"
+      ],
+      "url": "https://niagaraopendata.ca/",
+      "summary": "Collaborative regional open data portal for Niagara Region and participating local municipalities providing GIS layers, heritage properties, boundaries, and economic datasets.",
+      "creators": [
+        "Niagara Region"
+      ],
+      "coverage": {
+        "scope": "hamilton-niagara"
+      },
+      "access": "free-open",
+      "status": "active",
+      "formats": [
+        "Shapefile",
+        "GeoJSON",
+        "KML",
+        "CSV"
+      ],
+      "tags": [
+        "niagara",
+        "open-data",
+        "gis",
+        "regional",
+        "heritage"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "Verified HTTP 200 on niagaraopendata.ca."
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "enrich-central-on-qc",
+        "added_date": "2026-12-28"
+      },
+      "collection": "ontario-ottawa-3d",
+      "collection_name": "Ottawa-Gatineau & Regional Ontario 3D Index",
+      "jurisdiction": "ON",
+      "category_name": "Regional Ontario Imagery & Open GIS (Outside Toronto)",
       "dimension": "geospatial-maps"
     },
     {
@@ -3753,6 +5613,47 @@
       "collection_name": "Northwest Territories Open Geospatial & Heritage Index",
       "jurisdiction": "NT",
       "city": "Yellowknife",
+      "category_name": "Official & Open Geospatial Data",
+      "dimension": "geospatial-maps"
+    },
+    {
+      "id": "ns-geoscience-mines-branch",
+      "name": "Nova Scotia Geoscience & Mines Branch",
+      "category": "official-open-data",
+      "entry_type": [
+        "scientific-portal",
+        "open-data-portal"
+      ],
+      "url": "https://novascotia.ca/natr/meb/",
+      "summary": "Official Province of Nova Scotia portal for bedrock and surficial geology maps, mineral resource databases, publications, and geoscience downloads.",
+      "creators": [
+        "Government of Nova Scotia — Geoscience & Mines Branch"
+      ],
+      "coverage": {
+        "scope": "nova-scotia-provincial"
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "geoscience",
+        "geology",
+        "maps",
+        "nova-scotia"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "antigravity-agent",
+        "added_date": "2026-12-28"
+      },
+      "collection": "nova-scotia-halifax-3d",
+      "collection_name": "Nova Scotia & Halifax 3D & Open Data Index",
+      "jurisdiction": "NS",
+      "city": "Halifax",
       "category_name": "Official & Open Geospatial Data",
       "dimension": "geospatial-maps"
     },
@@ -3937,6 +5838,47 @@
       "dimension": "geospatial-maps"
     },
     {
+      "id": "nunavut-water-board",
+      "name": "Nunavut Water Board (NWB / OEN)",
+      "category": "official-open-data",
+      "entry_type": [
+        "registry",
+        "platform"
+      ],
+      "url": "https://www.nwb-oen.ca/",
+      "summary": "Public co-management institution regulating the use, management, and conservation of inland waters in Nunavut, with an open public registry of water licences and filings.",
+      "creators": [
+        "Nunavut Water Board"
+      ],
+      "coverage": {
+        "scope": "nunavut-territorial"
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "water",
+        "registry",
+        "governance",
+        "nunavut"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "antigravity-agent",
+        "added_date": "2026-12-28"
+      },
+      "collection": "nunavut-open-deep",
+      "collection_name": "Nunavut Open Geospatial, Ice & Heritage Index",
+      "jurisdiction": "NU",
+      "city": "Iqaluit",
+      "category_name": "Official Planning, Lands & Geoscience",
+      "dimension": "geospatial-maps"
+    },
+    {
       "id": "nwt-centre-for-geomatics",
       "name": "NWT Centre for Geomatics",
       "category": "official-open-data",
@@ -3984,6 +5926,97 @@
       "jurisdiction": "NT",
       "city": "Yellowknife",
       "category_name": "Official & Open Geospatial Data",
+      "dimension": "geospatial-maps"
+    },
+    {
+      "id": "otc-saskatchewan",
+      "name": "Office of the Treaty Commissioner (Saskatchewan)",
+      "category": "territories-treaties-maps",
+      "jurisdiction": "SK",
+      "entry_type": [
+        "platform",
+        "document"
+      ],
+      "url": "https://otc.ca/",
+      "summary": "Independent office advancing treaty education, historical maps, facilitation, and reconciliation initiatives across Saskatchewan in partnership with First Nations and Crown stakeholders.",
+      "creators": [
+        "Office of the Treaty Commissioner"
+      ],
+      "coverage": {
+        "scope": "provincial-territorial",
+        "area_notes": "Saskatchewan treaty territories (Treaties 2, 4, 5, 6, 8, and 10)."
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "saskatchewan",
+        "treaties",
+        "education",
+        "reconciliation"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "HTTP 200 verified via urllib GET (title: Office of the Treaty Commissioner in Saskatchewan)."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "col-indigenous-languages",
+        "added_date": "2026-12-28"
+      },
+      "collection": "canada-indigenous-languages",
+      "collection_name": "Indigenous Knowledge, Languages, Treaties & Archives",
+      "city": "",
+      "category_name": "Territories, Treaties & Interactive Maps",
+      "dimension": "geospatial-maps"
+    },
+    {
+      "id": "supersplat-olympic-stadium-mtl",
+      "name": "Olympic Stadium Montréal — 3D Gaussian Splat",
+      "category": "lidar-photogrammetry",
+      "city": "Montréal",
+      "entry_type": [
+        "point-cloud",
+        "web-app"
+      ],
+      "url": "https://superspl.at/scene/27d35f1d",
+      "summary": "Publicly viewable 3D Gaussian Splatting capture of Montréal’s Olympic Stadium hosted on PlayCanvas SuperSplat for interactive browser exploration.",
+      "creators": [
+        "SuperSplat Community"
+      ],
+      "coverage": {
+        "scope": "montreal-island"
+      },
+      "access": "free-open",
+      "status": "active",
+      "tech_stack": [
+        "SuperSplat",
+        "PlayCanvas",
+        "3D Gaussian Splatting"
+      ],
+      "tags": [
+        "montreal",
+        "gaussian-splatting",
+        "olympic-stadium",
+        "3dgs",
+        "landmark"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "Verified HTTP 200 on superspl.at/scene/27d35f1d (title: Olympic Stadium - Montreal - SuperSplat)."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "enrich-central-on-qc",
+        "added_date": "2026-12-28"
+      },
+      "collection": "quebec-montreal-3d",
+      "collection_name": "Québec & Montréal 3D Index",
+      "jurisdiction": "QC",
+      "category_name": "LiDAR, Point Clouds & Canopy Modeling",
       "dimension": "geospatial-maps"
     },
     {
@@ -4356,6 +6389,52 @@
       "dimension": "geospatial-maps"
     },
     {
+      "id": "prince-george-open-data",
+      "name": "Open Data Prince George",
+      "category": "official-open-data",
+      "city": "Prince George",
+      "entry_type": [
+        "open-data-portal",
+        "dataset"
+      ],
+      "url": "https://data-cityofpg.opendata.arcgis.com/",
+      "summary": "City of Prince George ArcGIS Hub open data portal sharing municipal GIS layers across planning, environment, transportation, utilities, and northern BC mapping resources.",
+      "creators": [
+        "City of Prince George"
+      ],
+      "coverage": {
+        "scope": "bc-provincial",
+        "area_notes": "City of Prince George and northern BC."
+      },
+      "access": "free-open",
+      "status": "active",
+      "tech_stack": [
+        "ArcGIS Hub"
+      ],
+      "tags": [
+        "prince-george",
+        "northern-bc",
+        "open-data",
+        "arcgis-hub"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "HTTP 200 verified ('Open Data Prince George')."
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "enrich-west-prairies",
+        "added_date": "2026-12-28"
+      },
+      "collection": "bc-vancouver-3d",
+      "collection_name": "BC & Vancouver 3D Index",
+      "jurisdiction": "BC",
+      "category_name": "Official & Open Geospatial Data",
+      "dimension": "geospatial-maps"
+    },
+    {
       "id": "open-data-surrey",
       "name": "Open Data Surrey",
       "category": "official-open-data",
@@ -4533,6 +6612,56 @@
       "collection_name": "Ottawa-Gatineau & Regional Ontario 3D Index",
       "jurisdiction": "ON",
       "category_name": "Ottawa-Gatineau & NCR Open 3D & GIS Data",
+      "dimension": "geospatial-maps"
+    },
+    {
+      "id": "opendatatoronto-r-package",
+      "name": "opendatatoronto — R Client for Toronto Open Data",
+      "category": "official-open-data",
+      "entry_type": [
+        "source-code",
+        "tool-library"
+      ],
+      "url": "https://github.com/sharlagelfand/opendatatoronto",
+      "summary": "Open-source R package offering programmatic discovery and download of datasets from the City of Toronto Open Data Portal for reproducible spatial and civic analysis.",
+      "creators": [
+        "Sharla Gelfand"
+      ],
+      "last_updated": "2025-04-02",
+      "coverage": {
+        "scope": "city-of-toronto"
+      },
+      "access": "free-open",
+      "status": "active",
+      "open_source": true,
+      "tech_stack": [
+        "R",
+        "CKAN API"
+      ],
+      "key_metrics": "65 GitHub stars",
+      "tags": [
+        "toronto",
+        "open-data",
+        "r-package",
+        "ckan",
+        "api"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "github-api",
+        "confidence": "high",
+        "notes": "Verified via GitHub API (65 stars, pushed 2025-04-02)."
+      },
+      "provenance": {
+        "discovered_via": "github",
+        "added_by": "enrich-central-on-qc",
+        "added_date": "2026-12-28"
+      },
+      "collection": "toronto-3d",
+      "collection_name": "Toronto 3D Index",
+      "jurisdiction": "ON",
+      "city": "Toronto",
+      "category_name": "Official & Open Geospatial Data",
       "dimension": "geospatial-maps"
     },
     {
@@ -5089,6 +7218,52 @@
       "dimension": "geospatial-maps"
     },
     {
+      "id": "saskatchewan-geological-survey",
+      "name": "Saskatchewan Geological Survey",
+      "category": "provincial-municipal-gis",
+      "entry_type": [
+        "scientific-portal",
+        "dataset",
+        "archive"
+      ],
+      "url": "https://www.saskatchewan.ca/business/agriculture-natural-resources-and-industry/mineral-exploration-and-mining/saskatchewan-geological-survey",
+      "summary": "Official provincial geological survey portal publishing bedrock and surficial geology maps, open-file reports, airborne geophysical surveys, and subsurface datasets across Saskatchewan.",
+      "creators": [
+        "Saskatchewan Geological Survey",
+        "Government of Saskatchewan"
+      ],
+      "coverage": {
+        "scope": "saskatchewan-provincial",
+        "area_notes": "Province-wide geological coverage."
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "saskatchewan",
+        "geology",
+        "geophysics",
+        "maps",
+        "open-data"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "HTTP 200 verified ('Saskatchewan Geological Survey')."
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "enrich-west-prairies",
+        "added_date": "2026-12-28"
+      },
+      "collection": "saskatchewan-open-deep",
+      "collection_name": "Saskatchewan Open Geospatial & Heritage Index",
+      "jurisdiction": "SK",
+      "city": "Regina",
+      "category_name": "Provincial & Municipal Geospatial Data",
+      "dimension": "geospatial-maps"
+    },
+    {
       "id": "saskatchewan-mining-petroleum-geoatlas",
       "name": "Saskatchewan Mining and Petroleum GeoAtlas",
       "category": "provincial-municipal-gis",
@@ -5129,6 +7304,59 @@
       "jurisdiction": "SK",
       "city": "Regina",
       "category_name": "Provincial & Municipal Geospatial Data",
+      "dimension": "geospatial-maps"
+    },
+    {
+      "id": "sault-ste-marie-arcgis",
+      "name": "Sault Ste. Marie GIS & ArcGIS Portal",
+      "category": "provincial-regional-gis",
+      "city": "Sault Ste. Marie",
+      "entry_type": [
+        "web-app",
+        "platform"
+      ],
+      "url": "https://saultstemarie.maps.arcgis.com/home/index.html",
+      "related_urls": [
+        {
+          "label": "Sault Ste. Marie Region Conservation Authority",
+          "url": "https://ssmrca.ca/"
+        }
+      ],
+      "summary": "Municipal ArcGIS Online portal for the City of Sault Ste. Marie hosting interactive civic infrastructure, zoning, parcel, and environmental mapping layers in Algoma.",
+      "creators": [
+        "City of Sault Ste. Marie"
+      ],
+      "coverage": {
+        "scope": "ontario-provincial"
+      },
+      "access": "free-open",
+      "status": "active",
+      "formats": [
+        "Esri REST",
+        "Web Map"
+      ],
+      "tags": [
+        "sault-ste-marie",
+        "algoma",
+        "northern-ontario",
+        "arcgis",
+        "gis"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "Verified HTTP 200 on saultstemarie.maps.arcgis.com/home/index.html and ssmrca.ca."
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "enrich-central-on-qc",
+        "added_date": "2026-12-28"
+      },
+      "collection": "ontario-ottawa-3d",
+      "collection_name": "Ottawa-Gatineau & Regional Ontario 3D Index",
+      "jurisdiction": "ON",
+      "category_name": "Regional Ontario Imagery & Open GIS (Outside Toronto)",
       "dimension": "geospatial-maps"
     },
     {
@@ -5221,6 +7449,51 @@
       "jurisdiction": "ON",
       "city": "Toronto",
       "category_name": "Official & Open Geospatial Data",
+      "dimension": "geospatial-maps"
+    },
+    {
+      "id": "mikmaw-place-names-atlas",
+      "name": "Ta'n Weji-sqalia'tiek Mi'kmaw Place Names Digital Atlas",
+      "category": "territories-treaties-maps",
+      "jurisdiction": "NS",
+      "entry_type": [
+        "web-app",
+        "language-resource",
+        "archive"
+      ],
+      "url": "https://mikmawplacenames.ca/",
+      "summary": "Digital atlas mapping traditional Mi'kmaw place names, pronunciation audio, and historical geography across Mi'kma'ki to document millennia of Indigenous presence and language.",
+      "creators": [
+        "Ta'n Weji-sqalia'tiek project partners"
+      ],
+      "coverage": {
+        "scope": "regional-multi-province",
+        "area_notes": "Mi'kma'ki across Nova Scotia, Prince Edward Island, New Brunswick, and adjacent regions."
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "mikmaq",
+        "place-names",
+        "atlas",
+        "nova-scotia",
+        "atlantic"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "HTTP 200 verified via urllib GET (title: Ta’n Weji-sqalia’tiek - Mi'kmaw Place Names)."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "col-indigenous-languages",
+        "added_date": "2026-12-28"
+      },
+      "collection": "canada-indigenous-languages",
+      "collection_name": "Indigenous Knowledge, Languages, Treaties & Archives",
+      "city": "",
+      "category_name": "Territories, Treaties & Interactive Maps",
       "dimension": "geospatial-maps"
     },
     {
@@ -5477,6 +7750,100 @@
       "dimension": "geospatial-maps"
     },
     {
+      "id": "toronto-building-footprints",
+      "name": "Toronto Topographic Mapping — Building Footprints",
+      "category": "official-open-data",
+      "entry_type": [
+        "dataset"
+      ],
+      "url": "https://open.toronto.ca/dataset/topographic-mapping-building-footprints/",
+      "summary": "Official City of Toronto 2D building footprint layer providing municipal structure outlines suitable for extrusion, GIS basemaps, urban morphology, and flood-exposure analysis.",
+      "creators": [
+        "City of Toronto"
+      ],
+      "coverage": {
+        "scope": "city-of-toronto"
+      },
+      "access": "free-open",
+      "status": "active",
+      "formats": [
+        "Shapefile",
+        "GeoJSON",
+        "CAD"
+      ],
+      "tags": [
+        "building-footprints",
+        "topography",
+        "gis",
+        "open-data",
+        "toronto"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "Verified HTTP 200 on open.toronto.ca/dataset/topographic-mapping-building-footprints/."
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "enrich-central-on-qc",
+        "added_date": "2026-12-28"
+      },
+      "collection": "toronto-3d",
+      "collection_name": "Toronto 3D Index",
+      "jurisdiction": "ON",
+      "city": "Toronto",
+      "category_name": "Official & Open Geospatial Data",
+      "dimension": "geospatial-maps"
+    },
+    {
+      "id": "toronto-topographic-contours",
+      "name": "Toronto Topographic Mapping — Contours",
+      "category": "official-open-data",
+      "entry_type": [
+        "dataset"
+      ],
+      "url": "https://open.toronto.ca/dataset/topographic-mapping-contours/",
+      "summary": "Municipal topographic elevation contour dataset from the City of Toronto supporting terrain modeling, drainage analysis, ravines visualization, and 3D base-map generation.",
+      "creators": [
+        "City of Toronto"
+      ],
+      "coverage": {
+        "scope": "city-of-toronto"
+      },
+      "access": "free-open",
+      "status": "active",
+      "formats": [
+        "Shapefile",
+        "GeoJSON",
+        "CAD"
+      ],
+      "tags": [
+        "contours",
+        "elevation",
+        "topography",
+        "ravines",
+        "toronto"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "Verified HTTP 200 on open.toronto.ca/dataset/topographic-mapping-contours/."
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "enrich-central-on-qc",
+        "added_date": "2026-12-28"
+      },
+      "collection": "toronto-3d",
+      "collection_name": "Toronto 3D Index",
+      "jurisdiction": "ON",
+      "city": "Toronto",
+      "category_name": "Official & Open Geospatial Data",
+      "dimension": "geospatial-maps"
+    },
+    {
       "id": "toronto-3d-mobile-lidar",
       "name": "Toronto-3D Mobile LiDAR Dataset",
       "category": "lidar-photogrammetry",
@@ -5521,6 +7888,58 @@
       "jurisdiction": "ON",
       "city": "Toronto",
       "category_name": "LiDAR, Point Clouds, Photogrammetry & Splats",
+      "dimension": "geospatial-maps"
+    },
+    {
+      "id": "toronto-streets-layer-osm",
+      "name": "toronto-streets-layer — TCL Tile Pipeline",
+      "category": "official-open-data",
+      "entry_type": [
+        "source-code",
+        "tool-library"
+      ],
+      "url": "https://github.com/toronto-maps/toronto-streets-layer",
+      "summary": "Open-source Python pipeline converting the City of Toronto Centreline (TCL) dataset into labelled map-tile layers for OpenStreetMap editors (iD and JOSM).",
+      "creators": [
+        "toronto-maps"
+      ],
+      "last_updated": "2026-12-03",
+      "coverage": {
+        "scope": "city-of-toronto"
+      },
+      "access": "free-open",
+      "status": "active",
+      "license": "MIT",
+      "open_source": true,
+      "tech_stack": [
+        "Python",
+        "OpenStreetMap",
+        "Tiles"
+      ],
+      "key_metrics": "0 GitHub stars",
+      "tags": [
+        "toronto",
+        "openstreetmap",
+        "centreline",
+        "tiles",
+        "gis"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "github-api",
+        "confidence": "high",
+        "notes": "Verified via GitHub API (MIT, Python, pushed 2026-12-03)."
+      },
+      "provenance": {
+        "discovered_via": "github",
+        "added_by": "enrich-central-on-qc",
+        "added_date": "2026-12-28"
+      },
+      "collection": "toronto-3d",
+      "collection_name": "Toronto 3D Index",
+      "jurisdiction": "ON",
+      "city": "Toronto",
+      "category_name": "Official & Open Geospatial Data",
       "dimension": "geospatial-maps"
     },
     {
@@ -5576,6 +7995,157 @@
       "dimension": "geospatial-maps"
     },
     {
+      "id": "toronto-trees-lidar",
+      "name": "TorontoTrees — LiDAR Street Tree Analysis",
+      "category": "lidar-photogrammetry",
+      "entry_type": [
+        "source-code"
+      ],
+      "url": "https://github.com/cscarpon/TorontoTrees",
+      "summary": "Open-source R analysis repository applying aerial LiDAR workflows to quantify and examine street tree structure and urban canopy across Toronto.",
+      "creators": [
+        "cscarpon"
+      ],
+      "last_updated": "2023-05-11",
+      "coverage": {
+        "scope": "city-of-toronto"
+      },
+      "access": "free-open",
+      "status": "active",
+      "open_source": true,
+      "tech_stack": [
+        "R",
+        "LiDAR"
+      ],
+      "key_metrics": "1 GitHub star",
+      "tags": [
+        "toronto",
+        "lidar",
+        "street-trees",
+        "canopy",
+        "r-language"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "github-api",
+        "confidence": "high",
+        "notes": "Verified via GitHub API (1 star, R, pushed 2023-05-11)."
+      },
+      "provenance": {
+        "discovered_via": "github",
+        "added_by": "enrich-central-on-qc",
+        "added_date": "2026-12-28"
+      },
+      "collection": "toronto-3d",
+      "collection_name": "Toronto 3D Index",
+      "jurisdiction": "ON",
+      "city": "Toronto",
+      "category_name": "LiDAR, Point Clouds, Photogrammetry & Splats",
+      "dimension": "geospatial-maps"
+    },
+    {
+      "id": "canmore-open-data",
+      "name": "Town of Canmore Open Data Portal",
+      "category": "official-open-data",
+      "city": "Canmore",
+      "entry_type": [
+        "open-data-portal",
+        "dataset"
+      ],
+      "url": "https://opendata-canmore.opendata.arcgis.com/",
+      "summary": "ArcGIS Hub open data portal for Canmore in the Bow Valley offering geospatial layers including roads, hydrography, trails, civic addresses, and LiDAR-derived contours.",
+      "creators": [
+        "Town of Canmore"
+      ],
+      "coverage": {
+        "scope": "banff-jasper-rockies",
+        "area_notes": "Town of Canmore and Bow Valley corridor."
+      },
+      "access": "free-open",
+      "status": "active",
+      "tech_stack": [
+        "ArcGIS Hub"
+      ],
+      "tags": [
+        "canmore",
+        "bow-valley",
+        "rockies",
+        "open-data",
+        "lidar"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "HTTP 200 verified ('Town of Canmore Open Data Portal')."
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "enrich-west-prairies",
+        "added_date": "2026-12-28"
+      },
+      "collection": "alberta-calgary-edmonton-3d",
+      "collection_name": "Alberta, Calgary & Edmonton 3D Index",
+      "jurisdiction": "AB",
+      "category_name": "Official & Open Geospatial Data",
+      "dimension": "geospatial-maps"
+    },
+    {
+      "id": "oakville-open-data",
+      "name": "Town of Oakville Open Data Portal",
+      "category": "provincial-regional-gis",
+      "city": "Oakville",
+      "entry_type": [
+        "open-data-portal",
+        "dataset"
+      ],
+      "url": "https://portal-exploreoakville.opendata.arcgis.com/",
+      "related_urls": [
+        {
+          "label": "Halton Region GeoHub",
+          "url": "https://geohub-halton.opendata.arcgis.com/"
+        }
+      ],
+      "summary": "Official ArcGIS Hub open data portal for the Town of Oakville covering municipal infrastructure, boundaries, parks, trails, planning, and environmental geospatial layers.",
+      "creators": [
+        "Town of Oakville"
+      ],
+      "coverage": {
+        "scope": "ontario-provincial"
+      },
+      "access": "free-open",
+      "status": "active",
+      "formats": [
+        "GeoJSON",
+        "Shapefile",
+        "CSV",
+        "Esri REST"
+      ],
+      "tags": [
+        "oakville",
+        "halton-region",
+        "open-data",
+        "arcgis",
+        "gis"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "Verified HTTP 200 on portal-exploreoakville.opendata.arcgis.com."
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "enrich-central-on-qc",
+        "added_date": "2026-12-28"
+      },
+      "collection": "ontario-ottawa-3d",
+      "collection_name": "Ottawa-Gatineau & Regional Ontario 3D Index",
+      "jurisdiction": "ON",
+      "category_name": "Regional Ontario Imagery & Open GIS (Outside Toronto)",
+      "dimension": "geospatial-maps"
+    },
+    {
       "id": "trca-open-data-floodplain",
       "name": "TRCA Open Data Portal & Flood Plain Map Viewer",
       "category": "official-open-data",
@@ -5625,6 +8195,49 @@
       "jurisdiction": "ON",
       "city": "Toronto",
       "category_name": "Official & Open Geospatial Data",
+      "dimension": "geospatial-maps"
+    },
+    {
+      "id": "trcm-manitoba",
+      "name": "Treaty Relations Commission of Manitoba",
+      "category": "territories-treaties-maps",
+      "jurisdiction": "MB",
+      "entry_type": [
+        "platform",
+        "document"
+      ],
+      "url": "https://trcm.ca/",
+      "summary": "Independent public body partnered with the Assembly of Manitoba Chiefs and Canada providing treaty research, educational curricula, maps, and public outreach on Treaty relationships in Manitoba.",
+      "creators": [
+        "Treaty Relations Commission of Manitoba"
+      ],
+      "coverage": {
+        "scope": "provincial-territorial",
+        "area_notes": "Treaties 1 through 6 and 10 in Manitoba."
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "manitoba",
+        "treaties",
+        "education",
+        "reconciliation"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "HTTP 200 verified via urllib GET on bare domain https://trcm.ca/ (note: www.trcm.ca has cert hostname mismatch)."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "col-indigenous-languages",
+        "added_date": "2026-12-28"
+      },
+      "collection": "canada-indigenous-languages",
+      "collection_name": "Indigenous Knowledge, Languages, Treaties & Archives",
+      "city": "",
+      "category_name": "Territories, Treaties & Interactive Maps",
       "dimension": "geospatial-maps"
     },
     {
@@ -5852,6 +8465,59 @@
       "provenance": {
         "discovered_via": "open-data-portal",
         "added_by": "antigravity-agent",
+        "added_date": "2026-12-28"
+      },
+      "collection": "quebec-montreal-3d",
+      "collection_name": "Québec & Montréal 3D Index",
+      "jurisdiction": "QC",
+      "category_name": "Official & Open Geospatial Data",
+      "dimension": "geospatial-maps"
+    },
+    {
+      "id": "ville-de-levis-geomatique",
+      "name": "Ville de Lévis — Portail et SIG",
+      "category": "official-open-data",
+      "city": "Lévis",
+      "entry_type": [
+        "open-data-portal",
+        "web-app"
+      ],
+      "url": "https://levis.maps.arcgis.com/home/index.html",
+      "related_urls": [
+        {
+          "label": "Ville de Lévis",
+          "url": "https://levis.ca/"
+        }
+      ],
+      "summary": "Municipal ArcGIS Online mapping portal for the City of Lévis covering zoning, urban planning, municipal boundaries, and public infrastructure across the South Shore of Québec City.",
+      "creators": [
+        "Ville de Lévis"
+      ],
+      "coverage": {
+        "scope": "quebec-city"
+      },
+      "access": "free-open",
+      "status": "active",
+      "formats": [
+        "Esri REST",
+        "Web Map"
+      ],
+      "tags": [
+        "levis",
+        "chaudiere-appalaches",
+        "arcgis",
+        "gis",
+        "municipal"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "Verified HTTP 200 on levis.maps.arcgis.com/home/index.html and levis.ca. Données Québec org page blocked bot UA with HTTP 405."
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "enrich-central-on-qc",
         "added_date": "2026-12-28"
       },
       "collection": "quebec-montreal-3d",
@@ -6175,6 +8841,247 @@
       "collection_name": "Québec & Montréal 3D Index",
       "jurisdiction": "QC",
       "category_name": "Official & Open Geospatial Data",
+      "dimension": "geospatial-maps"
+    },
+    {
+      "id": "ville-de-saguenay-cartes",
+      "name": "Ville de Saguenay — Portail et cartographie",
+      "category": "official-open-data",
+      "city": "Saguenay",
+      "entry_type": [
+        "platform",
+        "open-data-portal"
+      ],
+      "url": "https://ville.saguenay.ca/",
+      "related_urls": [
+        {
+          "label": "Données Québec — Saguenay",
+          "url": "https://www.donneesquebec.ca/recherche/organization/ville-de-saguenay"
+        }
+      ],
+      "summary": "Official portal of the City of Saguenay giving citizens access to its JMapWeb interactive map, zoning plans across Chicoutimi, Jonquière, and La Baie, and regional datasets.",
+      "creators": [
+        "Ville de Saguenay"
+      ],
+      "coverage": {
+        "scope": "quebec-provincial"
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "saguenay",
+        "chicoutimi",
+        "gis",
+        "zoning",
+        "open-data"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "Verified HTTP 200 on ville.saguenay.ca; Données Québec org URL returned WAF HTTP 405."
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "enrich-central-on-qc",
+        "added_date": "2026-12-28"
+      },
+      "collection": "quebec-montreal-3d",
+      "collection_name": "Québec & Montréal 3D Index",
+      "jurisdiction": "QC",
+      "category_name": "Official & Open Geospatial Data",
+      "dimension": "geospatial-maps"
+    },
+    {
+      "id": "ville-de-sjsr-gis",
+      "name": "Ville de Saint-Jean-sur-Richelieu — Portail SIG",
+      "category": "official-open-data",
+      "city": "Saint-Jean-sur-Richelieu",
+      "entry_type": [
+        "web-app",
+        "open-data-portal"
+      ],
+      "url": "https://sjsr.maps.arcgis.com/home/index.html",
+      "related_urls": [
+        {
+          "label": "Ville de Saint-Jean-sur-Richelieu",
+          "url": "https://sjsr.ca/"
+        }
+      ],
+      "summary": "Municipal ArcGIS Online portal for Saint-Jean-sur-Richelieu hosting public zoning, district, planning, and civic infrastructure maps in the Haut-Richelieu region.",
+      "creators": [
+        "Ville de Saint-Jean-sur-Richelieu"
+      ],
+      "coverage": {
+        "scope": "greater-montreal"
+      },
+      "access": "free-open",
+      "status": "active",
+      "formats": [
+        "Esri REST",
+        "Web Map"
+      ],
+      "tags": [
+        "saint-jean-sur-richelieu",
+        "monteregie",
+        "arcgis",
+        "gis",
+        "municipal"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "Verified HTTP 200 on sjsr.maps.arcgis.com/home/index.html and sjsr.ca."
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "enrich-central-on-qc",
+        "added_date": "2026-12-28"
+      },
+      "collection": "quebec-montreal-3d",
+      "collection_name": "Québec & Montréal 3D Index",
+      "jurisdiction": "QC",
+      "category_name": "Official & Open Geospatial Data",
+      "dimension": "geospatial-maps"
+    },
+    {
+      "id": "ville-de-trois-rivieres-cartes",
+      "name": "Ville de Trois-Rivières — Cartes et géomatique",
+      "category": "official-open-data",
+      "city": "Trois-Rivières",
+      "entry_type": [
+        "platform",
+        "open-data-portal"
+      ],
+      "url": "https://www.v3r.net/",
+      "related_urls": [
+        {
+          "label": "Données Québec — Trois-Rivières",
+          "url": "https://www.donneesquebec.ca/recherche/organization/ville-de-trois-rivieres"
+        }
+      ],
+      "summary": "Official portal of the City of Trois-Rivières providing access to its multiplatform interactive citizen map, JMap urban-planning GIS viewer, and Mauricie municipal datasets.",
+      "creators": [
+        "Ville de Trois-Rivières"
+      ],
+      "coverage": {
+        "scope": "quebec-provincial"
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "trois-rivieres",
+        "mauricie",
+        "jmap",
+        "gis",
+        "open-data"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "Verified HTTP 200 on v3r.net; Données Québec org URL returned WAF HTTP 405."
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "enrich-central-on-qc",
+        "added_date": "2026-12-28"
+      },
+      "collection": "quebec-montreal-3d",
+      "collection_name": "Québec & Montréal 3D Index",
+      "jurisdiction": "QC",
+      "category_name": "Official & Open Geospatial Data",
+      "dimension": "geospatial-maps"
+    },
+    {
+      "id": "whistler-rmow-open-data",
+      "name": "Whistler (RMOW) Open Data Portal",
+      "category": "official-open-data",
+      "city": "Whistler",
+      "entry_type": [
+        "open-data-portal",
+        "dataset"
+      ],
+      "url": "https://portal-rmow.opendata.arcgis.com/",
+      "summary": "ArcGIS Hub open data portal for the Resort Municipality of Whistler providing public spatial layers covering municipal boundaries, Valley Trail routes, planning areas, and community assets.",
+      "creators": [
+        "Resort Municipality of Whistler"
+      ],
+      "coverage": {
+        "scope": "bc-provincial",
+        "area_notes": "Whistler and Sea-to-Sky corridor."
+      },
+      "access": "free-open",
+      "status": "active",
+      "tech_stack": [
+        "ArcGIS Hub"
+      ],
+      "tags": [
+        "whistler",
+        "sea-to-sky",
+        "open-data",
+        "arcgis-hub",
+        "trails"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "HTTP 200 verified ('RMOW Open Data Portal')."
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "enrich-west-prairies",
+        "added_date": "2026-12-28"
+      },
+      "collection": "bc-vancouver-3d",
+      "collection_name": "BC & Vancouver 3D Index",
+      "jurisdiction": "BC",
+      "category_name": "Official & Open Geospatial Data",
+      "dimension": "geospatial-maps"
+    },
+    {
+      "id": "whose-land",
+      "name": "Whose Land",
+      "category": "territories-treaties-maps",
+      "jurisdiction": "CA",
+      "entry_type": [
+        "web-app",
+        "civic-tool"
+      ],
+      "url": "https://www.whose.land/en/",
+      "summary": "Interactive web mapping tool that lets visitors look up Indigenous Nations, traditional territories, treaties, and agreements tied to geographic locations to support informed land acknowledgements.",
+      "creators": [
+        "Whose Land"
+      ],
+      "coverage": {
+        "scope": "cross-border-turtle-island",
+        "area_notes": "Focused on Canada with broader North American context."
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "territories",
+        "treaties",
+        "land-acknowledgement",
+        "maps"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "HTTP 200 verified via urllib GET (redirect from whose.land to /en/)."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "col-indigenous-languages",
+        "added_date": "2026-12-28"
+      },
+      "collection": "canada-indigenous-languages",
+      "collection_name": "Indigenous Knowledge, Languages, Treaties & Archives",
+      "city": "",
+      "category_name": "Territories, Treaties & Interactive Maps",
       "dimension": "geospatial-maps"
     },
     {

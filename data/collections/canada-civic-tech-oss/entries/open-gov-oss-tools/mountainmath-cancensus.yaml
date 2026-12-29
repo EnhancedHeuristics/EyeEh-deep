@@ -1,0 +1,43 @@
+id: "mountainmath-cancensus"
+name: "cancensus — Canadian Census R Package"
+category: "open-gov-oss-tools"
+entry_type:
+  - "tool-library"
+  - "source-code"
+url: "https://mountainmath.github.io/cancensus/"
+repo_url: "https://github.com/mountainMath/cancensus"
+summary: "Popular open-source R package wrapping CensusMapper APIs to retrieve harmonized Statistics Canada census profiles and matching spatial dissemination boundaries for analysis."
+creators:
+  - "Jens von Bergmann"
+  - "Dmitry Shkolnik"
+  - "Aaron Jacobs"
+year_published: 2017
+last_updated: "2026-12-24"
+coverage:
+  scope: "canada-wide"
+access: "free-open"
+status: "active"
+license: "MIT"
+open_source: true
+tech_stack:
+  - "R"
+  - "sf"
+data_sources:
+  - "Statistics Canada Census"
+  - "CensusMapper API"
+key_metrics: "GitHub stars: 91; forks: 15; primary language: R."
+tags:
+  - "census"
+  - "r-package"
+  - "statcan"
+  - "geospatial"
+  - "demographics"
+last_verified: "2026-12-28"
+verification:
+  method: "fetched-page"
+  confidence: "high"
+  notes: "Verified HTTP 200 on pkgdown docs; MIT license confirmed in DESCRIPTION file; repo metadata via GitHub API."
+provenance:
+  discovered_via: "web-search"
+  added_by: "col-civic-open-source"
+  added_date: "2026-12-28"

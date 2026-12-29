@@ -1,0 +1,31 @@
+id: peels-prairie-provinces
+name: 'Peel''s Prairie Provinces'
+category: digital-libraries-books
+jurisdiction: AB
+entry_type:
+  - archive
+  - document
+  - platform
+url: https://library.ualberta.ca/peel
+summary: University of Alberta Library digital collection documenting Western Canada and the Prairie provinces through digitized books, newspapers, postcards, maps, and historical ephemera.
+creators:
+  - University of Alberta Library
+coverage:
+  scope: provincial-regional
+access: free-open
+status: active
+tags:
+  - prairies
+  - western-canada
+  - newspapers
+  - postcards
+  - ualberta
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+  notes: Verified HTTP 200 via direct GET check (redirect from peel.library.ualberta.ca); title Peel Prairie Provinces.
+provenance:
+  discovered_via: web-search
+  added_by: col-culture-libraries
+  added_date: '2026-12-28'

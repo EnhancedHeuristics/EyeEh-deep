@@ -9,12 +9,12 @@
     "col": 1
   },
   "counts": {
-    "collections": 5,
-    "entries": 40,
-    "free_open": 37,
-    "open_source": 9,
-    "high_confidence": 40,
-    "active_dimensions": 8
+    "collections": 12,
+    "entries": 80,
+    "free_open": 77,
+    "open_source": 16,
+    "high_confidence": 78,
+    "active_dimensions": 12
   },
   "collections": [
     {
@@ -22,21 +22,180 @@
       "name": "BC & Vancouver 3D Index",
       "name_fr": "Index 3D de la C.-B. et de Vancouver",
       "city": "Vancouver",
-      "entry_count": 28,
+      "entry_count": 42,
       "api_url": "https://deep.eyeeh.ca/v1/collections/bc-vancouver-3d.json"
     }
   ],
   "active_dimensions": [
     "3d-spatial",
+    "arts-culture-media",
     "civic-transit",
     "culture-community",
     "digital-infra-energy",
     "environment-climate",
     "geospatial-maps",
     "government-open-data",
-    "legal-registries-funding"
+    "heritage-archives",
+    "indigenous-language-civic",
+    "legal-registries-funding",
+    "science-health-education"
   ],
   "entries": [
+    {
+      "id": "bc-design-system",
+      "name": "B.C. Design System",
+      "category": "digital-services-design-systems",
+      "jurisdiction": "BC",
+      "entry_type": [
+        "tool-library",
+        "platform",
+        "source-code"
+      ],
+      "url": "https://www2.gov.bc.ca/gov/content/digital/design-system",
+      "repo_url": "https://github.com/bcgov/design-system",
+      "summary": "Province of British Columbia open-source design system delivering design tokens, React Aria-based components, Storybook docs, and UI guidance for accessible public-sector services.",
+      "creators": [
+        "Connected Services BC",
+        "Government of British Columbia"
+      ],
+      "year_published": 2018,
+      "last_updated": "2026-12-28",
+      "coverage": {
+        "scope": "provincial-territorial"
+      },
+      "access": "free-open",
+      "status": "active",
+      "license": "Apache-2.0",
+      "open_source": true,
+      "tech_stack": [
+        "TypeScript",
+        "React",
+        "CSS"
+      ],
+      "key_metrics": "GitHub stars: 64; forks: 46; primary language: TypeScript.",
+      "tags": [
+        "british-columbia",
+        "design-system",
+        "react",
+        "tokens",
+        "wcag"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "Verified HTTP 200 after redirect from gov.bc.ca/designsystem; repo verified via GitHub API."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "col-civic-open-source",
+        "added_date": "2026-12-28"
+      },
+      "collection": "canada-civic-tech-oss",
+      "collection_name": "Canadian Civic Tech, Open Government Tooling & Public Cybersecurity",
+      "city": "",
+      "category_name": "Digital Services & Open Government Design Systems",
+      "dimension": "indigenous-language-civic"
+    },
+    {
+      "id": "bccampus-open-collection",
+      "name": "B.C. Open Collection (BCcampus)",
+      "category": "oer-open-textbooks",
+      "jurisdiction": "BC",
+      "entry_type": [
+        "open-textbook",
+        "platform",
+        "archive"
+      ],
+      "url": "https://collection.bccampus.ca/",
+      "related_urls": [
+        {
+          "label": "BCcampus OpenEd Resources",
+          "url": "https://open.bccampus.ca/"
+        }
+      ],
+      "summary": "Flagship British Columbia catalogue of openly licensed textbooks, course materials, modules, and ancillary resources curated by BCcampus for post-secondary, trades, and health disciplines.",
+      "creators": [
+        "BCcampus"
+      ],
+      "coverage": {
+        "scope": "provincial-oer"
+      },
+      "access": "free-open",
+      "status": "active",
+      "license": "Creative Commons (varies by resource, primarily CC BY)",
+      "key_metrics": "Over 1,500 open textbooks and adaptable OER items reported by BCcampus.",
+      "tags": [
+        "oer",
+        "open-textbooks",
+        "british-columbia",
+        "bccampus",
+        "creative-commons"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "Verified HTTP 200 HTML (title: B.C. Open Collection | BCcampus) via curl.exe; Python urllib received HTTP 403."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "col-education-oer",
+        "added_date": "2026-12-28"
+      },
+      "collection": "canada-open-education",
+      "collection_name": "Canada Open Education, Publishing & Repositories",
+      "city": "",
+      "category_name": "Open Educational Resources & Open Textbooks",
+      "dimension": "science-health-education"
+    },
+    {
+      "id": "bccdc-disease-control",
+      "name": "BC Centre for Disease Control (BCCDC)",
+      "category": "health-biomedical-data",
+      "jurisdiction": "BC",
+      "entry_type": [
+        "scientific-portal",
+        "dataset",
+        "platform"
+      ],
+      "url": "https://www.bccdc.ca/",
+      "summary": "Provincial public health agency for British Columbia publishing communicable disease surveillance reports, laboratory guidance, environmental health alerts, and open population-health resources.",
+      "creators": [
+        "BC Centre for Disease Control"
+      ],
+      "coverage": {
+        "scope": "provincial-territorial"
+      },
+      "access": "free-open",
+      "status": "active",
+      "formats": [
+        "HTML",
+        "PDF",
+        "CSV"
+      ],
+      "tags": [
+        "bc",
+        "public-health",
+        "surveillance",
+        "communicable-disease"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "col-science-health",
+        "added_date": "2026-12-28"
+      },
+      "collection": "canada-open-science-health",
+      "collection_name": "Canadian Open Science, Health, Marine & Agricultural Data",
+      "city": "",
+      "category_name": "Health, Epidemiology & Biomedical Open Data",
+      "dimension": "science-health-education"
+    },
     {
       "id": "legal-src-canlii-bcca",
       "name": "BC Court of Appeal (CanLII)",
@@ -130,6 +289,160 @@
       "dimension": "government-open-data"
     },
     {
+      "id": "bc-ferries-live-conditions",
+      "name": "BC Ferries Current Conditions & Sailing Status",
+      "category": "marine-ports-waterways",
+      "jurisdiction": "BC",
+      "entry_type": [
+        "platform",
+        "web-app",
+        "telemetry-feed"
+      ],
+      "url": "https://www.bcferries.com/current-conditions",
+      "related_urls": [
+        {
+          "label": "BC Ferries Official Portal",
+          "url": "https://www.bcferries.com/"
+        }
+      ],
+      "summary": "Official BC Ferries live traveler portal showing real-time sailing status, vessel delays, terminal capacities, service notices, and active advisories across coastal British Columbia routes.",
+      "creators": [
+        "BC Ferries"
+      ],
+      "coverage": {
+        "scope": "provincial-territorial",
+        "area_notes": "Coastal British Columbia ferry network"
+      },
+      "access": "free-open",
+      "status": "active",
+      "formats": [
+        "Interactive Web App",
+        "Live Status"
+      ],
+      "tags": [
+        "ferries",
+        "bc-ferries",
+        "marine",
+        "bc",
+        "live-status"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "Both Current Conditions and official homepage returned HTTP 200 OK."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "col-transit",
+        "added_date": "2026-12-28"
+      },
+      "collection": "canada-transit-mobility",
+      "collection_name": "Canadian Transit, Aviation, Marine, Rail & 511 Mobility",
+      "city": "",
+      "category_name": "Marine Navigation, Ports & Ferries",
+      "dimension": "civic-transit"
+    },
+    {
+      "id": "bc-ferries-api",
+      "name": "BC Ferries Unofficial Public API",
+      "category": "transit-infrastructure",
+      "entry_type": [
+        "source-code",
+        "api-tiles",
+        "telemetry-feed"
+      ],
+      "url": "https://github.com/samuel-pratt/bc-ferries-api",
+      "repo_url": "https://github.com/samuel-pratt/bc-ferries-api",
+      "summary": "Open-source public API providing JSON access to current BC Ferries schedules, sailing capacities, and service notices connecting Vancouver Island, the Lower Mainland, and coastal communities.",
+      "creators": [
+        "Samuel Pratt"
+      ],
+      "last_updated": "2026-12-23",
+      "coverage": {
+        "scope": "bc-provincial",
+        "area_notes": "BC Ferries coastal marine routes."
+      },
+      "access": "free-open",
+      "status": "active",
+      "license": "MIT",
+      "open_source": true,
+      "formats": [
+        "JSON"
+      ],
+      "key_metrics": "44 GitHub stars; MIT license; pushed 2026-12-23",
+      "tags": [
+        "bc-ferries",
+        "marine",
+        "api",
+        "transit",
+        "open-source"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "github-api",
+        "confidence": "high",
+        "notes": "Verified via GitHub API (44 stars, MIT, pushed 2026-12-23)."
+      },
+      "provenance": {
+        "discovered_via": "github",
+        "added_by": "enrich-west-prairies",
+        "added_date": "2026-12-28"
+      },
+      "collection": "bc-vancouver-3d",
+      "collection_name": "BC & Vancouver 3D Index",
+      "jurisdiction": "BC",
+      "city": "Vancouver",
+      "category_name": "Transit & Corridor Infrastructure",
+      "dimension": "civic-transit"
+    },
+    {
+      "id": "bcgov-github-policy-framework",
+      "name": "BC Government Policy Framework for GitHub",
+      "category": "open-gov-oss-tools",
+      "jurisdiction": "BC",
+      "entry_type": [
+        "document",
+        "source-code"
+      ],
+      "url": "https://github.com/bcgov/BC-Policy-Framework-For-GitHub",
+      "summary": "Widely referenced public-sector governance guide created by the Government of British Columbia outlining open-source licensing, collaboration, and code-publishing standards on GitHub.",
+      "creators": [
+        "Government of British Columbia"
+      ],
+      "year_published": 2015,
+      "last_updated": "2026-05-29",
+      "coverage": {
+        "scope": "provincial-territorial"
+      },
+      "access": "free-open",
+      "status": "active",
+      "open_source": true,
+      "key_metrics": "GitHub stars: 182; forks: 62.",
+      "tags": [
+        "british-columbia",
+        "policy",
+        "open-source",
+        "governance"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "github-api",
+        "confidence": "high",
+        "notes": "Verified repository via GitHub API."
+      },
+      "provenance": {
+        "discovered_via": "github",
+        "added_by": "col-civic-open-source",
+        "added_date": "2026-12-28"
+      },
+      "collection": "canada-civic-tech-oss",
+      "collection_name": "Canadian Civic Tech, Open Government Tooling & Public Cybersecurity",
+      "city": "",
+      "category_name": "Open-Source Civic, Statistical & Policy Repositories",
+      "dimension": "indigenous-language-civic"
+    },
+    {
       "id": "atlas-res-bc-hydro",
       "name": "BC Hydro Industrial & Clean Grid",
       "category": "power-grids-satellites-policy",
@@ -172,6 +485,57 @@
       "city": "",
       "category_name": "Power Grids, Satellites & Spectrum Policy",
       "dimension": "digital-infra-energy"
+    },
+    {
+      "id": "bc-parks-protected-areas-data",
+      "name": "BC Parks, Ecological Reserves, and Protected Areas Dataset",
+      "category": "official-open-data",
+      "entry_type": [
+        "dataset"
+      ],
+      "url": "https://catalogue.data.gov.bc.ca/dataset/bc-parks-ecological-reserves-and-protected-areas",
+      "related_urls": [
+        {
+          "label": "BC Parks Official Portal",
+          "url": "https://bcparks.ca/"
+        }
+      ],
+      "summary": "Authoritative BC Data Catalogue spatial dataset delineating provincial parks, ecological reserves, and protected areas managed for conservation, recreation, and research across British Columbia.",
+      "creators": [
+        "Government of British Columbia",
+        "BC Parks"
+      ],
+      "coverage": {
+        "scope": "bc-provincial",
+        "area_notes": "Province-wide protected areas network."
+      },
+      "access": "free-open",
+      "status": "active",
+      "license": "Open Government Licence - British Columbia",
+      "tags": [
+        "bc-parks",
+        "protected-areas",
+        "conservation",
+        "open-data",
+        "gis"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "HTTP 200 verified at catalogue.data.gov.bc.ca and bcparks.ca."
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "enrich-west-prairies",
+        "added_date": "2026-12-28"
+      },
+      "collection": "bc-vancouver-3d",
+      "collection_name": "BC & Vancouver 3D Index",
+      "jurisdiction": "BC",
+      "city": "Vancouver",
+      "category_name": "Official & Open Geospatial Data",
+      "dimension": "geospatial-maps"
     },
     {
       "id": "corp-reg-bc-reg",
@@ -254,6 +618,55 @@
       "dimension": "legal-registries-funding"
     },
     {
+      "id": "bc-stats-economy",
+      "name": "BC Stats Economic Statistics",
+      "category": "macroeconomics-finance",
+      "jurisdiction": "BC",
+      "entry_type": [
+        "open-data-portal",
+        "dataset"
+      ],
+      "url": "https://www2.gov.bc.ca/gov/content/data/statistics/economy",
+      "summary": "Provincial statistical hub maintained by BC Stats providing official data, releases, and analytical summaries covering British Columbia GDP, business activity, inflation, labour markets, and trade.",
+      "creators": [
+        "BC Stats",
+        "Government of British Columbia"
+      ],
+      "coverage": {
+        "scope": "provincial-territorial"
+      },
+      "access": "free-open",
+      "status": "active",
+      "license": "Open Government Licence - British Columbia",
+      "formats": [
+        "HTML",
+        "CSV",
+        "XLSX"
+      ],
+      "tags": [
+        "bc",
+        "bc-stats",
+        "economy",
+        "provincial",
+        "trade"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "col-economy-housing",
+        "added_date": "2026-12-28"
+      },
+      "collection": "canada-economy-housing",
+      "collection_name": "Canadian Economy, Housing, Energy & Trade Open Data",
+      "city": "",
+      "category_name": "Macroeconomics, Banking & Securities",
+      "dimension": "government-open-data"
+    },
+    {
       "id": "fatiando-bc-lidar-trail-islands",
       "name": "BC Trail Islands LiDAR Point Cloud Sample",
       "category": "lidar-photogrammetry",
@@ -300,6 +713,55 @@
       "city": "Vancouver",
       "category_name": "LiDAR Tooling, Point Clouds & Research",
       "dimension": "geospatial-maps"
+    },
+    {
+      "id": "bc-transit-open-data",
+      "name": "BC Transit Open Data & GTFS Feeds",
+      "category": "transit-infrastructure",
+      "city": "Victoria",
+      "entry_type": [
+        "open-data-portal",
+        "dataset",
+        "telemetry-feed"
+      ],
+      "url": "https://www.bctransit.com/open-data/",
+      "summary": "Official BC Transit open data portal publishing static GTFS schedule, route, and stop datasets covering regional transit systems across Victoria and communities throughout British Columbia outside Metro Vancouver.",
+      "creators": [
+        "BC Transit"
+      ],
+      "coverage": {
+        "scope": "bc-provincial",
+        "area_notes": "Victoria and BC regional transit systems outside Metro Vancouver."
+      },
+      "access": "free-open",
+      "status": "active",
+      "formats": [
+        "GTFS",
+        "ZIP"
+      ],
+      "tags": [
+        "bc-transit",
+        "gtfs",
+        "victoria",
+        "transit",
+        "open-data"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "HTTP 200 verified via curl HEAD and Python GET (298 KB page)."
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "enrich-west-prairies",
+        "added_date": "2026-12-28"
+      },
+      "collection": "bc-vancouver-3d",
+      "collection_name": "BC & Vancouver 3D Index",
+      "jurisdiction": "BC",
+      "category_name": "Transit & Corridor Infrastructure",
+      "dimension": "civic-transit"
     },
     {
       "id": "wildfire-lidar-severity-bc",
@@ -352,6 +814,63 @@
       "city": "Vancouver",
       "category_name": "Simulations & Hazard Models",
       "dimension": "environment-climate"
+    },
+    {
+      "id": "bcgov-bcdata",
+      "name": "bcdata — B.C. Data Catalogue R Package",
+      "category": "open-gov-oss-tools",
+      "jurisdiction": "BC",
+      "entry_type": [
+        "tool-library",
+        "source-code"
+      ],
+      "url": "https://bcgov.github.io/bcdata/",
+      "repo_url": "https://github.com/bcgov/bcdata",
+      "summary": "Open-source R package maintained by the Government of British Columbia to search, filter, and programmatically retrieve tabular and WFS geospatial layers from the B.C. Data Catalogue.",
+      "creators": [
+        "Government of British Columbia"
+      ],
+      "year_published": 2018,
+      "last_updated": "2026-11-18",
+      "coverage": {
+        "scope": "provincial-territorial"
+      },
+      "access": "free-open",
+      "status": "active",
+      "license": "Apache-2.0",
+      "open_source": true,
+      "tech_stack": [
+        "R",
+        "sf",
+        "WFS"
+      ],
+      "data_sources": [
+        "B.C. Data Catalogue"
+      ],
+      "key_metrics": "GitHub stars: 88; forks: 15; primary language: R.",
+      "tags": [
+        "british-columbia",
+        "r-package",
+        "wfs",
+        "open-data",
+        "geospatial"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "Verified HTTP 200 on bcdata docs; repo metadata verified via GitHub API."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "col-civic-open-source",
+        "added_date": "2026-12-28"
+      },
+      "collection": "canada-civic-tech-oss",
+      "collection_name": "Canadian Civic Tech, Open Government Tooling & Public Cybersecurity",
+      "city": "",
+      "category_name": "Open-Source Civic, Statistical & Policy Repositories",
+      "dimension": "indigenous-language-civic"
     },
     {
       "id": "sector-reg-bcuc-bc",
@@ -438,6 +957,151 @@
       "dimension": "3d-spatial"
     },
     {
+      "id": "burnaby-map-viewer",
+      "name": "BurnabyMap Interactive GIS Viewer",
+      "category": "interactive-web-maps",
+      "city": "Burnaby",
+      "entry_type": [
+        "web-app",
+        "civic-tool"
+      ],
+      "url": "https://gis.burnaby.ca/burnabymap/",
+      "summary": "Official City of Burnaby interactive ArcGIS web mapping application providing public access to property parcels, zoning boundaries, municipal infrastructure, and historical aerial imagery.",
+      "creators": [
+        "City of Burnaby"
+      ],
+      "coverage": {
+        "scope": "metro-vancouver",
+        "area_notes": "City of Burnaby municipal area."
+      },
+      "access": "free-open",
+      "status": "active",
+      "tech_stack": [
+        "ArcGIS Web App"
+      ],
+      "tags": [
+        "burnaby",
+        "gis",
+        "web-map",
+        "zoning",
+        "aerial-imagery"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "HTTP 200 verified at gis.burnaby.ca/burnabymap/ (ArcGIS Web Application)."
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "enrich-west-prairies",
+        "added_date": "2026-12-28"
+      },
+      "collection": "bc-vancouver-3d",
+      "collection_name": "BC & Vancouver 3D Index",
+      "jurisdiction": "BC",
+      "category_name": "Interactive 3D Web Maps & Viewers",
+      "dimension": "3d-spatial"
+    },
+    {
+      "id": "secwepemc-cas-sten",
+      "name": "CAS-STEN Secwepemc Teachings Educational Network",
+      "category": "language-portals",
+      "jurisdiction": "BC",
+      "entry_type": [
+        "platform",
+        "language-resource"
+      ],
+      "url": "https://atahm.info/",
+      "summary": "Online Secwepemctsin language and education network developed alongside Chief Atahm School offering searchable vocabulary, learning materials, and immersion teaching support.",
+      "creators": [
+        "Chief Atahm School",
+        "Secwepemc Teachings Educational Network"
+      ],
+      "coverage": {
+        "scope": "provincial-territorial",
+        "area_notes": "Secwepemcúl'ecw (Shuswap) territory, interior British Columbia."
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "secwepemctsin",
+        "shuswap",
+        "bc",
+        "immersion",
+        "language-learning"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "HTTP 200 verified via urllib GET (title: Pages CAS-STEN - Secwepemc Teachings Educational Network)."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "col-indigenous-languages",
+        "added_date": "2026-12-28"
+      },
+      "collection": "canada-indigenous-languages",
+      "collection_name": "Indigenous Knowledge, Languages, Treaties & Archives",
+      "city": "",
+      "category_name": "Community Language Revitalization Portals",
+      "dimension": "indigenous-language-civic"
+    },
+    {
+      "id": "circle-ubc",
+      "name": "cIRcle (University of British Columbia)",
+      "category": "institutional-repositories",
+      "jurisdiction": "BC",
+      "city": "Vancouver",
+      "entry_type": [
+        "archive",
+        "platform",
+        "research-paper"
+      ],
+      "url": "https://circle.ubc.ca/",
+      "related_urls": [
+        {
+          "label": "UBC Library Open Collections",
+          "url": "https://open.library.ubc.ca/"
+        }
+      ],
+      "summary": "Open-access digital repository of the University of British Columbia collecting and preserving published and unpublished research materials, theses, dissertations, and community outputs.",
+      "creators": [
+        "University of British Columbia Library"
+      ],
+      "coverage": {
+        "scope": "university-repository"
+      },
+      "access": "free-open",
+      "status": "active",
+      "tech_stack": [
+        "DSpace"
+      ],
+      "tags": [
+        "repository",
+        "open-access",
+        "ubc",
+        "british-columbia",
+        "theses"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "Verified HTTP 200 via direct urllib GET check."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "col-education-oer",
+        "added_date": "2026-12-28"
+      },
+      "collection": "canada-open-education",
+      "collection_name": "Canada Open Education, Publishing & Repositories",
+      "category_name": "Canadian University Institutional Repositories",
+      "dimension": "science-health-education"
+    },
+    {
       "id": "cities-skylines-vancouver-map",
       "name": "Cities: Skylines — Vancouver, BC, Canada (V2)",
       "category": "games-virtual-worlds",
@@ -522,6 +1186,49 @@
       "provenance": {
         "discovered_via": "open-data-portal",
         "added_by": "antigravity-agent",
+        "added_date": "2026-12-28"
+      },
+      "collection": "bc-vancouver-3d",
+      "collection_name": "BC & Vancouver 3D Index",
+      "jurisdiction": "BC",
+      "category_name": "Official & Open Geospatial Data",
+      "dimension": "geospatial-maps"
+    },
+    {
+      "id": "nanaimo-open-data-portal",
+      "name": "City of Nanaimo Maps & Open Data Catalogue",
+      "category": "official-open-data",
+      "city": "Nanaimo",
+      "entry_type": [
+        "open-data-portal",
+        "dataset"
+      ],
+      "url": "https://www.nanaimo.ca/your-government/maps-data",
+      "summary": "Municipal maps and open data hub for Nanaimo, BC offering downloadable geospatial packages, property parcels, municipal utilities, bikeways, and web map links for central Vancouver Island.",
+      "creators": [
+        "City of Nanaimo"
+      ],
+      "coverage": {
+        "scope": "bc-provincial",
+        "area_notes": "City of Nanaimo on Vancouver Island."
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "nanaimo",
+        "vancouver-island",
+        "open-data",
+        "gis"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "HTTP 200 verified via data.nanaimo.ca redirect to nanaimo.ca/your-government/maps-data."
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "enrich-west-prairies",
         "added_date": "2026-12-28"
       },
       "collection": "bc-vancouver-3d",
@@ -913,6 +1620,368 @@
       "dimension": "culture-community"
     },
     {
+      "id": "drivebc-open511",
+      "name": "DriveBC & Open511 API",
+      "category": "road-511-active-mobility",
+      "jurisdiction": "BC",
+      "entry_type": [
+        "platform",
+        "web-app",
+        "telemetry-feed"
+      ],
+      "url": "https://www.drivebc.ca/",
+      "related_urls": [
+        {
+          "label": "BC Data Catalogue Open511 Record",
+          "url": "https://catalogue.data.gov.bc.ca/dataset/open511-drivebc-api"
+        },
+        {
+          "label": "Open511 Live Events Endpoint",
+          "url": "https://api.open511.gov.bc.ca/events?limit=1"
+        }
+      ],
+      "summary": "Official British Columbia highway conditions portal backed by a key-free public Open511 REST API offering real-time road incidents, construction events, jurisdictions, and advisories in JSON and XML.",
+      "creators": [
+        "Government of British Columbia",
+        "DriveBC"
+      ],
+      "coverage": {
+        "scope": "provincial-territorial",
+        "area_notes": "British Columbia highways"
+      },
+      "access": "free-open",
+      "status": "active",
+      "license": "Open Government Licence - British Columbia",
+      "formats": [
+        "JSON",
+        "XML",
+        "Open511",
+        "Interactive Map"
+      ],
+      "tags": [
+        "511",
+        "drivebc",
+        "open511",
+        "bc",
+        "highways",
+        "api"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "Portal, BC Data Catalogue record, and live Open511 endpoint all returned HTTP 200 OK."
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "col-transit",
+        "added_date": "2026-12-28"
+      },
+      "collection": "canada-transit-mobility",
+      "collection_name": "Canadian Transit, Aviation, Marine, Rail & 511 Mobility",
+      "city": "",
+      "category_name": "511 Road Conditions, Safety & Active Mobility",
+      "dimension": "civic-transit"
+    },
+    {
+      "id": "first-nations-technology-council",
+      "name": "First Nations Technology Council",
+      "category": "governance-data-sovereignty",
+      "jurisdiction": "BC",
+      "entry_type": [
+        "platform",
+        "civic-tool"
+      ],
+      "url": "https://firstnationstech.ca/",
+      "summary": "Indigenous-led organization advancing digital equity, broadband connectivity, data sovereignty, and technology skills development across First Nations in British Columbia.",
+      "creators": [
+        "First Nations Technology Council"
+      ],
+      "coverage": {
+        "scope": "provincial-territorial",
+        "area_notes": "British Columbia."
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "bc",
+        "digital-equity",
+        "connectivity",
+        "technology",
+        "first-nations"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "HTTP 200 verified via urllib GET (title: First Nations Technology Council)."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "col-indigenous-languages",
+        "added_date": "2026-12-28"
+      },
+      "collection": "canada-indigenous-languages",
+      "collection_name": "Indigenous Knowledge, Languages, Treaties & Archives",
+      "city": "",
+      "category_name": "Data Sovereignty, Policy & Knowledge Hubs",
+      "dimension": "indigenous-language-civic"
+    },
+    {
+      "id": "fpcc-cultural-council",
+      "name": "First Peoples' Cultural Council (FPCC)",
+      "category": "governance-data-sovereignty",
+      "jurisdiction": "BC",
+      "city": "Brentwood Bay",
+      "entry_type": [
+        "platform",
+        "funding-program"
+      ],
+      "url": "https://fpcc.ca/",
+      "related_urls": [
+        {
+          "label": "FPCC Overview",
+          "url": "https://fpcc.ca/about-us/overview/"
+        }
+      ],
+      "summary": "British Columbia Indigenous-led provincial Crown corporation delivering funding, training, research, and programs supporting First Nations languages, arts, and cultural heritage revitalization.",
+      "creators": [
+        "First Peoples' Cultural Council"
+      ],
+      "coverage": {
+        "scope": "provincial-territorial",
+        "area_notes": "British Columbia."
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "fpcc",
+        "bc",
+        "languages",
+        "arts",
+        "heritage",
+        "grants"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "HTTP 200 verified via urllib GET on both fpcc.ca and /about-us/overview/."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "col-indigenous-languages",
+        "added_date": "2026-12-28"
+      },
+      "collection": "canada-indigenous-languages",
+      "collection_name": "Indigenous Knowledge, Languages, Treaties & Archives",
+      "category_name": "Data Sovereignty, Policy & Knowledge Hubs",
+      "dimension": "indigenous-language-civic"
+    },
+    {
+      "id": "fpcc-language-map-bc",
+      "name": "First Peoples' Map of B.C.",
+      "category": "territories-treaties-maps",
+      "jurisdiction": "BC",
+      "entry_type": [
+        "web-app",
+        "language-resource"
+      ],
+      "url": "https://maps.fpcc.ca/",
+      "summary": "Interactive map produced by the First Peoples' Cultural Council displaying Indigenous language regions, communities, arts, and cultural heritage locations across British Columbia.",
+      "creators": [
+        "First Peoples' Cultural Council"
+      ],
+      "coverage": {
+        "scope": "provincial-territorial",
+        "area_notes": "British Columbia."
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "bc",
+        "languages",
+        "arts",
+        "heritage",
+        "interactive-map"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "HTTP 200 verified via urllib GET (title: First Peoples' Map of B.C.)."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "col-indigenous-languages",
+        "added_date": "2026-12-28"
+      },
+      "collection": "canada-indigenous-languages",
+      "collection_name": "Indigenous Knowledge, Languages, Treaties & Archives",
+      "city": "",
+      "category_name": "Territories, Treaties & Interactive Maps",
+      "dimension": "geospatial-maps"
+    },
+    {
+      "id": "newgraph-flooded-bc",
+      "name": "flooded — BC Floodplain & Valley Bottom Mapper",
+      "category": "simulations",
+      "entry_type": [
+        "source-code",
+        "tool-library",
+        "simulation"
+      ],
+      "url": "https://github.com/NewGraphEnvironment/flooded",
+      "repo_url": "https://github.com/NewGraphEnvironment/flooded",
+      "summary": "Open-source R package that delineates floodplains and valley bottoms from digital elevation models (such as 1 m LiDAR) and stream networks, isolating dykes, road grades, and fill across BC watersheds.",
+      "creators": [
+        "New Graph Environment"
+      ],
+      "last_updated": "2026-12-29",
+      "coverage": {
+        "scope": "bc-provincial",
+        "area_notes": "BC watersheds and stream networks."
+      },
+      "access": "free-open",
+      "status": "active",
+      "open_source": true,
+      "tech_stack": [
+        "R"
+      ],
+      "formats": [
+        "R Package"
+      ],
+      "key_metrics": "Pushed 2026-12-29; R language",
+      "tags": [
+        "floodplain",
+        "lidar",
+        "hydrology",
+        "r-package",
+        "bc"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "github-api",
+        "confidence": "high",
+        "notes": "Verified via GitHub API (R, pushed 2026-12-29)."
+      },
+      "provenance": {
+        "discovered_via": "github",
+        "added_by": "enrich-west-prairies",
+        "added_date": "2026-12-28"
+      },
+      "collection": "bc-vancouver-3d",
+      "collection_name": "BC & Vancouver 3D Index",
+      "jurisdiction": "BC",
+      "city": "Vancouver",
+      "category_name": "Simulations & Hazard Models",
+      "dimension": "environment-climate"
+    },
+    {
+      "id": "bc-ferries-gtfs",
+      "name": "GTFS for Major BC Ferries Routes",
+      "category": "transit-infrastructure",
+      "entry_type": [
+        "dataset",
+        "source-code"
+      ],
+      "url": "https://github.com/GTFSForBCFerries/gtfs",
+      "repo_url": "https://github.com/GTFSForBCFerries/gtfs",
+      "summary": "Community-maintained GTFS archive covering major BC Ferries routes that connect directly with TransLink and BC Transit bus corridors between Vancouver Island and the Lower Mainland.",
+      "creators": [
+        "GTFSForBCFerries Contributors"
+      ],
+      "last_updated": "2021-09-18",
+      "coverage": {
+        "scope": "bc-provincial",
+        "area_notes": "Major BC Ferries routes linking TransLink and BC Transit."
+      },
+      "access": "free-open",
+      "status": "static-snapshot",
+      "open_source": true,
+      "formats": [
+        "GTFS"
+      ],
+      "key_metrics": "3 GitHub stars; last pushed 2021-09-18",
+      "tags": [
+        "bc-ferries",
+        "gtfs",
+        "marine",
+        "transit"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "github-api",
+        "confidence": "high",
+        "notes": "Verified via GitHub API (3 stars, pushed 2021-09-18, no license declared)."
+      },
+      "provenance": {
+        "discovered_via": "github",
+        "added_by": "enrich-west-prairies",
+        "added_date": "2026-12-28"
+      },
+      "collection": "bc-vancouver-3d",
+      "collection_name": "BC & Vancouver 3D Index",
+      "jurisdiction": "BC",
+      "city": "Vancouver",
+      "category_name": "Transit & Corridor Infrastructure",
+      "dimension": "civic-transit"
+    },
+    {
+      "id": "hakai-data-catalogue",
+      "name": "Hakai Data Catalogue",
+      "category": "marine-polar-earth-science",
+      "jurisdiction": "BC",
+      "entry_type": [
+        "scientific-portal",
+        "dataset",
+        "open-data-portal"
+      ],
+      "url": "https://catalogue.hakai.org/",
+      "related_urls": [
+        {
+          "label": "Hakai Institute",
+          "url": "https://hakai.org/"
+        }
+      ],
+      "summary": "Open coastal science metadata and dataset catalogue published by the Hakai Institute covering British Columbia oceanography, watersheds, kelp forests, glacial hydrology, and geospatial monitoring.",
+      "creators": [
+        "Hakai Institute"
+      ],
+      "coverage": {
+        "scope": "regional"
+      },
+      "access": "free-open",
+      "status": "active",
+      "formats": [
+        "HTML",
+        "CSV",
+        "NetCDF"
+      ],
+      "tags": [
+        "bc",
+        "coastal-science",
+        "oceanography",
+        "watersheds",
+        "hakai"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "col-science-health",
+        "added_date": "2026-12-28"
+      },
+      "collection": "canada-open-science-health",
+      "collection_name": "Canadian Open Science, Health, Marine & Agricultural Data",
+      "city": "",
+      "category_name": "Marine, Polar & Earth-Observation Science",
+      "dimension": "science-health-education"
+    },
+    {
       "id": "funding-bc-inbc",
       "name": "InBC Investment Corp.",
       "category": "provincial-territorial-funding",
@@ -995,6 +2064,146 @@
       "dimension": "legal-registries-funding"
     },
     {
+      "id": "kpu-pressbooks-oer",
+      "name": "KPU Pressbooks OER Publishing Platform",
+      "category": "oer-open-textbooks",
+      "jurisdiction": "BC",
+      "entry_type": [
+        "open-textbook",
+        "platform"
+      ],
+      "url": "https://kpu.pressbooks.pub/",
+      "summary": "Kwantlen Polytechnic University Pressbooks catalogue hosting open textbooks, lab manuals, and ZTC (Zero Textbook Cost) course materials created and adapted by KPU faculty.",
+      "creators": [
+        "Kwantlen Polytechnic University"
+      ],
+      "coverage": {
+        "scope": "provincial-oer"
+      },
+      "access": "free-open",
+      "status": "active",
+      "tech_stack": [
+        "Pressbooks"
+      ],
+      "tags": [
+        "oer",
+        "open-textbooks",
+        "kpu",
+        "british-columbia",
+        "pressbooks"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "Verified HTTP 200 via direct urllib GET check."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "col-education-oer",
+        "added_date": "2026-12-28"
+      },
+      "collection": "canada-open-education",
+      "collection_name": "Canada Open Education, Publishing & Repositories",
+      "city": "",
+      "category_name": "Open Educational Resources & Open Textbooks",
+      "dimension": "science-health-education"
+    },
+    {
+      "id": "ktunaxa-language-resources",
+      "name": "Ktunaxa Nation Language Resources",
+      "category": "language-portals",
+      "jurisdiction": "BC",
+      "entry_type": [
+        "platform",
+        "language-resource",
+        "audio-media"
+      ],
+      "url": "https://ktunaxa.org/tkl/language-revitalization/language-resources/",
+      "summary": "Official Ktunaxa Nation Council portal sharing community-stewarded Ktunaxa language audio, picture books, pronunciation aids, and revitalization materials for this unique language isolate.",
+      "creators": [
+        "Ktunaxa Nation Council"
+      ],
+      "coverage": {
+        "scope": "provincial-territorial",
+        "area_notes": "Ktunaxa territory (ʔamakʔis Ktunaxa) in southeastern British Columbia."
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "ktunaxa",
+        "bc",
+        "language-isolate",
+        "audio",
+        "revitalization"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "HTTP 200 verified via urllib GET (redirect from /our-culture/language/ to /tkl/language-revitalization/language-resources/)."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "col-indigenous-languages",
+        "added_date": "2026-12-28"
+      },
+      "collection": "canada-indigenous-languages",
+      "collection_name": "Indigenous Knowledge, Languages, Treaties & Archives",
+      "city": "",
+      "category_name": "Community Language Revitalization Portals",
+      "dimension": "indigenous-language-civic"
+    },
+    {
+      "id": "learning-haida",
+      "name": "Learning Haida (X̱aad Kíl / X̱aayda Kíl)",
+      "category": "language-portals",
+      "jurisdiction": "BC",
+      "entry_type": [
+        "platform",
+        "language-resource"
+      ],
+      "url": "https://learninghaida.com/",
+      "related_urls": [
+        {
+          "label": "Council of the Haida Nation",
+          "url": "https://www.haidanation.ca/"
+        }
+      ],
+      "summary": "Educational portal supporting Haida language speakers, teachers, and learners with links to X̱aad Kíl and X̱aayda Kíl grammar references, dictionaries, audio resources, and community curriculum.",
+      "creators": [
+        "Learning Haida contributors"
+      ],
+      "coverage": {
+        "scope": "provincial-territorial",
+        "area_notes": "Haida Gwaii, British Columbia, and cross-border Haida dialect resources."
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "haida",
+        "xaad-kil",
+        "bc",
+        "language-learning"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "HTTP 200 verified via urllib GET (title: Welcome to Learning Haida)."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "col-indigenous-languages",
+        "added_date": "2026-12-28"
+      },
+      "collection": "canada-indigenous-languages",
+      "collection_name": "Indigenous Knowledge, Languages, Treaties & Archives",
+      "city": "",
+      "category_name": "Community Language Revitalization Portals",
+      "dimension": "indigenous-language-civic"
+    },
+    {
       "id": "lidarbc-open-portal",
       "name": "LidarBC Open LiDAR Data Portal",
       "category": "official-open-data",
@@ -1042,6 +2251,61 @@
       "jurisdiction": "BC",
       "city": "Vancouver",
       "category_name": "Official & Open Geospatial Data",
+      "dimension": "geospatial-maps"
+    },
+    {
+      "id": "stac-pointcloud-bc",
+      "name": "LidarBC STAC Point Cloud Catalogue",
+      "category": "lidar-photogrammetry",
+      "entry_type": [
+        "point-cloud",
+        "dataset",
+        "source-code"
+      ],
+      "url": "https://github.com/NewGraphEnvironment/stac_pointcloud_bc",
+      "repo_url": "https://github.com/NewGraphEnvironment/stac_pointcloud_bc",
+      "summary": "SpatioTemporal Asset Catalog (STAC) indexing British Columbia's LidarBC .laz point clouds with linked NRCan CanElevation COPC assets for spatial queries from QGIS, rstac, or pystac-client.",
+      "creators": [
+        "New Graph Environment"
+      ],
+      "last_updated": "2026-12-29",
+      "coverage": {
+        "scope": "bc-provincial",
+        "area_notes": "Province-wide LidarBC coverage."
+      },
+      "access": "free-open",
+      "status": "active",
+      "license": "MIT",
+      "open_source": true,
+      "formats": [
+        "STAC",
+        "LAZ",
+        "COPC"
+      ],
+      "key_metrics": "MIT license; pushed 2026-12-29",
+      "tags": [
+        "lidarbc",
+        "stac",
+        "point-cloud",
+        "copc",
+        "qgis"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "github-api",
+        "confidence": "high",
+        "notes": "Verified via GitHub API (MIT, pushed 2026-12-29)."
+      },
+      "provenance": {
+        "discovered_via": "github",
+        "added_by": "enrich-west-prairies",
+        "added_date": "2026-12-28"
+      },
+      "collection": "bc-vancouver-3d",
+      "collection_name": "BC & Vancouver 3D Index",
+      "jurisdiction": "BC",
+      "city": "Vancouver",
+      "category_name": "LiDAR Tooling, Point Clouds & Research",
       "dimension": "geospatial-maps"
     },
     {
@@ -1175,6 +2439,183 @@
       "dimension": "3d-spatial"
     },
     {
+      "id": "moa-ubc-museum-anthropology",
+      "name": "Museum of Anthropology at UBC (MOA)",
+      "category": "provincial-civic-museums",
+      "jurisdiction": "BC",
+      "city": "Vancouver",
+      "entry_type": [
+        "museum-archive",
+        "platform"
+      ],
+      "url": "https://moa.ubc.ca/",
+      "summary": "Renowned university museum of world arts and cultures in Vancouver featuring extensive Northwest Coast First Nations works, global ethnographic collections, and library archives.",
+      "creators": [
+        "University of British Columbia"
+      ],
+      "coverage": {
+        "scope": "provincial-regional"
+      },
+      "access": "free-open",
+      "status": "active",
+      "key_metrics": "Approximately 50,000 objects referenced in MOA online collection.",
+      "tags": [
+        "moa",
+        "ubc",
+        "anthropology",
+        "vancouver",
+        "museum"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "Verified HTTP 200 via direct GET check; title Home - Museum of Anthropology at UBC."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "col-culture-libraries",
+        "added_date": "2026-12-28"
+      },
+      "notes": "The standalone collection-online.moa.ubc.ca subdomain timed out during automated checks.",
+      "collection": "canada-culture-archives",
+      "collection_name": "Canadian Culture, Museums, Libraries & Open Media",
+      "category_name": "Provincial, Regional & Civic Museums",
+      "dimension": "arts-culture-media"
+    },
+    {
+      "id": "museum-of-vancouver",
+      "name": "Museum of Vancouver",
+      "category": "provincial-civic-museums",
+      "jurisdiction": "BC",
+      "city": "Vancouver",
+      "entry_type": [
+        "museum-archive",
+        "platform"
+      ],
+      "url": "https://museumofvancouver.ca/",
+      "summary": "Largest civic museum in Canada exploring Vancouver's social, urban, Indigenous, and natural history through exhibitions, community partnerships, and public collection access.",
+      "creators": [
+        "Museum of Vancouver"
+      ],
+      "coverage": {
+        "scope": "municipal-local"
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "mov",
+        "vancouver",
+        "civic-museum",
+        "history",
+        "british-columbia"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "Verified HTTP 200 via direct GET check; title MOV | Museum of Vancouver."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "col-culture-libraries",
+        "added_date": "2026-12-28"
+      },
+      "collection": "canada-culture-archives",
+      "collection_name": "Canadian Culture, Museums, Libraries & Open Media",
+      "category_name": "Provincial, Regional & Civic Museums",
+      "dimension": "arts-culture-media"
+    },
+    {
+      "id": "nanaimo-map-viewer",
+      "name": "NanaimoMap Interactive Web Map",
+      "category": "interactive-web-maps",
+      "city": "Nanaimo",
+      "entry_type": [
+        "web-app",
+        "civic-tool"
+      ],
+      "url": "https://www.nanaimo.ca/nanaimomap/",
+      "summary": "Browser-based municipal GIS viewer for Nanaimo, BC displaying lot lines, zoning bylaws, local infrastructure, parks, and orthophoto basemaps across the city.",
+      "creators": [
+        "City of Nanaimo"
+      ],
+      "coverage": {
+        "scope": "bc-provincial",
+        "area_notes": "City of Nanaimo."
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "nanaimo",
+        "vancouver-island",
+        "web-map",
+        "zoning"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "HTTP 200 verified at nanaimo.ca/nanaimomap/ ('NanaimoMap | City of Nanaimo')."
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "enrich-west-prairies",
+        "added_date": "2026-12-28"
+      },
+      "collection": "bc-vancouver-3d",
+      "collection_name": "BC & Vancouver 3D Index",
+      "jurisdiction": "BC",
+      "category_name": "Interactive 3D Web Maps & Viewers",
+      "dimension": "3d-spatial"
+    },
+    {
+      "id": "ocean-networks-canada",
+      "name": "Ocean Networks Canada (Oceans 3.0)",
+      "category": "digital-twins",
+      "city": "Victoria",
+      "entry_type": [
+        "scientific-portal",
+        "telemetry-feed",
+        "platform"
+      ],
+      "url": "https://www.oceannetworks.ca/",
+      "summary": "University of Victoria initiative operating cabled coastal ocean observatories and Oceans 3.0 marine telemetry across the Strait of Georgia, Juan de Fuca Strait, and BC Ferries sensor routes.",
+      "creators": [
+        "Ocean Networks Canada",
+        "University of Victoria"
+      ],
+      "coverage": {
+        "scope": "victoria-crd",
+        "area_notes": "Salish Sea, Strait of Georgia, and BC coastal waters."
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "oceanography",
+        "marine-telemetry",
+        "uvic",
+        "victoria",
+        "salish-sea"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "HTTP 200 verified ('Ocean Networks Canada')."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "enrich-west-prairies",
+        "added_date": "2026-12-28"
+      },
+      "collection": "bc-vancouver-3d",
+      "collection_name": "BC & Vancouver 3D Index",
+      "jurisdiction": "BC",
+      "category_name": "Digital Twins & Real-Time Platforms",
+      "dimension": "3d-spatial"
+    },
+    {
       "id": "legal-src-oipc-bc",
       "name": "OIPC British Columbia",
       "category": "courts-tribunals-legal-feeds",
@@ -1212,6 +2653,52 @@
       "city": "",
       "category_name": "Courts, Privacy Tribunals & Legal Feeds",
       "dimension": "legal-registries-funding"
+    },
+    {
+      "id": "prince-george-open-data",
+      "name": "Open Data Prince George",
+      "category": "official-open-data",
+      "city": "Prince George",
+      "entry_type": [
+        "open-data-portal",
+        "dataset"
+      ],
+      "url": "https://data-cityofpg.opendata.arcgis.com/",
+      "summary": "City of Prince George ArcGIS Hub open data portal sharing municipal GIS layers across planning, environment, transportation, utilities, and northern BC mapping resources.",
+      "creators": [
+        "City of Prince George"
+      ],
+      "coverage": {
+        "scope": "bc-provincial",
+        "area_notes": "City of Prince George and northern BC."
+      },
+      "access": "free-open",
+      "status": "active",
+      "tech_stack": [
+        "ArcGIS Hub"
+      ],
+      "tags": [
+        "prince-george",
+        "northern-bc",
+        "open-data",
+        "arcgis-hub"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "HTTP 200 verified ('Open Data Prince George')."
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "enrich-west-prairies",
+        "added_date": "2026-12-28"
+      },
+      "collection": "bc-vancouver-3d",
+      "collection_name": "BC & Vancouver 3D Index",
+      "jurisdiction": "BC",
+      "category_name": "Official & Open Geospatial Data",
+      "dimension": "geospatial-maps"
     },
     {
       "id": "open-data-surrey",
@@ -1296,6 +2783,53 @@
       "jurisdiction": "BC",
       "category_name": "Official & Open Geospatial Data",
       "dimension": "geospatial-maps"
+    },
+    {
+      "id": "opentextbc-open-textbooks",
+      "name": "OpenTextBC Open Publishing",
+      "category": "oer-open-textbooks",
+      "jurisdiction": "BC",
+      "entry_type": [
+        "open-textbook",
+        "platform"
+      ],
+      "url": "https://opentextbc.ca/",
+      "summary": "BCcampus open textbook publishing platform hosting downloadable and adaptable textbooks created and revised by British Columbia post-secondary faculty.",
+      "creators": [
+        "BCcampus"
+      ],
+      "coverage": {
+        "scope": "provincial-oer"
+      },
+      "access": "free-open",
+      "status": "active",
+      "license": "Creative Commons (varies by book)",
+      "tech_stack": [
+        "Pressbooks"
+      ],
+      "tags": [
+        "oer",
+        "open-textbooks",
+        "pressbooks",
+        "british-columbia",
+        "opentextbc"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "Verified HTTP 200 HTML (title: BCcampus Open Publishing) via curl.exe; Python urllib received HTTP 403."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "col-education-oer",
+        "added_date": "2026-12-28"
+      },
+      "collection": "canada-open-education",
+      "collection_name": "Canada Open Education, Publishing & Repositories",
+      "city": "",
+      "category_name": "Open Educational Resources & Open Textbooks",
+      "dimension": "science-health-education"
     },
     {
       "id": "funding-fed-pacifican",
@@ -1391,6 +2925,190 @@
       "dimension": "geospatial-maps"
     },
     {
+      "id": "reciprocal-research-network",
+      "name": "Reciprocal Research Network (RRN)",
+      "category": "archives-museums-reconciliation",
+      "jurisdiction": "BC",
+      "city": "Vancouver",
+      "entry_type": [
+        "platform",
+        "museum-archive",
+        "archive"
+      ],
+      "url": "https://www.rrncommunity.org/",
+      "summary": "Collaborative research platform co-developed by First Nations communities and the UBC Museum of Anthropology enabling shared study and attribution of Northwest Coast and global Indigenous heritage collections.",
+      "creators": [
+        "Musqueam Indian Band",
+        "Stó:lō Nation",
+        "U'mista Cultural Society",
+        "UBC Museum of Anthropology"
+      ],
+      "coverage": {
+        "scope": "global-with-canada",
+        "area_notes": "Co-developed in British Columbia with participating museums worldwide."
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "heritage",
+        "collections",
+        "bc",
+        "collaborative-research",
+        "museums"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "HTTP 200 verified via urllib GET (title: RRN)."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "col-indigenous-languages",
+        "added_date": "2026-12-28"
+      },
+      "collection": "canada-indigenous-languages",
+      "collection_name": "Indigenous Knowledge, Languages, Treaties & Archives",
+      "category_name": "Archives, Virtual Museums & Reconciliation",
+      "dimension": "heritage-archives"
+    },
+    {
+      "id": "richmond-interactive-map",
+      "name": "Richmond Interactive Map (RIM)",
+      "category": "interactive-web-maps",
+      "city": "Richmond",
+      "entry_type": [
+        "web-app",
+        "civic-tool"
+      ],
+      "url": "https://maps.richmond.ca/rim/",
+      "summary": "Official City of Richmond interactive GIS web map covering property lines, zoning bylaws, Official Community Plan land uses, municipal utilities, and environmentally sensitive areas.",
+      "creators": [
+        "City of Richmond"
+      ],
+      "coverage": {
+        "scope": "metro-vancouver",
+        "area_notes": "City of Richmond and Lulu Island."
+      },
+      "access": "free-open",
+      "status": "active",
+      "tech_stack": [
+        "ArcGIS Web App"
+      ],
+      "tags": [
+        "richmond",
+        "gis",
+        "web-map",
+        "zoning",
+        "ocp"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "HTTP 200 verified at maps.richmond.ca/rim/ (ArcGIS Web Application)."
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "enrich-west-prairies",
+        "added_date": "2026-12-28"
+      },
+      "collection": "bc-vancouver-3d",
+      "collection_name": "BC & Vancouver 3D Index",
+      "jurisdiction": "BC",
+      "category_name": "Interactive 3D Web Maps & Viewers",
+      "dimension": "3d-spatial"
+    },
+    {
+      "id": "royal-bc-museum",
+      "name": "Royal BC Museum",
+      "category": "provincial-civic-museums",
+      "jurisdiction": "BC",
+      "city": "Victoria",
+      "entry_type": [
+        "museum-archive",
+        "platform"
+      ],
+      "url": "https://rbcm.ca/",
+      "summary": "Provincial museum and archives of British Columbia in Victoria stewarding natural history, human history, and documentary heritage collections documenting BC's peoples and ecosystems.",
+      "creators": [
+        "Royal BC Museum"
+      ],
+      "coverage": {
+        "scope": "provincial-regional"
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "rbcm",
+        "museum",
+        "british-columbia",
+        "victoria",
+        "archives"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "Verified HTTP 200 via direct GET check (redirect from royalbcmuseum.bc.ca); title Royal BC Museum."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "col-culture-libraries",
+        "added_date": "2026-12-28"
+      },
+      "notes": "The separate collections subdomain displays an automated browser-verification check.",
+      "collection": "canada-culture-archives",
+      "collection_name": "Canadian Culture, Museums, Libraries & Open Media",
+      "category_name": "Provincial, Regional & Civic Museums",
+      "dimension": "arts-culture-media"
+    },
+    {
+      "id": "royal-bc-museum-archives",
+      "name": "Royal BC Museum & BC Archives Collections",
+      "category": "historical-heritage",
+      "city": "Victoria",
+      "entry_type": [
+        "museum-archive",
+        "archive"
+      ],
+      "url": "https://collections.royalbcmuseum.bc.ca/",
+      "summary": "Digital collections portal of the Royal BC Museum and BC Archives indexing historic photographs, cartographic maps, textual records, and natural/human history artifacts from across British Columbia.",
+      "creators": [
+        "Royal BC Museum",
+        "BC Archives"
+      ],
+      "coverage": {
+        "scope": "victoria-crd",
+        "area_notes": "Province-wide heritage holdings curated in Victoria, BC."
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "victoria",
+        "museum",
+        "bc-archives",
+        "heritage",
+        "maps"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "search-snippet",
+        "confidence": "medium",
+        "notes": "HTTP 200 returned browser-verification challenge; metadata confirmed via search results."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "enrich-west-prairies",
+        "added_date": "2026-12-28"
+      },
+      "collection": "bc-vancouver-3d",
+      "collection_name": "BC & Vancouver 3D Index",
+      "jurisdiction": "BC",
+      "category_name": "Historical & Heritage 3D Projects",
+      "dimension": "heritage-archives"
+    },
+    {
       "id": "sfu-spatial-interface-research-lab",
       "name": "SFU Spatial Interface Research Lab (SirLab)",
       "category": "lidar-photogrammetry",
@@ -1474,6 +3192,50 @@
       "city": "Vancouver",
       "category_name": "Downloadable 3D Assets & Printable Models",
       "dimension": "3d-spatial"
+    },
+    {
+      "id": "summit-sfu",
+      "name": "Summit Research Repository (Simon Fraser University)",
+      "category": "institutional-repositories",
+      "jurisdiction": "BC",
+      "city": "Burnaby",
+      "entry_type": [
+        "archive",
+        "platform",
+        "research-paper"
+      ],
+      "url": "https://summit.sfu.ca/",
+      "summary": "Simon Fraser University open-access digital repository preserving theses, dissertations, faculty scholarship, and open research outputs from SFU.",
+      "creators": [
+        "Simon Fraser University Library"
+      ],
+      "coverage": {
+        "scope": "university-repository"
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "repository",
+        "open-access",
+        "sfu",
+        "british-columbia",
+        "theses"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "Verified HTTP 200 via direct urllib GET check."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "col-education-oer",
+        "added_date": "2026-12-28"
+      },
+      "collection": "canada-open-education",
+      "collection_name": "Canada Open Education, Publishing & Repositories",
+      "category_name": "Canadian University Institutional Repositories",
+      "dimension": "science-health-education"
     },
     {
       "id": "transittrack-skytrain",
@@ -1680,6 +3442,96 @@
       "dimension": "civic-transit"
     },
     {
+      "id": "triumf-particle-accelerator",
+      "name": "TRIUMF (Canada's Particle Accelerator Centre)",
+      "category": "physics-research-computing",
+      "jurisdiction": "BC",
+      "entry_type": [
+        "scientific-portal",
+        "platform"
+      ],
+      "url": "https://triumf.ca/",
+      "summary": "Canada's national particle accelerator centre in Vancouver conducting nuclear, particle, accelerator, and life-sciences research with open publications, detector initiatives, and public science programs.",
+      "creators": [
+        "TRIUMF"
+      ],
+      "coverage": {
+        "scope": "canada-wide"
+      },
+      "access": "free-open",
+      "status": "active",
+      "formats": [
+        "HTML",
+        "PDF"
+      ],
+      "tags": [
+        "physics",
+        "accelerator",
+        "nuclear",
+        "bc",
+        "canada"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "academic",
+        "added_by": "col-science-health",
+        "added_date": "2026-12-28"
+      },
+      "collection": "canada-open-science-health",
+      "collection_name": "Canadian Open Science, Health, Marine & Agricultural Data",
+      "city": "",
+      "category_name": "National Labs, Research Computing & Repositories",
+      "dimension": "science-health-education"
+    },
+    {
+      "id": "umista-kwakwala",
+      "name": "U'mista Cultural Society Kwak̓wala Portal",
+      "category": "language-portals",
+      "jurisdiction": "BC",
+      "city": "Alert Bay",
+      "entry_type": [
+        "platform",
+        "language-resource",
+        "audio-media"
+      ],
+      "url": "https://www.umistakwakwala.ca/",
+      "summary": "Online Kwak̓wala language learning and cultural heritage portal maintained by the U'mista Cultural Society in Alert Bay supporting learners of Kwakwa̱ka̱'wakw language and traditions.",
+      "creators": [
+        "U'mista Cultural Society"
+      ],
+      "coverage": {
+        "scope": "provincial-territorial",
+        "area_notes": "Alert Bay / northern Vancouver Island and adjacent mainland, British Columbia."
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "kwakwala",
+        "kwakwakawakw",
+        "bc",
+        "language-learning"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "HTTP 200 verified via curl.exe and urllib GET (title: Home | umistakwakwala U'mista Cultural Society Kwak̓wala)."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "col-indigenous-languages",
+        "added_date": "2026-12-28"
+      },
+      "collection": "canada-indigenous-languages",
+      "collection_name": "Indigenous Knowledge, Languages, Treaties & Archives",
+      "category_name": "Community Language Revitalization Portals",
+      "dimension": "indigenous-language-civic"
+    },
+    {
       "id": "ubc-geospatial-opendata",
       "name": "UBC Geospatial Open Data",
       "category": "official-open-data",
@@ -1723,6 +3575,53 @@
       "city": "Vancouver",
       "category_name": "Official & Open Geospatial Data",
       "dimension": "geospatial-maps"
+    },
+    {
+      "id": "uvicspace-uvic",
+      "name": "UVicSpace (University of Victoria)",
+      "category": "institutional-repositories",
+      "jurisdiction": "BC",
+      "city": "Victoria",
+      "entry_type": [
+        "archive",
+        "platform",
+        "research-paper"
+      ],
+      "url": "https://dspace.library.uvic.ca/",
+      "summary": "University of Victoria open-access digital repository preserving theses, dissertations, faculty publications, and scholarly outputs.",
+      "creators": [
+        "University of Victoria Libraries"
+      ],
+      "coverage": {
+        "scope": "university-repository"
+      },
+      "access": "free-open",
+      "status": "active",
+      "tech_stack": [
+        "DSpace"
+      ],
+      "tags": [
+        "repository",
+        "open-access",
+        "uvic",
+        "british-columbia",
+        "theses"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "search-snippet",
+        "confidence": "medium",
+        "notes": "Automated urllib and curl.exe checks received HTTP 403 WAF response. Confirmed active via search snippets."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "col-education-oer",
+        "added_date": "2026-12-28"
+      },
+      "collection": "canada-open-education",
+      "collection_name": "Canada Open Education, Publishing & Repositories",
+      "category_name": "Canadian University Institutional Repositories",
+      "dimension": "science-health-education"
     },
     {
       "id": "vancouver-3d-explorer",
@@ -1863,6 +3762,53 @@
       "jurisdiction": "BC",
       "city": "Vancouver",
       "category_name": "LiDAR Tooling, Point Clouds & Research",
+      "dimension": "geospatial-maps"
+    },
+    {
+      "id": "whistler-rmow-open-data",
+      "name": "Whistler (RMOW) Open Data Portal",
+      "category": "official-open-data",
+      "city": "Whistler",
+      "entry_type": [
+        "open-data-portal",
+        "dataset"
+      ],
+      "url": "https://portal-rmow.opendata.arcgis.com/",
+      "summary": "ArcGIS Hub open data portal for the Resort Municipality of Whistler providing public spatial layers covering municipal boundaries, Valley Trail routes, planning areas, and community assets.",
+      "creators": [
+        "Resort Municipality of Whistler"
+      ],
+      "coverage": {
+        "scope": "bc-provincial",
+        "area_notes": "Whistler and Sea-to-Sky corridor."
+      },
+      "access": "free-open",
+      "status": "active",
+      "tech_stack": [
+        "ArcGIS Hub"
+      ],
+      "tags": [
+        "whistler",
+        "sea-to-sky",
+        "open-data",
+        "arcgis-hub",
+        "trails"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "HTTP 200 verified ('RMOW Open Data Portal')."
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "enrich-west-prairies",
+        "added_date": "2026-12-28"
+      },
+      "collection": "bc-vancouver-3d",
+      "collection_name": "BC & Vancouver 3D Index",
+      "jurisdiction": "BC",
+      "category_name": "Official & Open Geospatial Data",
       "dimension": "geospatial-maps"
     }
   ]

@@ -9,12 +9,12 @@
     "col": 4
   },
   "counts": {
-    "collections": 3,
-    "entries": 28,
-    "free_open": 27,
+    "collections": 7,
+    "entries": 46,
+    "free_open": 44,
     "open_source": 3,
-    "high_confidence": 28,
-    "active_dimensions": 7
+    "high_confidence": 46,
+    "active_dimensions": 9
   },
   "collections": [
     {
@@ -22,18 +22,20 @@
       "name": "Manitoba & Winnipeg 3D, Geospatial & Heritage Index",
       "name_fr": "Index 3D, géospatial et patrimonial du Manitoba et de Winnipeg",
       "city": "Winnipeg",
-      "entry_count": 25,
+      "entry_count": 37,
       "api_url": "https://deep.eyeeh.ca/v1/collections/manitoba-winnipeg-3d.json"
     }
   ],
   "active_dimensions": [
     "3d-spatial",
+    "arts-culture-media",
     "civic-transit",
     "culture-community",
     "environment-climate",
     "geospatial-maps",
     "heritage-archives",
-    "legal-registries-funding"
+    "legal-registries-funding",
+    "science-health-education"
   ],
   "entries": [
     {
@@ -130,6 +132,135 @@
       "dimension": "heritage-archives"
     },
     {
+      "id": "assiniboine-park-conservancy",
+      "name": "Assiniboine Park Conservancy",
+      "category": "culture-community-media",
+      "city": "Winnipeg",
+      "entry_type": [
+        "platform"
+      ],
+      "url": "https://www.assiniboinepark.ca/",
+      "summary": "Official portal for Assiniboine Park along the Assiniboine River in Winnipeg providing interactive park maps, ecological gardens, conservatory programs, and civic recreation info.",
+      "creators": [
+        "Assiniboine Park Conservancy"
+      ],
+      "coverage": {
+        "scope": "winnipeg-city",
+        "area_notes": "Assiniboine Park along the Assiniboine River, Winnipeg."
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "winnipeg",
+        "assiniboine",
+        "parks",
+        "maps"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "HTTP 200 verified ('Assiniboine Park Conservancy')."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "enrich-west-prairies",
+        "added_date": "2026-12-28"
+      },
+      "collection": "manitoba-winnipeg-3d",
+      "collection_name": "Manitoba & Winnipeg 3D, Geospatial & Heritage Index",
+      "jurisdiction": "MB",
+      "category_name": "Civic Media, Museums & Community Projects",
+      "dimension": "culture-community"
+    },
+    {
+      "id": "canadian-museum-human-rights",
+      "name": "Canadian Museum for Human Rights",
+      "category": "culture-community-media",
+      "city": "Winnipeg",
+      "entry_type": [
+        "museum-archive",
+        "platform"
+      ],
+      "url": "https://humanrights.ca/",
+      "summary": "National museum located at The Forks in Winnipeg presenting digital stories, exhibitions, architectural heritage, and public human-rights educational collections across Canada.",
+      "creators": [
+        "Canadian Museum for Human Rights"
+      ],
+      "coverage": {
+        "scope": "winnipeg-city",
+        "area_notes": "Downtown Winnipeg at The Forks."
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "winnipeg",
+        "museum",
+        "human-rights",
+        "architecture"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "HTTP 200 verified ('Canadian Museum for Human Rights')."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "enrich-west-prairies",
+        "added_date": "2026-12-28"
+      },
+      "collection": "manitoba-winnipeg-3d",
+      "collection_name": "Manitoba & Winnipeg 3D, Geospatial & Heritage Index",
+      "jurisdiction": "MB",
+      "category_name": "Civic Media, Museums & Community Projects",
+      "dimension": "culture-community"
+    },
+    {
+      "id": "cmhr-human-rights-stories",
+      "name": "Canadian Museum for Human Rights — Stories",
+      "category": "national-museums-galleries",
+      "jurisdiction": "MB",
+      "city": "Winnipeg",
+      "entry_type": [
+        "museum-archive",
+        "archive",
+        "platform"
+      ],
+      "url": "https://humanrights.ca/stories",
+      "summary": "Public digital archive of contemporary and historic human rights narratives, museum object features, and testimonies from Canada and around the world.",
+      "creators": [
+        "Canadian Museum for Human Rights"
+      ],
+      "coverage": {
+        "scope": "pan-canadian"
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "human-rights",
+        "museum",
+        "winnipeg",
+        "stories",
+        "canada"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "Verified HTTP 200 via direct GET check; title Stories | CMHR."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "col-culture-libraries",
+        "added_date": "2026-12-28"
+      },
+      "collection": "canada-culture-archives",
+      "collection_name": "Canadian Culture, Museums, Libraries & Open Media",
+      "category_name": "National Museums, Galleries & Performing Arts",
+      "dimension": "arts-culture-media"
+    },
+    {
       "id": "canwin-datahub-umanitoba",
       "name": "CanWIN Data Hub (University of Manitoba)",
       "category": "flood-hydrology-climate",
@@ -170,6 +301,50 @@
       "collection_name": "Manitoba & Winnipeg 3D, Geospatial & Heritage Index",
       "jurisdiction": "MB",
       "city": "Winnipeg",
+      "category_name": "Red River Flood, Hydrology & Climate",
+      "dimension": "environment-climate"
+    },
+    {
+      "id": "churchill-northern-studies-centre",
+      "name": "Churchill Northern Studies Centre",
+      "category": "flood-hydrology-climate",
+      "city": "Churchill",
+      "entry_type": [
+        "scientific-portal",
+        "platform"
+      ],
+      "url": "https://churchillscience.ca/",
+      "summary": "Independent northern research and education centre near Churchill, Manitoba supporting subarctic climate, ecology, permafrost, and Hudson Bay coastal environmental monitoring.",
+      "creators": [
+        "Churchill Northern Studies Centre"
+      ],
+      "coverage": {
+        "scope": "manitoba-provincial",
+        "area_notes": "Churchill and western Hudson Bay subarctic region."
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "churchill",
+        "subarctic",
+        "climate",
+        "hudson-bay",
+        "research"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "HTTP 200 verified ('Home - Churchill Northern Studies Centre')."
+      },
+      "provenance": {
+        "discovered_via": "academic",
+        "added_by": "enrich-west-prairies",
+        "added_date": "2026-12-28"
+      },
+      "collection": "manitoba-winnipeg-3d",
+      "collection_name": "Manitoba & Winnipeg 3D, Geospatial & Heritage Index",
+      "jurisdiction": "MB",
       "category_name": "Red River Flood, Hydrology & Climate",
       "dimension": "environment-climate"
     },
@@ -539,6 +714,107 @@
       "dimension": "environment-climate"
     },
     {
+      "id": "lower-fort-garry-nhs",
+      "name": "Lower Fort Garry National Historic Site",
+      "category": "heritage-archives",
+      "city": "Selkirk",
+      "entry_type": [
+        "museum-archive",
+        "archive"
+      ],
+      "url": "https://parks.canada.ca/lhn-nhs/mb/fortgarry",
+      "summary": "Official Parks Canada site for Lower Fort Garry along the Red River north of Winnipeg, preserving historic stone fur-trade architecture and Treaty 1 heritage resources.",
+      "creators": [
+        "Parks Canada"
+      ],
+      "coverage": {
+        "scope": "red-river-valley",
+        "area_notes": "Red River corridor near Selkirk, Manitoba."
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "red-river",
+        "heritage",
+        "parks-canada",
+        "manitoba"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "HTTP 200 verified ('Lower Fort Garry National Historic Site')."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "enrich-west-prairies",
+        "added_date": "2026-12-28"
+      },
+      "collection": "manitoba-winnipeg-3d",
+      "collection_name": "Manitoba & Winnipeg 3D, Geospatial & Heritage Index",
+      "jurisdiction": "MB",
+      "category_name": "Historical Sites & Open Archives",
+      "dimension": "heritage-archives"
+    },
+    {
+      "id": "manitoba-511",
+      "name": "Manitoba 511 & Developer API",
+      "category": "road-511-active-mobility",
+      "jurisdiction": "MB",
+      "entry_type": [
+        "platform",
+        "web-app",
+        "telemetry-feed"
+      ],
+      "url": "https://www.manitoba511.ca/",
+      "related_urls": [
+        {
+          "label": "Manitoba 511 API Documentation",
+          "url": "https://www.manitoba511.ca/developers/doc"
+        }
+      ],
+      "summary": "Official Manitoba traveler information portal and developer REST API providing road conditions, traffic events, cameras, advisories, winter roads, and plow-tracking data under the OpenMB licence.",
+      "creators": [
+        "Government of Manitoba"
+      ],
+      "coverage": {
+        "scope": "provincial-territorial",
+        "area_notes": "Manitoba highways and winter roads"
+      },
+      "access": "free-account",
+      "status": "active",
+      "license": "OpenMB Information and Data Use Licence",
+      "formats": [
+        "JSON",
+        "XML",
+        "REST API",
+        "Interactive Map"
+      ],
+      "tags": [
+        "511",
+        "manitoba",
+        "highways",
+        "api",
+        "winter-roads"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "Both portal and API documentation URLs returned HTTP 200 OK."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "col-transit",
+        "added_date": "2026-12-28"
+      },
+      "collection": "canada-transit-mobility",
+      "collection_name": "Canadian Transit, Aviation, Marine, Rail & 511 Mobility",
+      "city": "",
+      "category_name": "511 Road Conditions, Safety & Active Mobility",
+      "dimension": "civic-transit"
+    },
+    {
       "id": "corp-reg-mb-co",
       "name": "Manitoba Companies Office",
       "category": "corporate-business-registries",
@@ -618,6 +894,58 @@
       "city": "Winnipeg",
       "category_name": "Red River Flood, Hydrology & Climate",
       "dimension": "environment-climate"
+    },
+    {
+      "id": "manitoba-geological-survey",
+      "name": "Manitoba Geoscience & Geological Survey Portal",
+      "category": "official-open-data",
+      "entry_type": [
+        "scientific-portal",
+        "dataset",
+        "open-data-portal"
+      ],
+      "url": "https://www.gov.mb.ca/iem/geo/",
+      "related_urls": [
+        {
+          "label": "Manitoba GIS User Group",
+          "url": "https://www.mgug.ca/"
+        }
+      ],
+      "summary": "Provincial geoscience portal publishing geological maps, mineral assessment databases, Precambrian Shield and Williston Basin studies, and GIS spatial layers for Manitoba.",
+      "creators": [
+        "Manitoba Geological Survey",
+        "Government of Manitoba"
+      ],
+      "coverage": {
+        "scope": "manitoba-provincial",
+        "area_notes": "Province-wide Manitoba geoscience coverage."
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "manitoba",
+        "geology",
+        "gis",
+        "open-data",
+        "maps"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "HTTP 200 verified for gov.mb.ca/iem/geo/ and mgug.ca."
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "enrich-west-prairies",
+        "added_date": "2026-12-28"
+      },
+      "collection": "manitoba-winnipeg-3d",
+      "collection_name": "Manitoba & Winnipeg 3D, Geospatial & Heritage Index",
+      "jurisdiction": "MB",
+      "city": "Winnipeg",
+      "category_name": "Official & Municipal Open Geospatial Data",
+      "dimension": "geospatial-maps"
     },
     {
       "id": "mhs-historic-sites-map",
@@ -707,6 +1035,50 @@
       "dimension": "geospatial-maps"
     },
     {
+      "id": "manitoba-parks",
+      "name": "Manitoba Parks & Protected Spaces Portal",
+      "category": "flood-hydrology-climate",
+      "entry_type": [
+        "platform",
+        "archive"
+      ],
+      "url": "https://www.gov.mb.ca/sd/parks/",
+      "summary": "Official Government of Manitoba portal for provincial parks, ecological reserves, park maps, watershed conservation notices, and backcountry trail resources across the province.",
+      "creators": [
+        "Government of Manitoba",
+        "Manitoba Parks"
+      ],
+      "coverage": {
+        "scope": "manitoba-provincial",
+        "area_notes": "Province-wide Manitoba provincial park system."
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "manitoba-parks",
+        "protected-areas",
+        "conservation",
+        "maps"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "HTTP 200 verified ('Manitoba Parks | Parks and Protected Spaces')."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "enrich-west-prairies",
+        "added_date": "2026-12-28"
+      },
+      "collection": "manitoba-winnipeg-3d",
+      "collection_name": "Manitoba & Winnipeg 3D, Geospatial & Heritage Index",
+      "jurisdiction": "MB",
+      "city": "Winnipeg",
+      "category_name": "Red River Flood, Hydrology & Climate",
+      "dimension": "environment-climate"
+    },
+    {
       "id": "funding-mb-tax-rd",
       "name": "Manitoba R&D Tax Credit & Small Business Venture Capital Credit",
       "category": "provincial-territorial-funding",
@@ -746,6 +1118,142 @@
       "city": "",
       "category_name": "Provincial & Territorial Programs & Credits",
       "dimension": "legal-registries-funding"
+    },
+    {
+      "id": "red-river-floodway-water-mgmt",
+      "name": "Manitoba Water Management Plans & Flood Control",
+      "category": "flood-hydrology-climate",
+      "entry_type": [
+        "platform",
+        "document"
+      ],
+      "url": "https://www.gov.mb.ca/mti/wms/",
+      "summary": "Provincial water management and infrastructure portal documenting Red River Floodway operations, Assiniboine River diversions, flood mitigation plans, and drainage basin governance.",
+      "creators": [
+        "Government of Manitoba"
+      ],
+      "coverage": {
+        "scope": "red-river-valley",
+        "area_notes": "Red River Valley and Assiniboine flood-control basin."
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "red-river-floodway",
+        "hydrology",
+        "flood-control",
+        "manitoba"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "HTTP 200 verified ('Water Management Plans & Submissions')."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "enrich-west-prairies",
+        "added_date": "2026-12-28"
+      },
+      "collection": "manitoba-winnipeg-3d",
+      "collection_name": "Manitoba & Winnipeg 3D, Geospatial & Heritage Index",
+      "jurisdiction": "MB",
+      "city": "Winnipeg",
+      "category_name": "Red River Flood, Hydrology & Climate",
+      "dimension": "environment-climate"
+    },
+    {
+      "id": "mspace-umanitoba",
+      "name": "MSpace (University of Manitoba)",
+      "category": "institutional-repositories",
+      "jurisdiction": "MB",
+      "city": "Winnipeg",
+      "entry_type": [
+        "archive",
+        "platform",
+        "research-paper"
+      ],
+      "url": "https://mspace.lib.umanitoba.ca/",
+      "summary": "University of Manitoba open-access institutional repository collecting graduate theses, dissertations, faculty scholarship, and Manitoba research publications.",
+      "creators": [
+        "University of Manitoba Libraries"
+      ],
+      "coverage": {
+        "scope": "university-repository"
+      },
+      "access": "free-open",
+      "status": "active",
+      "tech_stack": [
+        "DSpace"
+      ],
+      "tags": [
+        "repository",
+        "open-access",
+        "umanitoba",
+        "manitoba",
+        "theses"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "Verified HTTP 200 via direct urllib GET check."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "col-education-oer",
+        "added_date": "2026-12-28"
+      },
+      "collection": "canada-open-education",
+      "collection_name": "Canada Open Education, Publishing & Repositories",
+      "category_name": "Canadian University Institutional Repositories",
+      "dimension": "science-health-education"
+    },
+    {
+      "id": "campus-manitoba-opened-pressbooks",
+      "name": "OpenEd Manitoba PressbooksEDU Network",
+      "category": "oer-open-textbooks",
+      "jurisdiction": "MB",
+      "entry_type": [
+        "open-textbook",
+        "platform"
+      ],
+      "url": "https://pressbooks.openedmb.ca/",
+      "summary": "Campus Manitoba PressbooksEDU network hosting open educational resources, textbooks, and course guides adapted and created by Manitoba post-secondary institutions.",
+      "creators": [
+        "Campus Manitoba"
+      ],
+      "coverage": {
+        "scope": "provincial-oer"
+      },
+      "access": "free-open",
+      "status": "active",
+      "tech_stack": [
+        "Pressbooks"
+      ],
+      "tags": [
+        "oer",
+        "open-textbooks",
+        "manitoba",
+        "campus-manitoba",
+        "pressbooks"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "Verified HTTP 200 via direct urllib GET check. Note: bare openedmb.ca apex did not resolve in DNS."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "col-education-oer",
+        "added_date": "2026-12-28"
+      },
+      "collection": "canada-open-education",
+      "collection_name": "Canada Open Education, Publishing & Repositories",
+      "city": "",
+      "category_name": "Open Educational Resources & Open Textbooks",
+      "dimension": "science-health-education"
     },
     {
       "id": "prairie-climate-centre",
@@ -881,6 +1389,135 @@
       "dimension": "legal-registries-funding"
     },
     {
+      "id": "riding-mountain-national-park",
+      "name": "Riding Mountain National Park — Parks Canada Portal",
+      "category": "flood-hydrology-climate",
+      "entry_type": [
+        "platform",
+        "archive"
+      ],
+      "url": "https://parks.canada.ca/pn-np/mb/riding",
+      "summary": "Official Parks Canada portal for Riding Mountain National Park documenting Manitoba Escarpment ecology, watershed protection, trail systems, and cultural heritage in western Manitoba.",
+      "creators": [
+        "Parks Canada"
+      ],
+      "coverage": {
+        "scope": "manitoba-provincial",
+        "area_notes": "Western Manitoba escarpment near Wasagaming."
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "manitoba",
+        "parks-canada",
+        "riding-mountain",
+        "conservation"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "HTTP 200 verified ('Riding Mountain National Park')."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "enrich-west-prairies",
+        "added_date": "2026-12-28"
+      },
+      "collection": "manitoba-winnipeg-3d",
+      "collection_name": "Manitoba & Winnipeg 3D, Geospatial & Heritage Index",
+      "jurisdiction": "MB",
+      "city": "Winnipeg",
+      "category_name": "Red River Flood, Hydrology & Climate",
+      "dimension": "environment-climate"
+    },
+    {
+      "id": "sketchfab-winnipeg-tag",
+      "name": "Sketchfab — Winnipeg 3D Models Tag",
+      "category": "3d-models-lidar",
+      "city": "Winnipeg",
+      "entry_type": [
+        "mesh-model",
+        "platform"
+      ],
+      "url": "https://sketchfab.com/tags/winnipeg",
+      "summary": "Public Sketchfab tag directory aggregating community-uploaded 3D scans, city blocks, bridges, and architectural mesh models depicting Winnipeg landmarks and streetscapes.",
+      "creators": [
+        "Sketchfab Community"
+      ],
+      "coverage": {
+        "scope": "winnipeg-city",
+        "area_notes": "Winnipeg landmarks and urban streetscapes."
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "winnipeg",
+        "3d-models",
+        "sketchfab",
+        "photogrammetry"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "HTTP 200 verified ('Winnipeg 3D models - Sketchfab')."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "enrich-west-prairies",
+        "added_date": "2026-12-28"
+      },
+      "collection": "manitoba-winnipeg-3d",
+      "collection_name": "Manitoba & Winnipeg 3D, Geospatial & Heritage Index",
+      "jurisdiction": "MB",
+      "category_name": "3D City Models, Point Clouds & Canopy",
+      "dimension": "3d-spatial"
+    },
+    {
+      "id": "the-forks-winnipeg",
+      "name": "The Forks National & Historic Site Hub",
+      "category": "culture-community-media",
+      "city": "Winnipeg",
+      "entry_type": [
+        "platform"
+      ],
+      "url": "https://www.theforks.com/",
+      "summary": "Official portal for The Forks at the confluence of the Red and Assiniboine rivers in downtown Winnipeg, documenting river trail conditions, heritage grounds, and public civic space.",
+      "creators": [
+        "The Forks North Portage Partnership"
+      ],
+      "coverage": {
+        "scope": "winnipeg-city",
+        "area_notes": "Red and Assiniboine river confluence, downtown Winnipeg."
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "winnipeg",
+        "the-forks",
+        "red-river",
+        "assiniboine",
+        "heritage"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "HTTP 200 verified ('Home Page | The Forks')."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "enrich-west-prairies",
+        "added_date": "2026-12-28"
+      },
+      "collection": "manitoba-winnipeg-3d",
+      "collection_name": "Manitoba & Winnipeg 3D, Geospatial & Heritage Index",
+      "jurisdiction": "MB",
+      "category_name": "Civic Media, Museums & Community Projects",
+      "dimension": "culture-community"
+    },
+    {
       "id": "manitoba-museum",
       "name": "The Manitoba Museum",
       "category": "culture-community-media",
@@ -921,6 +1558,187 @@
       "city": "Winnipeg",
       "category_name": "Civic Media, Museums & Community Projects",
       "dimension": "culture-community"
+    },
+    {
+      "id": "trcm-manitoba",
+      "name": "Treaty Relations Commission of Manitoba",
+      "category": "territories-treaties-maps",
+      "jurisdiction": "MB",
+      "entry_type": [
+        "platform",
+        "document"
+      ],
+      "url": "https://trcm.ca/",
+      "summary": "Independent public body partnered with the Assembly of Manitoba Chiefs and Canada providing treaty research, educational curricula, maps, and public outreach on Treaty relationships in Manitoba.",
+      "creators": [
+        "Treaty Relations Commission of Manitoba"
+      ],
+      "coverage": {
+        "scope": "provincial-territorial",
+        "area_notes": "Treaties 1 through 6 and 10 in Manitoba."
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "manitoba",
+        "treaties",
+        "education",
+        "reconciliation"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "HTTP 200 verified via urllib GET on bare domain https://trcm.ca/ (note: www.trcm.ca has cert hostname mismatch)."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "col-indigenous-languages",
+        "added_date": "2026-12-28"
+      },
+      "collection": "canada-indigenous-languages",
+      "collection_name": "Indigenous Knowledge, Languages, Treaties & Archives",
+      "city": "",
+      "category_name": "Territories, Treaties & Interactive Maps",
+      "dimension": "geospatial-maps"
+    },
+    {
+      "id": "umanitoba-archives-special-collections",
+      "name": "University of Manitoba Archives & Special Collections",
+      "category": "heritage-archives",
+      "city": "Winnipeg",
+      "entry_type": [
+        "archive",
+        "museum-archive"
+      ],
+      "url": "https://umanitoba.ca/libraries/archives-special-collections",
+      "related_urls": [
+        {
+          "label": "Manitoba Historic Resources Branch",
+          "url": "https://www.gov.mb.ca/chc/hrb/"
+        }
+      ],
+      "summary": "University of Manitoba archival repository holding historical maps, Prairie settlement photographs, architectural records, and special collections documenting Winnipeg and Manitoba history.",
+      "creators": [
+        "University of Manitoba Libraries"
+      ],
+      "coverage": {
+        "scope": "winnipeg-city",
+        "area_notes": "Located in Winnipeg with province-wide archival holdings."
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "winnipeg",
+        "umanitoba",
+        "archives",
+        "heritage",
+        "maps"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "HTTP 200 verified for umanitoba.ca archives and gov.mb.ca/chc/hrb/."
+      },
+      "provenance": {
+        "discovered_via": "academic",
+        "added_by": "enrich-west-prairies",
+        "added_date": "2026-12-28"
+      },
+      "collection": "manitoba-winnipeg-3d",
+      "collection_name": "Manitoba & Winnipeg 3D, Geospatial & Heritage Index",
+      "jurisdiction": "MB",
+      "category_name": "Historical Sites & Open Archives",
+      "dimension": "heritage-archives"
+    },
+    {
+      "id": "winnipeg-art-gallery-qaumajuq",
+      "name": "WAG-Qaumajuq (Winnipeg Art Gallery)",
+      "category": "provincial-civic-museums",
+      "jurisdiction": "MB",
+      "city": "Winnipeg",
+      "entry_type": [
+        "museum-archive",
+        "platform"
+      ],
+      "url": "https://www.wag.ca/",
+      "summary": "Manitoba's flagship public art gallery housing the Qaumajuq Inuit art centre and one of the world's largest public collections of contemporary Inuit art alongside historical and modern works.",
+      "creators": [
+        "Winnipeg Art Gallery"
+      ],
+      "coverage": {
+        "scope": "provincial-regional"
+      },
+      "access": "free-open",
+      "status": "active",
+      "key_metrics": "Over 27,000 artworks in the permanent collection.",
+      "tags": [
+        "wag",
+        "qaumajuq",
+        "inuit-art",
+        "winnipeg",
+        "manitoba"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "Verified HTTP 200 via direct GET check; title Home » WAG."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "col-culture-libraries",
+        "added_date": "2026-12-28"
+      },
+      "collection": "canada-culture-archives",
+      "collection_name": "Canadian Culture, Museums, Libraries & Open Media",
+      "category_name": "Provincial, Regional & Civic Museums",
+      "dimension": "arts-culture-media"
+    },
+    {
+      "id": "wapusk-national-park",
+      "name": "Wapusk National Park — Parks Canada Portal",
+      "category": "flood-hydrology-climate",
+      "city": "Churchill",
+      "entry_type": [
+        "platform",
+        "archive"
+      ],
+      "url": "https://parks.canada.ca/pn-np/mb/wapusk",
+      "summary": "Official Parks Canada portal for Wapusk National Park east of Churchill covering subarctic wetland ecosystems, polar bear maternity denning areas, and Hudson Bay coastal conservation.",
+      "creators": [
+        "Parks Canada"
+      ],
+      "coverage": {
+        "scope": "manitoba-provincial",
+        "area_notes": "Northeastern Manitoba along Hudson Bay."
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "churchill",
+        "wapusk",
+        "parks-canada",
+        "arctic",
+        "conservation"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "HTTP 200 verified ('Wapusk National Park')."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "enrich-west-prairies",
+        "added_date": "2026-12-28"
+      },
+      "collection": "manitoba-winnipeg-3d",
+      "collection_name": "Manitoba & Winnipeg 3D, Geospatial & Heritage Index",
+      "jurisdiction": "MB",
+      "category_name": "Red River Flood, Hydrology & Climate",
+      "dimension": "environment-climate"
     },
     {
       "id": "winnipeg-election-open-democracy",

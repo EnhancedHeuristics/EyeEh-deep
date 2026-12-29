@@ -1,0 +1,30 @@
+id: ocul-ontario-university-libraries
+name: OCUL (Ontario Council of University Libraries)
+category: open-publishing-journals
+jurisdiction: 'ON'
+entry_type:
+  - platform
+  - scientific-portal
+url: https://ocul.on.ca/
+summary: "Consortium of Ontario's university libraries operating Scholars Portal, Borealis hosting partnerships, Scholaris shared repository infrastructure, and collaborative open scholarship initiatives."
+creators:
+  - Ontario Council of University Libraries (OCUL)
+coverage:
+  scope: regional-academic
+access: free-open
+status: active
+tags:
+  - consortium
+  - libraries
+  - ontario
+  - ocul
+  - scholars-portal
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+  notes: Verified HTTP 200 via direct urllib GET check.
+provenance:
+  discovered_via: web-search
+  added_by: col-education-oer
+  added_date: '2026-12-28'

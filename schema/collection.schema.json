@@ -69,7 +69,10 @@
           "culture-community",
           "government-open-data",
           "legal-registries-funding",
-          "digital-infra-energy"
+          "digital-infra-energy",
+          "science-health-education",
+          "arts-culture-media",
+          "indigenous-language-civic"
         ]
       }
     },

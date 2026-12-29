@@ -1,0 +1,35 @@
+id: niagara-open-data
+name: Niagara Open Data Portal
+category: provincial-regional-gis
+city: Thorold
+entry_type:
+  - open-data-portal
+  - dataset
+url: https://niagaraopendata.ca/
+summary: 'Collaborative regional open data portal for Niagara Region and participating local municipalities providing GIS layers, heritage properties, boundaries, and economic datasets.'
+creators:
+  - Niagara Region
+coverage:
+  scope: hamilton-niagara
+access: free-open
+status: active
+formats:
+  - Shapefile
+  - GeoJSON
+  - KML
+  - CSV
+tags:
+  - niagara
+  - open-data
+  - gis
+  - regional
+  - heritage
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+  notes: Verified HTTP 200 on niagaraopendata.ca.
+provenance:
+  discovered_via: open-data-portal
+  added_by: enrich-central-on-qc
+  added_date: '2026-12-28'

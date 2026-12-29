@@ -1,0 +1,32 @@
+id: library-and-archives-canada
+name: Library and Archives Canada / Bibliothèque et Archives Canada
+category: national-museums-galleries
+entry_type:
+  - platform
+  - archive
+  - museum-archive
+url: https://www.canada.ca/en/library-archives.html
+summary: 'Federal institution preserving and providing public access to Canada''s documentary heritage, federal government records, genealogical resources, photographs, maps, and published works.'
+creators:
+  - Library and Archives Canada
+  - Government of Canada
+coverage:
+  scope: pan-canadian
+access: free-open
+status: active
+tags:
+  - lac
+  - bac
+  - national-library
+  - national-archives
+  - canada
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+  notes: Verified HTTP 200 via direct GET check (redirect from library-archives.canada.ca/eng/).
+provenance:
+  discovered_via: web-search
+  added_by: col-culture-libraries
+  added_date: '2026-12-28'
+notes: The dedicated Collection Search subdomain (recherche-collection-search.bac-lac.gc.ca) returns WAF 403 to automated HTTP checks.

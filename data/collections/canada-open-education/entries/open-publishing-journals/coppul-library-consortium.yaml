@@ -1,0 +1,31 @@
+id: coppul-library-consortium
+name: COPPUL (Council of Prairie and Pacific University Libraries)
+category: open-publishing-journals
+jurisdiction: CA
+entry_type:
+  - platform
+  - scientific-portal
+url: https://coppul.ca/
+summary: Consortium of university libraries across Western Canada (BC, AB, SK, MB) collaborating on shared licensing, digital preservation, open scholarship, and resource sharing.
+creators:
+  - COPPUL
+coverage:
+  scope: regional-academic
+  area_notes: Represents member university libraries in BC, AB, SK, and MB.
+access: free-open
+status: active
+tags:
+  - consortium
+  - libraries
+  - western-canada
+  - preservation
+  - open-access
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+  notes: Verified HTTP 200 via direct urllib GET check.
+provenance:
+  discovered_via: web-search
+  added_by: col-education-oer
+  added_date: '2026-12-28'

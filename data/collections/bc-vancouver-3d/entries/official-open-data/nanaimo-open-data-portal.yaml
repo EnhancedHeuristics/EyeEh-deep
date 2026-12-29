@@ -1,0 +1,30 @@
+id: nanaimo-open-data-portal
+name: City of Nanaimo Maps & Open Data Catalogue
+category: official-open-data
+city: Nanaimo
+entry_type:
+  - open-data-portal
+  - dataset
+url: https://www.nanaimo.ca/your-government/maps-data
+summary: Municipal maps and open data hub for Nanaimo, BC offering downloadable geospatial packages, property parcels, municipal utilities, bikeways, and web map links for central Vancouver Island.
+creators:
+  - City of Nanaimo
+coverage:
+  scope: bc-provincial
+  area_notes: City of Nanaimo on Vancouver Island.
+access: free-open
+status: active
+tags:
+  - nanaimo
+  - vancouver-island
+  - open-data
+  - gis
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+  notes: HTTP 200 verified via data.nanaimo.ca redirect to nanaimo.ca/your-government/maps-data.
+provenance:
+  discovered_via: open-data-portal
+  added_by: enrich-west-prairies
+  added_date: '2026-12-28'

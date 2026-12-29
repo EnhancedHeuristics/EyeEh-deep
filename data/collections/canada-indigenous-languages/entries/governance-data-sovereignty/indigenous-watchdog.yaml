@@ -1,0 +1,32 @@
+id: 'indigenous-watchdog'
+name: Indigenous Watchdog
+category: 'governance-data-sovereignty'
+jurisdiction: CA
+entry_type:
+  - 'civic-tool'
+  - platform
+  - registry
+url: 'https://www.indigenouswatchdog.org/'
+summary: 'Independent public accountability platform tracking federal, provincial, and territorial progress on the Truth and Reconciliation Commission Calls to Action, UNDRIP, and MMIWG Calls for Justice.'
+creators:
+  - Indigenous Watchdog
+coverage:
+  scope: 'pan-canadian'
+  area_notes: 'Canada-wide reconciliation accountability tracking.'
+access: 'free-open'
+status: active
+tags:
+  - reconciliation
+  - trc
+  - undrip
+  - 'civic-tech'
+  - accountability
+last_verified: '2026-12-28'
+verification:
+  method: 'fetched-page'
+  confidence: high
+  notes: 'HTTP 200 verified via urllib GET (title: Home - Indigenous Watchdog).'
+provenance:
+  discovered_via: 'web-search'
+  added_by: 'col-indigenous-languages'
+  added_date: '2026-12-28'

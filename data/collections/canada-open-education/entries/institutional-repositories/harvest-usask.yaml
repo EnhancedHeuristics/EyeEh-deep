@@ -1,0 +1,32 @@
+id: harvest-usask
+name: HARVEST (University of Saskatchewan)
+category: institutional-repositories
+jurisdiction: SK
+city: Saskatoon
+entry_type:
+  - archive
+  - platform
+  - research-paper
+url: https://harvest.usask.ca/
+summary: University of Saskatchewan open-access institutional repository storing theses, dissertations, faculty articles, and historical university scholarship.
+creators:
+  - University of Saskatchewan Library
+coverage:
+  scope: university-repository
+access: free-open
+status: active
+tags:
+  - repository
+  - open-access
+  - usask
+  - saskatchewan
+  - theses
+last_verified: '2026-12-28'
+verification:
+  method: search-snippet
+  confidence: medium
+  notes: Automated urllib and curl.exe checks received HTTP 403 WAF response. Confirmed active via OpenDOAR and search snippets.
+provenance:
+  discovered_via: web-search
+  added_by: col-education-oer
+  added_date: '2026-12-28'

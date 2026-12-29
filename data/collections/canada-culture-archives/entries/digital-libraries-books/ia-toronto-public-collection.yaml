@@ -1,0 +1,33 @@
+id: ia-toronto-public-collection
+name: Internet Archive — Toronto Digitization Collection
+category: digital-libraries-books
+jurisdiction: 'ON'
+city: Toronto
+entry_type:
+  - archive
+  - dataset
+  - document
+url: https://archive.org/details/toronto
+summary: Large open-access Internet Archive collection of historical books, city directories, civic publications, and Canadiana digitized by Toronto-area research libraries.
+creators:
+  - Internet Archive
+  - Toronto Partner Libraries
+coverage:
+  scope: municipal-local
+access: free-open
+status: active
+tags:
+  - internet-archive
+  - toronto
+  - books
+  - digitized
+  - public-domain
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+  notes: Verified HTTP 200 via direct GET check on archive.org/details/toronto.
+provenance:
+  discovered_via: web-search
+  added_by: col-culture-libraries
+  added_date: '2026-12-28'

@@ -1,0 +1,31 @@
+id: athabasca-university-press
+name: Athabasca University Press (AU Press)
+category: open-publishing-journals
+jurisdiction: AB
+entry_type:
+  - platform
+  - open-textbook
+  - archive
+url: https://www.aupress.ca/
+summary: "Canada's first open-access scholarly university press, publishing peer-reviewed books and journals freely accessible online alongside print editions across the humanities and social sciences."
+creators:
+  - Athabasca University
+coverage:
+  scope: open-publishing
+access: free-open
+status: active
+tags:
+  - university-press
+  - open-access
+  - alberta
+  - books
+  - journals
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+  notes: Verified HTTP 200 via direct urllib GET check.
+provenance:
+  discovered_via: web-search
+  added_by: col-education-oer
+  added_date: '2026-12-28'

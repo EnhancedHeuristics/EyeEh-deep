@@ -1,0 +1,38 @@
+id: mississauga-open-data
+name: Mississauga Open Data Hub
+category: provincial-regional-gis
+city: Mississauga
+entry_type:
+  - open-data-portal
+  - dataset
+url: https://data.mississauga.ca/
+related_urls:
+  - label: Mississauga ArcGIS Online Portal
+    url: https://mississauga.maps.arcgis.com/home/index.html
+summary: 'Official ArcGIS Hub open data portal for the City of Mississauga publishing LOD2 3D building massing tiles, LiDAR-derived contours, parcels, transit, and municipal GIS layers.'
+creators:
+  - City of Mississauga
+coverage:
+  scope: ontario-provincial
+access: free-open
+status: active
+formats:
+  - GeoJSON
+  - Shapefile
+  - CSV
+  - Esri REST
+tags:
+  - mississauga
+  - peel-region
+  - open-data
+  - 3d-massing
+  - gis
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+  notes: Verified HTTP 200 on data.mississauga.ca and mississauga.maps.arcgis.com.
+provenance:
+  discovered_via: open-data-portal
+  added_by: enrich-central-on-qc
+  added_date: '2026-12-28'

@@ -1,0 +1,32 @@
+id: summit-sfu
+name: Summit Research Repository (Simon Fraser University)
+category: institutional-repositories
+jurisdiction: BC
+city: Burnaby
+entry_type:
+  - archive
+  - platform
+  - research-paper
+url: https://summit.sfu.ca/
+summary: Simon Fraser University open-access digital repository preserving theses, dissertations, faculty scholarship, and open research outputs from SFU.
+creators:
+  - Simon Fraser University Library
+coverage:
+  scope: university-repository
+access: free-open
+status: active
+tags:
+  - repository
+  - open-access
+  - sfu
+  - british-columbia
+  - theses
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+  notes: Verified HTTP 200 via direct urllib GET check.
+provenance:
+  discovered_via: web-search
+  added_by: col-education-oer
+  added_date: '2026-12-28'

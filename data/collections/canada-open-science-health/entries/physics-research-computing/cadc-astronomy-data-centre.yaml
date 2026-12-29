@@ -1,0 +1,33 @@
+id: "cadc-astronomy-data-centre"
+name: "Canadian Astronomy Data Centre (CADC)"
+category: "physics-research-computing"
+entry_type:
+  - "scientific-portal"
+  - "archive"
+  - "dataset"
+url: "https://www.cadc-ccda.hia-iha.nrc-cnrc.gc.ca/en/"
+summary: "National astronomical data archive operated by the National Research Council Canada serving telescope observations, sky surveys, and Virtual Observatory services to researchers worldwide."
+creators:
+  - "National Research Council Canada"
+coverage:
+  scope: "global-with-canada"
+access: "free-open"
+status: "active"
+formats:
+  - "FITS"
+  - "HTML"
+  - "XML"
+tags:
+  - "astronomy"
+  - "nrc"
+  - "telescopes"
+  - "archive"
+  - "canada"
+last_verified: "2026-12-28"
+verification:
+  method: "fetched-page"
+  confidence: "high"
+provenance:
+  discovered_via: "academic"
+  added_by: "col-science-health"
+  added_date: "2026-12-28"

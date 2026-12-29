@@ -1,0 +1,31 @@
+id: archeion-ontario-archives
+name: Archeion (Ontario Archival Information Network)
+category: encyclopedias-biography
+jurisdiction: 'ON'
+entry_type:
+  - platform
+  - archive
+  - museum-archive
+url: https://www.archeion.ca/
+summary: Centralized province-wide discovery portal aggregating archival descriptions, fonds, photographs, and institutional profiles from museums and archives across Ontario.
+creators:
+  - Archives Association of Ontario
+coverage:
+  scope: provincial-regional
+access: free-open
+status: active
+tags:
+  - archives
+  - ontario
+  - discovery
+  - heritage
+  - catalog
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+  notes: Verified HTTP 200 via direct GET check; title Welcome - Archeion.
+provenance:
+  discovered_via: web-search
+  added_by: col-culture-libraries
+  added_date: '2026-12-28'

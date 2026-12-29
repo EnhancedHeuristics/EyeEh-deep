@@ -1,0 +1,33 @@
+id: fabriquerel-quebec
+name: fabriqueREL
+category: oer-open-textbooks
+jurisdiction: QC
+entry_type:
+  - open-textbook
+  - platform
+url: https://fabriquerel.org/
+summary: Quebec inter-university initiative developing, supporting, and disseminating French-language open educational resources (ressources éducatives libres) for higher education.
+creators:
+  - Université Laval
+  - Université de Montréal
+  - Université de Sherbrooke
+  - UQAM
+coverage:
+  scope: provincial-oer
+access: free-open
+status: active
+tags:
+  - oer
+  - rel
+  - quebec
+  - french
+  - higher-education
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+  notes: Verified HTTP 200 via direct urllib GET check.
+provenance:
+  discovered_via: web-search
+  added_by: col-education-oer
+  added_date: '2026-12-28'

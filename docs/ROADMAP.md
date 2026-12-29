@@ -1,14 +1,22 @@
 # Canada-Wide 14-Jurisdiction Roadmap & Deep Discovery Bounties
 
-EyeEh-deep covers all **14 Canadian jurisdictions** (`CA` federal + 10 provinces + 3 territories) across **9 thematic dimensions** (`3d-spatial`, `geospatial-maps`, `civic-transit`, `heritage-archives`, `environment-climate`, `culture-community`, `government-open-data`, `legal-registries-funding`, `digital-infra-energy`), including full ecosystem integration with **EyeEh** (`eyeeh.ca`) and **EyeEh GovData** (`govdata.eyeeh.ca`).
+EyeEh-deep covers all **14 Canadian jurisdictions** (`CA` federal + 10 provinces + 3 territories) across **12 thematic dimensions** (`3d-spatial`, `geospatial-maps`, `civic-transit`, `heritage-archives`, `environment-climate`, `culture-community`, `government-open-data`, `legal-registries-funding`, `digital-infra-energy`, `science-health-education`, `arts-culture-media`, `indigenous-language-civic`), including full ecosystem integration with **EyeEh** (`eyeeh.ca`) and **EyeEh GovData** (`govdata.eyeeh.ca`).
 
 ## Part A: Collection Portfolio Across Canada
 
-0. **Pan-Canadian Ecosystem Collections (`CA` + P/T tagged)**
+0. **Pan-Canadian Ecosystem & Thematic Collections (`CA` + P/T tagged)**
    - `canada-govdata-portals`: Official federal, provincial, territorial, and municipal open-data portals, APIs, economic indicators, legislative feeds, recalls, and immigration datasets (`govdata.eyeeh.ca`).
    - `canada-legal-registries`: Federal & 13 P/T corporate registries, statutory sector regulators, entity enrichment sources, courts, privacy tribunals, and CanLII legal feeds (`eyeeh.ca/intelligence/` + `/knowledge/registries/`).
    - `canada-public-funding`: Federal grants, Crown capital, 7 RDAs, provincial/territorial innovation programs, and R&D tax credits across all 14 jurisdictions (`eyeeh.ca/knowledge/funding/`).
    - `canada-digital-infrastructure`: Subsea/long-haul fibre maps, IXPs, routing telemetry, data centres, power grids, satellites/TLEs, and spectrum policy (`eyeeh.ca/atlas/` + `/network/`).
+   - `canada-open-science-health`: Open scientific portals, public health surveillance, marine/polar research, biodiversity records, and agricultural/forestry datasets (`science-health-education`).
+   - `canada-open-education`: Open textbooks, OER libraries, scholarly publishing platforms, and Canadian university institutional repositories (`science-health-education`).
+   - `canada-culture-archives`: Museums, encyclopedias, digital libraries, public-domain imagery, film/broadcast archives, and cultural heritage portals (`arts-culture-media`).
+   - `canada-indigenous-languages`: Community-stewarded Indigenous language revitalization portals, dictionaries, Treaty mapping, and archives respecting OCAP principles (`indigenous-language-civic`).
+   - `canada-civic-tech-oss`: Open government tooling, design systems, civic-tech groups, parliamentary trackers, cybersecurity resources, and verified open-source repositories (`indigenous-language-civic`).
+   - `canada-transit-mobility`: National transit GTFS, aviation, marine, rail, active mobility, and provincial/territorial 511 portals and APIs (`civic-transit`).
+   - `canada-environment-wildlife`: Wildfire, hydrology, weather, seismic, ice, protected areas, water quality, and biodiversity monitoring (`environment-climate`).
+   - `canada-economy-housing`: Housing, energy, labour market, IP, trade, securities, procurement, and fiscal transparency open datasets (`government-open-data`).
 
 1. **Federal (`CA`) — `canada-open-deep`**
    - Natural Resources Canada (NRCan) HRDEM, CDEM, CanVec, ArcticDEM, Overture Maps, Open Government Canada spatial layers, Statistics Canada boundary files, Borealis Dataverse, and national open heritage archives.

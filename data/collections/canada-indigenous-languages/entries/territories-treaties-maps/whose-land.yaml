@@ -1,0 +1,30 @@
+id: 'whose-land'
+name: Whose Land
+category: 'territories-treaties-maps'
+jurisdiction: CA
+entry_type:
+  - 'web-app'
+  - 'civic-tool'
+url: 'https://www.whose.land/en/'
+summary: 'Interactive web mapping tool that lets visitors look up Indigenous Nations, traditional territories, treaties, and agreements tied to geographic locations to support informed land acknowledgements.'
+creators:
+  - Whose Land
+coverage:
+  scope: 'cross-border-turtle-island'
+  area_notes: Focused on Canada with broader North American context.
+access: 'free-open'
+status: active
+tags:
+  - territories
+  - treaties
+  - 'land-acknowledgement'
+  - maps
+last_verified: '2026-12-28'
+verification:
+  method: 'fetched-page'
+  confidence: high
+  notes: HTTP 200 verified via urllib GET (redirect from whose.land to /en/).
+provenance:
+  discovered_via: 'web-search'
+  added_by: 'col-indigenous-languages'
+  added_date: '2026-12-28'

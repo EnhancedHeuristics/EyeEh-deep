@@ -1,0 +1,38 @@
+id: ecampusontario-open-library
+name: eCampusOntario Open Library
+category: oer-open-textbooks
+jurisdiction: 'ON'
+entry_type:
+  - open-textbook
+  - platform
+  - archive
+url: https://openlibrary.ecampusontario.ca/
+related_urls:
+  - label: eCampusOntario Pressbooks Publishing Platform
+    url: https://ecampusontario.pressbooks.pub/
+summary: Ontario bilingual repository and discovery portal for free, openly licensed textbooks, interactive modules, and adaptable course materials supporting Ontario colleges and universities.
+creators:
+  - eCampusOntario
+coverage:
+  scope: provincial-oer
+access: free-open
+status: active
+license: Creative Commons (varies by resource) or public domain
+tech_stack:
+  - Pressbooks
+key_metrics: Over 1,900 free, adaptable educational resources listed in the library.
+tags:
+  - oer
+  - open-textbooks
+  - ontario
+  - ecampusontario
+  - bilingual
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+  notes: Verified HTTP 200 via direct urllib GET check.
+provenance:
+  discovered_via: web-search
+  added_by: col-education-oer
+  added_date: '2026-12-28'

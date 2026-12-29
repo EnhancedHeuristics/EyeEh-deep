@@ -1,0 +1,30 @@
+id: "cosewic-wildlife-assessments"
+name: "COSEWIC Wildlife Status Assessments"
+category: "protected-areas-biodiversity"
+jurisdiction: "CA"
+entry_type:
+  - "scientific-portal"
+  - "registry"
+  - "document"
+url: "https://cosewic.ca/index.php/en/"
+summary: "Independent advisory committee assessing extinction risk for wild Canadian species using scientific evidence and Aboriginal Traditional Knowledge to inform Species at Risk Act listing decisions."
+creators:
+  - "Committee on the Status of Endangered Wildlife in Canada (COSEWIC)"
+coverage:
+  scope: "canada-wide"
+access: "free-open"
+status: "active"
+tags:
+  - "cosewic"
+  - "species-at-risk"
+  - "biodiversity"
+  - "assessments"
+last_verified: "2026-12-28"
+verification:
+  method: "fetched-page"
+  confidence: "high"
+  notes: "HTTP 200 verified at https://cosewic.ca/index.php/en/."
+provenance:
+  discovered_via: "web-search"
+  added_by: "col-climate-nature"
+  added_date: "2026-12-28"

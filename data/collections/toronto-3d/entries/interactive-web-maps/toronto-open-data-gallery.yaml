@@ -1,0 +1,29 @@
+id: toronto-open-data-gallery
+name: City of Toronto Open Data Gallery
+category: interactive-web-maps
+entry_type:
+  - platform
+  - web-app
+url: https://open.toronto.ca/gallery/
+summary: 'Official City of Toronto Open Data showcase highlighting community-built interactive maps, 3D visualizations, transit explorers, and civic apps powered by municipal open datasets.'
+creators:
+  - City of Toronto Open Data
+coverage:
+  scope: city-of-toronto
+access: free-open
+status: active
+tags:
+  - toronto
+  - open-data
+  - gallery
+  - civic-tech
+  - maps
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+  notes: Verified HTTP 200 on open.toronto.ca/gallery/.
+provenance:
+  discovered_via: open-data-portal
+  added_by: enrich-central-on-qc
+  added_date: '2026-12-28'

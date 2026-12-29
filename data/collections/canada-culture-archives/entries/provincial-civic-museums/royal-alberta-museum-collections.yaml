@@ -1,0 +1,31 @@
+id: royal-alberta-museum-collections
+name: Royal Alberta Museum Collections
+category: provincial-civic-museums
+jurisdiction: AB
+city: Edmonton
+entry_type:
+  - museum-archive
+  - platform
+url: https://www.royalalbertamuseum.ca/collections
+summary: 'Overview and gateway to the Royal Alberta Museum''s cultural and natural history collections in Edmonton, encompassing archaeology, ethnology, botany, geology, and vertebrate palaeontology.'
+creators:
+  - Royal Alberta Museum
+coverage:
+  scope: provincial-regional
+access: free-open
+status: active
+tags:
+  - ram
+  - museum
+  - alberta
+  - edmonton
+  - natural-history
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+  notes: Verified HTTP 200 via direct GET check; title Collections | Royal Alberta Museum.
+provenance:
+  discovered_via: web-search
+  added_by: col-culture-libraries
+  added_date: '2026-12-28'

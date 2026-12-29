@@ -1,0 +1,32 @@
+id: cmhr-human-rights-stories
+name: Canadian Museum for Human Rights — Stories
+category: national-museums-galleries
+jurisdiction: MB
+city: Winnipeg
+entry_type:
+  - museum-archive
+  - archive
+  - platform
+url: https://humanrights.ca/stories
+summary: Public digital archive of contemporary and historic human rights narratives, museum object features, and testimonies from Canada and around the world.
+creators:
+  - Canadian Museum for Human Rights
+coverage:
+  scope: pan-canadian
+access: free-open
+status: active
+tags:
+  - human-rights
+  - museum
+  - winnipeg
+  - stories
+  - canada
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+  notes: Verified HTTP 200 via direct GET check; title Stories | CMHR.
+provenance:
+  discovered_via: web-search
+  added_by: col-culture-libraries
+  added_date: '2026-12-28'

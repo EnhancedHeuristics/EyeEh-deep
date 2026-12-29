@@ -1,0 +1,37 @@
+id: "hakai-data-catalogue"
+name: "Hakai Data Catalogue"
+category: "marine-polar-earth-science"
+jurisdiction: "BC"
+entry_type:
+  - "scientific-portal"
+  - "dataset"
+  - "open-data-portal"
+url: "https://catalogue.hakai.org/"
+related_urls:
+  - label: "Hakai Institute"
+    url: "https://hakai.org/"
+summary: "Open coastal science metadata and dataset catalogue published by the Hakai Institute covering British Columbia oceanography, watersheds, kelp forests, glacial hydrology, and geospatial monitoring."
+creators:
+  - "Hakai Institute"
+coverage:
+  scope: "regional"
+access: "free-open"
+status: "active"
+formats:
+  - "HTML"
+  - "CSV"
+  - "NetCDF"
+tags:
+  - "bc"
+  - "coastal-science"
+  - "oceanography"
+  - "watersheds"
+  - "hakai"
+last_verified: "2026-12-28"
+verification:
+  method: "fetched-page"
+  confidence: "high"
+provenance:
+  discovered_via: "web-search"
+  added_by: "col-science-health"
+  added_date: "2026-12-28"

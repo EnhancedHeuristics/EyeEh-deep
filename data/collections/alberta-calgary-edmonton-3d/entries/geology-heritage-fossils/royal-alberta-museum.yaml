@@ -1,0 +1,32 @@
+id: royal-alberta-museum
+name: Royal Alberta Museum
+category: geology-heritage-fossils
+city: Edmonton
+entry_type:
+  - museum-archive
+  - platform
+url: https://royalalbertamuseum.ca/
+summary: Provincial museum in Edmonton curating extensive natural history, earth science, archaeology, and human history collections documenting Alberta's landscapes and cultural heritage.
+creators:
+  - Royal Alberta Museum
+  - Government of Alberta
+coverage:
+  scope: city-of-edmonton
+  area_notes: Edmonton-based museum with province-wide collections.
+access: free-open
+status: active
+tags:
+  - edmonton
+  - museum
+  - natural-history
+  - archaeology
+  - alberta
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+  notes: HTTP 200 verified ('Home | Royal Alberta Museum').
+provenance:
+  discovered_via: web-search
+  added_by: enrich-west-prairies
+  added_date: '2026-12-28'

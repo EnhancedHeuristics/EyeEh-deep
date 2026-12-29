@@ -1,0 +1,32 @@
+id: 'local-contexts-tk-labels'
+name: Local Contexts (Traditional Knowledge Labels)
+category: 'governance-data-sovereignty'
+jurisdiction: CA
+entry_type:
+  - platform
+  - 'civic-tool'
+  - document
+url: 'https://localcontexts.org/'
+summary: International Indigenous data sovereignty initiative providing digital Traditional Knowledge (TK) and Biocultural (BC) Labels and Notices enabling communities to express cultural protocols in archives and datasets.
+creators:
+  - Local Contexts
+coverage:
+  scope: 'global-with-canada'
+  area_notes: 'Adopted by Canadian universities, museums, and Indigenous communities alongside global partners.'
+access: 'free-open'
+status: active
+tags:
+  - 'data-sovereignty'
+  - 'tk-labels'
+  - archives
+  - metadata
+  - protocols
+last_verified: '2026-12-28'
+verification:
+  method: 'fetched-page'
+  confidence: high
+  notes: 'HTTP 200 verified via urllib GET (title: Local Contexts - Grounding Indigenous Rights).'
+provenance:
+  discovered_via: 'web-search'
+  added_by: 'col-indigenous-languages'
+  added_date: '2026-12-28'

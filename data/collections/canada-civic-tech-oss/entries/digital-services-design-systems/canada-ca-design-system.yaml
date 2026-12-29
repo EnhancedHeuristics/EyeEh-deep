@@ -1,0 +1,35 @@
+id: "canada-ca-design-system"
+name: "Canada.ca Design System"
+category: "digital-services-design-systems"
+entry_type:
+  - "platform"
+  - "document"
+  - "source-code"
+url: "https://design.canada.ca/"
+repo_url: "https://github.com/canada-ca/design-system"
+summary: "Official user-proven templates, interaction patterns, content style rules, and visual design specifications powering Canada.ca pages, maintained with public GitHub documentation."
+creators:
+  - "Digital Transformation Office, Treasury Board of Canada Secretariat"
+year_published: 2018
+last_updated: "2026-12-29"
+coverage:
+  scope: "canada-wide"
+access: "free-open"
+status: "active"
+open_source: true
+key_metrics: "GitHub stars: 40; forks: 18; primary language: HTML."
+tags:
+  - "design-system"
+  - "canada-ca"
+  - "ux"
+  - "templates"
+  - "federal"
+last_verified: "2026-12-28"
+verification:
+  method: "fetched-page"
+  confidence: "high"
+  notes: "Verified HTTP 200 on design.canada.ca; GitHub repo verified via GitHub API (no SPDX LICENSE file at repo root)."
+provenance:
+  discovered_via: "web-search"
+  added_by: "col-civic-open-source"
+  added_date: "2026-12-28"

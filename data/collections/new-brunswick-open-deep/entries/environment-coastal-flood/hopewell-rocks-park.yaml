@@ -1,0 +1,28 @@
+id: hopewell-rocks-park
+name: Hopewell Rocks Provincial Park (Parks NB)
+category: environment-coastal-flood
+entry_type:
+- platform
+- scientific-portal
+url: https://www.parcsnbparks.ca/parks/hopewell-rocks/
+summary: Official Parks NB portal for Hopewell Rocks Provincial Park on the Bay of Fundy, featuring coastal tide tables, ocean-floor access schedules, and geological visitor information.
+creators:
+- Parks NB — Government of New Brunswick
+coverage:
+  scope: coastal-bay-of-fundy-gulf
+access: in-person-ticketed
+status: active
+tags:
+- parks
+- tides
+- bay-of-fundy
+- geology
+- new-brunswick
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+provenance:
+  discovered_via: web-search
+  added_by: antigravity-agent
+  added_date: '2026-12-28'

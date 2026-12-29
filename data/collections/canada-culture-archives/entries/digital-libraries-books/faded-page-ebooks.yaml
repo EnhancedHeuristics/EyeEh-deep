@@ -1,0 +1,30 @@
+id: faded-page-ebooks
+name: Faded Page
+category: digital-libraries-books
+entry_type:
+  - archive
+  - document
+  - platform
+url: https://www.fadedpage.com/
+summary: Community-proofread Canadian public-domain e-book archive operated with Distributed Proofreaders Canada, offering free downloads in multiple formats.
+creators:
+  - Distributed Proofreaders Canada
+coverage:
+  scope: pan-canadian
+access: free-open
+status: active
+tags:
+  - ebooks
+  - public-domain
+  - proofreading
+  - literature
+  - canada
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+  notes: Verified HTTP 200 via direct GET check; title fadedpage.com.
+provenance:
+  discovered_via: web-search
+  added_by: col-culture-libraries
+  added_date: '2026-12-28'

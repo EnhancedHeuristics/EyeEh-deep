@@ -1,0 +1,38 @@
+id: "canada-ca-tracker"
+name: "Canada.ca Security & Web Best-Practices Tracker"
+category: "cybersecurity-public-resources"
+entry_type:
+  - "source-code"
+  - "civic-tool"
+url: "https://github.com/canada-ca/tracker"
+summary: "Open-source monitoring platform used to scan Government of Canada domains for compliance with digital security standards including HTTPS/HSTS, TLS configuration, DMARC, and DKIM."
+creators:
+  - "Treasury Board of Canada Secretariat"
+  - "Canadian Digital Service"
+year_published: 2020
+last_updated: "2026-12-28"
+coverage:
+  scope: "canada-wide"
+access: "free-open"
+status: "active"
+open_source: true
+tech_stack:
+  - "Python"
+  - "JavaScript"
+  - "GraphQL"
+key_metrics: "GitHub stars: 43; forks: 16; primary language: JavaScript."
+tags:
+  - "https"
+  - "dmarc"
+  - "security-compliance"
+  - "federal"
+  - "open-source"
+last_verified: "2026-12-28"
+verification:
+  method: "github-api"
+  confidence: "high"
+  notes: "Verified active repository via GitHub API (pushed December 2026)."
+provenance:
+  discovered_via: "github"
+  added_by: "col-civic-open-source"
+  added_date: "2026-12-28"

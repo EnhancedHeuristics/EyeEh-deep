@@ -1,0 +1,36 @@
+id: 'aboriginal-lands-legislative-boundaries'
+name: Aboriginal Lands of Canada Legislative Boundaries
+category: 'territories-treaties-maps'
+jurisdiction: CA
+entry_type:
+  - dataset
+  - 'open-data-portal'
+url: 'https://open.canada.ca/data/en/dataset/522b07b9-78e2-4819-b736-ad9208eb1067'
+summary: 'Open Government Portal geospatial dataset from Natural Resources Canada delineating legislative boundaries for Indian reserves, Sechelt lands, and comprehensive land-claim settlement lands across Canada.'
+creators:
+  - Natural Resources Canada
+coverage:
+  scope: 'pan-canadian'
+  area_notes: 'Canada-wide legislative land boundaries.'
+access: 'free-open'
+status: active
+license: 'Open Government Licence - Canada'
+formats:
+  - SHP
+  - FGDB
+  - WMS
+tags:
+  - 'open-data'
+  - geospatial
+  - boundaries
+  - reserves
+  - 'settlement-lands'
+last_verified: '2026-12-28'
+verification:
+  method: 'fetched-page'
+  confidence: high
+  notes: 'HTTP 200 verified via urllib GET (title: Aboriginal Lands of Canada Legislative Boundaries - Open Government Portal).'
+provenance:
+  discovered_via: 'web-search'
+  added_by: 'col-indigenous-languages'
+  added_date: '2026-12-28'

@@ -1,0 +1,34 @@
+id: "statcan-census-profile-2021"
+name: "Census Profile, 2021 Census of Population"
+category: "macroeconomics-finance"
+jurisdiction: "CA"
+entry_type:
+  - "dataset"
+  - "platform"
+url: "https://www12.statcan.gc.ca/census-recensement/2021/dp-pd/prof/index.cfm?Lang=E"
+summary: "Statistics Canada web product (Catalogue 98-316-X) providing community-level demographic, housing, income, education, labour, and language profiles from Canada down to census tracts and dissemination areas."
+creators:
+  - "Statistics Canada"
+coverage:
+  scope: "canada-wide"
+access: "free-open"
+status: "active"
+license: "Statistics Canada Open Licence"
+formats:
+  - "HTML"
+  - "CSV"
+tags:
+  - "census"
+  - "statcan"
+  - "demographics"
+  - "housing"
+  - "income"
+last_verified: "2026-12-28"
+verification:
+  method: "search-snippet"
+  confidence: "medium"
+  notes: "Direct HTTP request returned 403 WAF; verified via search snippets and official catalogue references."
+provenance:
+  discovered_via: "web-search"
+  added_by: "col-economy-housing"
+  added_date: "2026-12-28"

@@ -1,0 +1,36 @@
+id: "nav-canada-cfps"
+name: "NAV CANADA Collaborative Flight Planning Services (CFPS)"
+category: "aviation-airspace-drones"
+jurisdiction: "CA"
+entry_type:
+  - "platform"
+  - "civic-tool"
+url: "https://plan.navcanada.ca/"
+related_urls:
+  - label: "NAV CANADA Flight Planning Hub"
+    url: "https://www.navcanada.ca/en/flight-planning.aspx"
+summary: "Official NAV CANADA web flight-planning platform used by pilots to review aviation weather, NOTAMs, and flight-planning briefings, and to file or manage flight plans across Canadian airspace."
+creators:
+  - "NAV CANADA"
+coverage:
+  scope: "canada-wide"
+access: "free-account"
+status: "active"
+formats:
+  - "Web App"
+  - "NOTAM"
+  - "Weather Briefings"
+tags:
+  - "aviation"
+  - "nav-canada"
+  - "notam"
+  - "flight-planning"
+last_verified: "2026-12-28"
+verification:
+  method: "fetched-page"
+  confidence: "high"
+  notes: "HTTP 200 confirmed (redirects to CFPS login portal); hub returned HTTP 200."
+provenance:
+  discovered_via: "web-search"
+  added_by: "col-transit"
+  added_date: "2026-12-28"

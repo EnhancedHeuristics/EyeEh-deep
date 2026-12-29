@@ -1,0 +1,33 @@
+id: 'ojibwe-peoples-dictionary'
+name: 'The Ojibwe People''s Dictionary'
+category: 'dictionaries-tools'
+jurisdiction: CA
+entry_type:
+  - 'web-app'
+  - 'language-resource'
+  - 'audio-media'
+url: 'https://ojibwe.lib.umn.edu/'
+summary: 'Searchable talking dictionary of Ojibwe (Anishinaabemowin) created through community collaboration with elders and fluent speakers across the Great Lakes region, including audio clips, example sentences, and cultural notes.'
+creators:
+  - University of Minnesota Libraries
+  - Ojibwe elders and contributors
+coverage:
+  scope: 'cross-border-turtle-island'
+  area_notes: 'Covers Great Lakes Ojibwe/Anishinaabe communities across Ontario, Manitoba, and neighbouring US states.'
+access: 'free-open'
+status: active
+tags:
+  - ojibwe
+  - anishinaabemowin
+  - dictionary
+  - audio
+  - 'great-lakes'
+last_verified: '2026-12-28'
+verification:
+  method: 'fetched-page'
+  confidence: high
+  notes: 'HTTP 200 verified via urllib GET (title: Ojibwe People''s Dictionary).'
+provenance:
+  discovered_via: 'web-search'
+  added_by: 'col-indigenous-languages'
+  added_date: '2026-12-28'

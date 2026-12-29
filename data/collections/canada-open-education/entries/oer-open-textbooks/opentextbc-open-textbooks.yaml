@@ -1,0 +1,33 @@
+id: opentextbc-open-textbooks
+name: OpenTextBC Open Publishing
+category: oer-open-textbooks
+jurisdiction: BC
+entry_type:
+  - open-textbook
+  - platform
+url: https://opentextbc.ca/
+summary: BCcampus open textbook publishing platform hosting downloadable and adaptable textbooks created and revised by British Columbia post-secondary faculty.
+creators:
+  - BCcampus
+coverage:
+  scope: provincial-oer
+access: free-open
+status: active
+license: Creative Commons (varies by book)
+tech_stack:
+  - Pressbooks
+tags:
+  - oer
+  - open-textbooks
+  - pressbooks
+  - british-columbia
+  - opentextbc
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+  notes: 'Verified HTTP 200 HTML (title: BCcampus Open Publishing) via curl.exe; Python urllib received HTTP 403.'
+provenance:
+  discovered_via: web-search
+  added_by: col-education-oer
+  added_date: '2026-12-28'

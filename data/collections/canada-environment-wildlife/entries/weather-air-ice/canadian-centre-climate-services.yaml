@@ -1,0 +1,30 @@
+id: "canadian-centre-climate-services"
+name: "Canadian Centre for Climate Services (CCCS)"
+category: "weather-air-ice"
+jurisdiction: "CA"
+entry_type:
+  - "scientific-portal"
+  - "platform"
+url: "https://www.canada.ca/en/environment-climate-change/services/climate-change/canadian-centre-climate-services.html"
+summary: "Multi-disciplinary Environment and Climate Change Canada hub connecting Canadians to authoritative climate data, training resources, guidance, and a Climate Services Support Desk for resilience planning."
+creators:
+  - "Environment and Climate Change Canada"
+coverage:
+  scope: "canada-wide"
+access: "free-open"
+status: "active"
+license: "Open Government Licence - Canada"
+tags:
+  - "climate"
+  - "adaptation"
+  - "eccc"
+  - "support-desk"
+last_verified: "2026-12-28"
+verification:
+  method: "fetched-page"
+  confidence: "high"
+  notes: "HTTP 200 verified; title 'Canadian Centre for Climate Services - Canada.ca'."
+provenance:
+  discovered_via: "web-search"
+  added_by: "col-climate-nature"
+  added_date: "2026-12-28"

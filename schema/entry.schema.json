@@ -81,7 +81,13 @@
           "funding-program",
           "legal-feed",
           "open-data-portal",
-          "infrastructure-directory"
+          "infrastructure-directory",
+          "open-textbook",
+          "museum-archive",
+          "language-resource",
+          "civic-tool",
+          "telemetry-feed",
+          "scientific-portal"
         ]
       },
       "description": "One or more artifact types describing this resource."

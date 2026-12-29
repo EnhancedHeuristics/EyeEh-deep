@@ -1,0 +1,2720 @@
+{
+  "schema_version": 1,
+  "collection": {
+    "id": "canada-open-science-health",
+    "name": "Canadian Open Science, Health, Marine & Agricultural Data",
+    "name_fr": "Science ouverte, santé publique, recherche marine et agriculture au Canada",
+    "summary": "Authoritative Canadian open science portals, public health surveillance and biomedical cohorts, marine and polar observatories, national research laboratories and computing platforms, research funding datasets, biodiversity networks, forestry inventories, and agricultural open data.",
+    "summary_fr": "Portails officiels canadiens de science ouverte, surveillance et cohortes de santé publique, observatoires marins et polaires, laboratoires nationaux et calcul de recherche, données de financement scientifique, réseaux de biodiversité, inventaires forestiers et données agricoles ouvertes.",
+    "jurisdiction": "CA",
+    "dimensions": [
+      "science-health-education"
+    ],
+    "status": "active",
+    "coverage_scopes": [
+      "canada-wide",
+      "provincial-territorial",
+      "regional",
+      "global-with-canada"
+    ],
+    "maintainer": "TitanHold / EyeEh-deep",
+    "roadmap_doc": "docs/ROADMAP.md",
+    "created_date": "2026-12-28",
+    "tags": [
+      "open-science",
+      "public-health",
+      "marine",
+      "polar",
+      "biodiversity",
+      "agriculture",
+      "canada"
+    ]
+  },
+  "categories": [
+    {
+      "id": "health-biomedical-data",
+      "name": "Health, Epidemiology & Biomedical Open Data",
+      "name_fr": "Santé, épidémiologie et données biomédicales ouvertes",
+      "short_name": "Health & Biomedical",
+      "short_name_fr": "Santé et biomédical",
+      "dimension": "science-health-education",
+      "description": "Public health surveillance dashboards, population health cohorts, clinical and drug registries, genomics platforms, and occupational health resources across Canada.",
+      "description_fr": "Tableaux de surveillance de santé publique, cohortes de population, registres pharmaceutiques, plateformes génomiques et santé au travail au Canada.",
+      "order": 1
+    },
+    {
+      "id": "marine-polar-earth-science",
+      "name": "Marine, Polar & Earth-Observation Science",
+      "name_fr": "Sciences marines, polaires et observation de la Terre",
+      "short_name": "Marine & Polar",
+      "short_name_fr": "Marin et polaire",
+      "dimension": "science-health-education",
+      "description": "Real-time ocean observatories, Arctic and cryospheric data catalogues, aquatic tracking networks, hydrological observatories, and space-agency open datasets.",
+      "description_fr": "Observatoires océaniques en temps réel, catalogues arctiques et cryosphériques, réseaux de suivi aquatique, observatoires hydrologiques et données spatiales ouvertes.",
+      "order": 2
+    },
+    {
+      "id": "physics-research-computing",
+      "name": "National Labs, Research Computing & Repositories",
+      "name_fr": "Laboratoires nationaux, calcul de recherche et dépôts",
+      "short_name": "Labs & Computing",
+      "short_name_fr": "Laboratoires et calcul",
+      "dimension": "science-health-education",
+      "description": "Major Canadian physics and astronomy facilities, high-performance research computing infrastructure, seminar archives, and institutional science repositories.",
+      "description_fr": "Grandes installations canadiennes de physique et d'astronomie, infrastructure de calcul de recherche, archives de séminaires et dépôts scientifiques institutionnels.",
+      "order": 3
+    },
+    {
+      "id": "research-funding-open-science",
+      "name": "Research Funding & Federal Open Science Portals",
+      "name_fr": "Financement de la recherche et portails fédéraux de science ouverte",
+      "short_name": "Funding & Science",
+      "short_name_fr": "Financement et science",
+      "dimension": "science-health-education",
+      "description": "Public granting-council awards databases, research facilities navigators, federal open-science initiatives, and government science library networks.",
+      "description_fr": "Bases publiques d'octrois des conseils subventionnaires, navigateur d'installations de recherche, initiatives fédérales de science ouverte et bibliothèques scientifiques.",
+      "order": 4
+    },
+    {
+      "id": "biodiversity-agriculture-forestry",
+      "name": "Biodiversity, Forestry & Agricultural Open Data",
+      "name_fr": "Biodiversité, foresterie et données agricoles ouvertes",
+      "short_name": "Biodiversity & Agri",
+      "short_name_fr": "Biodiversité et agri",
+      "dimension": "science-health-education",
+      "description": "Species occurrence and DNA barcoding databases, botanical checklists, soil and agri-food open data portals, food inspection records, and national forest inventories.",
+      "description_fr": "Bases d'observations d'espèces et de codes-barres ADN, répertoires botaniques, données pédologiques et agroalimentaires, inspection des aliments et inventaires forestiers.",
+      "order": 5
+    }
+  ],
+  "count": 54,
+  "entries": [
+    {
+      "id": "aafc-open-data-catalogue",
+      "name": "AAFC Open Data Catalogue (Open Government Portal)",
+      "category": "biodiversity-agriculture-forestry",
+      "entry_type": [
+        "open-data-portal",
+        "dataset"
+      ],
+      "url": "https://search.open.canada.ca/opendata/?owner_org=aafc-aac",
+      "summary": "Official Government of Canada Open Government Portal search slice indexing Agriculture and Agri-Food Canada (AAFC) datasets on crop inventories, soils, agro-climate, droughts, and agri-food research.",
+      "creators": [
+        "Agriculture and Agri-Food Canada"
+      ],
+      "coverage": {
+        "scope": "canada-wide"
+      },
+      "access": "free-open",
+      "status": "active",
+      "license": "Open Government Licence - Canada",
+      "formats": [
+        "CSV",
+        "GeoTIFF",
+        "GeoJSON",
+        "Shapefile",
+        "HTML"
+      ],
+      "key_metrics": "401 published CKAN datasets indexed under owner_org aafc-aac (verified via Open Canada API).",
+      "tags": [
+        "aafc",
+        "agriculture",
+        "open-data",
+        "ckan",
+        "crops",
+        "canada"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "col-science-health",
+        "added_date": "2026-12-28"
+      },
+      "collection": "canada-open-science-health",
+      "collection_name": "Canadian Open Science, Health, Marine & Agricultural Data",
+      "jurisdiction": "CA",
+      "city": "",
+      "category_name": "Biodiversity, Forestry & Agricultural Open Data",
+      "dimension": "science-health-education"
+    },
+    {
+      "id": "arcticnet-research",
+      "name": "ArcticNet",
+      "category": "marine-polar-earth-science",
+      "entry_type": [
+        "scientific-portal",
+        "platform"
+      ],
+      "url": "https://arcticnet.ca/",
+      "summary": "Canadian research network bringing together scientists, Inuit, and northern partners to study the impacts of climate change and modernization in the coastal and terrestrial Canadian Arctic.",
+      "creators": [
+        "ArcticNet"
+      ],
+      "coverage": {
+        "scope": "canada-wide"
+      },
+      "access": "free-open",
+      "status": "active",
+      "formats": [
+        "HTML",
+        "PDF"
+      ],
+      "tags": [
+        "arctic",
+        "northern-research",
+        "climate",
+        "polar",
+        "canada"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "academic",
+        "added_by": "col-science-health",
+        "added_date": "2026-12-28"
+      },
+      "collection": "canada-open-science-health",
+      "collection_name": "Canadian Open Science, Health, Marine & Agricultural Data",
+      "jurisdiction": "CA",
+      "city": "",
+      "category_name": "Marine, Polar & Earth-Observation Science",
+      "dimension": "science-health-education"
+    },
+    {
+      "id": "bccdc-disease-control",
+      "name": "BC Centre for Disease Control (BCCDC)",
+      "category": "health-biomedical-data",
+      "jurisdiction": "BC",
+      "entry_type": [
+        "scientific-portal",
+        "dataset",
+        "platform"
+      ],
+      "url": "https://www.bccdc.ca/",
+      "summary": "Provincial public health agency for British Columbia publishing communicable disease surveillance reports, laboratory guidance, environmental health alerts, and open population-health resources.",
+      "creators": [
+        "BC Centre for Disease Control"
+      ],
+      "coverage": {
+        "scope": "provincial-territorial"
+      },
+      "access": "free-open",
+      "status": "active",
+      "formats": [
+        "HTML",
+        "PDF",
+        "CSV"
+      ],
+      "tags": [
+        "bc",
+        "public-health",
+        "surveillance",
+        "communicable-disease"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "col-science-health",
+        "added_date": "2026-12-28"
+      },
+      "collection": "canada-open-science-health",
+      "collection_name": "Canadian Open Science, Health, Marine & Agricultural Data",
+      "city": "",
+      "category_name": "Health, Epidemiology & Biomedical Open Data",
+      "dimension": "science-health-education"
+    },
+    {
+      "id": "bold-systems-barcoding",
+      "name": "BOLD Systems (Barcode of Life Data Systems)",
+      "category": "biodiversity-agriculture-forestry",
+      "entry_type": [
+        "scientific-portal",
+        "dataset",
+        "platform"
+      ],
+      "url": "https://boldsystems.org/",
+      "summary": "Cloud-based DNA barcoding informatics and reference library created at the University of Guelph in Ontario, supporting species identification and global biodiversity discovery.",
+      "creators": [
+        "Centre for Biodiversity Genomics",
+        "University of Guelph"
+      ],
+      "coverage": {
+        "scope": "global-with-canada"
+      },
+      "access": "free-open",
+      "status": "active",
+      "formats": [
+        "HTML",
+        "CSV",
+        "FASTA",
+        "JSON"
+      ],
+      "tags": [
+        "dna-barcoding",
+        "genomics",
+        "biodiversity",
+        "guelph",
+        "canada"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "academic",
+        "added_by": "col-science-health",
+        "added_date": "2026-12-28"
+      },
+      "collection": "canada-open-science-health",
+      "collection_name": "Canadian Open Science, Health, Marine & Agricultural Data",
+      "jurisdiction": "CA",
+      "city": "",
+      "category_name": "Biodiversity, Forestry & Agricultural Open Data",
+      "dimension": "science-health-education"
+    },
+    {
+      "id": "canadensys-biodiversity",
+      "name": "Canadensys",
+      "category": "biodiversity-agriculture-forestry",
+      "entry_type": [
+        "scientific-portal",
+        "dataset",
+        "platform"
+      ],
+      "url": "https://www.canadensys.net/",
+      "summary": "Pan-Canadian biodiversity information network publishing specimen records, checklists, and taxonomic tools from Canadian university collections, botanical gardens, and museums.",
+      "creators": [
+        "Canadensys"
+      ],
+      "coverage": {
+        "scope": "canada-wide"
+      },
+      "access": "free-open",
+      "status": "active",
+      "formats": [
+        "HTML",
+        "CSV",
+        "DarwinCore"
+      ],
+      "tags": [
+        "biodiversity",
+        "taxonomy",
+        "specimens",
+        "botany",
+        "canada"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "academic",
+        "added_by": "col-science-health",
+        "added_date": "2026-12-28"
+      },
+      "collection": "canada-open-science-health",
+      "collection_name": "Canadian Open Science, Health, Marine & Agricultural Data",
+      "jurisdiction": "CA",
+      "city": "",
+      "category_name": "Biodiversity, Forestry & Agricultural Open Data",
+      "dimension": "science-health-education"
+    },
+    {
+      "id": "cadc-astronomy-data-centre",
+      "name": "Canadian Astronomy Data Centre (CADC)",
+      "category": "physics-research-computing",
+      "entry_type": [
+        "scientific-portal",
+        "archive",
+        "dataset"
+      ],
+      "url": "https://www.cadc-ccda.hia-iha.nrc-cnrc.gc.ca/en/",
+      "summary": "National astronomical data archive operated by the National Research Council Canada serving telescope observations, sky surveys, and Virtual Observatory services to researchers worldwide.",
+      "creators": [
+        "National Research Council Canada"
+      ],
+      "coverage": {
+        "scope": "global-with-canada"
+      },
+      "access": "free-open",
+      "status": "active",
+      "formats": [
+        "FITS",
+        "HTML",
+        "XML"
+      ],
+      "tags": [
+        "astronomy",
+        "nrc",
+        "telescopes",
+        "archive",
+        "canada"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "academic",
+        "added_by": "col-science-health",
+        "added_date": "2026-12-28"
+      },
+      "collection": "canada-open-science-health",
+      "collection_name": "Canadian Open Science, Health, Marine & Agricultural Data",
+      "jurisdiction": "CA",
+      "city": "",
+      "category_name": "National Labs, Research Computing & Repositories",
+      "dimension": "science-health-education"
+    },
+    {
+      "id": "ccs-cancer-statistics",
+      "name": "Canadian Cancer Statistics & Interactive Dashboard",
+      "category": "health-biomedical-data",
+      "entry_type": [
+        "dataset",
+        "web-app",
+        "scientific-portal"
+      ],
+      "url": "https://cancer.ca/en/research/cancer-statistics",
+      "demo_url": "https://cancerstats.ca/",
+      "summary": "Collaborative national cancer statistics program publishing incidence, mortality, survival, and projection estimates alongside the interactive Canadian Cancer Statistics Dashboard (CCSD).",
+      "creators": [
+        "Canadian Cancer Society",
+        "Canadian Cancer Statistics Advisory Committee"
+      ],
+      "coverage": {
+        "scope": "canada-wide"
+      },
+      "access": "free-open",
+      "status": "active",
+      "formats": [
+        "HTML",
+        "PDF",
+        "Dashboard"
+      ],
+      "tags": [
+        "cancer",
+        "epidemiology",
+        "surveillance",
+        "dashboard",
+        "canada"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "col-science-health",
+        "added_date": "2026-12-28"
+      },
+      "collection": "canada-open-science-health",
+      "collection_name": "Canadian Open Science, Health, Marine & Agricultural Data",
+      "jurisdiction": "CA",
+      "city": "",
+      "category_name": "Health, Epidemiology & Biomedical Open Data",
+      "dimension": "science-health-education"
+    },
+    {
+      "id": "ccohs-occupational-health",
+      "name": "Canadian Centre for Occupational Health and Safety (CCOHS)",
+      "category": "health-biomedical-data",
+      "entry_type": [
+        "scientific-portal",
+        "platform",
+        "document"
+      ],
+      "url": "https://www.ccohs.ca/",
+      "summary": "National agency promoting safe and healthy working environments in Canada through open fact sheets, chemical safety guidance, workplace legislation summaries, and occupational-health tools.",
+      "creators": [
+        "Canadian Centre for Occupational Health and Safety"
+      ],
+      "coverage": {
+        "scope": "canada-wide"
+      },
+      "access": "free-open",
+      "status": "active",
+      "formats": [
+        "HTML",
+        "PDF"
+      ],
+      "tags": [
+        "occupational-health",
+        "workplace-safety",
+        "ccohs",
+        "canada"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "col-science-health",
+        "added_date": "2026-12-28"
+      },
+      "collection": "canada-open-science-health",
+      "collection_name": "Canadian Open Science, Health, Marine & Agricultural Data",
+      "jurisdiction": "CA",
+      "city": "",
+      "category_name": "Health, Epidemiology & Biomedical Open Data",
+      "dimension": "science-health-education"
+    },
+    {
+      "id": "ccin-cryospheric-network",
+      "name": "Canadian Cryospheric Information Network (CCIN)",
+      "category": "marine-polar-earth-science",
+      "entry_type": [
+        "scientific-portal",
+        "archive",
+        "dataset"
+      ],
+      "url": "https://ccin.ca/index.html",
+      "summary": "National network facilitating access to snow, sea-ice, glacier, permafrost, and polar data and educational information for Canadian cryospheric researchers and the public.",
+      "creators": [
+        "Canadian Cryospheric Information Network",
+        "University of Waterloo"
+      ],
+      "coverage": {
+        "scope": "canada-wide"
+      },
+      "access": "free-open",
+      "status": "active",
+      "formats": [
+        "HTML",
+        "CSV"
+      ],
+      "tags": [
+        "cryosphere",
+        "sea-ice",
+        "glaciers",
+        "permafrost",
+        "canada"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "academic",
+        "added_by": "col-science-health",
+        "added_date": "2026-12-28"
+      },
+      "collection": "canada-open-science-health",
+      "collection_name": "Canadian Open Science, Health, Marine & Agricultural Data",
+      "jurisdiction": "CA",
+      "city": "",
+      "category_name": "Marine, Polar & Earth-Observation Science",
+      "dimension": "science-health-education"
+    },
+    {
+      "id": "statcan-chms",
+      "name": "Canadian Health Measures Survey (CHMS)",
+      "category": "health-biomedical-data",
+      "entry_type": [
+        "dataset",
+        "scientific-portal"
+      ],
+      "url": "https://www.statcan.gc.ca/en/survey/household/5071",
+      "summary": "Ongoing national survey operated by Statistics Canada in partnership with Health Canada and PHAC collecting direct physical health measurements, biospecimens, and environmental biomonitoring indicators across Canada.",
+      "creators": [
+        "Statistics Canada",
+        "Health Canada",
+        "Public Health Agency of Canada"
+      ],
+      "coverage": {
+        "scope": "canada-wide"
+      },
+      "access": "free-open",
+      "status": "active",
+      "license": "Statistics Canada Open Licence",
+      "formats": [
+        "HTML",
+        "CSV"
+      ],
+      "tags": [
+        "chms",
+        "biomonitoring",
+        "statcan",
+        "health-survey",
+        "canada"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "col-science-health",
+        "added_date": "2026-12-28"
+      },
+      "collection": "canada-open-science-health",
+      "collection_name": "Canadian Open Science, Health, Marine & Agricultural Data",
+      "jurisdiction": "CA",
+      "city": "",
+      "category_name": "Health, Epidemiology & Biomedical Open Data",
+      "dimension": "science-health-education"
+    },
+    {
+      "id": "cihr-portal",
+      "name": "Canadian Institutes of Health Research (CIHR)",
+      "category": "health-biomedical-data",
+      "entry_type": [
+        "scientific-portal",
+        "platform"
+      ],
+      "url": "https://cihr-irsc.gc.ca/e/193.html",
+      "summary": "Canada's federal funding agency for health research, connecting 13 national institutes across biomedical, clinical, health-systems, and population-health sciences with open policy guidance and program publications.",
+      "creators": [
+        "Canadian Institutes of Health Research"
+      ],
+      "coverage": {
+        "scope": "canada-wide"
+      },
+      "access": "free-open",
+      "status": "active",
+      "formats": [
+        "HTML",
+        "PDF"
+      ],
+      "tags": [
+        "cihr",
+        "health-research",
+        "biomedical",
+        "federal",
+        "canada"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "col-science-health",
+        "added_date": "2026-12-28"
+      },
+      "collection": "canada-open-science-health",
+      "collection_name": "Canadian Open Science, Health, Marine & Agricultural Data",
+      "jurisdiction": "CA",
+      "city": "",
+      "category_name": "Health, Epidemiology & Biomedical Open Data",
+      "dimension": "science-health-education"
+    },
+    {
+      "id": "canadian-light-source",
+      "name": "Canadian Light Source (CLS)",
+      "category": "physics-research-computing",
+      "jurisdiction": "SK",
+      "entry_type": [
+        "scientific-portal",
+        "platform"
+      ],
+      "url": "https://www.lightsource.ca/",
+      "summary": "Canada's national synchrotron light facility at the University of Saskatchewan supporting beamline experiments in health, agriculture, environment, and materials science.",
+      "creators": [
+        "Canadian Light Source",
+        "University of Saskatchewan"
+      ],
+      "coverage": {
+        "scope": "canada-wide"
+      },
+      "access": "free-open",
+      "status": "active",
+      "formats": [
+        "HTML",
+        "PDF"
+      ],
+      "tags": [
+        "synchrotron",
+        "beamline",
+        "physics",
+        "sk",
+        "canada"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "academic",
+        "added_by": "col-science-health",
+        "added_date": "2026-12-28"
+      },
+      "collection": "canada-open-science-health",
+      "collection_name": "Canadian Open Science, Health, Marine & Agricultural Data",
+      "city": "",
+      "category_name": "National Labs, Research Computing & Repositories",
+      "dimension": "science-health-education"
+    },
+    {
+      "id": "clsa-aging-study",
+      "name": "Canadian Longitudinal Study on Aging (CLSA)",
+      "category": "health-biomedical-data",
+      "entry_type": [
+        "scientific-portal",
+        "dataset",
+        "platform"
+      ],
+      "url": "https://www.clsa-elcv.ca/",
+      "summary": "National longitudinal research platform studying healthy aging across biological, medical, psychological, social, and lifestyle dimensions with public metadata, protocols, and researcher data-access tools.",
+      "creators": [
+        "Canadian Longitudinal Study on Aging"
+      ],
+      "coverage": {
+        "scope": "canada-wide"
+      },
+      "access": "academic-request",
+      "status": "active",
+      "formats": [
+        "HTML",
+        "PDF"
+      ],
+      "tags": [
+        "aging",
+        "longitudinal",
+        "cohort",
+        "epidemiology",
+        "canada"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "academic",
+        "added_by": "col-science-health",
+        "added_date": "2026-12-28"
+      },
+      "collection": "canada-open-science-health",
+      "collection_name": "Canadian Open Science, Health, Marine & Agricultural Data",
+      "jurisdiction": "CA",
+      "city": "",
+      "category_name": "Health, Epidemiology & Biomedical Open Data",
+      "dimension": "science-health-education"
+    },
+    {
+      "id": "hc-canadian-nutrient-file",
+      "name": "Canadian Nutrient File 2026 (Health Infobase)",
+      "category": "health-biomedical-data",
+      "entry_type": [
+        "dataset",
+        "web-app",
+        "scientific-portal"
+      ],
+      "url": "https://health-infobase.canada.ca/nutrition/canadian-nutrient-file/",
+      "summary": "Interactive federal nutrition database on Health Infobase presenting nutrient profiles for foods included in the 2026 Canadian Nutrient File for dietary research, public health analysis, and consumer reference.",
+      "creators": [
+        "Health Canada",
+        "Public Health Agency of Canada"
+      ],
+      "coverage": {
+        "scope": "canada-wide"
+      },
+      "access": "free-open",
+      "status": "active",
+      "license": "Open Government Licence - Canada",
+      "formats": [
+        "HTML",
+        "CSV",
+        "Dashboard"
+      ],
+      "tags": [
+        "nutrition",
+        "food",
+        "health-canada",
+        "infobase",
+        "canada"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "col-science-health",
+        "added_date": "2026-12-28"
+      },
+      "collection": "canada-open-science-health",
+      "collection_name": "Canadian Open Science, Health, Marine & Agricultural Data",
+      "jurisdiction": "CA",
+      "city": "",
+      "category_name": "Health, Epidemiology & Biomedical Open Data",
+      "dimension": "science-health-education"
+    },
+    {
+      "id": "conp-open-neuroscience",
+      "name": "Canadian Open Neuroscience Platform (CONP)",
+      "category": "health-biomedical-data",
+      "entry_type": [
+        "scientific-portal",
+        "platform",
+        "dataset"
+      ],
+      "url": "https://conp.ca/",
+      "demo_url": "https://portal.conp.ca/",
+      "summary": "Pan-Canadian open-science consortium providing an open portal for sharing neuroscience datasets, reproducible analytical pipelines, neuroimaging tools, and open training resources.",
+      "creators": [
+        "Canadian Open Neuroscience Platform"
+      ],
+      "coverage": {
+        "scope": "canada-wide"
+      },
+      "access": "free-open",
+      "status": "active",
+      "formats": [
+        "HTML",
+        "JSON",
+        "NIfTI"
+      ],
+      "tags": [
+        "neuroscience",
+        "open-science",
+        "neuroimaging",
+        "pipelines",
+        "canada"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "academic",
+        "added_by": "col-science-health",
+        "added_date": "2026-12-28"
+      },
+      "collection": "canada-open-science-health",
+      "collection_name": "Canadian Open Science, Health, Marine & Agricultural Data",
+      "jurisdiction": "CA",
+      "city": "",
+      "category_name": "Health, Epidemiology & Biomedical Open Data",
+      "dimension": "science-health-education"
+    },
+    {
+      "id": "aafc-cansis-soil-data",
+      "name": "Canadian Soil Information Service (CanSIS)",
+      "category": "biodiversity-agriculture-forestry",
+      "entry_type": [
+        "scientific-portal",
+        "dataset",
+        "archive"
+      ],
+      "url": "https://sis.agr.gc.ca/cansis/",
+      "summary": "Agriculture and Agri-Food Canada's authoritative online archive for Canadian soil surveys, national ecological frameworks, Soil Landscapes of Canada, and spatial soil-map datasets.",
+      "creators": [
+        "Agriculture and Agri-Food Canada"
+      ],
+      "coverage": {
+        "scope": "canada-wide"
+      },
+      "access": "free-open",
+      "status": "active",
+      "license": "Open Government Licence - Canada",
+      "formats": [
+        "HTML",
+        "Shapefile",
+        "PDF",
+        "CSV"
+      ],
+      "tags": [
+        "soil",
+        "agriculture",
+        "aafc",
+        "gis",
+        "canada"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "col-science-health",
+        "added_date": "2026-12-28"
+      },
+      "collection": "canada-open-science-health",
+      "collection_name": "Canadian Open Science, Health, Marine & Agricultural Data",
+      "jurisdiction": "CA",
+      "city": "",
+      "category_name": "Biodiversity, Forestry & Agricultural Open Data",
+      "dimension": "science-health-education"
+    },
+    {
+      "id": "csa-open-data-portal",
+      "name": "Canadian Space Agency Open Data Portal",
+      "category": "marine-polar-earth-science",
+      "entry_type": [
+        "open-data-portal",
+        "scientific-portal",
+        "dataset"
+      ],
+      "url": "https://www.asc-csa.gc.ca/eng/open-data/",
+      "summary": "Official Canadian Space Agency portal publishing open Earth-observation, space-weather, atmospheric, astronomy, and satellite mission datasets alongside open-government documentation.",
+      "creators": [
+        "Canadian Space Agency"
+      ],
+      "coverage": {
+        "scope": "canada-wide"
+      },
+      "access": "free-open",
+      "status": "active",
+      "license": "Open Government Licence - Canada",
+      "formats": [
+        "HTML",
+        "CSV",
+        "GeoTIFF",
+        "FITS"
+      ],
+      "tags": [
+        "space",
+        "earth-observation",
+        "satellites",
+        "csa",
+        "canada"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "col-science-health",
+        "added_date": "2026-12-28"
+      },
+      "collection": "canada-open-science-health",
+      "collection_name": "Canadian Open Science, Health, Marine & Agricultural Data",
+      "jurisdiction": "CA",
+      "city": "",
+      "category_name": "Marine, Polar & Earth-Observation Science",
+      "dimension": "science-health-education"
+    },
+    {
+      "id": "canarie-research-network",
+      "name": "CANARIE",
+      "category": "physics-research-computing",
+      "entry_type": [
+        "scientific-portal",
+        "platform"
+      ],
+      "url": "https://www.canarie.ca/",
+      "summary": "National ultra-high-speed research and education network organization connecting Canadian universities, colleges, government labs, and innovation hubs, alongside research-software and identity programs.",
+      "creators": [
+        "CANARIE"
+      ],
+      "coverage": {
+        "scope": "canada-wide"
+      },
+      "access": "free-open",
+      "status": "active",
+      "formats": [
+        "HTML",
+        "PDF"
+      ],
+      "tags": [
+        "research-network",
+        "nren",
+        "cybersecurity",
+        "canada"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "col-science-health",
+        "added_date": "2026-12-28"
+      },
+      "collection": "canada-open-science-health",
+      "collection_name": "Canadian Open Science, Health, Marine & Agricultural Data",
+      "jurisdiction": "CA",
+      "city": "",
+      "category_name": "National Labs, Research Computing & Repositories",
+      "dimension": "science-health-education"
+    },
+    {
+      "id": "canpath-population-cohort",
+      "name": "CanPath (Canadian Partnership for Tomorrow's Health)",
+      "category": "health-biomedical-data",
+      "entry_type": [
+        "scientific-portal",
+        "dataset",
+        "platform"
+      ],
+      "url": "https://canpath.ca/",
+      "summary": "Canada's largest population health cohort research platform, bringing together regional longitudinal cohorts, biosamples, and harmonized questionnaire data for chronic disease and cancer research.",
+      "creators": [
+        "CanPath"
+      ],
+      "coverage": {
+        "scope": "canada-wide"
+      },
+      "access": "academic-request",
+      "status": "active",
+      "formats": [
+        "HTML",
+        "CSV"
+      ],
+      "tags": [
+        "cohort",
+        "epidemiology",
+        "biobank",
+        "chronic-disease",
+        "canada"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "academic",
+        "added_by": "col-science-health",
+        "added_date": "2026-12-28"
+      },
+      "notes": "Public documentation and data dictionaries are browsable online; researcher access to individual-level cohort data requires formal ethics and access review.",
+      "collection": "canada-open-science-health",
+      "collection_name": "Canadian Open Science, Health, Marine & Agricultural Data",
+      "jurisdiction": "CA",
+      "city": "",
+      "category_name": "Health, Epidemiology & Biomedical Open Data",
+      "dimension": "science-health-education"
+    },
+    {
+      "id": "cbrain-mcgill-platform",
+      "name": "CBRAIN Distributed Research Platform",
+      "category": "physics-research-computing",
+      "entry_type": [
+        "platform",
+        "source-code",
+        "scientific-portal"
+      ],
+      "url": "https://cbrain.ca/",
+      "summary": "Web-based collaborative research platform developed at McGill University enabling researchers to run large-scale data analysis and neuroimaging pipelines across distributed high-performance computing centres.",
+      "creators": [
+        "McGill University",
+        "MCIN"
+      ],
+      "coverage": {
+        "scope": "canada-wide"
+      },
+      "access": "free-account",
+      "status": "active",
+      "open_source": true,
+      "formats": [
+        "HTML",
+        "JSON"
+      ],
+      "tags": [
+        "neuroimaging",
+        "hpc",
+        "open-science",
+        "mcgill",
+        "canada"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "academic",
+        "added_by": "col-science-health",
+        "added_date": "2026-12-28"
+      },
+      "collection": "canada-open-science-health",
+      "collection_name": "Canadian Open Science, Health, Marine & Agricultural Data",
+      "jurisdiction": "CA",
+      "city": "",
+      "category_name": "National Labs, Research Computing & Repositories",
+      "dimension": "science-health-education"
+    },
+    {
+      "id": "cfi-research-facilities-navigator",
+      "name": "CFI Research Facilities Navigator",
+      "category": "research-funding-open-science",
+      "entry_type": [
+        "registry",
+        "scientific-portal",
+        "platform"
+      ],
+      "url": "https://navigator.innovation.ca/en",
+      "summary": "Online directory operated by the Canada Foundation for Innovation indexing publicly funded research labs, equipment, and specialized facilities at Canadian universities, colleges, and research hospitals.",
+      "creators": [
+        "Canada Foundation for Innovation"
+      ],
+      "coverage": {
+        "scope": "canada-wide"
+      },
+      "access": "free-open",
+      "status": "active",
+      "formats": [
+        "HTML"
+      ],
+      "tags": [
+        "cfi",
+        "research-facilities",
+        "labs",
+        "directory",
+        "canada"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "col-science-health",
+        "added_date": "2026-12-28"
+      },
+      "collection": "canada-open-science-health",
+      "collection_name": "Canadian Open Science, Health, Marine & Agricultural Data",
+      "jurisdiction": "CA",
+      "city": "",
+      "category_name": "Research Funding & Federal Open Science Portals",
+      "dimension": "science-health-education"
+    },
+    {
+      "id": "cfia-open-data-catalogue",
+      "name": "CFIA Open Data Catalogue (Open Government Portal)",
+      "category": "biodiversity-agriculture-forestry",
+      "entry_type": [
+        "open-data-portal",
+        "dataset"
+      ],
+      "url": "https://search.open.canada.ca/opendata/?owner_org=cfia-acia",
+      "summary": "Official Government of Canada Open Government Portal search slice indexing Canadian Food Inspection Agency (CFIA) datasets covering food safety, plant health, animal health, and regulatory inspections.",
+      "creators": [
+        "Canadian Food Inspection Agency"
+      ],
+      "coverage": {
+        "scope": "canada-wide"
+      },
+      "access": "free-open",
+      "status": "active",
+      "license": "Open Government Licence - Canada",
+      "formats": [
+        "CSV",
+        "JSON",
+        "XLSX",
+        "HTML"
+      ],
+      "key_metrics": "292 published CKAN datasets indexed under owner_org cfia-acia (verified via Open Canada API).",
+      "tags": [
+        "cfia",
+        "food-safety",
+        "agriculture",
+        "open-data",
+        "ckan",
+        "canada"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "col-science-health",
+        "added_date": "2026-12-28"
+      },
+      "collection": "canada-open-science-health",
+      "collection_name": "Canadian Open Science, Health, Marine & Agricultural Data",
+      "jurisdiction": "CA",
+      "city": "",
+      "category_name": "Biodiversity, Forestry & Agricultural Open Data",
+      "dimension": "science-health-education"
+    },
+    {
+      "id": "cgen-computational-genomics",
+      "name": "CGEn (Canadian Genomics Enterprise)",
+      "category": "health-biomedical-data",
+      "entry_type": [
+        "scientific-portal",
+        "platform"
+      ],
+      "url": "https://www.cgen.ca/",
+      "summary": "Canada's national platform for genome sequencing, bioinformatics tools, and genomics research infrastructure serving academic, public, and private-sector scientists.",
+      "creators": [
+        "CGEn"
+      ],
+      "coverage": {
+        "scope": "canada-wide"
+      },
+      "access": "academic-request",
+      "status": "active",
+      "formats": [
+        "HTML"
+      ],
+      "tags": [
+        "genomics",
+        "sequencing",
+        "bioinformatics",
+        "infrastructure",
+        "canada"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "col-science-health",
+        "added_date": "2026-12-28"
+      },
+      "collection": "canada-open-science-health",
+      "collection_name": "Canadian Open Science, Health, Marine & Agricultural Data",
+      "jurisdiction": "CA",
+      "city": "",
+      "category_name": "Health, Epidemiology & Biomedical Open Data",
+      "dimension": "science-health-education"
+    },
+    {
+      "id": "cifar-research-institute",
+      "name": "CIFAR (Canadian Institute for Advanced Research)",
+      "category": "physics-research-computing",
+      "entry_type": [
+        "scientific-portal",
+        "platform"
+      ],
+      "url": "https://cifar.ca/",
+      "summary": "Canadian-based global research organization convening interdisciplinary programs across AI, quantum information, life sciences, and society with open reports, lectures, and policy publications.",
+      "creators": [
+        "CIFAR"
+      ],
+      "coverage": {
+        "scope": "global-with-canada"
+      },
+      "access": "free-open",
+      "status": "active",
+      "formats": [
+        "HTML",
+        "PDF"
+      ],
+      "tags": [
+        "cifar",
+        "ai",
+        "quantum",
+        "research",
+        "canada"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "col-science-health",
+        "added_date": "2026-12-28"
+      },
+      "collection": "canada-open-science-health",
+      "collection_name": "Canadian Open Science, Health, Marine & Agricultural Data",
+      "jurisdiction": "CA",
+      "city": "",
+      "category_name": "National Labs, Research Computing & Repositories",
+      "dimension": "science-health-education"
+    },
+    {
+      "id": "cihi-data-holdings",
+      "name": "CIHI Data Holdings",
+      "category": "health-biomedical-data",
+      "entry_type": [
+        "scientific-portal",
+        "dataset",
+        "platform"
+      ],
+      "url": "https://www.cihi.ca/en/access-data-and-reports/data-holdings",
+      "related_urls": [
+        {
+          "label": "CIHI Quick Stats",
+          "url": "https://www.cihi.ca/en/quick-stats"
+        }
+      ],
+      "summary": "Directory of national health-system databases maintained by the Canadian Institute for Health Information covering hospital discharges, emergency visits, prescription drugs, health workforce, and health spending.",
+      "creators": [
+        "Canadian Institute for Health Information"
+      ],
+      "coverage": {
+        "scope": "canada-wide"
+      },
+      "access": "free-open",
+      "status": "active",
+      "formats": [
+        "HTML",
+        "XLSX",
+        "CSV"
+      ],
+      "tags": [
+        "cihi",
+        "health-systems",
+        "hospitals",
+        "workforce",
+        "canada"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "col-science-health",
+        "added_date": "2026-12-28"
+      },
+      "notes": "Aggregate reports and Quick Stats are free and open; record-level extracts require data-access approval.",
+      "collection": "canada-open-science-health",
+      "collection_name": "Canadian Open Science, Health, Marine & Agricultural Data",
+      "jurisdiction": "CA",
+      "city": "",
+      "category_name": "Health, Epidemiology & Biomedical Open Data",
+      "dimension": "science-health-education"
+    },
+    {
+      "id": "cihr-funding-decisions",
+      "name": "CIHR Funding Decisions Database",
+      "category": "research-funding-open-science",
+      "entry_type": [
+        "registry",
+        "web-app",
+        "funding-program"
+      ],
+      "url": "https://webapps.cihr-irsc.gc.ca/decisions/p/main.html?lang=en",
+      "summary": "Searchable public database of health-research grants and awards approved by the Canadian Institutes of Health Research, filterable by researcher, institution, program, competition date, and research theme.",
+      "creators": [
+        "Canadian Institutes of Health Research"
+      ],
+      "coverage": {
+        "scope": "canada-wide"
+      },
+      "access": "free-open",
+      "status": "active",
+      "formats": [
+        "HTML"
+      ],
+      "tags": [
+        "cihr",
+        "grants",
+        "funding-decisions",
+        "health-research",
+        "canada"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "col-science-health",
+        "added_date": "2026-12-28"
+      },
+      "collection": "canada-open-science-health",
+      "collection_name": "Canadian Open Science, Health, Marine & Agricultural Data",
+      "jurisdiction": "CA",
+      "city": "",
+      "category_name": "Research Funding & Federal Open Science Portals",
+      "dimension": "science-health-education"
+    },
+    {
+      "id": "cioos-ocean-catalogue",
+      "name": "CIOOS Ocean Data Catalogue",
+      "category": "marine-polar-earth-science",
+      "entry_type": [
+        "scientific-portal",
+        "dataset",
+        "open-data-portal"
+      ],
+      "url": "https://catalogue.cioos.ca/",
+      "summary": "Canadian Integrated Ocean Observing System (CIOOS) federated catalogue providing discovery and open access to oceanographic, coastal, and marine biodiversity datasets across Pacific, Atlantic, and St. Lawrence regions.",
+      "creators": [
+        "Canadian Integrated Ocean Observing System"
+      ],
+      "coverage": {
+        "scope": "canada-wide"
+      },
+      "access": "free-open",
+      "status": "active",
+      "formats": [
+        "NetCDF",
+        "CSV",
+        "JSON",
+        "HTML"
+      ],
+      "tags": [
+        "cioos",
+        "ocean",
+        "marine",
+        "federated-catalogue",
+        "canada"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "search-snippet",
+        "confidence": "medium",
+        "notes": "HTTP 403 to Python urllib user agent; HTTP 200 confirmed via curl.exe -I and verified via web search."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "col-science-health",
+        "added_date": "2026-12-28"
+      },
+      "collection": "canada-open-science-health",
+      "collection_name": "Canadian Open Science, Health, Marine & Agricultural Data",
+      "jurisdiction": "CA",
+      "city": "",
+      "category_name": "Marine, Polar & Earth-Observation Science",
+      "dimension": "science-health-education"
+    },
+    {
+      "id": "dfo-meds-ocean-data",
+      "name": "DFO Marine Environmental Data Section (MEDS)",
+      "category": "marine-polar-earth-science",
+      "entry_type": [
+        "scientific-portal",
+        "archive",
+        "dataset"
+      ],
+      "url": "https://www.meds-sdmm.dfo-mpo.gc.ca/",
+      "summary": "Fisheries and Oceans Canada oceanographic archive managing wave-buoy records, water-level observations, drifting-buoy telemetry, and marine environmental datasets collected in Canadian and adjacent waters.",
+      "creators": [
+        "Fisheries and Oceans Canada"
+      ],
+      "coverage": {
+        "scope": "canada-wide"
+      },
+      "access": "free-open",
+      "status": "active",
+      "license": "Open Government Licence - Canada",
+      "formats": [
+        "CSV",
+        "NetCDF",
+        "HTML"
+      ],
+      "tags": [
+        "dfo",
+        "oceanography",
+        "buoys",
+        "marine",
+        "canada"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "col-science-health",
+        "added_date": "2026-12-28"
+      },
+      "collection": "canada-open-science-health",
+      "collection_name": "Canadian Open Science, Health, Marine & Agricultural Data",
+      "jurisdiction": "CA",
+      "city": "",
+      "category_name": "Marine, Polar & Earth-Observation Science",
+      "dimension": "science-health-education"
+    },
+    {
+      "id": "dfo-open-data-catalogue",
+      "name": "DFO Open Data Catalogue (Open Government Portal)",
+      "category": "marine-polar-earth-science",
+      "entry_type": [
+        "open-data-portal",
+        "dataset"
+      ],
+      "url": "https://search.open.canada.ca/opendata/?owner_org=dfo-mpo",
+      "summary": "Official Government of Canada Open Government Portal search slice indexing Fisheries and Oceans Canada (DFO) open datasets covering oceanography, bathymetry, marine ecosystems, aquaculture, and fisheries.",
+      "creators": [
+        "Fisheries and Oceans Canada"
+      ],
+      "coverage": {
+        "scope": "canada-wide"
+      },
+      "access": "free-open",
+      "status": "active",
+      "license": "Open Government Licence - Canada",
+      "formats": [
+        "CSV",
+        "GeoJSON",
+        "Shapefile",
+        "NetCDF",
+        "HTML"
+      ],
+      "key_metrics": "943 published CKAN datasets indexed under owner_org dfo-mpo (verified via Open Canada API).",
+      "tags": [
+        "dfo",
+        "open-data",
+        "ckan",
+        "fisheries",
+        "ocean",
+        "canada"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "col-science-health",
+        "added_date": "2026-12-28"
+      },
+      "collection": "canada-open-science-health",
+      "collection_name": "Canadian Open Science, Health, Marine & Agricultural Data",
+      "jurisdiction": "CA",
+      "city": "",
+      "category_name": "Marine, Polar & Earth-Observation Science",
+      "dimension": "science-health-education"
+    },
+    {
+      "id": "digital-research-alliance-ca",
+      "name": "Digital Research Alliance of Canada",
+      "category": "physics-research-computing",
+      "entry_type": [
+        "scientific-portal",
+        "platform"
+      ],
+      "url": "https://www.alliancecan.ca/en",
+      "summary": "National non-profit organization coordinating advanced research computing, research data management, and research software infrastructure for Canadian post-secondary researchers and institutions.",
+      "creators": [
+        "Digital Research Alliance of Canada"
+      ],
+      "coverage": {
+        "scope": "canada-wide"
+      },
+      "access": "free-account",
+      "status": "active",
+      "formats": [
+        "HTML",
+        "PDF"
+      ],
+      "tags": [
+        "hpc",
+        "research-computing",
+        "rdm",
+        "infrastructure",
+        "canada"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "academic",
+        "added_by": "col-science-health",
+        "added_date": "2026-12-28"
+      },
+      "collection": "canada-open-science-health",
+      "collection_name": "Canadian Open Science, Health, Marine & Agricultural Data",
+      "jurisdiction": "CA",
+      "city": "",
+      "category_name": "National Labs, Research Computing & Repositories",
+      "dimension": "science-health-education"
+    },
+    {
+      "id": "federal-science-libraries-network",
+      "name": "Federal Science Libraries Network (FSLN)",
+      "category": "research-funding-open-science",
+      "entry_type": [
+        "scientific-portal",
+        "archive",
+        "platform"
+      ],
+      "url": "https://science-libraries.canada.ca/eng/home/",
+      "summary": "Unified discovery portal connecting library collections, institutional repositories, and scientific information services across participating Government of Canada science-based departments.",
+      "creators": [
+        "Federal Science Libraries Network",
+        "National Research Council Canada"
+      ],
+      "coverage": {
+        "scope": "canada-wide"
+      },
+      "access": "free-open",
+      "status": "active",
+      "formats": [
+        "HTML",
+        "PDF"
+      ],
+      "tags": [
+        "libraries",
+        "open-science",
+        "federal",
+        "repositories",
+        "canada"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "col-science-health",
+        "added_date": "2026-12-28"
+      },
+      "collection": "canada-open-science-health",
+      "collection_name": "Canadian Open Science, Health, Marine & Agricultural Data",
+      "jurisdiction": "CA",
+      "city": "",
+      "category_name": "Research Funding & Federal Open Science Portals",
+      "dimension": "science-health-education"
+    },
+    {
+      "id": "gbif-canada-summary",
+      "name": "GBIF Canada Country Portal",
+      "category": "biodiversity-agriculture-forestry",
+      "entry_type": [
+        "scientific-portal",
+        "dataset",
+        "platform"
+      ],
+      "url": "https://www.gbif.org/country/CA/summary",
+      "summary": "Canadian country summary in the Global Biodiversity Information Facility aggregating open species-occurrence records, participating Canadian data publishers, and biodiversity datasets.",
+      "creators": [
+        "Global Biodiversity Information Facility"
+      ],
+      "coverage": {
+        "scope": "canada-wide"
+      },
+      "access": "free-open",
+      "status": "active",
+      "formats": [
+        "HTML",
+        "CSV",
+        "DarwinCore",
+        "JSON"
+      ],
+      "tags": [
+        "gbif",
+        "biodiversity",
+        "species-occurrences",
+        "canada"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "search-snippet",
+        "confidence": "medium",
+        "notes": "HTTP 403 bot/WAF protection observed on automated urllib and curl checks; URL confirmed via web search."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "col-science-health",
+        "added_date": "2026-12-28"
+      },
+      "collection": "canada-open-science-health",
+      "collection_name": "Canadian Open Science, Health, Marine & Agricultural Data",
+      "jurisdiction": "CA",
+      "city": "",
+      "category_name": "Biodiversity, Forestry & Agricultural Open Data",
+      "dimension": "science-health-education"
+    },
+    {
+      "id": "genome-canada",
+      "name": "Genome Canada",
+      "category": "health-biomedical-data",
+      "entry_type": [
+        "scientific-portal",
+        "funding-program"
+      ],
+      "url": "https://genomecanada.ca/",
+      "summary": "National non-profit organization funding large-scale genomics and bioscience research across Canada's health, agriculture, forestry, environment, and fisheries sectors.",
+      "creators": [
+        "Genome Canada"
+      ],
+      "coverage": {
+        "scope": "canada-wide"
+      },
+      "access": "free-open",
+      "status": "active",
+      "formats": [
+        "HTML",
+        "PDF"
+      ],
+      "tags": [
+        "genomics",
+        "bioscience",
+        "research-funding",
+        "canada"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "col-science-health",
+        "added_date": "2026-12-28"
+      },
+      "collection": "canada-open-science-health",
+      "collection_name": "Canadian Open Science, Health, Marine & Agricultural Data",
+      "jurisdiction": "CA",
+      "city": "",
+      "category_name": "Health, Epidemiology & Biomedical Open Data",
+      "dimension": "science-health-education"
+    },
+    {
+      "id": "gwf-observatories",
+      "name": "Global Water Futures Observatories (GWFO)",
+      "category": "marine-polar-earth-science",
+      "entry_type": [
+        "scientific-portal",
+        "telemetry-feed",
+        "platform"
+      ],
+      "url": "https://gwfo.ca/",
+      "summary": "National network of instrumented watersheds, lakes, and hydro-meteorological observatories operated by Canadian universities to monitor freshwater systems, snowpacks, glaciers, and water quality.",
+      "creators": [
+        "Global Water Futures Observatories",
+        "University of Saskatchewan"
+      ],
+      "coverage": {
+        "scope": "canada-wide"
+      },
+      "access": "free-open",
+      "status": "active",
+      "formats": [
+        "HTML",
+        "CSV"
+      ],
+      "tags": [
+        "hydrology",
+        "freshwater",
+        "observatories",
+        "watersheds",
+        "canada"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "academic",
+        "added_by": "col-science-health",
+        "added_date": "2026-12-28"
+      },
+      "collection": "canada-open-science-health",
+      "collection_name": "Canadian Open Science, Health, Marine & Agricultural Data",
+      "jurisdiction": "CA",
+      "city": "",
+      "category_name": "Marine, Polar & Earth-Observation Science",
+      "dimension": "science-health-education"
+    },
+    {
+      "id": "hakai-data-catalogue",
+      "name": "Hakai Data Catalogue",
+      "category": "marine-polar-earth-science",
+      "jurisdiction": "BC",
+      "entry_type": [
+        "scientific-portal",
+        "dataset",
+        "open-data-portal"
+      ],
+      "url": "https://catalogue.hakai.org/",
+      "related_urls": [
+        {
+          "label": "Hakai Institute",
+          "url": "https://hakai.org/"
+        }
+      ],
+      "summary": "Open coastal science metadata and dataset catalogue published by the Hakai Institute covering British Columbia oceanography, watersheds, kelp forests, glacial hydrology, and geospatial monitoring.",
+      "creators": [
+        "Hakai Institute"
+      ],
+      "coverage": {
+        "scope": "regional"
+      },
+      "access": "free-open",
+      "status": "active",
+      "formats": [
+        "HTML",
+        "CSV",
+        "NetCDF"
+      ],
+      "tags": [
+        "bc",
+        "coastal-science",
+        "oceanography",
+        "watersheds",
+        "hakai"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "col-science-health",
+        "added_date": "2026-12-28"
+      },
+      "collection": "canada-open-science-health",
+      "collection_name": "Canadian Open Science, Health, Marine & Agricultural Data",
+      "city": "",
+      "category_name": "Marine, Polar & Earth-Observation Science",
+      "dimension": "science-health-education"
+    },
+    {
+      "id": "hc-drug-product-database",
+      "name": "Health Canada Drug Product Database (DPD)",
+      "category": "health-biomedical-data",
+      "entry_type": [
+        "registry",
+        "dataset",
+        "web-app"
+      ],
+      "url": "https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html",
+      "summary": "Official Health Canada registry containing product-specific information on human, veterinary, disinfectant, and radiopharmaceutical drugs approved for use in Canada, with searchable records and downloadable extracts.",
+      "creators": [
+        "Health Canada"
+      ],
+      "coverage": {
+        "scope": "canada-wide"
+      },
+      "access": "free-open",
+      "status": "active",
+      "license": "Open Government Licence - Canada",
+      "formats": [
+        "HTML",
+        "CSV",
+        "JSON"
+      ],
+      "tags": [
+        "health-canada",
+        "drugs",
+        "pharmaceuticals",
+        "registry",
+        "canada"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "col-science-health",
+        "added_date": "2026-12-28"
+      },
+      "collection": "canada-open-science-health",
+      "collection_name": "Canadian Open Science, Health, Marine & Agricultural Data",
+      "jurisdiction": "CA",
+      "city": "",
+      "category_name": "Health, Epidemiology & Biomedical Open Data",
+      "dimension": "science-health-education"
+    },
+    {
+      "id": "phac-health-infobase",
+      "name": "Health Infobase (PHAC)",
+      "category": "health-biomedical-data",
+      "entry_type": [
+        "scientific-portal",
+        "web-app",
+        "dataset"
+      ],
+      "url": "https://health-infobase.canada.ca/",
+      "summary": "Public Health Agency of Canada hub hosting interactive dashboards, surveillance tools, and downloadable open health datasets on chronic diseases, respiratory viruses, injuries, mental health, and population health indicators.",
+      "creators": [
+        "Public Health Agency of Canada"
+      ],
+      "coverage": {
+        "scope": "canada-wide"
+      },
+      "access": "free-open",
+      "status": "active",
+      "license": "Open Government Licence - Canada",
+      "formats": [
+        "CSV",
+        "HTML",
+        "Dashboard"
+      ],
+      "tags": [
+        "public-health",
+        "surveillance",
+        "phac",
+        "epidemiology",
+        "canada"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "col-science-health",
+        "added_date": "2026-12-28"
+      },
+      "collection": "canada-open-science-health",
+      "collection_name": "Canadian Open Science, Health, Marine & Agricultural Data",
+      "jurisdiction": "CA",
+      "city": "",
+      "category_name": "Health, Epidemiology & Biomedical Open Data",
+      "dimension": "science-health-education"
+    },
+    {
+      "id": "inaturalist-canada",
+      "name": "iNaturalist.ca",
+      "category": "biodiversity-agriculture-forestry",
+      "entry_type": [
+        "platform",
+        "dataset",
+        "web-app"
+      ],
+      "url": "https://www.inaturalist.ca/",
+      "summary": "Canadian citizen-science biodiversity observation platform operated in partnership with the Canadian Wildlife Federation, NatureServe Canada, Parks Canada, and the Royal Ontario Museum.",
+      "creators": [
+        "Canadian Wildlife Federation",
+        "iNaturalist"
+      ],
+      "coverage": {
+        "scope": "canada-wide"
+      },
+      "access": "free-open",
+      "status": "active",
+      "formats": [
+        "HTML",
+        "CSV",
+        "JSON"
+      ],
+      "tags": [
+        "citizen-science",
+        "biodiversity",
+        "species",
+        "observations",
+        "canada"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "search-snippet",
+        "confidence": "medium",
+        "notes": "HTTP 403 bot/WAF protection observed on automated urllib and curl checks; URL confirmed via web search."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "col-science-health",
+        "added_date": "2026-12-28"
+      },
+      "collection": "canada-open-science-health",
+      "collection_name": "Canadian Open Science, Health, Marine & Agricultural Data",
+      "jurisdiction": "CA",
+      "city": "",
+      "category_name": "Biodiversity, Forestry & Agricultural Open Data",
+      "dimension": "science-health-education"
+    },
+    {
+      "id": "inspq-quebec-public-health",
+      "name": "Institut national de santé publique du Québec (INSPQ)",
+      "category": "health-biomedical-data",
+      "jurisdiction": "QC",
+      "entry_type": [
+        "scientific-portal",
+        "dataset",
+        "platform"
+      ],
+      "url": "https://www.inspq.qc.ca/",
+      "summary": "Québec's public health expertise and reference centre producing epidemiological surveillance, environmental health analyses, infectious-disease monitoring, and public research reports.",
+      "creators": [
+        "Institut national de santé publique du Québec"
+      ],
+      "coverage": {
+        "scope": "provincial-territorial"
+      },
+      "access": "free-open",
+      "status": "active",
+      "formats": [
+        "HTML",
+        "PDF"
+      ],
+      "tags": [
+        "quebec",
+        "inspq",
+        "public-health",
+        "epidemiology"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "search-snippet",
+        "confidence": "medium",
+        "notes": "HTTP 403 bot/WAF protection observed on automated urllib and curl checks; official domain verified via web search."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "col-science-health",
+        "added_date": "2026-12-28"
+      },
+      "collection": "canada-open-science-health",
+      "collection_name": "Canadian Open Science, Health, Marine & Agricultural Data",
+      "city": "",
+      "category_name": "Health, Epidemiology & Biomedical Open Data",
+      "dimension": "science-health-education"
+    },
+    {
+      "id": "cfs-nfis-forest-info",
+      "name": "National Forest Information System (NFIS)",
+      "category": "biodiversity-agriculture-forestry",
+      "entry_type": [
+        "scientific-portal",
+        "platform",
+        "dataset"
+      ],
+      "url": "https://ca.nfis.org/",
+      "summary": "Collaborative federal, provincial, and territorial platform supporting Canada's National Forest Inventory and sharing authoritative forest-cover, sustainability, and disturbance information.",
+      "creators": [
+        "Canadian Forest Service",
+        "Natural Resources Canada"
+      ],
+      "coverage": {
+        "scope": "canada-wide"
+      },
+      "access": "free-open",
+      "status": "active",
+      "formats": [
+        "HTML",
+        "GeoTIFF",
+        "CSV"
+      ],
+      "tags": [
+        "forestry",
+        "cfs",
+        "nfi",
+        "forest-inventory",
+        "canada"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "col-science-health",
+        "added_date": "2026-12-28"
+      },
+      "collection": "canada-open-science-health",
+      "collection_name": "Canadian Open Science, Health, Marine & Agricultural Data",
+      "jurisdiction": "CA",
+      "city": "",
+      "category_name": "Biodiversity, Forestry & Agricultural Open Data",
+      "dimension": "science-health-education"
+    },
+    {
+      "id": "cfs-opendata-nfis",
+      "name": "NFIS Open Data Portal (Canadian Forest Service)",
+      "category": "biodiversity-agriculture-forestry",
+      "entry_type": [
+        "open-data-portal",
+        "dataset"
+      ],
+      "url": "https://opendata.nfis.org/",
+      "summary": "Open data download hub operated under the National Forest Information System providing raster and geospatial datasets from Canadian Forest Service monitoring programs.",
+      "creators": [
+        "Canadian Forest Service",
+        "Natural Resources Canada"
+      ],
+      "coverage": {
+        "scope": "canada-wide"
+      },
+      "access": "free-open",
+      "status": "active",
+      "formats": [
+        "GeoTIFF",
+        "Shapefile",
+        "CSV",
+        "HTML"
+      ],
+      "tags": [
+        "forestry",
+        "cfs",
+        "open-data",
+        "raster",
+        "canada"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "col-science-health",
+        "added_date": "2026-12-28"
+      },
+      "collection": "canada-open-science-health",
+      "collection_name": "Canadian Open Science, Health, Marine & Agricultural Data",
+      "jurisdiction": "CA",
+      "city": "",
+      "category_name": "Biodiversity, Forestry & Agricultural Open Data",
+      "dimension": "science-health-education"
+    },
+    {
+      "id": "nrc-digital-repository",
+      "name": "NRC Digital Repository",
+      "category": "physics-research-computing",
+      "entry_type": [
+        "archive",
+        "research-paper",
+        "scientific-portal"
+      ],
+      "url": "https://nrc-digital-repository.canada.ca/eng/home/",
+      "summary": "Open institutional repository operated by the National Research Council Canada providing public access to scientific articles, technical reports, conference papers, and publications.",
+      "creators": [
+        "National Research Council Canada"
+      ],
+      "coverage": {
+        "scope": "canada-wide"
+      },
+      "access": "free-open",
+      "status": "active",
+      "formats": [
+        "HTML",
+        "PDF"
+      ],
+      "tags": [
+        "nrc",
+        "repository",
+        "open-access",
+        "publications",
+        "canada"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "academic",
+        "added_by": "col-science-health",
+        "added_date": "2026-12-28"
+      },
+      "collection": "canada-open-science-health",
+      "collection_name": "Canadian Open Science, Health, Marine & Agricultural Data",
+      "jurisdiction": "CA",
+      "city": "",
+      "category_name": "National Labs, Research Computing & Repositories",
+      "dimension": "science-health-education"
+    },
+    {
+      "id": "nserc-open-awards-data",
+      "name": "NSERC Awards Data (Open Government Portal)",
+      "category": "research-funding-open-science",
+      "entry_type": [
+        "dataset",
+        "funding-program"
+      ],
+      "url": "https://open.canada.ca/data/en/dataset/c1b0f627-8c29-427c-ab73-33968ad9176e",
+      "summary": "Downloadable multi-year open dataset of grants, scholarships, and fellowships awarded by NSERC across Canadian universities, colleges, and research institutions.",
+      "creators": [
+        "NSERC (Canada)"
+      ],
+      "coverage": {
+        "scope": "canada-wide"
+      },
+      "access": "free-open",
+      "status": "active",
+      "license": "Open Government Licence - Canada",
+      "formats": [
+        "CSV",
+        "HTML"
+      ],
+      "tags": [
+        "nserc",
+        "awards",
+        "grants",
+        "open-data",
+        "canada"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "col-science-health",
+        "added_date": "2026-12-28"
+      },
+      "collection": "canada-open-science-health",
+      "collection_name": "Canadian Open Science, Health, Marine & Agricultural Data",
+      "jurisdiction": "CA",
+      "city": "",
+      "category_name": "Research Funding & Federal Open Science Portals",
+      "dimension": "science-health-education"
+    },
+    {
+      "id": "onc-oceans-3-portal",
+      "name": "Ocean Networks Canada — Oceans 3.0 Data Portal",
+      "category": "marine-polar-earth-science",
+      "entry_type": [
+        "telemetry-feed",
+        "scientific-portal",
+        "dataset",
+        "api-tiles"
+      ],
+      "url": "https://data.oceannetworks.ca/",
+      "related_urls": [
+        {
+          "label": "Ocean Networks Canada",
+          "url": "https://www.oceannetworks.ca/"
+        }
+      ],
+      "summary": "Open ocean-observing data portal delivering real-time and archived seafloor observatory telemetry, hydrophones, video, and environmental time-series from Canada's Pacific, Arctic, and Atlantic coasts.",
+      "creators": [
+        "Ocean Networks Canada",
+        "University of Victoria"
+      ],
+      "coverage": {
+        "scope": "canada-wide"
+      },
+      "access": "free-open",
+      "status": "active",
+      "formats": [
+        "JSON",
+        "CSV",
+        "NetCDF",
+        "HTML"
+      ],
+      "tags": [
+        "ocean",
+        "observatory",
+        "telemetry",
+        "marine",
+        "arctic",
+        "canada"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "academic",
+        "added_by": "col-science-health",
+        "added_date": "2026-12-28"
+      },
+      "collection": "canada-open-science-health",
+      "collection_name": "Canadian Open Science, Health, Marine & Agricultural Data",
+      "jurisdiction": "CA",
+      "city": "",
+      "category_name": "Marine, Polar & Earth-Observation Science",
+      "dimension": "science-health-education"
+    },
+    {
+      "id": "ocean-tracking-network",
+      "name": "Ocean Tracking Network (OTN)",
+      "category": "marine-polar-earth-science",
+      "entry_type": [
+        "scientific-portal",
+        "dataset",
+        "telemetry-feed"
+      ],
+      "url": "https://oceantrackingnetwork.org/",
+      "summary": "Global aquatic animal telemetry and ocean-observing research network headquartered at Dalhousie University in Halifax, tracking marine species movements and environmental conditions across Canadian and international waters.",
+      "creators": [
+        "Ocean Tracking Network",
+        "Dalhousie University"
+      ],
+      "coverage": {
+        "scope": "global-with-canada"
+      },
+      "access": "free-open",
+      "status": "active",
+      "formats": [
+        "HTML",
+        "CSV"
+      ],
+      "tags": [
+        "marine",
+        "telemetry",
+        "species-tracking",
+        "dalhousie",
+        "canada"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "academic",
+        "added_by": "col-science-health",
+        "added_date": "2026-12-28"
+      },
+      "collection": "canada-open-science-health",
+      "collection_name": "Canadian Open Science, Health, Marine & Agricultural Data",
+      "jurisdiction": "CA",
+      "city": "",
+      "category_name": "Marine, Polar & Earth-Observation Science",
+      "dimension": "science-health-education"
+    },
+    {
+      "id": "phac-open-data-catalogue",
+      "name": "PHAC Open Data Catalogue (Open Government Portal)",
+      "category": "health-biomedical-data",
+      "entry_type": [
+        "open-data-portal",
+        "dataset"
+      ],
+      "url": "https://search.open.canada.ca/opendata/?owner_org=phac-aspc",
+      "summary": "Official Government of Canada Open Government Portal search slice indexing Public Health Agency of Canada (PHAC) datasets covering epidemiology, vaccination coverage, outbreaks, and public health surveillance.",
+      "creators": [
+        "Public Health Agency of Canada"
+      ],
+      "coverage": {
+        "scope": "canada-wide"
+      },
+      "access": "free-open",
+      "status": "active",
+      "license": "Open Government Licence - Canada",
+      "formats": [
+        "CSV",
+        "JSON",
+        "XLSX",
+        "HTML"
+      ],
+      "key_metrics": "761 published CKAN datasets indexed under owner_org phac-aspc (verified via Open Canada API).",
+      "tags": [
+        "phac",
+        "open-data",
+        "ckan",
+        "public-health",
+        "canada"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "col-science-health",
+        "added_date": "2026-12-28"
+      },
+      "collection": "canada-open-science-health",
+      "collection_name": "Canadian Open Science, Health, Marine & Agricultural Data",
+      "jurisdiction": "CA",
+      "city": "",
+      "category_name": "Health, Epidemiology & Biomedical Open Data",
+      "dimension": "science-health-education"
+    },
+    {
+      "id": "pirsa-perimeter-archive",
+      "name": "PIRSA — Perimeter Institute Recorded Seminar Archive",
+      "category": "physics-research-computing",
+      "jurisdiction": "ON",
+      "entry_type": [
+        "archive",
+        "audio-media",
+        "scientific-portal"
+      ],
+      "url": "https://pirsa.org/",
+      "summary": "Openly accessible video and audio archive of recorded theoretical physics seminars, workshops, conferences, and courses hosted by the Perimeter Institute in Waterloo, Ontario.",
+      "creators": [
+        "Perimeter Institute for Theoretical Physics"
+      ],
+      "coverage": {
+        "scope": "canada-wide"
+      },
+      "access": "free-open",
+      "status": "active",
+      "formats": [
+        "HTML",
+        "MP4",
+        "MP3"
+      ],
+      "tags": [
+        "physics",
+        "seminars",
+        "open-archive",
+        "video",
+        "ontario",
+        "canada"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "academic",
+        "added_by": "col-science-health",
+        "added_date": "2026-12-28"
+      },
+      "collection": "canada-open-science-health",
+      "collection_name": "Canadian Open Science, Health, Marine & Agricultural Data",
+      "city": "",
+      "category_name": "National Labs, Research Computing & Repositories",
+      "dimension": "science-health-education"
+    },
+    {
+      "id": "polar-data-catalogue",
+      "name": "Polar Data Catalogue",
+      "category": "marine-polar-earth-science",
+      "entry_type": [
+        "scientific-portal",
+        "archive",
+        "dataset"
+      ],
+      "url": "https://www.polardata.ca/",
+      "summary": "Long-running Canadian repository providing open discovery and archival access to Arctic and Antarctic metadata and datasets spanning physical, biological, and social polar research.",
+      "creators": [
+        "Polar Data Catalogue",
+        "University of Waterloo"
+      ],
+      "coverage": {
+        "scope": "canada-wide"
+      },
+      "access": "free-open",
+      "status": "active",
+      "formats": [
+        "HTML",
+        "XML",
+        "CSV"
+      ],
+      "tags": [
+        "polar",
+        "arctic",
+        "cryosphere",
+        "metadata",
+        "canada"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "academic",
+        "added_by": "col-science-health",
+        "added_date": "2026-12-28"
+      },
+      "collection": "canada-open-science-health",
+      "collection_name": "Canadian Open Science, Health, Marine & Agricultural Data",
+      "jurisdiction": "CA",
+      "city": "",
+      "category_name": "Marine, Polar & Earth-Observation Science",
+      "dimension": "science-health-education"
+    },
+    {
+      "id": "science-gc-open-science",
+      "name": "Science.gc.ca — Federal Open Science Portal",
+      "category": "research-funding-open-science",
+      "entry_type": [
+        "scientific-portal",
+        "document"
+      ],
+      "url": "https://science.gc.ca/site/science/en/open-science",
+      "related_urls": [
+        {
+          "label": "Science.gc.ca Home",
+          "url": "https://science.gc.ca/site/science/en"
+        }
+      ],
+      "summary": "Official Government of Canada open-science hub outlining the federal Roadmap for Open Science, action plans, citizen-science initiatives, and links to federal scientific data and repositories.",
+      "creators": [
+        "Government of Canada",
+        "Office of the Chief Science Advisor"
+      ],
+      "coverage": {
+        "scope": "canada-wide"
+      },
+      "access": "free-open",
+      "status": "active",
+      "formats": [
+        "HTML",
+        "PDF"
+      ],
+      "tags": [
+        "open-science",
+        "federal",
+        "policy",
+        "roadmap",
+        "canada"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "col-science-health",
+        "added_date": "2026-12-28"
+      },
+      "collection": "canada-open-science-health",
+      "collection_name": "Canadian Open Science, Health, Marine & Agricultural Data",
+      "jurisdiction": "CA",
+      "city": "",
+      "category_name": "Research Funding & Federal Open Science Portals",
+      "dimension": "science-health-education"
+    },
+    {
+      "id": "snolab-underground-lab",
+      "name": "SNOLAB Underground Science Facility",
+      "category": "physics-research-computing",
+      "jurisdiction": "ON",
+      "entry_type": [
+        "scientific-portal",
+        "platform"
+      ],
+      "url": "https://www.snolab.ca/",
+      "summary": "Deep-underground astroparticle physics laboratory located near Sudbury, Ontario, hosting neutrino and dark-matter experiments with public science documentation and open outreach materials.",
+      "creators": [
+        "SNOLAB"
+      ],
+      "coverage": {
+        "scope": "canada-wide"
+      },
+      "access": "free-open",
+      "status": "active",
+      "formats": [
+        "HTML",
+        "PDF"
+      ],
+      "tags": [
+        "astroparticle",
+        "neutrino",
+        "dark-matter",
+        "ontario",
+        "canada"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "academic",
+        "added_by": "col-science-health",
+        "added_date": "2026-12-28"
+      },
+      "collection": "canada-open-science-health",
+      "collection_name": "Canadian Open Science, Health, Marine & Agricultural Data",
+      "city": "",
+      "category_name": "National Labs, Research Computing & Repositories",
+      "dimension": "science-health-education"
+    },
+    {
+      "id": "sshrc-open-data-catalogue",
+      "name": "SSHRC Open Data Catalogue (Open Government Portal)",
+      "category": "research-funding-open-science",
+      "entry_type": [
+        "open-data-portal",
+        "dataset",
+        "funding-program"
+      ],
+      "url": "https://search.open.canada.ca/opendata/?owner_org=sshrc-crsh",
+      "summary": "Official Government of Canada Open Government Portal search slice indexing Social Sciences and Humanities Research Council (SSHRC) datasets, including award expenditures and funding statistics.",
+      "creators": [
+        "Social Sciences and Humanities Research Council of Canada"
+      ],
+      "coverage": {
+        "scope": "canada-wide"
+      },
+      "access": "free-open",
+      "status": "active",
+      "license": "Open Government Licence - Canada",
+      "formats": [
+        "CSV",
+        "HTML"
+      ],
+      "key_metrics": "11 published CKAN datasets indexed under owner_org sshrc-crsh (verified via Open Canada API).",
+      "tags": [
+        "sshrc",
+        "awards",
+        "grants",
+        "open-data",
+        "ckan",
+        "canada"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "col-science-health",
+        "added_date": "2026-12-28"
+      },
+      "collection": "canada-open-science-health",
+      "collection_name": "Canadian Open Science, Health, Marine & Agricultural Data",
+      "jurisdiction": "CA",
+      "city": "",
+      "category_name": "Research Funding & Federal Open Science Portals",
+      "dimension": "science-health-education"
+    },
+    {
+      "id": "statcan-health-statistics",
+      "name": "Statistics Canada Health Statistics Portal",
+      "category": "health-biomedical-data",
+      "entry_type": [
+        "scientific-portal",
+        "dataset"
+      ],
+      "url": "https://www.statcan.gc.ca/en/subjects-start/health",
+      "summary": "Central Statistics Canada subject hub aggregating official population health tables, vital statistics, life expectancy, mental health indicators, disability data, and health-care access surveys.",
+      "creators": [
+        "Statistics Canada"
+      ],
+      "coverage": {
+        "scope": "canada-wide"
+      },
+      "access": "free-open",
+      "status": "active",
+      "license": "Statistics Canada Open Licence",
+      "formats": [
+        "HTML",
+        "CSV",
+        "JSON"
+      ],
+      "tags": [
+        "statcan",
+        "health",
+        "statistics",
+        "vital-statistics",
+        "canada"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "col-science-health",
+        "added_date": "2026-12-28"
+      },
+      "collection": "canada-open-science-health",
+      "collection_name": "Canadian Open Science, Health, Marine & Agricultural Data",
+      "jurisdiction": "CA",
+      "city": "",
+      "category_name": "Health, Epidemiology & Biomedical Open Data",
+      "dimension": "science-health-education"
+    },
+    {
+      "id": "triumf-particle-accelerator",
+      "name": "TRIUMF (Canada's Particle Accelerator Centre)",
+      "category": "physics-research-computing",
+      "jurisdiction": "BC",
+      "entry_type": [
+        "scientific-portal",
+        "platform"
+      ],
+      "url": "https://triumf.ca/",
+      "summary": "Canada's national particle accelerator centre in Vancouver conducting nuclear, particle, accelerator, and life-sciences research with open publications, detector initiatives, and public science programs.",
+      "creators": [
+        "TRIUMF"
+      ],
+      "coverage": {
+        "scope": "canada-wide"
+      },
+      "access": "free-open",
+      "status": "active",
+      "formats": [
+        "HTML",
+        "PDF"
+      ],
+      "tags": [
+        "physics",
+        "accelerator",
+        "nuclear",
+        "bc",
+        "canada"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "academic",
+        "added_by": "col-science-health",
+        "added_date": "2026-12-28"
+      },
+      "collection": "canada-open-science-health",
+      "collection_name": "Canadian Open Science, Health, Marine & Agricultural Data",
+      "city": "",
+      "category_name": "National Labs, Research Computing & Repositories",
+      "dimension": "science-health-education"
+    },
+    {
+      "id": "vascan-vascular-plants",
+      "name": "VASCAN — Database of Vascular Plants of Canada",
+      "category": "biodiversity-agriculture-forestry",
+      "entry_type": [
+        "dataset",
+        "web-app",
+        "registry"
+      ],
+      "url": "https://data.canadensys.net/vascan/search",
+      "summary": "Open searchable checklist and distribution database of vascular plants, hybrids, and synonyms reported across Canada, Greenland, and Saint Pierre and Miquelon, maintained through Canadensys.",
+      "creators": [
+        "Canadensys"
+      ],
+      "coverage": {
+        "scope": "canada-wide"
+      },
+      "access": "free-open",
+      "status": "active",
+      "formats": [
+        "HTML",
+        "CSV",
+        "DarwinCore"
+      ],
+      "tags": [
+        "botany",
+        "vascular-plants",
+        "taxonomy",
+        "checklist",
+        "canada"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "academic",
+        "added_by": "col-science-health",
+        "added_date": "2026-12-28"
+      },
+      "collection": "canada-open-science-health",
+      "collection_name": "Canadian Open Science, Health, Marine & Agricultural Data",
+      "jurisdiction": "CA",
+      "city": "",
+      "category_name": "Biodiversity, Forestry & Agricultural Open Data",
+      "dimension": "science-health-education"
+    }
+  ]
+}

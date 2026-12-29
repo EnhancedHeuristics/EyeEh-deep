@@ -1,0 +1,35 @@
+id: kitchener-geohub
+name: Kitchener GeoHub
+category: digital-twins-viewers
+city: Kitchener
+entry_type:
+  - open-data-portal
+  - web-app
+url: https://open-kitchenergis.opendata.arcgis.com/
+summary: 'Official ArcGIS Hub geospatial portal for the City of Kitchener uniting downloadable municipal GIS datasets, zoning viewers, infrastructure maps, and civic planning apps.'
+creators:
+  - City of Kitchener
+coverage:
+  scope: waterloo-region
+access: free-open
+status: active
+formats:
+  - GeoJSON
+  - Shapefile
+  - CSV
+  - Esri REST
+tags:
+  - kitchener
+  - waterloo-region
+  - geohub
+  - arcgis
+  - gis
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+  notes: Verified HTTP 200 on open-kitchenergis.opendata.arcgis.com.
+provenance:
+  discovered_via: open-data-portal
+  added_by: enrich-central-on-qc
+  added_date: '2026-12-28'

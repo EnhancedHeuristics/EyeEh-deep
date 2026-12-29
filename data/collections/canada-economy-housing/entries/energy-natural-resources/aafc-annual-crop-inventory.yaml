@@ -1,0 +1,33 @@
+id: "aafc-annual-crop-inventory"
+name: "AAFC Annual Crop Inventory"
+category: "energy-natural-resources"
+jurisdiction: "CA"
+entry_type:
+  - "dataset"
+  - "open-data-portal"
+url: "https://open.canada.ca/data/en/dataset/ba2645d5-4458-414d-b196-6303ac06c1c9"
+summary: "Satellite-derived national agricultural land-cover dataset published by Agriculture and Agri-Food Canada on the Open Government Portal, classifying annual crop types across Canada's agricultural extent."
+creators:
+  - "Agriculture and Agri-Food Canada"
+coverage:
+  scope: "canada-wide"
+access: "free-open"
+status: "active"
+license: "Open Government Licence - Canada"
+formats:
+  - "GeoTIFF"
+  - "HTML"
+tags:
+  - "agriculture"
+  - "aafc"
+  - "crops"
+  - "geospatial"
+  - "open-data"
+last_verified: "2026-12-28"
+verification:
+  method: "fetched-page"
+  confidence: "high"
+provenance:
+  discovered_via: "open-data-portal"
+  added_by: "col-economy-housing"
+  added_date: "2026-12-28"

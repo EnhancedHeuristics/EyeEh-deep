@@ -1,0 +1,55 @@
+categories:
+  - id: encyclopedias-biography
+    name: Encyclopedias, History & Biographical Reference
+    name_fr: Encyclopédies, histoire et références biographiques
+    short_name: Encyclopedias & Bio
+    short_name_fr: Encyclopédies et bio
+    dimension: arts-culture-media
+    description: Authoritative bilingual Canadian encyclopedias, biographical dictionaries, historical associations, and archival discovery networks.
+    description_fr: Encyclopédies canadiennes bilingues de référence, dictionnaires biographiques, sociétés historiques et réseaux de découverte d'archives.
+    order: 1
+  - id: national-museums-galleries
+    name: National Museums, Galleries & Performing Arts
+    name_fr: Musées nationaux, galeries et arts de la scène
+    short_name: National Museums
+    short_name_fr: Musées nationaux
+    dimension: arts-culture-media
+    description: Federal Crown museums, national galleries, Library and Archives Canada holdings, and national performing arts institutions with public online collections or open data.
+    description_fr: Musées fédéraux, galeries nationales, collections de Bibliothèque et Archives Canada et institutions nationales des arts de la scène.
+    order: 2
+  - id: provincial-civic-museums
+    name: Provincial, Regional & Civic Museums
+    name_fr: Musées provinciaux, régionaux et civiques
+    short_name: Provincial Museums
+    short_name_fr: Musées provinciaux
+    dimension: arts-culture-media
+    description: Major provincial, university, and municipal art galleries, natural history museums, and cultural collections providing digitized public access.
+    description_fr: Grands musées d'art, d'histoire naturelle et collections culturelles provinciaux, universitaires et municipaux accessibles en ligne.
+    order: 3
+  - id: digital-libraries-books
+    name: Digital Libraries, Open Books & Archival Repositories
+    name_fr: Bibliothèques numériques, livres libres et dépôts d'archives
+    short_name: Libraries & Books
+    short_name_fr: Bibliothèques et livres
+    dimension: arts-culture-media
+    description: Public digital archives, provincial archival repositories, public-domain e-book libraries, and regional heritage digitization networks.
+    description_fr: Archives numériques publiques, dépôts d'archives provinciaux, bibliothèques de livres libres et réseaux régionaux de numérisation.
+    order: 4
+  - id: media-broadcast-archives
+    name: Broadcast, Film, Audio & Open Media Archives
+    name_fr: Archives audiovisuelles, cinéma, audio et médias ouverts
+    short_name: Media & Film Archives
+    short_name_fr: Archives audiovisuelles
+    dimension: arts-culture-media
+    description: Public broadcaster archives, cinematheques, parliamentary video archives, Canadian music centres, and open-licensed Wikimedia media collections.
+    description_fr: Archives de diffuseurs publics, cinémathèques, archives vidéo parlementaires, centres de musique et médias ouverts Wikimedia.
+    order: 5
+  - id: heritage-arts-open-data
+    name: Cultural Heritage, Historic Places & Arts Open Data
+    name_fr: Patrimoine culturel, lieux historiques et données ouvertes culturelles
+    short_name: Heritage & Arts Data
+    short_name_fr: Patrimoine et données
+    dimension: arts-culture-media
+    description: Historic place registries, open linked knowledge graphs for the arts, grant recipient datasets, and heritage preservation portals.
+    description_fr: Registres de lieux patrimoniaux, graphes de connaissances ouverts pour les arts, données de subventions et portails de préservation du patrimoine.
+    order: 6

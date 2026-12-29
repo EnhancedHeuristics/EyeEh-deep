@@ -1,0 +1,32 @@
+id: prince-george-open-data
+name: Open Data Prince George
+category: official-open-data
+city: Prince George
+entry_type:
+  - open-data-portal
+  - dataset
+url: https://data-cityofpg.opendata.arcgis.com/
+summary: City of Prince George ArcGIS Hub open data portal sharing municipal GIS layers across planning, environment, transportation, utilities, and northern BC mapping resources.
+creators:
+  - City of Prince George
+coverage:
+  scope: bc-provincial
+  area_notes: City of Prince George and northern BC.
+access: free-open
+status: active
+tech_stack:
+  - ArcGIS Hub
+tags:
+  - prince-george
+  - northern-bc
+  - open-data
+  - arcgis-hub
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+  notes: HTTP 200 verified ('Open Data Prince George').
+provenance:
+  discovered_via: open-data-portal
+  added_by: enrich-west-prairies
+  added_date: '2026-12-28'

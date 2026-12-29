@@ -1,0 +1,2198 @@
+{
+  "schema_version": 1,
+  "collection": {
+    "id": "canada-transit-mobility",
+    "name": "Canadian Transit, Aviation, Marine, Rail & 511 Mobility",
+    "name_fr": "Transport collectif, aviation, maritime, ferroviaire et 511 au Canada",
+    "summary": "Curated directory of Canadian open public-transit GTFS catalogs, intercity rail feeds, aviation and drone airspace tools, marine navigation portals, federal safety datasets, all provincial 511 road services, and active mobility networks.",
+    "summary_fr": "Répertoire canadien de catalogues GTFS de transport collectif, flux ferroviaires, outils aériens et drones, portails de navigation maritime, données fédérales de sécurité, services routiers 511 provinciaux et réseaux de mobilité active.",
+    "jurisdiction": "CA",
+    "dimensions": [
+      "civic-transit"
+    ],
+    "status": "active",
+    "coverage_scopes": [
+      "canada-wide",
+      "provincial-territorial",
+      "regional-corridor",
+      "global-with-canada"
+    ],
+    "maintainer": "TitanHold / EyeEh-deep",
+    "roadmap_doc": "docs/ROADMAP.md",
+    "created_date": "2026-12-28",
+    "tags": [
+      "transit",
+      "gtfs",
+      "aviation",
+      "marine",
+      "rail",
+      "511",
+      "active-mobility"
+    ]
+  },
+  "categories": [
+    {
+      "id": "public-transit-gtfs",
+      "name": "Public Transit, Rail & GTFS Feeds",
+      "name_fr": "Transport collectif, ferroviaire et flux GTFS",
+      "short_name": "Transit & Rail",
+      "short_name_fr": "Collectif et rail",
+      "dimension": "civic-transit",
+      "description": "National and global GTFS/GBFS catalogs, validators, intercity and commuter rail open data, live rail trackers, and railway safety inventories.",
+      "description_fr": "Catalogues GTFS/GBFS nationaux et mondiaux, validateurs, données ouvertes ferroviaires interurbaines et de banlieue, suivis en direct et inventaires de sécurité.",
+      "order": 1
+    },
+    {
+      "id": "aviation-airspace-drones",
+      "name": "Aviation, Airspace & Drone Planning",
+      "name_fr": "Aviation, espace aérien et planification de drones",
+      "short_name": "Aviation & Drones",
+      "short_name_fr": "Aviation et drones",
+      "dimension": "civic-transit",
+      "description": "Flight planning portals, drone airspace viewers, civil aviation occurrence reporting, airport traffic statistics, and open aerodrome directories.",
+      "description_fr": "Portails de planification de vol, cartes d'espace aérien pour drones, rapports d'événements aériens, trafic aéroportuaire et répertoires ouverts d'aérodromes.",
+      "order": 2
+    },
+    {
+      "id": "marine-ports-waterways",
+      "name": "Marine Navigation, Ports & Ferries",
+      "name_fr": "Navigation maritime, ports et traversiers",
+      "short_name": "Marine & Ferries",
+      "short_name_fr": "Maritime et traversiers",
+      "dimension": "civic-transit",
+      "description": "Canadian Coast Guard e-navigation portals, NOTMAR and NAVWARN feeds, hydrographic tides and charts, Seaway info, vessel registries, and ferry APIs.",
+      "description_fr": "Portails de navigation électronique de la Garde côtière, avis NOTMAR et AVNAV, marées et cartes hydrographiques, Voie maritime, registres de navires et traversiers.",
+      "order": 3
+    },
+    {
+      "id": "road-511-active-mobility",
+      "name": "511 Road Conditions, Safety & Active Mobility",
+      "name_fr": "Conditions routières 511, sécurité et mobilité active",
+      "short_name": "511 & Active",
+      "short_name_fr": "511 et mobilité active",
+      "dimension": "civic-transit",
+      "description": "Provincial 511 traveler portals and Open511 developer APIs, national collision and road network datasets, multi-use trails, and cycling classifications.",
+      "description_fr": "Portails provinciaux 511 et API Open511, bases nationales sur les collisions et réseaux routiers, sentiers multi-usages et classifications cyclables.",
+      "order": 4
+    }
+  ],
+  "count": 41,
+  "entries": [
+    {
+      "id": "511-alberta",
+      "name": "511 Alberta & Developer API",
+      "category": "road-511-active-mobility",
+      "jurisdiction": "AB",
+      "entry_type": [
+        "platform",
+        "web-app",
+        "telemetry-feed"
+      ],
+      "url": "https://511.alberta.ca/",
+      "related_urls": [
+        {
+          "label": "511 Alberta API Documentation",
+          "url": "https://511.alberta.ca/developers/doc"
+        }
+      ],
+      "summary": "Official Alberta traveler information service and developer REST API covering highway and winter road conditions, traffic cameras, rest areas, ferries, weather stations, and construction alerts.",
+      "creators": [
+        "Government of Alberta"
+      ],
+      "coverage": {
+        "scope": "provincial-territorial",
+        "area_notes": "Alberta highways"
+      },
+      "access": "free-account",
+      "status": "active",
+      "formats": [
+        "JSON",
+        "XML",
+        "REST API",
+        "Interactive Map"
+      ],
+      "tags": [
+        "511",
+        "alberta",
+        "highways",
+        "api",
+        "traffic"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "Both portal and API documentation URLs returned HTTP 200 OK."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "col-transit",
+        "added_date": "2026-12-28"
+      },
+      "collection": "canada-transit-mobility",
+      "collection_name": "Canadian Transit, Aviation, Marine, Rail & 511 Mobility",
+      "city": "",
+      "category_name": "511 Road Conditions, Safety & Active Mobility",
+      "dimension": "civic-transit"
+    },
+    {
+      "id": "511-newfoundland-labrador",
+      "name": "511 Newfoundland and Labrador",
+      "category": "road-511-active-mobility",
+      "jurisdiction": "NL",
+      "entry_type": [
+        "platform",
+        "web-app"
+      ],
+      "url": "https://511nl.ca/",
+      "summary": "Official Government of Newfoundland and Labrador 511 portal offering highway conditions, live road cameras, incidents, construction notices, and ferry status updates.",
+      "creators": [
+        "Government of Newfoundland and Labrador"
+      ],
+      "coverage": {
+        "scope": "provincial-territorial",
+        "area_notes": "Newfoundland and Labrador highways"
+      },
+      "access": "free-open",
+      "status": "active",
+      "formats": [
+        "Interactive Map",
+        "Web App"
+      ],
+      "tags": [
+        "511",
+        "newfoundland-labrador",
+        "highways",
+        "traffic"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "Verified HTTP 200 OK directly."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "col-transit",
+        "added_date": "2026-12-28"
+      },
+      "collection": "canada-transit-mobility",
+      "collection_name": "Canadian Transit, Aviation, Marine, Rail & 511 Mobility",
+      "city": "",
+      "category_name": "511 Road Conditions, Safety & Active Mobility",
+      "dimension": "civic-transit"
+    },
+    {
+      "id": "511-nova-scotia",
+      "name": "511 Nova Scotia",
+      "category": "road-511-active-mobility",
+      "jurisdiction": "NS",
+      "entry_type": [
+        "platform",
+        "web-app"
+      ],
+      "url": "https://511.novascotia.ca/",
+      "summary": "Official Government of Nova Scotia 511 traveler information map delivering live highway conditions, traffic cameras, incidents, construction, ferries, and winter road status.",
+      "creators": [
+        "Government of Nova Scotia"
+      ],
+      "coverage": {
+        "scope": "provincial-territorial",
+        "area_notes": "Nova Scotia highways"
+      },
+      "access": "free-open",
+      "status": "active",
+      "formats": [
+        "Interactive Map",
+        "Web App"
+      ],
+      "tags": [
+        "511",
+        "nova-scotia",
+        "highways",
+        "traffic"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "Verified HTTP 200 OK directly."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "col-transit",
+        "added_date": "2026-12-28"
+      },
+      "collection": "canada-transit-mobility",
+      "collection_name": "Canadian Transit, Aviation, Marine, Rail & 511 Mobility",
+      "city": "",
+      "category_name": "511 Road Conditions, Safety & Active Mobility",
+      "dimension": "civic-transit"
+    },
+    {
+      "id": "bc-ferries-live-conditions",
+      "name": "BC Ferries Current Conditions & Sailing Status",
+      "category": "marine-ports-waterways",
+      "jurisdiction": "BC",
+      "entry_type": [
+        "platform",
+        "web-app",
+        "telemetry-feed"
+      ],
+      "url": "https://www.bcferries.com/current-conditions",
+      "related_urls": [
+        {
+          "label": "BC Ferries Official Portal",
+          "url": "https://www.bcferries.com/"
+        }
+      ],
+      "summary": "Official BC Ferries live traveler portal showing real-time sailing status, vessel delays, terminal capacities, service notices, and active advisories across coastal British Columbia routes.",
+      "creators": [
+        "BC Ferries"
+      ],
+      "coverage": {
+        "scope": "provincial-territorial",
+        "area_notes": "Coastal British Columbia ferry network"
+      },
+      "access": "free-open",
+      "status": "active",
+      "formats": [
+        "Interactive Web App",
+        "Live Status"
+      ],
+      "tags": [
+        "ferries",
+        "bc-ferries",
+        "marine",
+        "bc",
+        "live-status"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "Both Current Conditions and official homepage returned HTTP 200 OK."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "col-transit",
+        "added_date": "2026-12-28"
+      },
+      "collection": "canada-transit-mobility",
+      "collection_name": "Canadian Transit, Aviation, Marine, Rail & 511 Mobility",
+      "city": "",
+      "category_name": "Marine Navigation, Ports & Ferries",
+      "dimension": "civic-transit"
+    },
+    {
+      "id": "can-bics-chatr-lab",
+      "name": "Can-BICS Active Transportation Classification (CHATR Lab)",
+      "category": "road-511-active-mobility",
+      "jurisdiction": "CA",
+      "entry_type": [
+        "scientific-portal",
+        "dataset"
+      ],
+      "url": "https://chatrlab.ca/",
+      "summary": "Research portal of the Cities, Health, and Active Transportation Research (CHATR) Lab stewarding the Canadian Bikeway Comfort and Safety (Can-BICS) classification system used nationally to standardize cycling infrastructure data.",
+      "creators": [
+        "CHATR Lab",
+        "Simon Fraser University"
+      ],
+      "coverage": {
+        "scope": "canada-wide"
+      },
+      "access": "free-open",
+      "status": "active",
+      "formats": [
+        "Classification Framework",
+        "Web Portal",
+        "Open Data"
+      ],
+      "tags": [
+        "can-bics",
+        "cycling",
+        "active-mobility",
+        "research",
+        "sfu"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "CHATR Lab homepage returned HTTP 200 OK; Can-BICS details cross-verified via search."
+      },
+      "provenance": {
+        "discovered_via": "academic",
+        "added_by": "col-transit",
+        "added_date": "2026-12-28"
+      },
+      "collection": "canada-transit-mobility",
+      "collection_name": "Canadian Transit, Aviation, Marine, Rail & 511 Mobility",
+      "city": "",
+      "category_name": "511 Road Conditions, Safety & Active Mobility",
+      "dimension": "civic-transit"
+    },
+    {
+      "id": "ccg-enavigation-portal",
+      "name": "Canadian Coast Guard e-Navigation Portal",
+      "category": "marine-ports-waterways",
+      "jurisdiction": "CA",
+      "entry_type": [
+        "platform",
+        "web-app",
+        "open-data-portal"
+      ],
+      "url": "https://e-navigation.canada.ca/",
+      "summary": "Centralized Canadian Coast Guard maritime information hub combining an interactive GIS map, marine data catalogue, tides and water levels, weather, ice conditions, and navigational warnings across Canadian waters.",
+      "creators": [
+        "Canadian Coast Guard"
+      ],
+      "coverage": {
+        "scope": "canada-wide"
+      },
+      "access": "free-open",
+      "status": "active",
+      "formats": [
+        "Interactive Map",
+        "GIS Services",
+        "Web App"
+      ],
+      "tags": [
+        "marine",
+        "coast-guard",
+        "e-navigation",
+        "gis"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "Verified HTTP 200 OK directly (bilingual language selection page)."
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "col-transit",
+        "added_date": "2026-12-28"
+      },
+      "collection": "canada-transit-mobility",
+      "collection_name": "Canadian Transit, Aviation, Marine, Rail & 511 Mobility",
+      "city": "",
+      "category_name": "Marine Navigation, Ports & Ferries",
+      "dimension": "civic-transit"
+    },
+    {
+      "id": "ccg-navigational-warnings",
+      "name": "Canadian Coast Guard Navigational Warnings (NAVWARNs)",
+      "category": "marine-ports-waterways",
+      "jurisdiction": "CA",
+      "entry_type": [
+        "telemetry-feed",
+        "web-app"
+      ],
+      "url": "https://nis.ccg-gcc.gc.ca/",
+      "summary": "Official bilingual Canadian Coast Guard portal publishing active maritime navigational warnings (NAVWARNs / AVNAVs) covering hazards, aids-to-navigation outages, and safety alerts in Canadian waters.",
+      "creators": [
+        "Canadian Coast Guard"
+      ],
+      "coverage": {
+        "scope": "canada-wide"
+      },
+      "access": "free-open",
+      "status": "active",
+      "formats": [
+        "Web Portal",
+        "Safety Bulletins"
+      ],
+      "tags": [
+        "marine",
+        "coast-guard",
+        "navwarn",
+        "safety"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "Verified HTTP 200 OK directly."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "col-transit",
+        "added_date": "2026-12-28"
+      },
+      "collection": "canada-transit-mobility",
+      "collection_name": "Canadian Transit, Aviation, Marine, Rail & 511 Mobility",
+      "city": "",
+      "category_name": "Marine Navigation, Ports & Ferries",
+      "dimension": "civic-transit"
+    },
+    {
+      "id": "ccg-notices-to-mariners",
+      "name": "Canadian Coast Guard Notices to Mariners (NOTMAR)",
+      "category": "marine-ports-waterways",
+      "jurisdiction": "CA",
+      "entry_type": [
+        "archive",
+        "platform"
+      ],
+      "url": "https://notmar.gc.ca/",
+      "summary": "Official monthly Notices to Mariners (NOTMAR) publication portal maintained by the Canadian Coast Guard to distribute chart corrections, temporary notices, and maritime navigation safety updates.",
+      "creators": [
+        "Canadian Coast Guard"
+      ],
+      "coverage": {
+        "scope": "canada-wide"
+      },
+      "access": "free-open",
+      "status": "active",
+      "formats": [
+        "HTML",
+        "PDF",
+        "Monthly Bulletins"
+      ],
+      "tags": [
+        "marine",
+        "coast-guard",
+        "notmar",
+        "charts"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "Verified HTTP 200 OK directly."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "col-transit",
+        "added_date": "2026-12-28"
+      },
+      "collection": "canada-transit-mobility",
+      "collection_name": "Canadian Transit, Aviation, Marine, Rail & 511 Mobility",
+      "city": "",
+      "category_name": "Marine Navigation, Ports & Ferries",
+      "dimension": "civic-transit"
+    },
+    {
+      "id": "chs-nautical-charts",
+      "name": "CHS Nautical Charts and Services",
+      "category": "marine-ports-waterways",
+      "jurisdiction": "CA",
+      "entry_type": [
+        "platform",
+        "infrastructure-directory"
+      ],
+      "url": "https://www.charts.gc.ca/index-eng.html",
+      "summary": "Official portal of the Canadian Hydrographic Service providing catalogues of electronic and paper nautical charts, sailing directions, and Canadian Tide and Current Tables for coastal and inland waterways.",
+      "creators": [
+        "Canadian Hydrographic Service",
+        "Fisheries and Oceans Canada"
+      ],
+      "coverage": {
+        "scope": "canada-wide"
+      },
+      "access": "free-open",
+      "status": "active",
+      "formats": [
+        "Chart Catalogue",
+        "Digital Charts",
+        "Publications"
+      ],
+      "tags": [
+        "marine",
+        "hydrography",
+        "nautical-charts",
+        "navigation"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "Verified HTTP 200 OK directly."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "col-transit",
+        "added_date": "2026-12-28"
+      },
+      "collection": "canada-transit-mobility",
+      "collection_name": "Canadian Transit, Aviation, Marine, Rail & 511 Mobility",
+      "city": "",
+      "category_name": "Marine Navigation, Ports & Ferries",
+      "dimension": "civic-transit"
+    },
+    {
+      "id": "drivebc-open511",
+      "name": "DriveBC & Open511 API",
+      "category": "road-511-active-mobility",
+      "jurisdiction": "BC",
+      "entry_type": [
+        "platform",
+        "web-app",
+        "telemetry-feed"
+      ],
+      "url": "https://www.drivebc.ca/",
+      "related_urls": [
+        {
+          "label": "BC Data Catalogue Open511 Record",
+          "url": "https://catalogue.data.gov.bc.ca/dataset/open511-drivebc-api"
+        },
+        {
+          "label": "Open511 Live Events Endpoint",
+          "url": "https://api.open511.gov.bc.ca/events?limit=1"
+        }
+      ],
+      "summary": "Official British Columbia highway conditions portal backed by a key-free public Open511 REST API offering real-time road incidents, construction events, jurisdictions, and advisories in JSON and XML.",
+      "creators": [
+        "Government of British Columbia",
+        "DriveBC"
+      ],
+      "coverage": {
+        "scope": "provincial-territorial",
+        "area_notes": "British Columbia highways"
+      },
+      "access": "free-open",
+      "status": "active",
+      "license": "Open Government Licence - British Columbia",
+      "formats": [
+        "JSON",
+        "XML",
+        "Open511",
+        "Interactive Map"
+      ],
+      "tags": [
+        "511",
+        "drivebc",
+        "open511",
+        "bc",
+        "highways",
+        "api"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "Portal, BC Data Catalogue record, and live Open511 endpoint all returned HTTP 200 OK."
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "col-transit",
+        "added_date": "2026-12-28"
+      },
+      "collection": "canada-transit-mobility",
+      "collection_name": "Canadian Transit, Aviation, Marine, Rail & 511 Mobility",
+      "city": "",
+      "category_name": "511 Road Conditions, Safety & Active Mobility",
+      "dimension": "civic-transit"
+    },
+    {
+      "id": "exo-trains-gtfs-quebec",
+      "name": "Exo Commuter Rail GTFS Open Data",
+      "category": "public-transit-gtfs",
+      "jurisdiction": "QC",
+      "entry_type": [
+        "dataset"
+      ],
+      "url": "https://www.donneesquebec.ca/recherche/dataset/exo-trains-gtfs",
+      "summary": "Official Données Québec dataset publishing scheduled timetables, stops, routes, and shapes in GTFS format for Exo commuter rail lines serving the greater Montréal metropolitan region.",
+      "creators": [
+        "Exo"
+      ],
+      "coverage": {
+        "scope": "regional-corridor",
+        "area_notes": "Greater Montréal, Québec"
+      },
+      "access": "free-open",
+      "status": "active",
+      "license": "CC-BY-4.0",
+      "formats": [
+        "GTFS",
+        "ZIP"
+      ],
+      "tags": [
+        "exo",
+        "gtfs",
+        "commuter-rail",
+        "quebec"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "Verified via Données Québec CKAN API (CC-BY 4.0)."
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "col-transit",
+        "added_date": "2026-12-28"
+      },
+      "collection": "canada-transit-mobility",
+      "collection_name": "Canadian Transit, Aviation, Marine, Rail & 511 Mobility",
+      "city": "",
+      "category_name": "Public Transit, Rail & GTFS Feeds",
+      "dimension": "civic-transit"
+    },
+    {
+      "id": "great-lakes-st-lawrence-seaway",
+      "name": "Great Lakes St. Lawrence Seaway System",
+      "category": "marine-ports-waterways",
+      "jurisdiction": "CA",
+      "entry_type": [
+        "platform",
+        "infrastructure-directory"
+      ],
+      "url": "https://greatlakes-seaway.com/en/",
+      "summary": "Binational operational portal for the Great Lakes and St. Lawrence Seaway System offering navigation updates, lock conditions, transit information, and waterway notices for commercial shipping.",
+      "creators": [
+        "St. Lawrence Seaway Management Corporation",
+        "Great Lakes St. Lawrence Seaway Development Corporation"
+      ],
+      "coverage": {
+        "scope": "regional-corridor",
+        "area_notes": "Great Lakes and St. Lawrence River corridor (ON, QC, US)"
+      },
+      "access": "free-open",
+      "status": "active",
+      "formats": [
+        "Web Portal",
+        "Operational Bulletins"
+      ],
+      "tags": [
+        "marine",
+        "seaway",
+        "st-lawrence",
+        "great-lakes",
+        "shipping"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "Verified HTTP 200 OK directly."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "col-transit",
+        "added_date": "2026-12-28"
+      },
+      "collection": "canada-transit-mobility",
+      "collection_name": "Canadian Transit, Aviation, Marine, Rail & 511 Mobility",
+      "city": "",
+      "category_name": "Marine Navigation, Ports & Ferries",
+      "dimension": "civic-transit"
+    },
+    {
+      "id": "asm-transitdocs-rail-map",
+      "name": "Intercity Rail Map (ASM TransitDocs)",
+      "category": "public-transit-gtfs",
+      "jurisdiction": "CA",
+      "entry_type": [
+        "web-app",
+        "telemetry-feed"
+      ],
+      "url": "https://asm.transitdocs.com/",
+      "summary": "Interactive live intercity passenger rail tracking map displaying real-time positions, delays, station arrivals, and historical archive logs for Amtrak and VIA Rail trains across North America.",
+      "creators": [
+        "TransitDocs"
+      ],
+      "coverage": {
+        "scope": "global-with-canada"
+      },
+      "access": "free-open",
+      "status": "active",
+      "formats": [
+        "Interactive Map",
+        "Web App"
+      ],
+      "tags": [
+        "via-rail",
+        "live-map",
+        "rail",
+        "tracker"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "Verified HTTP 200 OK directly."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "col-transit",
+        "added_date": "2026-12-28"
+      },
+      "collection": "canada-transit-mobility",
+      "collection_name": "Canadian Transit, Aviation, Marine, Rail & 511 Mobility",
+      "city": "",
+      "category_name": "Public Transit, Rail & GTFS Feeds",
+      "dimension": "civic-transit"
+    },
+    {
+      "id": "manitoba-511",
+      "name": "Manitoba 511 & Developer API",
+      "category": "road-511-active-mobility",
+      "jurisdiction": "MB",
+      "entry_type": [
+        "platform",
+        "web-app",
+        "telemetry-feed"
+      ],
+      "url": "https://www.manitoba511.ca/",
+      "related_urls": [
+        {
+          "label": "Manitoba 511 API Documentation",
+          "url": "https://www.manitoba511.ca/developers/doc"
+        }
+      ],
+      "summary": "Official Manitoba traveler information portal and developer REST API providing road conditions, traffic events, cameras, advisories, winter roads, and plow-tracking data under the OpenMB licence.",
+      "creators": [
+        "Government of Manitoba"
+      ],
+      "coverage": {
+        "scope": "provincial-territorial",
+        "area_notes": "Manitoba highways and winter roads"
+      },
+      "access": "free-account",
+      "status": "active",
+      "license": "OpenMB Information and Data Use Licence",
+      "formats": [
+        "JSON",
+        "XML",
+        "REST API",
+        "Interactive Map"
+      ],
+      "tags": [
+        "511",
+        "manitoba",
+        "highways",
+        "api",
+        "winter-roads"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "Both portal and API documentation URLs returned HTTP 200 OK."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "col-transit",
+        "added_date": "2026-12-28"
+      },
+      "collection": "canada-transit-mobility",
+      "collection_name": "Canadian Transit, Aviation, Marine, Rail & 511 Mobility",
+      "city": "",
+      "category_name": "511 Road Conditions, Safety & Active Mobility",
+      "dimension": "civic-transit"
+    },
+    {
+      "id": "marine-atlantic-portal",
+      "name": "Marine Atlantic Ferry Service",
+      "category": "marine-ports-waterways",
+      "jurisdiction": "CA",
+      "entry_type": [
+        "platform",
+        "infrastructure-directory"
+      ],
+      "url": "https://www.marineatlantic.ca/",
+      "summary": "Federal Crown corporation portal for ferry crossings linking Nova Scotia and Newfoundland and Labrador, providing schedules, operational updates, and public corporate reporting.",
+      "creators": [
+        "Marine Atlantic"
+      ],
+      "coverage": {
+        "scope": "regional-corridor",
+        "area_notes": "Nova Scotia to Newfoundland and Labrador"
+      },
+      "access": "free-open",
+      "status": "active",
+      "formats": [
+        "Web Portal",
+        "Schedules"
+      ],
+      "tags": [
+        "ferries",
+        "marine",
+        "atlantic-canada",
+        "nl",
+        "ns"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "medium",
+        "notes": "HTTP 200 confirmed; client-side rendered page returned no HTML title tag."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "col-transit",
+        "added_date": "2026-12-28"
+      },
+      "collection": "canada-transit-mobility",
+      "collection_name": "Canadian Transit, Aviation, Marine, Rail & 511 Mobility",
+      "city": "",
+      "category_name": "Marine Navigation, Ports & Ferries",
+      "dimension": "civic-transit"
+    },
+    {
+      "id": "metrolinx-go-transit-open-data",
+      "name": "Metrolinx / GO Transit Open Data & GTFS",
+      "category": "public-transit-gtfs",
+      "jurisdiction": "ON",
+      "entry_type": [
+        "open-data-portal",
+        "dataset"
+      ],
+      "url": "https://www.metrolinx.com/en/about-us/open-data",
+      "related_urls": [
+        {
+          "label": "GO Transit Software Developers",
+          "url": "https://www.gotransit.com/en/partner-with-us/software-developers"
+        }
+      ],
+      "summary": "Official Metrolinx open data portal and GO Transit developer hub providing regularly updated static GTFS feeds for GO Transit and UP Express alongside network shapefiles and API registration.",
+      "creators": [
+        "Metrolinx",
+        "GO Transit"
+      ],
+      "coverage": {
+        "scope": "regional-corridor",
+        "area_notes": "Greater Golden Horseshoe, Ontario"
+      },
+      "access": "free-open",
+      "status": "active",
+      "formats": [
+        "GTFS",
+        "GTFS-RT",
+        "SHP",
+        "REST API"
+      ],
+      "tags": [
+        "go-transit",
+        "metrolinx",
+        "gtfs",
+        "ontario",
+        "up-express"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "Both primary and related developer URLs returned HTTP 200 OK."
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "col-transit",
+        "added_date": "2026-12-28"
+      },
+      "collection": "canada-transit-mobility",
+      "collection_name": "Canadian Transit, Aviation, Marine, Rail & 511 Mobility",
+      "city": "",
+      "category_name": "Public Transit, Rail & GTFS Feeds",
+      "dimension": "civic-transit"
+    },
+    {
+      "id": "mobility-database-catalog",
+      "name": "Mobility Database",
+      "category": "public-transit-gtfs",
+      "jurisdiction": "CA",
+      "entry_type": [
+        "open-data-portal",
+        "registry",
+        "source-code"
+      ],
+      "url": "https://mobilitydatabase.org/",
+      "repo_url": "https://github.com/MobilityData/mobility-database-catalogs",
+      "summary": "Global open catalog of GTFS Schedule, GTFS Realtime, and GBFS shared-mobility feeds curated by Montreal-based MobilityData, serving as the successor to TransitFeeds with extensive coverage of Canadian transit agencies.",
+      "creators": [
+        "MobilityData"
+      ],
+      "coverage": {
+        "scope": "global-with-canada"
+      },
+      "access": "free-open",
+      "status": "active",
+      "license": "Apache-2.0",
+      "open_source": true,
+      "formats": [
+        "GTFS",
+        "GTFS-RT",
+        "GBFS",
+        "CSV",
+        "JSON"
+      ],
+      "key_metrics": "358 GitHub stars on MobilityData/mobility-database-catalogs (pushed 2026-12-21).",
+      "tags": [
+        "gtfs",
+        "gtfs-rt",
+        "gbfs",
+        "open-data",
+        "transit"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "github-api",
+        "confidence": "high",
+        "notes": "Primary URL returned HTTP 200; GitHub repo metadata verified via gh api."
+      },
+      "provenance": {
+        "discovered_via": "github",
+        "added_by": "col-transit",
+        "added_date": "2026-12-28"
+      },
+      "collection": "canada-transit-mobility",
+      "collection_name": "Canadian Transit, Aviation, Marine, Rail & 511 Mobility",
+      "city": "",
+      "category_name": "Public Transit, Rail & GTFS Feeds",
+      "dimension": "civic-transit"
+    },
+    {
+      "id": "mobilitydata-gtfs-validator",
+      "name": "MobilityData Standards & GTFS Validator",
+      "category": "public-transit-gtfs",
+      "jurisdiction": "CA",
+      "entry_type": [
+        "tool-library",
+        "source-code",
+        "platform"
+      ],
+      "url": "https://mobilitydata.org/",
+      "repo_url": "https://github.com/MobilityData/gtfs-validator",
+      "related_urls": [
+        {
+          "label": "GBFS Specification Repository",
+          "url": "https://github.com/MobilityData/gbfs"
+        }
+      ],
+      "summary": "Official hub of MobilityData, the Montreal-headquartered non-profit stewarding GTFS, GTFS-Realtime, and GBFS open mobility standards, alongside its canonical open-source GTFS Schedule validator.",
+      "creators": [
+        "MobilityData"
+      ],
+      "coverage": {
+        "scope": "global-with-canada"
+      },
+      "access": "free-open",
+      "status": "active",
+      "license": "Apache-2.0",
+      "open_source": true,
+      "formats": [
+        "GTFS",
+        "GBFS",
+        "JSON"
+      ],
+      "key_metrics": "439 GitHub stars on gtfs-validator; 933 GitHub stars on MobilityData/gbfs.",
+      "tags": [
+        "gtfs",
+        "gbfs",
+        "standards",
+        "validator",
+        "open-source"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "github-api",
+        "confidence": "high",
+        "notes": "Primary URL returned HTTP 200; both GitHub repositories verified via gh api."
+      },
+      "provenance": {
+        "discovered_via": "github",
+        "added_by": "col-transit",
+        "added_date": "2026-12-28"
+      },
+      "collection": "canada-transit-mobility",
+      "collection_name": "Canadian Transit, Aviation, Marine, Rail & 511 Mobility",
+      "city": "",
+      "category_name": "Public Transit, Rail & GTFS Feeds",
+      "dimension": "civic-transit"
+    },
+    {
+      "id": "nav-canada-cfps",
+      "name": "NAV CANADA Collaborative Flight Planning Services (CFPS)",
+      "category": "aviation-airspace-drones",
+      "jurisdiction": "CA",
+      "entry_type": [
+        "platform",
+        "civic-tool"
+      ],
+      "url": "https://plan.navcanada.ca/",
+      "related_urls": [
+        {
+          "label": "NAV CANADA Flight Planning Hub",
+          "url": "https://www.navcanada.ca/en/flight-planning.aspx"
+        }
+      ],
+      "summary": "Official NAV CANADA web flight-planning platform used by pilots to review aviation weather, NOTAMs, and flight-planning briefings, and to file or manage flight plans across Canadian airspace.",
+      "creators": [
+        "NAV CANADA"
+      ],
+      "coverage": {
+        "scope": "canada-wide"
+      },
+      "access": "free-account",
+      "status": "active",
+      "formats": [
+        "Web App",
+        "NOTAM",
+        "Weather Briefings"
+      ],
+      "tags": [
+        "aviation",
+        "nav-canada",
+        "notam",
+        "flight-planning"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "HTTP 200 confirmed (redirects to CFPS login portal); hub returned HTTP 200."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "col-transit",
+        "added_date": "2026-12-28"
+      },
+      "collection": "canada-transit-mobility",
+      "collection_name": "Canadian Transit, Aviation, Marine, Rail & 511 Mobility",
+      "city": "",
+      "category_name": "Aviation, Airspace & Drone Planning",
+      "dimension": "civic-transit"
+    },
+    {
+      "id": "nav-canada-drone-viewer",
+      "name": "NAV CANADA NAV Drone Viewer",
+      "category": "aviation-airspace-drones",
+      "jurisdiction": "CA",
+      "entry_type": [
+        "web-app",
+        "civic-tool"
+      ],
+      "url": "https://map.navdrone.ca/",
+      "related_urls": [
+        {
+          "label": "NAV CANADA Drone Flight Planning",
+          "url": "https://www.navcanada.ca/en/flight-planning/drone-flight-planning.aspx"
+        }
+      ],
+      "summary": "Interactive web airspace map operated by NAV CANADA for Remotely Piloted Aircraft System (RPAS) operators to inspect controlled airspace, restrictions, and NOTAMs prior to submitting flight authorizations.",
+      "creators": [
+        "NAV CANADA"
+      ],
+      "coverage": {
+        "scope": "canada-wide"
+      },
+      "access": "free-open",
+      "status": "active",
+      "formats": [
+        "Interactive Map",
+        "Web App"
+      ],
+      "tags": [
+        "drones",
+        "rpas",
+        "airspace",
+        "nav-canada"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "Both map viewer and documentation URLs returned HTTP 200 OK."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "col-transit",
+        "added_date": "2026-12-28"
+      },
+      "collection": "canada-transit-mobility",
+      "collection_name": "Canadian Transit, Aviation, Marine, Rail & 511 Mobility",
+      "city": "",
+      "category_name": "Aviation, Airspace & Drone Planning",
+      "dimension": "civic-transit"
+    },
+    {
+      "id": "511-new-brunswick",
+      "name": "New Brunswick 511",
+      "category": "road-511-active-mobility",
+      "jurisdiction": "NB",
+      "entry_type": [
+        "platform",
+        "web-app"
+      ],
+      "url": "https://511.gnb.ca/",
+      "summary": "Official Government of New Brunswick 511 traveler information portal providing provincial road conditions, construction closures, traffic incidents, ferry status, and highway cameras.",
+      "creators": [
+        "Government of New Brunswick"
+      ],
+      "coverage": {
+        "scope": "provincial-territorial",
+        "area_notes": "New Brunswick highways"
+      },
+      "access": "free-open",
+      "status": "active",
+      "formats": [
+        "Interactive Map",
+        "Web App"
+      ],
+      "tags": [
+        "511",
+        "new-brunswick",
+        "highways",
+        "traffic"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "Verified HTTP 200 OK directly."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "col-transit",
+        "added_date": "2026-12-28"
+      },
+      "collection": "canada-transit-mobility",
+      "collection_name": "Canadian Transit, Aviation, Marine, Rail & 511 Mobility",
+      "city": "",
+      "category_name": "511 Road Conditions, Safety & Active Mobility",
+      "dimension": "civic-transit"
+    },
+    {
+      "id": "nrc-drone-site-selection-tool",
+      "name": "NRC Drone Site Selection Tool",
+      "category": "aviation-airspace-drones",
+      "jurisdiction": "CA",
+      "entry_type": [
+        "web-app",
+        "civic-tool"
+      ],
+      "url": "https://nrc.canada.ca/en/drone-tool/",
+      "summary": "Interactive mapping tool developed by the National Research Council of Canada with Transport Canada to visualize regulatory buffers around aerodromes, controlled airspace, and national parks for Basic and Advanced drone operations.",
+      "creators": [
+        "National Research Council Canada",
+        "Transport Canada"
+      ],
+      "coverage": {
+        "scope": "canada-wide"
+      },
+      "access": "free-open",
+      "status": "active",
+      "formats": [
+        "Interactive Map",
+        "Web App"
+      ],
+      "tags": [
+        "drones",
+        "rpas",
+        "nrc",
+        "airspace",
+        "transport-canada"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "search-snippet",
+        "confidence": "medium",
+        "notes": "Automated HTTP/curl probes received WAF HTTP 403 Forbidden; verified via official search snippets."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "col-transit",
+        "added_date": "2026-12-28"
+      },
+      "collection": "canada-transit-mobility",
+      "collection_name": "Canadian Transit, Aviation, Marine, Rail & 511 Mobility",
+      "city": "",
+      "category_name": "Aviation, Airspace & Drone Planning",
+      "dimension": "civic-transit"
+    },
+    {
+      "id": "nrcan-road-transportation-network",
+      "name": "NRCan Road Transportation Network",
+      "category": "road-511-active-mobility",
+      "jurisdiction": "CA",
+      "entry_type": [
+        "dataset"
+      ],
+      "url": "https://open.canada.ca/data/en/dataset/9d48606c-e412-5661-8013-039a5d2a3160",
+      "summary": "Natural Resources Canada open geospatial road transportation network dataset providing nationwide vector coverage of highways and roads for mapping, routing, and spatial analysis.",
+      "creators": [
+        "Natural Resources Canada"
+      ],
+      "last_updated": "2022-03-14",
+      "coverage": {
+        "scope": "canada-wide"
+      },
+      "access": "free-open",
+      "status": "active",
+      "license": "Open Government Licence - Canada",
+      "formats": [
+        "GIS Vector",
+        "Open Data"
+      ],
+      "tags": [
+        "roads",
+        "geospatial",
+        "nrcan",
+        "open-data"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "Verified via Open Government CKAN API and direct HTTP 200 check."
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "col-transit",
+        "added_date": "2026-12-28"
+      },
+      "collection": "canada-transit-mobility",
+      "collection_name": "Canadian Transit, Aviation, Marine, Rail & 511 Mobility",
+      "city": "",
+      "category_name": "511 Road Conditions, Safety & Active Mobility",
+      "dimension": "civic-transit"
+    },
+    {
+      "id": "511-ontario",
+      "name": "Ontario 511 & Developer API",
+      "category": "road-511-active-mobility",
+      "jurisdiction": "ON",
+      "entry_type": [
+        "platform",
+        "web-app",
+        "telemetry-feed"
+      ],
+      "url": "https://511on.ca/",
+      "related_urls": [
+        {
+          "label": "Ontario 511 API Documentation",
+          "url": "https://511on.ca/developers/doc"
+        }
+      ],
+      "summary": "Official Ontario Ministry of Transportation traveler information portal and REST API delivering highway incidents, construction, cameras, road conditions, carpool lots, ferries, and alerts in JSON and XML.",
+      "creators": [
+        "Government of Ontario",
+        "Ministry of Transportation Ontario"
+      ],
+      "coverage": {
+        "scope": "provincial-territorial",
+        "area_notes": "Ontario provincial highways"
+      },
+      "access": "free-account",
+      "status": "active",
+      "license": "Open Government Licence - Ontario",
+      "formats": [
+        "JSON",
+        "XML",
+        "REST API",
+        "Interactive Map"
+      ],
+      "tags": [
+        "511",
+        "ontario",
+        "highways",
+        "api",
+        "traffic"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "Both portal and API documentation URLs returned HTTP 200 OK."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "col-transit",
+        "added_date": "2026-12-28"
+      },
+      "collection": "canada-transit-mobility",
+      "collection_name": "Canadian Transit, Aviation, Marine, Rail & 511 Mobility",
+      "city": "",
+      "category_name": "511 Road Conditions, Safety & Active Mobility",
+      "dimension": "civic-transit"
+    },
+    {
+      "id": "openrailwaymap-canada",
+      "name": "OpenRailwayMap",
+      "category": "public-transit-gtfs",
+      "jurisdiction": "CA",
+      "entry_type": [
+        "web-app",
+        "api-tiles",
+        "source-code"
+      ],
+      "url": "https://www.openrailwaymap.org/",
+      "repo_url": "https://github.com/OpenRailwayMap/OpenRailwayMap",
+      "related_urls": [
+        {
+          "label": "OpenRailwayMap App Mirror",
+          "url": "https://openrailwaymap.app/"
+        }
+      ],
+      "summary": "OpenStreetMap-based interactive map of global railway infrastructure covering Canada's freight, passenger, and light-rail corridors, including max speeds, signalling, electrification, and abandoned lines.",
+      "creators": [
+        "OpenRailwayMap Contributors"
+      ],
+      "coverage": {
+        "scope": "global-with-canada"
+      },
+      "access": "free-open",
+      "status": "active",
+      "license": "GPL-3.0",
+      "open_source": true,
+      "formats": [
+        "Vector/Raster Tiles",
+        "OpenStreetMap",
+        "Web App"
+      ],
+      "key_metrics": "527 GitHub stars on OpenRailwayMap/OpenRailwayMap (pushed 2026-04-20).",
+      "tags": [
+        "rail",
+        "openstreetmap",
+        "mapping",
+        "infrastructure"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "github-api",
+        "confidence": "high",
+        "notes": "Primary URL and mirror returned HTTP 200; GitHub repo verified via gh api."
+      },
+      "provenance": {
+        "discovered_via": "github",
+        "added_by": "col-transit",
+        "added_date": "2026-12-28"
+      },
+      "collection": "canada-transit-mobility",
+      "collection_name": "Canadian Transit, Aviation, Marine, Rail & 511 Mobility",
+      "city": "",
+      "category_name": "Public Transit, Rail & GTFS Feeds",
+      "dimension": "civic-transit"
+    },
+    {
+      "id": "ourairports-canada",
+      "name": "OurAirports Canada",
+      "category": "aviation-airspace-drones",
+      "jurisdiction": "CA",
+      "entry_type": [
+        "dataset",
+        "infrastructure-directory",
+        "web-app"
+      ],
+      "url": "https://ourairports.com/countries/CA/",
+      "related_urls": [
+        {
+          "label": "HDX OurAirports Canada Mirror",
+          "url": "https://data.humdata.org/dataset/ourairports-can"
+        }
+      ],
+      "summary": "Community-maintained open directory and map of Canadian aviation facilities—from major international hubs to regional airfields, water aerodromes, and heliports—with coordinates, runways, and radio frequencies.",
+      "creators": [
+        "OurAirports Contributors"
+      ],
+      "coverage": {
+        "scope": "canada-wide"
+      },
+      "access": "free-open",
+      "status": "active",
+      "license": "Public Domain",
+      "formats": [
+        "CSV",
+        "Interactive Map"
+      ],
+      "tags": [
+        "aviation",
+        "airports",
+        "heliports",
+        "open-data"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "Primary URL returned HTTP 200 OK; HDX mirror returned HTTP 202 WAF challenge."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "col-transit",
+        "added_date": "2026-12-28"
+      },
+      "collection": "canada-transit-mobility",
+      "collection_name": "Canadian Transit, Aviation, Marine, Rail & 511 Mobility",
+      "city": "",
+      "category_name": "Aviation, Airspace & Drone Planning",
+      "dimension": "civic-transit"
+    },
+    {
+      "id": "511-pei",
+      "name": "Prince Edward Island 511",
+      "category": "road-511-active-mobility",
+      "jurisdiction": "PE",
+      "entry_type": [
+        "platform",
+        "web-app"
+      ],
+      "url": "https://511.gov.pe.ca/",
+      "summary": "Official Government of Prince Edward Island 511 portal reporting real-time highway conditions, road closures, construction projects, traffic alerts, and seasonal restrictions across the island.",
+      "creators": [
+        "Government of Prince Edward Island"
+      ],
+      "coverage": {
+        "scope": "provincial-territorial",
+        "area_notes": "Prince Edward Island highways"
+      },
+      "access": "free-open",
+      "status": "active",
+      "formats": [
+        "Interactive Map",
+        "Web App"
+      ],
+      "tags": [
+        "511",
+        "pei",
+        "highways",
+        "traffic"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "Verified HTTP 200 OK directly."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "col-transit",
+        "added_date": "2026-12-28"
+      },
+      "collection": "canada-transit-mobility",
+      "collection_name": "Canadian Transit, Aviation, Marine, Rail & 511 Mobility",
+      "city": "",
+      "category_name": "511 Road Conditions, Safety & Active Mobility",
+      "dimension": "civic-transit"
+    },
+    {
+      "id": "quebec-511",
+      "name": "Québec 511 & MTMD Road Condition Open Data",
+      "category": "road-511-active-mobility",
+      "jurisdiction": "QC",
+      "entry_type": [
+        "platform",
+        "web-app",
+        "dataset"
+      ],
+      "url": "https://www.quebec511.info/en/default.aspx",
+      "related_urls": [
+        {
+          "label": "Données Québec Chantiers Routiers",
+          "url": "https://www.donneesquebec.ca/recherche/dataset/chantiers-routiers"
+        },
+        {
+          "label": "Données Québec Winter Road Conditions",
+          "url": "https://www.donneesquebec.ca/recherche/dataset/condition-routiere-hivernale-du-reseau-routier-mtq"
+        }
+      ],
+      "summary": "Official Québec traveler information portal for highway conditions, closures, and construction, complemented by MTMD open datasets for construction sites and winter road conditions on Données Québec.",
+      "creators": [
+        "Ministère des Transports et de la Mobilité durable"
+      ],
+      "coverage": {
+        "scope": "provincial-territorial",
+        "area_notes": "Québec highway network"
+      },
+      "access": "free-open",
+      "status": "active",
+      "license": "CC-BY-4.0 (related Données Québec datasets)",
+      "formats": [
+        "Interactive Map",
+        "CSV",
+        "GeoJSON",
+        "WMS/WFS"
+      ],
+      "tags": [
+        "511",
+        "quebec",
+        "highways",
+        "open-data",
+        "traffic"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "search-snippet",
+        "confidence": "medium",
+        "notes": "quebec511.info returned WAF HTTP 403 to automated probes; both Données Québec open datasets verified HTTP 200 / CKAN API."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "col-transit",
+        "added_date": "2026-12-28"
+      },
+      "collection": "canada-transit-mobility",
+      "collection_name": "Canadian Transit, Aviation, Marine, Rail & 511 Mobility",
+      "city": "",
+      "category_name": "511 Road Conditions, Safety & Active Mobility",
+      "dimension": "civic-transit"
+    },
+    {
+      "id": "saskatchewan-highway-hotline",
+      "name": "Saskatchewan Highway Hotline",
+      "category": "road-511-active-mobility",
+      "jurisdiction": "SK",
+      "entry_type": [
+        "platform",
+        "web-app",
+        "telemetry-feed"
+      ],
+      "url": "https://hotline.gov.sk.ca/",
+      "summary": "Official Government of Saskatchewan road information portal providing interactive highway conditions, winter driving status, construction detours, closures, ferries, and camera views.",
+      "creators": [
+        "Government of Saskatchewan"
+      ],
+      "coverage": {
+        "scope": "provincial-territorial",
+        "area_notes": "Saskatchewan highways"
+      },
+      "access": "free-open",
+      "status": "active",
+      "formats": [
+        "Interactive Map",
+        "Web App"
+      ],
+      "tags": [
+        "511",
+        "saskatchewan",
+        "highways",
+        "winter-roads"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "Verified HTTP 200 OK directly."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "col-transit",
+        "added_date": "2026-12-28"
+      },
+      "collection": "canada-transit-mobility",
+      "collection_name": "Canadian Transit, Aviation, Marine, Rail & 511 Mobility",
+      "city": "",
+      "category_name": "511 Road Conditions, Safety & Active Mobility",
+      "dimension": "civic-transit"
+    },
+    {
+      "id": "statcan-airport-passenger-traffic",
+      "name": "Statistics Canada Air Passenger Traffic at Canadian Airports",
+      "category": "aviation-airspace-drones",
+      "jurisdiction": "CA",
+      "entry_type": [
+        "dataset"
+      ],
+      "url": "https://open.canada.ca/data/en/dataset/86e2e0c7-150b-4a2b-b90c-ebc62f26f8a2",
+      "summary": "Annual Statistics Canada open dataset reporting enplaned and deplaned air passenger traffic volumes across Canadian airports, supporting aviation planning and regional mobility analysis.",
+      "creators": [
+        "Statistics Canada"
+      ],
+      "last_updated": "2026-07-21",
+      "coverage": {
+        "scope": "canada-wide"
+      },
+      "access": "free-open",
+      "status": "active",
+      "license": "Open Government Licence - Canada",
+      "formats": [
+        "CSV",
+        "Open Data"
+      ],
+      "tags": [
+        "aviation",
+        "airports",
+        "statcan",
+        "open-data"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "Verified via Open Government CKAN API and direct HTTP 200 check."
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "col-transit",
+        "added_date": "2026-12-28"
+      },
+      "collection": "canada-transit-mobility",
+      "collection_name": "Canadian Transit, Aviation, Marine, Rail & 511 Mobility",
+      "city": "",
+      "category_name": "Aviation, Airspace & Drone Planning",
+      "dimension": "civic-transit"
+    },
+    {
+      "id": "trans-canada-trail-map",
+      "name": "Trans Canada Trail Interactive Map",
+      "category": "road-511-active-mobility",
+      "jurisdiction": "CA",
+      "entry_type": [
+        "web-app",
+        "infrastructure-directory"
+      ],
+      "url": "https://tctrail.ca/explore-the-map/",
+      "related_urls": [
+        {
+          "label": "Trans Canada Trail Portal",
+          "url": "https://tctrail.ca/"
+        }
+      ],
+      "summary": "Official interactive web map for Canada's national multi-use recreational trail network spanning over 29,000 km coast to coast to coast, filterable by surface type, activity, amenities, and access points.",
+      "creators": [
+        "Trans Canada Trail"
+      ],
+      "coverage": {
+        "scope": "canada-wide"
+      },
+      "access": "free-open",
+      "status": "active",
+      "formats": [
+        "Interactive Map",
+        "ArcGIS Web App"
+      ],
+      "key_metrics": "Over 29,000 km of connected multi-use land and water trails nationwide.",
+      "tags": [
+        "trails",
+        "active-mobility",
+        "cycling",
+        "hiking",
+        "mapping"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "Both map and homepage URLs returned HTTP 200 OK."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "col-transit",
+        "added_date": "2026-12-28"
+      },
+      "collection": "canada-transit-mobility",
+      "collection_name": "Canadian Transit, Aviation, Marine, Rail & 511 Mobility",
+      "city": "",
+      "category_name": "511 Road Conditions, Safety & Active Mobility",
+      "dimension": "civic-transit"
+    },
+    {
+      "id": "transitland-open-catalog",
+      "name": "Transitland",
+      "category": "public-transit-gtfs",
+      "jurisdiction": "CA",
+      "entry_type": [
+        "platform",
+        "api-tiles",
+        "dataset"
+      ],
+      "url": "https://www.transit.land/",
+      "summary": "Open transit data platform aggregating GTFS Schedule and GTFS Realtime feeds from agencies worldwide, including Canadian municipal and regional operators, for mapping, routing, and research.",
+      "creators": [
+        "Interline Technologies"
+      ],
+      "coverage": {
+        "scope": "global-with-canada"
+      },
+      "access": "freemium",
+      "status": "active",
+      "formats": [
+        "GTFS",
+        "GTFS-RT",
+        "GeoJSON",
+        "REST API"
+      ],
+      "tags": [
+        "gtfs",
+        "gtfs-rt",
+        "transit",
+        "api"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "Verified HTTP 200 OK via Python urllib and curl HEAD."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "col-transit",
+        "added_date": "2026-12-28"
+      },
+      "collection": "canada-transit-mobility",
+      "collection_name": "Canadian Transit, Aviation, Marine, Rail & 511 Mobility",
+      "city": "",
+      "category_name": "Public Transit, Rail & GTFS Feeds",
+      "dimension": "civic-transit"
+    },
+    {
+      "id": "tc-cadors-aviation-occurrences",
+      "name": "Transport Canada CADORS Aviation Occurrence Reports",
+      "category": "aviation-airspace-drones",
+      "jurisdiction": "CA",
+      "entry_type": [
+        "dataset",
+        "registry"
+      ],
+      "url": "https://open.canada.ca/data/en/dataset/a348c1d1-2392-4595-b5e2-c6a244a7e87f",
+      "summary": "Civil Aviation Daily Occurrence Report System (CADORS) open dataset published by Transport Canada documenting daily reported civil aviation incidents and safety occurrences across Canadian airspace.",
+      "creators": [
+        "Transport Canada"
+      ],
+      "last_updated": "2026-05-21",
+      "coverage": {
+        "scope": "canada-wide"
+      },
+      "access": "free-open",
+      "status": "active",
+      "license": "Open Government Licence - Canada",
+      "formats": [
+        "CSV",
+        "Open Data"
+      ],
+      "tags": [
+        "aviation",
+        "safety",
+        "cadors",
+        "transport-canada",
+        "open-data"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "Verified via Open Government CKAN API and direct HTTP 200 check."
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "col-transit",
+        "added_date": "2026-12-28"
+      },
+      "collection": "canada-transit-mobility",
+      "collection_name": "Canadian Transit, Aviation, Marine, Rail & 511 Mobility",
+      "city": "",
+      "category_name": "Aviation, Airspace & Drone Planning",
+      "dimension": "civic-transit"
+    },
+    {
+      "id": "tc-grade-crossings-inventory",
+      "name": "Transport Canada Grade Crossings Inventory",
+      "category": "public-transit-gtfs",
+      "jurisdiction": "CA",
+      "entry_type": [
+        "dataset",
+        "registry"
+      ],
+      "url": "https://open.canada.ca/data/en/dataset/d0f54727-6c0b-4e5a-aa04-ea1463cf9f4c",
+      "summary": "Federal public inventory published by Transport Canada detailing locations, railway operators, protection types, daily train and vehicle counts, and maximum speeds for railway-road grade crossings nationwide.",
+      "creators": [
+        "Transport Canada"
+      ],
+      "last_updated": "2024-12-09",
+      "coverage": {
+        "scope": "canada-wide"
+      },
+      "access": "free-open",
+      "status": "active",
+      "license": "Open Government Licence - Canada",
+      "formats": [
+        "CSV",
+        "TSV",
+        "JSON",
+        "XML",
+        "API"
+      ],
+      "tags": [
+        "rail",
+        "safety",
+        "transport-canada",
+        "open-data"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "Verified via Open Government CKAN API and direct HTTP 200 check."
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "col-transit",
+        "added_date": "2026-12-28"
+      },
+      "collection": "canada-transit-mobility",
+      "collection_name": "Canadian Transit, Aviation, Marine, Rail & 511 Mobility",
+      "city": "",
+      "category_name": "Public Transit, Rail & GTFS Feeds",
+      "dimension": "civic-transit"
+    },
+    {
+      "id": "tc-national-collision-database",
+      "name": "Transport Canada National Collision Database (NCDB)",
+      "category": "road-511-active-mobility",
+      "jurisdiction": "CA",
+      "entry_type": [
+        "dataset",
+        "archive"
+      ],
+      "url": "https://open.canada.ca/data/en/dataset/1eb9eba7-71d1-4b30-9fb1-30cbdab7e63a",
+      "summary": "Annual federal open dataset compiled by Transport Canada from provincial and territorial jurisdictions covering police-reported motor vehicle collisions, vehicles involved, and road-user injury severity.",
+      "creators": [
+        "Transport Canada"
+      ],
+      "last_updated": "2025-12-17",
+      "coverage": {
+        "scope": "canada-wide"
+      },
+      "access": "free-open",
+      "status": "active",
+      "license": "Open Government Licence - Canada",
+      "formats": [
+        "CSV",
+        "Open Data"
+      ],
+      "tags": [
+        "road-safety",
+        "collisions",
+        "ncdb",
+        "transport-canada",
+        "open-data"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "Verified via Open Government CKAN API and direct HTTP 200 check."
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "col-transit",
+        "added_date": "2026-12-28"
+      },
+      "collection": "canada-transit-mobility",
+      "collection_name": "Canadian Transit, Aviation, Marine, Rail & 511 Mobility",
+      "city": "",
+      "category_name": "511 Road Conditions, Safety & Active Mobility",
+      "dimension": "civic-transit"
+    },
+    {
+      "id": "tc-vessel-registration-query",
+      "name": "Transport Canada Vessel Registration Query System",
+      "category": "marine-ports-waterways",
+      "jurisdiction": "CA",
+      "entry_type": [
+        "registry",
+        "dataset"
+      ],
+      "url": "https://wwwapps.tc.gc.ca/Saf-Sec-Sur/4/vrqs-srib/eng/vessel-registrations",
+      "related_urls": [
+        {
+          "label": "Canadian Register of Large Vessels",
+          "url": "https://open.canada.ca/data/en/dataset/bf00b7f4-e370-46b7-94e4-0bdedc98531b"
+        },
+        {
+          "label": "Small Commercial Vessel Registry",
+          "url": "https://open.canada.ca/data/en/dataset/5cb32773-e7b1-4681-b82a-43cc39778c1a"
+        }
+      ],
+      "summary": "Official Transport Canada lookup tool for registered commercial and pleasure vessels in Canada, linked with downloadable Open Government datasets for large vessels and small commercial vessels.",
+      "creators": [
+        "Transport Canada"
+      ],
+      "coverage": {
+        "scope": "canada-wide"
+      },
+      "access": "free-open",
+      "status": "active",
+      "license": "Open Government Licence - Canada",
+      "formats": [
+        "Web Registry",
+        "XLSX",
+        "Open Data"
+      ],
+      "tags": [
+        "marine",
+        "vessels",
+        "registry",
+        "transport-canada"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "Primary URL and both Open Government related datasets returned HTTP 200 OK."
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "col-transit",
+        "added_date": "2026-12-28"
+      },
+      "collection": "canada-transit-mobility",
+      "collection_name": "Canadian Transit, Aviation, Marine, Rail & 511 Mobility",
+      "city": "",
+      "category_name": "Marine Navigation, Ports & Ferries",
+      "dimension": "civic-transit"
+    },
+    {
+      "id": "tsb-air-occurrence-data",
+      "name": "TSB Air Occurrence Open Data (1995–Present)",
+      "category": "aviation-airspace-drones",
+      "jurisdiction": "CA",
+      "entry_type": [
+        "dataset",
+        "archive"
+      ],
+      "url": "https://open.canada.ca/data/en/dataset/a376864b-18f2-49d8-9b98-1b7268ffb3c0",
+      "related_urls": [
+        {
+          "label": "Monthly Aviation Occurrence Statistics",
+          "url": "https://open.canada.ca/data/en/dataset/08132980-c6b8-45e5-a9e0-9a88f9808c8a"
+        }
+      ],
+      "summary": "Transportation Safety Board of Canada historical open dataset capturing civil aviation occurrences in Canada from January 1995 to present, complemented by monthly aviation occurrence statistical releases.",
+      "creators": [
+        "Transportation Safety Board of Canada"
+      ],
+      "last_updated": "2026-03-06",
+      "coverage": {
+        "scope": "canada-wide"
+      },
+      "access": "free-open",
+      "status": "active",
+      "license": "Open Government Licence - Canada",
+      "formats": [
+        "CSV",
+        "Open Data"
+      ],
+      "tags": [
+        "aviation",
+        "safety",
+        "tsb",
+        "open-data"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "Verified via Open Government CKAN API and direct HTTP 200 check."
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "col-transit",
+        "added_date": "2026-12-28"
+      },
+      "collection": "canada-transit-mobility",
+      "collection_name": "Canadian Transit, Aviation, Marine, Rail & 511 Mobility",
+      "city": "",
+      "category_name": "Aviation, Airspace & Drone Planning",
+      "dimension": "civic-transit"
+    },
+    {
+      "id": "tsb-marine-occurrence-stats",
+      "name": "TSB Monthly Marine Occurrence Statistics",
+      "category": "marine-ports-waterways",
+      "jurisdiction": "CA",
+      "entry_type": [
+        "dataset"
+      ],
+      "url": "https://open.canada.ca/data/en/dataset/e5c5625c-2143-4b31-b050-33e0aa083395",
+      "related_urls": [
+        {
+          "label": "Annual Marine Occurrence Statistics",
+          "url": "https://open.canada.ca/data/en/dataset/3bd6b4ac-0050-4cb3-b427-020813a5a8b0"
+        }
+      ],
+      "summary": "Monthly and annual Transportation Safety Board of Canada open datasets tracking marine transportation occurrences, incidents, and vessel safety statistics across Canadian waters.",
+      "creators": [
+        "Transportation Safety Board of Canada"
+      ],
+      "last_updated": "2026-12-24",
+      "coverage": {
+        "scope": "canada-wide"
+      },
+      "access": "free-open",
+      "status": "active",
+      "license": "Open Government Licence - Canada",
+      "formats": [
+        "CSV",
+        "Open Data"
+      ],
+      "tags": [
+        "marine",
+        "safety",
+        "tsb",
+        "open-data"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "Verified via Open Government CKAN API and direct HTTP 200 check."
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "col-transit",
+        "added_date": "2026-12-28"
+      },
+      "collection": "canada-transit-mobility",
+      "collection_name": "Canadian Transit, Aviation, Marine, Rail & 511 Mobility",
+      "city": "",
+      "category_name": "Marine Navigation, Ports & Ferries",
+      "dimension": "civic-transit"
+    },
+    {
+      "id": "tsb-rail-occurrence-data",
+      "name": "TSB Rail Occurrence Open Data (1983–Present)",
+      "category": "public-transit-gtfs",
+      "jurisdiction": "CA",
+      "entry_type": [
+        "dataset",
+        "archive"
+      ],
+      "url": "https://open.canada.ca/data/en/dataset/4f8d9b0d-c4af-4be2-b751-3f5a403993ff",
+      "related_urls": [
+        {
+          "label": "Annual Rail Occurrence Statistics",
+          "url": "https://open.canada.ca/data/en/dataset/3fe9e5ce-12ab-432e-b74a-aa3c5f82b402"
+        }
+      ],
+      "summary": "Transportation Safety Board of Canada historical open dataset covering reported railway occurrences across Canada from January 1983 to present, paired with annual summary statistics.",
+      "creators": [
+        "Transportation Safety Board of Canada"
+      ],
+      "last_updated": "2026-03-06",
+      "coverage": {
+        "scope": "canada-wide"
+      },
+      "access": "free-open",
+      "status": "active",
+      "license": "Open Government Licence - Canada",
+      "formats": [
+        "CSV",
+        "Open Data"
+      ],
+      "tags": [
+        "rail",
+        "safety",
+        "tsb",
+        "open-data"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "Verified via Open Government CKAN API and direct HTTP 200 check."
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "col-transit",
+        "added_date": "2026-12-28"
+      },
+      "collection": "canada-transit-mobility",
+      "collection_name": "Canadian Transit, Aviation, Marine, Rail & 511 Mobility",
+      "city": "",
+      "category_name": "Public Transit, Rail & GTFS Feeds",
+      "dimension": "civic-transit"
+    },
+    {
+      "id": "via-rail-gtfs-developer",
+      "name": "VIA Rail Developer Resources (GTFS)",
+      "category": "public-transit-gtfs",
+      "jurisdiction": "CA",
+      "entry_type": [
+        "dataset",
+        "open-data-portal"
+      ],
+      "url": "https://www.viarail.ca/en/developer-resources",
+      "summary": "Official VIA Rail developer page publishing the national intercity passenger rail timetable in static GTFS format, including routes, stations, trips, stop times, and shapes without registration or API keys.",
+      "creators": [
+        "VIA Rail Canada"
+      ],
+      "coverage": {
+        "scope": "canada-wide"
+      },
+      "access": "free-open",
+      "status": "active",
+      "license": "Open Government Licence - Canada 2.0",
+      "formats": [
+        "GTFS",
+        "ZIP"
+      ],
+      "tags": [
+        "via-rail",
+        "gtfs",
+        "passenger-rail",
+        "open-data"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "Verified HTTP 200 OK directly."
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "col-transit",
+        "added_date": "2026-12-28"
+      },
+      "collection": "canada-transit-mobility",
+      "collection_name": "Canadian Transit, Aviation, Marine, Rail & 511 Mobility",
+      "city": "",
+      "category_name": "Public Transit, Rail & GTFS Feeds",
+      "dimension": "civic-transit"
+    },
+    {
+      "id": "via-rail-gtfsrt-bridge",
+      "name": "VIA Rail GTFS-Realtime Bridge",
+      "category": "public-transit-gtfs",
+      "jurisdiction": "CA",
+      "entry_type": [
+        "source-code",
+        "telemetry-feed"
+      ],
+      "url": "https://github.com/catenarytransit/via-rail-gtfsrt",
+      "summary": "Community open-source converter that pairs VIA Rail's official static GTFS schedule with live train telemetry to produce GTFS-Realtime vehicle position, trip update, and service alert feeds.",
+      "creators": [
+        "Catenary Transit Initiative"
+      ],
+      "coverage": {
+        "scope": "canada-wide"
+      },
+      "access": "free-open",
+      "status": "active",
+      "open_source": true,
+      "formats": [
+        "GTFS-RT",
+        "Protobuf",
+        "Source Code"
+      ],
+      "key_metrics": "Active repository pushed 2026-12-18 (1 GitHub star).",
+      "tags": [
+        "via-rail",
+        "gtfs-rt",
+        "open-source",
+        "rail"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "github-api",
+        "confidence": "high",
+        "notes": "Verified via gh api; no SPDX license file declared in repo metadata."
+      },
+      "provenance": {
+        "discovered_via": "github",
+        "added_by": "col-transit",
+        "added_date": "2026-12-28"
+      },
+      "collection": "canada-transit-mobility",
+      "collection_name": "Canadian Transit, Aviation, Marine, Rail & 511 Mobility",
+      "city": "",
+      "category_name": "Public Transit, Rail & GTFS Feeds",
+      "dimension": "civic-transit"
+    }
+  ]
+}

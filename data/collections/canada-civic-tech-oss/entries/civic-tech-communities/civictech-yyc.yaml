@@ -1,0 +1,30 @@
+id: "civictech-yyc"
+name: "CivicTechYYC"
+category: "civic-tech-communities"
+jurisdiction: "AB"
+city: "Calgary"
+entry_type:
+  - "civic-tool"
+  - "platform"
+url: "https://civictechyyc.ca/"
+summary: "Calgary-based volunteer civic-technology community bringing together residents, technologists, and public-sector partners to build open solutions for local urban and social challenges."
+creators:
+  - "CivicTechYYC"
+coverage:
+  scope: "municipal"
+access: "free-open"
+status: "active"
+tags:
+  - "calgary"
+  - "alberta"
+  - "civic-tech"
+  - "community"
+last_verified: "2026-12-28"
+verification:
+  method: "fetched-page"
+  confidence: "high"
+  notes: "Verified HTTP 200 with title 'CivicTechYYC | Tech for Good'."
+provenance:
+  discovered_via: "web-search"
+  added_by: "col-civic-open-source"
+  added_date: "2026-12-28"

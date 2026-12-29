@@ -1,0 +1,39 @@
+id: 'nctr-archives'
+name: National Centre for Truth and Reconciliation (NCTR) Archives
+category: 'archives-museums-reconciliation'
+jurisdiction: CA
+city: Winnipeg
+entry_type:
+  - archive
+  - 'museum-archive'
+  - 'open-data-portal'
+url: 'https://archives.nctr.ca/'
+related_urls:
+  - label: NCTR Main Portal
+    url: 'https://nctr.ca/'
+  - label: TRC Publications and Reports
+    url: 'https://nctr.ca/publications-and-reports/reports/'
+summary: 'Public archival portal preserving millions of records, photographs, reports, and survivor statements gathered by the Truth and Reconciliation Commission of Canada, hosted at the University of Manitoba.'
+creators:
+  - National Centre for Truth and Reconciliation
+coverage:
+  scope: 'pan-canadian'
+  area_notes: 'National mandate; physical centre hosted in Winnipeg, Manitoba.'
+access: 'free-open'
+status: active
+tags:
+  - nctr
+  - trc
+  - reconciliation
+  - archives
+  - 'residential-schools'
+last_verified: '2026-12-28'
+verification:
+  method: 'fetched-page'
+  confidence: high
+  notes: 'HTTP 200 verified via urllib GET on archives.nctr.ca, nctr.ca, and reports subpage.'
+provenance:
+  discovered_via: 'web-search'
+  added_by: 'col-indigenous-languages'
+  added_date: '2026-12-28'
+notes: 'Link only; archival materials are subject to trauma-informed access and NCTR stewardship policies.'

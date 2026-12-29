@@ -1,0 +1,34 @@
+id: "cer-data-analysis"
+name: "Canada Energy Regulator Data and Analysis Portal"
+category: "energy-natural-resources"
+jurisdiction: "CA"
+entry_type:
+  - "open-data-portal"
+  - "platform"
+url: "https://www.cer-rec.gc.ca/en/data-analysis/index.html"
+summary: "Official Canada Energy Regulator portal providing market snapshots, crude oil and natural gas pricing, electricity reports, pipeline throughput dashboards, and links to underlying open energy datasets."
+creators:
+  - "Canada Energy Regulator"
+coverage:
+  scope: "canada-wide"
+access: "free-open"
+status: "active"
+license: "Open Government Licence - Canada"
+formats:
+  - "HTML"
+  - "CSV"
+  - "XLSX"
+tags:
+  - "energy"
+  - "cer"
+  - "oil-gas"
+  - "electricity"
+  - "open-data"
+last_verified: "2026-12-28"
+verification:
+  method: "fetched-page"
+  confidence: "high"
+provenance:
+  discovered_via: "open-data-portal"
+  added_by: "col-economy-housing"
+  added_date: "2026-12-28"

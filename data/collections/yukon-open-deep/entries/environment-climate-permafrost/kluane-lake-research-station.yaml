@@ -1,0 +1,27 @@
+id: kluane-lake-research-station
+name: Kluane Lake Research Station (KLRS)
+category: environment-climate-permafrost
+entry_type:
+- scientific-portal
+- platform
+url: https://klrs.ca/
+summary: Official site for the Kluane Lake Research Station operated by the Arctic Institute of North America, supporting alpine, boreal, and glacial science in southwestern Yukon.
+creators:
+- Arctic Institute of North America (University of Calgary)
+coverage:
+  scope: kluane-region
+access: free-open
+status: active
+tags:
+- research-station
+- kluane
+- glaciers
+- yukon
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+provenance:
+  discovered_via: academic
+  added_by: antigravity-agent
+  added_date: '2026-12-28'

@@ -1,0 +1,35 @@
+id: windsor-open-data
+name: City of Windsor Open Data Catalogue
+category: provincial-regional-gis
+city: Windsor
+entry_type:
+  - open-data-portal
+  - dataset
+url: https://opendata.citywindsor.ca/
+summary: 'Official open data catalogue for the City of Windsor publishing downloadable spatial layers for transit routes, trails, sewers, parcels, zoning, and border-city infrastructure.'
+creators:
+  - City of Windsor
+coverage:
+  scope: london-southwestern-on
+access: free-open
+status: active
+formats:
+  - CSV
+  - Shapefile
+  - GeoJSON
+  - KML
+tags:
+  - windsor
+  - southwestern-ontario
+  - open-data
+  - gis
+  - municipal
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+  notes: Verified HTTP 200 on opendata.citywindsor.ca.
+provenance:
+  discovered_via: open-data-portal
+  added_by: enrich-central-on-qc
+  added_date: '2026-12-28'

@@ -1,0 +1,33 @@
+id: "statcan-housing-statistics"
+name: "Statistics Canada Housing Statistics Hub"
+category: "housing-real-estate"
+jurisdiction: "CA"
+entry_type:
+  - "open-data-portal"
+  - "platform"
+url: "https://www.statcan.gc.ca/en/subjects-start/housing"
+summary: "Statistics Canada subject portal aggregating national datasets, analytical articles, and survey links on homeownership, housing affordability, residential construction, rental markets, and property ownership."
+creators:
+  - "Statistics Canada"
+coverage:
+  scope: "canada-wide"
+access: "free-open"
+status: "active"
+license: "Statistics Canada Open Licence"
+formats:
+  - "HTML"
+  - "CSV"
+tags:
+  - "housing"
+  - "statcan"
+  - "affordability"
+  - "statistics"
+  - "canada"
+last_verified: "2026-12-28"
+verification:
+  method: "fetched-page"
+  confidence: "high"
+provenance:
+  discovered_via: "open-data-portal"
+  added_by: "col-economy-housing"
+  added_date: "2026-12-28"

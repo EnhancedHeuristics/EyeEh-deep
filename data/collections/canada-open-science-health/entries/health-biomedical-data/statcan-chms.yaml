@@ -1,0 +1,34 @@
+id: "statcan-chms"
+name: "Canadian Health Measures Survey (CHMS)"
+category: "health-biomedical-data"
+entry_type:
+  - "dataset"
+  - "scientific-portal"
+url: "https://www.statcan.gc.ca/en/survey/household/5071"
+summary: "Ongoing national survey operated by Statistics Canada in partnership with Health Canada and PHAC collecting direct physical health measurements, biospecimens, and environmental biomonitoring indicators across Canada."
+creators:
+  - "Statistics Canada"
+  - "Health Canada"
+  - "Public Health Agency of Canada"
+coverage:
+  scope: "canada-wide"
+access: "free-open"
+status: "active"
+license: "Statistics Canada Open Licence"
+formats:
+  - "HTML"
+  - "CSV"
+tags:
+  - "chms"
+  - "biomonitoring"
+  - "statcan"
+  - "health-survey"
+  - "canada"
+last_verified: "2026-12-28"
+verification:
+  method: "fetched-page"
+  confidence: "high"
+provenance:
+  discovered_via: "web-search"
+  added_by: "col-science-health"
+  added_date: "2026-12-28"

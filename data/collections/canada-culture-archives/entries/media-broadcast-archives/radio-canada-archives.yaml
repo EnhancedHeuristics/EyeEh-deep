@@ -1,0 +1,30 @@
+id: radio-canada-archives
+name: Radio-Canada Archives
+category: media-broadcast-archives
+entry_type:
+  - archive
+  - audio-media
+  - platform
+url: https://ici.radio-canada.ca/source/archives
+summary: French-language public broadcaster archival hub presenting curated television, radio, and digital news segments documenting Quebec and Canadian society and culture.
+creators:
+  - CBC / Radio-Canada
+coverage:
+  scope: pan-canadian
+access: free-open
+status: active
+tags:
+  - radio-canada
+  - broadcast
+  - french
+  - archives
+  - media
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+  notes: Verified HTTP 200 via direct GET check (redirect from /archives); title Archives | Radio-Canada.
+provenance:
+  discovered_via: web-search
+  added_by: col-culture-libraries
+  added_date: '2026-12-28'

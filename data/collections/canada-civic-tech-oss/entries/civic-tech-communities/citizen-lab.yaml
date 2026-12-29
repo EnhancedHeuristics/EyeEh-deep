@@ -1,0 +1,31 @@
+id: "citizen-lab"
+name: "The Citizen Lab"
+category: "civic-tech-communities"
+jurisdiction: "ON"
+city: "Toronto"
+entry_type:
+  - "platform"
+  - "document"
+url: "https://citizenlab.ca/"
+summary: "Interdisciplinary research laboratory at the University of Toronto's Munk School studying digital security, privacy, surveillance, censorship, and human rights in Canada and globally."
+creators:
+  - "The Citizen Lab, University of Toronto"
+coverage:
+  scope: "municipal"
+access: "free-open"
+status: "active"
+tags:
+  - "cybersecurity"
+  - "digital-rights"
+  - "privacy"
+  - "research"
+  - "toronto"
+last_verified: "2026-12-28"
+verification:
+  method: "fetched-page"
+  confidence: "high"
+  notes: "Verified HTTP 200 on citizenlab.ca."
+provenance:
+  discovered_via: "web-search"
+  added_by: "col-civic-open-source"
+  added_date: "2026-12-28"

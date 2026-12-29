@@ -1,0 +1,32 @@
+id: campus-manitoba-opened-pressbooks
+name: OpenEd Manitoba PressbooksEDU Network
+category: oer-open-textbooks
+jurisdiction: MB
+entry_type:
+  - open-textbook
+  - platform
+url: https://pressbooks.openedmb.ca/
+summary: Campus Manitoba PressbooksEDU network hosting open educational resources, textbooks, and course guides adapted and created by Manitoba post-secondary institutions.
+creators:
+  - Campus Manitoba
+coverage:
+  scope: provincial-oer
+access: free-open
+status: active
+tech_stack:
+  - Pressbooks
+tags:
+  - oer
+  - open-textbooks
+  - manitoba
+  - campus-manitoba
+  - pressbooks
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+  notes: 'Verified HTTP 200 via direct urllib GET check. Note: bare openedmb.ca apex did not resolve in DNS.'
+provenance:
+  discovered_via: web-search
+  added_by: col-education-oer
+  added_date: '2026-12-28'

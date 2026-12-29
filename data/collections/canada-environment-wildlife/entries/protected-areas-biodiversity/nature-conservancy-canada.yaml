@@ -1,0 +1,31 @@
+id: "nature-conservancy-canada"
+name: "Nature Conservancy of Canada (NCC) & Open Spatial Tools"
+category: "protected-areas-biodiversity"
+jurisdiction: "CA"
+entry_type:
+  - "platform"
+  - "source-code"
+  - "tool-library"
+url: "https://natureconservancy.ca/"
+repo_url: "https://github.com/NCC-CNC"
+summary: "Canada's leading private land conservation charity publishing open-source spatial prioritization tools (such as Where To Work) and contributing protected-property boundaries to CPCAD."
+creators:
+  - "Nature Conservancy of Canada"
+coverage:
+  scope: "canada-wide"
+access: "free-open"
+status: "active"
+tags:
+  - "conservation"
+  - "spatial-planning"
+  - "protected-areas"
+  - "ncc"
+last_verified: "2026-12-28"
+verification:
+  method: "fetched-page"
+  confidence: "high"
+  notes: "HTTP 200 verified for natureconservancy.ca and github.com/NCC-CNC."
+provenance:
+  discovered_via: "web-search"
+  added_by: "col-climate-nature"
+  added_date: "2026-12-28"

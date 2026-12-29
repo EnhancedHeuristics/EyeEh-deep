@@ -1,0 +1,41 @@
+id: 'itwewina-plains-cree'
+name: itwêwina Plains Cree Intelligent Dictionary
+category: 'dictionaries-tools'
+jurisdiction: AB
+city: Edmonton
+entry_type:
+  - 'web-app'
+  - 'language-resource'
+  - 'source-code'
+url: 'https://itwewina.altlab.app/'
+repo_url: 'https://github.com/UAlbertaALTLab/morphodict'
+related_urls:
+  - label: Alberta Language Technology Lab
+    url: 'https://altlab.ualberta.ca/'
+summary: 'Morphologically aware Plains Cree (nēhiyawēwin / ᓀᐦᐃᔭᐍᐏᐣ) online dictionary developed by the Alberta Language Technology Lab with Indigenous language keepers, supporting inflected word analysis, full paradigms, and syllabics.'
+creators:
+  - Alberta Language Technology Lab (University of Alberta)
+  - Plains Cree language keepers
+coverage:
+  scope: 'regional-multi-province'
+  area_notes: 'Plains Cree across Alberta, Saskatchewan, and Manitoba.'
+access: 'free-open'
+status: active
+license: 'Apache-2.0 (morphodict framework)'
+open_source: true
+tags:
+  - cree
+  - 'plains-cree'
+  - dictionary
+  - morphology
+  - syllabics
+  - 'open-source'
+last_verified: '2026-12-28'
+verification:
+  method: 'fetched-page'
+  confidence: high
+  notes: 'HTTP 200 verified via urllib GET; morphodict repo verified via gh api (Apache-2.0, 26 stars, pushed 2026-11-02).'
+provenance:
+  discovered_via: 'web-search'
+  added_by: 'col-indigenous-languages'
+  added_date: '2026-12-28'

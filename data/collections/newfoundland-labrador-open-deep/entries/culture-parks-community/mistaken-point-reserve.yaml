@@ -1,0 +1,27 @@
+id: mistaken-point-reserve
+name: Mistaken Point Ecological Reserve (UNESCO Site)
+category: culture-parks-community
+entry_type:
+- scientific-portal
+- platform
+url: https://mistakenpoint.ca/
+summary: Official site for Mistaken Point Ecological Reserve on the Avalon Peninsula, a UNESCO World Heritage Site preserving some of the oldest known complex fossil assemblages on Earth.
+creators:
+- Mistaken Point Ecological Reserve
+coverage:
+  scope: nl-provincial
+access: free-open
+status: active
+tags:
+- fossils
+- unesco
+- geology
+- newfoundland
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+provenance:
+  discovered_via: web-search
+  added_by: antigravity-agent
+  added_date: '2026-12-28'

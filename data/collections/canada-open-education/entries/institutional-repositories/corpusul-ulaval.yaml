@@ -1,0 +1,32 @@
+id: corpusul-ulaval
+name: CorpusUL (Université Laval)
+category: institutional-repositories
+jurisdiction: QC
+city: Québec
+entry_type:
+  - archive
+  - platform
+  - research-paper
+url: https://corpus.ulaval.ca/
+summary: Université Laval open-access institutional repository preserving theses, dissertations, scholarly articles, and research documents in French and English.
+creators:
+  - "Bibliothèque de l'Université Laval"
+coverage:
+  scope: university-repository
+access: free-open
+status: active
+tags:
+  - repository
+  - open-access
+  - ulaval
+  - quebec
+  - french
+last_verified: '2026-12-28'
+verification:
+  method: search-snippet
+  confidence: medium
+  notes: Automated urllib GET returned a WAF Request Rejected page; curl.exe -I returned HTTP 200. Confirmed active via search.
+provenance:
+  discovered_via: web-search
+  added_by: col-education-oer
+  added_date: '2026-12-28'

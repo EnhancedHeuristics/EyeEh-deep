@@ -24,17 +24,46 @@
   <url><loc>https://deep.eyeeh.ca/collections/bc-vancouver-3d/physical-scale-models/</loc></url>
   <url><loc>https://deep.eyeeh.ca/collections/bc-vancouver-3d/simulations/</loc></url>
   <url><loc>https://deep.eyeeh.ca/collections/bc-vancouver-3d/transit-infrastructure/</loc></url>
+  <url><loc>https://deep.eyeeh.ca/collections/canada-civic-tech-oss/civic-tech-communities/</loc></url>
+  <url><loc>https://deep.eyeeh.ca/collections/canada-civic-tech-oss/cybersecurity-public-resources/</loc></url>
+  <url><loc>https://deep.eyeeh.ca/collections/canada-civic-tech-oss/digital-services-design-systems/</loc></url>
+  <url><loc>https://deep.eyeeh.ca/collections/canada-civic-tech-oss/</loc></url>
+  <url><loc>https://deep.eyeeh.ca/collections/canada-civic-tech-oss/open-gov-oss-tools/</loc></url>
+  <url><loc>https://deep.eyeeh.ca/collections/canada-culture-archives/digital-libraries-books/</loc></url>
+  <url><loc>https://deep.eyeeh.ca/collections/canada-culture-archives/encyclopedias-biography/</loc></url>
+  <url><loc>https://deep.eyeeh.ca/collections/canada-culture-archives/heritage-arts-open-data/</loc></url>
+  <url><loc>https://deep.eyeeh.ca/collections/canada-culture-archives/</loc></url>
+  <url><loc>https://deep.eyeeh.ca/collections/canada-culture-archives/media-broadcast-archives/</loc></url>
+  <url><loc>https://deep.eyeeh.ca/collections/canada-culture-archives/national-museums-galleries/</loc></url>
+  <url><loc>https://deep.eyeeh.ca/collections/canada-culture-archives/provincial-civic-museums/</loc></url>
   <url><loc>https://deep.eyeeh.ca/collections/canada-digital-infrastructure/datacentre-cloud-directories/</loc></url>
   <url><loc>https://deep.eyeeh.ca/collections/canada-digital-infrastructure/</loc></url>
   <url><loc>https://deep.eyeeh.ca/collections/canada-digital-infrastructure/peering-ixp-routing-telemetry/</loc></url>
   <url><loc>https://deep.eyeeh.ca/collections/canada-digital-infrastructure/power-grids-satellites-policy/</loc></url>
   <url><loc>https://deep.eyeeh.ca/collections/canada-digital-infrastructure/subsea-fibre-telecom-maps/</loc></url>
+  <url><loc>https://deep.eyeeh.ca/collections/canada-economy-housing/energy-natural-resources/</loc></url>
+  <url><loc>https://deep.eyeeh.ca/collections/canada-economy-housing/housing-real-estate/</loc></url>
+  <url><loc>https://deep.eyeeh.ca/collections/canada-economy-housing/</loc></url>
+  <url><loc>https://deep.eyeeh.ca/collections/canada-economy-housing/ip-fiscal-infrastructure/</loc></url>
+  <url><loc>https://deep.eyeeh.ca/collections/canada-economy-housing/labour-trade-procurement/</loc></url>
+  <url><loc>https://deep.eyeeh.ca/collections/canada-economy-housing/macroeconomics-finance/</loc></url>
+  <url><loc>https://deep.eyeeh.ca/collections/canada-environment-wildlife/hydrology-water-quality/</loc></url>
+  <url><loc>https://deep.eyeeh.ca/collections/canada-environment-wildlife/</loc></url>
+  <url><loc>https://deep.eyeeh.ca/collections/canada-environment-wildlife/protected-areas-biodiversity/</loc></url>
+  <url><loc>https://deep.eyeeh.ca/collections/canada-environment-wildlife/weather-air-ice/</loc></url>
+  <url><loc>https://deep.eyeeh.ca/collections/canada-environment-wildlife/wildfire-hazards-space/</loc></url>
   <url><loc>https://deep.eyeeh.ca/collections/canada-govdata-portals/economic-fiscal-open-data/</loc></url>
   <url><loc>https://deep.eyeeh.ca/collections/canada-govdata-portals/federal-portals-apis/</loc></url>
   <url><loc>https://deep.eyeeh.ca/collections/canada-govdata-portals/health-safety-immigration-data/</loc></url>
   <url><loc>https://deep.eyeeh.ca/collections/canada-govdata-portals/</loc></url>
   <url><loc>https://deep.eyeeh.ca/collections/canada-govdata-portals/legislation-parliament-open-data/</loc></url>
   <url><loc>https://deep.eyeeh.ca/collections/canada-govdata-portals/provincial-territorial-portals/</loc></url>
+  <url><loc>https://deep.eyeeh.ca/collections/canada-indigenous-languages/archives-museums-reconciliation/</loc></url>
+  <url><loc>https://deep.eyeeh.ca/collections/canada-indigenous-languages/dictionaries-tools/</loc></url>
+  <url><loc>https://deep.eyeeh.ca/collections/canada-indigenous-languages/governance-data-sovereignty/</loc></url>
+  <url><loc>https://deep.eyeeh.ca/collections/canada-indigenous-languages/</loc></url>
+  <url><loc>https://deep.eyeeh.ca/collections/canada-indigenous-languages/language-portals/</loc></url>
+  <url><loc>https://deep.eyeeh.ca/collections/canada-indigenous-languages/territories-treaties-maps/</loc></url>
   <url><loc>https://deep.eyeeh.ca/collections/canada-legal-registries/corporate-business-registries/</loc></url>
   <url><loc>https://deep.eyeeh.ca/collections/canada-legal-registries/courts-tribunals-legal-feeds/</loc></url>
   <url><loc>https://deep.eyeeh.ca/collections/canada-legal-registries/</loc></url>
@@ -47,10 +76,25 @@
   <url><loc>https://deep.eyeeh.ca/collections/canada-open-deep/open-media-research/</loc></url>
   <url><loc>https://deep.eyeeh.ca/collections/canada-open-deep/spatial-platforms-tools/</loc></url>
   <url><loc>https://deep.eyeeh.ca/collections/canada-open-deep/transit-infrastructure/</loc></url>
+  <url><loc>https://deep.eyeeh.ca/collections/canada-open-education/</loc></url>
+  <url><loc>https://deep.eyeeh.ca/collections/canada-open-education/institutional-repositories/</loc></url>
+  <url><loc>https://deep.eyeeh.ca/collections/canada-open-education/oer-open-textbooks/</loc></url>
+  <url><loc>https://deep.eyeeh.ca/collections/canada-open-education/open-publishing-journals/</loc></url>
+  <url><loc>https://deep.eyeeh.ca/collections/canada-open-science-health/biodiversity-agriculture-forestry/</loc></url>
+  <url><loc>https://deep.eyeeh.ca/collections/canada-open-science-health/health-biomedical-data/</loc></url>
+  <url><loc>https://deep.eyeeh.ca/collections/canada-open-science-health/</loc></url>
+  <url><loc>https://deep.eyeeh.ca/collections/canada-open-science-health/marine-polar-earth-science/</loc></url>
+  <url><loc>https://deep.eyeeh.ca/collections/canada-open-science-health/physics-research-computing/</loc></url>
+  <url><loc>https://deep.eyeeh.ca/collections/canada-open-science-health/research-funding-open-science/</loc></url>
   <url><loc>https://deep.eyeeh.ca/collections/canada-public-funding/federal-grants-tax-credits/</loc></url>
   <url><loc>https://deep.eyeeh.ca/collections/canada-public-funding/</loc></url>
   <url><loc>https://deep.eyeeh.ca/collections/canada-public-funding/provincial-territorial-funding/</loc></url>
   <url><loc>https://deep.eyeeh.ca/collections/canada-public-funding/regional-development-agencies/</loc></url>
+  <url><loc>https://deep.eyeeh.ca/collections/canada-transit-mobility/aviation-airspace-drones/</loc></url>
+  <url><loc>https://deep.eyeeh.ca/collections/canada-transit-mobility/</loc></url>
+  <url><loc>https://deep.eyeeh.ca/collections/canada-transit-mobility/marine-ports-waterways/</loc></url>
+  <url><loc>https://deep.eyeeh.ca/collections/canada-transit-mobility/public-transit-gtfs/</loc></url>
+  <url><loc>https://deep.eyeeh.ca/collections/canada-transit-mobility/road-511-active-mobility/</loc></url>
   <url><loc>https://deep.eyeeh.ca/collections/</loc></url>
   <url><loc>https://deep.eyeeh.ca/collections/manitoba-winnipeg-3d/3d-models-lidar/</loc></url>
   <url><loc>https://deep.eyeeh.ca/collections/manitoba-winnipeg-3d/culture-community-media/</loc></url>
@@ -145,6 +189,7 @@
   <url><loc>https://deep.eyeeh.ca/compare/</loc></url>
   <url><loc>https://deep.eyeeh.ca/contribute/</loc></url>
   <url><loc>https://deep.eyeeh.ca/dimensions/3d-spatial/</loc></url>
+  <url><loc>https://deep.eyeeh.ca/dimensions/arts-culture-media/</loc></url>
   <url><loc>https://deep.eyeeh.ca/dimensions/civic-transit/</loc></url>
   <url><loc>https://deep.eyeeh.ca/dimensions/culture-community/</loc></url>
   <url><loc>https://deep.eyeeh.ca/dimensions/digital-infra-energy/</loc></url>
@@ -153,7 +198,9 @@
   <url><loc>https://deep.eyeeh.ca/dimensions/government-open-data/</loc></url>
   <url><loc>https://deep.eyeeh.ca/dimensions/heritage-archives/</loc></url>
   <url><loc>https://deep.eyeeh.ca/dimensions/</loc></url>
+  <url><loc>https://deep.eyeeh.ca/dimensions/indigenous-language-civic/</loc></url>
   <url><loc>https://deep.eyeeh.ca/dimensions/legal-registries-funding/</loc></url>
+  <url><loc>https://deep.eyeeh.ca/dimensions/science-health-education/</loc></url>
   <url><loc>https://deep.eyeeh.ca/explore/</loc></url>
   <url><loc>https://deep.eyeeh.ca/</loc></url>
   <url><loc>https://deep.eyeeh.ca/jurisdictions/ab/</loc></url>

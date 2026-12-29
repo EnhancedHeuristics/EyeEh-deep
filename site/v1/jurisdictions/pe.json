@@ -9,12 +9,12 @@
     "col": 7
   },
   "counts": {
-    "collections": 3,
-    "entries": 16,
-    "free_open": 16,
-    "open_source": 4,
-    "high_confidence": 14,
-    "active_dimensions": 5
+    "collections": 5,
+    "entries": 26,
+    "free_open": 26,
+    "open_source": 5,
+    "high_confidence": 23,
+    "active_dimensions": 6
   },
   "collections": [
     {
@@ -22,7 +22,7 @@
       "name": "Prince Edward Island Open & Coastal Index",
       "name_fr": "Index ouvert et côtier de l'Île-du-Prince-Édouard",
       "city": "Charlottetown",
-      "entry_count": 14,
+      "entry_count": 22,
       "api_url": "https://deep.eyeeh.ca/v1/collections/pei-open-deep.json"
     }
   ],
@@ -31,7 +31,8 @@
     "environment-climate",
     "geospatial-maps",
     "heritage-archives",
-    "legal-registries-funding"
+    "legal-registries-funding",
+    "science-health-education"
   ],
   "entries": [
     {
@@ -172,6 +173,47 @@
       "dimension": "civic-transit"
     },
     {
+      "id": "city-of-summerside-portal",
+      "name": "City of Summerside",
+      "category": "civic-transit-infrastructure",
+      "entry_type": [
+        "civic-tool",
+        "platform"
+      ],
+      "url": "https://www.summerside.ca/",
+      "summary": "Official municipal portal for the City of Summerside, Prince Edward Island's second-largest municipality, providing civic services, planning, zoning, and infrastructure information.",
+      "creators": [
+        "City of Summerside"
+      ],
+      "coverage": {
+        "scope": "pei-provincial"
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "municipal",
+        "summerside",
+        "civic",
+        "pei"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "antigravity-agent",
+        "added_date": "2026-12-28"
+      },
+      "collection": "pei-open-deep",
+      "collection_name": "Prince Edward Island Open & Coastal Index",
+      "jurisdiction": "PE",
+      "city": "Charlottetown",
+      "category_name": "Municipal Maps, Transit & Crossing Infrastructure",
+      "dimension": "civic-transit"
+    },
+    {
       "id": "confederation-bridge",
       "name": "Confederation Bridge Portal",
       "category": "civic-transit-infrastructure",
@@ -254,6 +296,88 @@
       "dimension": "legal-registries-funding"
     },
     {
+      "id": "geopei-historical-map-viewer",
+      "name": "GeoPEI — Historical Map Viewer (UPEI GeoREACH Lab)",
+      "category": "heritage-landmarks",
+      "entry_type": [
+        "web-app",
+        "archive"
+      ],
+      "url": "https://projects.upei.ca/geolab/resources/pei-map-resources/geopei/",
+      "summary": "Interactive historical map viewer developed by the GeoREACH Lab at UPEI, overlaying historical maps and archival aerial photography of Prince Edward Island onto modern basemaps.",
+      "creators": [
+        "UPEI GeoREACH Lab"
+      ],
+      "coverage": {
+        "scope": "pei-provincial"
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "historical-maps",
+        "gis",
+        "upei",
+        "pei"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "academic",
+        "added_by": "antigravity-agent",
+        "added_date": "2026-12-28"
+      },
+      "collection": "pei-open-deep",
+      "collection_name": "Prince Edward Island Open & Coastal Index",
+      "jurisdiction": "PE",
+      "city": "Charlottetown",
+      "category_name": "Historical Cartography & Archives",
+      "dimension": "heritage-archives"
+    },
+    {
+      "id": "green-gables-heritage-place",
+      "name": "Green Gables Heritage Place (Parks Canada)",
+      "category": "heritage-landmarks",
+      "entry_type": [
+        "museum-archive",
+        "platform"
+      ],
+      "url": "https://parks.canada.ca/lhn-nhs/pe/greengables",
+      "summary": "Official Parks Canada portal for Green Gables Heritage Place in Cavendish, preserving the literary and cultural heritage associated with Lucy Maud Montgomery on Prince Edward Island.",
+      "creators": [
+        "Parks Canada"
+      ],
+      "coverage": {
+        "scope": "pei-provincial"
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "heritage",
+        "parks",
+        "literature",
+        "pei"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "antigravity-agent",
+        "added_date": "2026-12-28"
+      },
+      "collection": "pei-open-deep",
+      "collection_name": "Prince Edward Island Open & Coastal Index",
+      "jurisdiction": "PE",
+      "city": "Charlottetown",
+      "category_name": "Historical Cartography & Archives",
+      "dimension": "heritage-archives"
+    },
+    {
       "id": "funding-pe-innovationpei",
       "name": "Innovation PEI (Ignition Startup Fund & Commercialization)",
       "category": "provincial-territorial-funding",
@@ -293,6 +417,47 @@
       "city": "",
       "category_name": "Provincial & Territorial Programs & Credits",
       "dimension": "legal-registries-funding"
+    },
+    {
+      "id": "island-nature-trust",
+      "name": "Island Nature Trust",
+      "category": "coastal-climate-risk",
+      "entry_type": [
+        "platform",
+        "scientific-portal"
+      ],
+      "url": "https://islandnaturetrust.ca/",
+      "summary": "Prince Edward Island land conservation organization protecting natural areas, coastal habitats, and local wildlife through stewardship, research, and public reserves.",
+      "creators": [
+        "Island Nature Trust"
+      ],
+      "coverage": {
+        "scope": "pei-provincial"
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "conservation",
+        "nature",
+        "coastal",
+        "pei"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "antigravity-agent",
+        "added_date": "2026-12-28"
+      },
+      "collection": "pei-open-deep",
+      "collection_name": "Prince Edward Island Open & Coastal Index",
+      "jurisdiction": "PE",
+      "city": "Charlottetown",
+      "category_name": "Coastal Erosion, Watersheds & Climate Risk",
+      "dimension": "environment-climate"
     },
     {
       "id": "island-imagined-upei",
@@ -337,6 +502,94 @@
       "city": "Charlottetown",
       "category_name": "Historical Cartography & Archives",
       "dimension": "heritage-archives"
+    },
+    {
+      "id": "islandora-digital-framework",
+      "name": "Islandora Open-Source Digital Asset Management",
+      "category": "academic-community-tools",
+      "entry_type": [
+        "source-code",
+        "tool-library",
+        "platform"
+      ],
+      "url": "https://www.islandora.ca/",
+      "summary": "Open-source digital asset management framework originally created at the University of Prince Edward Island's Robertson Library in Charlottetown and widely used for digital archives.",
+      "creators": [
+        "Islandora Foundation"
+      ],
+      "coverage": {
+        "scope": "charlottetown"
+      },
+      "access": "free-open",
+      "status": "active",
+      "open_source": true,
+      "tags": [
+        "open-source",
+        "archives",
+        "upei",
+        "charlottetown",
+        "pei"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "antigravity-agent",
+        "added_date": "2026-12-28"
+      },
+      "collection": "pei-open-deep",
+      "collection_name": "Prince Edward Island Open & Coastal Index",
+      "jurisdiction": "PE",
+      "city": "Charlottetown",
+      "category_name": "Open-Source Civic & Geospatial Repositories",
+      "dimension": "geospatial-maps"
+    },
+    {
+      "id": "islandscholar-upei",
+      "name": "IslandScholar (University of Prince Edward Island)",
+      "category": "institutional-repositories",
+      "jurisdiction": "PE",
+      "city": "Charlottetown",
+      "entry_type": [
+        "archive",
+        "platform",
+        "research-paper"
+      ],
+      "url": "https://islandscholar.ca/",
+      "summary": "University of Prince Edward Island open-access institutional repository hosting research publications, theses, dissertations, and scholarly works from UPEI.",
+      "creators": [
+        "Robertson Library, University of Prince Edward Island"
+      ],
+      "coverage": {
+        "scope": "university-repository"
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "repository",
+        "open-access",
+        "upei",
+        "prince-edward-island",
+        "theses"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "search-snippet",
+        "confidence": "medium",
+        "notes": "Automated urllib and curl.exe checks received HTTP 403 WAF response. Confirmed active via search snippets."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "col-education-oer",
+        "added_date": "2026-12-28"
+      },
+      "collection": "canada-open-education",
+      "collection_name": "Canada Open Education, Publishing & Repositories",
+      "category_name": "Canadian University Institutional Repositories",
+      "dimension": "science-health-education"
     },
     {
       "id": "pei-gis-hosted-services",
@@ -385,6 +638,46 @@
       "dimension": "geospatial-maps"
     },
     {
+      "id": "pei-museum-heritage-foundation",
+      "name": "PEI Museum and Heritage Foundation",
+      "category": "heritage-landmarks",
+      "entry_type": [
+        "museum-archive",
+        "platform"
+      ],
+      "url": "https://www.peimuseum.ca/",
+      "summary": "Official portal for Prince Edward Island's network of provincial museums, heritage sites, artifacts, natural heritage collections, and Island history resources.",
+      "creators": [
+        "PEI Museum and Heritage Foundation"
+      ],
+      "coverage": {
+        "scope": "pei-provincial"
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "museum",
+        "heritage",
+        "pei"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "antigravity-agent",
+        "added_date": "2026-12-28"
+      },
+      "collection": "pei-open-deep",
+      "collection_name": "Prince Edward Island Open & Coastal Index",
+      "jurisdiction": "PE",
+      "city": "Charlottetown",
+      "category_name": "Historical Cartography & Archives",
+      "dimension": "heritage-archives"
+    },
+    {
       "id": "pei-gis-rest-services",
       "name": "PEI Provincial GIS ArcGIS REST Services",
       "category": "official-open-data",
@@ -428,6 +721,47 @@
       "city": "Charlottetown",
       "category_name": "Official & Open Geospatial Data",
       "dimension": "geospatial-maps"
+    },
+    {
+      "id": "pei-watershed-alliance",
+      "name": "PEI Watershed Alliance",
+      "category": "coastal-climate-risk",
+      "entry_type": [
+        "platform",
+        "scientific-portal"
+      ],
+      "url": "https://peiwatershedalliance.org/",
+      "summary": "Province-wide non-profit network uniting community watershed groups across Prince Edward Island to support freshwater stewardship, habitat restoration, and coastal monitoring.",
+      "creators": [
+        "PEI Watershed Alliance"
+      ],
+      "coverage": {
+        "scope": "pei-provincial"
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "watersheds",
+        "water",
+        "environment",
+        "pei"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "antigravity-agent",
+        "added_date": "2026-12-28"
+      },
+      "collection": "pei-open-deep",
+      "collection_name": "Prince Edward Island Open & Coastal Index",
+      "jurisdiction": "PE",
+      "city": "Charlottetown",
+      "category_name": "Coastal Erosion, Watersheds & Climate Risk",
+      "dimension": "environment-climate"
     },
     {
       "id": "pei-watersheds-2020-api",
@@ -613,6 +947,94 @@
       "city": "Charlottetown",
       "category_name": "Open-Source Civic & Geospatial Repositories",
       "dimension": "geospatial-maps"
+    },
+    {
+      "id": "511-pei",
+      "name": "Prince Edward Island 511",
+      "category": "road-511-active-mobility",
+      "jurisdiction": "PE",
+      "entry_type": [
+        "platform",
+        "web-app"
+      ],
+      "url": "https://511.gov.pe.ca/",
+      "summary": "Official Government of Prince Edward Island 511 portal reporting real-time highway conditions, road closures, construction projects, traffic alerts, and seasonal restrictions across the island.",
+      "creators": [
+        "Government of Prince Edward Island"
+      ],
+      "coverage": {
+        "scope": "provincial-territorial",
+        "area_notes": "Prince Edward Island highways"
+      },
+      "access": "free-open",
+      "status": "active",
+      "formats": [
+        "Interactive Map",
+        "Web App"
+      ],
+      "tags": [
+        "511",
+        "pei",
+        "highways",
+        "traffic"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "Verified HTTP 200 OK directly."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "col-transit",
+        "added_date": "2026-12-28"
+      },
+      "collection": "canada-transit-mobility",
+      "collection_name": "Canadian Transit, Aviation, Marine, Rail & 511 Mobility",
+      "city": "",
+      "category_name": "511 Road Conditions, Safety & Active Mobility",
+      "dimension": "civic-transit"
+    },
+    {
+      "id": "pei-national-park",
+      "name": "Prince Edward Island National Park (Parks Canada)",
+      "category": "coastal-climate-risk",
+      "entry_type": [
+        "platform",
+        "scientific-portal"
+      ],
+      "url": "https://parks.canada.ca/pn-np/pe/pei-ipe",
+      "summary": "Official Parks Canada site for Prince Edward Island National Park along the north shore, covering coastal dune ecology, beach conditions, trail maps, and conservation.",
+      "creators": [
+        "Parks Canada"
+      ],
+      "coverage": {
+        "scope": "northumberland-strait"
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "parks",
+        "coastal",
+        "dunes",
+        "pei"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "antigravity-agent",
+        "added_date": "2026-12-28"
+      },
+      "collection": "pei-open-deep",
+      "collection_name": "Prince Edward Island Open & Coastal Index",
+      "jurisdiction": "PE",
+      "city": "Charlottetown",
+      "category_name": "Coastal Erosion, Watersheds & Climate Risk",
+      "dimension": "environment-climate"
     },
     {
       "id": "pei-open-data-portal",

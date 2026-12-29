@@ -1,0 +1,43 @@
+id: "canada-ca-ore-ero"
+name: "Open Resource Exchange (ORE / ERO)"
+category: "open-gov-oss-tools"
+entry_type:
+  - "platform"
+  - "source-code"
+  - "open-data-portal"
+url: "https://code.open.canada.ca/"
+repo_url: "https://github.com/canada-ca/ore-ero"
+summary: "Federal bilingual catalogue aggregating open-source software repositories, open standards, and reusable digital code published by Canadian federal, provincial, territorial, and municipal bodies."
+creators:
+  - "Treasury Board of Canada Secretariat"
+year_published: 2017
+last_updated: "2026-12-23"
+coverage:
+  scope: "canada-wide"
+access: "free-open"
+status: "active"
+license: "MIT"
+open_source: true
+tech_stack:
+  - "JavaScript"
+  - "Jekyll"
+formats:
+  - "HTML"
+  - "YAML"
+  - "JSON"
+key_metrics: "GitHub stars: 46; forks: 37; primary language: HTML."
+tags:
+  - "open-source"
+  - "catalogue"
+  - "federal"
+  - "code-reuse"
+  - "bilingual"
+last_verified: "2026-12-28"
+verification:
+  method: "fetched-page"
+  confidence: "high"
+  notes: "Verified HTTP 200 on code.open.canada.ca; repo metadata verified via GitHub API."
+provenance:
+  discovered_via: "web-search"
+  added_by: "col-civic-open-source"
+  added_date: "2026-12-28"

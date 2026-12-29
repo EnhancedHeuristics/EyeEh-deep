@@ -1,0 +1,27 @@
+id: town-of-inuvik
+name: Town of Inuvik
+category: civic-transit-infrastructure
+entry_type:
+- civic-tool
+- platform
+url: https://www.inuvik.ca/
+summary: Official municipal portal for the Town of Inuvik in the Mackenzie Delta, providing community services, planning bylaws, infrastructure updates, and local governance records.
+creators:
+- Town of Inuvik
+coverage:
+  scope: northern-research
+access: free-open
+status: active
+tags:
+- municipal
+- inuvik
+- mackenzie-delta
+- nwt
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+provenance:
+  discovered_via: web-search
+  added_by: antigravity-agent
+  added_date: '2026-12-28'

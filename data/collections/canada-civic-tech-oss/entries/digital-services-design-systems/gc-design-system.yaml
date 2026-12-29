@@ -1,0 +1,43 @@
+id: "gc-design-system"
+name: "GC Design System (Système de design GC)"
+category: "digital-services-design-systems"
+entry_type:
+  - "tool-library"
+  - "platform"
+  - "source-code"
+url: "https://design-system.canada.ca/"
+repo_url: "https://github.com/cds-snc/gcds-components"
+related_urls:
+  - label: "GC Design System Docs Repository"
+    url: "https://github.com/cds-snc/gcds-docs"
+summary: "Modern bilingual Government of Canada design system providing accessible web components, design tokens, CSS shortcuts, and usage guidance maintained by the Canadian Digital Service."
+creators:
+  - "Canadian Digital Service"
+year_published: 2021
+last_updated: "2026-12-28"
+coverage:
+  scope: "canada-wide"
+access: "free-open"
+status: "active"
+license: "MIT"
+open_source: true
+tech_stack:
+  - "TypeScript"
+  - "Web Components"
+  - "CSS"
+key_metrics: "GitHub stars: 97; forks: 40; primary language: TypeScript."
+tags:
+  - "design-system"
+  - "web-components"
+  - "wcag"
+  - "cds-snc"
+  - "bilingual"
+last_verified: "2026-12-28"
+verification:
+  method: "fetched-page"
+  confidence: "high"
+  notes: "Verified HTTP 200 on design-system.canada.ca; component and docs repos confirmed via GitHub API."
+provenance:
+  discovered_via: "web-search"
+  added_by: "col-civic-open-source"
+  added_date: "2026-12-28"

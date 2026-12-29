@@ -1,0 +1,37 @@
+id: "ourairports-canada"
+name: "OurAirports Canada"
+category: "aviation-airspace-drones"
+jurisdiction: "CA"
+entry_type:
+  - "dataset"
+  - "infrastructure-directory"
+  - "web-app"
+url: "https://ourairports.com/countries/CA/"
+related_urls:
+  - label: "HDX OurAirports Canada Mirror"
+    url: "https://data.humdata.org/dataset/ourairports-can"
+summary: "Community-maintained open directory and map of Canadian aviation facilities—from major international hubs to regional airfields, water aerodromes, and heliports—with coordinates, runways, and radio frequencies."
+creators:
+  - "OurAirports Contributors"
+coverage:
+  scope: "canada-wide"
+access: "free-open"
+status: "active"
+license: "Public Domain"
+formats:
+  - "CSV"
+  - "Interactive Map"
+tags:
+  - "aviation"
+  - "airports"
+  - "heliports"
+  - "open-data"
+last_verified: "2026-12-28"
+verification:
+  method: "fetched-page"
+  confidence: "high"
+  notes: "Primary URL returned HTTP 200 OK; HDX mirror returned HTTP 202 WAF challenge."
+provenance:
+  discovered_via: "web-search"
+  added_by: "col-transit"
+  added_date: "2026-12-28"

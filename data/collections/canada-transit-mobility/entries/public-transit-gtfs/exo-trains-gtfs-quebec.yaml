@@ -1,0 +1,33 @@
+id: "exo-trains-gtfs-quebec"
+name: "Exo Commuter Rail GTFS Open Data"
+category: "public-transit-gtfs"
+jurisdiction: "QC"
+entry_type:
+  - "dataset"
+url: "https://www.donneesquebec.ca/recherche/dataset/exo-trains-gtfs"
+summary: "Official Données Québec dataset publishing scheduled timetables, stops, routes, and shapes in GTFS format for Exo commuter rail lines serving the greater Montréal metropolitan region."
+creators:
+  - "Exo"
+coverage:
+  scope: "regional-corridor"
+  area_notes: "Greater Montréal, Québec"
+access: "free-open"
+status: "active"
+license: "CC-BY-4.0"
+formats:
+  - "GTFS"
+  - "ZIP"
+tags:
+  - "exo"
+  - "gtfs"
+  - "commuter-rail"
+  - "quebec"
+last_verified: "2026-12-28"
+verification:
+  method: "fetched-page"
+  confidence: "high"
+  notes: "Verified via Données Québec CKAN API (CC-BY 4.0)."
+provenance:
+  discovered_via: "open-data-portal"
+  added_by: "col-transit"
+  added_date: "2026-12-28"

@@ -1,0 +1,30 @@
+id: the-canadian-encyclopedia
+name: The Canadian Encyclopedia
+category: encyclopedias-biography
+entry_type:
+  - platform
+  - archive
+url: https://www.thecanadianencyclopedia.ca/en
+summary: Bilingual national reference encyclopedia publishing peer-reviewed articles, timelines, and study guides across Canadian history, Indigenous peoples, culture, geography, politics, and science.
+creators:
+  - Historica Canada
+coverage:
+  scope: pan-canadian
+access: free-open
+status: active
+tags:
+  - encyclopedia
+  - bilingual
+  - history
+  - canada
+  - reference
+last_verified: '2026-12-28'
+verification:
+  method: search-snippet
+  confidence: medium
+  notes: Official HTTPS site confirmed via web search; automated HTTP requests receive WAF 403.
+provenance:
+  discovered_via: web-search
+  added_by: col-culture-libraries
+  added_date: '2026-12-28'
+notes: French edition is accessible at thecanadianencyclopedia.ca/fr.

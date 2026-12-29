@@ -1,0 +1,32 @@
+id: "clsa-aging-study"
+name: "Canadian Longitudinal Study on Aging (CLSA)"
+category: "health-biomedical-data"
+entry_type:
+  - "scientific-portal"
+  - "dataset"
+  - "platform"
+url: "https://www.clsa-elcv.ca/"
+summary: "National longitudinal research platform studying healthy aging across biological, medical, psychological, social, and lifestyle dimensions with public metadata, protocols, and researcher data-access tools."
+creators:
+  - "Canadian Longitudinal Study on Aging"
+coverage:
+  scope: "canada-wide"
+access: "academic-request"
+status: "active"
+formats:
+  - "HTML"
+  - "PDF"
+tags:
+  - "aging"
+  - "longitudinal"
+  - "cohort"
+  - "epidemiology"
+  - "canada"
+last_verified: "2026-12-28"
+verification:
+  method: "fetched-page"
+  confidence: "high"
+provenance:
+  discovered_via: "academic"
+  added_by: "col-science-health"
+  added_date: "2026-12-28"

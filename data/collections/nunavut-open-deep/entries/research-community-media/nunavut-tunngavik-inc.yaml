@@ -1,0 +1,27 @@
+id: nunavut-tunngavik-inc
+name: Nunavut Tunngavik Incorporated (NTI)
+category: research-community-media
+entry_type:
+- platform
+- civic-tool
+url: https://tunngavik.com/
+summary: Official portal of the Inuit organization representing Inuit beneficiaries of the Nunavut Agreement, publishing treaty implementation reports, policies, and community resources.
+creators:
+- Nunavut Tunngavik Incorporated
+coverage:
+  scope: nunavut-territorial
+access: free-open
+status: active
+tags:
+- inuit
+- treaty
+- governance
+- nunavut
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+provenance:
+  discovered_via: web-search
+  added_by: antigravity-agent
+  added_date: '2026-12-28'

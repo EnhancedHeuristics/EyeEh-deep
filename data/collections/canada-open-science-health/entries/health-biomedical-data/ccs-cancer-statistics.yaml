@@ -1,0 +1,35 @@
+id: "ccs-cancer-statistics"
+name: "Canadian Cancer Statistics & Interactive Dashboard"
+category: "health-biomedical-data"
+entry_type:
+  - "dataset"
+  - "web-app"
+  - "scientific-portal"
+url: "https://cancer.ca/en/research/cancer-statistics"
+demo_url: "https://cancerstats.ca/"
+summary: "Collaborative national cancer statistics program publishing incidence, mortality, survival, and projection estimates alongside the interactive Canadian Cancer Statistics Dashboard (CCSD)."
+creators:
+  - "Canadian Cancer Society"
+  - "Canadian Cancer Statistics Advisory Committee"
+coverage:
+  scope: "canada-wide"
+access: "free-open"
+status: "active"
+formats:
+  - "HTML"
+  - "PDF"
+  - "Dashboard"
+tags:
+  - "cancer"
+  - "epidemiology"
+  - "surveillance"
+  - "dashboard"
+  - "canada"
+last_verified: "2026-12-28"
+verification:
+  method: "fetched-page"
+  confidence: "high"
+provenance:
+  discovered_via: "web-search"
+  added_by: "col-science-health"
+  added_date: "2026-12-28"

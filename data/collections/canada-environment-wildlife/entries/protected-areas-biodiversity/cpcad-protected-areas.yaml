@@ -1,0 +1,35 @@
+id: "cpcad-protected-areas"
+name: "Canadian Protected and Conserved Areas Database (CPCAD)"
+category: "protected-areas-biodiversity"
+jurisdiction: "CA"
+entry_type:
+  - "dataset"
+  - "open-data-portal"
+url: "https://www.canada.ca/en/environment-climate-change/services/national-wildlife-areas/protected-conserved-areas-database.html"
+summary: "Authoritative national repository of spatial boundaries and attributes for terrestrial and marine protected areas, OECMs, and recognized Indigenous Protected and Conserved Areas (IPCAs) across Canada."
+creators:
+  - "Environment and Climate Change Canada"
+coverage:
+  scope: "canada-wide"
+access: "free-open"
+status: "active"
+license: "Open Government Licence - Canada"
+formats:
+  - "FGDB"
+  - "WMS"
+  - "Esri REST"
+tags:
+  - "protected-areas"
+  - "cpcad"
+  - "conservation"
+  - "ipca"
+  - "eccc"
+last_verified: "2026-12-28"
+verification:
+  method: "fetched-page"
+  confidence: "high"
+  notes: "HTTP 200 verified; title 'Canadian Protected and Conserved Areas Database - Canada.ca'."
+provenance:
+  discovered_via: "open-data-portal"
+  added_by: "col-climate-nature"
+  added_date: "2026-12-28"

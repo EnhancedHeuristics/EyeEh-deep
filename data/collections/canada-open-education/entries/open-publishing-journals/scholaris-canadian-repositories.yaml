@@ -1,0 +1,36 @@
+id: scholaris-canadian-repositories
+name: 'Scholaris: Canadian Shared Institutional Repository Service'
+category: open-publishing-journals
+jurisdiction: CA
+entry_type:
+  - platform
+  - archive
+  - scientific-portal
+url: https://scholaris.ca/
+summary: National opt-in shared institutional repository service developed by CARL, OCUL, and University of Toronto Libraries, centrally hosted by Scholars Portal on DSpace for Canadian universities.
+creators:
+  - Scholars Portal
+  - CARL
+  - OCUL
+  - University of Toronto Libraries
+coverage:
+  scope: pan-canadian
+access: free-open
+status: active
+tech_stack:
+  - DSpace
+tags:
+  - scholaris
+  - dspace
+  - repositories
+  - open-access
+  - scholars-portal
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+  notes: Verified HTTP 200 via direct urllib GET check.
+provenance:
+  discovered_via: web-search
+  added_by: col-education-oer
+  added_date: '2026-12-28'

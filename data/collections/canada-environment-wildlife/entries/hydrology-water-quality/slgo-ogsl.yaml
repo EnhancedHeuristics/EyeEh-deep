@@ -1,0 +1,32 @@
+id: "slgo-ogsl"
+name: "St. Lawrence Global Observatory (SLGO / OGSL)"
+category: "hydrology-water-quality"
+jurisdiction: "CA"
+entry_type:
+  - "platform"
+  - "open-data-portal"
+  - "telemetry-feed"
+url: "https://ogsl.ca/en/"
+summary: "Integrated open-data observatory providing FAIR marine, navigation, sea-ice, water-level, and biodiversity datasets across the St. Lawrence River, estuary, and Gulf ecosystem; regional node of CIOOS."
+creators:
+  - "Observatoire global du Saint-Laurent (OGSL / SLGO)"
+coverage:
+  scope: "regional-basin"
+  area_notes: "St. Lawrence River, estuary, and Gulf of St. Lawrence."
+access: "free-open"
+status: "active"
+tags:
+  - "st-lawrence"
+  - "oceanography"
+  - "marine"
+  - "biodiversity"
+  - "slgo"
+last_verified: "2026-12-28"
+verification:
+  method: "fetched-page"
+  confidence: "high"
+  notes: "HTTP 200 verified; title 'SLGO – Integrated Access to Knowledge and Open Data on the St. Lawrence River'."
+provenance:
+  discovered_via: "web-search"
+  added_by: "col-climate-nature"
+  added_date: "2026-12-28"

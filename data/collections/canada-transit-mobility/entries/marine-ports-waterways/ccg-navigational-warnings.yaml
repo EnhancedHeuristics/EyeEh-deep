@@ -1,0 +1,32 @@
+id: "ccg-navigational-warnings"
+name: "Canadian Coast Guard Navigational Warnings (NAVWARNs)"
+category: "marine-ports-waterways"
+jurisdiction: "CA"
+entry_type:
+  - "telemetry-feed"
+  - "web-app"
+url: "https://nis.ccg-gcc.gc.ca/"
+summary: "Official bilingual Canadian Coast Guard portal publishing active maritime navigational warnings (NAVWARNs / AVNAVs) covering hazards, aids-to-navigation outages, and safety alerts in Canadian waters."
+creators:
+  - "Canadian Coast Guard"
+coverage:
+  scope: "canada-wide"
+access: "free-open"
+status: "active"
+formats:
+  - "Web Portal"
+  - "Safety Bulletins"
+tags:
+  - "marine"
+  - "coast-guard"
+  - "navwarn"
+  - "safety"
+last_verified: "2026-12-28"
+verification:
+  method: "fetched-page"
+  confidence: "high"
+  notes: "Verified HTTP 200 OK directly."
+provenance:
+  discovered_via: "web-search"
+  added_by: "col-transit"
+  added_date: "2026-12-28"

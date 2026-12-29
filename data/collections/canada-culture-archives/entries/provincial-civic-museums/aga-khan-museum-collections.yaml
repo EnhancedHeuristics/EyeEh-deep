@@ -1,0 +1,31 @@
+id: aga-khan-museum-collections
+name: Aga Khan Museum Online Collection
+category: provincial-civic-museums
+jurisdiction: 'ON'
+city: Toronto
+entry_type:
+  - museum-archive
+  - platform
+url: https://collections.agakhanmuseum.org/collection/index.html
+summary: Searchable permanent collection database of the Aga Khan Museum in Toronto presenting Islamic arts, manuscripts, ceramics, textiles, and cultural heritage objects spanning over a millennium.
+creators:
+  - Aga Khan Museum
+coverage:
+  scope: municipal-local
+access: free-open
+status: active
+tags:
+  - aga-khan
+  - museum
+  - toronto
+  - islamic-art
+  - ontario
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+  notes: Verified HTTP 200 via direct GET check; title Aga Khan Museum.
+provenance:
+  discovered_via: web-search
+  added_by: col-culture-libraries
+  added_date: '2026-12-28'

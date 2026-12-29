@@ -1,0 +1,30 @@
+id: "genome-canada"
+name: "Genome Canada"
+category: "health-biomedical-data"
+entry_type:
+  - "scientific-portal"
+  - "funding-program"
+url: "https://genomecanada.ca/"
+summary: "National non-profit organization funding large-scale genomics and bioscience research across Canada's health, agriculture, forestry, environment, and fisheries sectors."
+creators:
+  - "Genome Canada"
+coverage:
+  scope: "canada-wide"
+access: "free-open"
+status: "active"
+formats:
+  - "HTML"
+  - "PDF"
+tags:
+  - "genomics"
+  - "bioscience"
+  - "research-funding"
+  - "canada"
+last_verified: "2026-12-28"
+verification:
+  method: "fetched-page"
+  confidence: "high"
+provenance:
+  discovered_via: "web-search"
+  added_by: "col-science-health"
+  added_date: "2026-12-28"

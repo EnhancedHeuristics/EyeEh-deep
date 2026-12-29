@@ -1,0 +1,33 @@
+id: "vascan-vascular-plants"
+name: "VASCAN — Database of Vascular Plants of Canada"
+category: "biodiversity-agriculture-forestry"
+entry_type:
+  - "dataset"
+  - "web-app"
+  - "registry"
+url: "https://data.canadensys.net/vascan/search"
+summary: "Open searchable checklist and distribution database of vascular plants, hybrids, and synonyms reported across Canada, Greenland, and Saint Pierre and Miquelon, maintained through Canadensys."
+creators:
+  - "Canadensys"
+coverage:
+  scope: "canada-wide"
+access: "free-open"
+status: "active"
+formats:
+  - "HTML"
+  - "CSV"
+  - "DarwinCore"
+tags:
+  - "botany"
+  - "vascular-plants"
+  - "taxonomy"
+  - "checklist"
+  - "canada"
+last_verified: "2026-12-28"
+verification:
+  method: "fetched-page"
+  confidence: "high"
+provenance:
+  discovered_via: "academic"
+  added_by: "col-science-health"
+  added_date: "2026-12-28"

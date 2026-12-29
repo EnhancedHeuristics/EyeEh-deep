@@ -9,12 +9,12 @@
     "col": 2
   },
   "counts": {
-    "collections": 5,
-    "entries": 43,
-    "free_open": 39,
-    "open_source": 6,
-    "high_confidence": 43,
-    "active_dimensions": 9
+    "collections": 11,
+    "entries": 70,
+    "free_open": 65,
+    "open_source": 7,
+    "high_confidence": 70,
+    "active_dimensions": 12
   },
   "collections": [
     {
@@ -22,12 +22,13 @@
       "name": "Alberta, Calgary & Edmonton 3D Index",
       "name_fr": "Index 3D de l'Alberta, Calgary et Edmonton",
       "city": "Calgary",
-      "entry_count": 32,
+      "entry_count": 44,
       "api_url": "https://deep.eyeeh.ca/v1/collections/alberta-calgary-edmonton-3d.json"
     }
   ],
   "active_dimensions": [
     "3d-spatial",
+    "arts-culture-media",
     "civic-transit",
     "culture-community",
     "digital-infra-energy",
@@ -35,9 +36,68 @@
     "geospatial-maps",
     "government-open-data",
     "heritage-archives",
-    "legal-registries-funding"
+    "indigenous-language-civic",
+    "legal-registries-funding",
+    "science-health-education"
   ],
   "entries": [
+    {
+      "id": "511-alberta",
+      "name": "511 Alberta & Developer API",
+      "category": "road-511-active-mobility",
+      "jurisdiction": "AB",
+      "entry_type": [
+        "platform",
+        "web-app",
+        "telemetry-feed"
+      ],
+      "url": "https://511.alberta.ca/",
+      "related_urls": [
+        {
+          "label": "511 Alberta API Documentation",
+          "url": "https://511.alberta.ca/developers/doc"
+        }
+      ],
+      "summary": "Official Alberta traveler information service and developer REST API covering highway and winter road conditions, traffic cameras, rest areas, ferries, weather stations, and construction alerts.",
+      "creators": [
+        "Government of Alberta"
+      ],
+      "coverage": {
+        "scope": "provincial-territorial",
+        "area_notes": "Alberta highways"
+      },
+      "access": "free-account",
+      "status": "active",
+      "formats": [
+        "JSON",
+        "XML",
+        "REST API",
+        "Interactive Map"
+      ],
+      "tags": [
+        "511",
+        "alberta",
+        "highways",
+        "api",
+        "traffic"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "Both portal and API documentation URLs returned HTTP 200 OK."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "col-transit",
+        "added_date": "2026-12-28"
+      },
+      "collection": "canada-transit-mobility",
+      "collection_name": "Canadian Transit, Aviation, Marine, Rail & 511 Mobility",
+      "city": "",
+      "category_name": "511 Road Conditions, Safety & Active Mobility",
+      "dimension": "civic-transit"
+    },
     {
       "id": "atlas-res-aeso",
       "name": "AESO — Alberta Grid & Connection Queue",
@@ -330,6 +390,52 @@
       "dimension": "legal-registries-funding"
     },
     {
+      "id": "alberta-economic-dashboard",
+      "name": "Alberta Economic Dashboard",
+      "category": "macroeconomics-finance",
+      "jurisdiction": "AB",
+      "entry_type": [
+        "web-app",
+        "open-data-portal"
+      ],
+      "url": "https://economicdashboard.alberta.ca/",
+      "summary": "Interactive Government of Alberta dashboard tracking provincial economic indicators including GDP, employment, housing starts, oil and gas prices, retail sales, migration, and international exports.",
+      "creators": [
+        "Government of Alberta"
+      ],
+      "coverage": {
+        "scope": "provincial-territorial"
+      },
+      "access": "free-open",
+      "status": "active",
+      "formats": [
+        "HTML",
+        "CSV"
+      ],
+      "tags": [
+        "alberta",
+        "economy",
+        "dashboard",
+        "energy",
+        "housing"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "col-economy-housing",
+        "added_date": "2026-12-28"
+      },
+      "collection": "canada-economy-housing",
+      "collection_name": "Canadian Economy, Housing, Energy & Trade Open Data",
+      "city": "",
+      "category_name": "Macroeconomics, Banking & Securities",
+      "dimension": "government-open-data"
+    },
+    {
       "id": "alberta-flood-awareness-map",
       "name": "Alberta Flood Awareness Map Application",
       "category": "simulations",
@@ -542,6 +648,55 @@
       "dimension": "legal-registries-funding"
     },
     {
+      "id": "alberta-parks-data",
+      "name": "Alberta Parks Downloadable Geospatial Data Sets",
+      "category": "official-open-data",
+      "entry_type": [
+        "dataset",
+        "open-data-portal"
+      ],
+      "url": "https://www.albertaparks.ca/albertaparksca/library/downloadable-data-sets/",
+      "summary": "Official Alberta Parks library offering downloadable polygon and boundary datasets for provincial parks, wildland parks, ecological reserves, natural areas, and recreation sites.",
+      "creators": [
+        "Alberta Parks",
+        "Government of Alberta"
+      ],
+      "coverage": {
+        "scope": "alberta-provincial",
+        "area_notes": "Province-wide Alberta Parks protected areas."
+      },
+      "access": "free-open",
+      "status": "active",
+      "formats": [
+        "Shapefile",
+        "FileGDB",
+        "KML"
+      ],
+      "tags": [
+        "alberta-parks",
+        "protected-areas",
+        "gis",
+        "open-data"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "HTTP 200 verified ('Downloadable Data Sets | Alberta Parks')."
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "enrich-west-prairies",
+        "added_date": "2026-12-28"
+      },
+      "collection": "alberta-calgary-edmonton-3d",
+      "collection_name": "Alberta, Calgary & Edmonton 3D Index",
+      "jurisdiction": "AB",
+      "city": "Calgary",
+      "category_name": "Official & Open Geospatial Data",
+      "dimension": "geospatial-maps"
+    },
+    {
       "id": "alberta-lidar-finder",
       "name": "AlbertaLidar Discovery Tool",
       "category": "lidar-photogrammetry",
@@ -632,6 +787,50 @@
       "dimension": "geospatial-maps"
     },
     {
+      "id": "athabasca-university-press",
+      "name": "Athabasca University Press (AU Press)",
+      "category": "open-publishing-journals",
+      "jurisdiction": "AB",
+      "entry_type": [
+        "platform",
+        "open-textbook",
+        "archive"
+      ],
+      "url": "https://www.aupress.ca/",
+      "summary": "Canada's first open-access scholarly university press, publishing peer-reviewed books and journals freely accessible online alongside print editions across the humanities and social sciences.",
+      "creators": [
+        "Athabasca University"
+      ],
+      "coverage": {
+        "scope": "open-publishing"
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "university-press",
+        "open-access",
+        "alberta",
+        "books",
+        "journals"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "Verified HTTP 200 via direct urllib GET check."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "col-education-oer",
+        "added_date": "2026-12-28"
+      },
+      "collection": "canada-open-education",
+      "collection_name": "Canada Open Education, Publishing & Repositories",
+      "city": "",
+      "category_name": "Open Scholarly Publishing, Journals & Consortia",
+      "dimension": "science-health-education"
+    },
+    {
       "id": "sector-reg-auc-alberta",
       "name": "AUC Regulated Utilities & Market Participants",
       "category": "sector-regulatory-registers",
@@ -670,6 +869,100 @@
       "city": "",
       "category_name": "Sector Licensing & Entity Registers",
       "dimension": "legal-registries-funding"
+    },
+    {
+      "id": "banff-national-park",
+      "name": "Banff National Park — Parks Canada Portal",
+      "category": "geology-heritage-fossils",
+      "city": "Banff",
+      "entry_type": [
+        "platform",
+        "archive"
+      ],
+      "url": "https://parks.canada.ca/pn-np/ab/banff",
+      "related_urls": [
+        {
+          "label": "Sketchfab Banff 3D Models",
+          "url": "https://sketchfab.com/tags/banff"
+        }
+      ],
+      "summary": "Official Parks Canada portal for Banff National Park in the Canadian Rockies detailing alpine geology, conservation ecology, trail networks, and cultural heritage sites.",
+      "creators": [
+        "Parks Canada"
+      ],
+      "coverage": {
+        "scope": "banff-jasper-rockies",
+        "area_notes": "Banff National Park, Alberta."
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "banff",
+        "parks-canada",
+        "rockies",
+        "conservation",
+        "heritage"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "HTTP 200 verified ('Banff National Park')."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "enrich-west-prairies",
+        "added_date": "2026-12-28"
+      },
+      "collection": "alberta-calgary-edmonton-3d",
+      "collection_name": "Alberta, Calgary & Edmonton 3D Index",
+      "jurisdiction": "AB",
+      "category_name": "Geology, Paleontology & Heritage 3D",
+      "dimension": "heritage-archives"
+    },
+    {
+      "id": "blackfoot-online-dictionary",
+      "name": "Blackfoot Online Dictionary",
+      "category": "dictionaries-tools",
+      "jurisdiction": "AB",
+      "entry_type": [
+        "web-app",
+        "language-resource"
+      ],
+      "url": "https://dictionary.blackfoot.atlas-ling.ca/",
+      "summary": "Searchable online dictionary for Blackfoot (Niitsítapi / Siksiká, Káínaa, Piikani) hosted through the Algonquian Dictionaries Project at Carleton University.",
+      "creators": [
+        "Algonquian Dictionaries Project",
+        "Blackfoot language contributors"
+      ],
+      "coverage": {
+        "scope": "cross-border-turtle-island",
+        "area_notes": "Blackfoot Confederacy territory in southern Alberta and northern Montana."
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "blackfoot",
+        "siksika",
+        "dictionary",
+        "alberta"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "HTTP 200 verified via urllib GET (title: Blackfoot: online dictionary: Pages)."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "col-indigenous-languages",
+        "added_date": "2026-12-28"
+      },
+      "collection": "canada-indigenous-languages",
+      "collection_name": "Indigenous Knowledge, Languages, Treaties & Archives",
+      "city": "",
+      "category_name": "Online Dictionaries & Linguistic Tools",
+      "dimension": "indigenous-language-civic"
     },
     {
       "id": "calgary-3d-dashboard-dilrajkingra",
@@ -864,6 +1157,67 @@
       "collection_name": "Alberta, Calgary & Edmonton 3D Index",
       "jurisdiction": "AB",
       "city": "Calgary",
+      "category_name": "Transit, Plus 15 & Civic Infrastructure",
+      "dimension": "civic-transit"
+    },
+    {
+      "id": "calgary-transit-gtfs",
+      "name": "Calgary Transit & CTrain GTFS Schedule Data",
+      "category": "transit-plus15-infrastructure",
+      "city": "Calgary",
+      "entry_type": [
+        "dataset",
+        "telemetry-feed"
+      ],
+      "url": "https://data.calgary.ca/Transportation-Transit/Calgary-Transit-Scheduling-Data/npk7-z3bj",
+      "related_urls": [
+        {
+          "label": "Calgary Transit GTFS-RT Vehicle Positions",
+          "url": "https://data.calgary.ca/d/am7c-qe3u"
+        },
+        {
+          "label": "Calgary LRT Tracks Dataset",
+          "url": "https://data.calgary.ca/d/873d-3sim"
+        }
+      ],
+      "summary": "Published Calgary Transit static GTFS schedule, calendar, and routing archive covering buses and CTrain light rail lines, complemented by open Socrata datasets for LRT tracks and GTFS-RT feeds.",
+      "creators": [
+        "City of Calgary",
+        "Calgary Transit"
+      ],
+      "last_updated": "2026-12-01",
+      "coverage": {
+        "scope": "city-of-calgary",
+        "area_notes": "City of Calgary bus and CTrain network."
+      },
+      "access": "free-open",
+      "status": "active",
+      "formats": [
+        "GTFS",
+        "ZIP",
+        "CSV"
+      ],
+      "tags": [
+        "calgary",
+        "ctrain",
+        "lrt",
+        "gtfs",
+        "transit"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "Verified via Socrata Catalog API, Views API, and HTTP 200 HEAD check."
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "enrich-west-prairies",
+        "added_date": "2026-12-28"
+      },
+      "collection": "alberta-calgary-edmonton-3d",
+      "collection_name": "Alberta, Calgary & Edmonton 3D Index",
+      "jurisdiction": "AB",
       "category_name": "Transit, Plus 15 & Civic Infrastructure",
       "dimension": "civic-transit"
     },
@@ -1431,6 +1785,196 @@
       "dimension": "government-open-data"
     },
     {
+      "id": "lethbridge-open-data",
+      "name": "City of Lethbridge Open Data Catalogue",
+      "category": "official-open-data",
+      "city": "Lethbridge",
+      "entry_type": [
+        "open-data-portal",
+        "dataset"
+      ],
+      "url": "https://opendata.lethbridge.ca/",
+      "summary": "Official ArcGIS Hub open data catalogue for Lethbridge, Alberta offering geospatial datasets across aerial imagery, property assessment, parks, transit, and civic infrastructure.",
+      "creators": [
+        "City of Lethbridge"
+      ],
+      "coverage": {
+        "scope": "alberta-provincial",
+        "area_notes": "City of Lethbridge in southern Alberta."
+      },
+      "access": "free-open",
+      "status": "active",
+      "tech_stack": [
+        "ArcGIS Hub"
+      ],
+      "formats": [
+        "CSV",
+        "GeoJSON",
+        "KML",
+        "Shapefile"
+      ],
+      "tags": [
+        "lethbridge",
+        "alberta",
+        "open-data",
+        "arcgis-hub",
+        "gis"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "HTTP 200 verified via curl HEAD at opendata.lethbridge.ca (67 KB ArcGIS Hub page)."
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "enrich-west-prairies",
+        "added_date": "2026-12-28"
+      },
+      "collection": "alberta-calgary-edmonton-3d",
+      "collection_name": "Alberta, Calgary & Edmonton 3D Index",
+      "jurisdiction": "AB",
+      "category_name": "Official & Open Geospatial Data",
+      "dimension": "geospatial-maps"
+    },
+    {
+      "id": "medicine-hat-open-data",
+      "name": "City of Medicine Hat Open Data Portal",
+      "category": "official-open-data",
+      "city": "Medicine Hat",
+      "entry_type": [
+        "open-data-portal",
+        "dataset"
+      ],
+      "url": "https://opendata.medicinehat.ca/",
+      "summary": "ArcGIS Hub open data portal for Medicine Hat, Alberta sharing municipal spatial layers including road centrelines, tree inventories, parks, and community facility locations.",
+      "creators": [
+        "City of Medicine Hat"
+      ],
+      "coverage": {
+        "scope": "alberta-provincial",
+        "area_notes": "City of Medicine Hat in southeastern Alberta."
+      },
+      "access": "free-open",
+      "status": "active",
+      "tech_stack": [
+        "ArcGIS Hub"
+      ],
+      "tags": [
+        "medicine-hat",
+        "alberta",
+        "open-data",
+        "arcgis-hub",
+        "gis"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "HTTP 200 verified ('Medicine Hat Open Data')."
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "enrich-west-prairies",
+        "added_date": "2026-12-28"
+      },
+      "collection": "alberta-calgary-edmonton-3d",
+      "collection_name": "Alberta, Calgary & Edmonton 3D Index",
+      "jurisdiction": "AB",
+      "category_name": "Official & Open Geospatial Data",
+      "dimension": "geospatial-maps"
+    },
+    {
+      "id": "red-deer-open-data",
+      "name": "City of Red Deer Open Data Catalogue",
+      "category": "official-open-data",
+      "city": "Red Deer",
+      "entry_type": [
+        "open-data-portal",
+        "dataset"
+      ],
+      "url": "https://data.reddeer.ca/",
+      "summary": "Official municipal open data portal for Red Deer, Alberta providing downloadable spatial and civic datasets including neighbourhood boundaries, parcel addresses, and road networks.",
+      "creators": [
+        "City of Red Deer"
+      ],
+      "coverage": {
+        "scope": "alberta-provincial",
+        "area_notes": "City of Red Deer in central Alberta."
+      },
+      "access": "free-open",
+      "status": "active",
+      "formats": [
+        "Shapefile",
+        "KMZ",
+        "API"
+      ],
+      "tags": [
+        "red-deer",
+        "alberta",
+        "open-data",
+        "gis"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "HTTP 200 verified ('Datasets List - Red Deer Open Data')."
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "enrich-west-prairies",
+        "added_date": "2026-12-28"
+      },
+      "collection": "alberta-calgary-edmonton-3d",
+      "collection_name": "Alberta, Calgary & Edmonton 3D Index",
+      "jurisdiction": "AB",
+      "category_name": "Official & Open Geospatial Data",
+      "dimension": "geospatial-maps"
+    },
+    {
+      "id": "civictech-yyc",
+      "name": "CivicTechYYC",
+      "category": "civic-tech-communities",
+      "jurisdiction": "AB",
+      "city": "Calgary",
+      "entry_type": [
+        "civic-tool",
+        "platform"
+      ],
+      "url": "https://civictechyyc.ca/",
+      "summary": "Calgary-based volunteer civic-technology community bringing together residents, technologists, and public-sector partners to build open solutions for local urban and social challenges.",
+      "creators": [
+        "CivicTechYYC"
+      ],
+      "coverage": {
+        "scope": "municipal"
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "calgary",
+        "alberta",
+        "civic-tech",
+        "community"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "Verified HTTP 200 with title 'CivicTechYYC | Tech for Good'."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "col-civic-open-source",
+        "added_date": "2026-12-28"
+      },
+      "collection": "canada-civic-tech-oss",
+      "collection_name": "Canadian Civic Tech, Open Government Tooling & Public Cybersecurity",
+      "category_name": "Civic Tech Communities & Democratic Transparency",
+      "dimension": "indigenous-language-civic"
+    },
+    {
       "id": "calgary-3d-zoning-dashboard",
       "name": "Downtown Calgary 3D Zoning Map",
       "category": "interactive-web-maps",
@@ -1575,6 +2119,62 @@
       "dimension": "environment-climate"
     },
     {
+      "id": "edmonton-transit-gtfs",
+      "name": "Edmonton Transit Service (ETS) GTFS Downloads",
+      "category": "transit-plus15-infrastructure",
+      "city": "Edmonton",
+      "entry_type": [
+        "dataset",
+        "telemetry-feed"
+      ],
+      "url": "https://data.edmonton.ca/Transit/GTFS-Downloads/yiem-dcbw",
+      "related_urls": [
+        {
+          "label": "Edmonton LRT Network Dataset",
+          "url": "https://data.edmonton.ca/d/p4jk-ys2y"
+        }
+      ],
+      "summary": "Official City of Edmonton Open Data Portal index for ETS static GTFS schedule downloads covering municipal bus routes and LRT corridors, updated regularly via Socrata.",
+      "creators": [
+        "City of Edmonton",
+        "Edmonton Transit Service"
+      ],
+      "last_updated": "2026-12-28",
+      "coverage": {
+        "scope": "city-of-edmonton",
+        "area_notes": "City of Edmonton ETS bus and LRT network."
+      },
+      "access": "free-open",
+      "status": "active",
+      "formats": [
+        "GTFS",
+        "ZIP"
+      ],
+      "tags": [
+        "edmonton",
+        "ets",
+        "lrt",
+        "gtfs",
+        "transit"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "Verified via Socrata Catalog API (updated 2026-12-28) and HTTP 200 HEAD check."
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "enrich-west-prairies",
+        "added_date": "2026-12-28"
+      },
+      "collection": "alberta-calgary-edmonton-3d",
+      "collection_name": "Alberta, Calgary & Edmonton 3D Index",
+      "jurisdiction": "AB",
+      "category_name": "Transit, Plus 15 & Civic Infrastructure",
+      "dimension": "civic-transit"
+    },
+    {
       "id": "funding-ab-era",
       "name": "Emissions Reduction Alberta (ERA)",
       "category": "provincial-territorial-funding",
@@ -1614,6 +2214,99 @@
       "city": "",
       "category_name": "Provincial & Territorial Programs & Credits",
       "dimension": "legal-registries-funding"
+    },
+    {
+      "id": "era-ualberta",
+      "name": "ERA: Education and Research Archive (University of Alberta)",
+      "category": "institutional-repositories",
+      "jurisdiction": "AB",
+      "city": "Edmonton",
+      "entry_type": [
+        "archive",
+        "platform",
+        "research-paper"
+      ],
+      "url": "https://ualberta.scholaris.ca/",
+      "summary": "University of Alberta open-access institutional repository hosted on Scholaris preserving theses, dissertations, research articles, reports, and creative works.",
+      "creators": [
+        "University of Alberta Library"
+      ],
+      "coverage": {
+        "scope": "university-repository"
+      },
+      "access": "free-open",
+      "status": "active",
+      "tech_stack": [
+        "DSpace",
+        "Scholaris"
+      ],
+      "tags": [
+        "repository",
+        "open-access",
+        "ualberta",
+        "alberta",
+        "theses"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "Verified HTTP 200 via direct urllib GET check; legacy era.library.ualberta.ca redirects here."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "col-education-oer",
+        "added_date": "2026-12-28"
+      },
+      "collection": "canada-open-education",
+      "collection_name": "Canada Open Education, Publishing & Repositories",
+      "category_name": "Canadian University Institutional Repositories",
+      "dimension": "science-health-education"
+    },
+    {
+      "id": "geodiscover-alberta",
+      "name": "GeoDiscover Alberta Portal",
+      "category": "interactive-web-maps",
+      "entry_type": [
+        "open-data-portal",
+        "web-app",
+        "platform"
+      ],
+      "url": "https://geodiscover.alberta.ca/",
+      "summary": "Provincial geospatial discovery portal for Alberta providing interactive web map viewers, elevation and hydrography catalogues, and baseline spatial datasets across the province.",
+      "creators": [
+        "Government of Alberta"
+      ],
+      "coverage": {
+        "scope": "alberta-provincial",
+        "area_notes": "Province-wide Alberta geospatial coverage."
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "alberta",
+        "geodiscover",
+        "geospatial",
+        "web-map",
+        "open-data"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "HTTP 200 verified ('GeoDiscover Alberta')."
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "enrich-west-prairies",
+        "added_date": "2026-12-28"
+      },
+      "collection": "alberta-calgary-edmonton-3d",
+      "collection_name": "Alberta, Calgary & Edmonton 3D Index",
+      "jurisdiction": "AB",
+      "city": "Calgary",
+      "category_name": "Interactive 3D Web Maps & Viewers",
+      "dimension": "3d-spatial"
     },
     {
       "id": "ags-geological-framework",
@@ -1659,6 +2352,150 @@
       "dimension": "heritage-archives"
     },
     {
+      "id": "glenbow-museum-collections",
+      "name": "Glenbow Museum — Collections, Art & Cultural Belongings",
+      "category": "provincial-civic-museums",
+      "jurisdiction": "AB",
+      "city": "Calgary",
+      "entry_type": [
+        "museum-archive",
+        "archive",
+        "platform"
+      ],
+      "url": "https://glenbow.org/exhibitions-collections/collections/",
+      "summary": "Public collections hub for Glenbow in Calgary covering Western Canadian art, historical objects, archival photographs, manuscripts, and Indigenous cultural belongings.",
+      "creators": [
+        "Glenbow Museum"
+      ],
+      "coverage": {
+        "scope": "provincial-regional"
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "glenbow",
+        "calgary",
+        "alberta",
+        "art",
+        "archives"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "Verified HTTP 200 via direct GET check (redirect from www.glenbow.org/collections/)."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "col-culture-libraries",
+        "added_date": "2026-12-28"
+      },
+      "collection": "canada-culture-archives",
+      "collection_name": "Canadian Culture, Museums, Libraries & Open Media",
+      "category_name": "Provincial, Regional & Civic Museums",
+      "dimension": "arts-culture-media"
+    },
+    {
+      "id": "itwewina-plains-cree",
+      "name": "itwêwina Plains Cree Intelligent Dictionary",
+      "category": "dictionaries-tools",
+      "jurisdiction": "AB",
+      "city": "Edmonton",
+      "entry_type": [
+        "web-app",
+        "language-resource",
+        "source-code"
+      ],
+      "url": "https://itwewina.altlab.app/",
+      "repo_url": "https://github.com/UAlbertaALTLab/morphodict",
+      "related_urls": [
+        {
+          "label": "Alberta Language Technology Lab",
+          "url": "https://altlab.ualberta.ca/"
+        }
+      ],
+      "summary": "Morphologically aware Plains Cree (nēhiyawēwin / ᓀᐦᐃᔭᐍᐏᐣ) online dictionary developed by the Alberta Language Technology Lab with Indigenous language keepers, supporting inflected word analysis, full paradigms, and syllabics.",
+      "creators": [
+        "Alberta Language Technology Lab (University of Alberta)",
+        "Plains Cree language keepers"
+      ],
+      "coverage": {
+        "scope": "regional-multi-province",
+        "area_notes": "Plains Cree across Alberta, Saskatchewan, and Manitoba."
+      },
+      "access": "free-open",
+      "status": "active",
+      "license": "Apache-2.0 (morphodict framework)",
+      "open_source": true,
+      "tags": [
+        "cree",
+        "plains-cree",
+        "dictionary",
+        "morphology",
+        "syllabics",
+        "open-source"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "HTTP 200 verified via urllib GET; morphodict repo verified via gh api (Apache-2.0, 26 stars, pushed 2026-11-02)."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "col-indigenous-languages",
+        "added_date": "2026-12-28"
+      },
+      "collection": "canada-indigenous-languages",
+      "collection_name": "Indigenous Knowledge, Languages, Treaties & Archives",
+      "category_name": "Online Dictionaries & Linguistic Tools",
+      "dimension": "indigenous-language-civic"
+    },
+    {
+      "id": "jasper-national-park",
+      "name": "Jasper National Park — Parks Canada Portal",
+      "category": "geology-heritage-fossils",
+      "city": "Jasper",
+      "entry_type": [
+        "platform",
+        "archive"
+      ],
+      "url": "https://parks.canada.ca/pn-np/ab/jasper",
+      "summary": "Official Parks Canada portal for Jasper National Park providing park maps, glaciology and geology context, ecological monitoring notes, and heritage site documentation in the Rocky Mountains.",
+      "creators": [
+        "Parks Canada"
+      ],
+      "coverage": {
+        "scope": "banff-jasper-rockies",
+        "area_notes": "Jasper National Park, Alberta."
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "jasper",
+        "parks-canada",
+        "rockies",
+        "glaciers",
+        "heritage"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "HTTP 200 verified ('Jasper National Park')."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "enrich-west-prairies",
+        "added_date": "2026-12-28"
+      },
+      "collection": "alberta-calgary-edmonton-3d",
+      "collection_name": "Alberta, Calgary & Edmonton 3D Index",
+      "jurisdiction": "AB",
+      "category_name": "Geology, Paleontology & Heritage 3D",
+      "dimension": "heritage-archives"
+    },
+    {
       "id": "legal-src-oipc-ab",
       "name": "OIPC Alberta",
       "category": "courts-tribunals-legal-feeds",
@@ -1696,6 +2533,51 @@
       "city": "",
       "category_name": "Courts, Privacy Tribunals & Legal Feeds",
       "dimension": "legal-registries-funding"
+    },
+    {
+      "id": "online-cree-dictionary",
+      "name": "Online Cree Dictionary (Maskwacis / Alberta Elders')",
+      "category": "dictionaries-tools",
+      "jurisdiction": "AB",
+      "entry_type": [
+        "web-app",
+        "language-resource",
+        "tool-library"
+      ],
+      "url": "https://www.creedictionary.com/",
+      "summary": "Searchable Cree-English online dictionary incorporating Maskwacis and Alberta Elders' Cree Dictionary materials alongside syllabics and Standard Roman Orthography conversion utilities.",
+      "creators": [
+        "Online Cree Dictionary project"
+      ],
+      "coverage": {
+        "scope": "regional-multi-province",
+        "area_notes": "Maskwacis, Alberta, and wider Cree-speaking communities."
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "cree",
+        "dictionary",
+        "maskwacis",
+        "syllabics",
+        "alberta"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "HTTP 200 verified via urllib GET (title: Online Cree Dictionary)."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "col-indigenous-languages",
+        "added_date": "2026-12-28"
+      },
+      "collection": "canada-indigenous-languages",
+      "collection_name": "Indigenous Knowledge, Languages, Treaties & Archives",
+      "city": "",
+      "category_name": "Online Dictionaries & Linguistic Tools",
+      "dimension": "indigenous-language-civic"
     },
     {
       "id": "govdata-portal-muni-calgary",
@@ -1751,6 +2633,52 @@
       "dimension": "government-open-data"
     },
     {
+      "id": "open-education-alberta-pressbooks",
+      "name": "Open Education Alberta",
+      "category": "oer-open-textbooks",
+      "jurisdiction": "AB",
+      "entry_type": [
+        "open-textbook",
+        "platform"
+      ],
+      "url": "https://pressbooks.openeducationalberta.ca/",
+      "summary": "Collaborative Alberta Pressbooks publishing network led by post-secondary libraries across the province to produce, adapt, and share open textbooks and OER.",
+      "creators": [
+        "Open Education Alberta",
+        "University of Alberta Library"
+      ],
+      "coverage": {
+        "scope": "provincial-oer"
+      },
+      "access": "free-open",
+      "status": "active",
+      "tech_stack": [
+        "Pressbooks"
+      ],
+      "tags": [
+        "oer",
+        "open-textbooks",
+        "alberta",
+        "pressbooks"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "Verified HTTP 200 via direct urllib GET check. Used Pressbooks subdomain because openeducationalberta.ca apex had an expired TLS certificate."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "col-education-oer",
+        "added_date": "2026-12-28"
+      },
+      "collection": "canada-open-education",
+      "collection_name": "Canada Open Education, Publishing & Repositories",
+      "city": "",
+      "category_name": "Open Educational Resources & Open Textbooks",
+      "dimension": "science-health-education"
+    },
+    {
       "id": "govdata-portal-ab-open-gov",
       "name": "Open Government Portal (Alberta)",
       "category": "provincial-territorial-portals",
@@ -1802,6 +2730,230 @@
       "city": "",
       "category_name": "Provincial & Territorial Open-Data Portals",
       "dimension": "government-open-data"
+    },
+    {
+      "id": "peels-prairie-provinces",
+      "name": "Peel's Prairie Provinces",
+      "category": "digital-libraries-books",
+      "jurisdiction": "AB",
+      "entry_type": [
+        "archive",
+        "document",
+        "platform"
+      ],
+      "url": "https://library.ualberta.ca/peel",
+      "summary": "University of Alberta Library digital collection documenting Western Canada and the Prairie provinces through digitized books, newspapers, postcards, maps, and historical ephemera.",
+      "creators": [
+        "University of Alberta Library"
+      ],
+      "coverage": {
+        "scope": "provincial-regional"
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "prairies",
+        "western-canada",
+        "newspapers",
+        "postcards",
+        "ualberta"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "Verified HTTP 200 via direct GET check (redirect from peel.library.ualberta.ca); title Peel Prairie Provinces."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "col-culture-libraries",
+        "added_date": "2026-12-28"
+      },
+      "collection": "canada-culture-archives",
+      "collection_name": "Canadian Culture, Museums, Libraries & Open Media",
+      "city": "",
+      "category_name": "Digital Libraries, Open Books & Archival Repositories",
+      "dimension": "arts-culture-media"
+    },
+    {
+      "id": "prism-ucalgary",
+      "name": "PRISM (University of Calgary)",
+      "category": "institutional-repositories",
+      "jurisdiction": "AB",
+      "city": "Calgary",
+      "entry_type": [
+        "archive",
+        "platform",
+        "research-paper"
+      ],
+      "url": "https://ucalgary.scholaris.ca/",
+      "summary": "University of Calgary open-access digital repository on Scholaris storing theses, dissertations, scholarly publications, and research outputs from UCalgary scholars.",
+      "creators": [
+        "University of Calgary Libraries and Cultural Resources"
+      ],
+      "coverage": {
+        "scope": "university-repository"
+      },
+      "access": "free-open",
+      "status": "active",
+      "tech_stack": [
+        "DSpace",
+        "Scholaris"
+      ],
+      "tags": [
+        "repository",
+        "open-access",
+        "ucalgary",
+        "alberta",
+        "theses"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "Verified HTTP 200 via direct urllib GET check; legacy prism.ucalgary.ca redirects here."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "col-education-oer",
+        "added_date": "2026-12-28"
+      },
+      "collection": "canada-open-education",
+      "collection_name": "Canada Open Education, Publishing & Repositories",
+      "category_name": "Canadian University Institutional Repositories",
+      "dimension": "science-health-education"
+    },
+    {
+      "id": "provincial-archives-alberta",
+      "name": "Provincial Archives of Alberta",
+      "category": "digital-libraries-books",
+      "jurisdiction": "AB",
+      "city": "Edmonton",
+      "entry_type": [
+        "archive",
+        "museum-archive",
+        "platform"
+      ],
+      "url": "https://www.provincialarchives.alberta.ca/",
+      "summary": "Provincial repository preserving Alberta's government records, private papers, photographs, maps, film, and sound recordings for public research and cultural memory.",
+      "creators": [
+        "Government of Alberta"
+      ],
+      "coverage": {
+        "scope": "provincial-regional"
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "archives",
+        "alberta",
+        "edmonton",
+        "history",
+        "government-records"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "Verified HTTP 200 via direct GET check; title Provincial Archives of Alberta."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "col-culture-libraries",
+        "added_date": "2026-12-28"
+      },
+      "collection": "canada-culture-archives",
+      "collection_name": "Canadian Culture, Museums, Libraries & Open Media",
+      "category_name": "Digital Libraries, Open Books & Archival Repositories",
+      "dimension": "arts-culture-media"
+    },
+    {
+      "id": "royal-alberta-museum",
+      "name": "Royal Alberta Museum",
+      "category": "geology-heritage-fossils",
+      "city": "Edmonton",
+      "entry_type": [
+        "museum-archive",
+        "platform"
+      ],
+      "url": "https://royalalbertamuseum.ca/",
+      "summary": "Provincial museum in Edmonton curating extensive natural history, earth science, archaeology, and human history collections documenting Alberta's landscapes and cultural heritage.",
+      "creators": [
+        "Royal Alberta Museum",
+        "Government of Alberta"
+      ],
+      "coverage": {
+        "scope": "city-of-edmonton",
+        "area_notes": "Edmonton-based museum with province-wide collections."
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "edmonton",
+        "museum",
+        "natural-history",
+        "archaeology",
+        "alberta"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "HTTP 200 verified ('Home | Royal Alberta Museum')."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "enrich-west-prairies",
+        "added_date": "2026-12-28"
+      },
+      "collection": "alberta-calgary-edmonton-3d",
+      "collection_name": "Alberta, Calgary & Edmonton 3D Index",
+      "jurisdiction": "AB",
+      "category_name": "Geology, Paleontology & Heritage 3D",
+      "dimension": "heritage-archives"
+    },
+    {
+      "id": "royal-alberta-museum-collections",
+      "name": "Royal Alberta Museum Collections",
+      "category": "provincial-civic-museums",
+      "jurisdiction": "AB",
+      "city": "Edmonton",
+      "entry_type": [
+        "museum-archive",
+        "platform"
+      ],
+      "url": "https://www.royalalbertamuseum.ca/collections",
+      "summary": "Overview and gateway to the Royal Alberta Museum's cultural and natural history collections in Edmonton, encompassing archaeology, ethnology, botany, geology, and vertebrate palaeontology.",
+      "creators": [
+        "Royal Alberta Museum"
+      ],
+      "coverage": {
+        "scope": "provincial-regional"
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "ram",
+        "museum",
+        "alberta",
+        "edmonton",
+        "natural-history"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "Verified HTTP 200 via direct GET check; title Collections | Royal Alberta Museum."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "col-culture-libraries",
+        "added_date": "2026-12-28"
+      },
+      "collection": "canada-culture-archives",
+      "collection_name": "Canadian Culture, Museums, Libraries & Open Media",
+      "category_name": "Provincial, Regional & Civic Museums",
+      "dimension": "arts-culture-media"
     },
     {
       "id": "royal-tyrrell-museum-sketchfab",
@@ -1973,6 +3125,154 @@
       "city": "Calgary",
       "category_name": "Physical Scale Models & Clubs",
       "dimension": "culture-community"
+    },
+    {
+      "id": "edmonton-historic-resources",
+      "name": "The Register and Inventory of Historic Resources in Edmonton",
+      "category": "geology-heritage-fossils",
+      "city": "Edmonton",
+      "entry_type": [
+        "dataset",
+        "registry",
+        "archive"
+      ],
+      "url": "https://data.edmonton.ca/Historic-Resource/The-Register-and-Inventory-of-Historic-Resources-i/jgsn-dhai",
+      "related_urls": [
+        {
+          "label": "Edmonton Historic Resources Map View",
+          "url": "https://data.edmonton.ca/d/y6z3-sitb"
+        }
+      ],
+      "summary": "Official City of Edmonton open dataset cataloging historic structures and resources meriting conservation or designated as Municipal Historic Resources due to architectural or social significance.",
+      "creators": [
+        "City of Edmonton"
+      ],
+      "last_updated": "2026-12-28",
+      "coverage": {
+        "scope": "city-of-edmonton",
+        "area_notes": "Designated and inventoried historic resources across Edmonton."
+      },
+      "access": "free-open",
+      "status": "active",
+      "formats": [
+        "CSV",
+        "GeoJSON",
+        "API"
+      ],
+      "tags": [
+        "edmonton",
+        "heritage",
+        "historic-places",
+        "registry",
+        "open-data"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "Verified via Socrata Catalog API, Views API (updated 2026-12-28), and HTTP 200 GET check."
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "enrich-west-prairies",
+        "added_date": "2026-12-28"
+      },
+      "collection": "alberta-calgary-edmonton-3d",
+      "collection_name": "Alberta, Calgary & Edmonton 3D Index",
+      "jurisdiction": "AB",
+      "category_name": "Geology, Paleontology & Heritage 3D",
+      "dimension": "heritage-archives"
+    },
+    {
+      "id": "canmore-open-data",
+      "name": "Town of Canmore Open Data Portal",
+      "category": "official-open-data",
+      "city": "Canmore",
+      "entry_type": [
+        "open-data-portal",
+        "dataset"
+      ],
+      "url": "https://opendata-canmore.opendata.arcgis.com/",
+      "summary": "ArcGIS Hub open data portal for Canmore in the Bow Valley offering geospatial layers including roads, hydrography, trails, civic addresses, and LiDAR-derived contours.",
+      "creators": [
+        "Town of Canmore"
+      ],
+      "coverage": {
+        "scope": "banff-jasper-rockies",
+        "area_notes": "Town of Canmore and Bow Valley corridor."
+      },
+      "access": "free-open",
+      "status": "active",
+      "tech_stack": [
+        "ArcGIS Hub"
+      ],
+      "tags": [
+        "canmore",
+        "bow-valley",
+        "rockies",
+        "open-data",
+        "lidar"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "HTTP 200 verified ('Town of Canmore Open Data Portal')."
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "enrich-west-prairies",
+        "added_date": "2026-12-28"
+      },
+      "collection": "alberta-calgary-edmonton-3d",
+      "collection_name": "Alberta, Calgary & Edmonton 3D Index",
+      "jurisdiction": "AB",
+      "category_name": "Official & Open Geospatial Data",
+      "dimension": "geospatial-maps"
+    },
+    {
+      "id": "university-of-calgary-press",
+      "name": "University of Calgary Press",
+      "category": "open-publishing-journals",
+      "jurisdiction": "AB",
+      "entry_type": [
+        "platform",
+        "archive",
+        "document"
+      ],
+      "url": "https://press.ucalgary.ca/",
+      "summary": "Academic publisher at the University of Calgary known for extensive open-access peer-reviewed scholarly monographs and series freely downloadable online.",
+      "creators": [
+        "University of Calgary Press"
+      ],
+      "coverage": {
+        "scope": "open-publishing"
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "university-press",
+        "open-access",
+        "alberta",
+        "ucalgary",
+        "monographs"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "Verified HTTP 200 via direct urllib GET check."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "col-education-oer",
+        "added_date": "2026-12-28"
+      },
+      "collection": "canada-open-education",
+      "collection_name": "Canada Open Education, Publishing & Repositories",
+      "city": "",
+      "category_name": "Open Scholarly Publishing, Journals & Consortia",
+      "dimension": "science-health-education"
     }
   ]
 }

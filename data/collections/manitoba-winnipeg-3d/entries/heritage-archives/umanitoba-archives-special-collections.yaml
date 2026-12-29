@@ -1,0 +1,34 @@
+id: umanitoba-archives-special-collections
+name: University of Manitoba Archives & Special Collections
+category: heritage-archives
+city: Winnipeg
+entry_type:
+  - archive
+  - museum-archive
+url: https://umanitoba.ca/libraries/archives-special-collections
+related_urls:
+  - label: Manitoba Historic Resources Branch
+    url: https://www.gov.mb.ca/chc/hrb/
+summary: University of Manitoba archival repository holding historical maps, Prairie settlement photographs, architectural records, and special collections documenting Winnipeg and Manitoba history.
+creators:
+  - University of Manitoba Libraries
+coverage:
+  scope: winnipeg-city
+  area_notes: Located in Winnipeg with province-wide archival holdings.
+access: free-open
+status: active
+tags:
+  - winnipeg
+  - umanitoba
+  - archives
+  - heritage
+  - maps
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+  notes: HTTP 200 verified for umanitoba.ca archives and gov.mb.ca/chc/hrb/.
+provenance:
+  discovered_via: academic
+  added_by: enrich-west-prairies
+  added_date: '2026-12-28'

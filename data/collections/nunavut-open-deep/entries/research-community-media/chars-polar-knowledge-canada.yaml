@@ -1,0 +1,28 @@
+id: chars-polar-knowledge-canada
+name: Polar Knowledge Canada (CHARS Campus)
+category: research-community-media
+entry_type:
+- scientific-portal
+- platform
+url: https://www.canada.ca/en/polar-knowledge.html
+summary: Federal agency headquartered at the Canadian High Arctic Research Station (CHARS) campus in Cambridge Bay, Nunavut, advancing polar science, technology, and Inuit knowledge.
+creators:
+- Polar Knowledge Canada
+coverage:
+  scope: nunavut-territorial
+access: free-open
+status: active
+tags:
+- arctic
+- chars
+- science
+- cambridge-bay
+- nunavut
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+provenance:
+  discovered_via: web-search
+  added_by: antigravity-agent
+  added_date: '2026-12-28'

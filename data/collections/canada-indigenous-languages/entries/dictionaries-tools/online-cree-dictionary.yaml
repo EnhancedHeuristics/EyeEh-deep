@@ -1,0 +1,32 @@
+id: 'online-cree-dictionary'
+name: 'Online Cree Dictionary (Maskwacis / Alberta Elders'')'
+category: 'dictionaries-tools'
+jurisdiction: AB
+entry_type:
+  - 'web-app'
+  - 'language-resource'
+  - 'tool-library'
+url: 'https://www.creedictionary.com/'
+summary: 'Searchable Cree-English online dictionary incorporating Maskwacis and Alberta Elders'' Cree Dictionary materials alongside syllabics and Standard Roman Orthography conversion utilities.'
+creators:
+  - Online Cree Dictionary project
+coverage:
+  scope: 'regional-multi-province'
+  area_notes: 'Maskwacis, Alberta, and wider Cree-speaking communities.'
+access: 'free-open'
+status: active
+tags:
+  - cree
+  - dictionary
+  - maskwacis
+  - syllabics
+  - alberta
+last_verified: '2026-12-28'
+verification:
+  method: 'fetched-page'
+  confidence: high
+  notes: 'HTTP 200 verified via urllib GET (title: Online Cree Dictionary).'
+provenance:
+  discovered_via: 'web-search'
+  added_by: 'col-indigenous-languages'
+  added_date: '2026-12-28'

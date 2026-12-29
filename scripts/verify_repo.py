@@ -49,7 +49,7 @@ REQUIRED_ROOT_FILES = (
 )
 
 NO_SCRIPT_HTML = frozenset({"404.html", "region-unavailable/index.html"})
-EXPECTED_ASSET_VERSION = "2"
+EXPECTED_ASSET_VERSION = "3"
 ALLOWED_SCRIPT_SRC_RE = re.compile(rf"^/assets/js/deep\.js\?v={EXPECTED_ASSET_VERSION}$")
 INLINE_STYLE_TAG_RE = re.compile(r"<style(?:\s|>|/)", re.IGNORECASE)
 INLINE_STYLE_ATTR_RE = re.compile(r"<[a-zA-Z][^>]*\s+style\s*=", re.IGNORECASE)
@@ -344,7 +344,11 @@ def verify_repo(repo_root: Path = REPO_ROOT) -> str:
             if hits:
                 raise AssertionError(f"Unescaped currency in {rel}: {hits[:3]}")
         if not rel.startswith(".github/workflows/"):
-            scrub = URL_TOKEN_RE.sub("", text) if rel.startswith(("data/collections/", "docs/CATALOG.md", "site/")) else text
+            scrub = (
+                URL_TOKEN_RE.sub("", text)
+                if (rel == "README.md" or rel.startswith(("data/collections/", "docs/CATALOG.md", "site/")))
+                else text
+            )
             if UUID_RE.search(scrub):
                 raise AssertionError(f"Raw UUID found in {rel} (D9)")
             if HEX32_RE.search(scrub):

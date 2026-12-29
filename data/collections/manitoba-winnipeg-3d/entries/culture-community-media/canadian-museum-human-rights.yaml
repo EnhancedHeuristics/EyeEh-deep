@@ -1,0 +1,30 @@
+id: canadian-museum-human-rights
+name: Canadian Museum for Human Rights
+category: culture-community-media
+city: Winnipeg
+entry_type:
+  - museum-archive
+  - platform
+url: https://humanrights.ca/
+summary: National museum located at The Forks in Winnipeg presenting digital stories, exhibitions, architectural heritage, and public human-rights educational collections across Canada.
+creators:
+  - Canadian Museum for Human Rights
+coverage:
+  scope: winnipeg-city
+  area_notes: Downtown Winnipeg at The Forks.
+access: free-open
+status: active
+tags:
+  - winnipeg
+  - museum
+  - human-rights
+  - architecture
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+  notes: HTTP 200 verified ('Canadian Museum for Human Rights').
+provenance:
+  discovered_via: web-search
+  added_by: enrich-west-prairies
+  added_date: '2026-12-28'

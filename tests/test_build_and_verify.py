@@ -37,8 +37,15 @@ class TestBuildAndVerify(unittest.TestCase):
 
         dims = json.loads((REPO_ROOT / "config" / "dimensions.json").read_text(encoding="utf-8"))["dimensions"]
         jurs = json.loads((REPO_ROOT / "config" / "jurisdictions.json").read_text(encoding="utf-8"))["jurisdictions"]
+        self.assertEqual(len(dims), 12)
         self.assertIn("compare/index.html", artifacts)
         self.assertIn("dimensions/index.html", artifacts)
+        self.assertIn("home-collection-filter", artifacts["index.html"])
+        self.assertIn("data-collection-region-groups", artifacts["index.html"])
+        self.assertIn("Verification Method &amp; Confidence Breakdown", artifacts["compare/index.html"])
+        self.assertIn("Verification Method &amp; Confidence Breakdown", artifacts["about/index.html"])
+        self.assertIn("12 Open-Content Dimensions", artifacts["index.html"])
+        self.assertIn("12 Open-Content Dimensions", artifacts["dimensions/index.html"])
         for d in dims:
             self.assertIn(f"dimensions/{d['id']}/index.html", artifacts)
             self.assertIn(f"v1/dimensions/{d['id']}.json", artifacts)
@@ -84,6 +91,10 @@ class TestBuildAndVerify(unittest.TestCase):
         jurs = json.loads((REPO_ROOT / "config" / "jurisdictions.json").read_text(encoding="utf-8"))["jurisdictions"]
         for j in jurs:
             self.assertIn(f"deep_jur_{j['code'].lower()}", names)
+        dims = json.loads((REPO_ROOT / "config" / "dimensions.json").read_text(encoding="utf-8"))["dimensions"]
+        self.assertEqual(len(dims), 12)
+        for d in dims:
+            self.assertIn(f"deep_dim_{d['id']}", names)
 
 
 if __name__ == "__main__":

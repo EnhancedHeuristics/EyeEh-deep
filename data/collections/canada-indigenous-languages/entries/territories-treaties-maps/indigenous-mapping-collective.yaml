@@ -1,0 +1,30 @@
+id: 'indigenous-mapping-collective'
+name: Indigenous Mapping Collective
+category: 'territories-treaties-maps'
+jurisdiction: CA
+entry_type:
+  - platform
+  - 'civic-tool'
+url: 'https://www.indigenousmaps.com/'
+summary: 'Hub connecting Indigenous mappers, trainers, and community GIS teams across Canada and globally through workshops, open mapping guides, and geospatial sovereignty resources.'
+creators:
+  - Indigenous Mapping Collective
+coverage:
+  scope: 'global-with-canada'
+  area_notes: Originated in Canada with global Indigenous mapping community participation.
+access: 'free-open'
+status: active
+tags:
+  - gis
+  - mapping
+  - workshops
+  - 'data-sovereignty'
+last_verified: '2026-12-28'
+verification:
+  method: 'fetched-page'
+  confidence: high
+  notes: 'HTTP 200 verified via urllib GET (title: Indigenous Maps - Indigenous Mapping Collective).'
+provenance:
+  discovered_via: 'web-search'
+  added_by: 'col-indigenous-languages'
+  added_date: '2026-12-28'

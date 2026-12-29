@@ -8,10 +8,11 @@
     "description_en": "Floodplain, solar, shadow, wind, thermal, mobility, and urban-systems analytical simulations grounded in Canadian data.",
     "description_fr": "Simulations analytiques de zones inondables, d'ensoleillement, d'ombre, de vent, de chaleur, de mobilité et de systèmes urbains."
   },
-  "count": 65,
+  "count": 135,
   "collections": [
     "alberta-calgary-edmonton-3d",
     "bc-vancouver-3d",
+    "canada-environment-wildlife",
     "canada-open-deep",
     "manitoba-winnipeg-3d",
     "new-brunswick-open-deep",
@@ -150,6 +151,51 @@
       "dimension": "environment-climate"
     },
     {
+      "id": "eccc-aqhi",
+      "name": "Air Quality Health Index (AQHI)",
+      "category": "weather-air-ice",
+      "jurisdiction": "CA",
+      "entry_type": [
+        "scientific-portal",
+        "telemetry-feed"
+      ],
+      "url": "https://www.canada.ca/en/environment-climate-change/services/air-quality-health-index.html",
+      "summary": "Joint Environment and Climate Change Canada and Health Canada public health tool reporting cumulative local air-pollution risk on a 1 to 10+ scale from ground-level ozone, fine particulate matter (PM2.5/PM10), and nitrogen dioxide.",
+      "creators": [
+        "Environment and Climate Change Canada",
+        "Health Canada"
+      ],
+      "coverage": {
+        "scope": "canada-wide"
+      },
+      "access": "free-open",
+      "status": "active",
+      "license": "Open Government Licence - Canada",
+      "tags": [
+        "air-quality",
+        "aqhi",
+        "pm25",
+        "eccc",
+        "public-health"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "HTTP 200 verified; title 'Air Quality Health Index - Canada.ca'."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "col-climate-nature",
+        "added_date": "2026-12-28"
+      },
+      "collection": "canada-environment-wildlife",
+      "collection_name": "Canadian Environment, Wildfire, Hydrology & Wildlife",
+      "city": "",
+      "category_name": "Weather, Climate, Air Quality & Ice Services",
+      "dimension": "environment-climate"
+    },
+    {
       "id": "alberta-flood-awareness-map",
       "name": "Alberta Flood Awareness Map Application",
       "category": "simulations",
@@ -234,6 +280,139 @@
       "dimension": "environment-climate"
     },
     {
+      "id": "atlantic-datastream",
+      "name": "Atlantic DataStream",
+      "category": "hydrology-water-quality",
+      "jurisdiction": "CA",
+      "entry_type": [
+        "open-data-portal",
+        "web-app",
+        "dataset"
+      ],
+      "url": "https://atlanticdatastream.ca",
+      "summary": "Regional DataStream open water-quality hub coordinated with the Atlantic Water Network covering community, academic, and government freshwater monitoring sites across NS, NB, PE, and NL.",
+      "creators": [
+        "The Gordon Foundation",
+        "Atlantic Water Network"
+      ],
+      "coverage": {
+        "scope": "regional-basin",
+        "area_notes": "Atlantic Canada watersheds (NS, NB, PE, NL)."
+      },
+      "access": "free-open",
+      "status": "active",
+      "formats": [
+        "CSV",
+        "WQX"
+      ],
+      "tags": [
+        "water-quality",
+        "atlantic",
+        "datastream",
+        "freshwater"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "HTTP 200 verified; title 'Atlantic DataStream'."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "col-climate-nature",
+        "added_date": "2026-12-28"
+      },
+      "collection": "canada-environment-wildlife",
+      "collection_name": "Canadian Environment, Wildfire, Hydrology & Wildlife",
+      "city": "",
+      "category_name": "Hydrology, Watersheds & Water Quality",
+      "dimension": "environment-climate"
+    },
+    {
+      "id": "atlas-eau-melccfp-qc",
+      "name": "Atlas de l'eau — MELCCFP Québec",
+      "category": "simulations",
+      "city": "Québec",
+      "entry_type": [
+        "web-app",
+        "scientific-portal"
+      ],
+      "url": "https://www.environnement.gouv.qc.ca/eau/atlas/",
+      "summary": "Interactive provincial hydrology and water-resource atlas published by Québec’s environment ministry visualizing watersheds, flood zones, monitoring stations, and aquatic indicators.",
+      "creators": [
+        "Ministère de l’Environnement, de la Lutte contre les changements climatiques, de la Faune et des Parcs"
+      ],
+      "coverage": {
+        "scope": "quebec-provincial"
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "water",
+        "hydrology",
+        "flood-zones",
+        "quebec",
+        "atlas"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "Verified HTTP 200 on environnement.gouv.qc.ca/eau/atlas/."
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "enrich-central-on-qc",
+        "added_date": "2026-12-28"
+      },
+      "collection": "quebec-montreal-3d",
+      "collection_name": "Québec & Montréal 3D Index",
+      "jurisdiction": "QC",
+      "category_name": "Climate, Flood & Analytical Simulations",
+      "dimension": "environment-climate"
+    },
+    {
+      "id": "auyuittuq-national-park",
+      "name": "Auyuittuq National Park (Parks Canada)",
+      "category": "environment-climate-permafrost",
+      "entry_type": [
+        "platform",
+        "scientific-portal"
+      ],
+      "url": "https://parks.canada.ca/pn-np/nu/auyuittuq",
+      "summary": "Official Parks Canada portal for Auyuittuq National Park on Baffin Island, covering the Penny Ice Cap, Akshayuk Pass, glacial landscapes, and northern visitor safety.",
+      "creators": [
+        "Parks Canada"
+      ],
+      "coverage": {
+        "scope": "baffin-qikiqtaaluk"
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "parks",
+        "baffin-island",
+        "glaciers",
+        "nunavut"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "antigravity-agent",
+        "added_date": "2026-12-28"
+      },
+      "collection": "nunavut-open-deep",
+      "collection_name": "Nunavut Open Geospatial, Ice & Heritage Index",
+      "jurisdiction": "NU",
+      "city": "Iqaluit",
+      "category_name": "Sea Ice, Permafrost & Climate Research",
+      "dimension": "environment-climate"
+    },
+    {
       "id": "wildfire-lidar-severity-bc",
       "name": "BC Wildfire Pre-Fire LiDAR Structure & Burn Severity",
       "category": "simulations",
@@ -286,6 +465,106 @@
       "dimension": "environment-climate"
     },
     {
+      "id": "birds-canada-naturecounts",
+      "name": "Birds Canada & NatureCounts",
+      "category": "protected-areas-biodiversity",
+      "jurisdiction": "CA",
+      "entry_type": [
+        "open-data-portal",
+        "scientific-portal",
+        "tool-library"
+      ],
+      "url": "https://naturecounts.ca/nc/default/main.jsp",
+      "repo_url": "https://github.com/BirdsCanada/naturecounts",
+      "related_urls": [
+        {
+          "label": "Birds Canada Home",
+          "url": "https://www.birdscanada.org"
+        }
+      ],
+      "summary": "Centralized avian biodiversity data platform operated by Birds Canada hosting hundreds of millions of monitoring records from breeding bird atlases and surveys, with a companion open-source R package.",
+      "creators": [
+        "Birds Canada"
+      ],
+      "last_updated": "2026-11-26",
+      "coverage": {
+        "scope": "canada-wide"
+      },
+      "access": "free-open",
+      "status": "active",
+      "open_source": true,
+      "tech_stack": [
+        "R"
+      ],
+      "key_metrics": "19 GitHub stars on BirdsCanada/naturecounts; pushed 2026-11-26",
+      "tags": [
+        "birds",
+        "biodiversity",
+        "naturecounts",
+        "citizen-science"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "github-api",
+        "confidence": "high",
+        "notes": "Portal HTTP 200 verified; BirdsCanada/naturecounts verified via GitHub API (19 stars, pushed 2026-11-26)."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "col-climate-nature",
+        "added_date": "2026-12-28"
+      },
+      "collection": "canada-environment-wildlife",
+      "collection_name": "Canadian Environment, Wildfire, Hydrology & Wildlife",
+      "city": "",
+      "category_name": "Protected Areas, Wetlands & Biodiversity",
+      "dimension": "environment-climate"
+    },
+    {
+      "id": "boreal-avian-modelling",
+      "name": "Boreal Avian Modelling Centre (BAM)",
+      "category": "protected-areas-biodiversity",
+      "jurisdiction": "CA",
+      "entry_type": [
+        "scientific-portal",
+        "dataset"
+      ],
+      "url": "https://borealbirds.ca/",
+      "summary": "Collaborative research centre modelling North American boreal bird populations, densities, and habitat distributions using harmonized point-count datasets to support conservation planning.",
+      "creators": [
+        "Boreal Avian Modelling Centre"
+      ],
+      "coverage": {
+        "scope": "regional-basin",
+        "area_notes": "Canadian and North American boreal forest region."
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "birds",
+        "boreal",
+        "ecology",
+        "modelling",
+        "biodiversity"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "HTTP 200 verified at https://borealbirds.ca/."
+      },
+      "provenance": {
+        "discovered_via": "academic",
+        "added_by": "col-climate-nature",
+        "added_date": "2026-12-28"
+      },
+      "collection": "canada-environment-wildlife",
+      "collection_name": "Canadian Environment, Wildfire, Hydrology & Wildlife",
+      "city": "",
+      "category_name": "Protected Areas, Wetlands & Biodiversity",
+      "dimension": "environment-climate"
+    },
+    {
       "id": "nrcan-canada-flood-map-inventory",
       "name": "Canada Flood Map Inventory (CFM)",
       "category": "climate-hydrology",
@@ -327,6 +606,483 @@
       "jurisdiction": "CA",
       "city": "",
       "category_name": "Climate, Weather, Flood & Hydrology Data",
+      "dimension": "environment-climate"
+    },
+    {
+      "id": "canadian-centre-climate-services",
+      "name": "Canadian Centre for Climate Services (CCCS)",
+      "category": "weather-air-ice",
+      "jurisdiction": "CA",
+      "entry_type": [
+        "scientific-portal",
+        "platform"
+      ],
+      "url": "https://www.canada.ca/en/environment-climate-change/services/climate-change/canadian-centre-climate-services.html",
+      "summary": "Multi-disciplinary Environment and Climate Change Canada hub connecting Canadians to authoritative climate data, training resources, guidance, and a Climate Services Support Desk for resilience planning.",
+      "creators": [
+        "Environment and Climate Change Canada"
+      ],
+      "coverage": {
+        "scope": "canada-wide"
+      },
+      "access": "free-open",
+      "status": "active",
+      "license": "Open Government Licence - Canada",
+      "tags": [
+        "climate",
+        "adaptation",
+        "eccc",
+        "support-desk"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "HTTP 200 verified; title 'Canadian Centre for Climate Services - Canada.ca'."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "col-climate-nature",
+        "added_date": "2026-12-28"
+      },
+      "collection": "canada-environment-wildlife",
+      "collection_name": "Canadian Environment, Wildfire, Hydrology & Wildlife",
+      "city": "",
+      "category_name": "Weather, Climate, Air Quality & Ice Services",
+      "dimension": "environment-climate"
+    },
+    {
+      "id": "canadian-drought-monitor",
+      "name": "Canadian Drought Monitor (CDM)",
+      "category": "wildfire-hazards-space",
+      "jurisdiction": "CA",
+      "entry_type": [
+        "scientific-portal",
+        "dataset"
+      ],
+      "url": "https://agriculture.canada.ca/en/agricultural-production/weather/canadian-drought-monitor",
+      "summary": "Agriculture and Agri-Food Canada's national monthly drought assessment system classifying conditions from D0 (Abnormally Dry) to D4 (Exceptional Drought) using precipitation, streamflow, NDVI, and expert observations.",
+      "creators": [
+        "Agriculture and Agri-Food Canada"
+      ],
+      "coverage": {
+        "scope": "canada-wide"
+      },
+      "access": "free-open",
+      "status": "active",
+      "license": "Open Government Licence - Canada",
+      "tags": [
+        "drought",
+        "agriculture",
+        "climate",
+        "aafc"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "HTTP 200 verified; title 'Canadian Drought Monitor - agriculture.canada.ca'."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "col-climate-nature",
+        "added_date": "2026-12-28"
+      },
+      "collection": "canada-environment-wildlife",
+      "collection_name": "Canadian Environment, Wildfire, Hydrology & Wildlife",
+      "city": "",
+      "category_name": "Wildfire, Smoke, Seismic & Space Hazards",
+      "dimension": "environment-climate"
+    },
+    {
+      "id": "cffdrs-r-package",
+      "name": "Canadian Forest Fire Danger Rating System (CFFDRS) — R Package",
+      "category": "wildfire-hazards-space",
+      "jurisdiction": "CA",
+      "entry_type": [
+        "source-code",
+        "tool-library"
+      ],
+      "url": "https://github.com/cffdrs/cffdrs_r",
+      "summary": "Official open-source R implementation of the Fire Weather Index (FWI) and Fire Behavior Prediction (FBP) components of the Canadian Forest Fire Danger Rating System.",
+      "creators": [
+        "Natural Resources Canada (Canadian Forest Service)",
+        "cffdrs contributors"
+      ],
+      "last_updated": "2026-09-29",
+      "coverage": {
+        "scope": "canada-wide"
+      },
+      "access": "free-open",
+      "status": "active",
+      "license": "GPL-2.0",
+      "open_source": true,
+      "tech_stack": [
+        "R"
+      ],
+      "key_metrics": "24 GitHub stars; pushed 2026-09-29",
+      "tags": [
+        "wildfire",
+        "cffdrs",
+        "r-package",
+        "fire-weather"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "github-api",
+        "confidence": "high",
+        "notes": "Verified via GitHub API (archived=false, license=GPL-2.0, stars=24, pushed_at=2026-09-29)."
+      },
+      "provenance": {
+        "discovered_via": "github",
+        "added_by": "col-climate-nature",
+        "added_date": "2026-12-28"
+      },
+      "collection": "canada-environment-wildlife",
+      "collection_name": "Canadian Environment, Wildfire, Hydrology & Wildlife",
+      "city": "",
+      "category_name": "Wildfire, Smoke, Seismic & Space Hazards",
+      "dimension": "environment-climate"
+    },
+    {
+      "id": "canadian-ice-service",
+      "name": "Canadian Ice Service (CIS)",
+      "category": "weather-air-ice",
+      "jurisdiction": "CA",
+      "entry_type": [
+        "scientific-portal",
+        "telemetry-feed",
+        "dataset"
+      ],
+      "url": "https://www.canada.ca/en/environment-climate-change/services/ice-forecasts-observations.html",
+      "related_urls": [
+        {
+          "label": "Canadian Ice Service Legacy Portal",
+          "url": "https://ice-glaces.ec.gc.ca"
+        },
+        {
+          "label": "CIS Historical Ice Archive",
+          "url": "https://iceweb1.cis.ec.gc.ca/Archive/page1.xhtml"
+        }
+      ],
+      "summary": "Canada's authoritative maritime ice monitoring and forecasting service covering Arctic waters, Hudson Bay, the East Coast, and the Great Lakes in partnership with the Canadian Coast Guard and North American Ice Service.",
+      "creators": [
+        "Environment and Climate Change Canada (Canadian Ice Service)"
+      ],
+      "coverage": {
+        "scope": "coastal-marine"
+      },
+      "access": "free-open",
+      "status": "active",
+      "license": "Open Government Licence - Canada",
+      "tags": [
+        "sea-ice",
+        "icebergs",
+        "arctic",
+        "great-lakes",
+        "navigation"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "HTTP 200 verified across Canada.ca hub and both related CIS portals."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "col-climate-nature",
+        "added_date": "2026-12-28"
+      },
+      "collection": "canada-environment-wildlife",
+      "collection_name": "Canadian Environment, Wildfire, Hydrology & Wildlife",
+      "city": "",
+      "category_name": "Weather, Climate, Air Quality & Ice Services",
+      "dimension": "environment-climate"
+    },
+    {
+      "id": "cis-ice-archive",
+      "name": "Canadian Ice Service Historical Ice Archive",
+      "category": "weather-air-ice",
+      "jurisdiction": "CA",
+      "entry_type": [
+        "archive",
+        "dataset"
+      ],
+      "url": "https://iceweb1.cis.ec.gc.ca/Archive/page1.xhtml",
+      "summary": "Searchable historical archive of regional sea-ice and lake-ice charts, image products, and stage-of-development records published by the Canadian Ice Service.",
+      "creators": [
+        "Environment and Climate Change Canada (Canadian Ice Service)"
+      ],
+      "coverage": {
+        "scope": "coastal-marine"
+      },
+      "access": "free-open",
+      "status": "active",
+      "license": "Open Government Licence - Canada",
+      "tags": [
+        "sea-ice",
+        "archive",
+        "charts",
+        "arctic",
+        "eccc"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "HTTP 200 verified; title 'Archive Search'."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "col-climate-nature",
+        "added_date": "2026-12-28"
+      },
+      "collection": "canada-environment-wildlife",
+      "collection_name": "Canadian Environment, Wildfire, Hydrology & Wildlife",
+      "city": "",
+      "category_name": "Weather, Climate, Air Quality & Ice Services",
+      "dimension": "environment-climate"
+    },
+    {
+      "id": "cioos-ocean-observing",
+      "name": "Canadian Integrated Ocean Observing System (CIOOS)",
+      "category": "hydrology-water-quality",
+      "jurisdiction": "CA",
+      "entry_type": [
+        "open-data-portal",
+        "platform",
+        "scientific-portal"
+      ],
+      "url": "https://cioos.ca",
+      "summary": "National open-access ocean data platform uniting regional observing associations across Atlantic, St. Lawrence, and Pacific waters under FAIR and CARE data stewardship principles.",
+      "creators": [
+        "Canadian Integrated Ocean Observing System"
+      ],
+      "coverage": {
+        "scope": "coastal-marine"
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "ocean",
+        "marine",
+        "open-data",
+        "fair",
+        "cioos"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "HTTP 200 verified; title 'CIOOS'."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "col-climate-nature",
+        "added_date": "2026-12-28"
+      },
+      "collection": "canada-environment-wildlife",
+      "collection_name": "Canadian Environment, Wildfire, Hydrology & Wildlife",
+      "city": "",
+      "category_name": "Hydrology, Watersheds & Water Quality",
+      "dimension": "environment-climate"
+    },
+    {
+      "id": "ciffc-wildfire-centre",
+      "name": "Canadian Interagency Forest Fire Centre (CIFFC)",
+      "category": "wildfire-hazards-space",
+      "jurisdiction": "CA",
+      "entry_type": [
+        "platform",
+        "scientific-portal"
+      ],
+      "url": "https://ciffc.ca/",
+      "summary": "National non-profit coordinating centre jointly operated by Canada's federal, provincial, and territorial wildland fire agencies for mutual-aid resource sharing, national fire situation reporting, and FireSmart Canada.",
+      "creators": [
+        "Canadian Interagency Forest Fire Centre"
+      ],
+      "coverage": {
+        "scope": "canada-wide"
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "wildfire",
+        "emergency-management",
+        "ciffc",
+        "firesmart"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "HTTP 200 verified at https://ciffc.ca/ (redirected from www.ciffc.ca)."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "col-climate-nature",
+        "added_date": "2026-12-28"
+      },
+      "collection": "canada-environment-wildlife",
+      "collection_name": "Canadian Environment, Wildfire, Hydrology & Wildlife",
+      "city": "",
+      "category_name": "Wildfire, Smoke, Seismic & Space Hazards",
+      "dimension": "environment-climate"
+    },
+    {
+      "id": "cpcad-protected-areas",
+      "name": "Canadian Protected and Conserved Areas Database (CPCAD)",
+      "category": "protected-areas-biodiversity",
+      "jurisdiction": "CA",
+      "entry_type": [
+        "dataset",
+        "open-data-portal"
+      ],
+      "url": "https://www.canada.ca/en/environment-climate-change/services/national-wildlife-areas/protected-conserved-areas-database.html",
+      "summary": "Authoritative national repository of spatial boundaries and attributes for terrestrial and marine protected areas, OECMs, and recognized Indigenous Protected and Conserved Areas (IPCAs) across Canada.",
+      "creators": [
+        "Environment and Climate Change Canada"
+      ],
+      "coverage": {
+        "scope": "canada-wide"
+      },
+      "access": "free-open",
+      "status": "active",
+      "license": "Open Government Licence - Canada",
+      "formats": [
+        "FGDB",
+        "WMS",
+        "Esri REST"
+      ],
+      "tags": [
+        "protected-areas",
+        "cpcad",
+        "conservation",
+        "ipca",
+        "eccc"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "HTTP 200 verified; title 'Canadian Protected and Conserved Areas Database - Canada.ca'."
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "col-climate-nature",
+        "added_date": "2026-12-28"
+      },
+      "collection": "canada-environment-wildlife",
+      "collection_name": "Canadian Environment, Wildfire, Hydrology & Wildlife",
+      "city": "",
+      "category_name": "Protected Areas, Wetlands & Biodiversity",
+      "dimension": "environment-climate"
+    },
+    {
+      "id": "canwin-watershed-network",
+      "name": "Canadian Watershed Information Network (CanWIN)",
+      "category": "hydrology-water-quality",
+      "jurisdiction": "CA",
+      "entry_type": [
+        "open-data-portal",
+        "scientific-portal",
+        "dataset"
+      ],
+      "url": "https://canwin-datahub.ad.umanitoba.ca",
+      "summary": "Spatial research data hub hosted by the University of Manitoba Centre for Earth Observation Science sharing freshwater, marine, climate, and watershed health records from the Nelson River Basin to Hudson Bay.",
+      "creators": [
+        "University of Manitoba (Centre for Earth Observation Science)"
+      ],
+      "coverage": {
+        "scope": "regional-basin",
+        "area_notes": "Nelson River watershed, Canadian Prairies, and Hudson Bay drainage."
+      },
+      "access": "free-open",
+      "status": "active",
+      "tech_stack": [
+        "CKAN",
+        "ERDDAP",
+        "TerriaJS"
+      ],
+      "tags": [
+        "watersheds",
+        "water-quality",
+        "manitoba",
+        "hudson-bay",
+        "canwin"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "HTTP 200 verified; title 'Canadian Watershed Information Network'."
+      },
+      "provenance": {
+        "discovered_via": "academic",
+        "added_by": "col-climate-nature",
+        "added_date": "2026-12-28"
+      },
+      "collection": "canada-environment-wildlife",
+      "collection_name": "Canadian Environment, Wildfire, Hydrology & Wildlife",
+      "city": "",
+      "category_name": "Hydrology, Watersheds & Water Quality",
+      "dimension": "environment-climate"
+    },
+    {
+      "id": "cwfis-nrcan",
+      "name": "Canadian Wildland Fire Information System (CWFIS)",
+      "category": "wildfire-hazards-space",
+      "jurisdiction": "CA",
+      "entry_type": [
+        "scientific-portal",
+        "telemetry-feed",
+        "dataset"
+      ],
+      "url": "https://cwfis.cfs.nrcan.gc.ca/home",
+      "repo_url": "https://github.com/cffdrs/cffdrs_r",
+      "summary": "Natural Resources Canada's national wildland fire monitoring system providing daily fire weather, fire behaviour, active fire hotspots, and burned-area mapping using the Canadian Forest Fire Danger Rating System (CFFDRS).",
+      "creators": [
+        "Natural Resources Canada (Canadian Forest Service)"
+      ],
+      "coverage": {
+        "scope": "canada-wide"
+      },
+      "access": "free-open",
+      "status": "active",
+      "license": "Open Government Licence - Canada",
+      "formats": [
+        "GeoServer WMS/WFS",
+        "Shapefile",
+        "GeoTIFF",
+        "CSV"
+      ],
+      "data_sources": [
+        "2,500+ weather stations",
+        "Satellite hotspots",
+        "Provincial/territorial fire agencies"
+      ],
+      "tags": [
+        "wildfire",
+        "nrcan",
+        "cffdrs",
+        "fwi",
+        "hotspots"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "search-snippet",
+        "confidence": "medium",
+        "notes": "Automated HTTP checks return 403 WAF from cwfis.cfs.nrcan.gc.ca; official existence and scope verified via search snippets and companion GitHub repository."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "col-climate-nature",
+        "added_date": "2026-12-28"
+      },
+      "collection": "canada-environment-wildlife",
+      "collection_name": "Canadian Environment, Wildfire, Hydrology & Wildlife",
+      "city": "",
+      "category_name": "Wildfire, Smoke, Seismic & Space Hazards",
       "dimension": "environment-climate"
     },
     {
@@ -421,6 +1177,50 @@
       "jurisdiction": "PE",
       "city": "Charlottetown",
       "category_name": "Coastal Erosion, Watersheds & Climate Risk",
+      "dimension": "environment-climate"
+    },
+    {
+      "id": "churchill-northern-studies-centre",
+      "name": "Churchill Northern Studies Centre",
+      "category": "flood-hydrology-climate",
+      "city": "Churchill",
+      "entry_type": [
+        "scientific-portal",
+        "platform"
+      ],
+      "url": "https://churchillscience.ca/",
+      "summary": "Independent northern research and education centre near Churchill, Manitoba supporting subarctic climate, ecology, permafrost, and Hudson Bay coastal environmental monitoring.",
+      "creators": [
+        "Churchill Northern Studies Centre"
+      ],
+      "coverage": {
+        "scope": "manitoba-provincial",
+        "area_notes": "Churchill and western Hudson Bay subarctic region."
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "churchill",
+        "subarctic",
+        "climate",
+        "hudson-bay",
+        "research"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "HTTP 200 verified ('Home - Churchill Northern Studies Centre')."
+      },
+      "provenance": {
+        "discovered_via": "academic",
+        "added_by": "enrich-west-prairies",
+        "added_date": "2026-12-28"
+      },
+      "collection": "manitoba-winnipeg-3d",
+      "collection_name": "Manitoba & Winnipeg 3D, Geospatial & Heritage Index",
+      "jurisdiction": "MB",
+      "category_name": "Red River Flood, Hydrology & Climate",
       "dimension": "environment-climate"
     },
     {
@@ -601,6 +1401,49 @@
       "dimension": "environment-climate"
     },
     {
+      "id": "cosewic-wildlife-assessments",
+      "name": "COSEWIC Wildlife Status Assessments",
+      "category": "protected-areas-biodiversity",
+      "jurisdiction": "CA",
+      "entry_type": [
+        "scientific-portal",
+        "registry",
+        "document"
+      ],
+      "url": "https://cosewic.ca/index.php/en/",
+      "summary": "Independent advisory committee assessing extinction risk for wild Canadian species using scientific evidence and Aboriginal Traditional Knowledge to inform Species at Risk Act listing decisions.",
+      "creators": [
+        "Committee on the Status of Endangered Wildlife in Canada (COSEWIC)"
+      ],
+      "coverage": {
+        "scope": "canada-wide"
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "cosewic",
+        "species-at-risk",
+        "biodiversity",
+        "assessments"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "HTTP 200 verified at https://cosewic.ca/index.php/en/."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "col-climate-nature",
+        "added_date": "2026-12-28"
+      },
+      "collection": "canada-environment-wildlife",
+      "collection_name": "Canadian Environment, Wildfire, Hydrology & Wildlife",
+      "city": "",
+      "category_name": "Protected Areas, Wetlands & Biodiversity",
+      "dimension": "environment-climate"
+    },
+    {
       "id": "cpaws-nl-special-marine-areas",
       "name": "CPAWS-NL Special Marine Areas",
       "category": "marine-ice-environment",
@@ -639,6 +1482,55 @@
       "jurisdiction": "NL",
       "city": "St. John's",
       "category_name": "Marine Observing, Water & Coastal Conservation",
+      "dimension": "environment-climate"
+    },
+    {
+      "id": "credit-valley-conservation-hub",
+      "name": "Credit Valley Conservation Open Data Hub",
+      "category": "watershed-flood-models",
+      "city": "Mississauga",
+      "entry_type": [
+        "open-data-portal",
+        "dataset"
+      ],
+      "url": "https://cvc-camaps.opendata.arcgis.com/",
+      "summary": "ArcGIS Hub open data portal from Credit Valley Conservation distributing Credit River watershed boundaries, regulated hazard areas, natural heritage systems, and monitoring layers.",
+      "creators": [
+        "Credit Valley Conservation"
+      ],
+      "coverage": {
+        "scope": "ontario-provincial"
+      },
+      "access": "free-open",
+      "status": "active",
+      "formats": [
+        "GeoJSON",
+        "Shapefile",
+        "CSV",
+        "Esri REST"
+      ],
+      "tags": [
+        "cvc",
+        "watershed",
+        "floodplain",
+        "conservation",
+        "arcgis"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "Verified HTTP 200 on cvc-camaps.opendata.arcgis.com."
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "enrich-central-on-qc",
+        "added_date": "2026-12-28"
+      },
+      "collection": "ontario-ottawa-3d",
+      "collection_name": "Ottawa-Gatineau & Regional Ontario 3D Index",
+      "jurisdiction": "ON",
+      "category_name": "Conservation Authority & Flood Hazard Mapping",
       "dimension": "environment-climate"
     },
     {
@@ -683,6 +1575,203 @@
       "jurisdiction": "NS",
       "city": "Halifax",
       "category_name": "Ocean Forecasting & Marine Observing",
+      "dimension": "environment-climate"
+    },
+    {
+      "id": "datastream-canada",
+      "name": "DataStream Pan-Canadian Open Water Data Platform",
+      "category": "hydrology-water-quality",
+      "jurisdiction": "CA",
+      "entry_type": [
+        "open-data-portal",
+        "platform",
+        "web-app"
+      ],
+      "url": "https://datastream.org/en-ca/",
+      "summary": "Open-access freshwater quality data platform developed by The Gordon Foundation enabling Indigenous Nations, community groups, researchers, and governments to publish, visualize, and download standardized WQX water monitoring datasets.",
+      "creators": [
+        "The Gordon Foundation",
+        "DataStream Regional Partners"
+      ],
+      "coverage": {
+        "scope": "canada-wide"
+      },
+      "access": "free-open",
+      "status": "active",
+      "formats": [
+        "CSV",
+        "WQX"
+      ],
+      "tags": [
+        "water-quality",
+        "freshwater",
+        "open-data",
+        "datastream"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "HTTP 200 verified at https://datastream.org/en-ca/ (redirected from datastream.org)."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "col-climate-nature",
+        "added_date": "2026-12-28"
+      },
+      "collection": "canada-environment-wildlife",
+      "collection_name": "Canadian Environment, Wildfire, Hydrology & Wildlife",
+      "city": "",
+      "category_name": "Hydrology, Watersheds & Water Quality",
+      "dimension": "environment-climate"
+    },
+    {
+      "id": "ducks-unlimited-canada",
+      "name": "Ducks Unlimited Canada & GIS Wetland Mapping",
+      "category": "protected-areas-biodiversity",
+      "jurisdiction": "CA",
+      "entry_type": [
+        "scientific-portal",
+        "platform",
+        "dataset"
+      ],
+      "url": "https://www.ducks.ca",
+      "related_urls": [
+        {
+          "label": "GIS Mapping & Applications",
+          "url": "https://www.ducks.ca/initiatives/gis-mapping-applications/"
+        }
+      ],
+      "summary": "National wetland conservation organization leading the Canadian Wetland Inventory (CWI) and Boreal Enhanced Wetland Classification, with interactive GIS mapping applications supporting habitat stewardship.",
+      "creators": [
+        "Ducks Unlimited Canada"
+      ],
+      "coverage": {
+        "scope": "canada-wide"
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "wetlands",
+        "gis",
+        "conservation",
+        "boreal",
+        "cwi"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "HTTP 200 verified for both ducks.ca and initiatives/gis-mapping-applications/."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "col-climate-nature",
+        "added_date": "2026-12-28"
+      },
+      "collection": "canada-environment-wildlife",
+      "collection_name": "Canadian Environment, Wildfire, Hydrology & Wildlife",
+      "city": "",
+      "category_name": "Protected Areas, Wetlands & Biodiversity",
+      "dimension": "environment-climate"
+    },
+    {
+      "id": "earthquakes-canada",
+      "name": "Earthquakes Canada",
+      "category": "wildfire-hazards-space",
+      "jurisdiction": "CA",
+      "entry_type": [
+        "scientific-portal",
+        "telemetry-feed",
+        "dataset"
+      ],
+      "url": "https://earthquakescanada.nrcan.gc.ca/index-en.php",
+      "summary": "Natural Resources Canada's national seismic monitoring portal providing recent and significant earthquake maps, live Canadian National Seismograph Network (CNSN) waveform viewers, and historical seismic archives back to 1985.",
+      "creators": [
+        "Natural Resources Canada (Geological Survey of Canada)"
+      ],
+      "coverage": {
+        "scope": "canada-wide"
+      },
+      "access": "free-open",
+      "status": "active",
+      "license": "Open Government Licence - Canada",
+      "formats": [
+        "HTML",
+        "RSS",
+        "CSV"
+      ],
+      "tags": [
+        "seismic",
+        "earthquakes",
+        "nrcan",
+        "geohazards"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "HTTP 200 verified; title 'Earthquakes Canada'. Note: automated RSS query parameters may return 403 WAF."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "col-climate-nature",
+        "added_date": "2026-12-28"
+      },
+      "collection": "canada-environment-wildlife",
+      "collection_name": "Canadian Environment, Wildfire, Hydrology & Wildlife",
+      "city": "",
+      "category_name": "Wildfire, Smoke, Seismic & Space Hazards",
+      "dimension": "environment-climate"
+    },
+    {
+      "id": "ebird-canada",
+      "name": "eBird Canada",
+      "category": "protected-areas-biodiversity",
+      "jurisdiction": "CA",
+      "entry_type": [
+        "platform",
+        "dataset",
+        "web-app"
+      ],
+      "url": "https://ebird.org/region/CA",
+      "related_urls": [
+        {
+          "label": "Birds Canada eBird Canada Guide",
+          "url": "https://www.birdscanada.org/ebird-canada"
+        }
+      ],
+      "summary": "Canadian regional portal of the global eBird biodiversity initiative partnered with Birds Canada, collecting bird checklists, hotspots, migration patterns, and real-time species observations nationwide.",
+      "creators": [
+        "Cornell Lab of Ornithology",
+        "Birds Canada"
+      ],
+      "coverage": {
+        "scope": "canada-wide"
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "birds",
+        "ebird",
+        "citizen-science",
+        "biodiversity"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "HTTP 200 verified via curl.exe at https://ebird.org/region/CA and Birds Canada companion page."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "col-climate-nature",
+        "added_date": "2026-12-28"
+      },
+      "collection": "canada-environment-wildlife",
+      "collection_name": "Canadian Environment, Wildfire, Hydrology & Wildlife",
+      "city": "",
+      "category_name": "Protected Areas, Wetlands & Biodiversity",
       "dimension": "environment-climate"
     },
     {
@@ -731,6 +1820,99 @@
       "jurisdiction": "NU",
       "city": "Iqaluit",
       "category_name": "Sea Ice, Permafrost & Climate Research",
+      "dimension": "environment-climate"
+    },
+    {
+      "id": "eccc-freshwater-quality-monitoring",
+      "name": "ECCC Freshwater Quality Monitoring & Surveillance",
+      "category": "hydrology-water-quality",
+      "jurisdiction": "CA",
+      "entry_type": [
+        "scientific-portal",
+        "dataset"
+      ],
+      "url": "https://www.canada.ca/en/environment-climate-change/services/freshwater-quality-monitoring.html",
+      "summary": "Federal-provincial freshwater quality monitoring program tracking temperature, pH, alkalinity, turbidity, major ions, nutrients, and trace metals across Canada's major drainage basins and transboundary waters.",
+      "creators": [
+        "Environment and Climate Change Canada"
+      ],
+      "coverage": {
+        "scope": "canada-wide"
+      },
+      "access": "free-open",
+      "status": "active",
+      "license": "Open Government Licence - Canada",
+      "tags": [
+        "water-quality",
+        "freshwater",
+        "eccc",
+        "transboundary"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "HTTP 200 verified on Canada.ca."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "col-climate-nature",
+        "added_date": "2026-12-28"
+      },
+      "collection": "canada-environment-wildlife",
+      "collection_name": "Canadian Environment, Wildfire, Hydrology & Wildlife",
+      "city": "",
+      "category_name": "Hydrology, Watersheds & Water Quality",
+      "dimension": "environment-climate"
+    },
+    {
+      "id": "eccc-historical-climate-data",
+      "name": "ECCC Historical Climate Data & Normals",
+      "category": "weather-air-ice",
+      "jurisdiction": "CA",
+      "entry_type": [
+        "archive",
+        "dataset",
+        "open-data-portal"
+      ],
+      "url": "https://climate.weather.gc.ca",
+      "summary": "Official Environment and Climate Change Canada archive for hourly, daily, and monthly historical weather observations, Canadian Climate Normals (including 1991-2020), and Adjusted and Homogenized Canadian Climate Data (AHCCD).",
+      "creators": [
+        "Environment and Climate Change Canada"
+      ],
+      "coverage": {
+        "scope": "canada-wide"
+      },
+      "access": "free-open",
+      "status": "active",
+      "license": "Open Government Licence - Canada",
+      "formats": [
+        "CSV",
+        "XML",
+        "HTML"
+      ],
+      "tags": [
+        "climate",
+        "weather",
+        "historical",
+        "normals",
+        "ahccd"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "HTTP 200 verified; title 'Historical Climate Data - Climate - Environment and Climate Change Canada'."
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "col-climate-nature",
+        "added_date": "2026-12-28"
+      },
+      "collection": "canada-environment-wildlife",
+      "collection_name": "Canadian Environment, Wildfire, Hydrology & Wildlife",
+      "city": "",
+      "category_name": "Weather, Climate, Air Quality & Ice Services",
       "dimension": "environment-climate"
     },
     {
@@ -921,6 +2103,274 @@
       "jurisdiction": "ON",
       "city": "Toronto",
       "category_name": "Simulations & Analytical Models",
+      "dimension": "environment-climate"
+    },
+    {
+      "id": "firesmoke-canada",
+      "name": "FireSmoke Canada (BlueSky Smoke Forecasts)",
+      "category": "wildfire-hazards-space",
+      "jurisdiction": "CA",
+      "entry_type": [
+        "web-app",
+        "simulation",
+        "scientific-portal"
+      ],
+      "url": "https://firesmoke.ca",
+      "summary": "Interactive national portal delivering BlueSky Canada fine particulate matter (PM2.5) wildfire smoke dispersion forecasts, fire weather guidance, and the BlueSky Playground scenario simulator.",
+      "creators": [
+        "University of British Columbia Weather Forecast Research Team"
+      ],
+      "coverage": {
+        "scope": "canada-wide"
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "wildfire",
+        "smoke",
+        "pm25",
+        "forecast",
+        "bluesky"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "HTTP 200 verified; title 'Home - FireSmoke.ca'."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "col-climate-nature",
+        "added_date": "2026-12-28"
+      },
+      "collection": "canada-environment-wildlife",
+      "collection_name": "Canadian Environment, Wildfire, Hydrology & Wildlife",
+      "city": "",
+      "category_name": "Wildfire, Smoke, Seismic & Space Hazards",
+      "dimension": "environment-climate"
+    },
+    {
+      "id": "eccc-firework-smoke",
+      "name": "FireWork Wildfire Smoke Prediction System",
+      "category": "weather-air-ice",
+      "jurisdiction": "CA",
+      "entry_type": [
+        "web-app",
+        "simulation",
+        "telemetry-feed"
+      ],
+      "url": "https://weather.gc.ca/firework",
+      "summary": "Environment and Climate Change Canada's operational air-quality prediction system delivering 72-hour North American forecast maps of wildfire smoke PM2.5 plumes derived from satellite detections and biomass emissions modeling.",
+      "creators": [
+        "Environment and Climate Change Canada (Meteorological Service of Canada)"
+      ],
+      "coverage": {
+        "scope": "canada-wide"
+      },
+      "access": "free-open",
+      "status": "active",
+      "license": "Open Government Licence - Canada",
+      "tags": [
+        "wildfire",
+        "smoke",
+        "pm25",
+        "air-quality",
+        "eccc"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "HTTP 200 verified; title 'Air Quality Model Forecast Maps - Environment Canada'."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "col-climate-nature",
+        "added_date": "2026-12-28"
+      },
+      "collection": "canada-environment-wildlife",
+      "collection_name": "Canadian Environment, Wildfire, Hydrology & Wildlife",
+      "city": "",
+      "category_name": "Weather, Climate, Air Quality & Ice Services",
+      "dimension": "environment-climate"
+    },
+    {
+      "id": "mun-marine-institute",
+      "name": "Fisheries and Marine Institute of Memorial University",
+      "category": "marine-ice-environment",
+      "entry_type": [
+        "scientific-portal",
+        "platform"
+      ],
+      "url": "https://www.mi.mun.ca/",
+      "summary": "Official portal for the Fisheries and Marine Institute in St. John's, a Canadian centre for oceans and marine research, fisheries science, and maritime training.",
+      "creators": [
+        "Memorial University — Fisheries and Marine Institute"
+      ],
+      "coverage": {
+        "scope": "st-johns"
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "marine",
+        "fisheries",
+        "ocean",
+        "st-johns",
+        "newfoundland"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "academic",
+        "added_by": "antigravity-agent",
+        "added_date": "2026-12-28"
+      },
+      "collection": "newfoundland-labrador-open-deep",
+      "collection_name": "Newfoundland & Labrador Open & Marine Index",
+      "jurisdiction": "NL",
+      "city": "St. John's",
+      "category_name": "Marine Observing, Water & Coastal Conservation",
+      "dimension": "environment-climate"
+    },
+    {
+      "id": "newgraph-flooded-bc",
+      "name": "flooded — BC Floodplain & Valley Bottom Mapper",
+      "category": "simulations",
+      "entry_type": [
+        "source-code",
+        "tool-library",
+        "simulation"
+      ],
+      "url": "https://github.com/NewGraphEnvironment/flooded",
+      "repo_url": "https://github.com/NewGraphEnvironment/flooded",
+      "summary": "Open-source R package that delineates floodplains and valley bottoms from digital elevation models (such as 1 m LiDAR) and stream networks, isolating dykes, road grades, and fill across BC watersheds.",
+      "creators": [
+        "New Graph Environment"
+      ],
+      "last_updated": "2026-12-29",
+      "coverage": {
+        "scope": "bc-provincial",
+        "area_notes": "BC watersheds and stream networks."
+      },
+      "access": "free-open",
+      "status": "active",
+      "open_source": true,
+      "tech_stack": [
+        "R"
+      ],
+      "formats": [
+        "R Package"
+      ],
+      "key_metrics": "Pushed 2026-12-29; R language",
+      "tags": [
+        "floodplain",
+        "lidar",
+        "hydrology",
+        "r-package",
+        "bc"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "github-api",
+        "confidence": "high",
+        "notes": "Verified via GitHub API (R, pushed 2026-12-29)."
+      },
+      "provenance": {
+        "discovered_via": "github",
+        "added_by": "enrich-west-prairies",
+        "added_date": "2026-12-28"
+      },
+      "collection": "bc-vancouver-3d",
+      "collection_name": "BC & Vancouver 3D Index",
+      "jurisdiction": "BC",
+      "city": "Vancouver",
+      "category_name": "Simulations & Hazard Models",
+      "dimension": "environment-climate"
+    },
+    {
+      "id": "fundy-force-tidal",
+      "name": "FORCE — Fundy Ocean Research Centre for Energy",
+      "category": "ocean-marine-observing",
+      "entry_type": [
+        "scientific-portal",
+        "platform"
+      ],
+      "url": "https://fundyforce.ca/",
+      "summary": "Official site of Canada's leading research centre for in-stream tidal energy in the Minas Passage of the Bay of Fundy, publishing environmental monitoring research and ocean data.",
+      "creators": [
+        "Fundy Ocean Research Centre for Energy"
+      ],
+      "coverage": {
+        "scope": "atlantic-region"
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "tidal-energy",
+        "ocean",
+        "bay-of-fundy",
+        "nova-scotia"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "antigravity-agent",
+        "added_date": "2026-12-28"
+      },
+      "collection": "nova-scotia-halifax-3d",
+      "collection_name": "Nova Scotia & Halifax 3D & Open Data Index",
+      "jurisdiction": "NS",
+      "city": "Halifax",
+      "category_name": "Ocean Forecasting & Marine Observing",
+      "dimension": "environment-climate"
+    },
+    {
+      "id": "fundy-national-park",
+      "name": "Fundy National Park (Parks Canada)",
+      "category": "environment-coastal-flood",
+      "entry_type": [
+        "platform",
+        "scientific-portal"
+      ],
+      "url": "https://parks.canada.ca/pn-np/nb/fundy",
+      "summary": "Official Parks Canada portal for Fundy National Park along the Bay of Fundy coastline, covering tide schedules, coastal ecology, trail maps, and conservation programs.",
+      "creators": [
+        "Parks Canada"
+      ],
+      "coverage": {
+        "scope": "coastal-bay-of-fundy-gulf"
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "parks",
+        "bay-of-fundy",
+        "coastal",
+        "new-brunswick"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "antigravity-agent",
+        "added_date": "2026-12-28"
+      },
+      "collection": "new-brunswick-open-deep",
+      "collection_name": "New Brunswick Open & Geospatial Index",
+      "jurisdiction": "NB",
+      "city": "Fredericton",
+      "category_name": "Coastal Erosion, Climate & Flood Services",
       "dimension": "environment-climate"
     },
     {
@@ -1151,6 +2601,101 @@
       "dimension": "environment-climate"
     },
     {
+      "id": "great-lakes-datastream",
+      "name": "Great Lakes DataStream",
+      "category": "hydrology-water-quality",
+      "jurisdiction": "CA",
+      "entry_type": [
+        "open-data-portal",
+        "web-app",
+        "dataset"
+      ],
+      "url": "https://greatlakesdatastream.ca",
+      "summary": "Regional DataStream open water-quality hub offering standardized WQX freshwater monitoring records from conservation authorities, Indigenous communities, researchers, and governments across the Great Lakes and St. Lawrence basin.",
+      "creators": [
+        "The Gordon Foundation",
+        "Great Lakes Monitoring Partners"
+      ],
+      "coverage": {
+        "scope": "regional-basin",
+        "area_notes": "Great Lakes and St. Lawrence River watershed."
+      },
+      "access": "free-open",
+      "status": "active",
+      "formats": [
+        "CSV",
+        "WQX"
+      ],
+      "tags": [
+        "water-quality",
+        "great-lakes",
+        "datastream",
+        "freshwater"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "HTTP 200 verified; title 'Great Lakes DataStream'."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "col-climate-nature",
+        "added_date": "2026-12-28"
+      },
+      "collection": "canada-environment-wildlife",
+      "collection_name": "Canadian Environment, Wildfire, Hydrology & Wildlife",
+      "city": "",
+      "category_name": "Hydrology, Watersheds & Water Quality",
+      "dimension": "environment-climate"
+    },
+    {
+      "id": "glos-seagull",
+      "name": "Great Lakes Observing System (GLOS) & Seagull",
+      "category": "hydrology-water-quality",
+      "jurisdiction": "CA",
+      "entry_type": [
+        "platform",
+        "telemetry-feed",
+        "web-app"
+      ],
+      "url": "https://glos.org",
+      "demo_url": "https://seagull.glos.org",
+      "summary": "Binational observing network and cloud data platform (Seagull) aggregating live buoys, underwater gliders, weather stations, and water-quality sensors across the Laurentian Great Lakes and St. Lawrence River.",
+      "creators": [
+        "Great Lakes Observing System"
+      ],
+      "coverage": {
+        "scope": "regional-basin",
+        "area_notes": "Laurentian Great Lakes and St. Lawrence River basin (Canada/US binational)."
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "great-lakes",
+        "buoys",
+        "water-quality",
+        "telemetry",
+        "glos"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "HTTP 200 verified for both glos.org and seagull.glos.org."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "col-climate-nature",
+        "added_date": "2026-12-28"
+      },
+      "collection": "canada-environment-wildlife",
+      "collection_name": "Canadian Environment, Wildfire, Hydrology & Wildlife",
+      "city": "",
+      "category_name": "Hydrology, Watersheds & Water Quality",
+      "dimension": "environment-climate"
+    },
+    {
       "id": "nrcan-historical-flood-events",
       "name": "Historical Flood Events (HFE)",
       "category": "climate-hydrology",
@@ -1192,6 +2737,48 @@
       "jurisdiction": "CA",
       "city": "",
       "category_name": "Climate, Weather, Flood & Hydrology Data",
+      "dimension": "environment-climate"
+    },
+    {
+      "id": "hopewell-rocks-park",
+      "name": "Hopewell Rocks Provincial Park (Parks NB)",
+      "category": "environment-coastal-flood",
+      "entry_type": [
+        "platform",
+        "scientific-portal"
+      ],
+      "url": "https://www.parcsnbparks.ca/parks/hopewell-rocks/",
+      "summary": "Official Parks NB portal for Hopewell Rocks Provincial Park on the Bay of Fundy, featuring coastal tide tables, ocean-floor access schedules, and geological visitor information.",
+      "creators": [
+        "Parks NB — Government of New Brunswick"
+      ],
+      "coverage": {
+        "scope": "coastal-bay-of-fundy-gulf"
+      },
+      "access": "in-person-ticketed",
+      "status": "active",
+      "tags": [
+        "parks",
+        "tides",
+        "bay-of-fundy",
+        "geology",
+        "new-brunswick"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "antigravity-agent",
+        "added_date": "2026-12-28"
+      },
+      "collection": "new-brunswick-open-deep",
+      "collection_name": "New Brunswick Open & Geospatial Index",
+      "jurisdiction": "NB",
+      "city": "Fredericton",
+      "category_name": "Coastal Erosion, Climate & Flood Services",
       "dimension": "environment-climate"
     },
     {
@@ -1247,6 +2834,47 @@
       "dimension": "environment-climate"
     },
     {
+      "id": "island-nature-trust",
+      "name": "Island Nature Trust",
+      "category": "coastal-climate-risk",
+      "entry_type": [
+        "platform",
+        "scientific-portal"
+      ],
+      "url": "https://islandnaturetrust.ca/",
+      "summary": "Prince Edward Island land conservation organization protecting natural areas, coastal habitats, and local wildlife through stewardship, research, and public reserves.",
+      "creators": [
+        "Island Nature Trust"
+      ],
+      "coverage": {
+        "scope": "pei-provincial"
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "conservation",
+        "nature",
+        "coastal",
+        "pei"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "antigravity-agent",
+        "added_date": "2026-12-28"
+      },
+      "collection": "pei-open-deep",
+      "collection_name": "Prince Edward Island Open & Coastal Index",
+      "jurisdiction": "PE",
+      "city": "Charlottetown",
+      "category_name": "Coastal Erosion, Watersheds & Climate Risk",
+      "dimension": "environment-climate"
+    },
+    {
       "id": "winnipeg-james-avenue-river-levels",
       "name": "James Avenue River Levels (Daily Record)",
       "category": "flood-hydrology-climate",
@@ -1292,6 +2920,88 @@
       "dimension": "environment-climate"
     },
     {
+      "id": "kluane-lake-research-station",
+      "name": "Kluane Lake Research Station (KLRS)",
+      "category": "environment-climate-permafrost",
+      "entry_type": [
+        "scientific-portal",
+        "platform"
+      ],
+      "url": "https://klrs.ca/",
+      "summary": "Official site for the Kluane Lake Research Station operated by the Arctic Institute of North America, supporting alpine, boreal, and glacial science in southwestern Yukon.",
+      "creators": [
+        "Arctic Institute of North America (University of Calgary)"
+      ],
+      "coverage": {
+        "scope": "kluane-region"
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "research-station",
+        "kluane",
+        "glaciers",
+        "yukon"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "academic",
+        "added_by": "antigravity-agent",
+        "added_date": "2026-12-28"
+      },
+      "collection": "yukon-open-deep",
+      "collection_name": "Yukon Open Geospatial & Heritage Index",
+      "jurisdiction": "YT",
+      "city": "Whitehorse",
+      "category_name": "Permafrost, Wildfires, Glaciers & Water",
+      "dimension": "environment-climate"
+    },
+    {
+      "id": "kluane-national-park",
+      "name": "Kluane National Park and Reserve (Parks Canada)",
+      "category": "environment-climate-permafrost",
+      "entry_type": [
+        "platform",
+        "scientific-portal"
+      ],
+      "url": "https://parks.canada.ca/pn-np/yt/kluane",
+      "summary": "Official Parks Canada portal for Kluane National Park and Reserve in southwestern Yukon, covering icefields, mountain ecosystems, backcountry safety, and conservation research.",
+      "creators": [
+        "Parks Canada"
+      ],
+      "coverage": {
+        "scope": "kluane-region"
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "parks",
+        "glaciers",
+        "kluane",
+        "yukon"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "antigravity-agent",
+        "added_date": "2026-12-28"
+      },
+      "collection": "yukon-open-deep",
+      "collection_name": "Yukon Open Geospatial & Heritage Index",
+      "jurisdiction": "YT",
+      "city": "Whitehorse",
+      "category_name": "Permafrost, Wildfires, Glaciers & Water",
+      "dimension": "environment-climate"
+    },
+    {
       "id": "yukon-cryospheric-glacier-lab",
       "name": "Laboratory for Cryospheric Research (Glacier & Permafrost Data)",
       "category": "environment-climate-permafrost",
@@ -1333,6 +3043,55 @@
       "jurisdiction": "YT",
       "city": "Whitehorse",
       "category_name": "Permafrost, Wildfires, Glaciers & Water",
+      "dimension": "environment-climate"
+    },
+    {
+      "id": "lake-winnipeg-datastream",
+      "name": "Lake Winnipeg DataStream",
+      "category": "hydrology-water-quality",
+      "jurisdiction": "CA",
+      "entry_type": [
+        "open-data-portal",
+        "web-app",
+        "dataset"
+      ],
+      "url": "https://lakewinnipegdatastream.ca",
+      "summary": "Regional DataStream open water-quality hub coordinated with the Lake Winnipeg Foundation covering freshwater monitoring sites across the Lake Winnipeg Basin from Alberta through Saskatchewan and Manitoba to northwestern Ontario.",
+      "creators": [
+        "The Gordon Foundation",
+        "Lake Winnipeg Foundation"
+      ],
+      "coverage": {
+        "scope": "regional-basin",
+        "area_notes": "Lake Winnipeg Basin (AB, SK, MB, northwestern ON)."
+      },
+      "access": "free-open",
+      "status": "active",
+      "formats": [
+        "CSV",
+        "WQX"
+      ],
+      "tags": [
+        "water-quality",
+        "lake-winnipeg",
+        "datastream",
+        "freshwater"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "HTTP 200 verified; title 'Lake Winnipeg DataStream'."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "col-climate-nature",
+        "added_date": "2026-12-28"
+      },
+      "collection": "canada-environment-wildlife",
+      "collection_name": "Canadian Environment, Wildfire, Hydrology & Wildlife",
+      "city": "",
+      "category_name": "Hydrology, Watersheds & Water Quality",
       "dimension": "environment-climate"
     },
     {
@@ -1435,6 +3194,137 @@
       "dimension": "environment-climate"
     },
     {
+      "id": "mackenzie-datastream",
+      "name": "Mackenzie DataStream",
+      "category": "hydrology-water-quality",
+      "jurisdiction": "CA",
+      "entry_type": [
+        "open-data-portal",
+        "web-app",
+        "dataset"
+      ],
+      "url": "https://mackenziedatastream.ca",
+      "summary": "Founding regional DataStream hub launched in partnership with the Government of the Northwest Territories providing open community, Indigenous, and scientific water-quality data across the Mackenzie River Basin.",
+      "creators": [
+        "The Gordon Foundation",
+        "Government of the Northwest Territories"
+      ],
+      "coverage": {
+        "scope": "regional-basin",
+        "area_notes": "Mackenzie River Basin (BC, AB, SK, YT, NT)."
+      },
+      "access": "free-open",
+      "status": "active",
+      "formats": [
+        "CSV",
+        "WQX"
+      ],
+      "tags": [
+        "water-quality",
+        "mackenzie",
+        "datastream",
+        "arctic"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "HTTP 200 verified; title 'Mackenzie DataStream'."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "col-climate-nature",
+        "added_date": "2026-12-28"
+      },
+      "collection": "canada-environment-wildlife",
+      "collection_name": "Canadian Environment, Wildfire, Hydrology & Wildlife",
+      "city": "",
+      "category_name": "Hydrology, Watersheds & Water Quality",
+      "dimension": "environment-climate"
+    },
+    {
+      "id": "mvlwb-land-water-board",
+      "name": "Mackenzie Valley Land and Water Board (MVLWB)",
+      "category": "environment-climate-permafrost",
+      "entry_type": [
+        "registry",
+        "platform"
+      ],
+      "url": "https://mvlwb.com/",
+      "summary": "Co-management regulatory board overseeing land use permits and water licences in the Mackenzie Valley, providing open public registry access to applications and decisions.",
+      "creators": [
+        "Mackenzie Valley Land and Water Board"
+      ],
+      "coverage": {
+        "scope": "mackenzie-great-slave"
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "water",
+        "land-use",
+        "registry",
+        "nwt"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "antigravity-agent",
+        "added_date": "2026-12-28"
+      },
+      "collection": "nwt-open-deep",
+      "collection_name": "Northwest Territories Open Geospatial & Heritage Index",
+      "jurisdiction": "NT",
+      "city": "Yellowknife",
+      "category_name": "Wildfire, Water & Climate Portals",
+      "dimension": "environment-climate"
+    },
+    {
+      "id": "mackenzie-valley-review-board",
+      "name": "Mackenzie Valley Review Board",
+      "category": "environment-climate-permafrost",
+      "entry_type": [
+        "registry",
+        "platform"
+      ],
+      "url": "https://reviewboard.ca/en",
+      "summary": "Independent co-management board conducting environmental impact assessments across the Mackenzie Valley, hosting a searchable public registry of assessment records.",
+      "creators": [
+        "Mackenzie Valley Review Board"
+      ],
+      "coverage": {
+        "scope": "mackenzie-great-slave"
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "environment",
+        "registry",
+        "mackenzie-valley",
+        "nwt"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "antigravity-agent",
+        "added_date": "2026-12-28"
+      },
+      "collection": "nwt-open-deep",
+      "collection_name": "Northwest Territories Open Geospatial & Heritage Index",
+      "jurisdiction": "NT",
+      "city": "Yellowknife",
+      "category_name": "Wildfire, Water & Climate Portals",
+      "dimension": "environment-climate"
+    },
+    {
       "id": "manitoba-flood-information",
       "name": "Manitoba Flood Information & Hydrologic Conditions",
       "category": "flood-hydrology-climate",
@@ -1467,6 +3357,93 @@
       "provenance": {
         "discovered_via": "web-search",
         "added_by": "col-prairies",
+        "added_date": "2026-12-28"
+      },
+      "collection": "manitoba-winnipeg-3d",
+      "collection_name": "Manitoba & Winnipeg 3D, Geospatial & Heritage Index",
+      "jurisdiction": "MB",
+      "city": "Winnipeg",
+      "category_name": "Red River Flood, Hydrology & Climate",
+      "dimension": "environment-climate"
+    },
+    {
+      "id": "manitoba-parks",
+      "name": "Manitoba Parks & Protected Spaces Portal",
+      "category": "flood-hydrology-climate",
+      "entry_type": [
+        "platform",
+        "archive"
+      ],
+      "url": "https://www.gov.mb.ca/sd/parks/",
+      "summary": "Official Government of Manitoba portal for provincial parks, ecological reserves, park maps, watershed conservation notices, and backcountry trail resources across the province.",
+      "creators": [
+        "Government of Manitoba",
+        "Manitoba Parks"
+      ],
+      "coverage": {
+        "scope": "manitoba-provincial",
+        "area_notes": "Province-wide Manitoba provincial park system."
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "manitoba-parks",
+        "protected-areas",
+        "conservation",
+        "maps"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "HTTP 200 verified ('Manitoba Parks | Parks and Protected Spaces')."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "enrich-west-prairies",
+        "added_date": "2026-12-28"
+      },
+      "collection": "manitoba-winnipeg-3d",
+      "collection_name": "Manitoba & Winnipeg 3D, Geospatial & Heritage Index",
+      "jurisdiction": "MB",
+      "city": "Winnipeg",
+      "category_name": "Red River Flood, Hydrology & Climate",
+      "dimension": "environment-climate"
+    },
+    {
+      "id": "red-river-floodway-water-mgmt",
+      "name": "Manitoba Water Management Plans & Flood Control",
+      "category": "flood-hydrology-climate",
+      "entry_type": [
+        "platform",
+        "document"
+      ],
+      "url": "https://www.gov.mb.ca/mti/wms/",
+      "summary": "Provincial water management and infrastructure portal documenting Red River Floodway operations, Assiniboine River diversions, flood mitigation plans, and drainage basin governance.",
+      "creators": [
+        "Government of Manitoba"
+      ],
+      "coverage": {
+        "scope": "red-river-valley",
+        "area_notes": "Red River Valley and Assiniboine flood-control basin."
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "red-river-floodway",
+        "hydrology",
+        "flood-control",
+        "manitoba"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "HTTP 200 verified ('Water Management Plans & Submissions')."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "enrich-west-prairies",
         "added_date": "2026-12-28"
       },
       "collection": "manitoba-winnipeg-3d",
@@ -1583,6 +3560,108 @@
       "dimension": "environment-climate"
     },
     {
+      "id": "msc-datamart",
+      "name": "Meteorological Service of Canada (MSC) Datamart",
+      "category": "weather-air-ice",
+      "jurisdiction": "CA",
+      "entry_type": [
+        "open-data-portal",
+        "telemetry-feed",
+        "dataset"
+      ],
+      "url": "https://dd.weather.gc.ca",
+      "related_urls": [
+        {
+          "label": "MSC Open Data Documentation",
+          "url": "https://eccc-msc.github.io/open-data/"
+        }
+      ],
+      "summary": "Raw open-access HTTPS and AMQP server distributing real-time numerical weather prediction model output, surface weather observations, radar imagery, hydrometric readings, and CMIP6 climate projections in bulk.",
+      "creators": [
+        "Environment and Climate Change Canada (Meteorological Service of Canada)"
+      ],
+      "coverage": {
+        "scope": "canada-wide"
+      },
+      "access": "free-open",
+      "status": "active",
+      "license": "Open Government Licence - Canada",
+      "formats": [
+        "GRIB2",
+        "GeoJSON",
+        "CSV",
+        "XML",
+        "NetCDF"
+      ],
+      "tags": [
+        "weather",
+        "datamart",
+        "amqp",
+        "nwp",
+        "eccc"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "HTTP 200 verified; HTTPS directory index live ('Index of /')."
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "col-climate-nature",
+        "added_date": "2026-12-28"
+      },
+      "collection": "canada-environment-wildlife",
+      "collection_name": "Canadian Environment, Wildfire, Hydrology & Wildlife",
+      "city": "",
+      "category_name": "Weather, Climate, Air Quality & Ice Services",
+      "dimension": "environment-climate"
+    },
+    {
+      "id": "migratory-bird-sanctuaries-canada",
+      "name": "Migratory Bird Sanctuaries (ECCC)",
+      "category": "protected-areas-biodiversity",
+      "jurisdiction": "CA",
+      "entry_type": [
+        "scientific-portal",
+        "registry"
+      ],
+      "url": "https://www.canada.ca/en/environment-climate-change/services/migratory-bird-sanctuaries.html",
+      "summary": "Official directory of federal Migratory Bird Sanctuaries across Canada providing habitat protection for migratory birds and supporting population monitoring under the Migratory Birds Convention Act.",
+      "creators": [
+        "Environment and Climate Change Canada (Canadian Wildlife Service)"
+      ],
+      "coverage": {
+        "scope": "canada-wide"
+      },
+      "access": "free-open",
+      "status": "active",
+      "license": "Open Government Licence - Canada",
+      "tags": [
+        "birds",
+        "sanctuaries",
+        "wildlife",
+        "protected-areas",
+        "eccc"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "HTTP 200 verified; title 'Migratory bird sanctuaries - Canada.ca'."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "col-climate-nature",
+        "added_date": "2026-12-28"
+      },
+      "collection": "canada-environment-wildlife",
+      "collection_name": "Canadian Environment, Wildfire, Hydrology & Wildlife",
+      "city": "",
+      "category_name": "Protected Areas, Wetlands & Biodiversity",
+      "dimension": "environment-climate"
+    },
+    {
       "id": "eccc-msc-geomet-api",
       "name": "MSC GeoMet OGC API (Environment and Climate Change Canada)",
       "category": "climate-hydrology",
@@ -1636,6 +3715,282 @@
       "dimension": "environment-climate"
     },
     {
+      "id": "msc-open-data-docs",
+      "name": "MSC Open Data Documentation & AniMet",
+      "category": "weather-air-ice",
+      "jurisdiction": "CA",
+      "entry_type": [
+        "document",
+        "source-code",
+        "web-app"
+      ],
+      "url": "https://eccc-msc.github.io/open-data/",
+      "repo_url": "https://github.com/ECCC-MSC/msc-animet",
+      "related_urls": [
+        {
+          "label": "ECCC-MSC GitHub Organization",
+          "url": "https://github.com/ECCC-MSC"
+        }
+      ],
+      "summary": "Official Meteorological Service of Canada developer documentation portal for MSC GeoMet, OGC APIs, and Datamart access, accompanied by the open-source MSC AniMet weather animation tool.",
+      "creators": [
+        "Environment and Climate Change Canada (Meteorological Service of Canada)"
+      ],
+      "last_updated": "2026-12-18",
+      "coverage": {
+        "scope": "canada-wide"
+      },
+      "access": "free-open",
+      "status": "active",
+      "open_source": true,
+      "key_metrics": "28 GitHub stars on msc-animet; pushed 2026-12-18",
+      "tags": [
+        "weather",
+        "open-data",
+        "documentation",
+        "geomet",
+        "eccc"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "github-api",
+        "confidence": "high",
+        "notes": "Docs HTTP 200 verified; companion repo ECCC-MSC/msc-animet verified via GitHub API (28 stars, pushed 2026-12-18)."
+      },
+      "provenance": {
+        "discovered_via": "github",
+        "added_by": "col-climate-nature",
+        "added_date": "2026-12-28"
+      },
+      "collection": "canada-environment-wildlife",
+      "collection_name": "Canadian Environment, Wildfire, Hydrology & Wildlife",
+      "city": "",
+      "category_name": "Weather, Climate, Air Quality & Ice Services",
+      "dimension": "environment-climate"
+    },
+    {
+      "id": "nahanni-national-park-reserve",
+      "name": "Nahanni National Park Reserve (Parks Canada)",
+      "category": "environment-climate-permafrost",
+      "entry_type": [
+        "platform",
+        "scientific-portal"
+      ],
+      "url": "https://parks.canada.ca/pn-np/nt/nahanni",
+      "summary": "Official Parks Canada site for Nahanni National Park Reserve, a UNESCO World Heritage Site featuring canyon rivers, karst landscapes, and northern ecosystem conservation data.",
+      "creators": [
+        "Parks Canada"
+      ],
+      "coverage": {
+        "scope": "nwt-territorial"
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "parks",
+        "unesco",
+        "nahanni",
+        "nwt"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "antigravity-agent",
+        "added_date": "2026-12-28"
+      },
+      "collection": "nwt-open-deep",
+      "collection_name": "Northwest Territories Open Geospatial & Heritage Index",
+      "jurisdiction": "NT",
+      "city": "Yellowknife",
+      "category_name": "Wildfire, Water & Climate Portals",
+      "dimension": "environment-climate"
+    },
+    {
+      "id": "national-hydro-network-nhn",
+      "name": "National Hydro Network (NHN) — GeoBase Series",
+      "category": "hydrology-water-quality",
+      "jurisdiction": "CA",
+      "entry_type": [
+        "dataset",
+        "api-tiles"
+      ],
+      "url": "https://open.canada.ca/data/en/dataset/a4b190fe-e090-4e6d-881e-b87956c07977",
+      "summary": "Foundational Natural Resources Canada geospatial dataset describing Canada's inland surface waters—lakes, reservoirs, rivers, streams, canals, islands, and obstacles—organized by watershed work units at 1:50,000 scale or better.",
+      "creators": [
+        "Natural Resources Canada (GeoBase)"
+      ],
+      "coverage": {
+        "scope": "canada-wide"
+      },
+      "access": "free-open",
+      "status": "active",
+      "license": "Open Government Licence - Canada",
+      "formats": [
+        "Shapefile",
+        "FGDB",
+        "GML",
+        "KMZ",
+        "WMS"
+      ],
+      "tags": [
+        "hydrography",
+        "nhn",
+        "watersheds",
+        "nrcan",
+        "geobase"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "HTTP 200 verified via curl.exe on open.canada.ca."
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "col-climate-nature",
+        "added_date": "2026-12-28"
+      },
+      "collection": "canada-environment-wildlife",
+      "collection_name": "Canadian Environment, Wildfire, Hydrology & Wildlife",
+      "city": "",
+      "category_name": "Hydrology, Watersheds & Water Quality",
+      "dimension": "environment-climate"
+    },
+    {
+      "id": "national-wildlife-areas-canada",
+      "name": "National Wildlife Areas (ECCC)",
+      "category": "protected-areas-biodiversity",
+      "jurisdiction": "CA",
+      "entry_type": [
+        "scientific-portal",
+        "registry"
+      ],
+      "url": "https://www.canada.ca/en/environment-climate-change/services/national-wildlife-areas.html",
+      "summary": "Environment and Climate Change Canada directory of federally protected National Wildlife Areas managed for wildlife conservation, ecological research, and public education.",
+      "creators": [
+        "Environment and Climate Change Canada (Canadian Wildlife Service)"
+      ],
+      "coverage": {
+        "scope": "canada-wide"
+      },
+      "access": "free-open",
+      "status": "active",
+      "license": "Open Government Licence - Canada",
+      "tags": [
+        "wildlife",
+        "protected-areas",
+        "cws",
+        "eccc"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "HTTP 200 verified; title 'National wildlife areas - Canada.ca'."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "col-climate-nature",
+        "added_date": "2026-12-28"
+      },
+      "collection": "canada-environment-wildlife",
+      "collection_name": "Canadian Environment, Wildfire, Hydrology & Wildlife",
+      "city": "",
+      "category_name": "Protected Areas, Wetlands & Biodiversity",
+      "dimension": "environment-climate"
+    },
+    {
+      "id": "nature-conservancy-canada",
+      "name": "Nature Conservancy of Canada (NCC) & Open Spatial Tools",
+      "category": "protected-areas-biodiversity",
+      "jurisdiction": "CA",
+      "entry_type": [
+        "platform",
+        "source-code",
+        "tool-library"
+      ],
+      "url": "https://natureconservancy.ca/",
+      "repo_url": "https://github.com/NCC-CNC",
+      "summary": "Canada's leading private land conservation charity publishing open-source spatial prioritization tools (such as Where To Work) and contributing protected-property boundaries to CPCAD.",
+      "creators": [
+        "Nature Conservancy of Canada"
+      ],
+      "coverage": {
+        "scope": "canada-wide"
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "conservation",
+        "spatial-planning",
+        "protected-areas",
+        "ncc"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "HTTP 200 verified for natureconservancy.ca and github.com/NCC-CNC."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "col-climate-nature",
+        "added_date": "2026-12-28"
+      },
+      "collection": "canada-environment-wildlife",
+      "collection_name": "Canadian Environment, Wildfire, Hydrology & Wildlife",
+      "city": "",
+      "category_name": "Protected Areas, Wetlands & Biodiversity",
+      "dimension": "environment-climate"
+    },
+    {
+      "id": "natureserve-canada",
+      "name": "NatureServe Canada",
+      "category": "protected-areas-biodiversity",
+      "jurisdiction": "CA",
+      "entry_type": [
+        "scientific-portal",
+        "platform"
+      ],
+      "url": "https://www.natureserve.org/canada",
+      "summary": "National network linking provincial and territorial Conservation Data Centres (CDCs) to supply authoritative scientific data on species, ecosystems, conservation status ranks, and the Canadian National Vegetation Classification.",
+      "creators": [
+        "NatureServe Canada"
+      ],
+      "coverage": {
+        "scope": "canada-wide"
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "biodiversity",
+        "conservation",
+        "cdc",
+        "ecosystems",
+        "natureserve"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "HTTP 200 verified via curl.exe at https://www.natureserve.org/canada (note: www.natureserve.ca timed out during checks)."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "col-climate-nature",
+        "added_date": "2026-12-28"
+      },
+      "collection": "canada-environment-wildlife",
+      "collection_name": "Canadian Environment, Wildfire, Hydrology & Wildlife",
+      "city": "",
+      "category_name": "Protected Areas, Wetlands & Biodiversity",
+      "dimension": "environment-climate"
+    },
+    {
       "id": "nl-water-resources-portal",
       "name": "Newfoundland and Labrador Water Resources Portal",
       "category": "marine-ice-environment",
@@ -1679,6 +4034,61 @@
       "dimension": "environment-climate"
     },
     {
+      "id": "npca-open-data-hub",
+      "name": "Niagara Peninsula Conservation Authority Open Data",
+      "category": "watershed-flood-models",
+      "city": "Welland",
+      "entry_type": [
+        "open-data-portal",
+        "dataset"
+      ],
+      "url": "https://npca-camaps.opendata.arcgis.com/",
+      "related_urls": [
+        {
+          "label": "NPCA Official Site",
+          "url": "https://npca.ca/"
+        }
+      ],
+      "summary": "ArcGIS Hub open data portal operated by the Niagara Peninsula Conservation Authority providing natural hazard, natural heritage, watershed boundary, and terrain layers.",
+      "creators": [
+        "Niagara Peninsula Conservation Authority"
+      ],
+      "coverage": {
+        "scope": "hamilton-niagara"
+      },
+      "access": "free-open",
+      "status": "active",
+      "formats": [
+        "GeoJSON",
+        "Shapefile",
+        "CSV",
+        "Esri REST"
+      ],
+      "tags": [
+        "npca",
+        "niagara",
+        "watershed",
+        "flood-hazard",
+        "conservation"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "Verified HTTP 200 on npca-camaps.opendata.arcgis.com and npca.ca."
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "enrich-central-on-qc",
+        "added_date": "2026-12-28"
+      },
+      "collection": "ontario-ottawa-3d",
+      "collection_name": "Ottawa-Gatineau & Regional Ontario 3D Index",
+      "jurisdiction": "ON",
+      "category_name": "Conservation Authority & Flood Hazard Mapping",
+      "dimension": "environment-climate"
+    },
+    {
       "id": "ns-coastal-hazard-map",
       "name": "Nova Scotia Coastal Hazard Map",
       "category": "elevation-coastal-hazard",
@@ -1700,6 +4110,47 @@
         "coastal-hazard",
         "flooding",
         "sea-level-rise",
+        "nova-scotia"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "antigravity-agent",
+        "added_date": "2026-12-28"
+      },
+      "collection": "nova-scotia-halifax-3d",
+      "collection_name": "Nova Scotia & Halifax 3D & Open Data Index",
+      "jurisdiction": "NS",
+      "city": "Halifax",
+      "category_name": "LiDAR, Elevation & Coastal Hazard Mapping",
+      "dimension": "environment-climate"
+    },
+    {
+      "id": "ns-well-logs-database",
+      "name": "Nova Scotia Well Logs Database",
+      "category": "elevation-coastal-hazard",
+      "entry_type": [
+        "dataset",
+        "platform"
+      ],
+      "url": "https://novascotia.ca/nse/groundwater/welldatabase.asp",
+      "summary": "Searchable provincial groundwater database maintained by Nova Scotia Environment, providing water well log records searchable by civic address, community, and county.",
+      "creators": [
+        "Government of Nova Scotia"
+      ],
+      "coverage": {
+        "scope": "nova-scotia-provincial"
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "groundwater",
+        "wells",
+        "hydrology",
         "nova-scotia"
       ],
       "last_verified": "2026-12-28",
@@ -1848,6 +4299,47 @@
       "dimension": "environment-climate"
     },
     {
+      "id": "nwt-species-at-risk",
+      "name": "NWT Species at Risk",
+      "category": "environment-climate-permafrost",
+      "entry_type": [
+        "scientific-portal",
+        "platform"
+      ],
+      "url": "https://www.nwtspeciesatrisk.ca/en",
+      "summary": "Official territorial portal documenting species assessment reports, recovery strategies, and stewardship programs for plants and wildlife at risk in the Northwest Territories.",
+      "creators": [
+        "NWT Species at Risk Committee & Conference"
+      ],
+      "coverage": {
+        "scope": "nwt-territorial"
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "biodiversity",
+        "wildlife",
+        "conservation",
+        "nwt"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "antigravity-agent",
+        "added_date": "2026-12-28"
+      },
+      "collection": "nwt-open-deep",
+      "collection_name": "Northwest Territories Open Geospatial & Heritage Index",
+      "jurisdiction": "NT",
+      "city": "Yellowknife",
+      "category_name": "Wildfire, Water & Climate Portals",
+      "dimension": "environment-climate"
+    },
+    {
       "id": "nwt-water-stewardship",
       "name": "NWT Water Stewardship Portal",
       "category": "environment-climate-permafrost",
@@ -1985,6 +4477,147 @@
       "dimension": "environment-climate"
     },
     {
+      "id": "pacific-datastream",
+      "name": "Pacific DataStream",
+      "category": "hydrology-water-quality",
+      "jurisdiction": "CA",
+      "entry_type": [
+        "open-data-portal",
+        "web-app",
+        "dataset"
+      ],
+      "url": "https://pacificdatastream.ca",
+      "summary": "Regional DataStream open water-quality hub serving freshwater monitoring datasets shared by Indigenous Nations, stewardship groups, and agencies across British Columbia and Yukon watersheds.",
+      "creators": [
+        "The Gordon Foundation",
+        "Pacific Watershed Monitoring Partners"
+      ],
+      "coverage": {
+        "scope": "regional-basin",
+        "area_notes": "British Columbia and Yukon Pacific-draining watersheds."
+      },
+      "access": "free-open",
+      "status": "active",
+      "formats": [
+        "CSV",
+        "WQX"
+      ],
+      "tags": [
+        "water-quality",
+        "pacific",
+        "datastream",
+        "bc",
+        "yukon"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "HTTP 200 verified; title 'Pacific DataStream'."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "col-climate-nature",
+        "added_date": "2026-12-28"
+      },
+      "collection": "canada-environment-wildlife",
+      "collection_name": "Canadian Environment, Wildfire, Hydrology & Wildlife",
+      "city": "",
+      "category_name": "Hydrology, Watersheds & Water Quality",
+      "dimension": "environment-climate"
+    },
+    {
+      "id": "parks-canada-open-data",
+      "name": "Parks Canada Open Data Catalogue",
+      "category": "protected-areas-biodiversity",
+      "jurisdiction": "CA",
+      "entry_type": [
+        "open-data-portal",
+        "dataset"
+      ],
+      "url": "https://search.open.canada.ca/opendata/?owner_org=pc",
+      "summary": "Official Parks Canada open-data catalogue on Open.Canada.ca publishing trail networks, campgrounds, place names, attendance statistics, and ecological monitoring datasets for national parks, historic sites, and marine conservation areas.",
+      "creators": [
+        "Parks Canada"
+      ],
+      "coverage": {
+        "scope": "canada-wide"
+      },
+      "access": "free-open",
+      "status": "active",
+      "license": "Open Government Licence - Canada",
+      "formats": [
+        "CSV",
+        "GeoJSON",
+        "Shapefile",
+        "KML",
+        "Esri REST"
+      ],
+      "tags": [
+        "parks-canada",
+        "open-data",
+        "trails",
+        "conservation"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "HTTP 200 verified via curl.exe on search.open.canada.ca."
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "col-climate-nature",
+        "added_date": "2026-12-28"
+      },
+      "collection": "canada-environment-wildlife",
+      "collection_name": "Canadian Environment, Wildfire, Hydrology & Wildlife",
+      "city": "",
+      "category_name": "Protected Areas, Wetlands & Biodiversity",
+      "dimension": "environment-climate"
+    },
+    {
+      "id": "pei-watershed-alliance",
+      "name": "PEI Watershed Alliance",
+      "category": "coastal-climate-risk",
+      "entry_type": [
+        "platform",
+        "scientific-portal"
+      ],
+      "url": "https://peiwatershedalliance.org/",
+      "summary": "Province-wide non-profit network uniting community watershed groups across Prince Edward Island to support freshwater stewardship, habitat restoration, and coastal monitoring.",
+      "creators": [
+        "PEI Watershed Alliance"
+      ],
+      "coverage": {
+        "scope": "pei-provincial"
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "watersheds",
+        "water",
+        "environment",
+        "pei"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "antigravity-agent",
+        "added_date": "2026-12-28"
+      },
+      "collection": "pei-open-deep",
+      "collection_name": "Prince Edward Island Open & Coastal Index",
+      "jurisdiction": "PE",
+      "city": "Charlottetown",
+      "category_name": "Coastal Erosion, Watersheds & Climate Risk",
+      "dimension": "environment-climate"
+    },
+    {
       "id": "pei-watersheds-2020-api",
       "name": "PEI Watersheds 2020 FeatureServer",
       "category": "coastal-climate-risk",
@@ -2070,6 +4703,47 @@
       "jurisdiction": "MB",
       "city": "Winnipeg",
       "category_name": "Red River Flood, Hydrology & Climate",
+      "dimension": "environment-climate"
+    },
+    {
+      "id": "pei-national-park",
+      "name": "Prince Edward Island National Park (Parks Canada)",
+      "category": "coastal-climate-risk",
+      "entry_type": [
+        "platform",
+        "scientific-portal"
+      ],
+      "url": "https://parks.canada.ca/pn-np/pe/pei-ipe",
+      "summary": "Official Parks Canada site for Prince Edward Island National Park along the north shore, covering coastal dune ecology, beach conditions, trail maps, and conservation.",
+      "creators": [
+        "Parks Canada"
+      ],
+      "coverage": {
+        "scope": "northumberland-strait"
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "parks",
+        "coastal",
+        "dunes",
+        "pei"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "antigravity-agent",
+        "added_date": "2026-12-28"
+      },
+      "collection": "pei-open-deep",
+      "collection_name": "Prince Edward Island Open & Coastal Index",
+      "jurisdiction": "PE",
+      "city": "Charlottetown",
+      "category_name": "Coastal Erosion, Watersheds & Climate Risk",
       "dimension": "environment-climate"
     },
     {
@@ -2170,6 +4844,49 @@
       "collection_name": "Ottawa-Gatineau & Regional Ontario 3D Index",
       "jurisdiction": "ON",
       "category_name": "Conservation Authority & Flood Hazard Mapping",
+      "dimension": "environment-climate"
+    },
+    {
+      "id": "riding-mountain-national-park",
+      "name": "Riding Mountain National Park — Parks Canada Portal",
+      "category": "flood-hydrology-climate",
+      "entry_type": [
+        "platform",
+        "archive"
+      ],
+      "url": "https://parks.canada.ca/pn-np/mb/riding",
+      "summary": "Official Parks Canada portal for Riding Mountain National Park documenting Manitoba Escarpment ecology, watershed protection, trail systems, and cultural heritage in western Manitoba.",
+      "creators": [
+        "Parks Canada"
+      ],
+      "coverage": {
+        "scope": "manitoba-provincial",
+        "area_notes": "Western Manitoba escarpment near Wasagaming."
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "manitoba",
+        "parks-canada",
+        "riding-mountain",
+        "conservation"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "HTTP 200 verified ('Riding Mountain National Park')."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "enrich-west-prairies",
+        "added_date": "2026-12-28"
+      },
+      "collection": "manitoba-winnipeg-3d",
+      "collection_name": "Manitoba & Winnipeg 3D, Geospatial & Heritage Index",
+      "jurisdiction": "MB",
+      "city": "Winnipeg",
+      "category_name": "Red River Flood, Hydrology & Climate",
       "dimension": "environment-climate"
     },
     {
@@ -2311,6 +5028,48 @@
       "dimension": "environment-climate"
     },
     {
+      "id": "sirmilik-national-park",
+      "name": "Sirmilik National Park (Parks Canada)",
+      "category": "environment-climate-permafrost",
+      "entry_type": [
+        "platform",
+        "scientific-portal"
+      ],
+      "url": "https://parks.canada.ca/pn-np/nu/sirmilik",
+      "summary": "Official Parks Canada portal for Sirmilik National Park on northern Baffin and Bylot islands in Nunavut, covering Arctic marine ecology, glaciers, and migratory seabird habitats.",
+      "creators": [
+        "Parks Canada"
+      ],
+      "coverage": {
+        "scope": "baffin-qikiqtaaluk"
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "parks",
+        "baffin-island",
+        "glaciers",
+        "wildlife",
+        "nunavut"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "antigravity-agent",
+        "added_date": "2026-12-28"
+      },
+      "collection": "nunavut-open-deep",
+      "collection_name": "Nunavut Open Geospatial, Ice & Heritage Index",
+      "jurisdiction": "NU",
+      "city": "Iqaluit",
+      "category_name": "Sea Ice, Permafrost & Climate Research",
+      "dimension": "environment-climate"
+    },
+    {
       "id": "smartatlantic-ocean-portal",
       "name": "SmartAtlantic Alliance Marine Observation Portal",
       "category": "marine-ice-environment",
@@ -2397,6 +5156,180 @@
       "jurisdiction": "NU",
       "city": "Iqaluit",
       "category_name": "Sea Ice, Permafrost & Climate Research",
+      "dimension": "environment-climate"
+    },
+    {
+      "id": "space-weather-canada",
+      "name": "Space Weather Canada (CSWFC)",
+      "category": "wildfire-hazards-space",
+      "jurisdiction": "CA",
+      "entry_type": [
+        "scientific-portal",
+        "telemetry-feed"
+      ],
+      "url": "https://www.spaceweather.gc.ca/index-en.php",
+      "summary": "Canadian Space Weather Forecast Centre portal operated by Natural Resources Canada offering real-time geomagnetic monitoring, 24-to-48-hour forecasts across polar cap, auroral, and sub-auroral zones, and infrastructure hazard alerts.",
+      "creators": [
+        "Natural Resources Canada (Canadian Space Weather Forecast Centre)"
+      ],
+      "coverage": {
+        "scope": "canada-wide"
+      },
+      "access": "free-open",
+      "status": "active",
+      "license": "Open Government Licence - Canada",
+      "tags": [
+        "space-weather",
+        "geomagnetic",
+        "aurora",
+        "nrcan"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "HTTP 200 verified; title 'Space Weather Canada'."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "col-climate-nature",
+        "added_date": "2026-12-28"
+      },
+      "collection": "canada-environment-wildlife",
+      "collection_name": "Canadian Environment, Wildfire, Hydrology & Wildlife",
+      "city": "",
+      "category_name": "Wildfire, Smoke, Seismic & Space Hazards",
+      "dimension": "environment-climate"
+    },
+    {
+      "id": "species-at-risk-public-registry",
+      "name": "Species at Risk Public Registry (SARA)",
+      "category": "protected-areas-biodiversity",
+      "jurisdiction": "CA",
+      "entry_type": [
+        "registry",
+        "legal-feed",
+        "document"
+      ],
+      "url": "https://www.canada.ca/en/environment-climate-change/services/species-risk-public-registry.html",
+      "summary": "Official Government of Canada registry under the Species at Risk Act (SARA) publishing Schedule 1 legal listings, COSEWIC status reports, recovery strategies, action plans, permits, and public consultations.",
+      "creators": [
+        "Environment and Climate Change Canada"
+      ],
+      "coverage": {
+        "scope": "canada-wide"
+      },
+      "access": "free-open",
+      "status": "active",
+      "license": "Open Government Licence - Canada",
+      "tags": [
+        "species-at-risk",
+        "sara",
+        "biodiversity",
+        "conservation",
+        "registry"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "HTTP 200 verified; title 'Species at risk public registry - Canada.ca'."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "col-climate-nature",
+        "added_date": "2026-12-28"
+      },
+      "collection": "canada-environment-wildlife",
+      "collection_name": "Canadian Environment, Wildfire, Hydrology & Wildlife",
+      "city": "",
+      "category_name": "Protected Areas, Wetlands & Biodiversity",
+      "dimension": "environment-climate"
+    },
+    {
+      "id": "slgo-ogsl",
+      "name": "St. Lawrence Global Observatory (SLGO / OGSL)",
+      "category": "hydrology-water-quality",
+      "jurisdiction": "CA",
+      "entry_type": [
+        "platform",
+        "open-data-portal",
+        "telemetry-feed"
+      ],
+      "url": "https://ogsl.ca/en/",
+      "summary": "Integrated open-data observatory providing FAIR marine, navigation, sea-ice, water-level, and biodiversity datasets across the St. Lawrence River, estuary, and Gulf ecosystem; regional node of CIOOS.",
+      "creators": [
+        "Observatoire global du Saint-Laurent (OGSL / SLGO)"
+      ],
+      "coverage": {
+        "scope": "regional-basin",
+        "area_notes": "St. Lawrence River, estuary, and Gulf of St. Lawrence."
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "st-lawrence",
+        "oceanography",
+        "marine",
+        "biodiversity",
+        "slgo"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "HTTP 200 verified; title 'SLGO – Integrated Access to Knowledge and Open Data on the St. Lawrence River'."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "col-climate-nature",
+        "added_date": "2026-12-28"
+      },
+      "collection": "canada-environment-wildlife",
+      "collection_name": "Canadian Environment, Wildfire, Hydrology & Wildlife",
+      "city": "",
+      "category_name": "Hydrology, Watersheds & Water Quality",
+      "dimension": "environment-climate"
+    },
+    {
+      "id": "stonehammer-geopark",
+      "name": "Stonehammer UNESCO Global Geopark",
+      "category": "environment-coastal-flood",
+      "entry_type": [
+        "scientific-portal",
+        "platform"
+      ],
+      "url": "https://stonehammergeopark.com/",
+      "summary": "Official guide to North America's first UNESCO Global Geopark, spanning geological and coastal heritage sites around Saint John and the Bay of Fundy in New Brunswick.",
+      "creators": [
+        "Stonehammer UNESCO Global Geopark"
+      ],
+      "coverage": {
+        "scope": "coastal-bay-of-fundy-gulf"
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "geopark",
+        "geology",
+        "bay-of-fundy",
+        "new-brunswick"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "antigravity-agent",
+        "added_date": "2026-12-28"
+      },
+      "collection": "new-brunswick-open-deep",
+      "collection_name": "New Brunswick Open & Geospatial Index",
+      "jurisdiction": "NB",
+      "city": "Fredericton",
+      "category_name": "Coastal Erosion, Climate & Flood Services",
       "dimension": "environment-climate"
     },
     {
@@ -2520,6 +5453,57 @@
       "dimension": "environment-climate"
     },
     {
+      "id": "tidyhydat-r-package",
+      "name": "tidyhydat — R Package for Water Survey of Canada Data",
+      "category": "hydrology-water-quality",
+      "jurisdiction": "CA",
+      "entry_type": [
+        "source-code",
+        "tool-library"
+      ],
+      "url": "https://github.com/ropensci/tidyhydat",
+      "summary": "rOpenSci R package providing clean functions to download, query, and tidy real-time and historical Canadian hydrometric data directly from the Water Survey of Canada HYDAT database.",
+      "creators": [
+        "rOpenSci",
+        "Sam Albers"
+      ],
+      "last_updated": "2026-12-07",
+      "coverage": {
+        "scope": "canada-wide"
+      },
+      "access": "free-open",
+      "status": "active",
+      "license": "Apache-2.0",
+      "open_source": true,
+      "tech_stack": [
+        "R",
+        "SQLite"
+      ],
+      "key_metrics": "74 GitHub stars; pushed 2026-12-07",
+      "tags": [
+        "hydrology",
+        "hydat",
+        "r-package",
+        "ropensci"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "github-api",
+        "confidence": "high",
+        "notes": "Verified via GitHub API (archived=false, license=Apache-2.0, stars=74, pushed_at=2026-12-07)."
+      },
+      "provenance": {
+        "discovered_via": "github",
+        "added_by": "col-climate-nature",
+        "added_date": "2026-12-28"
+      },
+      "collection": "canada-environment-wildlife",
+      "collection_name": "Canadian Environment, Wildfire, Hydrology & Wildlife",
+      "city": "",
+      "category_name": "Hydrology, Watersheds & Water Quality",
+      "dimension": "environment-climate"
+    },
+    {
       "id": "toronto-bike-pulse",
       "name": "Toronto Bike Pulse",
       "category": "simulations",
@@ -2562,6 +5546,53 @@
         "mobility",
         "time-series"
       ],
+      "collection": "toronto-3d",
+      "collection_name": "Toronto 3D Index",
+      "jurisdiction": "ON",
+      "city": "Toronto",
+      "category_name": "Simulations & Analytical Models",
+      "dimension": "environment-climate"
+    },
+    {
+      "id": "toronto-forest-land-cover",
+      "name": "Toronto Forest and Land Cover (Tree Canopy)",
+      "category": "simulations",
+      "entry_type": [
+        "dataset"
+      ],
+      "url": "https://open.toronto.ca/dataset/forest-and-land-cover/",
+      "summary": "High-resolution municipal land-cover and urban tree canopy dataset supporting shade, urban heat island, stormwater, and ecological modeling across the City of Toronto.",
+      "creators": [
+        "City of Toronto — Urban Forestry"
+      ],
+      "coverage": {
+        "scope": "city-of-toronto"
+      },
+      "access": "free-open",
+      "status": "active",
+      "formats": [
+        "GeoTIFF",
+        "Shapefile",
+        "GeoJSON"
+      ],
+      "tags": [
+        "tree-canopy",
+        "land-cover",
+        "urban-heat",
+        "climate",
+        "toronto"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "Verified HTTP 200 on open.toronto.ca/dataset/forest-and-land-cover/."
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "enrich-central-on-qc",
+        "added_date": "2026-12-28"
+      },
       "collection": "toronto-3d",
       "collection_name": "Toronto 3D Index",
       "jurisdiction": "ON",
@@ -2826,6 +5857,149 @@
       "dimension": "environment-climate"
     },
     {
+      "id": "wakamow-valley-moose-jaw",
+      "name": "Wakamow Valley Authority",
+      "category": "hydrology-flood-soils",
+      "city": "Moose Jaw",
+      "entry_type": [
+        "platform"
+      ],
+      "url": "https://wakamow.ca/",
+      "summary": "Urban river valley park authority managing Moose Jaw River riparian habitats, trail maps, restored prairie ecosystems, and flood-prone parkland along the valley corridor.",
+      "creators": [
+        "Wakamow Valley Authority"
+      ],
+      "coverage": {
+        "scope": "saskatchewan-provincial",
+        "area_notes": "Moose Jaw River valley in Moose Jaw, SK."
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "moose-jaw",
+        "river-valley",
+        "parks",
+        "hydrology"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "HTTP 200 verified at wakamow.ca."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "enrich-west-prairies",
+        "added_date": "2026-12-28"
+      },
+      "collection": "saskatchewan-open-deep",
+      "collection_name": "Saskatchewan Open Geospatial & Heritage Index",
+      "jurisdiction": "SK",
+      "category_name": "Hydrology, Flood Mapping & Agricultural Soils",
+      "dimension": "environment-climate"
+    },
+    {
+      "id": "wapusk-national-park",
+      "name": "Wapusk National Park — Parks Canada Portal",
+      "category": "flood-hydrology-climate",
+      "city": "Churchill",
+      "entry_type": [
+        "platform",
+        "archive"
+      ],
+      "url": "https://parks.canada.ca/pn-np/mb/wapusk",
+      "summary": "Official Parks Canada portal for Wapusk National Park east of Churchill covering subarctic wetland ecosystems, polar bear maternity denning areas, and Hudson Bay coastal conservation.",
+      "creators": [
+        "Parks Canada"
+      ],
+      "coverage": {
+        "scope": "manitoba-provincial",
+        "area_notes": "Northeastern Manitoba along Hudson Bay."
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "churchill",
+        "wapusk",
+        "parks-canada",
+        "arctic",
+        "conservation"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "HTTP 200 verified ('Wapusk National Park')."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "enrich-west-prairies",
+        "added_date": "2026-12-28"
+      },
+      "collection": "manitoba-winnipeg-3d",
+      "collection_name": "Manitoba & Winnipeg 3D, Geospatial & Heritage Index",
+      "jurisdiction": "MB",
+      "category_name": "Red River Flood, Hydrology & Climate",
+      "dimension": "environment-climate"
+    },
+    {
+      "id": "water-survey-canada-hydrometric",
+      "name": "Water Survey of Canada Hydrometric Data (WaterOffice)",
+      "category": "hydrology-water-quality",
+      "jurisdiction": "CA",
+      "entry_type": [
+        "open-data-portal",
+        "telemetry-feed",
+        "dataset"
+      ],
+      "url": "https://wateroffice.ec.gc.ca",
+      "related_urls": [
+        {
+          "label": "National Hydrological Service",
+          "url": "https://www.canada.ca/en/environment-climate-change/services/water-overview/quantity/national-hydrological-service.html"
+        }
+      ],
+      "summary": "National portal for real-time water level and discharge telemetry from over 2,100 active stations plus finalized historical HYDAT records spanning Canadian rivers, streams, and lakes.",
+      "creators": [
+        "Environment and Climate Change Canada (National Hydrological Service)"
+      ],
+      "coverage": {
+        "scope": "canada-wide"
+      },
+      "access": "free-open",
+      "status": "active",
+      "license": "Open Government Licence - Canada",
+      "formats": [
+        "CSV",
+        "SQLite (HYDAT)",
+        "GeoJSON"
+      ],
+      "key_metrics": "2,100+ active real-time hydrometric stations",
+      "tags": [
+        "hydrology",
+        "hydrometric",
+        "hydat",
+        "streamflow",
+        "water-levels"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "HTTP 200 verified; title 'Water Level and Flow - Environment Canada'."
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "col-climate-nature",
+        "added_date": "2026-12-28"
+      },
+      "collection": "canada-environment-wildlife",
+      "collection_name": "Canadian Environment, Wildfire, Hydrology & Wildlife",
+      "city": "",
+      "category_name": "Hydrology, Watersheds & Water Quality",
+      "dimension": "environment-climate"
+    },
+    {
       "id": "wcs-yukon-spatial-data-tool",
       "name": "WCS Canada Yukon Spatial Data Tool",
       "category": "environment-climate-permafrost",
@@ -2914,6 +6088,47 @@
       "jurisdiction": "MB",
       "city": "Winnipeg",
       "category_name": "Red River Flood, Hydrology & Climate",
+      "dimension": "environment-climate"
+    },
+    {
+      "id": "wood-buffalo-national-park",
+      "name": "Wood Buffalo National Park (Parks Canada)",
+      "category": "environment-climate-permafrost",
+      "entry_type": [
+        "platform",
+        "scientific-portal"
+      ],
+      "url": "https://parks.canada.ca/pn-np/nt/woodbuffalo",
+      "summary": "Official Parks Canada site for Canada's largest national park spanning southern NWT and northern Alberta, home to the Peace-Athabasca Delta and a UNESCO World Heritage Site.",
+      "creators": [
+        "Parks Canada"
+      ],
+      "coverage": {
+        "scope": "nwt-territorial"
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "parks",
+        "unesco",
+        "wetlands",
+        "nwt"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "antigravity-agent",
+        "added_date": "2026-12-28"
+      },
+      "collection": "nwt-open-deep",
+      "collection_name": "Northwest Territories Open Geospatial & Heritage Index",
+      "jurisdiction": "NT",
+      "city": "Yellowknife",
+      "category_name": "Wildfire, Water & Climate Portals",
       "dimension": "environment-climate"
     },
     {

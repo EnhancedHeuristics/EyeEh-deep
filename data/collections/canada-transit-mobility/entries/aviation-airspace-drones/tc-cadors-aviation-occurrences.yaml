@@ -1,0 +1,35 @@
+id: "tc-cadors-aviation-occurrences"
+name: "Transport Canada CADORS Aviation Occurrence Reports"
+category: "aviation-airspace-drones"
+jurisdiction: "CA"
+entry_type:
+  - "dataset"
+  - "registry"
+url: "https://open.canada.ca/data/en/dataset/a348c1d1-2392-4595-b5e2-c6a244a7e87f"
+summary: "Civil Aviation Daily Occurrence Report System (CADORS) open dataset published by Transport Canada documenting daily reported civil aviation incidents and safety occurrences across Canadian airspace."
+creators:
+  - "Transport Canada"
+last_updated: "2026-05-21"
+coverage:
+  scope: "canada-wide"
+access: "free-open"
+status: "active"
+license: "Open Government Licence - Canada"
+formats:
+  - "CSV"
+  - "Open Data"
+tags:
+  - "aviation"
+  - "safety"
+  - "cadors"
+  - "transport-canada"
+  - "open-data"
+last_verified: "2026-12-28"
+verification:
+  method: "fetched-page"
+  confidence: "high"
+  notes: "Verified via Open Government CKAN API and direct HTTP 200 check."
+provenance:
+  discovered_via: "open-data-portal"
+  added_by: "col-transit"
+  added_date: "2026-12-28"

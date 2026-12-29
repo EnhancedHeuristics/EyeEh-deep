@@ -1,0 +1,31 @@
+id: atlanticoer-open-education
+name: AtlanticOER / REL Atlantique
+category: oer-open-textbooks
+jurisdiction: CA
+entry_type:
+  - open-textbook
+  - platform
+url: https://atlanticoer-relatlantique.ca/
+summary: Bilingual regional open educational resources service for Atlantic Canada (NB, NS, PE, NL), supported by CAAL-CBPA to foster creation, adaptation, and discovery of open textbooks.
+creators:
+  - Council of Atlantic Academic Libraries (CAAL-CBPA)
+coverage:
+  scope: regional-academic
+  area_notes: Serves post-secondary institutions in NB, NS, PE, and NL.
+access: free-open
+status: active
+tags:
+  - oer
+  - open-textbooks
+  - atlantic-canada
+  - bilingual
+  - caal-cbpa
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+  notes: Verified HTTP 200 via direct urllib GET check.
+provenance:
+  discovered_via: web-search
+  added_by: col-education-oer
+  added_date: '2026-12-28'

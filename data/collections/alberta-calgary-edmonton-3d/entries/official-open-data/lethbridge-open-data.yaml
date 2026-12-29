@@ -1,0 +1,38 @@
+id: lethbridge-open-data
+name: City of Lethbridge Open Data Catalogue
+category: official-open-data
+city: Lethbridge
+entry_type:
+  - open-data-portal
+  - dataset
+url: https://opendata.lethbridge.ca/
+summary: Official ArcGIS Hub open data catalogue for Lethbridge, Alberta offering geospatial datasets across aerial imagery, property assessment, parks, transit, and civic infrastructure.
+creators:
+  - City of Lethbridge
+coverage:
+  scope: alberta-provincial
+  area_notes: City of Lethbridge in southern Alberta.
+access: free-open
+status: active
+tech_stack:
+  - ArcGIS Hub
+formats:
+  - CSV
+  - GeoJSON
+  - KML
+  - Shapefile
+tags:
+  - lethbridge
+  - alberta
+  - open-data
+  - arcgis-hub
+  - gis
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+  notes: HTTP 200 verified via curl HEAD at opendata.lethbridge.ca (67 KB ArcGIS Hub page).
+provenance:
+  discovered_via: open-data-portal
+  added_by: enrich-west-prairies
+  added_date: '2026-12-28'

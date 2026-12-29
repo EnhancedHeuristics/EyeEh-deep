@@ -1,0 +1,35 @@
+id: "cer-energy-futures"
+name: "CER Canada's Energy Future"
+category: "energy-natural-resources"
+jurisdiction: "CA"
+entry_type:
+  - "dataset"
+  - "document"
+  - "web-app"
+url: "https://www.cer-rec.gc.ca/en/data-analysis/canada-energy-future/index.html"
+summary: "Long-term energy supply, demand, and emissions projection series published by the Canada Energy Regulator exploring baseline and net-zero scenarios across Canadian provinces and territories to 2050."
+creators:
+  - "Canada Energy Regulator"
+coverage:
+  scope: "canada-wide"
+access: "free-open"
+status: "active"
+license: "Open Government Licence - Canada"
+formats:
+  - "HTML"
+  - "CSV"
+  - "PDF"
+tags:
+  - "energy"
+  - "cer"
+  - "forecast"
+  - "net-zero"
+  - "scenarios"
+last_verified: "2026-12-28"
+verification:
+  method: "fetched-page"
+  confidence: "high"
+provenance:
+  discovered_via: "open-data-portal"
+  added_by: "col-economy-housing"
+  added_date: "2026-12-28"

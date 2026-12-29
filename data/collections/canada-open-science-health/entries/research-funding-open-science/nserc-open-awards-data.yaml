@@ -1,0 +1,32 @@
+id: "nserc-open-awards-data"
+name: "NSERC Awards Data (Open Government Portal)"
+category: "research-funding-open-science"
+entry_type:
+  - "dataset"
+  - "funding-program"
+url: "https://open.canada.ca/data/en/dataset/c1b0f627-8c29-427c-ab73-33968ad9176e"
+summary: "Downloadable multi-year open dataset of grants, scholarships, and fellowships awarded by NSERC across Canadian universities, colleges, and research institutions."
+creators:
+  - "NSERC (Canada)"
+coverage:
+  scope: "canada-wide"
+access: "free-open"
+status: "active"
+license: "Open Government Licence - Canada"
+formats:
+  - "CSV"
+  - "HTML"
+tags:
+  - "nserc"
+  - "awards"
+  - "grants"
+  - "open-data"
+  - "canada"
+last_verified: "2026-12-28"
+verification:
+  method: "fetched-page"
+  confidence: "high"
+provenance:
+  discovered_via: "open-data-portal"
+  added_by: "col-science-health"
+  added_date: "2026-12-28"

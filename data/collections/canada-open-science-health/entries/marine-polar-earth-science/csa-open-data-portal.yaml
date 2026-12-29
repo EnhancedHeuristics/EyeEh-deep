@@ -1,0 +1,35 @@
+id: "csa-open-data-portal"
+name: "Canadian Space Agency Open Data Portal"
+category: "marine-polar-earth-science"
+entry_type:
+  - "open-data-portal"
+  - "scientific-portal"
+  - "dataset"
+url: "https://www.asc-csa.gc.ca/eng/open-data/"
+summary: "Official Canadian Space Agency portal publishing open Earth-observation, space-weather, atmospheric, astronomy, and satellite mission datasets alongside open-government documentation."
+creators:
+  - "Canadian Space Agency"
+coverage:
+  scope: "canada-wide"
+access: "free-open"
+status: "active"
+license: "Open Government Licence - Canada"
+formats:
+  - "HTML"
+  - "CSV"
+  - "GeoTIFF"
+  - "FITS"
+tags:
+  - "space"
+  - "earth-observation"
+  - "satellites"
+  - "csa"
+  - "canada"
+last_verified: "2026-12-28"
+verification:
+  method: "fetched-page"
+  confidence: "high"
+provenance:
+  discovered_via: "open-data-portal"
+  added_by: "col-science-health"
+  added_date: "2026-12-28"

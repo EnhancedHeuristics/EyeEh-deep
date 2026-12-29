@@ -4,14 +4,14 @@
   "repository": "https://github.com/TitanHold/EyeEh-deep",
   "geo_policy": "CA_only",
   "counts": {
-    "collections": 19,
-    "categories": 120,
-    "entries": 585,
-    "free_open": 531,
-    "open_source": 87,
-    "high_confidence": 560,
+    "collections": 27,
+    "categories": 156,
+    "entries": 1116,
+    "free_open": 1042,
+    "open_source": 142,
+    "high_confidence": 1066,
     "active_jurisdictions": 14,
-    "active_dimensions": 9
+    "active_dimensions": 12
   },
   "last_verified": "2026-12-29",
   "collections": [
@@ -27,6 +27,28 @@
       "api_url": "https://deep.eyeeh.ca/v1/collections/canada-open-deep.json"
     },
     {
+      "id": "canada-open-education",
+      "name": "Canada Open Education, Publishing & Repositories",
+      "name_fr": "Éducation ouverte, édition savante et dépôts canadiens",
+      "summary": "Curated index of Canadian open educational resources (OER), open textbook networks, scholarly open-access publishing platforms, library consortia, university presses, and institutional research repositories across provinces.",
+      "jurisdiction": "CA",
+      "city": "",
+      "entry_count": 49,
+      "category_count": 3,
+      "api_url": "https://deep.eyeeh.ca/v1/collections/canada-open-education.json"
+    },
+    {
+      "id": "canada-civic-tech-oss",
+      "name": "Canadian Civic Tech, Open Government Tooling & Public Cybersecurity",
+      "name_fr": "Technologies civiques, outils de gouvernement ouvert et cybersécurité publique au Canada",
+      "summary": "Verified directory of Canadian civic-tech communities, parliamentary transparency platforms, federal and provincial open design systems, open-government source-code repositories, statistical libraries, and public-interest cybersecurity resources.",
+      "jurisdiction": "CA",
+      "city": "",
+      "entry_count": 45,
+      "category_count": 4,
+      "api_url": "https://deep.eyeeh.ca/v1/collections/canada-civic-tech-oss.json"
+    },
+    {
       "id": "canada-legal-registries",
       "name": "Canadian Corporate Registries, Regulators & Legal Intelligence",
       "name_fr": "Registres corporatifs, régulateurs et veille juridique du Canada",
@@ -36,6 +58,17 @@
       "entry_count": 68,
       "category_count": 3,
       "api_url": "https://deep.eyeeh.ca/v1/collections/canada-legal-registries.json"
+    },
+    {
+      "id": "canada-culture-archives",
+      "name": "Canadian Culture, Museums, Libraries & Open Media",
+      "name_fr": "Culture canadienne, musées, bibliothèques et médias ouverts",
+      "summary": "Curated index of Canadian cultural encyclopedias, biographical dictionaries, national and provincial museum collections, public digital libraries, archival portals, broadcast and film archives, open media repositories, and arts open data.",
+      "jurisdiction": "CA",
+      "city": "",
+      "entry_count": 51,
+      "category_count": 6,
+      "api_url": "https://deep.eyeeh.ca/v1/collections/canada-culture-archives.json"
     },
     {
       "id": "canada-digital-infrastructure",
@@ -49,6 +82,28 @@
       "api_url": "https://deep.eyeeh.ca/v1/collections/canada-digital-infrastructure.json"
     },
     {
+      "id": "canada-economy-housing",
+      "name": "Canadian Economy, Housing, Energy & Trade Open Data",
+      "name_fr": "Données ouvertes sur l'économie, le logement, l'énergie et le commerce au Canada",
+      "summary": "Official Canadian open-data portals, statistical hubs, research repositories, and public registries covering housing markets, macroeconomics, banking, securities, energy, agriculture, labour, trade, procurement, intellectual property, and fiscal oversight.",
+      "jurisdiction": "CA",
+      "city": "",
+      "entry_count": 43,
+      "category_count": 5,
+      "api_url": "https://deep.eyeeh.ca/v1/collections/canada-economy-housing.json"
+    },
+    {
+      "id": "canada-environment-wildlife",
+      "name": "Canadian Environment, Wildfire, Hydrology & Wildlife",
+      "name_fr": "Environnement, feux de forêt, hydrologie et faune au Canada",
+      "summary": "Authoritative Canadian portals, telemetry feeds, open datasets, and community science platforms covering wildfire, smoke, drought, weather, air quality, seismic activity, space weather, ice, hydrology, watersheds, water quality, protected areas, wetlands, and biodiversity.",
+      "jurisdiction": "CA",
+      "city": "",
+      "entry_count": 41,
+      "category_count": 4,
+      "api_url": "https://deep.eyeeh.ca/v1/collections/canada-environment-wildlife.json"
+    },
+    {
       "id": "canada-govdata-portals",
       "name": "Canadian Open Government Data Portals & Flagship Datasets",
       "name_fr": "Portails de données ouvertes gouvernementales du Canada",
@@ -58,6 +113,17 @@
       "entry_count": 18,
       "category_count": 5,
       "api_url": "https://deep.eyeeh.ca/v1/collections/canada-govdata-portals.json"
+    },
+    {
+      "id": "canada-open-science-health",
+      "name": "Canadian Open Science, Health, Marine & Agricultural Data",
+      "name_fr": "Science ouverte, santé publique, recherche marine et agriculture au Canada",
+      "summary": "Authoritative Canadian open science portals, public health surveillance and biomedical cohorts, marine and polar observatories, national research laboratories and computing platforms, research funding datasets, biodiversity networks, forestry inventories, and agricultural open data.",
+      "jurisdiction": "CA",
+      "city": "",
+      "entry_count": 54,
+      "category_count": 5,
+      "api_url": "https://deep.eyeeh.ca/v1/collections/canada-open-science-health.json"
     },
     {
       "id": "canada-public-funding",
@@ -71,13 +137,35 @@
       "api_url": "https://deep.eyeeh.ca/v1/collections/canada-public-funding.json"
     },
     {
+      "id": "canada-transit-mobility",
+      "name": "Canadian Transit, Aviation, Marine, Rail & 511 Mobility",
+      "name_fr": "Transport collectif, aviation, maritime, ferroviaire et 511 au Canada",
+      "summary": "Curated directory of Canadian open public-transit GTFS catalogs, intercity rail feeds, aviation and drone airspace tools, marine navigation portals, federal safety datasets, all provincial 511 road services, and active mobility networks.",
+      "jurisdiction": "CA",
+      "city": "",
+      "entry_count": 41,
+      "category_count": 4,
+      "api_url": "https://deep.eyeeh.ca/v1/collections/canada-transit-mobility.json"
+    },
+    {
+      "id": "canada-indigenous-languages",
+      "name": "Indigenous Knowledge, Languages, Treaties & Archives",
+      "name_fr": "Savoirs autochtones, langues, traités et archives",
+      "summary": "Respectful, link-only index of community-stewarded Indigenous language portals, online dictionaries, linguistic atlases, treaty and territory maps, Truth and Reconciliation archives, virtual museums, and data sovereignty frameworks across Canada. Guided by attribution and OCAP principles; content is never scraped or mirrored.",
+      "jurisdiction": "CA",
+      "city": "",
+      "entry_count": 51,
+      "category_count": 5,
+      "api_url": "https://deep.eyeeh.ca/v1/collections/canada-indigenous-languages.json"
+    },
+    {
       "id": "alberta-calgary-edmonton-3d",
       "name": "Alberta, Calgary & Edmonton 3D Index",
       "name_fr": "Index 3D de l'Alberta, Calgary et Edmonton",
       "summary": "Curated, schema-validated index of 3D building models, LiDAR datasets, Plus 15 skywalk layers, geological and paleontological 3D assets, flood hazard maps, printable miniatures, and virtual worlds across Calgary, Edmonton, Banff, Dinosaur Provincial Park, and Alberta.",
       "jurisdiction": "AB",
       "city": "Calgary",
-      "entry_count": 32,
+      "entry_count": 44,
       "category_count": 10,
       "api_url": "https://deep.eyeeh.ca/v1/collections/alberta-calgary-edmonton-3d.json"
     },
@@ -88,7 +176,7 @@
       "summary": "Curated, schema-validated index of 3D models, LiDAR point clouds, digital twins, transit datasets, hazard simulations, heritage reconstructions, printable miniatures, and virtual worlds across Vancouver, Metro Vancouver, Victoria, Kelowna, and British Columbia.",
       "jurisdiction": "BC",
       "city": "Vancouver",
-      "entry_count": 28,
+      "entry_count": 42,
       "category_count": 10,
       "api_url": "https://deep.eyeeh.ca/v1/collections/bc-vancouver-3d.json"
     },
@@ -99,7 +187,7 @@
       "summary": "Curated, schema-validated index of Winnipeg 3D building heights, LiDAR point clouds, aerial photogrammetry, transit GTFS/APIs, walkways, Data MB, Brandon open government, Red River flood monitoring, Manitoba heritage archives, and civic media.",
       "jurisdiction": "MB",
       "city": "Winnipeg",
-      "entry_count": 25,
+      "entry_count": 37,
       "category_count": 6,
       "api_url": "https://deep.eyeeh.ca/v1/collections/manitoba-winnipeg-3d.json"
     },
@@ -110,7 +198,7 @@
       "summary": "Curated index of GeoNB spatial data, airborne LiDAR downloads, municipal open data portals for Fredericton, Moncton, and Saint John, flood and coastal erosion services, transit hubs, heritage archives, and academic geomatics resources in New Brunswick.",
       "jurisdiction": "NB",
       "city": "Fredericton",
-      "entry_count": 18,
+      "entry_count": 26,
       "category_count": 6,
       "api_url": "https://deep.eyeeh.ca/v1/collections/new-brunswick-open-deep.json"
     },
@@ -121,7 +209,7 @@
       "summary": "Curated index of Open Data Newfoundland and Labrador, the GeoScience Atlas, Water Resources Portal, St. John's and Corner Brook municipal GIS maps, SmartAtlantic marine observing, Iceberg Finder, Memorial University digital archives, Heritage NL registers, and The Rooms.",
       "jurisdiction": "NL",
       "city": "St. John's",
-      "entry_count": 18,
+      "entry_count": 26,
       "category_count": 5,
       "api_url": "https://deep.eyeeh.ca/v1/collections/newfoundland-labrador-open-deep.json"
     },
@@ -132,7 +220,7 @@
       "summary": "Curated index of Nova Scotia Open Data, GeoNOVA elevation and LiDAR explorers, coastal hazard maps, Halifax Regional Municipality open data and transit tools, Dalhousie and NSCC COGS ocean/geomatics portals, and provincial heritage archives.",
       "jurisdiction": "NS",
       "city": "Halifax",
-      "entry_count": 20,
+      "entry_count": 28,
       "category_count": 6,
       "api_url": "https://deep.eyeeh.ca/v1/collections/nova-scotia-halifax-3d.json"
     },
@@ -143,7 +231,7 @@
       "summary": "Curated, schema-validated index of the NWT Centre for Geomatics, GNWT Open Data and ATLAS map viewer, NWT Geological Survey, Yellowknife open data and transit, wildfire and water stewardship portals, AuroraMAX, and Prince of Wales Northern Heritage Centre archives.",
       "jurisdiction": "NT",
       "city": "Yellowknife",
-      "entry_count": 14,
+      "entry_count": 22,
       "category_count": 6,
       "api_url": "https://deep.eyeeh.ca/v1/collections/nwt-open-deep.json"
     },
@@ -154,7 +242,7 @@
       "summary": "Curated, schema-validated index of Government of Nunavut Community Services planning and GIS data, Nunavut Planning Commission, CNGO geoscience, CIRNAC Nunavut Map Viewer, Inuit Siku Atlas, SIKU app, SmartICE, Inuit Place Names Atlas, Arctic Corridors, and Nunavut research repositories.",
       "jurisdiction": "NU",
       "city": "Iqaluit",
-      "entry_count": 16,
+      "entry_count": 24,
       "category_count": 6,
       "api_url": "https://deep.eyeeh.ca/v1/collections/nunavut-open-deep.json"
     },
@@ -165,7 +253,7 @@
       "summary": "Curated index of 3D building datasets, LiDAR-derived layers, digital twins, orthophotography indices, transit feeds, heritage districts, watershed flood portals, and interactive 3D experiences across Ottawa-Gatineau and regional Ontario outside Toronto.",
       "jurisdiction": "ON",
       "city": "Ottawa",
-      "entry_count": 20,
+      "entry_count": 38,
       "category_count": 7,
       "api_url": "https://deep.eyeeh.ca/v1/collections/ontario-ottawa-3d.json"
     },
@@ -176,7 +264,7 @@
       "summary": "Curated, schema-validated index of 3D models, interactive maps, digital twins, simulations, point clouds, underground networks, virtual worlds, and physical scale models of Toronto, Ontario, Canada.",
       "jurisdiction": "ON",
       "city": "Toronto",
-      "entry_count": 84,
+      "entry_count": 98,
       "category_count": 11,
       "api_url": "https://deep.eyeeh.ca/v1/collections/toronto-3d.json"
     },
@@ -187,7 +275,7 @@
       "summary": "Curated index of Prince Edward Island Open Data, provincial ArcGIS REST services, CHRIS climate hazard and flood risk mapping, UPEI climate adaptation programs, Charlottetown GIS and T3 Transit, Confederation Bridge, historical maps, and open-source PEI tools.",
       "jurisdiction": "PE",
       "city": "Charlottetown",
-      "entry_count": 14,
+      "entry_count": 22,
       "category_count": 5,
       "api_url": "https://deep.eyeeh.ca/v1/collections/pei-open-deep.json"
     },
@@ -198,7 +286,7 @@
       "summary": "Curated, bilingual, schema-validated index of 3D city models, LiDAR elevation datasets, digital twins, urban climate simulations, transit feeds, heritage archives, and virtual worlds across Montréal and Québec, Canada.",
       "jurisdiction": "QC",
       "city": "Montréal",
-      "entry_count": 41,
+      "entry_count": 59,
       "category_count": 10,
       "api_url": "https://deep.eyeeh.ca/v1/collections/quebec-montreal-3d.json"
     },
@@ -209,7 +297,7 @@
       "summary": "Curated, schema-validated index of Saskatchewan open geospatial portals, Regina and Saskatoon GIS/LiDAR/GTFS layers, hydrology and flood mapping, agricultural soils, university research labs, and provincial heritage archives.",
       "jurisdiction": "SK",
       "city": "Regina",
-      "entry_count": 22,
+      "entry_count": 34,
       "category_count": 5,
       "api_url": "https://deep.eyeeh.ca/v1/collections/saskatchewan-open-deep.json"
     },
@@ -220,7 +308,7 @@
       "summary": "Curated, schema-validated index of GeoYukon spatial data, LiDAR and elevation repositories, Whitehorse open data and transit, Yukon Geological Survey portals, permafrost, wildfire, hydrology, glacier research, and heritage archives for Yukon, Canada.",
       "jurisdiction": "YT",
       "city": "Whitehorse",
-      "entry_count": 16,
+      "entry_count": 24,
       "category_count": 5,
       "api_url": "https://deep.eyeeh.ca/v1/collections/yukon-open-deep.json"
     }
@@ -233,7 +321,7 @@
       "name_fr": "Modèles 3D, jumeaux numériques et médias spatiaux",
       "description_en": "Interactive 3D web viewers, real-time digital twins, printable city models, architectural assets, and commercial spatial platforms.",
       "description_fr": "Visionneuses web 3D interactives, jumeaux numériques en temps réel, modèles imprimables en 3D, actifs architecturaux et plateformes spatiales.",
-      "entry_count": 76,
+      "entry_count": 91,
       "api_url": "https://deep.eyeeh.ca/v1/dimensions/3d-spatial.json"
     },
     {
@@ -243,7 +331,7 @@
       "name_fr": "Géospatial, LiDAR et cartographie",
       "description_en": "Authoritative municipal, provincial, and federal open geospatial layers, LiDAR elevation models, point clouds, photogrammetry, and Gaussian splats.",
       "description_fr": "Couches géospatiales ouvertes officielles, modèles d'élévation LiDAR, nuages de points, photogrammétrie et éclaboussures gaussiennes.",
-      "entry_count": 128,
+      "entry_count": 188,
       "api_url": "https://deep.eyeeh.ca/v1/dimensions/geospatial-maps.json"
     },
     {
@@ -253,7 +341,7 @@
       "name_fr": "Transport collectif, infrastructures et civique",
       "description_en": "Underground networks, PATH and indoor station models, GTFS/transit visualizations, corridor planning, and open civic-tech tools.",
       "description_fr": "Réseaux souterrains, modèles PATH et gares intérieures, visualisations GTFS, planification de corridors et outils civiques ouverts.",
-      "entry_count": 46,
+      "entry_count": 108,
       "api_url": "https://deep.eyeeh.ca/v1/dimensions/civic-transit.json"
     },
     {
@@ -263,7 +351,7 @@
       "name_fr": "Reconstitutions historiques et archives ouvertes",
       "description_en": "Multi-decade urban evolution timelines, lost-landmark reconstructions, archival imagery, and temporal change analyses.",
       "description_fr": "Chronologies d'évolution urbaine multi-décennales, reconstitutions de sites disparus, archives visuelles et analyses temporelles.",
-      "entry_count": 46,
+      "entry_count": 86,
       "api_url": "https://deep.eyeeh.ca/v1/dimensions/heritage-archives.json"
     },
     {
@@ -273,7 +361,7 @@
       "name_fr": "Environnement, hydrologie et climat",
       "description_en": "Floodplain, solar, shadow, wind, thermal, mobility, and urban-systems analytical simulations grounded in Canadian data.",
       "description_fr": "Simulations analytiques de zones inondables, d'ensoleillement, d'ombre, de vent, de chaleur, de mobilité et de systèmes urbains.",
-      "entry_count": 65,
+      "entry_count": 135,
       "api_url": "https://deep.eyeeh.ca/v1/dimensions/environment-climate.json"
     },
     {
@@ -283,7 +371,7 @@
       "name_fr": "Médias ouverts, mondes virtuels et communauté",
       "description_en": "Scale Minecraft builds, city-builder maps, flight-sim scenery, indie virtual worlds, and publicly viewable physical scale models.",
       "description_fr": "Reconstructions Minecraft à l'échelle, cartes de simulateurs urbains et de vol, mondes virtuels indépendants et maquettes physiques.",
-      "entry_count": 38,
+      "entry_count": 49,
       "api_url": "https://deep.eyeeh.ca/v1/dimensions/culture-community.json"
     },
     {
@@ -293,7 +381,7 @@
       "name_fr": "Données ouvertes gouvernementales, statistiques et législation",
       "description_en": "Official Canadian federal, provincial, territorial, and municipal open-data portals, APIs, economic indicators, parliamentary bills, consolidated laws, recalls, and immigration datasets.",
       "description_fr": "Portails officiels canadiens de données ouvertes fédéraux, provinciaux, territoriaux et municipaux, API, indicateurs économiques, projets de loi, lois codifiées, rappels et données d'immigration.",
-      "entry_count": 18,
+      "entry_count": 61,
       "api_url": "https://deep.eyeeh.ca/v1/dimensions/government-open-data.json"
     },
     {
@@ -315,6 +403,36 @@
       "description_fr": "Cartes de câbles sous-marins et fibre longue distance, points d'échange Internet (IXP), télémétrie de routage, répertoires de centres de données, réseaux électriques, satellites et spectre.",
       "entry_count": 50,
       "api_url": "https://deep.eyeeh.ca/v1/dimensions/digital-infra-energy.json"
+    },
+    {
+      "id": "science-health-education",
+      "order": 10,
+      "name_en": "Open Science, Public Health & Education",
+      "name_fr": "Science ouverte, santé publique et éducation",
+      "description_en": "Open scientific portals, public health surveillance and datasets, marine and polar research repositories, biodiversity records, open textbooks, scholarly publishing platforms, and university institutional repositories.",
+      "description_fr": "Portails scientifiques ouverts, surveillance et données de santé publique, dépôts de recherche marine et polaire, registres de biodiversité, manuels libres, plateformes d'édition savante et dépôts institutionnels universitaires.",
+      "entry_count": 103,
+      "api_url": "https://deep.eyeeh.ca/v1/dimensions/science-health-education.json"
+    },
+    {
+      "id": "arts-culture-media",
+      "order": 11,
+      "name_en": "Canadian Culture, Museums, Libraries & Open Media",
+      "name_fr": "Culture, musées, bibliothèques et médias ouverts",
+      "description_en": "National and provincial museum collections, digital libraries, film and broadcast archives, public-domain imagery, open sound and music repositories, and cultural heritage portals.",
+      "description_fr": "Collections muséales nationales et provinciales, bibliothèques numériques, archives cinématographiques et audiovisuelles, images du domaine public, dépôts audio ouverts et portails du patrimoine culturel.",
+      "entry_count": 51,
+      "api_url": "https://deep.eyeeh.ca/v1/dimensions/arts-culture-media.json"
+    },
+    {
+      "id": "indigenous-language-civic",
+      "order": 12,
+      "name_en": "Indigenous Knowledge, Languages & Open Civic Tech",
+      "name_fr": "Savoirs autochtones, langues et technologies civiques",
+      "description_en": "Indigenous-led language revitalization archives, dictionaries and audio corpora, Treaty and territorial mapping resources, parliamentary trackers, budget transparency tools, and open civic-tech platforms.",
+      "description_fr": "Archives de revitalisation linguistique menées par des communautés autochtones, dictionnaires et corpus audio, cartes des traités et territoires, outils de suivi parlementaire, transparence budgétaire et technologies civiques ouvertes.",
+      "entry_count": 76,
+      "api_url": "https://deep.eyeeh.ca/v1/dimensions/indigenous-language-civic.json"
     }
   ],
   "jurisdictions": [
@@ -325,13 +443,14 @@
       "tier": "federal",
       "row": 1,
       "col": 1,
-      "collection_count": 5,
-      "entry_count": 139,
-      "free_open_count": 139,
-      "open_source_count": 13,
-      "high_confidence_count": 135,
+      "collection_count": 13,
+      "entry_count": 391,
+      "free_open_count": 383,
+      "open_source_count": 49,
+      "high_confidence_count": 376,
       "active_dimensions": [
         "3d-spatial",
+        "arts-culture-media",
         "civic-transit",
         "culture-community",
         "digital-infra-energy",
@@ -339,7 +458,9 @@
         "geospatial-maps",
         "government-open-data",
         "heritage-archives",
-        "legal-registries-funding"
+        "indigenous-language-civic",
+        "legal-registries-funding",
+        "science-health-education"
       ],
       "api_url": "https://deep.eyeeh.ca/v1/jurisdictions/ca.json"
     },
@@ -351,10 +472,10 @@
       "row": 1,
       "col": 2,
       "collection_count": 3,
-      "entry_count": 18,
-      "free_open_count": 17,
+      "entry_count": 26,
+      "free_open_count": 22,
       "open_source_count": 0,
-      "high_confidence_count": 17,
+      "high_confidence_count": 25,
       "active_dimensions": [
         "3d-spatial",
         "civic-transit",
@@ -372,11 +493,11 @@
       "tier": "territorial",
       "row": 1,
       "col": 3,
-      "collection_count": 4,
-      "entry_count": 17,
-      "free_open_count": 16,
+      "collection_count": 5,
+      "entry_count": 27,
+      "free_open_count": 26,
       "open_source_count": 1,
-      "high_confidence_count": 17,
+      "high_confidence_count": 27,
       "active_dimensions": [
         "3d-spatial",
         "civic-transit",
@@ -385,6 +506,7 @@
         "geospatial-maps",
         "government-open-data",
         "heritage-archives",
+        "indigenous-language-civic",
         "legal-registries-funding"
       ],
       "api_url": "https://deep.eyeeh.ca/v1/jurisdictions/nt.json"
@@ -397,10 +519,10 @@
       "row": 1,
       "col": 4,
       "collection_count": 4,
-      "entry_count": 19,
-      "free_open_count": 17,
+      "entry_count": 27,
+      "free_open_count": 25,
       "open_source_count": 2,
-      "high_confidence_count": 19,
+      "high_confidence_count": 27,
       "active_dimensions": [
         "3d-spatial",
         "civic-transit",
@@ -420,11 +542,11 @@
       "tier": "provincial",
       "row": 1,
       "col": 7,
-      "collection_count": 3,
-      "entry_count": 20,
-      "free_open_count": 18,
+      "collection_count": 5,
+      "entry_count": 30,
+      "free_open_count": 28,
       "open_source_count": 0,
-      "high_confidence_count": 20,
+      "high_confidence_count": 30,
       "active_dimensions": [
         "civic-transit",
         "culture-community",
@@ -442,20 +564,24 @@
       "tier": "provincial",
       "row": 2,
       "col": 1,
-      "collection_count": 5,
-      "entry_count": 40,
-      "free_open_count": 37,
-      "open_source_count": 9,
-      "high_confidence_count": 40,
+      "collection_count": 12,
+      "entry_count": 80,
+      "free_open_count": 77,
+      "open_source_count": 16,
+      "high_confidence_count": 78,
       "active_dimensions": [
         "3d-spatial",
+        "arts-culture-media",
         "civic-transit",
         "culture-community",
         "digital-infra-energy",
         "environment-climate",
         "geospatial-maps",
         "government-open-data",
-        "legal-registries-funding"
+        "heritage-archives",
+        "indigenous-language-civic",
+        "legal-registries-funding",
+        "science-health-education"
       ],
       "api_url": "https://deep.eyeeh.ca/v1/jurisdictions/bc.json"
     },
@@ -466,13 +592,14 @@
       "tier": "provincial",
       "row": 2,
       "col": 2,
-      "collection_count": 5,
-      "entry_count": 43,
-      "free_open_count": 39,
-      "open_source_count": 6,
-      "high_confidence_count": 43,
+      "collection_count": 11,
+      "entry_count": 70,
+      "free_open_count": 65,
+      "open_source_count": 7,
+      "high_confidence_count": 70,
       "active_dimensions": [
         "3d-spatial",
+        "arts-culture-media",
         "civic-transit",
         "culture-community",
         "digital-infra-energy",
@@ -480,7 +607,9 @@
         "geospatial-maps",
         "government-open-data",
         "heritage-archives",
-        "legal-registries-funding"
+        "indigenous-language-civic",
+        "legal-registries-funding",
+        "science-health-education"
       ],
       "api_url": "https://deep.eyeeh.ca/v1/jurisdictions/ab.json"
     },
@@ -491,18 +620,20 @@
       "tier": "provincial",
       "row": 2,
       "col": 3,
-      "collection_count": 3,
-      "entry_count": 24,
-      "free_open_count": 23,
+      "collection_count": 7,
+      "entry_count": 43,
+      "free_open_count": 42,
       "open_source_count": 2,
-      "high_confidence_count": 24,
+      "high_confidence_count": 41,
       "active_dimensions": [
         "3d-spatial",
         "civic-transit",
         "environment-climate",
         "geospatial-maps",
         "heritage-archives",
-        "legal-registries-funding"
+        "indigenous-language-civic",
+        "legal-registries-funding",
+        "science-health-education"
       ],
       "api_url": "https://deep.eyeeh.ca/v1/jurisdictions/sk.json"
     },
@@ -513,19 +644,21 @@
       "tier": "provincial",
       "row": 2,
       "col": 4,
-      "collection_count": 3,
-      "entry_count": 28,
-      "free_open_count": 27,
+      "collection_count": 7,
+      "entry_count": 46,
+      "free_open_count": 44,
       "open_source_count": 3,
-      "high_confidence_count": 28,
+      "high_confidence_count": 46,
       "active_dimensions": [
         "3d-spatial",
+        "arts-culture-media",
         "civic-transit",
         "culture-community",
         "environment-climate",
         "geospatial-maps",
         "heritage-archives",
-        "legal-registries-funding"
+        "legal-registries-funding",
+        "science-health-education"
       ],
       "api_url": "https://deep.eyeeh.ca/v1/jurisdictions/mb.json"
     },
@@ -536,13 +669,14 @@
       "tier": "provincial",
       "row": 2,
       "col": 5,
-      "collection_count": 6,
-      "entry_count": 124,
-      "free_open_count": 90,
-      "open_source_count": 36,
-      "high_confidence_count": 107,
+      "collection_count": 13,
+      "entry_count": 196,
+      "free_open_count": 159,
+      "open_source_count": 44,
+      "high_confidence_count": 174,
       "active_dimensions": [
         "3d-spatial",
+        "arts-culture-media",
         "civic-transit",
         "culture-community",
         "digital-infra-energy",
@@ -550,7 +684,9 @@
         "geospatial-maps",
         "government-open-data",
         "heritage-archives",
-        "legal-registries-funding"
+        "indigenous-language-civic",
+        "legal-registries-funding",
+        "science-health-education"
       ],
       "api_url": "https://deep.eyeeh.ca/v1/jurisdictions/on.json"
     },
@@ -561,20 +697,23 @@
       "tier": "provincial",
       "row": 2,
       "col": 6,
-      "collection_count": 4,
-      "entry_count": 53,
-      "free_open_count": 51,
-      "open_source_count": 7,
-      "high_confidence_count": 52,
+      "collection_count": 9,
+      "entry_count": 88,
+      "free_open_count": 86,
+      "open_source_count": 9,
+      "high_confidence_count": 84,
       "active_dimensions": [
         "3d-spatial",
+        "arts-culture-media",
         "civic-transit",
         "culture-community",
         "digital-infra-energy",
         "environment-climate",
         "geospatial-maps",
         "heritage-archives",
-        "legal-registries-funding"
+        "indigenous-language-civic",
+        "legal-registries-funding",
+        "science-health-education"
       ],
       "api_url": "https://deep.eyeeh.ca/v1/jurisdictions/qc.json"
     },
@@ -585,17 +724,18 @@
       "tier": "provincial",
       "row": 2,
       "col": 7,
-      "collection_count": 3,
-      "entry_count": 16,
-      "free_open_count": 16,
-      "open_source_count": 4,
-      "high_confidence_count": 14,
+      "collection_count": 5,
+      "entry_count": 26,
+      "free_open_count": 26,
+      "open_source_count": 5,
+      "high_confidence_count": 23,
       "active_dimensions": [
         "civic-transit",
         "environment-climate",
         "geospatial-maps",
         "heritage-archives",
-        "legal-registries-funding"
+        "legal-registries-funding",
+        "science-health-education"
       ],
       "api_url": "https://deep.eyeeh.ca/v1/jurisdictions/pe.json"
     },
@@ -606,18 +746,20 @@
       "tier": "provincial",
       "row": 3,
       "col": 6,
-      "collection_count": 3,
-      "entry_count": 21,
-      "free_open_count": 20,
+      "collection_count": 6,
+      "entry_count": 32,
+      "free_open_count": 28,
       "open_source_count": 1,
-      "high_confidence_count": 21,
+      "high_confidence_count": 31,
       "active_dimensions": [
         "3d-spatial",
         "civic-transit",
         "environment-climate",
         "geospatial-maps",
         "heritage-archives",
-        "legal-registries-funding"
+        "indigenous-language-civic",
+        "legal-registries-funding",
+        "science-health-education"
       ],
       "api_url": "https://deep.eyeeh.ca/v1/jurisdictions/nb.json"
     },
@@ -628,13 +770,14 @@
       "tier": "provincial",
       "row": 3,
       "col": 7,
-      "collection_count": 3,
-      "entry_count": 23,
-      "free_open_count": 21,
+      "collection_count": 6,
+      "entry_count": 34,
+      "free_open_count": 31,
       "open_source_count": 3,
-      "high_confidence_count": 23,
+      "high_confidence_count": 34,
       "active_dimensions": [
         "3d-spatial",
+        "arts-culture-media",
         "civic-transit",
         "environment-climate",
         "geospatial-maps",

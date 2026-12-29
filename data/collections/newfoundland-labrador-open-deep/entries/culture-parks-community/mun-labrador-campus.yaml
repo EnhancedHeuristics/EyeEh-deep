@@ -1,0 +1,27 @@
+id: mun-labrador-campus
+name: Labrador Campus (Memorial University)
+category: culture-parks-community
+entry_type:
+- scientific-portal
+- platform
+url: https://www.mun.ca/labradorcampus/
+summary: Official portal of Memorial University's Labrador Campus in Happy Valley-Goose Bay, a northern centre for research, community collaboration, and Indigenous-led education.
+creators:
+- Memorial University of Newfoundland
+coverage:
+  scope: nl-provincial
+access: free-open
+status: active
+tags:
+- labrador
+- research
+- education
+- newfoundland
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+provenance:
+  discovered_via: academic
+  added_by: antigravity-agent
+  added_date: '2026-12-28'

@@ -1,0 +1,36 @@
+id: 'fpcc-cultural-council'
+name: 'First Peoples'' Cultural Council (FPCC)'
+category: 'governance-data-sovereignty'
+jurisdiction: BC
+city: Brentwood Bay
+entry_type:
+  - platform
+  - 'funding-program'
+url: 'https://fpcc.ca/'
+related_urls:
+  - label: FPCC Overview
+    url: 'https://fpcc.ca/about-us/overview/'
+summary: 'British Columbia Indigenous-led provincial Crown corporation delivering funding, training, research, and programs supporting First Nations languages, arts, and cultural heritage revitalization.'
+creators:
+  - 'First Peoples'' Cultural Council'
+coverage:
+  scope: 'provincial-territorial'
+  area_notes: British Columbia.
+access: 'free-open'
+status: active
+tags:
+  - fpcc
+  - bc
+  - languages
+  - arts
+  - heritage
+  - grants
+last_verified: '2026-12-28'
+verification:
+  method: 'fetched-page'
+  confidence: high
+  notes: 'HTTP 200 verified via urllib GET on both fpcc.ca and /about-us/overview/.'
+provenance:
+  discovered_via: 'web-search'
+  added_by: 'col-indigenous-languages'
+  added_date: '2026-12-28'

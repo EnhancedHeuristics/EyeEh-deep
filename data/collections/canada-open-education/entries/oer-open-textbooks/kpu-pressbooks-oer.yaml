@@ -1,0 +1,32 @@
+id: kpu-pressbooks-oer
+name: KPU Pressbooks OER Publishing Platform
+category: oer-open-textbooks
+jurisdiction: BC
+entry_type:
+  - open-textbook
+  - platform
+url: https://kpu.pressbooks.pub/
+summary: Kwantlen Polytechnic University Pressbooks catalogue hosting open textbooks, lab manuals, and ZTC (Zero Textbook Cost) course materials created and adapted by KPU faculty.
+creators:
+  - Kwantlen Polytechnic University
+coverage:
+  scope: provincial-oer
+access: free-open
+status: active
+tech_stack:
+  - Pressbooks
+tags:
+  - oer
+  - open-textbooks
+  - kpu
+  - british-columbia
+  - pressbooks
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+  notes: Verified HTTP 200 via direct urllib GET check.
+provenance:
+  discovered_via: web-search
+  added_by: col-education-oer
+  added_date: '2026-12-28'

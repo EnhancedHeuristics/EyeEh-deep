@@ -1,0 +1,33 @@
+id: "glos-seagull"
+name: "Great Lakes Observing System (GLOS) & Seagull"
+category: "hydrology-water-quality"
+jurisdiction: "CA"
+entry_type:
+  - "platform"
+  - "telemetry-feed"
+  - "web-app"
+url: "https://glos.org"
+demo_url: "https://seagull.glos.org"
+summary: "Binational observing network and cloud data platform (Seagull) aggregating live buoys, underwater gliders, weather stations, and water-quality sensors across the Laurentian Great Lakes and St. Lawrence River."
+creators:
+  - "Great Lakes Observing System"
+coverage:
+  scope: "regional-basin"
+  area_notes: "Laurentian Great Lakes and St. Lawrence River basin (Canada/US binational)."
+access: "free-open"
+status: "active"
+tags:
+  - "great-lakes"
+  - "buoys"
+  - "water-quality"
+  - "telemetry"
+  - "glos"
+last_verified: "2026-12-28"
+verification:
+  method: "fetched-page"
+  confidence: "high"
+  notes: "HTTP 200 verified for both glos.org and seagull.glos.org."
+provenance:
+  discovered_via: "web-search"
+  added_by: "col-climate-nature"
+  added_date: "2026-12-28"

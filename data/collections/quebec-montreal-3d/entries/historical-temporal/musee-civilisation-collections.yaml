@@ -1,0 +1,33 @@
+id: musee-civilisation-collections
+name: Collections en ligne — Musée de la civilisation
+category: historical-temporal
+city: Québec
+entry_type:
+  - museum-archive
+  - platform
+url: https://collections.mcq.org/
+related_urls:
+  - label: Musée de la civilisation
+    url: https://mcq.org/
+summary: 'Online collections portal of the Musée de la civilisation in Québec City offering searchable access to historical artifacts, archival documents, and cultural heritage records.'
+creators:
+  - Musée de la civilisation
+coverage:
+  scope: quebec-city
+access: free-open
+status: active
+tags:
+  - museum
+  - quebec-city
+  - heritage
+  - collections
+  - archives
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+  notes: Verified HTTP 200 on collections.mcq.org and mcq.org.
+provenance:
+  discovered_via: open-data-portal
+  added_by: enrich-central-on-qc
+  added_date: '2026-12-28'

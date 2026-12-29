@@ -1,0 +1,36 @@
+id: ville-de-terrebonne-cartes
+name: Cartes interactives — Ville de Terrebonne
+category: interactive-web-maps
+city: Terrebonne
+entry_type:
+  - web-app
+  - platform
+url: https://www.terrebonne.ca/cartes-interactives/
+related_urls:
+  - label: Terrebonne ArcGIS Online Portal
+    url: https://terrebonne.maps.arcgis.com/home/index.html
+summary: 'Official interactive mapping hub for the City of Terrebonne providing web maps for urban planning, municipal services, ongoing construction, and Lanaudière territory layers.'
+creators:
+  - Ville de Terrebonne
+coverage:
+  scope: greater-montreal
+access: free-open
+status: active
+formats:
+  - Esri REST
+  - Web Map
+tags:
+  - terrebonne
+  - lanaudiere
+  - interactive-map
+  - arcgis
+  - gis
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+  notes: Verified HTTP 200 on terrebonne.ca/cartes-interactives/ and terrebonne.maps.arcgis.com.
+provenance:
+  discovered_via: open-data-portal
+  added_by: enrich-central-on-qc
+  added_date: '2026-12-28'

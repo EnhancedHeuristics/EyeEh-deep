@@ -1,0 +1,30 @@
+id: "national-wildlife-areas-canada"
+name: "National Wildlife Areas (ECCC)"
+category: "protected-areas-biodiversity"
+jurisdiction: "CA"
+entry_type:
+  - "scientific-portal"
+  - "registry"
+url: "https://www.canada.ca/en/environment-climate-change/services/national-wildlife-areas.html"
+summary: "Environment and Climate Change Canada directory of federally protected National Wildlife Areas managed for wildlife conservation, ecological research, and public education."
+creators:
+  - "Environment and Climate Change Canada (Canadian Wildlife Service)"
+coverage:
+  scope: "canada-wide"
+access: "free-open"
+status: "active"
+license: "Open Government Licence - Canada"
+tags:
+  - "wildlife"
+  - "protected-areas"
+  - "cws"
+  - "eccc"
+last_verified: "2026-12-28"
+verification:
+  method: "fetched-page"
+  confidence: "high"
+  notes: "HTTP 200 verified; title 'National wildlife areas - Canada.ca'."
+provenance:
+  discovered_via: "web-search"
+  added_by: "col-climate-nature"
+  added_date: "2026-12-28"

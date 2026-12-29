@@ -1,0 +1,31 @@
+id: ingenium-open-data
+name: Ingenium Open Government Datasets
+category: national-museums-galleries
+entry_type:
+  - open-data-portal
+  - dataset
+  - museum-archive
+url: https://search.open.canada.ca/opendata/?owner_org=ingenium
+summary: 'Open Government Portal holdings published by Ingenium, covering Canada''s Agriculture and Food Museum, Aviation and Space Museum, and Science and Technology Museum.'
+creators:
+  - 'Ingenium – Canada''s Museums of Science and Innovation'
+coverage:
+  scope: pan-canadian
+access: free-open
+status: active
+tags:
+  - ingenium
+  - science-museum
+  - aviation
+  - open-data
+  - canada
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+  notes: Verified HTTP 200 via direct GET check on search.open.canada.ca; ingeniumcanada.org returns WAF 403.
+provenance:
+  discovered_via: open-data-portal
+  added_by: col-culture-libraries
+  added_date: '2026-12-28'
+notes: 'Ingenium''s main institutional website (ingeniumcanada.org) blocks automated fetches with HTTP 403.'

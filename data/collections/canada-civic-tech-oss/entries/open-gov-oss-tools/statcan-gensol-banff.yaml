@@ -1,0 +1,37 @@
+id: "statcan-gensol-banff"
+name: "Statistics Canada Banff Statistical Procedures"
+category: "open-gov-oss-tools"
+entry_type:
+  - "tool-library"
+  - "source-code"
+url: "https://statcan.github.io/gensol-banff/"
+repo_url: "https://github.com/StatCan/gensol-banff"
+summary: "Official open-source statistical editing and imputation software package developed and maintained by Statistics Canada for automated processing of large-scale survey datasets."
+creators:
+  - "Statistics Canada"
+year_published: 2024
+last_updated: "2026-12-17"
+coverage:
+  scope: "canada-wide"
+access: "free-open"
+status: "active"
+license: "GPL-3.0"
+open_source: true
+tech_stack:
+  - "Python"
+  - "C"
+key_metrics: "GitHub stars: 13; forks: 4; primary language: C."
+tags:
+  - "statcan"
+  - "statistics"
+  - "imputation"
+  - "open-source"
+last_verified: "2026-12-28"
+verification:
+  method: "fetched-page"
+  confidence: "high"
+  notes: "Verified HTTP 200 on Banff documentation site; repo metadata verified via GitHub API."
+provenance:
+  discovered_via: "web-search"
+  added_by: "col-civic-open-source"
+  added_date: "2026-12-28"

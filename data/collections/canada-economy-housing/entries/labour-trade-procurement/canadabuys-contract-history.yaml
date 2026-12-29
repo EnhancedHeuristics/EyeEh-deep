@@ -1,0 +1,35 @@
+id: "canadabuys-contract-history"
+name: "CanadaBuys Contract History Archive"
+category: "labour-trade-procurement"
+jurisdiction: "CA"
+entry_type:
+  - "archive"
+  - "dataset"
+url: "https://open.canada.ca/data/en/dataset/53753f06-8b28-42d7-89f7-04cd014323b0"
+summary: "Archived open dataset on the Open Government Portal preserving historical federal contract awards issued by Public Services and Procurement Canada prior to the transition to current CanadaBuys reporting streams."
+creators:
+  - "Public Services and Procurement Canada"
+coverage:
+  scope: "canada-wide"
+access: "free-open"
+status: "archived"
+license: "Open Government Licence - Canada"
+formats:
+  - "CSV"
+  - "XML"
+  - "HTML"
+tags:
+  - "procurement"
+  - "contracts"
+  - "archive"
+  - "canadabuys"
+  - "federal"
+last_verified: "2026-12-28"
+verification:
+  method: "fetched-page"
+  confidence: "high"
+  notes: "Verified HTTP 200; Open Government Portal labels this record as archived."
+provenance:
+  discovered_via: "open-data-portal"
+  added_by: "col-economy-housing"
+  added_date: "2026-12-28"

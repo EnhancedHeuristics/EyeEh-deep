@@ -1,0 +1,31 @@
+id: "migratory-bird-sanctuaries-canada"
+name: "Migratory Bird Sanctuaries (ECCC)"
+category: "protected-areas-biodiversity"
+jurisdiction: "CA"
+entry_type:
+  - "scientific-portal"
+  - "registry"
+url: "https://www.canada.ca/en/environment-climate-change/services/migratory-bird-sanctuaries.html"
+summary: "Official directory of federal Migratory Bird Sanctuaries across Canada providing habitat protection for migratory birds and supporting population monitoring under the Migratory Birds Convention Act."
+creators:
+  - "Environment and Climate Change Canada (Canadian Wildlife Service)"
+coverage:
+  scope: "canada-wide"
+access: "free-open"
+status: "active"
+license: "Open Government Licence - Canada"
+tags:
+  - "birds"
+  - "sanctuaries"
+  - "wildlife"
+  - "protected-areas"
+  - "eccc"
+last_verified: "2026-12-28"
+verification:
+  method: "fetched-page"
+  confidence: "high"
+  notes: "HTTP 200 verified; title 'Migratory bird sanctuaries - Canada.ca'."
+provenance:
+  discovered_via: "web-search"
+  added_by: "col-climate-nature"
+  added_date: "2026-12-28"

@@ -1,0 +1,2375 @@
+{
+  "schema_version": 1,
+  "collection": {
+    "id": "canada-open-education",
+    "name": "Canada Open Education, Publishing & Repositories",
+    "name_fr": "Éducation ouverte, édition savante et dépôts canadiens",
+    "summary": "Curated index of Canadian open educational resources (OER), open textbook networks, scholarly open-access publishing platforms, library consortia, university presses, and institutional research repositories across provinces.",
+    "summary_fr": "Répertoire organisé des ressources éducatives libres (REL) canadiennes, réseaux de manuels ouverts, plateformes d'édition savante en libre accès, consortiums de bibliothèques, presses universitaires et dépôts institutionnels de recherche.",
+    "jurisdiction": "CA",
+    "dimensions": [
+      "science-health-education"
+    ],
+    "status": "active",
+    "coverage_scopes": [
+      "pan-canadian",
+      "provincial-oer",
+      "university-repository",
+      "open-publishing",
+      "regional-academic"
+    ],
+    "maintainer": "TitanHold / EyeEh-deep",
+    "roadmap_doc": "docs/ROADMAP.md",
+    "created_date": "2026-12-28",
+    "tags": [
+      "canada",
+      "open-education",
+      "oer",
+      "open-access",
+      "open-publishing",
+      "repositories",
+      "universities"
+    ]
+  },
+  "categories": [
+    {
+      "id": "oer-open-textbooks",
+      "name": "Open Educational Resources & Open Textbooks",
+      "name_fr": "Ressources éducatives libres et manuels ouverts",
+      "short_name": "OER & Textbooks",
+      "short_name_fr": "REL et manuels",
+      "dimension": "science-health-education",
+      "description": "Provincial, regional, and university-led open textbook catalogues, Pressbooks networks, and interactive H5P learning libraries across Canada.",
+      "description_fr": "Catalogues provinciaux, régionaux et universitaires de manuels ouverts, réseaux Pressbooks et bibliothèques interactives H5P au Canada.",
+      "order": 1
+    },
+    {
+      "id": "open-publishing-journals",
+      "name": "Open Scholarly Publishing, Journals & Consortia",
+      "name_fr": "Édition savante ouverte, revues et consortiums",
+      "short_name": "Publishing & Journals",
+      "short_name_fr": "Édition et revues",
+      "dimension": "science-health-education",
+      "description": "Canadian open-access publishing platforms, open-source journal software, university presses, shared repository infrastructure, and research library consortia.",
+      "description_fr": "Plateformes canadiennes d'édition en libre accès, logiciels libres de revues, presses universitaires, infrastructure partagée et consortiums de bibliothèques.",
+      "order": 2
+    },
+    {
+      "id": "institutional-repositories",
+      "name": "Canadian University Institutional Repositories",
+      "name_fr": "Dépôts institutionnels des universités canadiennes",
+      "short_name": "Institutional Repos",
+      "short_name_fr": "Dépôts institutionnels",
+      "dimension": "science-health-education",
+      "description": "Open-access theses, dissertations, preprints, faculty publications, and scholarly archives hosted by Canadian universities and Scholaris.",
+      "description_fr": "Thèses, mémoires, prépublications, publications universitaires et archives savantes en libre accès hébergés par les universités canadiennes et Scholaris.",
+      "order": 3
+    }
+  ],
+  "count": 49,
+  "entries": [
+    {
+      "id": "archipel-uqam",
+      "name": "Archipel (UQAM)",
+      "category": "institutional-repositories",
+      "jurisdiction": "QC",
+      "city": "Montréal",
+      "entry_type": [
+        "archive",
+        "platform",
+        "research-paper"
+      ],
+      "url": "https://archipel.uqam.ca/",
+      "summary": "Université du Québec à Montréal open-access institutional repository disseminating French-language theses, dissertations, research reports, and scholarly publications.",
+      "creators": [
+        "Service des bibliothèques de l'UQAM"
+      ],
+      "coverage": {
+        "scope": "university-repository"
+      },
+      "access": "free-open",
+      "status": "active",
+      "tech_stack": [
+        "EPrints"
+      ],
+      "tags": [
+        "repository",
+        "open-access",
+        "uqam",
+        "quebec",
+        "french"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "Verified HTTP 200 via direct urllib GET check."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "col-education-oer",
+        "added_date": "2026-12-28"
+      },
+      "collection": "canada-open-education",
+      "collection_name": "Canada Open Education, Publishing & Repositories",
+      "category_name": "Canadian University Institutional Repositories",
+      "dimension": "science-health-education"
+    },
+    {
+      "id": "athabasca-university-press",
+      "name": "Athabasca University Press (AU Press)",
+      "category": "open-publishing-journals",
+      "jurisdiction": "AB",
+      "entry_type": [
+        "platform",
+        "open-textbook",
+        "archive"
+      ],
+      "url": "https://www.aupress.ca/",
+      "summary": "Canada's first open-access scholarly university press, publishing peer-reviewed books and journals freely accessible online alongside print editions across the humanities and social sciences.",
+      "creators": [
+        "Athabasca University"
+      ],
+      "coverage": {
+        "scope": "open-publishing"
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "university-press",
+        "open-access",
+        "alberta",
+        "books",
+        "journals"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "Verified HTTP 200 via direct urllib GET check."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "col-education-oer",
+        "added_date": "2026-12-28"
+      },
+      "collection": "canada-open-education",
+      "collection_name": "Canada Open Education, Publishing & Repositories",
+      "city": "",
+      "category_name": "Open Scholarly Publishing, Journals & Consortia",
+      "dimension": "science-health-education"
+    },
+    {
+      "id": "atlanticoer-open-education",
+      "name": "AtlanticOER / REL Atlantique",
+      "category": "oer-open-textbooks",
+      "jurisdiction": "CA",
+      "entry_type": [
+        "open-textbook",
+        "platform"
+      ],
+      "url": "https://atlanticoer-relatlantique.ca/",
+      "summary": "Bilingual regional open educational resources service for Atlantic Canada (NB, NS, PE, NL), supported by CAAL-CBPA to foster creation, adaptation, and discovery of open textbooks.",
+      "creators": [
+        "Council of Atlantic Academic Libraries (CAAL-CBPA)"
+      ],
+      "coverage": {
+        "scope": "regional-academic",
+        "area_notes": "Serves post-secondary institutions in NB, NS, PE, and NL."
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "oer",
+        "open-textbooks",
+        "atlantic-canada",
+        "bilingual",
+        "caal-cbpa"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "Verified HTTP 200 via direct urllib GET check."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "col-education-oer",
+        "added_date": "2026-12-28"
+      },
+      "collection": "canada-open-education",
+      "collection_name": "Canada Open Education, Publishing & Repositories",
+      "city": "",
+      "category_name": "Open Educational Resources & Open Textbooks",
+      "dimension": "science-health-education"
+    },
+    {
+      "id": "bccampus-open-collection",
+      "name": "B.C. Open Collection (BCcampus)",
+      "category": "oer-open-textbooks",
+      "jurisdiction": "BC",
+      "entry_type": [
+        "open-textbook",
+        "platform",
+        "archive"
+      ],
+      "url": "https://collection.bccampus.ca/",
+      "related_urls": [
+        {
+          "label": "BCcampus OpenEd Resources",
+          "url": "https://open.bccampus.ca/"
+        }
+      ],
+      "summary": "Flagship British Columbia catalogue of openly licensed textbooks, course materials, modules, and ancillary resources curated by BCcampus for post-secondary, trades, and health disciplines.",
+      "creators": [
+        "BCcampus"
+      ],
+      "coverage": {
+        "scope": "provincial-oer"
+      },
+      "access": "free-open",
+      "status": "active",
+      "license": "Creative Commons (varies by resource, primarily CC BY)",
+      "key_metrics": "Over 1,500 open textbooks and adaptable OER items reported by BCcampus.",
+      "tags": [
+        "oer",
+        "open-textbooks",
+        "british-columbia",
+        "bccampus",
+        "creative-commons"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "Verified HTTP 200 HTML (title: B.C. Open Collection | BCcampus) via curl.exe; Python urllib received HTTP 403."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "col-education-oer",
+        "added_date": "2026-12-28"
+      },
+      "collection": "canada-open-education",
+      "collection_name": "Canada Open Education, Publishing & Repositories",
+      "city": "",
+      "category_name": "Open Educational Resources & Open Textbooks",
+      "dimension": "science-health-education"
+    },
+    {
+      "id": "carl-abrc",
+      "name": "Canadian Association of Research Libraries (CARL / ABRC)",
+      "category": "open-publishing-journals",
+      "jurisdiction": "CA",
+      "entry_type": [
+        "platform",
+        "document",
+        "scientific-portal"
+      ],
+      "url": "https://www.carl-abrc.ca/",
+      "related_urls": [
+        {
+          "label": "CARL Open Access Portal",
+          "url": "https://www.carl-abrc.ca/advancing-research/scholarly-communication/open-access/"
+        }
+      ],
+      "summary": "National leadership body for Canada's research libraries advancing open access, open science, scholarly communication, research data management, and shared repository infrastructure.",
+      "creators": [
+        "Canadian Association of Research Libraries (CARL / ABRC)"
+      ],
+      "coverage": {
+        "scope": "pan-canadian"
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "libraries",
+        "open-access",
+        "open-science",
+        "policy",
+        "bilingual"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "Verified HTTP 200 via direct urllib GET check."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "col-education-oer",
+        "added_date": "2026-12-28"
+      },
+      "collection": "canada-open-education",
+      "collection_name": "Canada Open Education, Publishing & Repositories",
+      "city": "",
+      "category_name": "Open Scholarly Publishing, Journals & Consortia",
+      "dimension": "science-health-education"
+    },
+    {
+      "id": "crkn-rcdr",
+      "name": "Canadian Research Knowledge Network (CRKN / RCDR)",
+      "category": "open-publishing-journals",
+      "jurisdiction": "CA",
+      "entry_type": [
+        "platform",
+        "archive",
+        "scientific-portal"
+      ],
+      "url": "https://www.crkn-rcdr.ca/en",
+      "summary": "National consortium of Canadian universities advancing sustainable access to digital scholarly content, open-access publishing agreements, persistent identifiers, and heritage preservation.",
+      "creators": [
+        "Canadian Research Knowledge Network (CRKN / RCDR)"
+      ],
+      "coverage": {
+        "scope": "pan-canadian"
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "consortium",
+        "open-access",
+        "scholarly-communication",
+        "bilingual"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "Verified HTTP 200 via direct urllib GET check."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "col-education-oer",
+        "added_date": "2026-12-28"
+      },
+      "collection": "canada-open-education",
+      "collection_name": "Canada Open Education, Publishing & Repositories",
+      "city": "",
+      "category_name": "Open Scholarly Publishing, Journals & Consortia",
+      "dimension": "science-health-education"
+    },
+    {
+      "id": "curve-carleton",
+      "name": "Carleton University Institutional Repository (CURVE)",
+      "category": "institutional-repositories",
+      "jurisdiction": "ON",
+      "city": "Ottawa",
+      "entry_type": [
+        "archive",
+        "platform",
+        "research-paper"
+      ],
+      "url": "https://carleton.scholaris.ca/home",
+      "summary": "Carleton University open-access institutional repository hosted on Scholaris collecting graduate theses, dissertations, faculty papers, and research publications.",
+      "creators": [
+        "Carleton University Library"
+      ],
+      "coverage": {
+        "scope": "university-repository"
+      },
+      "access": "free-open",
+      "status": "active",
+      "tech_stack": [
+        "DSpace",
+        "Scholaris"
+      ],
+      "tags": [
+        "repository",
+        "open-access",
+        "carleton",
+        "ontario",
+        "theses"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "Verified HTTP 200 via direct urllib GET check; legacy curve.carleton.ca redirects here."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "col-education-oer",
+        "added_date": "2026-12-28"
+      },
+      "collection": "canada-open-education",
+      "collection_name": "Canada Open Education, Publishing & Repositories",
+      "category_name": "Canadian University Institutional Repositories",
+      "dimension": "science-health-education"
+    },
+    {
+      "id": "circle-ubc",
+      "name": "cIRcle (University of British Columbia)",
+      "category": "institutional-repositories",
+      "jurisdiction": "BC",
+      "city": "Vancouver",
+      "entry_type": [
+        "archive",
+        "platform",
+        "research-paper"
+      ],
+      "url": "https://circle.ubc.ca/",
+      "related_urls": [
+        {
+          "label": "UBC Library Open Collections",
+          "url": "https://open.library.ubc.ca/"
+        }
+      ],
+      "summary": "Open-access digital repository of the University of British Columbia collecting and preserving published and unpublished research materials, theses, dissertations, and community outputs.",
+      "creators": [
+        "University of British Columbia Library"
+      ],
+      "coverage": {
+        "scope": "university-repository"
+      },
+      "access": "free-open",
+      "status": "active",
+      "tech_stack": [
+        "DSpace"
+      ],
+      "tags": [
+        "repository",
+        "open-access",
+        "ubc",
+        "british-columbia",
+        "theses"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "Verified HTTP 200 via direct urllib GET check."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "col-education-oer",
+        "added_date": "2026-12-28"
+      },
+      "collection": "canada-open-education",
+      "collection_name": "Canada Open Education, Publishing & Repositories",
+      "category_name": "Canadian University Institutional Repositories",
+      "dimension": "science-health-education"
+    },
+    {
+      "id": "coalition-publica",
+      "name": "Coalition Publica",
+      "category": "open-publishing-journals",
+      "jurisdiction": "CA",
+      "entry_type": [
+        "platform",
+        "scientific-portal"
+      ],
+      "url": "https://www.coalition-publi.ca/",
+      "summary": "Non-commercial Canadian partnership between Érudit and the Public Knowledge Project advancing open infrastructure for digital scholarly publishing, dissemination, and research in Canada.",
+      "creators": [
+        "Érudit",
+        "Public Knowledge Project (PKP)"
+      ],
+      "coverage": {
+        "scope": "open-publishing"
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "open-infrastructure",
+        "scholarly-publishing",
+        "open-access",
+        "erudit",
+        "pkp"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "Verified HTTP 200 via direct urllib GET check."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "col-education-oer",
+        "added_date": "2026-12-28"
+      },
+      "collection": "canada-open-education",
+      "collection_name": "Canada Open Education, Publishing & Repositories",
+      "city": "",
+      "category_name": "Open Scholarly Publishing, Journals & Consortia",
+      "dimension": "science-health-education"
+    },
+    {
+      "id": "concordia-university-press",
+      "name": "Concordia University Press",
+      "category": "open-publishing-journals",
+      "jurisdiction": "QC",
+      "city": "Montréal",
+      "entry_type": [
+        "platform",
+        "document"
+      ],
+      "url": "https://www.concordia.ca/press.html",
+      "summary": "Non-profit scholarly publisher at Concordia University producing open-access digital monographs and peer-reviewed academic books in the humanities, arts, and social sciences.",
+      "creators": [
+        "Concordia University"
+      ],
+      "coverage": {
+        "scope": "open-publishing"
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "university-press",
+        "open-access",
+        "quebec",
+        "concordia",
+        "montreal"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "Verified HTTP 200 via direct urllib GET check."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "col-education-oer",
+        "added_date": "2026-12-28"
+      },
+      "collection": "canada-open-education",
+      "collection_name": "Canada Open Education, Publishing & Repositories",
+      "category_name": "Open Scholarly Publishing, Journals & Consortia",
+      "dimension": "science-health-education"
+    },
+    {
+      "id": "coppul-library-consortium",
+      "name": "COPPUL (Council of Prairie and Pacific University Libraries)",
+      "category": "open-publishing-journals",
+      "jurisdiction": "CA",
+      "entry_type": [
+        "platform",
+        "scientific-portal"
+      ],
+      "url": "https://coppul.ca/",
+      "summary": "Consortium of university libraries across Western Canada (BC, AB, SK, MB) collaborating on shared licensing, digital preservation, open scholarship, and resource sharing.",
+      "creators": [
+        "COPPUL"
+      ],
+      "coverage": {
+        "scope": "regional-academic",
+        "area_notes": "Represents member university libraries in BC, AB, SK, and MB."
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "consortium",
+        "libraries",
+        "western-canada",
+        "preservation",
+        "open-access"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "Verified HTTP 200 via direct urllib GET check."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "col-education-oer",
+        "added_date": "2026-12-28"
+      },
+      "collection": "canada-open-education",
+      "collection_name": "Canada Open Education, Publishing & Repositories",
+      "city": "",
+      "category_name": "Open Scholarly Publishing, Journals & Consortia",
+      "dimension": "science-health-education"
+    },
+    {
+      "id": "corpusul-ulaval",
+      "name": "CorpusUL (Université Laval)",
+      "category": "institutional-repositories",
+      "jurisdiction": "QC",
+      "city": "Québec",
+      "entry_type": [
+        "archive",
+        "platform",
+        "research-paper"
+      ],
+      "url": "https://corpus.ulaval.ca/",
+      "summary": "Université Laval open-access institutional repository preserving theses, dissertations, scholarly articles, and research documents in French and English.",
+      "creators": [
+        "Bibliothèque de l'Université Laval"
+      ],
+      "coverage": {
+        "scope": "university-repository"
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "repository",
+        "open-access",
+        "ulaval",
+        "quebec",
+        "french"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "search-snippet",
+        "confidence": "medium",
+        "notes": "Automated urllib GET returned a WAF Request Rejected page; curl.exe -I returned HTTP 200. Confirmed active via search."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "col-education-oer",
+        "added_date": "2026-12-28"
+      },
+      "collection": "canada-open-education",
+      "collection_name": "Canada Open Education, Publishing & Repositories",
+      "category_name": "Canadian University Institutional Repositories",
+      "dimension": "science-health-education"
+    },
+    {
+      "id": "caal-cbpa-atlantic-libraries",
+      "name": "Council of Atlantic Academic Libraries (CAAL-CBPA)",
+      "category": "open-publishing-journals",
+      "jurisdiction": "CA",
+      "entry_type": [
+        "platform",
+        "scientific-portal"
+      ],
+      "url": "https://caal-cbpa.ca/en/",
+      "summary": "Bilingual consortium of Atlantic Canadian post-secondary libraries (formerly CAUL-CBUA) coordinating shared digital infrastructure, scholarly communication, and open education via AtlanticOER.",
+      "creators": [
+        "Council of Atlantic Academic Libraries (CAAL-CBPA)"
+      ],
+      "coverage": {
+        "scope": "regional-academic",
+        "area_notes": "Represents universities and colleges across NB, NS, PE, and NL."
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "consortium",
+        "libraries",
+        "atlantic-canada",
+        "oer",
+        "bilingual"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "Verified HTTP 200 via direct urllib GET check; former caul-cbua.ca redirects here."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "col-education-oer",
+        "added_date": "2026-12-28"
+      },
+      "collection": "canada-open-education",
+      "collection_name": "Canada Open Education, Publishing & Repositories",
+      "city": "",
+      "category_name": "Open Scholarly Publishing, Journals & Consortia",
+      "dimension": "science-health-education"
+    },
+    {
+      "id": "ecampusontario-h5p-studio",
+      "name": "eCampusOntario H5P Studio",
+      "category": "oer-open-textbooks",
+      "jurisdiction": "ON",
+      "entry_type": [
+        "platform",
+        "open-textbook",
+        "web-app"
+      ],
+      "url": "https://h5pstudio.ecampusontario.ca/",
+      "summary": "Shared catalogue of reusable interactive H5P learning objects created by Ontario post-secondary educators for embedding into courses and open textbooks.",
+      "creators": [
+        "eCampusOntario"
+      ],
+      "coverage": {
+        "scope": "provincial-oer"
+      },
+      "access": "free-open",
+      "status": "active",
+      "tech_stack": [
+        "H5P"
+      ],
+      "tags": [
+        "oer",
+        "h5p",
+        "interactive-learning",
+        "ontario",
+        "ecampusontario"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "Verified HTTP 200 via direct urllib GET check."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "col-education-oer",
+        "added_date": "2026-12-28"
+      },
+      "collection": "canada-open-education",
+      "collection_name": "Canada Open Education, Publishing & Repositories",
+      "city": "",
+      "category_name": "Open Educational Resources & Open Textbooks",
+      "dimension": "science-health-education"
+    },
+    {
+      "id": "ecampusontario-open-library",
+      "name": "eCampusOntario Open Library",
+      "category": "oer-open-textbooks",
+      "jurisdiction": "ON",
+      "entry_type": [
+        "open-textbook",
+        "platform",
+        "archive"
+      ],
+      "url": "https://openlibrary.ecampusontario.ca/",
+      "related_urls": [
+        {
+          "label": "eCampusOntario Pressbooks Publishing Platform",
+          "url": "https://ecampusontario.pressbooks.pub/"
+        }
+      ],
+      "summary": "Ontario bilingual repository and discovery portal for free, openly licensed textbooks, interactive modules, and adaptable course materials supporting Ontario colleges and universities.",
+      "creators": [
+        "eCampusOntario"
+      ],
+      "coverage": {
+        "scope": "provincial-oer"
+      },
+      "access": "free-open",
+      "status": "active",
+      "license": "Creative Commons (varies by resource) or public domain",
+      "tech_stack": [
+        "Pressbooks"
+      ],
+      "key_metrics": "Over 1,900 free, adaptable educational resources listed in the library.",
+      "tags": [
+        "oer",
+        "open-textbooks",
+        "ontario",
+        "ecampusontario",
+        "bilingual"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "Verified HTTP 200 via direct urllib GET check."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "col-education-oer",
+        "added_date": "2026-12-28"
+      },
+      "collection": "canada-open-education",
+      "collection_name": "Canada Open Education, Publishing & Repositories",
+      "city": "",
+      "category_name": "Open Educational Resources & Open Textbooks",
+      "dimension": "science-health-education"
+    },
+    {
+      "id": "era-ualberta",
+      "name": "ERA: Education and Research Archive (University of Alberta)",
+      "category": "institutional-repositories",
+      "jurisdiction": "AB",
+      "city": "Edmonton",
+      "entry_type": [
+        "archive",
+        "platform",
+        "research-paper"
+      ],
+      "url": "https://ualberta.scholaris.ca/",
+      "summary": "University of Alberta open-access institutional repository hosted on Scholaris preserving theses, dissertations, research articles, reports, and creative works.",
+      "creators": [
+        "University of Alberta Library"
+      ],
+      "coverage": {
+        "scope": "university-repository"
+      },
+      "access": "free-open",
+      "status": "active",
+      "tech_stack": [
+        "DSpace",
+        "Scholaris"
+      ],
+      "tags": [
+        "repository",
+        "open-access",
+        "ualberta",
+        "alberta",
+        "theses"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "Verified HTTP 200 via direct urllib GET check; legacy era.library.ualberta.ca redirects here."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "col-education-oer",
+        "added_date": "2026-12-28"
+      },
+      "collection": "canada-open-education",
+      "collection_name": "Canada Open Education, Publishing & Repositories",
+      "category_name": "Canadian University Institutional Repositories",
+      "dimension": "science-health-education"
+    },
+    {
+      "id": "escholarship-mcgill",
+      "name": "eScholarship@McGill (McGill University)",
+      "category": "institutional-repositories",
+      "jurisdiction": "QC",
+      "city": "Montréal",
+      "entry_type": [
+        "archive",
+        "platform",
+        "research-paper"
+      ],
+      "url": "https://mcgill.scholaris.ca/",
+      "summary": "McGill University open-access institutional repository hosted on Scholaris collecting graduate theses, dissertations, faculty articles, and research materials.",
+      "creators": [
+        "McGill Library"
+      ],
+      "coverage": {
+        "scope": "university-repository"
+      },
+      "access": "free-open",
+      "status": "active",
+      "tech_stack": [
+        "DSpace",
+        "Scholaris"
+      ],
+      "tags": [
+        "repository",
+        "open-access",
+        "mcgill",
+        "quebec",
+        "theses"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "Verified HTTP 200 via direct urllib GET check; legacy escholarship.mcgill.ca redirects here."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "col-education-oer",
+        "added_date": "2026-12-28"
+      },
+      "collection": "canada-open-education",
+      "collection_name": "Canada Open Education, Publishing & Repositories",
+      "category_name": "Canadian University Institutional Repositories",
+      "dimension": "science-health-education"
+    },
+    {
+      "id": "fabriquerel-quebec",
+      "name": "fabriqueREL",
+      "category": "oer-open-textbooks",
+      "jurisdiction": "QC",
+      "entry_type": [
+        "open-textbook",
+        "platform"
+      ],
+      "url": "https://fabriquerel.org/",
+      "summary": "Quebec inter-university initiative developing, supporting, and disseminating French-language open educational resources (ressources éducatives libres) for higher education.",
+      "creators": [
+        "Université Laval",
+        "Université de Montréal",
+        "Université de Sherbrooke",
+        "UQAM"
+      ],
+      "coverage": {
+        "scope": "provincial-oer"
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "oer",
+        "rel",
+        "quebec",
+        "french",
+        "higher-education"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "Verified HTTP 200 via direct urllib GET check."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "col-education-oer",
+        "added_date": "2026-12-28"
+      },
+      "collection": "canada-open-education",
+      "collection_name": "Canada Open Education, Publishing & Repositories",
+      "city": "",
+      "category_name": "Open Educational Resources & Open Textbooks",
+      "dimension": "science-health-education"
+    },
+    {
+      "id": "harvest-usask",
+      "name": "HARVEST (University of Saskatchewan)",
+      "category": "institutional-repositories",
+      "jurisdiction": "SK",
+      "city": "Saskatoon",
+      "entry_type": [
+        "archive",
+        "platform",
+        "research-paper"
+      ],
+      "url": "https://harvest.usask.ca/",
+      "summary": "University of Saskatchewan open-access institutional repository storing theses, dissertations, faculty articles, and historical university scholarship.",
+      "creators": [
+        "University of Saskatchewan Library"
+      ],
+      "coverage": {
+        "scope": "university-repository"
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "repository",
+        "open-access",
+        "usask",
+        "saskatchewan",
+        "theses"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "search-snippet",
+        "confidence": "medium",
+        "notes": "Automated urllib and curl.exe checks received HTTP 403 WAF response. Confirmed active via OpenDOAR and search snippets."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "col-education-oer",
+        "added_date": "2026-12-28"
+      },
+      "collection": "canada-open-education",
+      "collection_name": "Canada Open Education, Publishing & Repositories",
+      "category_name": "Canadian University Institutional Repositories",
+      "dimension": "science-health-education"
+    },
+    {
+      "id": "islandscholar-upei",
+      "name": "IslandScholar (University of Prince Edward Island)",
+      "category": "institutional-repositories",
+      "jurisdiction": "PE",
+      "city": "Charlottetown",
+      "entry_type": [
+        "archive",
+        "platform",
+        "research-paper"
+      ],
+      "url": "https://islandscholar.ca/",
+      "summary": "University of Prince Edward Island open-access institutional repository hosting research publications, theses, dissertations, and scholarly works from UPEI.",
+      "creators": [
+        "Robertson Library, University of Prince Edward Island"
+      ],
+      "coverage": {
+        "scope": "university-repository"
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "repository",
+        "open-access",
+        "upei",
+        "prince-edward-island",
+        "theses"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "search-snippet",
+        "confidence": "medium",
+        "notes": "Automated urllib and curl.exe checks received HTTP 403 WAF response. Confirmed active via search snippets."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "col-education-oer",
+        "added_date": "2026-12-28"
+      },
+      "collection": "canada-open-education",
+      "collection_name": "Canada Open Education, Publishing & Repositories",
+      "category_name": "Canadian University Institutional Repositories",
+      "dimension": "science-health-education"
+    },
+    {
+      "id": "kpu-pressbooks-oer",
+      "name": "KPU Pressbooks OER Publishing Platform",
+      "category": "oer-open-textbooks",
+      "jurisdiction": "BC",
+      "entry_type": [
+        "open-textbook",
+        "platform"
+      ],
+      "url": "https://kpu.pressbooks.pub/",
+      "summary": "Kwantlen Polytechnic University Pressbooks catalogue hosting open textbooks, lab manuals, and ZTC (Zero Textbook Cost) course materials created and adapted by KPU faculty.",
+      "creators": [
+        "Kwantlen Polytechnic University"
+      ],
+      "coverage": {
+        "scope": "provincial-oer"
+      },
+      "access": "free-open",
+      "status": "active",
+      "tech_stack": [
+        "Pressbooks"
+      ],
+      "tags": [
+        "oer",
+        "open-textbooks",
+        "kpu",
+        "british-columbia",
+        "pressbooks"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "Verified HTTP 200 via direct urllib GET check."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "col-education-oer",
+        "added_date": "2026-12-28"
+      },
+      "collection": "canada-open-education",
+      "collection_name": "Canada Open Education, Publishing & Repositories",
+      "city": "",
+      "category_name": "Open Educational Resources & Open Textbooks",
+      "dimension": "science-health-education"
+    },
+    {
+      "id": "macsphere-mcmaster",
+      "name": "MacSphere (McMaster University)",
+      "category": "institutional-repositories",
+      "jurisdiction": "ON",
+      "city": "Hamilton",
+      "entry_type": [
+        "archive",
+        "platform",
+        "research-paper"
+      ],
+      "url": "https://macsphere.mcmaster.ca/",
+      "summary": "McMaster University open-access institutional repository archiving scholarly articles, working papers, technical reports, theses, and dissertations.",
+      "creators": [
+        "McMaster University Library"
+      ],
+      "coverage": {
+        "scope": "university-repository"
+      },
+      "access": "free-open",
+      "status": "active",
+      "tech_stack": [
+        "DSpace"
+      ],
+      "tags": [
+        "repository",
+        "open-access",
+        "mcmaster",
+        "ontario",
+        "theses"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "Verified HTTP 200 via direct urllib GET check."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "col-education-oer",
+        "added_date": "2026-12-28"
+      },
+      "collection": "canada-open-education",
+      "collection_name": "Canada Open Education, Publishing & Repositories",
+      "category_name": "Canadian University Institutional Repositories",
+      "dimension": "science-health-education"
+    },
+    {
+      "id": "mspace-umanitoba",
+      "name": "MSpace (University of Manitoba)",
+      "category": "institutional-repositories",
+      "jurisdiction": "MB",
+      "city": "Winnipeg",
+      "entry_type": [
+        "archive",
+        "platform",
+        "research-paper"
+      ],
+      "url": "https://mspace.lib.umanitoba.ca/",
+      "summary": "University of Manitoba open-access institutional repository collecting graduate theses, dissertations, faculty scholarship, and Manitoba research publications.",
+      "creators": [
+        "University of Manitoba Libraries"
+      ],
+      "coverage": {
+        "scope": "university-repository"
+      },
+      "access": "free-open",
+      "status": "active",
+      "tech_stack": [
+        "DSpace"
+      ],
+      "tags": [
+        "repository",
+        "open-access",
+        "umanitoba",
+        "manitoba",
+        "theses"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "Verified HTTP 200 via direct urllib GET check."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "col-education-oer",
+        "added_date": "2026-12-28"
+      },
+      "collection": "canada-open-education",
+      "collection_name": "Canada Open Education, Publishing & Repositories",
+      "category_name": "Canadian University Institutional Repositories",
+      "dimension": "science-health-education"
+    },
+    {
+      "id": "ocul-ontario-university-libraries",
+      "name": "OCUL (Ontario Council of University Libraries)",
+      "category": "open-publishing-journals",
+      "jurisdiction": "ON",
+      "entry_type": [
+        "platform",
+        "scientific-portal"
+      ],
+      "url": "https://ocul.on.ca/",
+      "summary": "Consortium of Ontario's university libraries operating Scholars Portal, Borealis hosting partnerships, Scholaris shared repository infrastructure, and collaborative open scholarship initiatives.",
+      "creators": [
+        "Ontario Council of University Libraries (OCUL)"
+      ],
+      "coverage": {
+        "scope": "regional-academic"
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "consortium",
+        "libraries",
+        "ontario",
+        "ocul",
+        "scholars-portal"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "Verified HTTP 200 via direct urllib GET check."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "col-education-oer",
+        "added_date": "2026-12-28"
+      },
+      "collection": "canada-open-education",
+      "collection_name": "Canada Open Education, Publishing & Repositories",
+      "city": "",
+      "category_name": "Open Scholarly Publishing, Journals & Consortia",
+      "dimension": "science-health-education"
+    },
+    {
+      "id": "open-education-alberta-pressbooks",
+      "name": "Open Education Alberta",
+      "category": "oer-open-textbooks",
+      "jurisdiction": "AB",
+      "entry_type": [
+        "open-textbook",
+        "platform"
+      ],
+      "url": "https://pressbooks.openeducationalberta.ca/",
+      "summary": "Collaborative Alberta Pressbooks publishing network led by post-secondary libraries across the province to produce, adapt, and share open textbooks and OER.",
+      "creators": [
+        "Open Education Alberta",
+        "University of Alberta Library"
+      ],
+      "coverage": {
+        "scope": "provincial-oer"
+      },
+      "access": "free-open",
+      "status": "active",
+      "tech_stack": [
+        "Pressbooks"
+      ],
+      "tags": [
+        "oer",
+        "open-textbooks",
+        "alberta",
+        "pressbooks"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "Verified HTTP 200 via direct urllib GET check. Used Pressbooks subdomain because openeducationalberta.ca apex had an expired TLS certificate."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "col-education-oer",
+        "added_date": "2026-12-28"
+      },
+      "collection": "canada-open-education",
+      "collection_name": "Canada Open Education, Publishing & Repositories",
+      "city": "",
+      "category_name": "Open Educational Resources & Open Textbooks",
+      "dimension": "science-health-education"
+    },
+    {
+      "id": "campus-manitoba-opened-pressbooks",
+      "name": "OpenEd Manitoba PressbooksEDU Network",
+      "category": "oer-open-textbooks",
+      "jurisdiction": "MB",
+      "entry_type": [
+        "open-textbook",
+        "platform"
+      ],
+      "url": "https://pressbooks.openedmb.ca/",
+      "summary": "Campus Manitoba PressbooksEDU network hosting open educational resources, textbooks, and course guides adapted and created by Manitoba post-secondary institutions.",
+      "creators": [
+        "Campus Manitoba"
+      ],
+      "coverage": {
+        "scope": "provincial-oer"
+      },
+      "access": "free-open",
+      "status": "active",
+      "tech_stack": [
+        "Pressbooks"
+      ],
+      "tags": [
+        "oer",
+        "open-textbooks",
+        "manitoba",
+        "campus-manitoba",
+        "pressbooks"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "Verified HTTP 200 via direct urllib GET check. Note: bare openedmb.ca apex did not resolve in DNS."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "col-education-oer",
+        "added_date": "2026-12-28"
+      },
+      "collection": "canada-open-education",
+      "collection_name": "Canada Open Education, Publishing & Repositories",
+      "city": "",
+      "category_name": "Open Educational Resources & Open Textbooks",
+      "dimension": "science-health-education"
+    },
+    {
+      "id": "opentextbc-open-textbooks",
+      "name": "OpenTextBC Open Publishing",
+      "category": "oer-open-textbooks",
+      "jurisdiction": "BC",
+      "entry_type": [
+        "open-textbook",
+        "platform"
+      ],
+      "url": "https://opentextbc.ca/",
+      "summary": "BCcampus open textbook publishing platform hosting downloadable and adaptable textbooks created and revised by British Columbia post-secondary faculty.",
+      "creators": [
+        "BCcampus"
+      ],
+      "coverage": {
+        "scope": "provincial-oer"
+      },
+      "access": "free-open",
+      "status": "active",
+      "license": "Creative Commons (varies by book)",
+      "tech_stack": [
+        "Pressbooks"
+      ],
+      "tags": [
+        "oer",
+        "open-textbooks",
+        "pressbooks",
+        "british-columbia",
+        "opentextbc"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "Verified HTTP 200 HTML (title: BCcampus Open Publishing) via curl.exe; Python urllib received HTTP 403."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "col-education-oer",
+        "added_date": "2026-12-28"
+      },
+      "collection": "canada-open-education",
+      "collection_name": "Canada Open Education, Publishing & Repositories",
+      "city": "",
+      "category_name": "Open Educational Resources & Open Textbooks",
+      "dimension": "science-health-education"
+    },
+    {
+      "id": "papyrus-udem",
+      "name": "Papyrus (Université de Montréal)",
+      "category": "institutional-repositories",
+      "jurisdiction": "QC",
+      "city": "Montréal",
+      "entry_type": [
+        "archive",
+        "platform",
+        "research-paper"
+      ],
+      "url": "https://umontreal.scholaris.ca/",
+      "summary": "Open-access institutional repository of Université de Montréal on Scholaris archiving French and English theses, dissertations, articles, and research reports.",
+      "creators": [
+        "Bibliothèques de l'Université de Montréal"
+      ],
+      "coverage": {
+        "scope": "university-repository"
+      },
+      "access": "free-open",
+      "status": "active",
+      "tech_stack": [
+        "DSpace",
+        "Scholaris"
+      ],
+      "tags": [
+        "repository",
+        "open-access",
+        "udem",
+        "quebec",
+        "theses"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "Verified HTTP 200 via direct urllib GET check; legacy papyrus.bib.umontreal.ca redirects here."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "col-education-oer",
+        "added_date": "2026-12-28"
+      },
+      "collection": "canada-open-education",
+      "collection_name": "Canada Open Education, Publishing & Repositories",
+      "category_name": "Canadian University Institutional Repositories",
+      "dimension": "science-health-education"
+    },
+    {
+      "id": "prism-ucalgary",
+      "name": "PRISM (University of Calgary)",
+      "category": "institutional-repositories",
+      "jurisdiction": "AB",
+      "city": "Calgary",
+      "entry_type": [
+        "archive",
+        "platform",
+        "research-paper"
+      ],
+      "url": "https://ucalgary.scholaris.ca/",
+      "summary": "University of Calgary open-access digital repository on Scholaris storing theses, dissertations, scholarly publications, and research outputs from UCalgary scholars.",
+      "creators": [
+        "University of Calgary Libraries and Cultural Resources"
+      ],
+      "coverage": {
+        "scope": "university-repository"
+      },
+      "access": "free-open",
+      "status": "active",
+      "tech_stack": [
+        "DSpace",
+        "Scholaris"
+      ],
+      "tags": [
+        "repository",
+        "open-access",
+        "ucalgary",
+        "alberta",
+        "theses"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "Verified HTTP 200 via direct urllib GET check; legacy prism.ucalgary.ca redirects here."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "col-education-oer",
+        "added_date": "2026-12-28"
+      },
+      "collection": "canada-open-education",
+      "collection_name": "Canada Open Education, Publishing & Repositories",
+      "category_name": "Canadian University Institutional Repositories",
+      "dimension": "science-health-education"
+    },
+    {
+      "id": "pkp-open-journal-systems",
+      "name": "Public Knowledge Project (PKP) & Open Journal Systems (OJS)",
+      "category": "open-publishing-journals",
+      "jurisdiction": "CA",
+      "entry_type": [
+        "source-code",
+        "tool-library",
+        "platform"
+      ],
+      "url": "https://pkp.sfu.ca/",
+      "repo_url": "https://github.com/pkp/ojs",
+      "related_urls": [
+        {
+          "label": "Open Monograph Press (OMP) on GitHub",
+          "url": "https://github.com/pkp/omp"
+        },
+        {
+          "label": "Open Preprint Systems (OPS) on GitHub",
+          "url": "https://github.com/pkp/ops"
+        }
+      ],
+      "summary": "Simon Fraser University-led open-source scholarly publishing initiative developing Open Journal Systems (OJS), Open Monograph Press (OMP), and Open Preprint Systems (OPS) used globally for diamond and open-access journals.",
+      "creators": [
+        "Public Knowledge Project (Simon Fraser University)"
+      ],
+      "coverage": {
+        "scope": "open-publishing"
+      },
+      "access": "free-open",
+      "status": "active",
+      "license": "GPL-3.0",
+      "open_source": true,
+      "tech_stack": [
+        "PHP",
+        "MySQL",
+        "Vue.js"
+      ],
+      "key_metrics": "pkp/ojs: 1,075 GitHub stars (verified via GitHub API, GPL-3.0, active Dec 2026); pkp/omp: 148 stars; pkp/ops: 55 stars.",
+      "tags": [
+        "open-source",
+        "ojs",
+        "pkp",
+        "scholarly-publishing",
+        "sfu"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "github-api",
+        "confidence": "high",
+        "notes": "Verified pkp.sfu.ca HTTP 200 via urllib and pkp/ojs, pkp/omp, pkp/ops metadata via gh api."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "col-education-oer",
+        "added_date": "2026-12-28"
+      },
+      "collection": "canada-open-education",
+      "collection_name": "Canada Open Education, Publishing & Repositories",
+      "city": "",
+      "category_name": "Open Scholarly Publishing, Journals & Consortia",
+      "dimension": "science-health-education"
+    },
+    {
+      "id": "qspace-queens",
+      "name": "QSpace (Queen's University)",
+      "category": "institutional-repositories",
+      "jurisdiction": "ON",
+      "city": "Kingston",
+      "entry_type": [
+        "archive",
+        "platform",
+        "research-paper"
+      ],
+      "url": "https://queensu.scholaris.ca/",
+      "summary": "Queen's University open-access institutional repository hosted on Scholaris preserving theses, dissertations, faculty articles, and research collections.",
+      "creators": [
+        "Queen's University Library"
+      ],
+      "coverage": {
+        "scope": "university-repository"
+      },
+      "access": "free-open",
+      "status": "active",
+      "tech_stack": [
+        "DSpace",
+        "Scholaris"
+      ],
+      "tags": [
+        "repository",
+        "open-access",
+        "queens",
+        "ontario",
+        "theses"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "Verified HTTP 200 via direct urllib GET check; legacy qspace.library.queensu.ca redirects here."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "col-education-oer",
+        "added_date": "2026-12-28"
+      },
+      "collection": "canada-open-education",
+      "collection_name": "Canada Open Education, Publishing & Repositories",
+      "category_name": "Canadian University Institutional Repositories",
+      "dimension": "science-health-education"
+    },
+    {
+      "id": "saskoer-open-education",
+      "name": "Saskatchewan Open Education Resources (SaskOER)",
+      "category": "oer-open-textbooks",
+      "jurisdiction": "SK",
+      "entry_type": [
+        "open-textbook",
+        "platform"
+      ],
+      "url": "https://www.saskoer.ca/",
+      "summary": "Provincial Saskatchewan open education portal aggregating free textbooks, lab manuals, videos, audio, and adapted academic resources from Saskatchewan post-secondary institutions.",
+      "creators": [
+        "University of Saskatchewan",
+        "University of Regina",
+        "Saskatchewan Polytechnic"
+      ],
+      "coverage": {
+        "scope": "provincial-oer"
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "oer",
+        "open-textbooks",
+        "saskatchewan",
+        "usask",
+        "uregina"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "Verified HTTP 200 via direct urllib GET check; openpress.usask.ca and opentextbooks.uregina.ca both redirect here."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "col-education-oer",
+        "added_date": "2026-12-28"
+      },
+      "collection": "canada-open-education",
+      "collection_name": "Canada Open Education, Publishing & Repositories",
+      "city": "",
+      "category_name": "Open Educational Resources & Open Textbooks",
+      "dimension": "science-health-education"
+    },
+    {
+      "id": "savoirs-udes",
+      "name": "Savoirs UdeS (Université de Sherbrooke)",
+      "category": "institutional-repositories",
+      "jurisdiction": "QC",
+      "city": "Sherbrooke",
+      "entry_type": [
+        "archive",
+        "platform",
+        "research-paper"
+      ],
+      "url": "https://usherbrooke.scholaris.ca/home",
+      "summary": "Université de Sherbrooke open-access institutional repository hosted on Scholaris providing access to French-language theses, dissertations, and scholarly works.",
+      "creators": [
+        "Service des bibliothèques et archives, Université de Sherbrooke"
+      ],
+      "coverage": {
+        "scope": "university-repository"
+      },
+      "access": "free-open",
+      "status": "active",
+      "tech_stack": [
+        "DSpace",
+        "Scholaris"
+      ],
+      "tags": [
+        "repository",
+        "open-access",
+        "usherbrooke",
+        "quebec",
+        "french"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "Verified HTTP 200 via direct urllib GET check."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "col-education-oer",
+        "added_date": "2026-12-28"
+      },
+      "collection": "canada-open-education",
+      "collection_name": "Canada Open Education, Publishing & Repositories",
+      "category_name": "Canadian University Institutional Repositories",
+      "dimension": "science-health-education"
+    },
+    {
+      "id": "scholaris-canadian-repositories",
+      "name": "Scholaris: Canadian Shared Institutional Repository Service",
+      "category": "open-publishing-journals",
+      "jurisdiction": "CA",
+      "entry_type": [
+        "platform",
+        "archive",
+        "scientific-portal"
+      ],
+      "url": "https://scholaris.ca/",
+      "summary": "National opt-in shared institutional repository service developed by CARL, OCUL, and University of Toronto Libraries, centrally hosted by Scholars Portal on DSpace for Canadian universities.",
+      "creators": [
+        "Scholars Portal",
+        "CARL",
+        "OCUL",
+        "University of Toronto Libraries"
+      ],
+      "coverage": {
+        "scope": "pan-canadian"
+      },
+      "access": "free-open",
+      "status": "active",
+      "tech_stack": [
+        "DSpace"
+      ],
+      "tags": [
+        "scholaris",
+        "dspace",
+        "repositories",
+        "open-access",
+        "scholars-portal"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "Verified HTTP 200 via direct urllib GET check."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "col-education-oer",
+        "added_date": "2026-12-28"
+      },
+      "collection": "canada-open-education",
+      "collection_name": "Canada Open Education, Publishing & Repositories",
+      "city": "",
+      "category_name": "Open Scholarly Publishing, Journals & Consortia",
+      "dimension": "science-health-education"
+    },
+    {
+      "id": "scholars-portal-journals",
+      "name": "Scholars Portal Journals",
+      "category": "open-publishing-journals",
+      "jurisdiction": "ON",
+      "entry_type": [
+        "platform",
+        "archive",
+        "scientific-portal"
+      ],
+      "url": "https://journals.scholarsportal.info/",
+      "related_urls": [
+        {
+          "label": "Scholars Portal",
+          "url": "https://scholarsportal.info/"
+        }
+      ],
+      "summary": "OCUL digital repository service providing long-term preservation and search access to peer-reviewed scholarly journals, including open-access collections, for Ontario research libraries.",
+      "creators": [
+        "Scholars Portal (OCUL)"
+      ],
+      "coverage": {
+        "scope": "regional-academic"
+      },
+      "access": "freemium",
+      "status": "active",
+      "tags": [
+        "journals",
+        "preservation",
+        "ocul",
+        "ontario",
+        "scholars-portal"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "Verified HTTP 200 via direct urllib GET check. Full-text licensed content requires member institution login."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "col-education-oer",
+        "added_date": "2026-12-28"
+      },
+      "collection": "canada-open-education",
+      "collection_name": "Canada Open Education, Publishing & Repositories",
+      "city": "",
+      "category_name": "Open Scholarly Publishing, Journals & Consortia",
+      "dimension": "science-health-education"
+    },
+    {
+      "id": "spectrum-concordia",
+      "name": "Spectrum Research Repository (Concordia University)",
+      "category": "institutional-repositories",
+      "jurisdiction": "QC",
+      "city": "Montréal",
+      "entry_type": [
+        "archive",
+        "platform",
+        "research-paper"
+      ],
+      "url": "https://spectrum.library.concordia.ca/",
+      "summary": "Concordia University open-access research repository hosting graduate theses, dissertations, preprints, postprints, and faculty scholarship.",
+      "creators": [
+        "Concordia University Library"
+      ],
+      "coverage": {
+        "scope": "university-repository"
+      },
+      "access": "free-open",
+      "status": "active",
+      "tech_stack": [
+        "EPrints"
+      ],
+      "tags": [
+        "repository",
+        "open-access",
+        "concordia",
+        "quebec",
+        "theses"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "Verified HTTP 200 via direct urllib GET check."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "col-education-oer",
+        "added_date": "2026-12-28"
+      },
+      "collection": "canada-open-education",
+      "collection_name": "Canada Open Education, Publishing & Repositories",
+      "category_name": "Canadian University Institutional Repositories",
+      "dimension": "science-health-education"
+    },
+    {
+      "id": "summit-sfu",
+      "name": "Summit Research Repository (Simon Fraser University)",
+      "category": "institutional-repositories",
+      "jurisdiction": "BC",
+      "city": "Burnaby",
+      "entry_type": [
+        "archive",
+        "platform",
+        "research-paper"
+      ],
+      "url": "https://summit.sfu.ca/",
+      "summary": "Simon Fraser University open-access digital repository preserving theses, dissertations, faculty scholarship, and open research outputs from SFU.",
+      "creators": [
+        "Simon Fraser University Library"
+      ],
+      "coverage": {
+        "scope": "university-repository"
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "repository",
+        "open-access",
+        "sfu",
+        "british-columbia",
+        "theses"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "Verified HTTP 200 via direct urllib GET check."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "col-education-oer",
+        "added_date": "2026-12-28"
+      },
+      "collection": "canada-open-education",
+      "collection_name": "Canada Open Education, Publishing & Repositories",
+      "category_name": "Canadian University Institutional Repositories",
+      "dimension": "science-health-education"
+    },
+    {
+      "id": "atrium-guelph",
+      "name": "The Atrium (University of Guelph)",
+      "category": "institutional-repositories",
+      "jurisdiction": "ON",
+      "city": "Guelph",
+      "entry_type": [
+        "archive",
+        "platform",
+        "research-paper"
+      ],
+      "url": "https://atrium.lib.uoguelph.ca/",
+      "summary": "University of Guelph open-access institutional repository providing free public access to theses, dissertations, agricultural and veterinary research reports, and campus publications.",
+      "creators": [
+        "University of Guelph Library"
+      ],
+      "coverage": {
+        "scope": "university-repository"
+      },
+      "access": "free-open",
+      "status": "active",
+      "tech_stack": [
+        "DSpace"
+      ],
+      "tags": [
+        "repository",
+        "open-access",
+        "uoguelph",
+        "ontario",
+        "theses"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "Verified HTTP 200 via direct urllib GET check."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "col-education-oer",
+        "added_date": "2026-12-28"
+      },
+      "collection": "canada-open-education",
+      "collection_name": "Canada Open Education, Publishing & Repositories",
+      "category_name": "Canadian University Institutional Repositories",
+      "dimension": "science-health-education"
+    },
+    {
+      "id": "rshare-tmu",
+      "name": "TMU Institutional Repository / RShare (Toronto Metropolitan University)",
+      "category": "institutional-repositories",
+      "jurisdiction": "ON",
+      "city": "Toronto",
+      "entry_type": [
+        "archive",
+        "platform",
+        "research-paper"
+      ],
+      "url": "https://torontomu.scholaris.ca/",
+      "summary": "Toronto Metropolitan University open-access institutional repository hosted on Scholaris preserving theses, dissertations, and faculty research outputs.",
+      "creators": [
+        "Toronto Metropolitan University Libraries"
+      ],
+      "coverage": {
+        "scope": "university-repository"
+      },
+      "access": "free-open",
+      "status": "active",
+      "tech_stack": [
+        "DSpace",
+        "Scholaris"
+      ],
+      "tags": [
+        "repository",
+        "open-access",
+        "tmu",
+        "toronto",
+        "ontario"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "Verified HTTP 200 via direct urllib GET check; legacy rshare.library.torontomu.ca redirects here."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "col-education-oer",
+        "added_date": "2026-12-28"
+      },
+      "collection": "canada-open-education",
+      "collection_name": "Canada Open Education, Publishing & Repositories",
+      "category_name": "Canadian University Institutional Repositories",
+      "dimension": "science-health-education"
+    },
+    {
+      "id": "tspace-utoronto",
+      "name": "TSpace (University of Toronto)",
+      "category": "institutional-repositories",
+      "jurisdiction": "ON",
+      "city": "Toronto",
+      "entry_type": [
+        "archive",
+        "platform",
+        "research-paper"
+      ],
+      "url": "https://utoronto.scholaris.ca/",
+      "summary": "Open-access institutional research repository of the University of Toronto preserving and sharing faculty publications, theses, dissertations, working papers, and datasets on Scholaris.",
+      "creators": [
+        "University of Toronto Libraries"
+      ],
+      "coverage": {
+        "scope": "university-repository"
+      },
+      "access": "free-open",
+      "status": "active",
+      "tech_stack": [
+        "DSpace",
+        "Scholaris"
+      ],
+      "tags": [
+        "repository",
+        "open-access",
+        "utoronto",
+        "ontario",
+        "theses"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "Verified HTTP 200 via direct urllib GET check; legacy tspace.library.utoronto.ca redirects here."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "col-education-oer",
+        "added_date": "2026-12-28"
+      },
+      "collection": "canada-open-education",
+      "collection_name": "Canada Open Education, Publishing & Repositories",
+      "category_name": "Canadian University Institutional Repositories",
+      "dimension": "science-health-education"
+    },
+    {
+      "id": "unb-scholar",
+      "name": "UNB Scholar (University of New Brunswick)",
+      "category": "institutional-repositories",
+      "jurisdiction": "NB",
+      "city": "Fredericton",
+      "entry_type": [
+        "archive",
+        "platform",
+        "research-paper"
+      ],
+      "url": "https://unbscholar.lib.unb.ca/",
+      "summary": "University of New Brunswick open-access institutional repository collecting graduate theses, dissertations, scholarly publications, and research outputs.",
+      "creators": [
+        "University of New Brunswick Libraries"
+      ],
+      "coverage": {
+        "scope": "university-repository"
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "repository",
+        "open-access",
+        "unb",
+        "new-brunswick",
+        "theses"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "search-snippet",
+        "confidence": "medium",
+        "notes": "Automated urllib and curl.exe checks received HTTP 401 gate. Confirmed active via search snippets."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "col-education-oer",
+        "added_date": "2026-12-28"
+      },
+      "collection": "canada-open-education",
+      "collection_name": "Canada Open Education, Publishing & Repositories",
+      "category_name": "Canadian University Institutional Repositories",
+      "dimension": "science-health-education"
+    },
+    {
+      "id": "university-of-calgary-press",
+      "name": "University of Calgary Press",
+      "category": "open-publishing-journals",
+      "jurisdiction": "AB",
+      "entry_type": [
+        "platform",
+        "archive",
+        "document"
+      ],
+      "url": "https://press.ucalgary.ca/",
+      "summary": "Academic publisher at the University of Calgary known for extensive open-access peer-reviewed scholarly monographs and series freely downloadable online.",
+      "creators": [
+        "University of Calgary Press"
+      ],
+      "coverage": {
+        "scope": "open-publishing"
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "university-press",
+        "open-access",
+        "alberta",
+        "ucalgary",
+        "monographs"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "Verified HTTP 200 via direct urllib GET check."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "col-education-oer",
+        "added_date": "2026-12-28"
+      },
+      "collection": "canada-open-education",
+      "collection_name": "Canada Open Education, Publishing & Repositories",
+      "city": "",
+      "category_name": "Open Scholarly Publishing, Journals & Consortia",
+      "dimension": "science-health-education"
+    },
+    {
+      "id": "university-of-ottawa-press",
+      "name": "University of Ottawa Press",
+      "category": "open-publishing-journals",
+      "jurisdiction": "ON",
+      "city": "Ottawa",
+      "entry_type": [
+        "platform",
+        "document",
+        "archive"
+      ],
+      "url": "https://press.uottawa.ca/en/",
+      "summary": "North America's only fully bilingual university press, publishing peer-reviewed English and French scholarly books including open-access editions deposited via uO Research and open directories.",
+      "creators": [
+        "University of Ottawa Press"
+      ],
+      "coverage": {
+        "scope": "open-publishing"
+      },
+      "access": "freemium",
+      "status": "active",
+      "tags": [
+        "university-press",
+        "bilingual",
+        "open-access",
+        "ontario",
+        "uottawa"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "Verified HTTP 200 via direct urllib GET check. Offers open-access titles alongside print/commercial editions."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "col-education-oer",
+        "added_date": "2026-12-28"
+      },
+      "collection": "canada-open-education",
+      "collection_name": "Canada Open Education, Publishing & Repositories",
+      "category_name": "Open Scholarly Publishing, Journals & Consortia",
+      "dimension": "science-health-education"
+    },
+    {
+      "id": "ruor-uottawa",
+      "name": "uO Research / RUOR (University of Ottawa)",
+      "category": "institutional-repositories",
+      "jurisdiction": "ON",
+      "city": "Ottawa",
+      "entry_type": [
+        "archive",
+        "platform",
+        "research-paper"
+      ],
+      "url": "https://ruor.uottawa.ca/",
+      "summary": "Bilingual institutional repository of the University of Ottawa preserving and providing open access to theses, dissertations, faculty publications, and open-access books.",
+      "creators": [
+        "University of Ottawa Library"
+      ],
+      "coverage": {
+        "scope": "university-repository"
+      },
+      "access": "free-open",
+      "status": "active",
+      "tech_stack": [
+        "DSpace"
+      ],
+      "tags": [
+        "repository",
+        "open-access",
+        "uottawa",
+        "ontario",
+        "bilingual"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "Verified HTTP 200 via direct urllib GET check."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "col-education-oer",
+        "added_date": "2026-12-28"
+      },
+      "collection": "canada-open-education",
+      "collection_name": "Canada Open Education, Publishing & Repositories",
+      "category_name": "Canadian University Institutional Repositories",
+      "dimension": "science-health-education"
+    },
+    {
+      "id": "uvicspace-uvic",
+      "name": "UVicSpace (University of Victoria)",
+      "category": "institutional-repositories",
+      "jurisdiction": "BC",
+      "city": "Victoria",
+      "entry_type": [
+        "archive",
+        "platform",
+        "research-paper"
+      ],
+      "url": "https://dspace.library.uvic.ca/",
+      "summary": "University of Victoria open-access digital repository preserving theses, dissertations, faculty publications, and scholarly outputs.",
+      "creators": [
+        "University of Victoria Libraries"
+      ],
+      "coverage": {
+        "scope": "university-repository"
+      },
+      "access": "free-open",
+      "status": "active",
+      "tech_stack": [
+        "DSpace"
+      ],
+      "tags": [
+        "repository",
+        "open-access",
+        "uvic",
+        "british-columbia",
+        "theses"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "search-snippet",
+        "confidence": "medium",
+        "notes": "Automated urllib and curl.exe checks received HTTP 403 WAF response. Confirmed active via search snippets."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "col-education-oer",
+        "added_date": "2026-12-28"
+      },
+      "collection": "canada-open-education",
+      "collection_name": "Canada Open Education, Publishing & Repositories",
+      "category_name": "Canadian University Institutional Repositories",
+      "dimension": "science-health-education"
+    },
+    {
+      "id": "uwspace-uwaterloo",
+      "name": "UWSpace (University of Waterloo)",
+      "category": "institutional-repositories",
+      "jurisdiction": "ON",
+      "city": "Waterloo",
+      "entry_type": [
+        "archive",
+        "platform",
+        "research-paper"
+      ],
+      "url": "https://uwspace.uwaterloo.ca/",
+      "summary": "University of Waterloo open-access institutional repository providing permanent public access to electronic theses, dissertations, and scholarly research outputs.",
+      "creators": [
+        "University of Waterloo Library"
+      ],
+      "coverage": {
+        "scope": "university-repository"
+      },
+      "access": "free-open",
+      "status": "active",
+      "tech_stack": [
+        "DSpace"
+      ],
+      "tags": [
+        "repository",
+        "open-access",
+        "uwaterloo",
+        "ontario",
+        "theses"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "Verified HTTP 200 via direct urllib GET check."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "col-education-oer",
+        "added_date": "2026-12-28"
+      },
+      "collection": "canada-open-education",
+      "collection_name": "Canada Open Education, Publishing & Repositories",
+      "category_name": "Canadian University Institutional Repositories",
+      "dimension": "science-health-education"
+    },
+    {
+      "id": "western-open-repository",
+      "name": "Western University Open Repository",
+      "category": "institutional-repositories",
+      "jurisdiction": "ON",
+      "city": "London",
+      "entry_type": [
+        "archive",
+        "platform",
+        "research-paper"
+      ],
+      "url": "https://uwo.scholaris.ca/",
+      "summary": "Western University open-access institutional repository hosted on Scholaris replacing legacy Scholarship@Western for theses, dissertations, and open-access publications.",
+      "creators": [
+        "Western Libraries"
+      ],
+      "coverage": {
+        "scope": "university-repository"
+      },
+      "access": "free-open",
+      "status": "active",
+      "tech_stack": [
+        "DSpace",
+        "Scholaris"
+      ],
+      "tags": [
+        "repository",
+        "open-access",
+        "western",
+        "ontario",
+        "theses"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "Verified HTTP 200 via direct urllib GET check. Legacy ir.lib.uwo.ca migrated to this Scholaris instance."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "col-education-oer",
+        "added_date": "2026-12-28"
+      },
+      "collection": "canada-open-education",
+      "collection_name": "Canada Open Education, Publishing & Repositories",
+      "category_name": "Canadian University Institutional Repositories",
+      "dimension": "science-health-education"
+    },
+    {
+      "id": "yorkspace-york",
+      "name": "YorkSpace (York University)",
+      "category": "institutional-repositories",
+      "jurisdiction": "ON",
+      "city": "Toronto",
+      "entry_type": [
+        "archive",
+        "platform",
+        "research-paper"
+      ],
+      "url": "https://yorkspace.library.yorku.ca/",
+      "summary": "York University open-access institutional repository collecting electronic theses, dissertations, faculty scholarship, and York research collections.",
+      "creators": [
+        "York University Libraries"
+      ],
+      "coverage": {
+        "scope": "university-repository"
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "repository",
+        "open-access",
+        "yorku",
+        "toronto",
+        "ontario"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "search-snippet",
+        "confidence": "medium",
+        "notes": "Automated urllib GET redirected to a browser challenge page (/challenge/); curl.exe -I returned HTTP 200. Confirmed active via search."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "col-education-oer",
+        "added_date": "2026-12-28"
+      },
+      "collection": "canada-open-education",
+      "collection_name": "Canada Open Education, Publishing & Repositories",
+      "category_name": "Canadian University Institutional Repositories",
+      "dimension": "science-health-education"
+    },
+    {
+      "id": "erudit-scholarly-platform",
+      "name": "Érudit",
+      "category": "open-publishing-journals",
+      "jurisdiction": "CA",
+      "entry_type": [
+        "platform",
+        "archive",
+        "scientific-portal"
+      ],
+      "url": "https://www.erudit.org/en/",
+      "related_urls": [
+        {
+          "label": "Érudit (Version française)",
+          "url": "https://www.erudit.org/fr/"
+        }
+      ],
+      "summary": "Non-profit inter-university consortium platform (UdeM, ULaval, UQAM) providing digital dissemination and open-access hosting for Canadian social sciences and humanities journals, books, theses, and proceedings.",
+      "creators": [
+        "Érudit Consortium (UdeM, ULaval, UQAM)"
+      ],
+      "coverage": {
+        "scope": "pan-canadian"
+      },
+      "access": "freemium",
+      "status": "active",
+      "tags": [
+        "scholarly-publishing",
+        "open-access",
+        "journals",
+        "humanities",
+        "bilingual"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "Verified HTTP 200 HTML via urllib and curl.exe. Most content is open access; recent issues of select journals use a moving wall."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "col-education-oer",
+        "added_date": "2026-12-28"
+      },
+      "collection": "canada-open-education",
+      "collection_name": "Canada Open Education, Publishing & Repositories",
+      "city": "",
+      "category_name": "Open Scholarly Publishing, Journals & Consortia",
+      "dimension": "science-health-education"
+    }
+  ]
+}

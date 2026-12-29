@@ -1,0 +1,35 @@
+id: 'fnigc-ocap'
+name: 'FNIGC & First Nations Principles of OCAP®'
+category: 'governance-data-sovereignty'
+jurisdiction: CA
+entry_type:
+  - platform
+  - document
+url: 'https://fnigc.ca/ocap-training/'
+related_urls:
+  - label: FNIGC Home
+    url: 'https://fnigc.ca/'
+summary: 'Official resource of the First Nations Information Governance Centre presenting the First Nations Principles of OCAP® (Ownership, Control, Access, and Possession) governing First Nations data sovereignty in Canada.'
+creators:
+  - First Nations Information Governance Centre (FNIGC)
+coverage:
+  scope: 'pan-canadian'
+  area_notes: 'Canada-wide First Nations data governance standard.'
+access: 'free-open'
+status: active
+tags:
+  - ocap
+  - 'data-sovereignty'
+  - fnigc
+  - governance
+  - 'first-nations'
+last_verified: '2026-12-28'
+verification:
+  method: 'search-snippet'
+  confidence: high
+  notes: 'Python urllib received Cloudflare 403 WAF; curl.exe -sI returned HTTP/1.1 200 OK (title: The First Nations Principles of OCAP®).'
+provenance:
+  discovered_via: 'web-search'
+  added_by: 'col-indigenous-languages'
+  added_date: '2026-12-28'
+notes: 'Core reference guiding EyeEh-deep''s link-only, zero-scraping policy for Indigenous resources.'

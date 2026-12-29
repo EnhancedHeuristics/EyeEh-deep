@@ -1,0 +1,33 @@
+id: "sedarplus-filings"
+name: "SEDAR+ Canadian Securities Filings"
+category: "macroeconomics-finance"
+jurisdiction: "CA"
+entry_type:
+  - "registry"
+  - "platform"
+url: "https://www.sedarplus.ca/home/"
+summary: "National web-based securities filing and public disclosure system operated for the Canadian Securities Administrators (CSA), providing access to issuer profiles, financial statements, prospectuses, and cease trade orders."
+creators:
+  - "Canadian Securities Administrators"
+coverage:
+  scope: "canada-wide"
+access: "free-open"
+status: "active"
+formats:
+  - "HTML"
+  - "PDF"
+tags:
+  - "securities"
+  - "filings"
+  - "capital-markets"
+  - "disclosure"
+  - "csa"
+last_verified: "2026-12-28"
+verification:
+  method: "search-snippet"
+  confidence: "medium"
+  notes: "Automated probe received a Radware bot-protection challenge page (HTTP 200); verified via search snippets and CSA references."
+provenance:
+  discovered_via: "web-search"
+  added_by: "col-economy-housing"
+  added_date: "2026-12-28"

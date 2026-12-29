@@ -122,8 +122,57 @@
       "order": 7
     }
   ],
-  "count": 20,
+  "count": 38,
   "entries": [
+    {
+      "id": "brampton-geohub",
+      "name": "Brampton GeoHub",
+      "category": "provincial-regional-gis",
+      "city": "Brampton",
+      "entry_type": [
+        "open-data-portal",
+        "web-app"
+      ],
+      "url": "https://geohub.brampton.ca/",
+      "summary": "Official ArcGIS Hub geospatial portal for the City of Brampton offering downloadable municipal GIS datasets, zoning maps, transit schedules, StoryMaps, and interactive dashboards.",
+      "creators": [
+        "City of Brampton"
+      ],
+      "coverage": {
+        "scope": "ontario-provincial"
+      },
+      "access": "free-open",
+      "status": "active",
+      "formats": [
+        "GeoJSON",
+        "Shapefile",
+        "CSV",
+        "Esri REST"
+      ],
+      "tags": [
+        "brampton",
+        "peel-region",
+        "geohub",
+        "open-data",
+        "gis"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "Verified HTTP 200 on geohub.brampton.ca."
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "enrich-central-on-qc",
+        "added_date": "2026-12-28"
+      },
+      "collection": "ontario-ottawa-3d",
+      "collection_name": "Ottawa-Gatineau & Regional Ontario 3D Index",
+      "jurisdiction": "ON",
+      "category_name": "Regional Ontario Imagery & Open GIS (Outside Toronto)",
+      "dimension": "geospatial-maps"
+    },
     {
       "id": "parliament-buildings-lowpoly-3d",
       "name": "Canadian Parliament Buildings Low-Polygon 3D Models",
@@ -216,6 +265,159 @@
       "jurisdiction": "ON",
       "category_name": "Digital Twins, 3D Viewers & Conceptual Models",
       "dimension": "3d-spatial"
+    },
+    {
+      "id": "barrie-open-data",
+      "name": "City of Barrie Open Data Portal",
+      "category": "provincial-regional-gis",
+      "city": "Barrie",
+      "entry_type": [
+        "open-data-portal",
+        "dataset"
+      ],
+      "url": "https://opendata.barrie.ca/",
+      "summary": "Official open data portal for the City of Barrie providing downloadable vector and raster GIS datasets covering wards, zoning, transit, parcels, and Lake Simcoe shoreline features.",
+      "creators": [
+        "City of Barrie"
+      ],
+      "coverage": {
+        "scope": "ontario-provincial"
+      },
+      "access": "free-open",
+      "status": "active",
+      "formats": [
+        "GeoJSON",
+        "Shapefile",
+        "CSV",
+        "Esri REST"
+      ],
+      "tags": [
+        "barrie",
+        "simcoe-county",
+        "open-data",
+        "gis",
+        "municipal"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "Verified HTTP 200 on opendata.barrie.ca."
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "enrich-central-on-qc",
+        "added_date": "2026-12-28"
+      },
+      "collection": "ontario-ottawa-3d",
+      "collection_name": "Ottawa-Gatineau & Regional Ontario 3D Index",
+      "jurisdiction": "ON",
+      "category_name": "Regional Ontario Imagery & Open GIS (Outside Toronto)",
+      "dimension": "geospatial-maps"
+    },
+    {
+      "id": "greater-sudbury-open-data",
+      "name": "City of Greater Sudbury Open Data",
+      "category": "provincial-regional-gis",
+      "city": "Greater Sudbury",
+      "entry_type": [
+        "open-data-portal",
+        "dataset"
+      ],
+      "url": "https://opendata.greatersudbury.ca/",
+      "summary": "Official open data portal for the City of Greater Sudbury distributing Northern Ontario spatial datasets including zoning, land use, parcel boundaries, survey control, and municipal assets.",
+      "creators": [
+        "City of Greater Sudbury"
+      ],
+      "coverage": {
+        "scope": "ontario-provincial"
+      },
+      "access": "free-open",
+      "status": "active",
+      "formats": [
+        "GeoJSON",
+        "Shapefile",
+        "CSV",
+        "Esri REST"
+      ],
+      "tags": [
+        "sudbury",
+        "northern-ontario",
+        "open-data",
+        "gis",
+        "municipal"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "Verified HTTP 200 on opendata.greatersudbury.ca."
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "enrich-central-on-qc",
+        "added_date": "2026-12-28"
+      },
+      "collection": "ontario-ottawa-3d",
+      "collection_name": "Ottawa-Gatineau & Regional Ontario 3D Index",
+      "jurisdiction": "ON",
+      "category_name": "Regional Ontario Imagery & Open GIS (Outside Toronto)",
+      "dimension": "geospatial-maps"
+    },
+    {
+      "id": "guelph-geodatahub",
+      "name": "City of Guelph Maps & GeoDataHub",
+      "category": "provincial-regional-gis",
+      "city": "Guelph",
+      "entry_type": [
+        "open-data-portal",
+        "web-app"
+      ],
+      "url": "https://guelph.ca/living/getting-around/mapping/",
+      "related_urls": [
+        {
+          "label": "Guelph ArcGIS Online Portal",
+          "url": "https://guelph.maps.arcgis.com/home/index.html"
+        }
+      ],
+      "summary": "Official mapping hub for the City of Guelph linking to its ArcGIS-powered GeoDataHub with downloadable property lines, contours, zoning, parks, trees, and aerial imagery.",
+      "creators": [
+        "City of Guelph"
+      ],
+      "coverage": {
+        "scope": "waterloo-region"
+      },
+      "access": "free-open",
+      "status": "active",
+      "formats": [
+        "GeoJSON",
+        "Shapefile",
+        "CSV",
+        "Esri REST"
+      ],
+      "tags": [
+        "guelph",
+        "open-data",
+        "arcgis",
+        "gis",
+        "maps"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "Verified HTTP 200 on guelph.ca/living/getting-around/mapping/ and guelph.maps.arcgis.com."
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "enrich-central-on-qc",
+        "added_date": "2026-12-28"
+      },
+      "collection": "ontario-ottawa-3d",
+      "collection_name": "Ottawa-Gatineau & Regional Ontario 3D Index",
+      "jurisdiction": "ON",
+      "category_name": "Regional Ontario Imagery & Open GIS (Outside Toronto)",
+      "dimension": "geospatial-maps"
     },
     {
       "id": "kitchener-downtown-3d-model",
@@ -321,6 +523,61 @@
       "provenance": {
         "discovered_via": "open-data-portal",
         "added_by": "col-national-on",
+        "added_date": "2026-12-28"
+      },
+      "collection": "ontario-ottawa-3d",
+      "collection_name": "Ottawa-Gatineau & Regional Ontario 3D Index",
+      "jurisdiction": "ON",
+      "category_name": "Regional Ontario Imagery & Open GIS (Outside Toronto)",
+      "dimension": "geospatial-maps"
+    },
+    {
+      "id": "markham-open-data",
+      "name": "City of Markham Open Data Portal",
+      "category": "provincial-regional-gis",
+      "city": "Markham",
+      "entry_type": [
+        "open-data-portal",
+        "dataset"
+      ],
+      "url": "https://data-markham.opendata.arcgis.com/",
+      "related_urls": [
+        {
+          "label": "York Region Open Data Hub",
+          "url": "https://york-region-york.hub.arcgis.com/"
+        }
+      ],
+      "summary": "Official ArcGIS Hub open data portal for the City of Markham publishing civic addresses, single-line road networks, heritage conservation districts, parks, and survey control benchmarks.",
+      "creators": [
+        "City of Markham"
+      ],
+      "coverage": {
+        "scope": "ontario-provincial"
+      },
+      "access": "free-open",
+      "status": "active",
+      "formats": [
+        "GeoJSON",
+        "Shapefile",
+        "CSV",
+        "Esri REST"
+      ],
+      "tags": [
+        "markham",
+        "york-region",
+        "open-data",
+        "arcgis",
+        "gis"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "Verified HTTP 200 on data-markham.opendata.arcgis.com."
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "enrich-central-on-qc",
         "added_date": "2026-12-28"
       },
       "collection": "ontario-ottawa-3d",
@@ -469,6 +726,153 @@
       "dimension": "3d-spatial"
     },
     {
+      "id": "peterborough-gis-open-data",
+      "name": "City of Peterborough GIS Open Data",
+      "category": "provincial-regional-gis",
+      "city": "Peterborough",
+      "entry_type": [
+        "open-data-portal",
+        "dataset"
+      ],
+      "url": "https://data-ptbo.opendata.arcgis.com/",
+      "summary": "Official ArcGIS Hub open data portal for the City of Peterborough publishing address points, property fabric lines, neighbourhood demographics, and municipal GIS layers.",
+      "creators": [
+        "City of Peterborough"
+      ],
+      "coverage": {
+        "scope": "ontario-provincial"
+      },
+      "access": "free-open",
+      "status": "active",
+      "formats": [
+        "Shapefile",
+        "GeoJSON",
+        "KML",
+        "CSV"
+      ],
+      "tags": [
+        "peterborough",
+        "open-data",
+        "arcgis",
+        "gis",
+        "municipal"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "Verified HTTP 200 on data-ptbo.opendata.arcgis.com."
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "enrich-central-on-qc",
+        "added_date": "2026-12-28"
+      },
+      "collection": "ontario-ottawa-3d",
+      "collection_name": "Ottawa-Gatineau & Regional Ontario 3D Index",
+      "jurisdiction": "ON",
+      "category_name": "Regional Ontario Imagery & Open GIS (Outside Toronto)",
+      "dimension": "geospatial-maps"
+    },
+    {
+      "id": "thunder-bay-open-data",
+      "name": "City of Thunder Bay Open Data Hub",
+      "category": "provincial-regional-gis",
+      "city": "Thunder Bay",
+      "entry_type": [
+        "open-data-portal",
+        "dataset"
+      ],
+      "url": "https://open-data-city-of-thunder-bay-thunderbay.hub.arcgis.com/",
+      "summary": "Official ArcGIS Hub open data portal for the City of Thunder Bay serving municipal geospatial features, zoning, infrastructure, and Lake Superior regional planning datasets.",
+      "creators": [
+        "City of Thunder Bay"
+      ],
+      "coverage": {
+        "scope": "ontario-provincial"
+      },
+      "access": "free-open",
+      "status": "active",
+      "formats": [
+        "GeoJSON",
+        "Shapefile",
+        "CSV",
+        "Esri REST"
+      ],
+      "tags": [
+        "thunder-bay",
+        "northern-ontario",
+        "open-data",
+        "arcgis",
+        "gis"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "Verified HTTP 200 on open-data-city-of-thunder-bay-thunderbay.hub.arcgis.com."
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "enrich-central-on-qc",
+        "added_date": "2026-12-28"
+      },
+      "collection": "ontario-ottawa-3d",
+      "collection_name": "Ottawa-Gatineau & Regional Ontario 3D Index",
+      "jurisdiction": "ON",
+      "category_name": "Regional Ontario Imagery & Open GIS (Outside Toronto)",
+      "dimension": "geospatial-maps"
+    },
+    {
+      "id": "vaughan-open-data",
+      "name": "City of Vaughan Open Data Hub",
+      "category": "provincial-regional-gis",
+      "city": "Vaughan",
+      "entry_type": [
+        "open-data-portal",
+        "dataset"
+      ],
+      "url": "https://data-vaughan.opendata.arcgis.com/",
+      "summary": "ArcGIS Hub open data catalogue for the City of Vaughan providing municipal boundaries, parcel fabric, road networks, planning layers, and infrastructure datasets in York Region.",
+      "creators": [
+        "City of Vaughan"
+      ],
+      "coverage": {
+        "scope": "ontario-provincial"
+      },
+      "access": "free-open",
+      "status": "active",
+      "formats": [
+        "GeoJSON",
+        "Shapefile",
+        "CSV",
+        "Esri REST"
+      ],
+      "tags": [
+        "vaughan",
+        "york-region",
+        "open-data",
+        "arcgis",
+        "gis"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "Verified HTTP 200 on data-vaughan.opendata.arcgis.com."
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "enrich-central-on-qc",
+        "added_date": "2026-12-28"
+      },
+      "collection": "ontario-ottawa-3d",
+      "collection_name": "Ottawa-Gatineau & Regional Ontario 3D Index",
+      "jurisdiction": "ON",
+      "category_name": "Regional Ontario Imagery & Open GIS (Outside Toronto)",
+      "dimension": "geospatial-maps"
+    },
+    {
       "id": "waterloo-buildings-open-data",
       "name": "City of Waterloo - Building Footprints",
       "category": "provincial-regional-gis",
@@ -518,6 +922,104 @@
       "jurisdiction": "ON",
       "category_name": "Regional Ontario Imagery & Open GIS (Outside Toronto)",
       "dimension": "geospatial-maps"
+    },
+    {
+      "id": "windsor-open-data",
+      "name": "City of Windsor Open Data Catalogue",
+      "category": "provincial-regional-gis",
+      "city": "Windsor",
+      "entry_type": [
+        "open-data-portal",
+        "dataset"
+      ],
+      "url": "https://opendata.citywindsor.ca/",
+      "summary": "Official open data catalogue for the City of Windsor publishing downloadable spatial layers for transit routes, trails, sewers, parcels, zoning, and border-city infrastructure.",
+      "creators": [
+        "City of Windsor"
+      ],
+      "coverage": {
+        "scope": "london-southwestern-on"
+      },
+      "access": "free-open",
+      "status": "active",
+      "formats": [
+        "CSV",
+        "Shapefile",
+        "GeoJSON",
+        "KML"
+      ],
+      "tags": [
+        "windsor",
+        "southwestern-ontario",
+        "open-data",
+        "gis",
+        "municipal"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "Verified HTTP 200 on opendata.citywindsor.ca."
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "enrich-central-on-qc",
+        "added_date": "2026-12-28"
+      },
+      "collection": "ontario-ottawa-3d",
+      "collection_name": "Ottawa-Gatineau & Regional Ontario 3D Index",
+      "jurisdiction": "ON",
+      "category_name": "Regional Ontario Imagery & Open GIS (Outside Toronto)",
+      "dimension": "geospatial-maps"
+    },
+    {
+      "id": "credit-valley-conservation-hub",
+      "name": "Credit Valley Conservation Open Data Hub",
+      "category": "watershed-flood-models",
+      "city": "Mississauga",
+      "entry_type": [
+        "open-data-portal",
+        "dataset"
+      ],
+      "url": "https://cvc-camaps.opendata.arcgis.com/",
+      "summary": "ArcGIS Hub open data portal from Credit Valley Conservation distributing Credit River watershed boundaries, regulated hazard areas, natural heritage systems, and monitoring layers.",
+      "creators": [
+        "Credit Valley Conservation"
+      ],
+      "coverage": {
+        "scope": "ontario-provincial"
+      },
+      "access": "free-open",
+      "status": "active",
+      "formats": [
+        "GeoJSON",
+        "Shapefile",
+        "CSV",
+        "Esri REST"
+      ],
+      "tags": [
+        "cvc",
+        "watershed",
+        "floodplain",
+        "conservation",
+        "arcgis"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "Verified HTTP 200 on cvc-camaps.opendata.arcgis.com."
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "enrich-central-on-qc",
+        "added_date": "2026-12-28"
+      },
+      "collection": "ontario-ottawa-3d",
+      "collection_name": "Ottawa-Gatineau & Regional Ontario 3D Index",
+      "jurisdiction": "ON",
+      "category_name": "Conservation Authority & Flood Hazard Mapping",
+      "dimension": "environment-climate"
     },
     {
       "id": "geoottawa-interactive-map",
@@ -606,6 +1108,110 @@
       "dimension": "environment-climate"
     },
     {
+      "id": "kitchener-geohub",
+      "name": "Kitchener GeoHub",
+      "category": "digital-twins-viewers",
+      "city": "Kitchener",
+      "entry_type": [
+        "open-data-portal",
+        "web-app"
+      ],
+      "url": "https://open-kitchenergis.opendata.arcgis.com/",
+      "summary": "Official ArcGIS Hub geospatial portal for the City of Kitchener uniting downloadable municipal GIS datasets, zoning viewers, infrastructure maps, and civic planning apps.",
+      "creators": [
+        "City of Kitchener"
+      ],
+      "coverage": {
+        "scope": "waterloo-region"
+      },
+      "access": "free-open",
+      "status": "active",
+      "formats": [
+        "GeoJSON",
+        "Shapefile",
+        "CSV",
+        "Esri REST"
+      ],
+      "tags": [
+        "kitchener",
+        "waterloo-region",
+        "geohub",
+        "arcgis",
+        "gis"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "Verified HTTP 200 on open-kitchenergis.opendata.arcgis.com."
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "enrich-central-on-qc",
+        "added_date": "2026-12-28"
+      },
+      "collection": "ontario-ottawa-3d",
+      "collection_name": "Ottawa-Gatineau & Regional Ontario 3D Index",
+      "jurisdiction": "ON",
+      "category_name": "Digital Twins, 3D Viewers & Conceptual Models",
+      "dimension": "3d-spatial"
+    },
+    {
+      "id": "mississauga-open-data",
+      "name": "Mississauga Open Data Hub",
+      "category": "provincial-regional-gis",
+      "city": "Mississauga",
+      "entry_type": [
+        "open-data-portal",
+        "dataset"
+      ],
+      "url": "https://data.mississauga.ca/",
+      "related_urls": [
+        {
+          "label": "Mississauga ArcGIS Online Portal",
+          "url": "https://mississauga.maps.arcgis.com/home/index.html"
+        }
+      ],
+      "summary": "Official ArcGIS Hub open data portal for the City of Mississauga publishing LOD2 3D building massing tiles, LiDAR-derived contours, parcels, transit, and municipal GIS layers.",
+      "creators": [
+        "City of Mississauga"
+      ],
+      "coverage": {
+        "scope": "ontario-provincial"
+      },
+      "access": "free-open",
+      "status": "active",
+      "formats": [
+        "GeoJSON",
+        "Shapefile",
+        "CSV",
+        "Esri REST"
+      ],
+      "tags": [
+        "mississauga",
+        "peel-region",
+        "open-data",
+        "3d-massing",
+        "gis"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "Verified HTTP 200 on data.mississauga.ca and mississauga.maps.arcgis.com."
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "enrich-central-on-qc",
+        "added_date": "2026-12-28"
+      },
+      "collection": "ontario-ottawa-3d",
+      "collection_name": "Ottawa-Gatineau & Regional Ontario 3D Index",
+      "jurisdiction": "ON",
+      "category_name": "Regional Ontario Imagery & Open GIS (Outside Toronto)",
+      "dimension": "geospatial-maps"
+    },
+    {
       "id": "ncc-capital-region-hub",
       "name": "National Capital Commission (NCC) Open Data Hub",
       "category": "ottawa-3d-data",
@@ -657,6 +1263,165 @@
       "jurisdiction": "ON",
       "category_name": "Ottawa-Gatineau & NCR Open 3D & GIS Data",
       "dimension": "geospatial-maps"
+    },
+    {
+      "id": "burlington-navigate-geohub",
+      "name": "Navigate Burlington Open Data",
+      "category": "provincial-regional-gis",
+      "city": "Burlington",
+      "entry_type": [
+        "open-data-portal",
+        "web-app"
+      ],
+      "url": "https://navburl-burlington.opendata.arcgis.com/",
+      "related_urls": [
+        {
+          "label": "Burlington ArcGIS Online Portal",
+          "url": "https://burlington.maps.arcgis.com/home/index.html"
+        }
+      ],
+      "summary": "Official ArcGIS Hub portal for the City of Burlington uniting its open data catalogue, tree inventory apps, zoning viewers, and interactive municipal web maps.",
+      "creators": [
+        "City of Burlington"
+      ],
+      "coverage": {
+        "scope": "ontario-provincial"
+      },
+      "access": "free-open",
+      "status": "active",
+      "formats": [
+        "GeoJSON",
+        "Shapefile",
+        "CSV",
+        "Esri REST"
+      ],
+      "tags": [
+        "burlington",
+        "halton-region",
+        "open-data",
+        "arcgis",
+        "gis"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "Verified HTTP 200 on navburl-burlington.opendata.arcgis.com."
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "enrich-central-on-qc",
+        "added_date": "2026-12-28"
+      },
+      "collection": "ontario-ottawa-3d",
+      "collection_name": "Ottawa-Gatineau & Regional Ontario 3D Index",
+      "jurisdiction": "ON",
+      "category_name": "Regional Ontario Imagery & Open GIS (Outside Toronto)",
+      "dimension": "geospatial-maps"
+    },
+    {
+      "id": "niagara-open-data",
+      "name": "Niagara Open Data Portal",
+      "category": "provincial-regional-gis",
+      "city": "Thorold",
+      "entry_type": [
+        "open-data-portal",
+        "dataset"
+      ],
+      "url": "https://niagaraopendata.ca/",
+      "summary": "Collaborative regional open data portal for Niagara Region and participating local municipalities providing GIS layers, heritage properties, boundaries, and economic datasets.",
+      "creators": [
+        "Niagara Region"
+      ],
+      "coverage": {
+        "scope": "hamilton-niagara"
+      },
+      "access": "free-open",
+      "status": "active",
+      "formats": [
+        "Shapefile",
+        "GeoJSON",
+        "KML",
+        "CSV"
+      ],
+      "tags": [
+        "niagara",
+        "open-data",
+        "gis",
+        "regional",
+        "heritage"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "Verified HTTP 200 on niagaraopendata.ca."
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "enrich-central-on-qc",
+        "added_date": "2026-12-28"
+      },
+      "collection": "ontario-ottawa-3d",
+      "collection_name": "Ottawa-Gatineau & Regional Ontario 3D Index",
+      "jurisdiction": "ON",
+      "category_name": "Regional Ontario Imagery & Open GIS (Outside Toronto)",
+      "dimension": "geospatial-maps"
+    },
+    {
+      "id": "npca-open-data-hub",
+      "name": "Niagara Peninsula Conservation Authority Open Data",
+      "category": "watershed-flood-models",
+      "city": "Welland",
+      "entry_type": [
+        "open-data-portal",
+        "dataset"
+      ],
+      "url": "https://npca-camaps.opendata.arcgis.com/",
+      "related_urls": [
+        {
+          "label": "NPCA Official Site",
+          "url": "https://npca.ca/"
+        }
+      ],
+      "summary": "ArcGIS Hub open data portal operated by the Niagara Peninsula Conservation Authority providing natural hazard, natural heritage, watershed boundary, and terrain layers.",
+      "creators": [
+        "Niagara Peninsula Conservation Authority"
+      ],
+      "coverage": {
+        "scope": "hamilton-niagara"
+      },
+      "access": "free-open",
+      "status": "active",
+      "formats": [
+        "GeoJSON",
+        "Shapefile",
+        "CSV",
+        "Esri REST"
+      ],
+      "tags": [
+        "npca",
+        "niagara",
+        "watershed",
+        "flood-hazard",
+        "conservation"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "Verified HTTP 200 on npca-camaps.opendata.arcgis.com and npca.ca."
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "enrich-central-on-qc",
+        "added_date": "2026-12-28"
+      },
+      "collection": "ontario-ottawa-3d",
+      "collection_name": "Ottawa-Gatineau & Regional Ontario 3D Index",
+      "jurisdiction": "ON",
+      "category_name": "Conservation Authority & Flood Hazard Mapping",
+      "dimension": "environment-climate"
     },
     {
       "id": "oc-transpo-developer-gtfs",
@@ -1093,6 +1858,161 @@
       "jurisdiction": "ON",
       "category_name": "Conservation Authority & Flood Hazard Mapping",
       "dimension": "environment-climate"
+    },
+    {
+      "id": "sault-ste-marie-arcgis",
+      "name": "Sault Ste. Marie GIS & ArcGIS Portal",
+      "category": "provincial-regional-gis",
+      "city": "Sault Ste. Marie",
+      "entry_type": [
+        "web-app",
+        "platform"
+      ],
+      "url": "https://saultstemarie.maps.arcgis.com/home/index.html",
+      "related_urls": [
+        {
+          "label": "Sault Ste. Marie Region Conservation Authority",
+          "url": "https://ssmrca.ca/"
+        }
+      ],
+      "summary": "Municipal ArcGIS Online portal for the City of Sault Ste. Marie hosting interactive civic infrastructure, zoning, parcel, and environmental mapping layers in Algoma.",
+      "creators": [
+        "City of Sault Ste. Marie"
+      ],
+      "coverage": {
+        "scope": "ontario-provincial"
+      },
+      "access": "free-open",
+      "status": "active",
+      "formats": [
+        "Esri REST",
+        "Web Map"
+      ],
+      "tags": [
+        "sault-ste-marie",
+        "algoma",
+        "northern-ontario",
+        "arcgis",
+        "gis"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "Verified HTTP 200 on saultstemarie.maps.arcgis.com/home/index.html and ssmrca.ca."
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "enrich-central-on-qc",
+        "added_date": "2026-12-28"
+      },
+      "collection": "ontario-ottawa-3d",
+      "collection_name": "Ottawa-Gatineau & Regional Ontario 3D Index",
+      "jurisdiction": "ON",
+      "category_name": "Regional Ontario Imagery & Open GIS (Outside Toronto)",
+      "dimension": "geospatial-maps"
+    },
+    {
+      "id": "oakville-open-data",
+      "name": "Town of Oakville Open Data Portal",
+      "category": "provincial-regional-gis",
+      "city": "Oakville",
+      "entry_type": [
+        "open-data-portal",
+        "dataset"
+      ],
+      "url": "https://portal-exploreoakville.opendata.arcgis.com/",
+      "related_urls": [
+        {
+          "label": "Halton Region GeoHub",
+          "url": "https://geohub-halton.opendata.arcgis.com/"
+        }
+      ],
+      "summary": "Official ArcGIS Hub open data portal for the Town of Oakville covering municipal infrastructure, boundaries, parks, trails, planning, and environmental geospatial layers.",
+      "creators": [
+        "Town of Oakville"
+      ],
+      "coverage": {
+        "scope": "ontario-provincial"
+      },
+      "access": "free-open",
+      "status": "active",
+      "formats": [
+        "GeoJSON",
+        "Shapefile",
+        "CSV",
+        "Esri REST"
+      ],
+      "tags": [
+        "oakville",
+        "halton-region",
+        "open-data",
+        "arcgis",
+        "gis"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "Verified HTTP 200 on portal-exploreoakville.opendata.arcgis.com."
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "enrich-central-on-qc",
+        "added_date": "2026-12-28"
+      },
+      "collection": "ontario-ottawa-3d",
+      "collection_name": "Ottawa-Gatineau & Regional Ontario 3D Index",
+      "jurisdiction": "ON",
+      "category_name": "Regional Ontario Imagery & Open GIS (Outside Toronto)",
+      "dimension": "geospatial-maps"
+    },
+    {
+      "id": "yrt-open-data",
+      "name": "York Region Transit (YRT) Open Data",
+      "category": "transit-civic-3d",
+      "city": "Newmarket",
+      "entry_type": [
+        "dataset",
+        "telemetry-feed"
+      ],
+      "url": "https://www.yrt.ca/about-yrt/open-data/",
+      "summary": "Official developer and open data page for York Region Transit providing static GTFS schedules and real-time transit feeds covering Viva bus rapid transit and local routes across York Region.",
+      "creators": [
+        "York Region Transit"
+      ],
+      "coverage": {
+        "scope": "ontario-provincial"
+      },
+      "access": "free-open",
+      "status": "active",
+      "formats": [
+        "GTFS",
+        "GTFS-RT"
+      ],
+      "tags": [
+        "yrt",
+        "viva",
+        "york-region",
+        "gtfs",
+        "transit"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "Verified HTTP 200 on yrt.ca/about-yrt/open-data/."
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "enrich-central-on-qc",
+        "added_date": "2026-12-28"
+      },
+      "collection": "ontario-ottawa-3d",
+      "collection_name": "Ottawa-Gatineau & Regional Ontario 3D Index",
+      "jurisdiction": "ON",
+      "category_name": "Transit Feeds & 3D Civic Visualizations",
+      "dimension": "civic-transit"
     }
   ]
 }

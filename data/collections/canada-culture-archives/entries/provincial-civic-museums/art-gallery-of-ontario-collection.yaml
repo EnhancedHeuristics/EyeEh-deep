@@ -1,0 +1,31 @@
+id: art-gallery-of-ontario-collection
+name: Art Gallery of Ontario (AGO) Collection
+category: provincial-civic-museums
+jurisdiction: 'ON'
+city: Toronto
+entry_type:
+  - museum-archive
+  - platform
+url: https://ago.ca/collection
+summary: Online collection overview for the Art Gallery of Ontario in Toronto, featuring Canadian historical art, Indigenous works, European masters, photography, and contemporary art.
+creators:
+  - Art Gallery of Ontario
+coverage:
+  scope: provincial-regional
+access: free-open
+status: active
+tags:
+  - ago
+  - art
+  - gallery
+  - toronto
+  - ontario
+last_verified: '2026-12-28'
+verification:
+  method: search-snippet
+  confidence: medium
+  notes: Official HTTPS URL confirmed via web search; automated HTTP requests receive WAF 403.
+provenance:
+  discovered_via: web-search
+  added_by: col-culture-libraries
+  added_date: '2026-12-28'

@@ -1,0 +1,31 @@
+id: geodiscover-alberta
+name: GeoDiscover Alberta Portal
+category: interactive-web-maps
+entry_type:
+  - open-data-portal
+  - web-app
+  - platform
+url: https://geodiscover.alberta.ca/
+summary: Provincial geospatial discovery portal for Alberta providing interactive web map viewers, elevation and hydrography catalogues, and baseline spatial datasets across the province.
+creators:
+  - Government of Alberta
+coverage:
+  scope: alberta-provincial
+  area_notes: Province-wide Alberta geospatial coverage.
+access: free-open
+status: active
+tags:
+  - alberta
+  - geodiscover
+  - geospatial
+  - web-map
+  - open-data
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+  notes: HTTP 200 verified ('GeoDiscover Alberta').
+provenance:
+  discovered_via: open-data-portal
+  added_by: enrich-west-prairies
+  added_date: '2026-12-28'

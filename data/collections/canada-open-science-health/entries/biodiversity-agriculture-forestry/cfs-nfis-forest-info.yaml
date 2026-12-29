@@ -1,0 +1,34 @@
+id: "cfs-nfis-forest-info"
+name: "National Forest Information System (NFIS)"
+category: "biodiversity-agriculture-forestry"
+entry_type:
+  - "scientific-portal"
+  - "platform"
+  - "dataset"
+url: "https://ca.nfis.org/"
+summary: "Collaborative federal, provincial, and territorial platform supporting Canada's National Forest Inventory and sharing authoritative forest-cover, sustainability, and disturbance information."
+creators:
+  - "Canadian Forest Service"
+  - "Natural Resources Canada"
+coverage:
+  scope: "canada-wide"
+access: "free-open"
+status: "active"
+formats:
+  - "HTML"
+  - "GeoTIFF"
+  - "CSV"
+tags:
+  - "forestry"
+  - "cfs"
+  - "nfi"
+  - "forest-inventory"
+  - "canada"
+last_verified: "2026-12-28"
+verification:
+  method: "fetched-page"
+  confidence: "high"
+provenance:
+  discovered_via: "open-data-portal"
+  added_by: "col-science-health"
+  added_date: "2026-12-28"

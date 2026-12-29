@@ -1,0 +1,35 @@
+id: opendatatoronto-r-package
+name: opendatatoronto — R Client for Toronto Open Data
+category: official-open-data
+entry_type:
+  - source-code
+  - tool-library
+url: https://github.com/sharlagelfand/opendatatoronto
+summary: Open-source R package offering programmatic discovery and download of datasets from the City of Toronto Open Data Portal for reproducible spatial and civic analysis.
+creators:
+  - Sharla Gelfand
+last_updated: '2025-04-02'
+coverage:
+  scope: city-of-toronto
+access: free-open
+status: active
+open_source: true
+tech_stack:
+  - R
+  - CKAN API
+key_metrics: 65 GitHub stars
+tags:
+  - toronto
+  - open-data
+  - r-package
+  - ckan
+  - api
+last_verified: '2026-12-28'
+verification:
+  method: github-api
+  confidence: high
+  notes: 'Verified via GitHub API (65 stars, pushed 2025-04-02).'
+provenance:
+  discovered_via: github
+  added_by: enrich-central-on-qc
+  added_date: '2026-12-28'

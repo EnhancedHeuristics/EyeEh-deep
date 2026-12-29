@@ -1,0 +1,32 @@
+id: "triumf-particle-accelerator"
+name: "TRIUMF (Canada's Particle Accelerator Centre)"
+category: "physics-research-computing"
+jurisdiction: "BC"
+entry_type:
+  - "scientific-portal"
+  - "platform"
+url: "https://triumf.ca/"
+summary: "Canada's national particle accelerator centre in Vancouver conducting nuclear, particle, accelerator, and life-sciences research with open publications, detector initiatives, and public science programs."
+creators:
+  - "TRIUMF"
+coverage:
+  scope: "canada-wide"
+access: "free-open"
+status: "active"
+formats:
+  - "HTML"
+  - "PDF"
+tags:
+  - "physics"
+  - "accelerator"
+  - "nuclear"
+  - "bc"
+  - "canada"
+last_verified: "2026-12-28"
+verification:
+  method: "fetched-page"
+  confidence: "high"
+provenance:
+  discovered_via: "academic"
+  added_by: "col-science-health"
+  added_date: "2026-12-28"

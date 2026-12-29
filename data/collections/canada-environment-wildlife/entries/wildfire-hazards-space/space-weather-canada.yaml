@@ -1,0 +1,30 @@
+id: "space-weather-canada"
+name: "Space Weather Canada (CSWFC)"
+category: "wildfire-hazards-space"
+jurisdiction: "CA"
+entry_type:
+  - "scientific-portal"
+  - "telemetry-feed"
+url: "https://www.spaceweather.gc.ca/index-en.php"
+summary: "Canadian Space Weather Forecast Centre portal operated by Natural Resources Canada offering real-time geomagnetic monitoring, 24-to-48-hour forecasts across polar cap, auroral, and sub-auroral zones, and infrastructure hazard alerts."
+creators:
+  - "Natural Resources Canada (Canadian Space Weather Forecast Centre)"
+coverage:
+  scope: "canada-wide"
+access: "free-open"
+status: "active"
+license: "Open Government Licence - Canada"
+tags:
+  - "space-weather"
+  - "geomagnetic"
+  - "aurora"
+  - "nrcan"
+last_verified: "2026-12-28"
+verification:
+  method: "fetched-page"
+  confidence: "high"
+  notes: "HTTP 200 verified; title 'Space Weather Canada'."
+provenance:
+  discovered_via: "web-search"
+  added_by: "col-climate-nature"
+  added_date: "2026-12-28"

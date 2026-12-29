@@ -1,0 +1,27 @@
+id: halifax-public-libraries
+name: Halifax Public Libraries
+category: heritage-museums-archives
+entry_type:
+- platform
+- civic-tool
+url: https://www.halifaxpubliclibraries.ca/
+summary: Public library system serving the Halifax Regional Municipality with branch directories, digital collections, catalogue search, and local history programming.
+creators:
+- Halifax Public Libraries
+coverage:
+  scope: halifax-regional
+access: free-open
+status: active
+tags:
+- library
+- halifax
+- civic
+- nova-scotia
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+provenance:
+  discovered_via: web-search
+  added_by: antigravity-agent
+  added_date: '2026-12-28'

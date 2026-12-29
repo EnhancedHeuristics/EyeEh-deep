@@ -1,0 +1,30 @@
+id: regina-transit-portal
+name: City of Regina Transit Portal
+category: transit-civic-tech
+city: Regina
+entry_type:
+  - civic-tool
+  - platform
+url: https://www.regina.ca/transportation-roads-parking/transit/
+summary: Official City of Regina transit hub detailing fixed-route schedules, route maps, service advisories, and rider resources supplementing Regina's open GTFS feed.
+creators:
+  - City of Regina
+coverage:
+  scope: regina-city
+  area_notes: City of Regina transit network.
+access: free-open
+status: active
+tags:
+  - regina
+  - transit
+  - bus
+  - maps
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+  notes: HTTP 200 verified ('City of Regina | Transit').
+provenance:
+  discovered_via: web-search
+  added_by: enrich-west-prairies
+  added_date: '2026-12-28'

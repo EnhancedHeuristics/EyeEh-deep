@@ -1,0 +1,36 @@
+id: ville-de-levis-geomatique
+name: Ville de Lévis — Portail et SIG
+category: official-open-data
+city: Lévis
+entry_type:
+  - open-data-portal
+  - web-app
+url: https://levis.maps.arcgis.com/home/index.html
+related_urls:
+  - label: Ville de Lévis
+    url: https://levis.ca/
+summary: 'Municipal ArcGIS Online mapping portal for the City of Lévis covering zoning, urban planning, municipal boundaries, and public infrastructure across the South Shore of Québec City.'
+creators:
+  - Ville de Lévis
+coverage:
+  scope: quebec-city
+access: free-open
+status: active
+formats:
+  - Esri REST
+  - Web Map
+tags:
+  - levis
+  - chaudiere-appalaches
+  - arcgis
+  - gis
+  - municipal
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+  notes: Verified HTTP 200 on levis.maps.arcgis.com/home/index.html and levis.ca. Données Québec org page blocked bot UA with HTTP 405.
+provenance:
+  discovered_via: open-data-portal
+  added_by: enrich-central-on-qc
+  added_date: '2026-12-28'

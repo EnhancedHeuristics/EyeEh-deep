@@ -1,0 +1,27 @@
+id: mvlwb-land-water-board
+name: Mackenzie Valley Land and Water Board (MVLWB)
+category: environment-climate-permafrost
+entry_type:
+- registry
+- platform
+url: https://mvlwb.com/
+summary: Co-management regulatory board overseeing land use permits and water licences in the Mackenzie Valley, providing open public registry access to applications and decisions.
+creators:
+- Mackenzie Valley Land and Water Board
+coverage:
+  scope: mackenzie-great-slave
+access: free-open
+status: active
+tags:
+- water
+- land-use
+- registry
+- nwt
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+provenance:
+  discovered_via: web-search
+  added_by: antigravity-agent
+  added_date: '2026-12-28'

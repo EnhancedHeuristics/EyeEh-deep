@@ -1,0 +1,33 @@
+id: ville-de-trois-rivieres-cartes
+name: Ville de Trois-Rivières — Cartes et géomatique
+category: official-open-data
+city: Trois-Rivières
+entry_type:
+  - platform
+  - open-data-portal
+url: https://www.v3r.net/
+related_urls:
+  - label: Données Québec — Trois-Rivières
+    url: https://www.donneesquebec.ca/recherche/organization/ville-de-trois-rivieres
+summary: 'Official portal of the City of Trois-Rivières providing access to its multiplatform interactive citizen map, JMap urban-planning GIS viewer, and Mauricie municipal datasets.'
+creators:
+  - Ville de Trois-Rivières
+coverage:
+  scope: quebec-provincial
+access: free-open
+status: active
+tags:
+  - trois-rivieres
+  - mauricie
+  - jmap
+  - gis
+  - open-data
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+  notes: Verified HTTP 200 on v3r.net; Données Québec org URL returned WAF HTTP 405.
+provenance:
+  discovered_via: open-data-portal
+  added_by: enrich-central-on-qc
+  added_date: '2026-12-28'

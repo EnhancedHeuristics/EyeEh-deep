@@ -1,0 +1,27 @@
+id: kings-landing-nb
+name: Kings Landing Historical Settlement
+category: heritage-archives
+entry_type:
+- museum-archive
+- platform
+url: https://kingslanding.nb.ca/
+summary: Official portal for the 19th-century living history museum along the Saint John River near Prince William, New Brunswick, showcasing heritage buildings and archival exhibits.
+creators:
+- Kings Landing Corporation
+coverage:
+  scope: new-brunswick-provincial
+access: in-person-ticketed
+status: active
+tags:
+- museum
+- living-history
+- heritage
+- new-brunswick
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+provenance:
+  discovered_via: web-search
+  added_by: antigravity-agent
+  added_date: '2026-12-28'

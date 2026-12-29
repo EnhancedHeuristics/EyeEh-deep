@@ -1,0 +1,33 @@
+id: "canada-tariff-finder"
+name: "Canada Tariff Finder"
+category: "labour-trade-procurement"
+jurisdiction: "CA"
+entry_type:
+  - "web-app"
+  - "civic-tool"
+url: "https://www.tariffinder.ca/en/"
+summary: "Free interactive customs and duty lookup tool supported by EDC, BDC, and the Canadian Trade Commissioner Service for checking tariff rates on Canadian exports and imports under free trade agreements."
+creators:
+  - "Export Development Canada"
+  - "Business Development Bank of Canada"
+  - "Canadian Trade Commissioner Service"
+coverage:
+  scope: "canada-wide"
+access: "free-open"
+status: "active"
+formats:
+  - "HTML"
+tags:
+  - "trade"
+  - "tariffs"
+  - "customs"
+  - "exports"
+  - "fta"
+last_verified: "2026-12-28"
+verification:
+  method: "fetched-page"
+  confidence: "high"
+provenance:
+  discovered_via: "open-data-portal"
+  added_by: "col-economy-housing"
+  added_date: "2026-12-28"

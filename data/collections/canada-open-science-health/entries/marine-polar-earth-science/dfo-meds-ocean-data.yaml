@@ -1,0 +1,34 @@
+id: "dfo-meds-ocean-data"
+name: "DFO Marine Environmental Data Section (MEDS)"
+category: "marine-polar-earth-science"
+entry_type:
+  - "scientific-portal"
+  - "archive"
+  - "dataset"
+url: "https://www.meds-sdmm.dfo-mpo.gc.ca/"
+summary: "Fisheries and Oceans Canada oceanographic archive managing wave-buoy records, water-level observations, drifting-buoy telemetry, and marine environmental datasets collected in Canadian and adjacent waters."
+creators:
+  - "Fisheries and Oceans Canada"
+coverage:
+  scope: "canada-wide"
+access: "free-open"
+status: "active"
+license: "Open Government Licence - Canada"
+formats:
+  - "CSV"
+  - "NetCDF"
+  - "HTML"
+tags:
+  - "dfo"
+  - "oceanography"
+  - "buoys"
+  - "marine"
+  - "canada"
+last_verified: "2026-12-28"
+verification:
+  method: "fetched-page"
+  confidence: "high"
+provenance:
+  discovered_via: "open-data-portal"
+  added_by: "col-science-health"
+  added_date: "2026-12-28"

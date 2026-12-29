@@ -1,0 +1,32 @@
+id: islandscholar-upei
+name: IslandScholar (University of Prince Edward Island)
+category: institutional-repositories
+jurisdiction: PE
+city: Charlottetown
+entry_type:
+  - archive
+  - platform
+  - research-paper
+url: https://islandscholar.ca/
+summary: University of Prince Edward Island open-access institutional repository hosting research publications, theses, dissertations, and scholarly works from UPEI.
+creators:
+  - Robertson Library, University of Prince Edward Island
+coverage:
+  scope: university-repository
+access: free-open
+status: active
+tags:
+  - repository
+  - open-access
+  - upei
+  - prince-edward-island
+  - theses
+last_verified: '2026-12-28'
+verification:
+  method: search-snippet
+  confidence: medium
+  notes: Automated urllib and curl.exe checks received HTTP 403 WAF response. Confirmed active via search snippets.
+provenance:
+  discovered_via: web-search
+  added_by: col-education-oer
+  added_date: '2026-12-28'

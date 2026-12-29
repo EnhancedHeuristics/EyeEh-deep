@@ -1,0 +1,35 @@
+id: manitoba-geological-survey
+name: Manitoba Geoscience & Geological Survey Portal
+category: official-open-data
+entry_type:
+  - scientific-portal
+  - dataset
+  - open-data-portal
+url: https://www.gov.mb.ca/iem/geo/
+related_urls:
+  - label: Manitoba GIS User Group
+    url: https://www.mgug.ca/
+summary: Provincial geoscience portal publishing geological maps, mineral assessment databases, Precambrian Shield and Williston Basin studies, and GIS spatial layers for Manitoba.
+creators:
+  - Manitoba Geological Survey
+  - Government of Manitoba
+coverage:
+  scope: manitoba-provincial
+  area_notes: Province-wide Manitoba geoscience coverage.
+access: free-open
+status: active
+tags:
+  - manitoba
+  - geology
+  - gis
+  - open-data
+  - maps
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+  notes: HTTP 200 verified for gov.mb.ca/iem/geo/ and mgug.ca.
+provenance:
+  discovered_via: open-data-portal
+  added_by: enrich-west-prairies
+  added_date: '2026-12-28'

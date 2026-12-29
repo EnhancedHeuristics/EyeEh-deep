@@ -1,0 +1,42 @@
+id: rlidar-lidr-ulaval
+name: lidR — Airborne LiDAR Analysis Package (ULaval)
+category: lidar-photogrammetry
+city: Québec
+entry_type:
+  - source-code
+  - tool-library
+url: https://github.com/r-lidar/lidR
+related_urls:
+  - label: The lidR Package Book
+    url: https://r-lidar.github.io/lidRbook/
+summary: 'Open-source R package originating from forestry geomatics research at Université Laval for reading, classifying, normalizing, and visualizing airborne LiDAR point clouds.'
+creators:
+  - r-lidar
+  - Université Laval
+last_updated: '2026-11-18'
+coverage:
+  scope: quebec-provincial
+access: free-open
+status: active
+license: GPL-3.0
+open_source: true
+tech_stack:
+  - R
+  - C++
+  - LAS/LAZ
+key_metrics: 725 GitHub stars
+tags:
+  - lidar
+  - r-package
+  - ulaval
+  - forestry
+  - point-cloud
+last_verified: '2026-12-28'
+verification:
+  method: github-api
+  confidence: high
+  notes: 'Verified via GitHub API (725 stars, GPL-3.0, pushed 2026-11-18) and HTTP 200 on lidRbook.'
+provenance:
+  discovered_via: github
+  added_by: enrich-central-on-qc
+  added_date: '2026-12-28'

@@ -20,7 +20,7 @@ from scripts.build_catalog import compute_stats, load_collections
 
 SITE_ORIGIN = "https://deep.eyeeh.ca"
 REPO_URL = "https://github.com/TitanHold/EyeEh-deep"
-ASSET_VERSION = "2"
+ASSET_VERSION = "3"
 SITE_DIR = REPO_ROOT / "site"
 
 BRAND_SVG = (
@@ -60,6 +60,117 @@ TIER_LABELS = {
     "provincial": ("Provincial", "Provincial"),
     "territorial": ("Territorial", "Territorial"),
 }
+
+REGION_GROUPS: tuple[tuple[str, str, str, frozenset[str]], ...] = (
+    ("pan-canadian", "Pan-Canadian", "Pancanadien", frozenset({"CA"})),
+    ("western", "Western Canada", "Ouest canadien", frozenset({"BC", "AB", "SK", "MB"})),
+    ("central", "Central Canada", "Canada central", frozenset({"ON", "QC"})),
+    ("atlantic", "Atlantic Canada", "Canada atlantique", frozenset({"NB", "NS", "PE", "NL"})),
+    ("northern", "Northern Canada", "Nord canadien", frozenset({"YT", "NT", "NU"})),
+)
+
+VERIFICATION_METHODS: tuple[tuple[str, str, str], ...] = (
+    ("hands-on-tested", "Hands-on tested", "Testé directement"),
+    ("fetched-page", "Fetched page", "Page récupérée"),
+    ("github-api", "GitHub API", "API GitHub"),
+    ("search-snippet", "Search snippet", "Extrait de recherche"),
+    ("community-report", "Community report", "Signalement communautaire"),
+)
+
+VERIFICATION_CONFIDENCES: tuple[tuple[str, str, str], ...] = (
+    ("high", "High", "Élevée"),
+    ("medium", "Medium", "Moyenne"),
+    ("low", "Low", "Faible"),
+)
+
+
+def _jurisdiction_region(code: str) -> str:
+    upper = str(code).upper()
+    for key, _en, _fr, codes in REGION_GROUPS:
+        if upper in codes:
+            return key
+    return "pan-canadian"
+
+
+def _entries_json(obj: Any) -> str:
+    pretty = _canonical_json(obj)
+    if len(pretty.encode("utf-8")) > 2_500_000:
+        return json.dumps(obj, ensure_ascii=False, separators=(",", ":")) + "\n"
+    return pretty
+
+
+def _render_verification_breakdown(entries: list[dict[str, Any]]) -> str:
+    total = len(entries)
+    matrix: dict[str, dict[str, int]] = {}
+    conf_totals: dict[str, int] = {k: 0 for k, _en, _fr in VERIFICATION_CONFIDENCES}
+    other_methods: set[str] = set()
+    known_methods = {k for k, _en, _fr in VERIFICATION_METHODS}
+    for e in entries:
+        ver = e.get("verification") or {}
+        method = str(ver.get("method") or "unknown")
+        conf = str(ver.get("confidence") or "low")
+        if method not in known_methods:
+            other_methods.add(method)
+        row = matrix.setdefault(method, {k: 0 for k, _en, _fr in VERIFICATION_CONFIDENCES})
+        if conf in row:
+            row[conf] += 1
+            conf_totals[conf] += 1
+        else:
+            row["low"] += 1
+            conf_totals["low"] += 1
+
+    def _pct(n: int) -> str:
+        return f"{(100.0 * n / total):.1f}%" if total > 0 else "0.0%"
+
+    rows_html: list[str] = []
+    method_defs = list(VERIFICATION_METHODS) + [(m, m, m) for m in sorted(other_methods)]
+    for m_key, m_en, m_fr in method_defs:
+        counts = matrix.get(m_key, {k: 0 for k, _en, _fr in VERIFICATION_CONFIDENCES})
+        row_total = sum(counts.values())
+        rows_html.append(
+            "<tr>"
+            f'<th scope="row"><code>{_e(m_key)}</code> — {_bi(m_en, m_fr)}</th>'
+            f'<td class="num-col">{counts["high"]}</td>'
+            f'<td class="num-col">{counts["medium"]}</td>'
+            f'<td class="num-col">{counts["low"]}</td>'
+            f'<td class="num-col">{row_total}</td>'
+            f'<td class="num-col">{_pct(row_total)}</td>'
+            "</tr>"
+        )
+
+    conf_chips = "".join(
+        f'<span class="badge{" badge-ok" if c_key == "high" else ""}">'
+        f'{_bi(c_en, c_fr)}: {conf_totals[c_key]} ({_pct(conf_totals[c_key])})</span>'
+        for c_key, c_en, c_fr in VERIFICATION_CONFIDENCES
+    )
+
+    return (
+        '<section class="section-block">'
+        f'<h2>{_bi("Verification Method & Confidence Breakdown", "Répartition par méthode et niveau de confiance")}</h2>'
+        f'<p class="card-desc">{_bi("Every indexed resource records how it was checked and its confidence rating. WAF-protected 403/405/429 endpoints are honestly recorded as search-snippet rather than inflated.", "Chaque ressource indexée indique sa méthode de vérification et son niveau de confiance. Les points protégés par WAF (403/405/429) sont inscrits honnêtement comme search-snippet.")}</p>'
+        f'<div class="badge-row">{conf_chips}</div>'
+        '<div class="table-wrap section-block-tight" role="region" aria-label="Verification method and confidence breakdown" tabindex="0">'
+        '<table class="data-table">'
+        f'<caption>{_bi(f"Verification transparency matrix across {total} indexed resources", f"Matrice de transparence des vérifications pour {total} ressources indexées")}</caption>'
+        "<thead><tr>"
+        f'<th scope="col">{_bi("Verification Method", "Méthode de vérification")}</th>'
+        f'<th scope="col" class="num-col">{_bi("High", "Élevée")}</th>'
+        f'<th scope="col" class="num-col">{_bi("Medium", "Moyenne")}</th>'
+        f'<th scope="col" class="num-col">{_bi("Low", "Faible")}</th>'
+        f'<th scope="col" class="num-col">{_bi("Total", "Total")}</th>'
+        f'<th scope="col" class="num-col">{_bi("Share", "Part")}</th>'
+        "</tr></thead>"
+        f'<tbody>{"".join(rows_html)}</tbody>'
+        "<tfoot><tr>"
+        f'<th scope="row">{_bi("All methods total", "Total toutes méthodes")}</th>'
+        f'<td class="num-col">{conf_totals["high"]}</td>'
+        f'<td class="num-col">{conf_totals["medium"]}</td>'
+        f'<td class="num-col">{conf_totals["low"]}</td>'
+        f'<td class="num-col">{total}</td>'
+        f'<td class="num-col">{_pct(total)}</td>'
+        "</tr></tfoot>"
+        "</table></div></section>"
+    )
 
 
 def _e(value: object) -> str:
@@ -325,7 +436,13 @@ def _render_cartogram(jurisdictions: list[dict[str, Any]], counts_by_jur: dict[s
     )
 
 
-def _render_collection_card(col: dict[str, Any], *, heading_tag: str = "h3") -> str:
+def _render_collection_card(
+    col: dict[str, Any],
+    *,
+    heading_tag: str = "h3",
+    filterable: bool = False,
+    region: str = "",
+) -> str:
     m = col["meta"]
     cid = m["id"]
     c_entries = col["entries"]
@@ -336,8 +453,25 @@ def _render_collection_card(col: dict[str, Any], *, heading_tag: str = "h3") -> 
         if m.get("imported_from")
         else ""
     )
+    extra_attrs = ""
+    if filterable:
+        search_blob = " ".join(
+            [
+                str(cid),
+                str(m.get("name", "")),
+                str(m.get("name_fr", "")),
+                str(m.get("jurisdiction", "")),
+                str(m.get("city", "")),
+                str(m.get("summary", "")),
+                str(m.get("summary_fr", "")),
+                " ".join(str(x) for x in (m.get("dimensions") or [])),
+                " ".join(str(x) for x in (m.get("tags") or [])),
+            ]
+        )
+        reg = region or _jurisdiction_region(str(m.get("jurisdiction", "")))
+        extra_attrs = f' data-collection-search="{_e(search_blob)}" data-region="{_e(reg)}"'
     return (
-        '<article class="card card-featured">'
+        f'<article class="card card-featured"{extra_attrs}>'
         f'<div class="badge-row"><span class="badge badge-jur">{_e(m["jurisdiction"])}</span>'
         f'<span class="badge badge-tier">{len(c_entries)} {_bi("resources", "ressources")}</span>'
         f'<span class="badge">{len(col["categories"])} {_bi("categories", "catégories")}</span>'
@@ -763,7 +897,33 @@ def build_artifacts(repo_root: Path = REPO_ROOT) -> dict[str, str]:
         "</article>"
         for d in dimensions
     )
-    home_collection_cards = "".join(_render_collection_card(col, heading_tag="h3") for col in collections)
+    home_region_sections = []
+    region_chip_buttons = [
+        f'<button type="button" class="region-chip" data-region-choice="all" aria-pressed="true">'
+        f'{_bi(f"All ({stats["collections"]})", f"Toutes ({stats["collections"]})")}</button>'
+    ]
+    for reg_key, reg_en, reg_fr, reg_codes in REGION_GROUPS:
+        reg_cols = [c for c in collections if str(c["meta"].get("jurisdiction", "")).upper() in reg_codes]
+        if not reg_cols:
+            continue
+        reg_entries = sum(len(c["entries"]) for c in reg_cols)
+        region_chip_buttons.append(
+            f'<button type="button" class="region-chip" data-region-choice="{_e(reg_key)}" aria-pressed="false">'
+            f'{_bi(f"{reg_en} ({len(reg_cols)})", f"{reg_fr} ({len(reg_cols)})")}</button>'
+        )
+        reg_cards = "".join(
+            _render_collection_card(col, heading_tag="h4", filterable=True, region=reg_key)
+            for col in reg_cols
+        )
+        home_region_sections.append(
+            f'<div class="region-section" data-region="{_e(reg_key)}">'
+            '<div class="region-section-header">'
+            f'<h3 class="region-heading">{_bi(reg_en, reg_fr)}</h3>'
+            f'<span class="badge badge-tier">{len(reg_cols)} {_bi("collections", "collections")} · {reg_entries} {_bi("resources", "ressources")}</span>'
+            "</div>"
+            f'<div class="card-grid-wide">{reg_cards}</div>'
+            "</div>"
+        )
     home_body = (
         '<section class="banner" role="status"><div class="banner-body"><span aria-hidden="true">&#9670;</span><div>'
         f'<p class="banner-title">{_bi(banner_en, banner_fr)}</p>'
@@ -809,7 +969,19 @@ def build_artifacts(repo_root: Path = REPO_ROOT) -> dict[str, str]:
         f'<a class="btn btn-secondary btn-small" href="/compare/">{_bi("Compare Jurisdictions", "Comparer les juridictions")}</a>'
         "</div>"
         "</div>"
-        f'<div class="card-grid-wide">{home_collection_cards}</div></section>'
+        '<div class="card collection-filter-panel">'
+        '<div class="collection-filter-bar">'
+        '<div class="field-group">'
+        f'<label for="home-collection-filter">{_bi("Quick filter collections", "Filtrer les collections")}</label>'
+        '<input id="home-collection-filter" type="search" placeholder="Filter by collection, city, province, topic...">'
+        "</div>"
+        f'<p id="home-collection-filter-status" class="hint-line" aria-live="polite">{stats["collections"]} collections</p>'
+        "</div>"
+        '<div class="region-chip-row" role="group" aria-label="Filter collections by region">'
+        f'{"".join(region_chip_buttons)}'
+        "</div>"
+        "</div>"
+        f'<div data-collection-region-groups="true">{"".join(home_region_sections)}</div></section>'
         '<section class="section-block">'
         '<div class="section-header-row">'
         f'<h2>{_bi("Explore by Canadian Jurisdiction (CA + 13 P/Ts)", "Explorer par juridiction canadienne (CA + 13 P/T)")}</h2>'
@@ -818,7 +990,7 @@ def build_artifacts(repo_root: Path = REPO_ROOT) -> dict[str, str]:
         f"{_render_cartogram(jurisdictions, counts_by_jur)}</section>"
         '<section class="section-block">'
         '<div class="section-header-row">'
-        f'<h2>{_bi("Six Open-Content Dimensions", "Six dimensions de contenu ouvert")}</h2>'
+        f'<h2>{_bi(f"{len(dimensions)} Open-Content Dimensions", f"{len(dimensions)} dimensions de contenu ouvert")}</h2>'
         f'<a class="btn btn-secondary btn-small" href="/dimensions/">{_bi("All dimensions", "Toutes les dimensions")}</a>'
         "</div>"
         f'<div class="card-grid">{dim_cards}</div></section>'
@@ -1032,7 +1204,7 @@ def build_artifacts(repo_root: Path = REPO_ROOT) -> dict[str, str]:
             body_html=col_body,
         )
 
-    # 4. Dimensions Directory (/dimensions/) & 6 Per-Dimension Pages (/dimensions/<id>/)
+    # 4. Dimensions Directory (/dimensions/) & All Per-Dimension Pages (/dimensions/<id>/)
     dim_overview_cards = []
     for d in dimensions:
         d_id = d["id"]
@@ -1108,14 +1280,14 @@ def build_artifacts(repo_root: Path = REPO_ROOT) -> dict[str, str]:
 
     dim_dir_body = (
         '<section class="hero">'
-        f'<h1>{_bi("Six Open-Content Dimensions", "Six dimensions de contenu ouvert")}</h1>'
+        f'<h1>{_bi(f"{len(dimensions)} Open-Content Dimensions", f"{len(dimensions)} dimensions de contenu ouvert")}</h1>'
         f'<p class="hero-lead">{_bi("Cross-cutting thematic lenses spanning every collection and Canadian jurisdiction in EyeEh-deep.", "Axes thématiques transversaux couvrant chaque collection et chaque juridiction canadienne d\u2019EyeEh-deep.")}</p>'
         "</section>"
         f'<section class="card-grid-wide">{"".join(dim_overview_cards)}</section>'
     )
     out["dimensions/index.html"] = _render_page(
         title="Dimensions | EyeEh-deep",
-        description="Browse open Canadian content across all six EyeEh-deep thematic dimensions.",
+        description=f"Browse open Canadian content across all {len(dimensions)} EyeEh-deep thematic dimensions.",
         canonical_path="/dimensions/",
         active_nav="dimensions",
         body_html=dim_dir_body,
@@ -1205,6 +1377,7 @@ def build_artifacts(repo_root: Path = REPO_ROOT) -> dict[str, str]:
         )
 
     # 6. Jurisdiction Comparison Matrix (/compare/)
+    verification_breakdown_html = _render_verification_breakdown(flat_entries)
     compare_rows = []
     for jur in jurisdictions:
         code = jur["code"]
@@ -1268,6 +1441,7 @@ def build_artifacts(repo_root: Path = REPO_ROOT) -> dict[str, str]:
         f'<td><a class="btn btn-primary btn-small" href="/explore/">{_bi("Explore all", "Tout explorer")}</a></td>'
         "</tr></tfoot>"
         "</table></div></section>"
+        f"{verification_breakdown_html}"
     )
     out["compare/index.html"] = _render_page(
         title="Compare Jurisdictions | EyeEh-deep",
@@ -1383,6 +1557,7 @@ def build_artifacts(repo_root: Path = REPO_ROOT) -> dict[str, str]:
         f'<li><a href="{REPO_URL}" rel="noopener noreferrer">TitanHold/EyeEh-deep</a> — SHA-256 Git repository</li>'
         "</ul></article>"
         "</div>"
+        f"{verification_breakdown_html}"
     )
     out["about/index.html"] = _render_page(
         title="About | EyeEh-deep",
@@ -1503,7 +1678,7 @@ def build_artifacts(repo_root: Path = REPO_ROOT) -> dict[str, str]:
         },
     }
     out["v1/catalog/index.json"] = _canonical_json(catalog_index)
-    out["v1/catalog/entries.json"] = _canonical_json(
+    out["v1/catalog/entries.json"] = _entries_json(
         {
             "schema_version": 1,
             "last_verified": stats["last_verified"],

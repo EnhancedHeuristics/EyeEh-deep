@@ -1,0 +1,34 @@
+id: "datastream-canada"
+name: "DataStream Pan-Canadian Open Water Data Platform"
+category: "hydrology-water-quality"
+jurisdiction: "CA"
+entry_type:
+  - "open-data-portal"
+  - "platform"
+  - "web-app"
+url: "https://datastream.org/en-ca/"
+summary: "Open-access freshwater quality data platform developed by The Gordon Foundation enabling Indigenous Nations, community groups, researchers, and governments to publish, visualize, and download standardized WQX water monitoring datasets."
+creators:
+  - "The Gordon Foundation"
+  - "DataStream Regional Partners"
+coverage:
+  scope: "canada-wide"
+access: "free-open"
+status: "active"
+formats:
+  - "CSV"
+  - "WQX"
+tags:
+  - "water-quality"
+  - "freshwater"
+  - "open-data"
+  - "datastream"
+last_verified: "2026-12-28"
+verification:
+  method: "fetched-page"
+  confidence: "high"
+  notes: "HTTP 200 verified at https://datastream.org/en-ca/ (redirected from datastream.org)."
+provenance:
+  discovered_via: "web-search"
+  added_by: "col-climate-nature"
+  added_date: "2026-12-28"

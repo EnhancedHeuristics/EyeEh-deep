@@ -1,0 +1,33 @@
+id: "ised-trade-data-online"
+name: "Trade Data Online (TDO)"
+category: "labour-trade-procurement"
+jurisdiction: "CA"
+entry_type:
+  - "web-app"
+  - "open-data-portal"
+url: "https://ised-isde.canada.ca/site/ised/en/canadian-importers-database/trade-data-online"
+demo_url: "https://ised-isde.canada.ca/app/ixb/tdo/crtr.html?productType=HS6&lang=eng"
+summary: "Business intelligence portal from Innovation, Science and Economic Development Canada generating custom Canada and U.S. merchandise trade reports by HS product code or NAICS industry across more than 200 countries."
+creators:
+  - "Innovation, Science and Economic Development Canada"
+coverage:
+  scope: "canada-wide"
+access: "free-open"
+status: "active"
+formats:
+  - "HTML"
+  - "CSV"
+tags:
+  - "trade"
+  - "exports"
+  - "imports"
+  - "ised"
+  - "hs-codes"
+last_verified: "2026-12-28"
+verification:
+  method: "fetched-page"
+  confidence: "high"
+provenance:
+  discovered_via: "open-data-portal"
+  added_by: "col-economy-housing"
+  added_date: "2026-12-28"

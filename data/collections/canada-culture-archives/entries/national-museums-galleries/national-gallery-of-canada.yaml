@@ -1,0 +1,30 @@
+id: national-gallery-of-canada
+name: National Gallery of Canada Collection
+category: national-museums-galleries
+entry_type:
+  - museum-archive
+  - platform
+url: https://www.gallery.ca/collection
+summary: 'Official online collection gateway for Canada''s national art museum in Ottawa, spanning Indigenous, historical Canadian, contemporary, European, and photographic works.'
+creators:
+  - National Gallery of Canada
+coverage:
+  scope: pan-canadian
+access: free-open
+status: active
+tags:
+  - art
+  - museum
+  - gallery
+  - ottawa
+  - canada
+last_verified: '2026-12-28'
+verification:
+  method: search-snippet
+  confidence: medium
+  notes: Official HTTPS URL confirmed via web search; automated HTTP requests receive WAF 403.
+provenance:
+  discovered_via: web-search
+  added_by: col-culture-libraries
+  added_date: '2026-12-28'
+notes: French portal is hosted at beaux-arts.ca (also WAF-protected).

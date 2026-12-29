@@ -1,0 +1,29 @@
+id: wakamow-valley-moose-jaw
+name: Wakamow Valley Authority
+category: hydrology-flood-soils
+city: Moose Jaw
+entry_type:
+  - platform
+url: https://wakamow.ca/
+summary: Urban river valley park authority managing Moose Jaw River riparian habitats, trail maps, restored prairie ecosystems, and flood-prone parkland along the valley corridor.
+creators:
+  - Wakamow Valley Authority
+coverage:
+  scope: saskatchewan-provincial
+  area_notes: Moose Jaw River valley in Moose Jaw, SK.
+access: free-open
+status: active
+tags:
+  - moose-jaw
+  - river-valley
+  - parks
+  - hydrology
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+  notes: HTTP 200 verified at wakamow.ca.
+provenance:
+  discovered_via: web-search
+  added_by: enrich-west-prairies
+  added_date: '2026-12-28'

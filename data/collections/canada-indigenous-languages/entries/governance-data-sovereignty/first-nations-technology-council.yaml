@@ -1,0 +1,31 @@
+id: 'first-nations-technology-council'
+name: First Nations Technology Council
+category: 'governance-data-sovereignty'
+jurisdiction: BC
+entry_type:
+  - platform
+  - 'civic-tool'
+url: 'https://firstnationstech.ca/'
+summary: 'Indigenous-led organization advancing digital equity, broadband connectivity, data sovereignty, and technology skills development across First Nations in British Columbia.'
+creators:
+  - First Nations Technology Council
+coverage:
+  scope: 'provincial-territorial'
+  area_notes: British Columbia.
+access: 'free-open'
+status: active
+tags:
+  - bc
+  - 'digital-equity'
+  - connectivity
+  - technology
+  - 'first-nations'
+last_verified: '2026-12-28'
+verification:
+  method: 'fetched-page'
+  confidence: high
+  notes: 'HTTP 200 verified via urllib GET (title: First Nations Technology Council).'
+provenance:
+  discovered_via: 'web-search'
+  added_by: 'col-indigenous-languages'
+  added_date: '2026-12-28'

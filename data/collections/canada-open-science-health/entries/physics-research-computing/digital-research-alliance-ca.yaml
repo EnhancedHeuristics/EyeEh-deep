@@ -1,0 +1,31 @@
+id: "digital-research-alliance-ca"
+name: "Digital Research Alliance of Canada"
+category: "physics-research-computing"
+entry_type:
+  - "scientific-portal"
+  - "platform"
+url: "https://www.alliancecan.ca/en"
+summary: "National non-profit organization coordinating advanced research computing, research data management, and research software infrastructure for Canadian post-secondary researchers and institutions."
+creators:
+  - "Digital Research Alliance of Canada"
+coverage:
+  scope: "canada-wide"
+access: "free-account"
+status: "active"
+formats:
+  - "HTML"
+  - "PDF"
+tags:
+  - "hpc"
+  - "research-computing"
+  - "rdm"
+  - "infrastructure"
+  - "canada"
+last_verified: "2026-12-28"
+verification:
+  method: "fetched-page"
+  confidence: "high"
+provenance:
+  discovered_via: "academic"
+  added_by: "col-science-health"
+  added_date: "2026-12-28"

@@ -1,0 +1,38 @@
+id: markham-open-data
+name: City of Markham Open Data Portal
+category: provincial-regional-gis
+city: Markham
+entry_type:
+  - open-data-portal
+  - dataset
+url: https://data-markham.opendata.arcgis.com/
+related_urls:
+  - label: York Region Open Data Hub
+    url: https://york-region-york.hub.arcgis.com/
+summary: 'Official ArcGIS Hub open data portal for the City of Markham publishing civic addresses, single-line road networks, heritage conservation districts, parks, and survey control benchmarks.'
+creators:
+  - City of Markham
+coverage:
+  scope: ontario-provincial
+access: free-open
+status: active
+formats:
+  - GeoJSON
+  - Shapefile
+  - CSV
+  - Esri REST
+tags:
+  - markham
+  - york-region
+  - open-data
+  - arcgis
+  - gis
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+  notes: Verified HTTP 200 on data-markham.opendata.arcgis.com.
+provenance:
+  discovered_via: open-data-portal
+  added_by: enrich-central-on-qc
+  added_date: '2026-12-28'

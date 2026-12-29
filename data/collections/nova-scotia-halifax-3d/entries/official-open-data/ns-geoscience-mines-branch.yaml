@@ -1,0 +1,27 @@
+id: ns-geoscience-mines-branch
+name: Nova Scotia Geoscience & Mines Branch
+category: official-open-data
+entry_type:
+- scientific-portal
+- open-data-portal
+url: https://novascotia.ca/natr/meb/
+summary: Official Province of Nova Scotia portal for bedrock and surficial geology maps, mineral resource databases, publications, and geoscience downloads.
+creators:
+- Government of Nova Scotia — Geoscience & Mines Branch
+coverage:
+  scope: nova-scotia-provincial
+access: free-open
+status: active
+tags:
+- geoscience
+- geology
+- maps
+- nova-scotia
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+provenance:
+  discovered_via: open-data-portal
+  added_by: antigravity-agent
+  added_date: '2026-12-28'

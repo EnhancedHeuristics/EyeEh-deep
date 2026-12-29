@@ -1,0 +1,31 @@
+id: 'cree-literacy-network'
+name: Cree Literacy Network
+category: 'language-portals'
+jurisdiction: CA
+entry_type:
+  - platform
+  - 'language-resource'
+url: 'https://creeliteracy.org/'
+summary: 'Community-supported literacy network curating Cree language lessons, Standard Roman Orthography guides, syllabics learning aids, dialect references, and community links across Plains, Swampy, and Woods Cree.'
+creators:
+  - Cree Literacy Network
+coverage:
+  scope: 'pan-canadian'
+  area_notes: 'Serves Cree learners and educators across the Prairies, Ontario, and northern Canada.'
+access: 'free-open'
+status: active
+tags:
+  - cree
+  - nehiyawewin
+  - literacy
+  - syllabics
+  - community
+last_verified: '2026-12-28'
+verification:
+  method: 'fetched-page'
+  confidence: high
+  notes: 'HTTP 200 verified via urllib GET (title: Cree Literacy Network).'
+provenance:
+  discovered_via: 'web-search'
+  added_by: 'col-indigenous-languages'
+  added_date: '2026-12-28'

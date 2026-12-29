@@ -1,0 +1,31 @@
+id: "boc-staff-analytical-notes"
+name: "Bank of Canada Staff Analytical Notes"
+category: "macroeconomics-finance"
+jurisdiction: "CA"
+entry_type:
+  - "research-paper"
+  - "archive"
+url: "https://www.bankofcanada.ca/research/staff-analytical-notes/"
+summary: "Short policy-focused analytical briefs published by Bank of Canada staff examining timely developments in Canadian inflation, labour markets, household debt, payments, and global financial conditions."
+creators:
+  - "Bank of Canada"
+coverage:
+  scope: "canada-wide"
+access: "free-open"
+status: "active"
+formats:
+  - "HTML"
+  - "PDF"
+tags:
+  - "bank-of-canada"
+  - "policy-analysis"
+  - "macroeconomics"
+  - "research"
+last_verified: "2026-12-28"
+verification:
+  method: "fetched-page"
+  confidence: "high"
+provenance:
+  discovered_via: "open-data-portal"
+  added_by: "col-economy-housing"
+  added_date: "2026-12-28"

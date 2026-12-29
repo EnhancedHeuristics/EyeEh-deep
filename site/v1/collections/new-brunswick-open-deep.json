@@ -104,7 +104,7 @@
       "order": 6
     }
   ],
-  "count": 18,
+  "count": 26,
   "entries": [
     {
       "id": "harryseely-biomass-dl",
@@ -411,6 +411,47 @@
       "city": "Fredericton",
       "category_name": "Transit & Municipal Infrastructure",
       "dimension": "civic-transit"
+    },
+    {
+      "id": "fundy-national-park",
+      "name": "Fundy National Park (Parks Canada)",
+      "category": "environment-coastal-flood",
+      "entry_type": [
+        "platform",
+        "scientific-portal"
+      ],
+      "url": "https://parks.canada.ca/pn-np/nb/fundy",
+      "summary": "Official Parks Canada portal for Fundy National Park along the Bay of Fundy coastline, covering tide schedules, coastal ecology, trail maps, and conservation programs.",
+      "creators": [
+        "Parks Canada"
+      ],
+      "coverage": {
+        "scope": "coastal-bay-of-fundy-gulf"
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "parks",
+        "bay-of-fundy",
+        "coastal",
+        "new-brunswick"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "antigravity-agent",
+        "added_date": "2026-12-28"
+      },
+      "collection": "new-brunswick-open-deep",
+      "collection_name": "New Brunswick Open & Geospatial Index",
+      "jurisdiction": "NB",
+      "city": "Fredericton",
+      "category_name": "Coastal Erosion, Climate & Flood Services",
+      "dimension": "environment-climate"
     },
     {
       "id": "geonb-climate-adaptation-api",
@@ -730,6 +771,172 @@
       "dimension": "geospatial-maps"
     },
     {
+      "id": "hopewell-rocks-park",
+      "name": "Hopewell Rocks Provincial Park (Parks NB)",
+      "category": "environment-coastal-flood",
+      "entry_type": [
+        "platform",
+        "scientific-portal"
+      ],
+      "url": "https://www.parcsnbparks.ca/parks/hopewell-rocks/",
+      "summary": "Official Parks NB portal for Hopewell Rocks Provincial Park on the Bay of Fundy, featuring coastal tide tables, ocean-floor access schedules, and geological visitor information.",
+      "creators": [
+        "Parks NB — Government of New Brunswick"
+      ],
+      "coverage": {
+        "scope": "coastal-bay-of-fundy-gulf"
+      },
+      "access": "in-person-ticketed",
+      "status": "active",
+      "tags": [
+        "parks",
+        "tides",
+        "bay-of-fundy",
+        "geology",
+        "new-brunswick"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "antigravity-agent",
+        "added_date": "2026-12-28"
+      },
+      "collection": "new-brunswick-open-deep",
+      "collection_name": "New Brunswick Open & Geospatial Index",
+      "jurisdiction": "NB",
+      "city": "Fredericton",
+      "category_name": "Coastal Erosion, Climate & Flood Services",
+      "dimension": "environment-climate"
+    },
+    {
+      "id": "kings-landing-nb",
+      "name": "Kings Landing Historical Settlement",
+      "category": "heritage-archives",
+      "entry_type": [
+        "museum-archive",
+        "platform"
+      ],
+      "url": "https://kingslanding.nb.ca/",
+      "summary": "Official portal for the 19th-century living history museum along the Saint John River near Prince William, New Brunswick, showcasing heritage buildings and archival exhibits.",
+      "creators": [
+        "Kings Landing Corporation"
+      ],
+      "coverage": {
+        "scope": "new-brunswick-provincial"
+      },
+      "access": "in-person-ticketed",
+      "status": "active",
+      "tags": [
+        "museum",
+        "living-history",
+        "heritage",
+        "new-brunswick"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "antigravity-agent",
+        "added_date": "2026-12-28"
+      },
+      "collection": "new-brunswick-open-deep",
+      "collection_name": "New Brunswick Open & Geospatial Index",
+      "jurisdiction": "NB",
+      "city": "Fredericton",
+      "category_name": "Provincial Heritage & Archival Maps",
+      "dimension": "heritage-archives"
+    },
+    {
+      "id": "mta-university-archives",
+      "name": "Mount Allison University Archives",
+      "category": "academic-research-tools",
+      "entry_type": [
+        "museum-archive",
+        "archive"
+      ],
+      "url": "https://libraryguides.mta.ca/archives",
+      "summary": "Research guide and gateway to Mount Allison University Archives in Sackville, New Brunswick, indexing regional documentary collections, institutional records, and historical materials.",
+      "creators": [
+        "Mount Allison University Libraries & Archives"
+      ],
+      "coverage": {
+        "scope": "new-brunswick-provincial"
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "archives",
+        "university",
+        "sackville",
+        "new-brunswick"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "academic",
+        "added_by": "antigravity-agent",
+        "added_date": "2026-12-28"
+      },
+      "collection": "new-brunswick-open-deep",
+      "collection_name": "New Brunswick Open & Geospatial Index",
+      "jurisdiction": "NB",
+      "city": "Fredericton",
+      "category_name": "Academic Geomatics & Open-Source Tools",
+      "dimension": "geospatial-maps"
+    },
+    {
+      "id": "new-brunswick-museum",
+      "name": "New Brunswick Museum (NBM / MNB)",
+      "category": "heritage-archives",
+      "entry_type": [
+        "museum-archive",
+        "platform"
+      ],
+      "url": "https://www.nbm-mnb.ca/en/",
+      "summary": "Official portal of Canada's oldest continuing museum, documenting New Brunswick natural history, geology, cultural heritage, and fine arts collections in Saint John.",
+      "creators": [
+        "New Brunswick Museum"
+      ],
+      "coverage": {
+        "scope": "new-brunswick-provincial"
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "museum",
+        "heritage",
+        "natural-history",
+        "new-brunswick",
+        "saint-john"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "antigravity-agent",
+        "added_date": "2026-12-28"
+      },
+      "collection": "new-brunswick-open-deep",
+      "collection_name": "New Brunswick Open & Geospatial Index",
+      "jurisdiction": "NB",
+      "city": "Fredericton",
+      "category_name": "Provincial Heritage & Archival Maps",
+      "dimension": "heritage-archives"
+    },
+    {
       "id": "moncton-open-data",
       "name": "Open Data City of Moncton",
       "category": "official-open-data",
@@ -857,6 +1064,88 @@
       "dimension": "heritage-archives"
     },
     {
+      "id": "saint-john-transit",
+      "name": "Saint John Transit",
+      "category": "civic-transit-infrastructure",
+      "entry_type": [
+        "civic-tool",
+        "platform"
+      ],
+      "url": "https://saintjohn.ca/en/transit",
+      "summary": "Official municipal transit hub for Saint John, New Brunswick, providing route maps, schedules, fares, passes, and accessible transit information.",
+      "creators": [
+        "City of Saint John"
+      ],
+      "coverage": {
+        "scope": "saint-john"
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "transit",
+        "saint-john",
+        "mobility",
+        "new-brunswick"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "antigravity-agent",
+        "added_date": "2026-12-28"
+      },
+      "collection": "new-brunswick-open-deep",
+      "collection_name": "New Brunswick Open & Geospatial Index",
+      "jurisdiction": "NB",
+      "city": "Fredericton",
+      "category_name": "Transit & Municipal Infrastructure",
+      "dimension": "civic-transit"
+    },
+    {
+      "id": "stonehammer-geopark",
+      "name": "Stonehammer UNESCO Global Geopark",
+      "category": "environment-coastal-flood",
+      "entry_type": [
+        "scientific-portal",
+        "platform"
+      ],
+      "url": "https://stonehammergeopark.com/",
+      "summary": "Official guide to North America's first UNESCO Global Geopark, spanning geological and coastal heritage sites around Saint John and the Bay of Fundy in New Brunswick.",
+      "creators": [
+        "Stonehammer UNESCO Global Geopark"
+      ],
+      "coverage": {
+        "scope": "coastal-bay-of-fundy-gulf"
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "geopark",
+        "geology",
+        "bay-of-fundy",
+        "new-brunswick"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "antigravity-agent",
+        "added_date": "2026-12-28"
+      },
+      "collection": "new-brunswick-open-deep",
+      "collection_name": "New Brunswick Open & Geospatial Index",
+      "jurisdiction": "NB",
+      "city": "Fredericton",
+      "category_name": "Coastal Erosion, Climate & Flood Services",
+      "dimension": "environment-climate"
+    },
+    {
       "id": "unb-libraries-gddm",
       "name": "UNB Libraries Government Documents, Data & Maps/GIS",
       "category": "academic-research-tools",
@@ -898,6 +1187,47 @@
       "city": "Fredericton",
       "category_name": "Academic Geomatics & Open-Source Tools",
       "dimension": "geospatial-maps"
+    },
+    {
+      "id": "village-historique-acadien",
+      "name": "Village Historique Acadien",
+      "category": "heritage-archives",
+      "entry_type": [
+        "museum-archive",
+        "platform"
+      ],
+      "url": "https://villagehistoriqueacadien.com/",
+      "summary": "Official site for the Acadian living history village in Bertrand near Caraquet, preserving historic Acadian architecture, crafts, and cultural heritage in New Brunswick.",
+      "creators": [
+        "Village Historique Acadien"
+      ],
+      "coverage": {
+        "scope": "new-brunswick-provincial"
+      },
+      "access": "in-person-ticketed",
+      "status": "active",
+      "tags": [
+        "acadian",
+        "heritage",
+        "museum",
+        "new-brunswick"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "antigravity-agent",
+        "added_date": "2026-12-28"
+      },
+      "collection": "new-brunswick-open-deep",
+      "collection_name": "New Brunswick Open & Geospatial Index",
+      "jurisdiction": "NB",
+      "city": "Fredericton",
+      "category_name": "Provincial Heritage & Archival Maps",
+      "dimension": "heritage-archives"
     }
   ]
 }

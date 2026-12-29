@@ -1,0 +1,39 @@
+id: newgraph-flooded-bc
+name: flooded — BC Floodplain & Valley Bottom Mapper
+category: simulations
+entry_type:
+  - source-code
+  - tool-library
+  - simulation
+url: https://github.com/NewGraphEnvironment/flooded
+repo_url: https://github.com/NewGraphEnvironment/flooded
+summary: Open-source R package that delineates floodplains and valley bottoms from digital elevation models (such as 1 m LiDAR) and stream networks, isolating dykes, road grades, and fill across BC watersheds.
+creators:
+  - New Graph Environment
+last_updated: '2026-12-29'
+coverage:
+  scope: bc-provincial
+  area_notes: BC watersheds and stream networks.
+access: free-open
+status: active
+open_source: true
+tech_stack:
+  - R
+formats:
+  - R Package
+key_metrics: Pushed 2026-12-29; R language
+tags:
+  - floodplain
+  - lidar
+  - hydrology
+  - r-package
+  - bc
+last_verified: '2026-12-28'
+verification:
+  method: github-api
+  confidence: high
+  notes: Verified via GitHub API (R, pushed 2026-12-29).
+provenance:
+  discovered_via: github
+  added_by: enrich-west-prairies
+  added_date: '2026-12-28'

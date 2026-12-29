@@ -1,0 +1,34 @@
+id: "cbrain-mcgill-platform"
+name: "CBRAIN Distributed Research Platform"
+category: "physics-research-computing"
+entry_type:
+  - "platform"
+  - "source-code"
+  - "scientific-portal"
+url: "https://cbrain.ca/"
+summary: "Web-based collaborative research platform developed at McGill University enabling researchers to run large-scale data analysis and neuroimaging pipelines across distributed high-performance computing centres."
+creators:
+  - "McGill University"
+  - "MCIN"
+coverage:
+  scope: "canada-wide"
+access: "free-account"
+status: "active"
+open_source: true
+formats:
+  - "HTML"
+  - "JSON"
+tags:
+  - "neuroimaging"
+  - "hpc"
+  - "open-science"
+  - "mcgill"
+  - "canada"
+last_verified: "2026-12-28"
+verification:
+  method: "fetched-page"
+  confidence: "high"
+provenance:
+  discovered_via: "academic"
+  added_by: "col-science-health"
+  added_date: "2026-12-28"

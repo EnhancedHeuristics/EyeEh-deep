@@ -1,0 +1,35 @@
+id: "great-lakes-datastream"
+name: "Great Lakes DataStream"
+category: "hydrology-water-quality"
+jurisdiction: "CA"
+entry_type:
+  - "open-data-portal"
+  - "web-app"
+  - "dataset"
+url: "https://greatlakesdatastream.ca"
+summary: "Regional DataStream open water-quality hub offering standardized WQX freshwater monitoring records from conservation authorities, Indigenous communities, researchers, and governments across the Great Lakes and St. Lawrence basin."
+creators:
+  - "The Gordon Foundation"
+  - "Great Lakes Monitoring Partners"
+coverage:
+  scope: "regional-basin"
+  area_notes: "Great Lakes and St. Lawrence River watershed."
+access: "free-open"
+status: "active"
+formats:
+  - "CSV"
+  - "WQX"
+tags:
+  - "water-quality"
+  - "great-lakes"
+  - "datastream"
+  - "freshwater"
+last_verified: "2026-12-28"
+verification:
+  method: "fetched-page"
+  confidence: "high"
+  notes: "HTTP 200 verified; title 'Great Lakes DataStream'."
+provenance:
+  discovered_via: "web-search"
+  added_by: "col-climate-nature"
+  added_date: "2026-12-28"

@@ -1,0 +1,34 @@
+id: "phac-health-infobase"
+name: "Health Infobase (PHAC)"
+category: "health-biomedical-data"
+entry_type:
+  - "scientific-portal"
+  - "web-app"
+  - "dataset"
+url: "https://health-infobase.canada.ca/"
+summary: "Public Health Agency of Canada hub hosting interactive dashboards, surveillance tools, and downloadable open health datasets on chronic diseases, respiratory viruses, injuries, mental health, and population health indicators."
+creators:
+  - "Public Health Agency of Canada"
+coverage:
+  scope: "canada-wide"
+access: "free-open"
+status: "active"
+license: "Open Government Licence - Canada"
+formats:
+  - "CSV"
+  - "HTML"
+  - "Dashboard"
+tags:
+  - "public-health"
+  - "surveillance"
+  - "phac"
+  - "epidemiology"
+  - "canada"
+last_verified: "2026-12-28"
+verification:
+  method: "fetched-page"
+  confidence: "high"
+provenance:
+  discovered_via: "open-data-portal"
+  added_by: "col-science-health"
+  added_date: "2026-12-28"

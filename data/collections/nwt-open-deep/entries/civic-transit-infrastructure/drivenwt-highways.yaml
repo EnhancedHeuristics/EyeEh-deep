@@ -1,0 +1,27 @@
+id: drivenwt-highways
+name: DriveNWT Highway & Ferry Conditions
+category: civic-transit-infrastructure
+entry_type:
+- civic-tool
+- telemetry-feed
+url: https://drivenwt.ca/
+summary: Official Government of the Northwest Territories traveller information service displaying highway conditions, ferry status, winter road openings, and advisories across NWT.
+creators:
+- Government of the Northwest Territories
+coverage:
+  scope: nwt-territorial
+access: free-open
+status: active
+tags:
+- highways
+- ferries
+- winter-roads
+- nwt
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+provenance:
+  discovered_via: web-search
+  added_by: antigravity-agent
+  added_date: '2026-12-28'

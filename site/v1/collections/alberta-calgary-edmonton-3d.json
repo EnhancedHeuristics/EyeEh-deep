@@ -150,7 +150,7 @@
       "order": 10
     }
   ],
-  "count": 32,
+  "count": 44,
   "entries": [
     {
       "id": "ags-3d-property-modelling",
@@ -452,6 +452,55 @@
       "dimension": "3d-spatial"
     },
     {
+      "id": "alberta-parks-data",
+      "name": "Alberta Parks Downloadable Geospatial Data Sets",
+      "category": "official-open-data",
+      "entry_type": [
+        "dataset",
+        "open-data-portal"
+      ],
+      "url": "https://www.albertaparks.ca/albertaparksca/library/downloadable-data-sets/",
+      "summary": "Official Alberta Parks library offering downloadable polygon and boundary datasets for provincial parks, wildland parks, ecological reserves, natural areas, and recreation sites.",
+      "creators": [
+        "Alberta Parks",
+        "Government of Alberta"
+      ],
+      "coverage": {
+        "scope": "alberta-provincial",
+        "area_notes": "Province-wide Alberta Parks protected areas."
+      },
+      "access": "free-open",
+      "status": "active",
+      "formats": [
+        "Shapefile",
+        "FileGDB",
+        "KML"
+      ],
+      "tags": [
+        "alberta-parks",
+        "protected-areas",
+        "gis",
+        "open-data"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "HTTP 200 verified ('Downloadable Data Sets | Alberta Parks')."
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "enrich-west-prairies",
+        "added_date": "2026-12-28"
+      },
+      "collection": "alberta-calgary-edmonton-3d",
+      "collection_name": "Alberta, Calgary & Edmonton 3D Index",
+      "jurisdiction": "AB",
+      "city": "Calgary",
+      "category_name": "Official & Open Geospatial Data",
+      "dimension": "geospatial-maps"
+    },
+    {
       "id": "alberta-lidar-finder",
       "name": "AlbertaLidar Discovery Tool",
       "category": "lidar-photogrammetry",
@@ -540,6 +589,56 @@
       "city": "Calgary",
       "category_name": "Official & Open Geospatial Data",
       "dimension": "geospatial-maps"
+    },
+    {
+      "id": "banff-national-park",
+      "name": "Banff National Park — Parks Canada Portal",
+      "category": "geology-heritage-fossils",
+      "city": "Banff",
+      "entry_type": [
+        "platform",
+        "archive"
+      ],
+      "url": "https://parks.canada.ca/pn-np/ab/banff",
+      "related_urls": [
+        {
+          "label": "Sketchfab Banff 3D Models",
+          "url": "https://sketchfab.com/tags/banff"
+        }
+      ],
+      "summary": "Official Parks Canada portal for Banff National Park in the Canadian Rockies detailing alpine geology, conservation ecology, trail networks, and cultural heritage sites.",
+      "creators": [
+        "Parks Canada"
+      ],
+      "coverage": {
+        "scope": "banff-jasper-rockies",
+        "area_notes": "Banff National Park, Alberta."
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "banff",
+        "parks-canada",
+        "rockies",
+        "conservation",
+        "heritage"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "HTTP 200 verified ('Banff National Park')."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "enrich-west-prairies",
+        "added_date": "2026-12-28"
+      },
+      "collection": "alberta-calgary-edmonton-3d",
+      "collection_name": "Alberta, Calgary & Edmonton 3D Index",
+      "jurisdiction": "AB",
+      "category_name": "Geology, Paleontology & Heritage 3D",
+      "dimension": "heritage-archives"
     },
     {
       "id": "calgary-3d-dashboard-dilrajkingra",
@@ -734,6 +833,67 @@
       "collection_name": "Alberta, Calgary & Edmonton 3D Index",
       "jurisdiction": "AB",
       "city": "Calgary",
+      "category_name": "Transit, Plus 15 & Civic Infrastructure",
+      "dimension": "civic-transit"
+    },
+    {
+      "id": "calgary-transit-gtfs",
+      "name": "Calgary Transit & CTrain GTFS Schedule Data",
+      "category": "transit-plus15-infrastructure",
+      "city": "Calgary",
+      "entry_type": [
+        "dataset",
+        "telemetry-feed"
+      ],
+      "url": "https://data.calgary.ca/Transportation-Transit/Calgary-Transit-Scheduling-Data/npk7-z3bj",
+      "related_urls": [
+        {
+          "label": "Calgary Transit GTFS-RT Vehicle Positions",
+          "url": "https://data.calgary.ca/d/am7c-qe3u"
+        },
+        {
+          "label": "Calgary LRT Tracks Dataset",
+          "url": "https://data.calgary.ca/d/873d-3sim"
+        }
+      ],
+      "summary": "Published Calgary Transit static GTFS schedule, calendar, and routing archive covering buses and CTrain light rail lines, complemented by open Socrata datasets for LRT tracks and GTFS-RT feeds.",
+      "creators": [
+        "City of Calgary",
+        "Calgary Transit"
+      ],
+      "last_updated": "2026-12-01",
+      "coverage": {
+        "scope": "city-of-calgary",
+        "area_notes": "City of Calgary bus and CTrain network."
+      },
+      "access": "free-open",
+      "status": "active",
+      "formats": [
+        "GTFS",
+        "ZIP",
+        "CSV"
+      ],
+      "tags": [
+        "calgary",
+        "ctrain",
+        "lrt",
+        "gtfs",
+        "transit"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "Verified via Socrata Catalog API, Views API, and HTTP 200 HEAD check."
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "enrich-west-prairies",
+        "added_date": "2026-12-28"
+      },
+      "collection": "alberta-calgary-edmonton-3d",
+      "collection_name": "Alberta, Calgary & Edmonton 3D Index",
+      "jurisdiction": "AB",
       "category_name": "Transit, Plus 15 & Civic Infrastructure",
       "dimension": "civic-transit"
     },
@@ -1248,6 +1408,154 @@
       "dimension": "geospatial-maps"
     },
     {
+      "id": "lethbridge-open-data",
+      "name": "City of Lethbridge Open Data Catalogue",
+      "category": "official-open-data",
+      "city": "Lethbridge",
+      "entry_type": [
+        "open-data-portal",
+        "dataset"
+      ],
+      "url": "https://opendata.lethbridge.ca/",
+      "summary": "Official ArcGIS Hub open data catalogue for Lethbridge, Alberta offering geospatial datasets across aerial imagery, property assessment, parks, transit, and civic infrastructure.",
+      "creators": [
+        "City of Lethbridge"
+      ],
+      "coverage": {
+        "scope": "alberta-provincial",
+        "area_notes": "City of Lethbridge in southern Alberta."
+      },
+      "access": "free-open",
+      "status": "active",
+      "tech_stack": [
+        "ArcGIS Hub"
+      ],
+      "formats": [
+        "CSV",
+        "GeoJSON",
+        "KML",
+        "Shapefile"
+      ],
+      "tags": [
+        "lethbridge",
+        "alberta",
+        "open-data",
+        "arcgis-hub",
+        "gis"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "HTTP 200 verified via curl HEAD at opendata.lethbridge.ca (67 KB ArcGIS Hub page)."
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "enrich-west-prairies",
+        "added_date": "2026-12-28"
+      },
+      "collection": "alberta-calgary-edmonton-3d",
+      "collection_name": "Alberta, Calgary & Edmonton 3D Index",
+      "jurisdiction": "AB",
+      "category_name": "Official & Open Geospatial Data",
+      "dimension": "geospatial-maps"
+    },
+    {
+      "id": "medicine-hat-open-data",
+      "name": "City of Medicine Hat Open Data Portal",
+      "category": "official-open-data",
+      "city": "Medicine Hat",
+      "entry_type": [
+        "open-data-portal",
+        "dataset"
+      ],
+      "url": "https://opendata.medicinehat.ca/",
+      "summary": "ArcGIS Hub open data portal for Medicine Hat, Alberta sharing municipal spatial layers including road centrelines, tree inventories, parks, and community facility locations.",
+      "creators": [
+        "City of Medicine Hat"
+      ],
+      "coverage": {
+        "scope": "alberta-provincial",
+        "area_notes": "City of Medicine Hat in southeastern Alberta."
+      },
+      "access": "free-open",
+      "status": "active",
+      "tech_stack": [
+        "ArcGIS Hub"
+      ],
+      "tags": [
+        "medicine-hat",
+        "alberta",
+        "open-data",
+        "arcgis-hub",
+        "gis"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "HTTP 200 verified ('Medicine Hat Open Data')."
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "enrich-west-prairies",
+        "added_date": "2026-12-28"
+      },
+      "collection": "alberta-calgary-edmonton-3d",
+      "collection_name": "Alberta, Calgary & Edmonton 3D Index",
+      "jurisdiction": "AB",
+      "category_name": "Official & Open Geospatial Data",
+      "dimension": "geospatial-maps"
+    },
+    {
+      "id": "red-deer-open-data",
+      "name": "City of Red Deer Open Data Catalogue",
+      "category": "official-open-data",
+      "city": "Red Deer",
+      "entry_type": [
+        "open-data-portal",
+        "dataset"
+      ],
+      "url": "https://data.reddeer.ca/",
+      "summary": "Official municipal open data portal for Red Deer, Alberta providing downloadable spatial and civic datasets including neighbourhood boundaries, parcel addresses, and road networks.",
+      "creators": [
+        "City of Red Deer"
+      ],
+      "coverage": {
+        "scope": "alberta-provincial",
+        "area_notes": "City of Red Deer in central Alberta."
+      },
+      "access": "free-open",
+      "status": "active",
+      "formats": [
+        "Shapefile",
+        "KMZ",
+        "API"
+      ],
+      "tags": [
+        "red-deer",
+        "alberta",
+        "open-data",
+        "gis"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "HTTP 200 verified ('Datasets List - Red Deer Open Data')."
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "enrich-west-prairies",
+        "added_date": "2026-12-28"
+      },
+      "collection": "alberta-calgary-edmonton-3d",
+      "collection_name": "Alberta, Calgary & Edmonton 3D Index",
+      "jurisdiction": "AB",
+      "category_name": "Official & Open Geospatial Data",
+      "dimension": "geospatial-maps"
+    },
+    {
       "id": "calgary-3d-zoning-dashboard",
       "name": "Downtown Calgary 3D Zoning Map",
       "category": "interactive-web-maps",
@@ -1392,6 +1700,107 @@
       "dimension": "environment-climate"
     },
     {
+      "id": "edmonton-transit-gtfs",
+      "name": "Edmonton Transit Service (ETS) GTFS Downloads",
+      "category": "transit-plus15-infrastructure",
+      "city": "Edmonton",
+      "entry_type": [
+        "dataset",
+        "telemetry-feed"
+      ],
+      "url": "https://data.edmonton.ca/Transit/GTFS-Downloads/yiem-dcbw",
+      "related_urls": [
+        {
+          "label": "Edmonton LRT Network Dataset",
+          "url": "https://data.edmonton.ca/d/p4jk-ys2y"
+        }
+      ],
+      "summary": "Official City of Edmonton Open Data Portal index for ETS static GTFS schedule downloads covering municipal bus routes and LRT corridors, updated regularly via Socrata.",
+      "creators": [
+        "City of Edmonton",
+        "Edmonton Transit Service"
+      ],
+      "last_updated": "2026-12-28",
+      "coverage": {
+        "scope": "city-of-edmonton",
+        "area_notes": "City of Edmonton ETS bus and LRT network."
+      },
+      "access": "free-open",
+      "status": "active",
+      "formats": [
+        "GTFS",
+        "ZIP"
+      ],
+      "tags": [
+        "edmonton",
+        "ets",
+        "lrt",
+        "gtfs",
+        "transit"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "Verified via Socrata Catalog API (updated 2026-12-28) and HTTP 200 HEAD check."
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "enrich-west-prairies",
+        "added_date": "2026-12-28"
+      },
+      "collection": "alberta-calgary-edmonton-3d",
+      "collection_name": "Alberta, Calgary & Edmonton 3D Index",
+      "jurisdiction": "AB",
+      "category_name": "Transit, Plus 15 & Civic Infrastructure",
+      "dimension": "civic-transit"
+    },
+    {
+      "id": "geodiscover-alberta",
+      "name": "GeoDiscover Alberta Portal",
+      "category": "interactive-web-maps",
+      "entry_type": [
+        "open-data-portal",
+        "web-app",
+        "platform"
+      ],
+      "url": "https://geodiscover.alberta.ca/",
+      "summary": "Provincial geospatial discovery portal for Alberta providing interactive web map viewers, elevation and hydrography catalogues, and baseline spatial datasets across the province.",
+      "creators": [
+        "Government of Alberta"
+      ],
+      "coverage": {
+        "scope": "alberta-provincial",
+        "area_notes": "Province-wide Alberta geospatial coverage."
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "alberta",
+        "geodiscover",
+        "geospatial",
+        "web-map",
+        "open-data"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "HTTP 200 verified ('GeoDiscover Alberta')."
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "enrich-west-prairies",
+        "added_date": "2026-12-28"
+      },
+      "collection": "alberta-calgary-edmonton-3d",
+      "collection_name": "Alberta, Calgary & Edmonton 3D Index",
+      "jurisdiction": "AB",
+      "city": "Calgary",
+      "category_name": "Interactive 3D Web Maps & Viewers",
+      "dimension": "3d-spatial"
+    },
+    {
       "id": "ags-geological-framework",
       "name": "Geological Framework of Alberta (3D Subsurface Models)",
       "category": "geology-heritage-fossils",
@@ -1431,6 +1840,95 @@
       "collection_name": "Alberta, Calgary & Edmonton 3D Index",
       "jurisdiction": "AB",
       "city": "Calgary",
+      "category_name": "Geology, Paleontology & Heritage 3D",
+      "dimension": "heritage-archives"
+    },
+    {
+      "id": "jasper-national-park",
+      "name": "Jasper National Park — Parks Canada Portal",
+      "category": "geology-heritage-fossils",
+      "city": "Jasper",
+      "entry_type": [
+        "platform",
+        "archive"
+      ],
+      "url": "https://parks.canada.ca/pn-np/ab/jasper",
+      "summary": "Official Parks Canada portal for Jasper National Park providing park maps, glaciology and geology context, ecological monitoring notes, and heritage site documentation in the Rocky Mountains.",
+      "creators": [
+        "Parks Canada"
+      ],
+      "coverage": {
+        "scope": "banff-jasper-rockies",
+        "area_notes": "Jasper National Park, Alberta."
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "jasper",
+        "parks-canada",
+        "rockies",
+        "glaciers",
+        "heritage"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "HTTP 200 verified ('Jasper National Park')."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "enrich-west-prairies",
+        "added_date": "2026-12-28"
+      },
+      "collection": "alberta-calgary-edmonton-3d",
+      "collection_name": "Alberta, Calgary & Edmonton 3D Index",
+      "jurisdiction": "AB",
+      "category_name": "Geology, Paleontology & Heritage 3D",
+      "dimension": "heritage-archives"
+    },
+    {
+      "id": "royal-alberta-museum",
+      "name": "Royal Alberta Museum",
+      "category": "geology-heritage-fossils",
+      "city": "Edmonton",
+      "entry_type": [
+        "museum-archive",
+        "platform"
+      ],
+      "url": "https://royalalbertamuseum.ca/",
+      "summary": "Provincial museum in Edmonton curating extensive natural history, earth science, archaeology, and human history collections documenting Alberta's landscapes and cultural heritage.",
+      "creators": [
+        "Royal Alberta Museum",
+        "Government of Alberta"
+      ],
+      "coverage": {
+        "scope": "city-of-edmonton",
+        "area_notes": "Edmonton-based museum with province-wide collections."
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "edmonton",
+        "museum",
+        "natural-history",
+        "archaeology",
+        "alberta"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "HTTP 200 verified ('Home | Royal Alberta Museum')."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "enrich-west-prairies",
+        "added_date": "2026-12-28"
+      },
+      "collection": "alberta-calgary-edmonton-3d",
+      "collection_name": "Alberta, Calgary & Edmonton 3D Index",
+      "jurisdiction": "AB",
       "category_name": "Geology, Paleontology & Heritage 3D",
       "dimension": "heritage-archives"
     },
@@ -1604,6 +2102,110 @@
       "city": "Calgary",
       "category_name": "Physical Scale Models & Clubs",
       "dimension": "culture-community"
+    },
+    {
+      "id": "edmonton-historic-resources",
+      "name": "The Register and Inventory of Historic Resources in Edmonton",
+      "category": "geology-heritage-fossils",
+      "city": "Edmonton",
+      "entry_type": [
+        "dataset",
+        "registry",
+        "archive"
+      ],
+      "url": "https://data.edmonton.ca/Historic-Resource/The-Register-and-Inventory-of-Historic-Resources-i/jgsn-dhai",
+      "related_urls": [
+        {
+          "label": "Edmonton Historic Resources Map View",
+          "url": "https://data.edmonton.ca/d/y6z3-sitb"
+        }
+      ],
+      "summary": "Official City of Edmonton open dataset cataloging historic structures and resources meriting conservation or designated as Municipal Historic Resources due to architectural or social significance.",
+      "creators": [
+        "City of Edmonton"
+      ],
+      "last_updated": "2026-12-28",
+      "coverage": {
+        "scope": "city-of-edmonton",
+        "area_notes": "Designated and inventoried historic resources across Edmonton."
+      },
+      "access": "free-open",
+      "status": "active",
+      "formats": [
+        "CSV",
+        "GeoJSON",
+        "API"
+      ],
+      "tags": [
+        "edmonton",
+        "heritage",
+        "historic-places",
+        "registry",
+        "open-data"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "Verified via Socrata Catalog API, Views API (updated 2026-12-28), and HTTP 200 GET check."
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "enrich-west-prairies",
+        "added_date": "2026-12-28"
+      },
+      "collection": "alberta-calgary-edmonton-3d",
+      "collection_name": "Alberta, Calgary & Edmonton 3D Index",
+      "jurisdiction": "AB",
+      "category_name": "Geology, Paleontology & Heritage 3D",
+      "dimension": "heritage-archives"
+    },
+    {
+      "id": "canmore-open-data",
+      "name": "Town of Canmore Open Data Portal",
+      "category": "official-open-data",
+      "city": "Canmore",
+      "entry_type": [
+        "open-data-portal",
+        "dataset"
+      ],
+      "url": "https://opendata-canmore.opendata.arcgis.com/",
+      "summary": "ArcGIS Hub open data portal for Canmore in the Bow Valley offering geospatial layers including roads, hydrography, trails, civic addresses, and LiDAR-derived contours.",
+      "creators": [
+        "Town of Canmore"
+      ],
+      "coverage": {
+        "scope": "banff-jasper-rockies",
+        "area_notes": "Town of Canmore and Bow Valley corridor."
+      },
+      "access": "free-open",
+      "status": "active",
+      "tech_stack": [
+        "ArcGIS Hub"
+      ],
+      "tags": [
+        "canmore",
+        "bow-valley",
+        "rockies",
+        "open-data",
+        "lidar"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "HTTP 200 verified ('Town of Canmore Open Data Portal')."
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "enrich-west-prairies",
+        "added_date": "2026-12-28"
+      },
+      "collection": "alberta-calgary-edmonton-3d",
+      "collection_name": "Alberta, Calgary & Edmonton 3D Index",
+      "jurisdiction": "AB",
+      "category_name": "Official & Open Geospatial Data",
+      "dimension": "geospatial-maps"
     }
   ]
 }

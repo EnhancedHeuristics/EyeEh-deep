@@ -1,0 +1,31 @@
+id: usask-hgis-lab
+name: University of Saskatchewan Historical GIS Lab (HGIS)
+category: spatial-research-3d
+city: Saskatoon
+entry_type:
+  - scientific-portal
+  - archive
+url: https://hgis.usask.ca/
+summary: Academic research lab at the University of Saskatchewan combining historical archives with Geographic Information Systems to map Prairie agricultural, environmental, and settlement change.
+creators:
+  - University of Saskatchewan
+coverage:
+  scope: prairie-basin
+  area_notes: Saskatchewan and Western Canadian Prairie basin.
+access: free-open
+status: active
+tags:
+  - usask
+  - hgis
+  - agriculture
+  - archives
+  - saskatoon
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+  notes: HTTP 200 verified ('HGIS Lab | University of Saskatchewan').
+provenance:
+  discovered_via: academic
+  added_by: enrich-west-prairies
+  added_date: '2026-12-28'

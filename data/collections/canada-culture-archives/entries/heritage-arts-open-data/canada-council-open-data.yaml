@@ -1,0 +1,34 @@
+id: canada-council-open-data
+name: Canada Council for the Arts — Grant Recipients Open Data
+category: heritage-arts-open-data
+entry_type:
+  - dataset
+  - open-data-portal
+url: https://open.canada.ca/data/en/dataset/3b041a9c-9136-4949-bceb-a491a653e262
+summary: Official Open Government Portal dataset publishing structured funding statistics and grant recipient lists from the Canada Council for the Arts in machine-readable formats.
+creators:
+  - Canada Council for the Arts
+  - Government of Canada
+coverage:
+  scope: pan-canadian
+access: free-open
+status: active
+license: Open Government Licence - Canada
+formats:
+  - CSV
+  - XLSX
+tags:
+  - canada-council
+  - arts
+  - grants
+  - open-data
+  - funding
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+  notes: Verified HTTP 200 via direct GET check on open.canada.ca.
+provenance:
+  discovered_via: open-data-portal
+  added_by: col-culture-libraries
+  added_date: '2026-12-28'

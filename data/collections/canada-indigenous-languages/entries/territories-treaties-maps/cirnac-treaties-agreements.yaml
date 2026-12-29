@@ -1,0 +1,32 @@
+id: 'cirnac-treaties-agreements'
+name: 'CIRNAC Treaties, Agreements and Negotiations'
+category: 'territories-treaties-maps'
+jurisdiction: CA
+entry_type:
+  - platform
+  - document
+  - registry
+url: 'https://www.rcaanc-cirnac.gc.ca/eng/1100100028574/1529354437231'
+summary: 'Official Government of Canada reference hub publishing texts, summaries, and policy frameworks for historic treaties, modern treaties, self-government agreements, and ongoing negotiations.'
+creators:
+  - 'Crown-Indigenous Relations and Northern Affairs Canada'
+coverage:
+  scope: 'pan-canadian'
+  area_notes: 'Canada-wide Crown-Indigenous treaties and agreements.'
+access: 'free-open'
+status: active
+tags:
+  - treaties
+  - federal
+  - 'historic-treaties'
+  - 'modern-treaties'
+  - 'self-government'
+last_verified: '2026-12-28'
+verification:
+  method: 'fetched-page'
+  confidence: high
+  notes: 'HTTP 200 verified via urllib GET (title: About treaties).'
+provenance:
+  discovered_via: 'web-search'
+  added_by: 'col-indigenous-languages'
+  added_date: '2026-12-28'

@@ -1,0 +1,36 @@
+id: 'modern-treaties-open-data'
+name: 'Modern Treaties (Post-1975) Open Dataset'
+category: 'territories-treaties-maps'
+jurisdiction: CA
+entry_type:
+  - dataset
+  - 'open-data-portal'
+url: 'https://open.canada.ca/data/en/dataset/be54680b-ea62-46f3-aaa9-7644ed970aef'
+summary: 'Federal open geospatial dataset delineating post-1975 modern treaties and comprehensive land-claim agreements, including overall treaty areas and settlement lands.'
+creators:
+  - 'Crown-Indigenous Relations and Northern Affairs Canada'
+coverage:
+  scope: 'pan-canadian'
+  area_notes: 'Post-1975 modern treaty regions across northern, western, and eastern Canada.'
+access: 'free-open'
+status: active
+license: 'Open Government Licence - Canada'
+formats:
+  - SHP
+  - FGDB
+  - WMS
+tags:
+  - 'open-data'
+  - treaties
+  - 'modern-treaties'
+  - 'land-claims'
+  - geospatial
+last_verified: '2026-12-28'
+verification:
+  method: 'fetched-page'
+  confidence: high
+  notes: 'HTTP 200 verified via urllib GET (title: Modern treaties - Open Government Portal).'
+provenance:
+  discovered_via: 'web-search'
+  added_by: 'col-indigenous-languages'
+  added_date: '2026-12-28'

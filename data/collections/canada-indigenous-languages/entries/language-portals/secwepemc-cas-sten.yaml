@@ -1,0 +1,32 @@
+id: 'secwepemc-cas-sten'
+name: 'CAS-STEN Secwepemc Teachings Educational Network'
+category: 'language-portals'
+jurisdiction: BC
+entry_type:
+  - platform
+  - 'language-resource'
+url: 'https://atahm.info/'
+summary: 'Online Secwepemctsin language and education network developed alongside Chief Atahm School offering searchable vocabulary, learning materials, and immersion teaching support.'
+creators:
+  - Chief Atahm School
+  - Secwepemc Teachings Educational Network
+coverage:
+  scope: 'provincial-territorial'
+  area_notes: 'Secwepemcúl''ecw (Shuswap) territory, interior British Columbia.'
+access: 'free-open'
+status: active
+tags:
+  - secwepemctsin
+  - shuswap
+  - bc
+  - immersion
+  - 'language-learning'
+last_verified: '2026-12-28'
+verification:
+  method: 'fetched-page'
+  confidence: high
+  notes: 'HTTP 200 verified via urllib GET (title: Pages CAS-STEN - Secwepemc Teachings Educational Network).'
+provenance:
+  discovered_via: 'web-search'
+  added_by: 'col-indigenous-languages'
+  added_date: '2026-12-28'

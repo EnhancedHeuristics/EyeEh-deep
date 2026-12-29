@@ -1,0 +1,34 @@
+id: alberta-parks-data
+name: Alberta Parks Downloadable Geospatial Data Sets
+category: official-open-data
+entry_type:
+  - dataset
+  - open-data-portal
+url: https://www.albertaparks.ca/albertaparksca/library/downloadable-data-sets/
+summary: Official Alberta Parks library offering downloadable polygon and boundary datasets for provincial parks, wildland parks, ecological reserves, natural areas, and recreation sites.
+creators:
+  - Alberta Parks
+  - Government of Alberta
+coverage:
+  scope: alberta-provincial
+  area_notes: Province-wide Alberta Parks protected areas.
+access: free-open
+status: active
+formats:
+  - Shapefile
+  - FileGDB
+  - KML
+tags:
+  - alberta-parks
+  - protected-areas
+  - gis
+  - open-data
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+  notes: HTTP 200 verified ('Downloadable Data Sets | Alberta Parks').
+provenance:
+  discovered_via: open-data-portal
+  added_by: enrich-west-prairies
+  added_date: '2026-12-28'

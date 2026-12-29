@@ -1,0 +1,31 @@
+id: coalition-publica
+name: Coalition Publica
+category: open-publishing-journals
+jurisdiction: CA
+entry_type:
+  - platform
+  - scientific-portal
+url: https://www.coalition-publi.ca/
+summary: Non-commercial Canadian partnership between Érudit and the Public Knowledge Project advancing open infrastructure for digital scholarly publishing, dissemination, and research in Canada.
+creators:
+  - Érudit
+  - Public Knowledge Project (PKP)
+coverage:
+  scope: open-publishing
+access: free-open
+status: active
+tags:
+  - open-infrastructure
+  - scholarly-publishing
+  - open-access
+  - erudit
+  - pkp
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+  notes: Verified HTTP 200 via direct urllib GET check.
+provenance:
+  discovered_via: web-search
+  added_by: col-education-oer
+  added_date: '2026-12-28'

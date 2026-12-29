@@ -1,0 +1,28 @@
+id: mun-marine-institute
+name: Fisheries and Marine Institute of Memorial University
+category: marine-ice-environment
+entry_type:
+- scientific-portal
+- platform
+url: https://www.mi.mun.ca/
+summary: Official portal for the Fisheries and Marine Institute in St. John's, a Canadian centre for oceans and marine research, fisheries science, and maritime training.
+creators:
+- Memorial University — Fisheries and Marine Institute
+coverage:
+  scope: st-johns
+access: free-open
+status: active
+tags:
+- marine
+- fisheries
+- ocean
+- st-johns
+- newfoundland
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+provenance:
+  discovered_via: academic
+  added_by: antigravity-agent
+  added_date: '2026-12-28'

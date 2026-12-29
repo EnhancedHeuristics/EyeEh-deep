@@ -1,0 +1,28 @@
+id: new-brunswick-museum
+name: New Brunswick Museum (NBM / MNB)
+category: heritage-archives
+entry_type:
+- museum-archive
+- platform
+url: https://www.nbm-mnb.ca/en/
+summary: Official portal of Canada's oldest continuing museum, documenting New Brunswick natural history, geology, cultural heritage, and fine arts collections in Saint John.
+creators:
+- New Brunswick Museum
+coverage:
+  scope: new-brunswick-provincial
+access: free-open
+status: active
+tags:
+- museum
+- heritage
+- natural-history
+- new-brunswick
+- saint-john
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+provenance:
+  discovered_via: web-search
+  added_by: antigravity-agent
+  added_date: '2026-12-28'

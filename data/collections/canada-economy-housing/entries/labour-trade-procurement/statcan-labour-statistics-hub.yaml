@@ -1,0 +1,33 @@
+id: "statcan-labour-statistics-hub"
+name: "Statistics Canada Labour Statistics Hub"
+category: "labour-trade-procurement"
+jurisdiction: "CA"
+entry_type:
+  - "open-data-portal"
+  - "platform"
+url: "https://www.statcan.gc.ca/en/subjects-start/labour_"
+summary: "Statistics Canada subject hub centralizing employment, unemployment, job vacancies, wages, earnings, payroll employment, and unionization datasets and analytical releases."
+creators:
+  - "Statistics Canada"
+coverage:
+  scope: "canada-wide"
+access: "free-open"
+status: "active"
+license: "Statistics Canada Open Licence"
+formats:
+  - "HTML"
+  - "CSV"
+tags:
+  - "labour"
+  - "employment"
+  - "wages"
+  - "statcan"
+  - "statistics"
+last_verified: "2026-12-28"
+verification:
+  method: "fetched-page"
+  confidence: "high"
+provenance:
+  discovered_via: "open-data-portal"
+  added_by: "col-economy-housing"
+  added_date: "2026-12-28"

@@ -1,0 +1,34 @@
+id: spectrum-concordia
+name: Spectrum Research Repository (Concordia University)
+category: institutional-repositories
+jurisdiction: QC
+city: Montréal
+entry_type:
+  - archive
+  - platform
+  - research-paper
+url: https://spectrum.library.concordia.ca/
+summary: Concordia University open-access research repository hosting graduate theses, dissertations, preprints, postprints, and faculty scholarship.
+creators:
+  - Concordia University Library
+coverage:
+  scope: university-repository
+access: free-open
+status: active
+tech_stack:
+  - EPrints
+tags:
+  - repository
+  - open-access
+  - concordia
+  - quebec
+  - theses
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+  notes: Verified HTTP 200 via direct urllib GET check.
+provenance:
+  discovered_via: web-search
+  added_by: col-education-oer
+  added_date: '2026-12-28'

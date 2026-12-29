@@ -1,0 +1,33 @@
+id: ttc-merged-gtfs-open-data
+name: Merged GTFS — TTC Routes and Schedules
+category: underground-indoor-transit
+entry_type:
+  - dataset
+  - telemetry-feed
+url: https://open.toronto.ca/dataset/merged-gtfs-ttc-routes-and-schedules/
+summary: 'Official City of Toronto Open Data dataset bundling merged GTFS route definitions, stop coordinates, shapes, and schedules across TTC subway, streetcar, and bus services.'
+creators:
+  - Toronto Transit Commission
+  - City of Toronto
+coverage:
+  scope: city-of-toronto
+access: free-open
+status: active
+formats:
+  - GTFS
+  - CSV
+tags:
+  - ttc
+  - gtfs
+  - transit
+  - subway
+  - streetcar
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+  notes: Verified HTTP 200 on open.toronto.ca/dataset/merged-gtfs-ttc-routes-and-schedules/.
+provenance:
+  discovered_via: open-data-portal
+  added_by: enrich-central-on-qc
+  added_date: '2026-12-28'

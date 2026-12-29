@@ -1,0 +1,34 @@
+id: scholars-portal-journals
+name: Scholars Portal Journals
+category: open-publishing-journals
+jurisdiction: 'ON'
+entry_type:
+  - platform
+  - archive
+  - scientific-portal
+url: https://journals.scholarsportal.info/
+related_urls:
+  - label: Scholars Portal
+    url: https://scholarsportal.info/
+summary: OCUL digital repository service providing long-term preservation and search access to peer-reviewed scholarly journals, including open-access collections, for Ontario research libraries.
+creators:
+  - Scholars Portal (OCUL)
+coverage:
+  scope: regional-academic
+access: freemium
+status: active
+tags:
+  - journals
+  - preservation
+  - ocul
+  - ontario
+  - scholars-portal
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+  notes: Verified HTTP 200 via direct urllib GET check. Full-text licensed content requires member institution login.
+provenance:
+  discovered_via: web-search
+  added_by: col-education-oer
+  added_date: '2026-12-28'

@@ -1,0 +1,33 @@
+id: "statcan-census-agriculture"
+name: "Census of Agriculture"
+category: "energy-natural-resources"
+jurisdiction: "CA"
+entry_type:
+  - "open-data-portal"
+  - "dataset"
+url: "https://www.statcan.gc.ca/en/census-agriculture"
+summary: "Official Statistics Canada hub for the quinquennial Census of Agriculture covering Canadian farm counts, land use, field crops, livestock, farm operating characteristics, and technology adoption."
+creators:
+  - "Statistics Canada"
+coverage:
+  scope: "canada-wide"
+access: "free-open"
+status: "active"
+license: "Statistics Canada Open Licence"
+formats:
+  - "HTML"
+  - "CSV"
+tags:
+  - "agriculture"
+  - "census"
+  - "statcan"
+  - "farms"
+  - "crops"
+last_verified: "2026-12-28"
+verification:
+  method: "fetched-page"
+  confidence: "high"
+provenance:
+  discovered_via: "open-data-portal"
+  added_by: "col-economy-housing"
+  added_date: "2026-12-28"

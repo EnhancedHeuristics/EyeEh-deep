@@ -152,8 +152,112 @@
       "order": 10
     }
   ],
-  "count": 28,
+  "count": 42,
   "entries": [
+    {
+      "id": "bc-ferries-api",
+      "name": "BC Ferries Unofficial Public API",
+      "category": "transit-infrastructure",
+      "entry_type": [
+        "source-code",
+        "api-tiles",
+        "telemetry-feed"
+      ],
+      "url": "https://github.com/samuel-pratt/bc-ferries-api",
+      "repo_url": "https://github.com/samuel-pratt/bc-ferries-api",
+      "summary": "Open-source public API providing JSON access to current BC Ferries schedules, sailing capacities, and service notices connecting Vancouver Island, the Lower Mainland, and coastal communities.",
+      "creators": [
+        "Samuel Pratt"
+      ],
+      "last_updated": "2026-12-23",
+      "coverage": {
+        "scope": "bc-provincial",
+        "area_notes": "BC Ferries coastal marine routes."
+      },
+      "access": "free-open",
+      "status": "active",
+      "license": "MIT",
+      "open_source": true,
+      "formats": [
+        "JSON"
+      ],
+      "key_metrics": "44 GitHub stars; MIT license; pushed 2026-12-23",
+      "tags": [
+        "bc-ferries",
+        "marine",
+        "api",
+        "transit",
+        "open-source"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "github-api",
+        "confidence": "high",
+        "notes": "Verified via GitHub API (44 stars, MIT, pushed 2026-12-23)."
+      },
+      "provenance": {
+        "discovered_via": "github",
+        "added_by": "enrich-west-prairies",
+        "added_date": "2026-12-28"
+      },
+      "collection": "bc-vancouver-3d",
+      "collection_name": "BC & Vancouver 3D Index",
+      "jurisdiction": "BC",
+      "city": "Vancouver",
+      "category_name": "Transit & Corridor Infrastructure",
+      "dimension": "civic-transit"
+    },
+    {
+      "id": "bc-parks-protected-areas-data",
+      "name": "BC Parks, Ecological Reserves, and Protected Areas Dataset",
+      "category": "official-open-data",
+      "entry_type": [
+        "dataset"
+      ],
+      "url": "https://catalogue.data.gov.bc.ca/dataset/bc-parks-ecological-reserves-and-protected-areas",
+      "related_urls": [
+        {
+          "label": "BC Parks Official Portal",
+          "url": "https://bcparks.ca/"
+        }
+      ],
+      "summary": "Authoritative BC Data Catalogue spatial dataset delineating provincial parks, ecological reserves, and protected areas managed for conservation, recreation, and research across British Columbia.",
+      "creators": [
+        "Government of British Columbia",
+        "BC Parks"
+      ],
+      "coverage": {
+        "scope": "bc-provincial",
+        "area_notes": "Province-wide protected areas network."
+      },
+      "access": "free-open",
+      "status": "active",
+      "license": "Open Government Licence - British Columbia",
+      "tags": [
+        "bc-parks",
+        "protected-areas",
+        "conservation",
+        "open-data",
+        "gis"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "HTTP 200 verified at catalogue.data.gov.bc.ca and bcparks.ca."
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "enrich-west-prairies",
+        "added_date": "2026-12-28"
+      },
+      "collection": "bc-vancouver-3d",
+      "collection_name": "BC & Vancouver 3D Index",
+      "jurisdiction": "BC",
+      "city": "Vancouver",
+      "category_name": "Official & Open Geospatial Data",
+      "dimension": "geospatial-maps"
+    },
     {
       "id": "fatiando-bc-lidar-trail-islands",
       "name": "BC Trail Islands LiDAR Point Cloud Sample",
@@ -201,6 +305,55 @@
       "city": "Vancouver",
       "category_name": "LiDAR Tooling, Point Clouds & Research",
       "dimension": "geospatial-maps"
+    },
+    {
+      "id": "bc-transit-open-data",
+      "name": "BC Transit Open Data & GTFS Feeds",
+      "category": "transit-infrastructure",
+      "city": "Victoria",
+      "entry_type": [
+        "open-data-portal",
+        "dataset",
+        "telemetry-feed"
+      ],
+      "url": "https://www.bctransit.com/open-data/",
+      "summary": "Official BC Transit open data portal publishing static GTFS schedule, route, and stop datasets covering regional transit systems across Victoria and communities throughout British Columbia outside Metro Vancouver.",
+      "creators": [
+        "BC Transit"
+      ],
+      "coverage": {
+        "scope": "bc-provincial",
+        "area_notes": "Victoria and BC regional transit systems outside Metro Vancouver."
+      },
+      "access": "free-open",
+      "status": "active",
+      "formats": [
+        "GTFS",
+        "ZIP"
+      ],
+      "tags": [
+        "bc-transit",
+        "gtfs",
+        "victoria",
+        "transit",
+        "open-data"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "HTTP 200 verified via curl HEAD and Python GET (298 KB page)."
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "enrich-west-prairies",
+        "added_date": "2026-12-28"
+      },
+      "collection": "bc-vancouver-3d",
+      "collection_name": "BC & Vancouver 3D Index",
+      "jurisdiction": "BC",
+      "category_name": "Transit & Corridor Infrastructure",
+      "dimension": "civic-transit"
     },
     {
       "id": "wildfire-lidar-severity-bc",
@@ -298,6 +451,53 @@
       "dimension": "3d-spatial"
     },
     {
+      "id": "burnaby-map-viewer",
+      "name": "BurnabyMap Interactive GIS Viewer",
+      "category": "interactive-web-maps",
+      "city": "Burnaby",
+      "entry_type": [
+        "web-app",
+        "civic-tool"
+      ],
+      "url": "https://gis.burnaby.ca/burnabymap/",
+      "summary": "Official City of Burnaby interactive ArcGIS web mapping application providing public access to property parcels, zoning boundaries, municipal infrastructure, and historical aerial imagery.",
+      "creators": [
+        "City of Burnaby"
+      ],
+      "coverage": {
+        "scope": "metro-vancouver",
+        "area_notes": "City of Burnaby municipal area."
+      },
+      "access": "free-open",
+      "status": "active",
+      "tech_stack": [
+        "ArcGIS Web App"
+      ],
+      "tags": [
+        "burnaby",
+        "gis",
+        "web-map",
+        "zoning",
+        "aerial-imagery"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "HTTP 200 verified at gis.burnaby.ca/burnabymap/ (ArcGIS Web Application)."
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "enrich-west-prairies",
+        "added_date": "2026-12-28"
+      },
+      "collection": "bc-vancouver-3d",
+      "collection_name": "BC & Vancouver 3D Index",
+      "jurisdiction": "BC",
+      "category_name": "Interactive 3D Web Maps & Viewers",
+      "dimension": "3d-spatial"
+    },
+    {
       "id": "cities-skylines-vancouver-map",
       "name": "Cities: Skylines — Vancouver, BC, Canada (V2)",
       "category": "games-virtual-worlds",
@@ -382,6 +582,49 @@
       "provenance": {
         "discovered_via": "open-data-portal",
         "added_by": "antigravity-agent",
+        "added_date": "2026-12-28"
+      },
+      "collection": "bc-vancouver-3d",
+      "collection_name": "BC & Vancouver 3D Index",
+      "jurisdiction": "BC",
+      "category_name": "Official & Open Geospatial Data",
+      "dimension": "geospatial-maps"
+    },
+    {
+      "id": "nanaimo-open-data-portal",
+      "name": "City of Nanaimo Maps & Open Data Catalogue",
+      "category": "official-open-data",
+      "city": "Nanaimo",
+      "entry_type": [
+        "open-data-portal",
+        "dataset"
+      ],
+      "url": "https://www.nanaimo.ca/your-government/maps-data",
+      "summary": "Municipal maps and open data hub for Nanaimo, BC offering downloadable geospatial packages, property parcels, municipal utilities, bikeways, and web map links for central Vancouver Island.",
+      "creators": [
+        "City of Nanaimo"
+      ],
+      "coverage": {
+        "scope": "bc-provincial",
+        "area_notes": "City of Nanaimo on Vancouver Island."
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "nanaimo",
+        "vancouver-island",
+        "open-data",
+        "gis"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "HTTP 200 verified via data.nanaimo.ca redirect to nanaimo.ca/your-government/maps-data."
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "enrich-west-prairies",
         "added_date": "2026-12-28"
       },
       "collection": "bc-vancouver-3d",
@@ -679,6 +922,111 @@
       "dimension": "culture-community"
     },
     {
+      "id": "newgraph-flooded-bc",
+      "name": "flooded — BC Floodplain & Valley Bottom Mapper",
+      "category": "simulations",
+      "entry_type": [
+        "source-code",
+        "tool-library",
+        "simulation"
+      ],
+      "url": "https://github.com/NewGraphEnvironment/flooded",
+      "repo_url": "https://github.com/NewGraphEnvironment/flooded",
+      "summary": "Open-source R package that delineates floodplains and valley bottoms from digital elevation models (such as 1 m LiDAR) and stream networks, isolating dykes, road grades, and fill across BC watersheds.",
+      "creators": [
+        "New Graph Environment"
+      ],
+      "last_updated": "2026-12-29",
+      "coverage": {
+        "scope": "bc-provincial",
+        "area_notes": "BC watersheds and stream networks."
+      },
+      "access": "free-open",
+      "status": "active",
+      "open_source": true,
+      "tech_stack": [
+        "R"
+      ],
+      "formats": [
+        "R Package"
+      ],
+      "key_metrics": "Pushed 2026-12-29; R language",
+      "tags": [
+        "floodplain",
+        "lidar",
+        "hydrology",
+        "r-package",
+        "bc"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "github-api",
+        "confidence": "high",
+        "notes": "Verified via GitHub API (R, pushed 2026-12-29)."
+      },
+      "provenance": {
+        "discovered_via": "github",
+        "added_by": "enrich-west-prairies",
+        "added_date": "2026-12-28"
+      },
+      "collection": "bc-vancouver-3d",
+      "collection_name": "BC & Vancouver 3D Index",
+      "jurisdiction": "BC",
+      "city": "Vancouver",
+      "category_name": "Simulations & Hazard Models",
+      "dimension": "environment-climate"
+    },
+    {
+      "id": "bc-ferries-gtfs",
+      "name": "GTFS for Major BC Ferries Routes",
+      "category": "transit-infrastructure",
+      "entry_type": [
+        "dataset",
+        "source-code"
+      ],
+      "url": "https://github.com/GTFSForBCFerries/gtfs",
+      "repo_url": "https://github.com/GTFSForBCFerries/gtfs",
+      "summary": "Community-maintained GTFS archive covering major BC Ferries routes that connect directly with TransLink and BC Transit bus corridors between Vancouver Island and the Lower Mainland.",
+      "creators": [
+        "GTFSForBCFerries Contributors"
+      ],
+      "last_updated": "2021-09-18",
+      "coverage": {
+        "scope": "bc-provincial",
+        "area_notes": "Major BC Ferries routes linking TransLink and BC Transit."
+      },
+      "access": "free-open",
+      "status": "static-snapshot",
+      "open_source": true,
+      "formats": [
+        "GTFS"
+      ],
+      "key_metrics": "3 GitHub stars; last pushed 2021-09-18",
+      "tags": [
+        "bc-ferries",
+        "gtfs",
+        "marine",
+        "transit"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "github-api",
+        "confidence": "high",
+        "notes": "Verified via GitHub API (3 stars, pushed 2021-09-18, no license declared)."
+      },
+      "provenance": {
+        "discovered_via": "github",
+        "added_by": "enrich-west-prairies",
+        "added_date": "2026-12-28"
+      },
+      "collection": "bc-vancouver-3d",
+      "collection_name": "BC & Vancouver 3D Index",
+      "jurisdiction": "BC",
+      "city": "Vancouver",
+      "category_name": "Transit & Corridor Infrastructure",
+      "dimension": "civic-transit"
+    },
+    {
       "id": "lidarbc-open-portal",
       "name": "LidarBC Open LiDAR Data Portal",
       "category": "official-open-data",
@@ -726,6 +1074,61 @@
       "jurisdiction": "BC",
       "city": "Vancouver",
       "category_name": "Official & Open Geospatial Data",
+      "dimension": "geospatial-maps"
+    },
+    {
+      "id": "stac-pointcloud-bc",
+      "name": "LidarBC STAC Point Cloud Catalogue",
+      "category": "lidar-photogrammetry",
+      "entry_type": [
+        "point-cloud",
+        "dataset",
+        "source-code"
+      ],
+      "url": "https://github.com/NewGraphEnvironment/stac_pointcloud_bc",
+      "repo_url": "https://github.com/NewGraphEnvironment/stac_pointcloud_bc",
+      "summary": "SpatioTemporal Asset Catalog (STAC) indexing British Columbia's LidarBC .laz point clouds with linked NRCan CanElevation COPC assets for spatial queries from QGIS, rstac, or pystac-client.",
+      "creators": [
+        "New Graph Environment"
+      ],
+      "last_updated": "2026-12-29",
+      "coverage": {
+        "scope": "bc-provincial",
+        "area_notes": "Province-wide LidarBC coverage."
+      },
+      "access": "free-open",
+      "status": "active",
+      "license": "MIT",
+      "open_source": true,
+      "formats": [
+        "STAC",
+        "LAZ",
+        "COPC"
+      ],
+      "key_metrics": "MIT license; pushed 2026-12-29",
+      "tags": [
+        "lidarbc",
+        "stac",
+        "point-cloud",
+        "copc",
+        "qgis"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "github-api",
+        "confidence": "high",
+        "notes": "Verified via GitHub API (MIT, pushed 2026-12-29)."
+      },
+      "provenance": {
+        "discovered_via": "github",
+        "added_by": "enrich-west-prairies",
+        "added_date": "2026-12-28"
+      },
+      "collection": "bc-vancouver-3d",
+      "collection_name": "BC & Vancouver 3D Index",
+      "jurisdiction": "BC",
+      "city": "Vancouver",
+      "category_name": "LiDAR Tooling, Point Clouds & Research",
       "dimension": "geospatial-maps"
     },
     {
@@ -857,6 +1260,141 @@
       "city": "Vancouver",
       "category_name": "Interactive 3D Web Maps & Viewers",
       "dimension": "3d-spatial"
+    },
+    {
+      "id": "nanaimo-map-viewer",
+      "name": "NanaimoMap Interactive Web Map",
+      "category": "interactive-web-maps",
+      "city": "Nanaimo",
+      "entry_type": [
+        "web-app",
+        "civic-tool"
+      ],
+      "url": "https://www.nanaimo.ca/nanaimomap/",
+      "summary": "Browser-based municipal GIS viewer for Nanaimo, BC displaying lot lines, zoning bylaws, local infrastructure, parks, and orthophoto basemaps across the city.",
+      "creators": [
+        "City of Nanaimo"
+      ],
+      "coverage": {
+        "scope": "bc-provincial",
+        "area_notes": "City of Nanaimo."
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "nanaimo",
+        "vancouver-island",
+        "web-map",
+        "zoning"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "HTTP 200 verified at nanaimo.ca/nanaimomap/ ('NanaimoMap | City of Nanaimo')."
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "enrich-west-prairies",
+        "added_date": "2026-12-28"
+      },
+      "collection": "bc-vancouver-3d",
+      "collection_name": "BC & Vancouver 3D Index",
+      "jurisdiction": "BC",
+      "category_name": "Interactive 3D Web Maps & Viewers",
+      "dimension": "3d-spatial"
+    },
+    {
+      "id": "ocean-networks-canada",
+      "name": "Ocean Networks Canada (Oceans 3.0)",
+      "category": "digital-twins",
+      "city": "Victoria",
+      "entry_type": [
+        "scientific-portal",
+        "telemetry-feed",
+        "platform"
+      ],
+      "url": "https://www.oceannetworks.ca/",
+      "summary": "University of Victoria initiative operating cabled coastal ocean observatories and Oceans 3.0 marine telemetry across the Strait of Georgia, Juan de Fuca Strait, and BC Ferries sensor routes.",
+      "creators": [
+        "Ocean Networks Canada",
+        "University of Victoria"
+      ],
+      "coverage": {
+        "scope": "victoria-crd",
+        "area_notes": "Salish Sea, Strait of Georgia, and BC coastal waters."
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "oceanography",
+        "marine-telemetry",
+        "uvic",
+        "victoria",
+        "salish-sea"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "HTTP 200 verified ('Ocean Networks Canada')."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "enrich-west-prairies",
+        "added_date": "2026-12-28"
+      },
+      "collection": "bc-vancouver-3d",
+      "collection_name": "BC & Vancouver 3D Index",
+      "jurisdiction": "BC",
+      "category_name": "Digital Twins & Real-Time Platforms",
+      "dimension": "3d-spatial"
+    },
+    {
+      "id": "prince-george-open-data",
+      "name": "Open Data Prince George",
+      "category": "official-open-data",
+      "city": "Prince George",
+      "entry_type": [
+        "open-data-portal",
+        "dataset"
+      ],
+      "url": "https://data-cityofpg.opendata.arcgis.com/",
+      "summary": "City of Prince George ArcGIS Hub open data portal sharing municipal GIS layers across planning, environment, transportation, utilities, and northern BC mapping resources.",
+      "creators": [
+        "City of Prince George"
+      ],
+      "coverage": {
+        "scope": "bc-provincial",
+        "area_notes": "City of Prince George and northern BC."
+      },
+      "access": "free-open",
+      "status": "active",
+      "tech_stack": [
+        "ArcGIS Hub"
+      ],
+      "tags": [
+        "prince-george",
+        "northern-bc",
+        "open-data",
+        "arcgis-hub"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "HTTP 200 verified ('Open Data Prince George')."
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "enrich-west-prairies",
+        "added_date": "2026-12-28"
+      },
+      "collection": "bc-vancouver-3d",
+      "collection_name": "BC & Vancouver 3D Index",
+      "jurisdiction": "BC",
+      "category_name": "Official & Open Geospatial Data",
+      "dimension": "geospatial-maps"
     },
     {
       "id": "open-data-surrey",
@@ -993,6 +1531,98 @@
       "city": "Vancouver",
       "category_name": "LiDAR Tooling, Point Clouds & Research",
       "dimension": "geospatial-maps"
+    },
+    {
+      "id": "richmond-interactive-map",
+      "name": "Richmond Interactive Map (RIM)",
+      "category": "interactive-web-maps",
+      "city": "Richmond",
+      "entry_type": [
+        "web-app",
+        "civic-tool"
+      ],
+      "url": "https://maps.richmond.ca/rim/",
+      "summary": "Official City of Richmond interactive GIS web map covering property lines, zoning bylaws, Official Community Plan land uses, municipal utilities, and environmentally sensitive areas.",
+      "creators": [
+        "City of Richmond"
+      ],
+      "coverage": {
+        "scope": "metro-vancouver",
+        "area_notes": "City of Richmond and Lulu Island."
+      },
+      "access": "free-open",
+      "status": "active",
+      "tech_stack": [
+        "ArcGIS Web App"
+      ],
+      "tags": [
+        "richmond",
+        "gis",
+        "web-map",
+        "zoning",
+        "ocp"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "HTTP 200 verified at maps.richmond.ca/rim/ (ArcGIS Web Application)."
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "enrich-west-prairies",
+        "added_date": "2026-12-28"
+      },
+      "collection": "bc-vancouver-3d",
+      "collection_name": "BC & Vancouver 3D Index",
+      "jurisdiction": "BC",
+      "category_name": "Interactive 3D Web Maps & Viewers",
+      "dimension": "3d-spatial"
+    },
+    {
+      "id": "royal-bc-museum-archives",
+      "name": "Royal BC Museum & BC Archives Collections",
+      "category": "historical-heritage",
+      "city": "Victoria",
+      "entry_type": [
+        "museum-archive",
+        "archive"
+      ],
+      "url": "https://collections.royalbcmuseum.bc.ca/",
+      "summary": "Digital collections portal of the Royal BC Museum and BC Archives indexing historic photographs, cartographic maps, textual records, and natural/human history artifacts from across British Columbia.",
+      "creators": [
+        "Royal BC Museum",
+        "BC Archives"
+      ],
+      "coverage": {
+        "scope": "victoria-crd",
+        "area_notes": "Province-wide heritage holdings curated in Victoria, BC."
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "victoria",
+        "museum",
+        "bc-archives",
+        "heritage",
+        "maps"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "search-snippet",
+        "confidence": "medium",
+        "notes": "HTTP 200 returned browser-verification challenge; metadata confirmed via search results."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "enrich-west-prairies",
+        "added_date": "2026-12-28"
+      },
+      "collection": "bc-vancouver-3d",
+      "collection_name": "BC & Vancouver 3D Index",
+      "jurisdiction": "BC",
+      "category_name": "Historical & Heritage 3D Projects",
+      "dimension": "heritage-archives"
     },
     {
       "id": "sfu-spatial-interface-research-lab",
@@ -1467,6 +2097,53 @@
       "jurisdiction": "BC",
       "city": "Vancouver",
       "category_name": "LiDAR Tooling, Point Clouds & Research",
+      "dimension": "geospatial-maps"
+    },
+    {
+      "id": "whistler-rmow-open-data",
+      "name": "Whistler (RMOW) Open Data Portal",
+      "category": "official-open-data",
+      "city": "Whistler",
+      "entry_type": [
+        "open-data-portal",
+        "dataset"
+      ],
+      "url": "https://portal-rmow.opendata.arcgis.com/",
+      "summary": "ArcGIS Hub open data portal for the Resort Municipality of Whistler providing public spatial layers covering municipal boundaries, Valley Trail routes, planning areas, and community assets.",
+      "creators": [
+        "Resort Municipality of Whistler"
+      ],
+      "coverage": {
+        "scope": "bc-provincial",
+        "area_notes": "Whistler and Sea-to-Sky corridor."
+      },
+      "access": "free-open",
+      "status": "active",
+      "tech_stack": [
+        "ArcGIS Hub"
+      ],
+      "tags": [
+        "whistler",
+        "sea-to-sky",
+        "open-data",
+        "arcgis-hub",
+        "trails"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "HTTP 200 verified ('RMOW Open Data Portal')."
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "enrich-west-prairies",
+        "added_date": "2026-12-28"
+      },
+      "collection": "bc-vancouver-3d",
+      "collection_name": "BC & Vancouver 3D Index",
+      "jurisdiction": "BC",
+      "category_name": "Official & Open Geospatial Data",
       "dimension": "geospatial-maps"
     }
   ]

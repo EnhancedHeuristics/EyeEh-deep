@@ -8,7 +8,7 @@
     "description_en": "Scale Minecraft builds, city-builder maps, flight-sim scenery, indie virtual worlds, and publicly viewable physical scale models.",
     "description_fr": "Reconstructions Minecraft à l'échelle, cartes de simulateurs urbains et de vol, mondes virtuels indépendants et maquettes physiques."
   },
-  "count": 38,
+  "count": 49,
   "collections": [
     "alberta-calgary-edmonton-3d",
     "bc-vancouver-3d",
@@ -157,6 +157,48 @@
       "jurisdiction": "AB",
       "city": "Calgary",
       "category_name": "Games, Flight Sims & Virtual Worlds",
+      "dimension": "culture-community"
+    },
+    {
+      "id": "assiniboine-park-conservancy",
+      "name": "Assiniboine Park Conservancy",
+      "category": "culture-community-media",
+      "city": "Winnipeg",
+      "entry_type": [
+        "platform"
+      ],
+      "url": "https://www.assiniboinepark.ca/",
+      "summary": "Official portal for Assiniboine Park along the Assiniboine River in Winnipeg providing interactive park maps, ecological gardens, conservatory programs, and civic recreation info.",
+      "creators": [
+        "Assiniboine Park Conservancy"
+      ],
+      "coverage": {
+        "scope": "winnipeg-city",
+        "area_notes": "Assiniboine Park along the Assiniboine River, Winnipeg."
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "winnipeg",
+        "assiniboine",
+        "parks",
+        "maps"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "HTTP 200 verified ('Assiniboine Park Conservancy')."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "enrich-west-prairies",
+        "added_date": "2026-12-28"
+      },
+      "collection": "manitoba-winnipeg-3d",
+      "collection_name": "Manitoba & Winnipeg 3D, Geospatial & Heritage Index",
+      "jurisdiction": "MB",
+      "category_name": "Civic Media, Museums & Community Projects",
       "dimension": "culture-community"
     },
     {
@@ -397,6 +439,49 @@
       "jurisdiction": "AB",
       "city": "Calgary",
       "category_name": "Games, Flight Sims & Virtual Worlds",
+      "dimension": "culture-community"
+    },
+    {
+      "id": "canadian-museum-human-rights",
+      "name": "Canadian Museum for Human Rights",
+      "category": "culture-community-media",
+      "city": "Winnipeg",
+      "entry_type": [
+        "museum-archive",
+        "platform"
+      ],
+      "url": "https://humanrights.ca/",
+      "summary": "National museum located at The Forks in Winnipeg presenting digital stories, exhibitions, architectural heritage, and public human-rights educational collections across Canada.",
+      "creators": [
+        "Canadian Museum for Human Rights"
+      ],
+      "coverage": {
+        "scope": "winnipeg-city",
+        "area_notes": "Downtown Winnipeg at The Forks."
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "winnipeg",
+        "museum",
+        "human-rights",
+        "architecture"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "HTTP 200 verified ('Canadian Museum for Human Rights')."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "enrich-west-prairies",
+        "added_date": "2026-12-28"
+      },
+      "collection": "manitoba-winnipeg-3d",
+      "collection_name": "Manitoba & Winnipeg 3D, Geospatial & Heritage Index",
+      "jurisdiction": "MB",
+      "category_name": "Civic Media, Museums & Community Projects",
       "dimension": "culture-community"
     },
     {
@@ -645,6 +730,48 @@
       "dimension": "culture-community"
     },
     {
+      "id": "discovery-geopark-nl",
+      "name": "Discovery UNESCO Global Geopark",
+      "category": "culture-parks-community",
+      "entry_type": [
+        "scientific-portal",
+        "platform"
+      ],
+      "url": "https://discoverygeopark.com/",
+      "summary": "Official guide to the Discovery UNESCO Global Geopark on the Bonavista Peninsula of Newfoundland, interpreting Ediacaran fossils, coastal geology, and rural heritage.",
+      "creators": [
+        "Discovery UNESCO Global Geopark"
+      ],
+      "coverage": {
+        "scope": "nl-provincial"
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "geopark",
+        "fossils",
+        "geology",
+        "bonavista",
+        "newfoundland"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "antigravity-agent",
+        "added_date": "2026-12-28"
+      },
+      "collection": "newfoundland-labrador-open-deep",
+      "collection_name": "Newfoundland & Labrador Open & Marine Index",
+      "jurisdiction": "NL",
+      "city": "St. John's",
+      "category_name": "Icebergs, Parks & Public Discovery Maps",
+      "dimension": "culture-community"
+    },
+    {
       "id": "frdr-canada-repository",
       "name": "Federated Research Data Repository (FRDR-DFDR)",
       "category": "open-media-research",
@@ -830,6 +957,130 @@
       "dimension": "culture-community"
     },
     {
+      "id": "inuvialuit-joint-secretariat",
+      "name": "Joint Secretariat — Inuvialuit Settlement Region",
+      "category": "research-community-media",
+      "entry_type": [
+        "scientific-portal",
+        "platform"
+      ],
+      "url": "https://www.jointsecretariat.ca/",
+      "summary": "Administrative and technical hub based in Inuvik supporting co-management committees responsible for wildlife, fisheries, and environmental review in the Inuvialuit Settlement Region.",
+      "creators": [
+        "Joint Secretariat (Inuvik)"
+      ],
+      "coverage": {
+        "scope": "northern-research"
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "inuvialuit",
+        "inuvik",
+        "co-management",
+        "nwt"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "antigravity-agent",
+        "added_date": "2026-12-28"
+      },
+      "collection": "nwt-open-deep",
+      "collection_name": "Northwest Territories Open Geospatial & Heritage Index",
+      "jurisdiction": "NT",
+      "city": "Yellowknife",
+      "category_name": "Research Institutes, Observatories & Open Maps",
+      "dimension": "culture-community"
+    },
+    {
+      "id": "lanse-aux-meadows-nhs",
+      "name": "L'Anse aux Meadows National Historic Site",
+      "category": "culture-parks-community",
+      "entry_type": [
+        "museum-archive",
+        "platform"
+      ],
+      "url": "https://parks.canada.ca/lhn-nhs/nl/meadows",
+      "summary": "Official Parks Canada portal for the UNESCO World Heritage archaeological site on Newfoundland's Great Northern Peninsula preserving evidence of a Norse settlement in North America.",
+      "creators": [
+        "Parks Canada"
+      ],
+      "coverage": {
+        "scope": "nl-provincial"
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "unesco",
+        "archaeology",
+        "heritage",
+        "parks",
+        "newfoundland"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "antigravity-agent",
+        "added_date": "2026-12-28"
+      },
+      "collection": "newfoundland-labrador-open-deep",
+      "collection_name": "Newfoundland & Labrador Open & Marine Index",
+      "jurisdiction": "NL",
+      "city": "St. John's",
+      "category_name": "Icebergs, Parks & Public Discovery Maps",
+      "dimension": "culture-community"
+    },
+    {
+      "id": "mun-labrador-campus",
+      "name": "Labrador Campus (Memorial University)",
+      "category": "culture-parks-community",
+      "entry_type": [
+        "scientific-portal",
+        "platform"
+      ],
+      "url": "https://www.mun.ca/labradorcampus/",
+      "summary": "Official portal of Memorial University's Labrador Campus in Happy Valley-Goose Bay, a northern centre for research, community collaboration, and Indigenous-led education.",
+      "creators": [
+        "Memorial University of Newfoundland"
+      ],
+      "coverage": {
+        "scope": "nl-provincial"
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "labrador",
+        "research",
+        "education",
+        "newfoundland"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "academic",
+        "added_by": "antigravity-agent",
+        "added_date": "2026-12-28"
+      },
+      "collection": "newfoundland-labrador-open-deep",
+      "collection_name": "Newfoundland & Labrador Open & Marine Index",
+      "jurisdiction": "NL",
+      "city": "St. John's",
+      "category_name": "Icebergs, Parks & Public Discovery Maps",
+      "dimension": "culture-community"
+    },
+    {
       "id": "lunaris-research-discovery",
       "name": "Lunaris - Canadian Research Data Discovery",
       "category": "open-media-research",
@@ -929,6 +1180,47 @@
       "jurisdiction": "ON",
       "city": "Toronto",
       "category_name": "Games, Flight Sims & Virtual Worlds",
+      "dimension": "culture-community"
+    },
+    {
+      "id": "mistaken-point-reserve",
+      "name": "Mistaken Point Ecological Reserve (UNESCO Site)",
+      "category": "culture-parks-community",
+      "entry_type": [
+        "scientific-portal",
+        "platform"
+      ],
+      "url": "https://mistakenpoint.ca/",
+      "summary": "Official site for Mistaken Point Ecological Reserve on the Avalon Peninsula, a UNESCO World Heritage Site preserving some of the oldest known complex fossil assemblages on Earth.",
+      "creators": [
+        "Mistaken Point Ecological Reserve"
+      ],
+      "coverage": {
+        "scope": "nl-provincial"
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "fossils",
+        "unesco",
+        "geology",
+        "newfoundland"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "antigravity-agent",
+        "added_date": "2026-12-28"
+      },
+      "collection": "newfoundland-labrador-open-deep",
+      "collection_name": "Newfoundland & Labrador Open & Marine Index",
+      "jurisdiction": "NL",
+      "city": "St. John's",
+      "category_name": "Icebergs, Parks & Public Discovery Maps",
       "dimension": "culture-community"
     },
     {
@@ -1066,6 +1358,47 @@
       "dimension": "culture-community"
     },
     {
+      "id": "nunavut-arctic-college",
+      "name": "Nunavut Arctic College",
+      "category": "research-community-media",
+      "entry_type": [
+        "platform",
+        "scientific-portal"
+      ],
+      "url": "https://www.arcticcollege.com/",
+      "summary": "Official portal for Nunavut's territorial post-secondary college with campuses in Iqaluit, Rankin Inlet, and Cambridge Bay, supporting education and northern research programs.",
+      "creators": [
+        "Nunavut Arctic College"
+      ],
+      "coverage": {
+        "scope": "city-of-iqaluit"
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "education",
+        "iqaluit",
+        "research",
+        "nunavut"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "academic",
+        "added_by": "antigravity-agent",
+        "added_date": "2026-12-28"
+      },
+      "collection": "nunavut-open-deep",
+      "collection_name": "Nunavut Open Geospatial, Ice & Heritage Index",
+      "jurisdiction": "NU",
+      "city": "Iqaluit",
+      "category_name": "Community Knowledge Apps & Research",
+      "dimension": "culture-community"
+    },
+    {
       "id": "nunavut-research-institute",
       "name": "Nunavut Research Institute (NRI)",
       "category": "research-community-media",
@@ -1100,6 +1433,47 @@
       "provenance": {
         "discovered_via": "web-search",
         "added_by": "col-north-agent",
+        "added_date": "2026-12-28"
+      },
+      "collection": "nunavut-open-deep",
+      "collection_name": "Nunavut Open Geospatial, Ice & Heritage Index",
+      "jurisdiction": "NU",
+      "city": "Iqaluit",
+      "category_name": "Community Knowledge Apps & Research",
+      "dimension": "culture-community"
+    },
+    {
+      "id": "nunavut-tunngavik-inc",
+      "name": "Nunavut Tunngavik Incorporated (NTI)",
+      "category": "research-community-media",
+      "entry_type": [
+        "platform",
+        "civic-tool"
+      ],
+      "url": "https://tunngavik.com/",
+      "summary": "Official portal of the Inuit organization representing Inuit beneficiaries of the Nunavut Agreement, publishing treaty implementation reports, policies, and community resources.",
+      "creators": [
+        "Nunavut Tunngavik Incorporated"
+      ],
+      "coverage": {
+        "scope": "nunavut-territorial"
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "inuit",
+        "treaty",
+        "governance",
+        "nunavut"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "antigravity-agent",
         "added_date": "2026-12-28"
       },
       "collection": "nunavut-open-deep",
@@ -1261,6 +1635,48 @@
       "jurisdiction": "ON",
       "city": "Toronto",
       "category_name": "Physical Scale Models & Exhibitions",
+      "dimension": "culture-community"
+    },
+    {
+      "id": "chars-polar-knowledge-canada",
+      "name": "Polar Knowledge Canada (CHARS Campus)",
+      "category": "research-community-media",
+      "entry_type": [
+        "scientific-portal",
+        "platform"
+      ],
+      "url": "https://www.canada.ca/en/polar-knowledge.html",
+      "summary": "Federal agency headquartered at the Canadian High Arctic Research Station (CHARS) campus in Cambridge Bay, Nunavut, advancing polar science, technology, and Inuit knowledge.",
+      "creators": [
+        "Polar Knowledge Canada"
+      ],
+      "coverage": {
+        "scope": "nunavut-territorial"
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "arctic",
+        "chars",
+        "science",
+        "cambridge-bay",
+        "nunavut"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "antigravity-agent",
+        "added_date": "2026-12-28"
+      },
+      "collection": "nunavut-open-deep",
+      "collection_name": "Nunavut Open Geospatial, Ice & Heritage Index",
+      "jurisdiction": "NU",
+      "city": "Iqaluit",
+      "category_name": "Community Knowledge Apps & Research",
       "dimension": "culture-community"
     },
     {
@@ -1448,6 +1864,49 @@
       "jurisdiction": "AB",
       "city": "Calgary",
       "category_name": "Physical Scale Models & Clubs",
+      "dimension": "culture-community"
+    },
+    {
+      "id": "the-forks-winnipeg",
+      "name": "The Forks National & Historic Site Hub",
+      "category": "culture-community-media",
+      "city": "Winnipeg",
+      "entry_type": [
+        "platform"
+      ],
+      "url": "https://www.theforks.com/",
+      "summary": "Official portal for The Forks at the confluence of the Red and Assiniboine rivers in downtown Winnipeg, documenting river trail conditions, heritage grounds, and public civic space.",
+      "creators": [
+        "The Forks North Portage Partnership"
+      ],
+      "coverage": {
+        "scope": "winnipeg-city",
+        "area_notes": "Red and Assiniboine river confluence, downtown Winnipeg."
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "winnipeg",
+        "the-forks",
+        "red-river",
+        "assiniboine",
+        "heritage"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "HTTP 200 verified ('Home Page | The Forks')."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "enrich-west-prairies",
+        "added_date": "2026-12-28"
+      },
+      "collection": "manitoba-winnipeg-3d",
+      "collection_name": "Manitoba & Winnipeg 3D, Geospatial & Heritage Index",
+      "jurisdiction": "MB",
+      "category_name": "Civic Media, Museums & Community Projects",
       "dimension": "culture-community"
     },
     {

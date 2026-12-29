@@ -1,0 +1,35 @@
+id: peterborough-gis-open-data
+name: City of Peterborough GIS Open Data
+category: provincial-regional-gis
+city: Peterborough
+entry_type:
+  - open-data-portal
+  - dataset
+url: https://data-ptbo.opendata.arcgis.com/
+summary: 'Official ArcGIS Hub open data portal for the City of Peterborough publishing address points, property fabric lines, neighbourhood demographics, and municipal GIS layers.'
+creators:
+  - City of Peterborough
+coverage:
+  scope: ontario-provincial
+access: free-open
+status: active
+formats:
+  - Shapefile
+  - GeoJSON
+  - KML
+  - CSV
+tags:
+  - peterborough
+  - open-data
+  - arcgis
+  - gis
+  - municipal
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+  notes: Verified HTTP 200 on data-ptbo.opendata.arcgis.com.
+provenance:
+  discovered_via: open-data-portal
+  added_by: enrich-central-on-qc
+  added_date: '2026-12-28'

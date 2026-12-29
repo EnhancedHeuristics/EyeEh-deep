@@ -1,0 +1,46 @@
+categories:
+  - id: 'language-portals'
+    name: Community Language Revitalization Portals
+    name_fr: Portails communautaires de revitalisation linguistique
+    short_name: Language Portals
+    short_name_fr: Portails linguistiques
+    dimension: 'indigenous-language-civic'
+    description: 'Community-stewarded Indigenous language learning platforms, immersion hubs, phrase archives, and audio-backed revitalization portals across Canada.'
+    description_fr: 'Plateformes communautaires d''apprentissage des langues autochtones, centres d''immersion, archives de phrases et portails audio de revitalisation au Canada.'
+    order: 1
+  - id: 'dictionaries-tools'
+    name: 'Online Dictionaries & Linguistic Tools'
+    name_fr: Dictionnaires en ligne et outils linguistiques
+    short_name: 'Dictionaries & Tools'
+    short_name_fr: Dictionnaires et outils
+    dimension: 'indigenous-language-civic'
+    description: 'Searchable bilingual and trilingual Indigenous talking dictionaries, morphological analyzers, orthography tools, and open linguistic atlases.'
+    description_fr: 'Dictionnaires parlants bilingues et trilingues, analyseurs morphologiques, outils orthographiques et atlas linguistiques ouverts.'
+    order: 2
+  - id: 'territories-treaties-maps'
+    name: 'Territories, Treaties & Interactive Maps'
+    name_fr: 'Territoires, traités et cartes interactives'
+    short_name: 'Territories & Treaties'
+    short_name_fr: Territoires et traités
+    dimension: 'geospatial-maps'
+    description: 'Interactive maps of Indigenous territories and place names, treaty education commissions, federal treaty boundary datasets, and community directories.'
+    description_fr: 'Cartes interactives des territoires et toponymes autochtones, commissions éducatives sur les traités, jeux de données fédéraux et répertoires.'
+    order: 3
+  - id: 'archives-museums-reconciliation'
+    name: 'Archives, Virtual Museums & Reconciliation'
+    name_fr: 'Archives, musées virtuels et réconciliation'
+    short_name: 'Archives & Museums'
+    short_name_fr: Archives et musées
+    dimension: 'heritage-archives'
+    description: 'Truth and Reconciliation archival collections, Indigenous virtual museums, cultural centres, and collaborative heritage research platforms.'
+    description_fr: 'Collections d''archives de vérité et réconciliation, musées virtuels autochtones, centres culturels et plateformes collaboratives de patrimoine.'
+    order: 4
+  - id: 'governance-data-sovereignty'
+    name: 'Data Sovereignty, Policy & Knowledge Hubs'
+    name_fr: 'Souveraineté des données, politiques et savoirs'
+    short_name: Data Sovereignty
+    short_name_fr: Souveraineté des données
+    dimension: 'indigenous-language-civic'
+    description: 'Indigenous data governance frameworks including OCAP principles, Traditional Knowledge labels, policy institutes, climate hubs, and reconciliation trackers.'
+    description_fr: 'Cadres de gouvernance des données autochtones incluant les principes PCAP, étiquettes de savoirs traditionnels, instituts de recherche et suivi de réconciliation.'
+    order: 5

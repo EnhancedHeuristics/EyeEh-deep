@@ -1,0 +1,32 @@
+id: "statcan-canadian-housing-survey"
+name: "Canadian Housing Survey (CHS) Documentation"
+category: "housing-real-estate"
+jurisdiction: "CA"
+entry_type:
+  - "document"
+  - "dataset"
+url: "https://www23.statcan.gc.ca/imdb/p2SV.pl?Function=getSurvey&SDDS=5269"
+summary: "Official Statistics Canada Integrated Metadatabase entry for the Canadian Housing Survey (SDDS 5269), detailing survey scope and methodology covering core housing need, dwelling conditions, and neighbourhood satisfaction."
+creators:
+  - "Statistics Canada"
+coverage:
+  scope: "canada-wide"
+access: "free-open"
+status: "active"
+license: "Statistics Canada Open Licence"
+formats:
+  - "HTML"
+tags:
+  - "housing"
+  - "chs"
+  - "statcan"
+  - "metadata"
+  - "surveys"
+last_verified: "2026-12-28"
+verification:
+  method: "fetched-page"
+  confidence: "high"
+provenance:
+  discovered_via: "open-data-portal"
+  added_by: "col-economy-housing"
+  added_date: "2026-12-28"

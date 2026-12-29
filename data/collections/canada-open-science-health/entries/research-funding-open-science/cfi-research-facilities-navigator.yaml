@@ -1,0 +1,31 @@
+id: "cfi-research-facilities-navigator"
+name: "CFI Research Facilities Navigator"
+category: "research-funding-open-science"
+entry_type:
+  - "registry"
+  - "scientific-portal"
+  - "platform"
+url: "https://navigator.innovation.ca/en"
+summary: "Online directory operated by the Canada Foundation for Innovation indexing publicly funded research labs, equipment, and specialized facilities at Canadian universities, colleges, and research hospitals."
+creators:
+  - "Canada Foundation for Innovation"
+coverage:
+  scope: "canada-wide"
+access: "free-open"
+status: "active"
+formats:
+  - "HTML"
+tags:
+  - "cfi"
+  - "research-facilities"
+  - "labs"
+  - "directory"
+  - "canada"
+last_verified: "2026-12-28"
+verification:
+  method: "fetched-page"
+  confidence: "high"
+provenance:
+  discovered_via: "web-search"
+  added_by: "col-science-health"
+  added_date: "2026-12-28"

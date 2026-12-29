@@ -8,7 +8,7 @@
     "description_en": "Interactive 3D web viewers, real-time digital twins, printable city models, architectural assets, and commercial spatial platforms.",
     "description_fr": "Visionneuses web 3D interactives, jumeaux numériques en temps réel, modèles imprimables en 3D, actifs architecturaux et plateformes spatiales."
   },
-  "count": 76,
+  "count": 91,
   "collections": [
     "alberta-calgary-edmonton-3d",
     "bc-vancouver-3d",
@@ -373,6 +373,53 @@
       "dimension": "3d-spatial"
     },
     {
+      "id": "burnaby-map-viewer",
+      "name": "BurnabyMap Interactive GIS Viewer",
+      "category": "interactive-web-maps",
+      "city": "Burnaby",
+      "entry_type": [
+        "web-app",
+        "civic-tool"
+      ],
+      "url": "https://gis.burnaby.ca/burnabymap/",
+      "summary": "Official City of Burnaby interactive ArcGIS web mapping application providing public access to property parcels, zoning boundaries, municipal infrastructure, and historical aerial imagery.",
+      "creators": [
+        "City of Burnaby"
+      ],
+      "coverage": {
+        "scope": "metro-vancouver",
+        "area_notes": "City of Burnaby municipal area."
+      },
+      "access": "free-open",
+      "status": "active",
+      "tech_stack": [
+        "ArcGIS Web App"
+      ],
+      "tags": [
+        "burnaby",
+        "gis",
+        "web-map",
+        "zoning",
+        "aerial-imagery"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "HTTP 200 verified at gis.burnaby.ca/burnabymap/ (ArcGIS Web Application)."
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "enrich-west-prairies",
+        "added_date": "2026-12-28"
+      },
+      "collection": "bc-vancouver-3d",
+      "collection_name": "BC & Vancouver 3D Index",
+      "jurisdiction": "BC",
+      "category_name": "Interactive 3D Web Maps & Viewers",
+      "dimension": "3d-spatial"
+    },
+    {
       "id": "calgary-3d-dashboard-dilrajkingra",
       "name": "Calgary 3D Downtown Building Dashboard",
       "category": "interactive-web-maps",
@@ -522,6 +569,112 @@
       "collection_name": "Ottawa-Gatineau & Regional Ontario 3D Index",
       "jurisdiction": "ON",
       "category_name": "Digital Twins, 3D Viewers & Conceptual Models",
+      "dimension": "3d-spatial"
+    },
+    {
+      "id": "ville-de-repentigny-carte",
+      "name": "Carte interactive — Ville de Repentigny",
+      "category": "interactive-web-maps",
+      "city": "Repentigny",
+      "entry_type": [
+        "web-app",
+        "platform"
+      ],
+      "url": "https://repentigny.ca/carte-interactive",
+      "related_urls": [
+        {
+          "label": "Repentigny ArcGIS Online Portal",
+          "url": "https://repentigny.maps.arcgis.com/home/index.html"
+        }
+      ],
+      "summary": "Interactive citizen map published by the City of Repentigny covering cycling infrastructure, parks, municipal facilities, libraries, and territory divisions.",
+      "creators": [
+        "Ville de Repentigny"
+      ],
+      "coverage": {
+        "scope": "greater-montreal"
+      },
+      "access": "free-open",
+      "status": "active",
+      "formats": [
+        "Esri REST",
+        "Web Map"
+      ],
+      "tags": [
+        "repentigny",
+        "lanaudiere",
+        "interactive-map",
+        "arcgis",
+        "municipal"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "Verified HTTP 200 on repentigny.ca/carte-interactive and repentigny.maps.arcgis.com."
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "enrich-central-on-qc",
+        "added_date": "2026-12-28"
+      },
+      "collection": "quebec-montreal-3d",
+      "collection_name": "Québec & Montréal 3D Index",
+      "jurisdiction": "QC",
+      "category_name": "Interactive 3D Web Maps & Viewers",
+      "dimension": "3d-spatial"
+    },
+    {
+      "id": "ville-de-terrebonne-cartes",
+      "name": "Cartes interactives — Ville de Terrebonne",
+      "category": "interactive-web-maps",
+      "city": "Terrebonne",
+      "entry_type": [
+        "web-app",
+        "platform"
+      ],
+      "url": "https://www.terrebonne.ca/cartes-interactives/",
+      "related_urls": [
+        {
+          "label": "Terrebonne ArcGIS Online Portal",
+          "url": "https://terrebonne.maps.arcgis.com/home/index.html"
+        }
+      ],
+      "summary": "Official interactive mapping hub for the City of Terrebonne providing web maps for urban planning, municipal services, ongoing construction, and Lanaudière territory layers.",
+      "creators": [
+        "Ville de Terrebonne"
+      ],
+      "coverage": {
+        "scope": "greater-montreal"
+      },
+      "access": "free-open",
+      "status": "active",
+      "formats": [
+        "Esri REST",
+        "Web Map"
+      ],
+      "tags": [
+        "terrebonne",
+        "lanaudiere",
+        "interactive-map",
+        "arcgis",
+        "gis"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "Verified HTTP 200 on terrebonne.ca/cartes-interactives/ and terrebonne.maps.arcgis.com."
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "enrich-central-on-qc",
+        "added_date": "2026-12-28"
+      },
+      "collection": "quebec-montreal-3d",
+      "collection_name": "Québec & Montréal 3D Index",
+      "jurisdiction": "QC",
+      "category_name": "Interactive 3D Web Maps & Viewers",
       "dimension": "3d-spatial"
     },
     {
@@ -717,6 +870,92 @@
       "collection_name": "Ottawa-Gatineau & Regional Ontario 3D Index",
       "jurisdiction": "ON",
       "category_name": "Digital Twins, 3D Viewers & Conceptual Models",
+      "dimension": "3d-spatial"
+    },
+    {
+      "id": "city-of-toronto-maps-hub",
+      "name": "City of Toronto Maps & Interactive Viewers",
+      "category": "interactive-web-maps",
+      "entry_type": [
+        "platform",
+        "web-app"
+      ],
+      "url": "https://www.toronto.ca/city-government/data-research-maps/maps/",
+      "summary": "Central directory of official City of Toronto interactive web maps covering zoning, cycling, parks, construction, development applications, and neighbourhood boundaries.",
+      "creators": [
+        "City of Toronto"
+      ],
+      "coverage": {
+        "scope": "city-of-toronto"
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "toronto",
+        "maps",
+        "zoning",
+        "gis",
+        "municipal"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "Verified HTTP 200 on toronto.ca/city-government/data-research-maps/maps/."
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "enrich-central-on-qc",
+        "added_date": "2026-12-28"
+      },
+      "collection": "toronto-3d",
+      "collection_name": "Toronto 3D Index",
+      "jurisdiction": "ON",
+      "city": "Toronto",
+      "category_name": "Interactive 3D Web Maps & Viewers",
+      "dimension": "3d-spatial"
+    },
+    {
+      "id": "toronto-open-data-gallery",
+      "name": "City of Toronto Open Data Gallery",
+      "category": "interactive-web-maps",
+      "entry_type": [
+        "platform",
+        "web-app"
+      ],
+      "url": "https://open.toronto.ca/gallery/",
+      "summary": "Official City of Toronto Open Data showcase highlighting community-built interactive maps, 3D visualizations, transit explorers, and civic apps powered by municipal open datasets.",
+      "creators": [
+        "City of Toronto Open Data"
+      ],
+      "coverage": {
+        "scope": "city-of-toronto"
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "toronto",
+        "open-data",
+        "gallery",
+        "civic-tech",
+        "maps"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "Verified HTTP 200 on open.toronto.ca/gallery/."
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "enrich-central-on-qc",
+        "added_date": "2026-12-28"
+      },
+      "collection": "toronto-3d",
+      "collection_name": "Toronto 3D Index",
+      "jurisdiction": "ON",
+      "city": "Toronto",
+      "category_name": "Interactive 3D Web Maps & Viewers",
       "dimension": "3d-spatial"
     },
     {
@@ -1381,6 +1620,51 @@
       "dimension": "3d-spatial"
     },
     {
+      "id": "geodiscover-alberta",
+      "name": "GeoDiscover Alberta Portal",
+      "category": "interactive-web-maps",
+      "entry_type": [
+        "open-data-portal",
+        "web-app",
+        "platform"
+      ],
+      "url": "https://geodiscover.alberta.ca/",
+      "summary": "Provincial geospatial discovery portal for Alberta providing interactive web map viewers, elevation and hydrography catalogues, and baseline spatial datasets across the province.",
+      "creators": [
+        "Government of Alberta"
+      ],
+      "coverage": {
+        "scope": "alberta-provincial",
+        "area_notes": "Province-wide Alberta geospatial coverage."
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "alberta",
+        "geodiscover",
+        "geospatial",
+        "web-map",
+        "open-data"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "HTTP 200 verified ('GeoDiscover Alberta')."
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "enrich-west-prairies",
+        "added_date": "2026-12-28"
+      },
+      "collection": "alberta-calgary-edmonton-3d",
+      "collection_name": "Alberta, Calgary & Edmonton 3D Index",
+      "jurisdiction": "AB",
+      "city": "Calgary",
+      "category_name": "Interactive 3D Web Maps & Viewers",
+      "dimension": "3d-spatial"
+    },
+    {
       "id": "geonb-map-viewer",
       "name": "GeoNB Map Viewer (Experience Builder)",
       "category": "interactive-web-maps",
@@ -1769,6 +2053,64 @@
       "dimension": "3d-spatial"
     },
     {
+      "id": "igo2-infra-geo-ouverte",
+      "name": "IGO2 — Infrastructure Géomatique Ouverte",
+      "category": "interactive-web-maps",
+      "city": "Québec",
+      "entry_type": [
+        "source-code",
+        "tool-library"
+      ],
+      "url": "https://github.com/infra-geo-ouverte/igo2",
+      "demo_url": "https://infra-geo-ouverte.github.io/igo2-lib/",
+      "related_urls": [
+        {
+          "label": "igo2-lib TypeScript Library",
+          "url": "https://github.com/infra-geo-ouverte/igo2-lib"
+        }
+      ],
+      "summary": "Open-source web GIS framework developed by Québec public-sector partners using Angular, TypeScript, and OpenLayers to power interactive provincial and municipal map viewers.",
+      "creators": [
+        "Infrastructure Géomatique Ouverte"
+      ],
+      "last_updated": "2026-12-22",
+      "coverage": {
+        "scope": "quebec-provincial"
+      },
+      "access": "free-open",
+      "status": "active",
+      "open_source": true,
+      "tech_stack": [
+        "TypeScript",
+        "Angular",
+        "OpenLayers"
+      ],
+      "key_metrics": "69 GitHub stars (igo2); 43 stars (igo2-lib, MIT)",
+      "tags": [
+        "igo2",
+        "quebec",
+        "openlayers",
+        "web-gis",
+        "open-source"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "github-api",
+        "confidence": "high",
+        "notes": "Verified via GitHub API (igo2: 69 stars, pushed 2026-12-22; igo2-lib: 43 stars, MIT)."
+      },
+      "provenance": {
+        "discovered_via": "github",
+        "added_by": "enrich-central-on-qc",
+        "added_date": "2026-12-28"
+      },
+      "collection": "quebec-montreal-3d",
+      "collection_name": "Québec & Montréal 3D Index",
+      "jurisdiction": "QC",
+      "category_name": "Interactive 3D Web Maps & Viewers",
+      "dimension": "3d-spatial"
+    },
+    {
       "id": "isometric-toronto",
       "name": "Isometric Toronto",
       "category": "interactive-web-maps",
@@ -1833,6 +2175,55 @@
       "dimension": "3d-spatial"
     },
     {
+      "id": "kitchener-geohub",
+      "name": "Kitchener GeoHub",
+      "category": "digital-twins-viewers",
+      "city": "Kitchener",
+      "entry_type": [
+        "open-data-portal",
+        "web-app"
+      ],
+      "url": "https://open-kitchenergis.opendata.arcgis.com/",
+      "summary": "Official ArcGIS Hub geospatial portal for the City of Kitchener uniting downloadable municipal GIS datasets, zoning viewers, infrastructure maps, and civic planning apps.",
+      "creators": [
+        "City of Kitchener"
+      ],
+      "coverage": {
+        "scope": "waterloo-region"
+      },
+      "access": "free-open",
+      "status": "active",
+      "formats": [
+        "GeoJSON",
+        "Shapefile",
+        "CSV",
+        "Esri REST"
+      ],
+      "tags": [
+        "kitchener",
+        "waterloo-region",
+        "geohub",
+        "arcgis",
+        "gis"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "Verified HTTP 200 on open-kitchenergis.opendata.arcgis.com."
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "enrich-central-on-qc",
+        "added_date": "2026-12-28"
+      },
+      "collection": "ontario-ottawa-3d",
+      "collection_name": "Ottawa-Gatineau & Regional Ontario 3D Index",
+      "jurisdiction": "ON",
+      "category_name": "Digital Twins, 3D Viewers & Conceptual Models",
+      "dimension": "3d-spatial"
+    },
+    {
       "id": "flybits-living-digital-twin",
       "name": "Living Digital Twin of Toronto (Flybits)",
       "category": "digital-twins",
@@ -1881,6 +2272,47 @@
       "jurisdiction": "ON",
       "city": "Toronto",
       "category_name": "Digital Twins & Real-Time City Dashboards",
+      "dimension": "3d-spatial"
+    },
+    {
+      "id": "mapping-the-way-yukon",
+      "name": "Mapping the Way — Yukon First Nations Self-Government",
+      "category": "interactive-web-maps",
+      "entry_type": [
+        "web-app",
+        "civic-tool"
+      ],
+      "url": "https://www.mappingtheway.ca/",
+      "summary": "Public education and interactive mapping resource documenting Yukon First Nations traditional territories, modern treaties, final agreements, and self-government milestones.",
+      "creators": [
+        "Mapping the Way"
+      ],
+      "coverage": {
+        "scope": "yukon-territorial"
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "indigenous",
+        "treaties",
+        "maps",
+        "yukon"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "antigravity-agent",
+        "added_date": "2026-12-28"
+      },
+      "collection": "yukon-open-deep",
+      "collection_name": "Yukon Open Geospatial & Heritage Index",
+      "jurisdiction": "YT",
+      "city": "Whitehorse",
+      "category_name": "Interactive Maps, Hubs & Geoscience",
       "dimension": "3d-spatial"
     },
     {
@@ -2045,6 +2477,49 @@
       "dimension": "3d-spatial"
     },
     {
+      "id": "nanaimo-map-viewer",
+      "name": "NanaimoMap Interactive Web Map",
+      "category": "interactive-web-maps",
+      "city": "Nanaimo",
+      "entry_type": [
+        "web-app",
+        "civic-tool"
+      ],
+      "url": "https://www.nanaimo.ca/nanaimomap/",
+      "summary": "Browser-based municipal GIS viewer for Nanaimo, BC displaying lot lines, zoning bylaws, local infrastructure, parks, and orthophoto basemaps across the city.",
+      "creators": [
+        "City of Nanaimo"
+      ],
+      "coverage": {
+        "scope": "bc-provincial",
+        "area_notes": "City of Nanaimo."
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "nanaimo",
+        "vancouver-island",
+        "web-map",
+        "zoning"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "HTTP 200 verified at nanaimo.ca/nanaimomap/ ('NanaimoMap | City of Nanaimo')."
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "enrich-west-prairies",
+        "added_date": "2026-12-28"
+      },
+      "collection": "bc-vancouver-3d",
+      "collection_name": "BC & Vancouver 3D Index",
+      "jurisdiction": "BC",
+      "category_name": "Interactive 3D Web Maps & Viewers",
+      "dimension": "3d-spatial"
+    },
+    {
       "id": "nscc-cogs-campus",
       "name": "NSCC Centre of Geographic Sciences (COGS)",
       "category": "academic-geomatics",
@@ -2128,6 +2603,52 @@
       "jurisdiction": "NU",
       "city": "Iqaluit",
       "category_name": "Interactive Map Viewers & Marine Atlases",
+      "dimension": "3d-spatial"
+    },
+    {
+      "id": "ocean-networks-canada",
+      "name": "Ocean Networks Canada (Oceans 3.0)",
+      "category": "digital-twins",
+      "city": "Victoria",
+      "entry_type": [
+        "scientific-portal",
+        "telemetry-feed",
+        "platform"
+      ],
+      "url": "https://www.oceannetworks.ca/",
+      "summary": "University of Victoria initiative operating cabled coastal ocean observatories and Oceans 3.0 marine telemetry across the Strait of Georgia, Juan de Fuca Strait, and BC Ferries sensor routes.",
+      "creators": [
+        "Ocean Networks Canada",
+        "University of Victoria"
+      ],
+      "coverage": {
+        "scope": "victoria-crd",
+        "area_notes": "Salish Sea, Strait of Georgia, and BC coastal waters."
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "oceanography",
+        "marine-telemetry",
+        "uvic",
+        "victoria",
+        "salish-sea"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "HTTP 200 verified ('Ocean Networks Canada')."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "enrich-west-prairies",
+        "added_date": "2026-12-28"
+      },
+      "collection": "bc-vancouver-3d",
+      "collection_name": "BC & Vancouver 3D Index",
+      "jurisdiction": "BC",
+      "category_name": "Digital Twins & Real-Time Platforms",
       "dimension": "3d-spatial"
     },
     {
@@ -2256,6 +2777,53 @@
       "jurisdiction": "ON",
       "city": "Toronto",
       "category_name": "Commercial, AEC & Enterprise Platforms",
+      "dimension": "3d-spatial"
+    },
+    {
+      "id": "richmond-interactive-map",
+      "name": "Richmond Interactive Map (RIM)",
+      "category": "interactive-web-maps",
+      "city": "Richmond",
+      "entry_type": [
+        "web-app",
+        "civic-tool"
+      ],
+      "url": "https://maps.richmond.ca/rim/",
+      "summary": "Official City of Richmond interactive GIS web map covering property lines, zoning bylaws, Official Community Plan land uses, municipal utilities, and environmentally sensitive areas.",
+      "creators": [
+        "City of Richmond"
+      ],
+      "coverage": {
+        "scope": "metro-vancouver",
+        "area_notes": "City of Richmond and Lulu Island."
+      },
+      "access": "free-open",
+      "status": "active",
+      "tech_stack": [
+        "ArcGIS Web App"
+      ],
+      "tags": [
+        "richmond",
+        "gis",
+        "web-map",
+        "zoning",
+        "ocp"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "HTTP 200 verified at maps.richmond.ca/rim/ (ArcGIS Web Application)."
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "enrich-west-prairies",
+        "added_date": "2026-12-28"
+      },
+      "collection": "bc-vancouver-3d",
+      "collection_name": "BC & Vancouver 3D Index",
+      "jurisdiction": "BC",
+      "category_name": "Interactive 3D Web Maps & Viewers",
       "dimension": "3d-spatial"
     },
     {
@@ -2539,6 +3107,49 @@
       "jurisdiction": "QC",
       "city": "Montréal",
       "category_name": "Downloadable 3D Assets & Printable Models",
+      "dimension": "3d-spatial"
+    },
+    {
+      "id": "sketchfab-winnipeg-tag",
+      "name": "Sketchfab — Winnipeg 3D Models Tag",
+      "category": "3d-models-lidar",
+      "city": "Winnipeg",
+      "entry_type": [
+        "mesh-model",
+        "platform"
+      ],
+      "url": "https://sketchfab.com/tags/winnipeg",
+      "summary": "Public Sketchfab tag directory aggregating community-uploaded 3D scans, city blocks, bridges, and architectural mesh models depicting Winnipeg landmarks and streetscapes.",
+      "creators": [
+        "Sketchfab Community"
+      ],
+      "coverage": {
+        "scope": "winnipeg-city",
+        "area_notes": "Winnipeg landmarks and urban streetscapes."
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "winnipeg",
+        "3d-models",
+        "sketchfab",
+        "photogrammetry"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "HTTP 200 verified ('Winnipeg 3D models - Sketchfab')."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "enrich-west-prairies",
+        "added_date": "2026-12-28"
+      },
+      "collection": "manitoba-winnipeg-3d",
+      "collection_name": "Manitoba & Winnipeg 3D, Geospatial & Heritage Index",
+      "jurisdiction": "MB",
+      "category_name": "3D City Models, Point Clouds & Canopy",
       "dimension": "3d-spatial"
     },
     {
@@ -3196,6 +3807,49 @@
       "dimension": "3d-spatial"
     },
     {
+      "id": "toronto-parks-atlas",
+      "name": "Toronto Parks Atlas",
+      "category": "interactive-web-maps",
+      "entry_type": [
+        "web-app",
+        "platform"
+      ],
+      "url": "https://www.torontoparksatlas.ca/",
+      "summary": "Independent interactive spatial atlas exploring Toronto’s parks, tree canopy distribution, ravines, and green-space accessibility using municipal open data.",
+      "creators": [
+        "Toronto Parks Atlas"
+      ],
+      "coverage": {
+        "scope": "city-of-toronto"
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "toronto",
+        "parks",
+        "tree-canopy",
+        "atlas",
+        "green-space"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "Verified HTTP 200 on torontoparksatlas.ca."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "enrich-central-on-qc",
+        "added_date": "2026-12-28"
+      },
+      "collection": "toronto-3d",
+      "collection_name": "Toronto 3D Index",
+      "jurisdiction": "ON",
+      "city": "Toronto",
+      "category_name": "Interactive 3D Web Maps & Viewers",
+      "dimension": "3d-spatial"
+    },
+    {
       "id": "torontopulse-raztronaut",
       "name": "Toronto Pulse",
       "category": "digital-twins",
@@ -3401,6 +4055,50 @@
       "jurisdiction": "ON",
       "city": "Toronto",
       "category_name": "Interactive 3D Web Maps & Viewers",
+      "dimension": "3d-spatial"
+    },
+    {
+      "id": "usask-hgis-lab",
+      "name": "University of Saskatchewan Historical GIS Lab (HGIS)",
+      "category": "spatial-research-3d",
+      "city": "Saskatoon",
+      "entry_type": [
+        "scientific-portal",
+        "archive"
+      ],
+      "url": "https://hgis.usask.ca/",
+      "summary": "Academic research lab at the University of Saskatchewan combining historical archives with Geographic Information Systems to map Prairie agricultural, environmental, and settlement change.",
+      "creators": [
+        "University of Saskatchewan"
+      ],
+      "coverage": {
+        "scope": "prairie-basin",
+        "area_notes": "Saskatchewan and Western Canadian Prairie basin."
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "usask",
+        "hgis",
+        "agriculture",
+        "archives",
+        "saskatoon"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "HTTP 200 verified ('HGIS Lab | University of Saskatchewan')."
+      },
+      "provenance": {
+        "discovered_via": "academic",
+        "added_by": "enrich-west-prairies",
+        "added_date": "2026-12-28"
+      },
+      "collection": "saskatchewan-open-deep",
+      "collection_name": "Saskatchewan Open Geospatial & Heritage Index",
+      "jurisdiction": "SK",
+      "category_name": "Academic Spatial Research & 3D Labs",
       "dimension": "3d-spatial"
     },
     {

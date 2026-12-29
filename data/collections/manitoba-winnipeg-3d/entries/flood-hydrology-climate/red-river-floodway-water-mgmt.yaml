@@ -1,0 +1,29 @@
+id: red-river-floodway-water-mgmt
+name: Manitoba Water Management Plans & Flood Control
+category: flood-hydrology-climate
+entry_type:
+  - platform
+  - document
+url: https://www.gov.mb.ca/mti/wms/
+summary: Provincial water management and infrastructure portal documenting Red River Floodway operations, Assiniboine River diversions, flood mitigation plans, and drainage basin governance.
+creators:
+  - Government of Manitoba
+coverage:
+  scope: red-river-valley
+  area_notes: Red River Valley and Assiniboine flood-control basin.
+access: free-open
+status: active
+tags:
+  - red-river-floodway
+  - hydrology
+  - flood-control
+  - manitoba
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+  notes: HTTP 200 verified ('Water Management Plans & Submissions').
+provenance:
+  discovered_via: web-search
+  added_by: enrich-west-prairies
+  added_date: '2026-12-28'

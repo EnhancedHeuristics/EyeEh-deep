@@ -1,0 +1,30 @@
+id: prince-albert-national-park
+name: Prince Albert National Park — Parks Canada Portal
+category: heritage-archives
+city: Prince Albert
+entry_type:
+  - platform
+  - archive
+url: https://parks.canada.ca/pn-np/sk/princealbert
+summary: Official Parks Canada portal for Prince Albert National Park documenting boreal forest ecosystems, protected lake watersheds, visitor maps, and regional cultural history in northern Saskatchewan.
+creators:
+  - Parks Canada
+coverage:
+  scope: saskatchewan-provincial
+  area_notes: Prince Albert National Park and Waskesiu area.
+access: free-open
+status: active
+tags:
+  - prince-albert
+  - parks-canada
+  - boreal
+  - saskatchewan
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+  notes: HTTP 200 verified ('Prince Albert National Park').
+provenance:
+  discovered_via: web-search
+  added_by: enrich-west-prairies
+  added_date: '2026-12-28'

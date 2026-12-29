@@ -1,0 +1,30 @@
+id: prince-albert-historical-society
+name: Prince Albert Historical Society & Museum
+category: heritage-archives
+city: Prince Albert
+entry_type:
+  - museum-archive
+  - archive
+url: https://historypa.com/
+summary: Community heritage society and historical museum preserving archival photographs, local history records, and exhibits documenting Prince Albert and northern Saskatchewan settlements.
+creators:
+  - Prince Albert Historical Society
+coverage:
+  scope: saskatchewan-provincial
+  area_notes: Prince Albert and surrounding region.
+access: free-open
+status: active
+tags:
+  - prince-albert
+  - museum
+  - heritage
+  - archives
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+  notes: HTTP 200 verified ('Prince Albert Historical Society').
+provenance:
+  discovered_via: web-search
+  added_by: enrich-west-prairies
+  added_date: '2026-12-28'

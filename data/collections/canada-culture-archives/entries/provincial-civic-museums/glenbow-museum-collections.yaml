@@ -1,0 +1,32 @@
+id: glenbow-museum-collections
+name: Glenbow Museum — Collections, Art & Cultural Belongings
+category: provincial-civic-museums
+jurisdiction: AB
+city: Calgary
+entry_type:
+  - museum-archive
+  - archive
+  - platform
+url: https://glenbow.org/exhibitions-collections/collections/
+summary: Public collections hub for Glenbow in Calgary covering Western Canadian art, historical objects, archival photographs, manuscripts, and Indigenous cultural belongings.
+creators:
+  - Glenbow Museum
+coverage:
+  scope: provincial-regional
+access: free-open
+status: active
+tags:
+  - glenbow
+  - calgary
+  - alberta
+  - art
+  - archives
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+  notes: Verified HTTP 200 via direct GET check (redirect from www.glenbow.org/collections/).
+provenance:
+  discovered_via: web-search
+  added_by: col-culture-libraries
+  added_date: '2026-12-28'

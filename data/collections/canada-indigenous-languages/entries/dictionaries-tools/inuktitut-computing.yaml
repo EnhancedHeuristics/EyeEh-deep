@@ -1,0 +1,31 @@
+id: 'inuktitut-computing'
+name: Inuktitut Computing
+category: 'dictionaries-tools'
+jurisdiction: CA
+entry_type:
+  - 'tool-library'
+  - 'language-resource'
+url: 'https://www.inuktitutcomputing.ca/'
+summary: 'Open reference hub offering Inuktitut syllabics and Roman orthography transliteration tools, Unicode font documentation, and morphological analysis resources.'
+creators:
+  - Inuktitut Computing
+coverage:
+  scope: 'pan-canadian'
+  area_notes: Supports Inuktitut writing systems across Nunavut and Nunavik.
+access: 'free-open'
+status: active
+tags:
+  - inuktitut
+  - syllabics
+  - unicode
+  - transliteration
+  - tools
+last_verified: '2026-12-28'
+verification:
+  method: 'fetched-page'
+  confidence: high
+  notes: 'HTTP 200 verified via urllib GET (title: Inuktitut Computing).'
+provenance:
+  discovered_via: 'web-search'
+  added_by: 'col-indigenous-languages'
+  added_date: '2026-12-28'

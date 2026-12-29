@@ -1,0 +1,34 @@
+id: "gbif-canada-summary"
+name: "GBIF Canada Country Portal"
+category: "biodiversity-agriculture-forestry"
+entry_type:
+  - "scientific-portal"
+  - "dataset"
+  - "platform"
+url: "https://www.gbif.org/country/CA/summary"
+summary: "Canadian country summary in the Global Biodiversity Information Facility aggregating open species-occurrence records, participating Canadian data publishers, and biodiversity datasets."
+creators:
+  - "Global Biodiversity Information Facility"
+coverage:
+  scope: "canada-wide"
+access: "free-open"
+status: "active"
+formats:
+  - "HTML"
+  - "CSV"
+  - "DarwinCore"
+  - "JSON"
+tags:
+  - "gbif"
+  - "biodiversity"
+  - "species-occurrences"
+  - "canada"
+last_verified: "2026-12-28"
+verification:
+  method: "search-snippet"
+  confidence: "medium"
+  notes: "HTTP 403 bot/WAF protection observed on automated urllib and curl checks; URL confirmed via web search."
+provenance:
+  discovered_via: "web-search"
+  added_by: "col-science-health"
+  added_date: "2026-12-28"

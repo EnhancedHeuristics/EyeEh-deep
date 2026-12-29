@@ -1,0 +1,34 @@
+id: "ebird-canada"
+name: "eBird Canada"
+category: "protected-areas-biodiversity"
+jurisdiction: "CA"
+entry_type:
+  - "platform"
+  - "dataset"
+  - "web-app"
+url: "https://ebird.org/region/CA"
+related_urls:
+  - label: "Birds Canada eBird Canada Guide"
+    url: "https://www.birdscanada.org/ebird-canada"
+summary: "Canadian regional portal of the global eBird biodiversity initiative partnered with Birds Canada, collecting bird checklists, hotspots, migration patterns, and real-time species observations nationwide."
+creators:
+  - "Cornell Lab of Ornithology"
+  - "Birds Canada"
+coverage:
+  scope: "canada-wide"
+access: "free-open"
+status: "active"
+tags:
+  - "birds"
+  - "ebird"
+  - "citizen-science"
+  - "biodiversity"
+last_verified: "2026-12-28"
+verification:
+  method: "fetched-page"
+  confidence: "high"
+  notes: "HTTP 200 verified via curl.exe at https://ebird.org/region/CA and Birds Canada companion page."
+provenance:
+  discovered_via: "web-search"
+  added_by: "col-climate-nature"
+  added_date: "2026-12-28"

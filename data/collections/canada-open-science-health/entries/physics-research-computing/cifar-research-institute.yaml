@@ -1,0 +1,31 @@
+id: "cifar-research-institute"
+name: "CIFAR (Canadian Institute for Advanced Research)"
+category: "physics-research-computing"
+entry_type:
+  - "scientific-portal"
+  - "platform"
+url: "https://cifar.ca/"
+summary: "Canadian-based global research organization convening interdisciplinary programs across AI, quantum information, life sciences, and society with open reports, lectures, and policy publications."
+creators:
+  - "CIFAR"
+coverage:
+  scope: "global-with-canada"
+access: "free-open"
+status: "active"
+formats:
+  - "HTML"
+  - "PDF"
+tags:
+  - "cifar"
+  - "ai"
+  - "quantum"
+  - "research"
+  - "canada"
+last_verified: "2026-12-28"
+verification:
+  method: "fetched-page"
+  confidence: "high"
+provenance:
+  discovered_via: "web-search"
+  added_by: "col-science-health"
+  added_date: "2026-12-28"

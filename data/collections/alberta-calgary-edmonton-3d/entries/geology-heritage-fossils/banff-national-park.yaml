@@ -1,0 +1,34 @@
+id: banff-national-park
+name: Banff National Park — Parks Canada Portal
+category: geology-heritage-fossils
+city: Banff
+entry_type:
+  - platform
+  - archive
+url: https://parks.canada.ca/pn-np/ab/banff
+related_urls:
+  - label: Sketchfab Banff 3D Models
+    url: https://sketchfab.com/tags/banff
+summary: Official Parks Canada portal for Banff National Park in the Canadian Rockies detailing alpine geology, conservation ecology, trail networks, and cultural heritage sites.
+creators:
+  - Parks Canada
+coverage:
+  scope: banff-jasper-rockies
+  area_notes: Banff National Park, Alberta.
+access: free-open
+status: active
+tags:
+  - banff
+  - parks-canada
+  - rockies
+  - conservation
+  - heritage
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+  notes: HTTP 200 verified ('Banff National Park').
+provenance:
+  discovered_via: web-search
+  added_by: enrich-west-prairies
+  added_date: '2026-12-28'

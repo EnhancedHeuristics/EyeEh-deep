@@ -1,0 +1,29 @@
+id: "cira-canadian-shield"
+name: "CIRA Canadian Shield"
+category: "cybersecurity-public-resources"
+entry_type:
+  - "platform"
+  - "civic-tool"
+url: "https://www.cira.ca/en/canadian-shield/"
+summary: "Free, Canadian-operated DNS privacy and cybersecurity service from the Canadian Internet Registration Authority offering malware, phishing, and optional content blocking for residents."
+creators:
+  - "Canadian Internet Registration Authority (CIRA)"
+coverage:
+  scope: "canada-wide"
+access: "free-open"
+status: "active"
+tags:
+  - "dns"
+  - "privacy"
+  - "cybersecurity"
+  - "phishing"
+  - "cira"
+last_verified: "2026-12-28"
+verification:
+  method: "fetched-page"
+  confidence: "high"
+  notes: "Verified HTTP 200 on www.cira.ca/en/canadian-shield/."
+provenance:
+  discovered_via: "web-search"
+  added_by: "col-civic-open-source"
+  added_date: "2026-12-28"

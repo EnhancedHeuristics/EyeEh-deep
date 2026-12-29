@@ -1,0 +1,30 @@
+id: sts-sherbrooke-transport
+name: STS — Société de transport de Sherbrooke
+category: underground-indoor-transit
+city: Sherbrooke
+entry_type:
+  - platform
+  - civic-tool
+url: https://www.sts.qc.ca/
+summary: 'Official transit agency portal for the Société de transport de Sherbrooke serving route maps, stop schedules, and public mobility information in the Estrie region.'
+creators:
+  - Société de transport de Sherbrooke
+coverage:
+  scope: sherbrooke
+access: free-open
+status: active
+tags:
+  - sts
+  - sherbrooke
+  - estrie
+  - transit
+  - mobility
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+  notes: Verified HTTP 200 on sts.qc.ca.
+provenance:
+  discovered_via: open-data-portal
+  added_by: enrich-central-on-qc
+  added_date: '2026-12-28'

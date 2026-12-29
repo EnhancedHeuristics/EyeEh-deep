@@ -1,0 +1,42 @@
+id: "represent-civic-api"
+name: "Represent Civic Information API"
+category: "civic-tech-communities"
+entry_type:
+  - "civic-tool"
+  - "api-tiles"
+  - "source-code"
+url: "https://represent.opennorth.ca/"
+repo_url: "https://github.com/opennorth/represent-canada"
+summary: "Free API maintained by Open North enabling postal-code and coordinate lookups for Canadian federal, provincial, territorial, and municipal electoral districts and elected representatives."
+creators:
+  - "Open North"
+year_published: 2011
+last_updated: "2025-08-29"
+coverage:
+  scope: "canada-wide"
+access: "free-open"
+status: "active"
+license: "MIT"
+open_source: true
+tech_stack:
+  - "Python"
+  - "Django"
+formats:
+  - "JSON"
+  - "GeoJSON"
+key_metrics: "GitHub stars: 70; forks: 9; primary language: HTML."
+tags:
+  - "elections"
+  - "representatives"
+  - "postal-codes"
+  - "api"
+  - "civic-tech"
+last_verified: "2026-12-28"
+verification:
+  method: "fetched-page"
+  confidence: "high"
+  notes: "Verified HTTP 200 on web portal and repository metadata via GitHub API."
+provenance:
+  discovered_via: "github"
+  added_by: "col-civic-open-source"
+  added_date: "2026-12-28"

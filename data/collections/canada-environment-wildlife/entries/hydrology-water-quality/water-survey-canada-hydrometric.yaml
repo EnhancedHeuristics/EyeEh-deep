@@ -1,0 +1,40 @@
+id: "water-survey-canada-hydrometric"
+name: "Water Survey of Canada Hydrometric Data (WaterOffice)"
+category: "hydrology-water-quality"
+jurisdiction: "CA"
+entry_type:
+  - "open-data-portal"
+  - "telemetry-feed"
+  - "dataset"
+url: "https://wateroffice.ec.gc.ca"
+related_urls:
+  - label: "National Hydrological Service"
+    url: "https://www.canada.ca/en/environment-climate-change/services/water-overview/quantity/national-hydrological-service.html"
+summary: "National portal for real-time water level and discharge telemetry from over 2,100 active stations plus finalized historical HYDAT records spanning Canadian rivers, streams, and lakes."
+creators:
+  - "Environment and Climate Change Canada (National Hydrological Service)"
+coverage:
+  scope: "canada-wide"
+access: "free-open"
+status: "active"
+license: "Open Government Licence - Canada"
+formats:
+  - "CSV"
+  - "SQLite (HYDAT)"
+  - "GeoJSON"
+key_metrics: "2,100+ active real-time hydrometric stations"
+tags:
+  - "hydrology"
+  - "hydrometric"
+  - "hydat"
+  - "streamflow"
+  - "water-levels"
+last_verified: "2026-12-28"
+verification:
+  method: "fetched-page"
+  confidence: "high"
+  notes: "HTTP 200 verified; title 'Water Level and Flow - Environment Canada'."
+provenance:
+  discovered_via: "open-data-portal"
+  added_by: "col-climate-nature"
+  added_date: "2026-12-28"

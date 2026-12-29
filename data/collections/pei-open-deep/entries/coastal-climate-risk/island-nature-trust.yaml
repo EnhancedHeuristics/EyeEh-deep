@@ -1,0 +1,27 @@
+id: island-nature-trust
+name: Island Nature Trust
+category: coastal-climate-risk
+entry_type:
+- platform
+- scientific-portal
+url: https://islandnaturetrust.ca/
+summary: Prince Edward Island land conservation organization protecting natural areas, coastal habitats, and local wildlife through stewardship, research, and public reserves.
+creators:
+- Island Nature Trust
+coverage:
+  scope: pei-provincial
+access: free-open
+status: active
+tags:
+- conservation
+- nature
+- coastal
+- pei
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+provenance:
+  discovered_via: web-search
+  added_by: antigravity-agent
+  added_date: '2026-12-28'

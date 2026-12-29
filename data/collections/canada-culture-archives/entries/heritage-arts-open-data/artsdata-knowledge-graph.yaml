@@ -1,0 +1,32 @@
+id: artsdata-knowledge-graph
+name: Artsdata — Canadian Linked Open Data Graph for the Arts
+category: heritage-arts-open-data
+entry_type:
+  - platform
+  - dataset
+  - open-data-portal
+url: https://www.artsdata.ca/
+summary: Pan-Canadian open knowledge graph connecting linked structured data about performing arts events, cultural venues, organizations, and artists for shared reuse across the arts sector.
+creators:
+  - Artsdata Community
+  - Culture Creates
+coverage:
+  scope: pan-canadian
+access: free-open
+status: active
+open_source: true
+tags:
+  - artsdata
+  - linked-data
+  - knowledge-graph
+  - arts
+  - open-data
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+  notes: Verified HTTP 200 via direct GET check; title Artsdata - Artsdata.
+provenance:
+  discovered_via: web-search
+  added_by: col-culture-libraries
+  added_date: '2026-12-28'

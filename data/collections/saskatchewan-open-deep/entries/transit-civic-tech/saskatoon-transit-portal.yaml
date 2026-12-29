@@ -1,0 +1,31 @@
+id: saskatoon-transit-portal
+name: Saskatoon Transit Official Portal
+category: transit-civic-tech
+city: Saskatoon
+entry_type:
+  - civic-tool
+  - platform
+url: https://saskatoontransit.ca/
+summary: Official public transit portal for Saskatoon providing route schedules, system maps, trip planning links, and service updates complementing the city's open GTFS feed.
+creators:
+  - City of Saskatoon
+  - Saskatoon Transit
+coverage:
+  scope: saskatoon-city
+  area_notes: City of Saskatoon transit network.
+access: free-open
+status: active
+tags:
+  - saskatoon
+  - transit
+  - bus
+  - maps
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+  notes: HTTP 200 verified via transit.saskatoon.ca redirect ('Home | Saskatoon Transit').
+provenance:
+  discovered_via: web-search
+  added_by: enrich-west-prairies
+  added_date: '2026-12-28'

@@ -1,0 +1,40 @@
+id: "canada-ca-aia-eia-js"
+name: "Algorithmic Impact Assessment (AIA / EIA) Tool"
+category: "open-gov-oss-tools"
+entry_type:
+  - "civic-tool"
+  - "web-app"
+  - "source-code"
+url: "https://canada-ca.github.io/aia-eia-js/"
+repo_url: "https://github.com/canada-ca/aia-eia-js"
+summary: "Bilingual questionnaire web application supporting Canada's Directive on Automated Decision-Making by helping federal teams assess impact levels and mitigation obligations for AI systems."
+creators:
+  - "Treasury Board of Canada Secretariat"
+year_published: 2019
+last_updated: "2026-12-10"
+coverage:
+  scope: "canada-wide"
+access: "free-open"
+status: "active"
+license: "MIT"
+open_source: true
+tech_stack:
+  - "TypeScript"
+  - "JavaScript"
+  - "Vue"
+key_metrics: "GitHub stars: 75; forks: 49; primary language: Vue."
+tags:
+  - "ai-governance"
+  - "policy"
+  - "federal"
+  - "bilingual"
+  - "civic-tech"
+last_verified: "2026-12-28"
+verification:
+  method: "fetched-page"
+  confidence: "high"
+  notes: "Verified HTTP 200 on GitHub Pages app; repo metadata verified via GitHub API."
+provenance:
+  discovered_via: "web-search"
+  added_by: "col-civic-open-source"
+  added_date: "2026-12-28"

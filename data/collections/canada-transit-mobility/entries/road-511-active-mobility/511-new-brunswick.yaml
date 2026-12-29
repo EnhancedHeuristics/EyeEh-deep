@@ -1,0 +1,33 @@
+id: "511-new-brunswick"
+name: "New Brunswick 511"
+category: "road-511-active-mobility"
+jurisdiction: "NB"
+entry_type:
+  - "platform"
+  - "web-app"
+url: "https://511.gnb.ca/"
+summary: "Official Government of New Brunswick 511 traveler information portal providing provincial road conditions, construction closures, traffic incidents, ferry status, and highway cameras."
+creators:
+  - "Government of New Brunswick"
+coverage:
+  scope: "provincial-territorial"
+  area_notes: "New Brunswick highways"
+access: "free-open"
+status: "active"
+formats:
+  - "Interactive Map"
+  - "Web App"
+tags:
+  - "511"
+  - "new-brunswick"
+  - "highways"
+  - "traffic"
+last_verified: "2026-12-28"
+verification:
+  method: "fetched-page"
+  confidence: "high"
+  notes: "Verified HTTP 200 OK directly."
+provenance:
+  discovered_via: "web-search"
+  added_by: "col-transit"
+  added_date: "2026-12-28"

@@ -8,9 +8,11 @@
     "description_en": "Multi-decade urban evolution timelines, lost-landmark reconstructions, archival imagery, and temporal change analyses.",
     "description_fr": "Chronologies d'évolution urbaine multi-décennales, reconstitutions de sites disparus, archives visuelles et analyses temporelles."
   },
-  "count": 46,
+  "count": 86,
   "collections": [
     "alberta-calgary-edmonton-3d",
+    "bc-vancouver-3d",
+    "canada-indigenous-languages",
     "canada-open-deep",
     "manitoba-winnipeg-3d",
     "new-brunswick-open-deep",
@@ -27,6 +29,7 @@
   ],
   "jurisdictions": [
     "AB",
+    "BC",
     "CA",
     "MB",
     "NB",
@@ -167,6 +170,97 @@
       "jurisdiction": "MB",
       "city": "Winnipeg",
       "category_name": "Historical Sites & Open Archives",
+      "dimension": "heritage-archives"
+    },
+    {
+      "id": "art-gallery-nova-scotia",
+      "name": "Art Gallery of Nova Scotia",
+      "category": "heritage-museums-archives",
+      "entry_type": [
+        "museum-archive",
+        "platform"
+      ],
+      "url": "https://agns.ca/",
+      "summary": "Official website of Atlantic Canada's largest art museum, established in 1908 in Halifax, featuring exhibitions, collections, and public arts programming.",
+      "creators": [
+        "Art Gallery of Nova Scotia"
+      ],
+      "coverage": {
+        "scope": "halifax-regional"
+      },
+      "access": "in-person-ticketed",
+      "status": "active",
+      "tags": [
+        "art",
+        "museum",
+        "halifax",
+        "nova-scotia"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "antigravity-agent",
+        "added_date": "2026-12-28"
+      },
+      "collection": "nova-scotia-halifax-3d",
+      "collection_name": "Nova Scotia & Halifax 3D & Open Data Index",
+      "jurisdiction": "NS",
+      "city": "Halifax",
+      "category_name": "Historical Maps, Archives & Maritime Heritage",
+      "dimension": "heritage-archives"
+    },
+    {
+      "id": "banff-national-park",
+      "name": "Banff National Park — Parks Canada Portal",
+      "category": "geology-heritage-fossils",
+      "city": "Banff",
+      "entry_type": [
+        "platform",
+        "archive"
+      ],
+      "url": "https://parks.canada.ca/pn-np/ab/banff",
+      "related_urls": [
+        {
+          "label": "Sketchfab Banff 3D Models",
+          "url": "https://sketchfab.com/tags/banff"
+        }
+      ],
+      "summary": "Official Parks Canada portal for Banff National Park in the Canadian Rockies detailing alpine geology, conservation ecology, trail networks, and cultural heritage sites.",
+      "creators": [
+        "Parks Canada"
+      ],
+      "coverage": {
+        "scope": "banff-jasper-rockies",
+        "area_notes": "Banff National Park, Alberta."
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "banff",
+        "parks-canada",
+        "rockies",
+        "conservation",
+        "heritage"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "HTTP 200 verified ('Banff National Park')."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "enrich-west-prairies",
+        "added_date": "2026-12-28"
+      },
+      "collection": "alberta-calgary-edmonton-3d",
+      "collection_name": "Alberta, Calgary & Edmonton 3D Index",
+      "jurisdiction": "AB",
+      "category_name": "Geology, Paleontology & Heritage 3D",
       "dimension": "heritage-archives"
     },
     {
@@ -528,6 +622,109 @@
       "dimension": "heritage-archives"
     },
     {
+      "id": "saskatoon-heritage-register",
+      "name": "City of Saskatoon Heritage Register",
+      "category": "heritage-archives",
+      "city": "Saskatoon",
+      "entry_type": [
+        "registry",
+        "archive"
+      ],
+      "url": "https://www.saskatoon.ca/community-culture-heritage/heritage-properties-programs/heritage-register",
+      "related_urls": [
+        {
+          "label": "Saskatoon Heritage Society",
+          "url": "https://saskatoonheritage.ca/"
+        }
+      ],
+      "summary": "Official municipal register of historic places and designated heritage properties across Saskatoon, documenting architectural significance and conservation status.",
+      "creators": [
+        "City of Saskatoon"
+      ],
+      "coverage": {
+        "scope": "saskatoon-city",
+        "area_notes": "City of Saskatoon designated heritage properties."
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "saskatoon",
+        "heritage",
+        "historic-places",
+        "registry"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "HTTP 200 verified ('Heritage Register | City of Saskatoon')."
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "enrich-west-prairies",
+        "added_date": "2026-12-28"
+      },
+      "collection": "saskatchewan-open-deep",
+      "collection_name": "Saskatchewan Open Geospatial & Heritage Index",
+      "jurisdiction": "SK",
+      "category_name": "Provincial Heritage, Museums & Archives",
+      "dimension": "heritage-archives"
+    },
+    {
+      "id": "toronto-heritage-register",
+      "name": "City of Toronto Heritage Register",
+      "category": "historical-temporal",
+      "entry_type": [
+        "dataset",
+        "registry"
+      ],
+      "url": "https://open.toronto.ca/dataset/heritage-register/",
+      "related_urls": [
+        {
+          "label": "City of Toronto Archives",
+          "url": "https://www.toronto.ca/city-government/accountability-operations-customer-service/access-city-information-or-records/city-of-toronto-archives/"
+        }
+      ],
+      "summary": "Authoritative City of Toronto open dataset documenting designated and listed cultural heritage properties under the Ontario Heritage Act across all Toronto districts.",
+      "creators": [
+        "City of Toronto — Heritage Planning"
+      ],
+      "coverage": {
+        "scope": "city-of-toronto"
+      },
+      "access": "free-open",
+      "status": "active",
+      "formats": [
+        "GeoJSON",
+        "CSV",
+        "Shapefile"
+      ],
+      "tags": [
+        "heritage",
+        "ontario-heritage-act",
+        "architecture",
+        "open-data",
+        "toronto"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "Verified HTTP 200 on open.toronto.ca/dataset/heritage-register/ and City of Toronto Archives page."
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "enrich-central-on-qc",
+        "added_date": "2026-12-28"
+      },
+      "collection": "toronto-3d",
+      "collection_name": "Toronto 3D Index",
+      "jurisdiction": "ON",
+      "city": "Toronto",
+      "category_name": "Historical & Time-Lapse 3D Models",
+      "dimension": "heritage-archives"
+    },
+    {
       "id": "winnipeg-historical-resources",
       "name": "City of Winnipeg Historical Resources Dataset",
       "category": "heritage-archives",
@@ -571,6 +768,96 @@
       "jurisdiction": "MB",
       "city": "Winnipeg",
       "category_name": "Historical Sites & Open Archives",
+      "dimension": "heritage-archives"
+    },
+    {
+      "id": "musee-civilisation-collections",
+      "name": "Collections en ligne — Musée de la civilisation",
+      "category": "historical-temporal",
+      "city": "Québec",
+      "entry_type": [
+        "museum-archive",
+        "platform"
+      ],
+      "url": "https://collections.mcq.org/",
+      "related_urls": [
+        {
+          "label": "Musée de la civilisation",
+          "url": "https://mcq.org/"
+        }
+      ],
+      "summary": "Online collections portal of the Musée de la civilisation in Québec City offering searchable access to historical artifacts, archival documents, and cultural heritage records.",
+      "creators": [
+        "Musée de la civilisation"
+      ],
+      "coverage": {
+        "scope": "quebec-city"
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "museum",
+        "quebec-city",
+        "heritage",
+        "collections",
+        "archives"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "Verified HTTP 200 on collections.mcq.org and mcq.org."
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "enrich-central-on-qc",
+        "added_date": "2026-12-28"
+      },
+      "collection": "quebec-montreal-3d",
+      "collection_name": "Québec & Montréal 3D Index",
+      "jurisdiction": "QC",
+      "category_name": "Historical Reconstructions & Open Archives",
+      "dimension": "heritage-archives"
+    },
+    {
+      "id": "dawson-city-museum",
+      "name": "Dawson City Museum",
+      "category": "heritage-archives-place-names",
+      "entry_type": [
+        "museum-archive",
+        "platform"
+      ],
+      "url": "https://dawsonmuseum.ca/",
+      "summary": "Official website for the Dawson City Museum preserving Klondike Gold Rush artifacts, regional archival photographs, historic locomotives, and community history in Dawson City, Yukon.",
+      "creators": [
+        "Dawson City Museum Society"
+      ],
+      "coverage": {
+        "scope": "yukon-territorial"
+      },
+      "access": "in-person-ticketed",
+      "status": "active",
+      "tags": [
+        "museum",
+        "dawson-city",
+        "klondike",
+        "yukon"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "antigravity-agent",
+        "added_date": "2026-12-28"
+      },
+      "collection": "yukon-open-deep",
+      "collection_name": "Yukon Open Geospatial & Heritage Index",
+      "jurisdiction": "YT",
+      "city": "Whitehorse",
+      "category_name": "Heritage Registers & Archives",
       "dimension": "heritage-archives"
     },
     {
@@ -666,6 +953,47 @@
       "dimension": "heritage-archives"
     },
     {
+      "id": "fortress-of-louisbourg-nhs",
+      "name": "Fortress of Louisbourg National Historic Site",
+      "category": "heritage-museums-archives",
+      "entry_type": [
+        "museum-archive",
+        "platform"
+      ],
+      "url": "https://parks.canada.ca/lhn-nhs/ns/louisbourg",
+      "summary": "Official Parks Canada site for the reconstructed 18th-century French fortified town on Cape Breton Island, providing heritage history, visitor maps, and interpretive resources.",
+      "creators": [
+        "Parks Canada"
+      ],
+      "coverage": {
+        "scope": "nova-scotia-provincial"
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "heritage",
+        "parks",
+        "cape-breton",
+        "nova-scotia"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "antigravity-agent",
+        "added_date": "2026-12-28"
+      },
+      "collection": "nova-scotia-halifax-3d",
+      "collection_name": "Nova Scotia & Halifax 3D & Open Data Index",
+      "jurisdiction": "NS",
+      "city": "Halifax",
+      "category_name": "Historical Maps, Archives & Maritime Heritage",
+      "dimension": "heritage-archives"
+    },
+    {
       "id": "ags-geological-framework",
       "name": "Geological Framework of Alberta (3D Subsurface Models)",
       "category": "geology-heritage-fossils",
@@ -706,6 +1034,170 @@
       "jurisdiction": "AB",
       "city": "Calgary",
       "category_name": "Geology, Paleontology & Heritage 3D",
+      "dimension": "heritage-archives"
+    },
+    {
+      "id": "geopei-historical-map-viewer",
+      "name": "GeoPEI — Historical Map Viewer (UPEI GeoREACH Lab)",
+      "category": "heritage-landmarks",
+      "entry_type": [
+        "web-app",
+        "archive"
+      ],
+      "url": "https://projects.upei.ca/geolab/resources/pei-map-resources/geopei/",
+      "summary": "Interactive historical map viewer developed by the GeoREACH Lab at UPEI, overlaying historical maps and archival aerial photography of Prince Edward Island onto modern basemaps.",
+      "creators": [
+        "UPEI GeoREACH Lab"
+      ],
+      "coverage": {
+        "scope": "pei-provincial"
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "historical-maps",
+        "gis",
+        "upei",
+        "pei"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "academic",
+        "added_by": "antigravity-agent",
+        "added_date": "2026-12-28"
+      },
+      "collection": "pei-open-deep",
+      "collection_name": "Prince Edward Island Open & Coastal Index",
+      "jurisdiction": "PE",
+      "city": "Charlottetown",
+      "category_name": "Historical Cartography & Archives",
+      "dimension": "heritage-archives"
+    },
+    {
+      "id": "green-gables-heritage-place",
+      "name": "Green Gables Heritage Place (Parks Canada)",
+      "category": "heritage-landmarks",
+      "entry_type": [
+        "museum-archive",
+        "platform"
+      ],
+      "url": "https://parks.canada.ca/lhn-nhs/pe/greengables",
+      "summary": "Official Parks Canada portal for Green Gables Heritage Place in Cavendish, preserving the literary and cultural heritage associated with Lucy Maud Montgomery on Prince Edward Island.",
+      "creators": [
+        "Parks Canada"
+      ],
+      "coverage": {
+        "scope": "pei-provincial"
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "heritage",
+        "parks",
+        "literature",
+        "pei"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "antigravity-agent",
+        "added_date": "2026-12-28"
+      },
+      "collection": "pei-open-deep",
+      "collection_name": "Prince Edward Island Open & Coastal Index",
+      "jurisdiction": "PE",
+      "city": "Charlottetown",
+      "category_name": "Historical Cartography & Archives",
+      "dimension": "heritage-archives"
+    },
+    {
+      "id": "halifax-municipal-archives",
+      "name": "Halifax Municipal Archives",
+      "category": "heritage-museums-archives",
+      "entry_type": [
+        "museum-archive",
+        "archive"
+      ],
+      "url": "https://www.halifax.ca/about-halifax/municipal-archives",
+      "summary": "Official repository for historical records, photographs, virtual exhibits, and finding aids documenting Halifax, Dartmouth, Bedford, and the former County of Halifax.",
+      "creators": [
+        "Halifax Regional Municipality"
+      ],
+      "coverage": {
+        "scope": "halifax-regional"
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "archives",
+        "halifax",
+        "history",
+        "nova-scotia"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "antigravity-agent",
+        "added_date": "2026-12-28"
+      },
+      "collection": "nova-scotia-halifax-3d",
+      "collection_name": "Nova Scotia & Halifax 3D & Open Data Index",
+      "jurisdiction": "NS",
+      "city": "Halifax",
+      "category_name": "Historical Maps, Archives & Maritime Heritage",
+      "dimension": "heritage-archives"
+    },
+    {
+      "id": "halifax-public-libraries",
+      "name": "Halifax Public Libraries",
+      "category": "heritage-museums-archives",
+      "entry_type": [
+        "platform",
+        "civic-tool"
+      ],
+      "url": "https://www.halifaxpubliclibraries.ca/",
+      "summary": "Public library system serving the Halifax Regional Municipality with branch directories, digital collections, catalogue search, and local history programming.",
+      "creators": [
+        "Halifax Public Libraries"
+      ],
+      "coverage": {
+        "scope": "halifax-regional"
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "library",
+        "halifax",
+        "civic",
+        "nova-scotia"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "antigravity-agent",
+        "added_date": "2026-12-28"
+      },
+      "collection": "nova-scotia-halifax-3d",
+      "collection_name": "Nova Scotia & Halifax 3D & Open Data Index",
+      "jurisdiction": "NS",
+      "city": "Halifax",
+      "category_name": "Historical Maps, Archives & Maritime Heritage",
       "dimension": "heritage-archives"
     },
     {
@@ -796,6 +1288,55 @@
       "jurisdiction": "NL",
       "city": "St. John's",
       "category_name": "Digital Archives & Provincial Heritage Registers",
+      "dimension": "heritage-archives"
+    },
+    {
+      "id": "heritage-toronto-portal",
+      "name": "Heritage Toronto",
+      "category": "historical-temporal",
+      "entry_type": [
+        "museum-archive",
+        "platform"
+      ],
+      "url": "https://www.heritagetoronto.org/",
+      "related_urls": [
+        {
+          "label": "Architectural Conservancy Ontario",
+          "url": "https://acontario.ca/"
+        }
+      ],
+      "summary": "Public heritage charity portal documenting Toronto’s architectural history, commemorative plaques, neighbourhood walking tours, and cultural storytelling initiatives.",
+      "creators": [
+        "Heritage Toronto"
+      ],
+      "coverage": {
+        "scope": "city-of-toronto"
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "heritage",
+        "toronto",
+        "plaques",
+        "architecture",
+        "history"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "Verified HTTP 200 on heritagetoronto.org and acontario.ca."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "enrich-central-on-qc",
+        "added_date": "2026-12-28"
+      },
+      "collection": "toronto-3d",
+      "collection_name": "Toronto 3D Index",
+      "jurisdiction": "ON",
+      "city": "Toronto",
+      "category_name": "Historical & Time-Lapse 3D Models",
       "dimension": "heritage-archives"
     },
     {
@@ -1016,6 +1557,261 @@
       "jurisdiction": "PE",
       "city": "Charlottetown",
       "category_name": "Historical Cartography & Archives",
+      "dimension": "heritage-archives"
+    },
+    {
+      "id": "jasper-national-park",
+      "name": "Jasper National Park — Parks Canada Portal",
+      "category": "geology-heritage-fossils",
+      "city": "Jasper",
+      "entry_type": [
+        "platform",
+        "archive"
+      ],
+      "url": "https://parks.canada.ca/pn-np/ab/jasper",
+      "summary": "Official Parks Canada portal for Jasper National Park providing park maps, glaciology and geology context, ecological monitoring notes, and heritage site documentation in the Rocky Mountains.",
+      "creators": [
+        "Parks Canada"
+      ],
+      "coverage": {
+        "scope": "banff-jasper-rockies",
+        "area_notes": "Jasper National Park, Alberta."
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "jasper",
+        "parks-canada",
+        "rockies",
+        "glaciers",
+        "heritage"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "HTTP 200 verified ('Jasper National Park')."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "enrich-west-prairies",
+        "added_date": "2026-12-28"
+      },
+      "collection": "alberta-calgary-edmonton-3d",
+      "collection_name": "Alberta, Calgary & Edmonton 3D Index",
+      "jurisdiction": "AB",
+      "category_name": "Geology, Paleontology & Heritage 3D",
+      "dimension": "heritage-archives"
+    },
+    {
+      "id": "kings-landing-nb",
+      "name": "Kings Landing Historical Settlement",
+      "category": "heritage-archives",
+      "entry_type": [
+        "museum-archive",
+        "platform"
+      ],
+      "url": "https://kingslanding.nb.ca/",
+      "summary": "Official portal for the 19th-century living history museum along the Saint John River near Prince William, New Brunswick, showcasing heritage buildings and archival exhibits.",
+      "creators": [
+        "Kings Landing Corporation"
+      ],
+      "coverage": {
+        "scope": "new-brunswick-provincial"
+      },
+      "access": "in-person-ticketed",
+      "status": "active",
+      "tags": [
+        "museum",
+        "living-history",
+        "heritage",
+        "new-brunswick"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "antigravity-agent",
+        "added_date": "2026-12-28"
+      },
+      "collection": "new-brunswick-open-deep",
+      "collection_name": "New Brunswick Open & Geospatial Index",
+      "jurisdiction": "NB",
+      "city": "Fredericton",
+      "category_name": "Provincial Heritage & Archival Maps",
+      "dimension": "heritage-archives"
+    },
+    {
+      "id": "kitikmeot-heritage-society",
+      "name": "Kitikmeot Heritage Society (Pitquhirnikkut Ilihautiniq)",
+      "category": "heritage-archives-place-names",
+      "entry_type": [
+        "museum-archive",
+        "language-resource"
+      ],
+      "url": "https://www.kitikmeotheritage.ca/",
+      "summary": "Inuit-led heritage organization based in Cambridge Bay preserving Inuinnait knowledge, Inuinnaqtun language revitalization, oral histories, and cultural collections in western Nunavut.",
+      "creators": [
+        "Pitquhirnikkut Ilihautiniq / Kitikmeot Heritage Society"
+      ],
+      "coverage": {
+        "scope": "nunavut-territorial"
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "inuit",
+        "heritage",
+        "language",
+        "cambridge-bay",
+        "nunavut"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "antigravity-agent",
+        "added_date": "2026-12-28"
+      },
+      "collection": "nunavut-open-deep",
+      "collection_name": "Nunavut Open Geospatial, Ice & Heritage Index",
+      "jurisdiction": "NU",
+      "city": "Iqaluit",
+      "category_name": "Inuit Place Names & Cultural Atlases",
+      "dimension": "heritage-archives"
+    },
+    {
+      "id": "legacy-of-hope-foundation",
+      "name": "Legacy of Hope Foundation",
+      "category": "archives-museums-reconciliation",
+      "jurisdiction": "CA",
+      "entry_type": [
+        "museum-archive",
+        "platform",
+        "document"
+      ],
+      "url": "https://legacyofhope.ca/",
+      "summary": "National Indigenous-led charitable organization publishing free educational exhibitions, oral histories, and learning toolkits on the history and impacts of the Residential and Day School systems.",
+      "creators": [
+        "Legacy of Hope Foundation"
+      ],
+      "coverage": {
+        "scope": "pan-canadian",
+        "area_notes": "Canada-wide educational resources."
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "reconciliation",
+        "exhibitions",
+        "education",
+        "residential-schools"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "HTTP 200 verified via urllib GET (title: Home - Legacy of Hope Foundation)."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "col-indigenous-languages",
+        "added_date": "2026-12-28"
+      },
+      "collection": "canada-indigenous-languages",
+      "collection_name": "Indigenous Knowledge, Languages, Treaties & Archives",
+      "city": "",
+      "category_name": "Archives, Virtual Museums & Reconciliation",
+      "dimension": "heritage-archives"
+    },
+    {
+      "id": "lower-fort-garry-nhs",
+      "name": "Lower Fort Garry National Historic Site",
+      "category": "heritage-archives",
+      "city": "Selkirk",
+      "entry_type": [
+        "museum-archive",
+        "archive"
+      ],
+      "url": "https://parks.canada.ca/lhn-nhs/mb/fortgarry",
+      "summary": "Official Parks Canada site for Lower Fort Garry along the Red River north of Winnipeg, preserving historic stone fur-trade architecture and Treaty 1 heritage resources.",
+      "creators": [
+        "Parks Canada"
+      ],
+      "coverage": {
+        "scope": "red-river-valley",
+        "area_notes": "Red River corridor near Selkirk, Manitoba."
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "red-river",
+        "heritage",
+        "parks-canada",
+        "manitoba"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "HTTP 200 verified ('Lower Fort Garry National Historic Site')."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "enrich-west-prairies",
+        "added_date": "2026-12-28"
+      },
+      "collection": "manitoba-winnipeg-3d",
+      "collection_name": "Manitoba & Winnipeg 3D, Geospatial & Heritage Index",
+      "jurisdiction": "MB",
+      "category_name": "Historical Sites & Open Archives",
+      "dimension": "heritage-archives"
+    },
+    {
+      "id": "macbride-museum-yukon",
+      "name": "MacBride Museum of Yukon History",
+      "category": "heritage-archives-place-names",
+      "entry_type": [
+        "museum-archive",
+        "platform"
+      ],
+      "url": "https://macbridemuseum.com/",
+      "summary": "Official website of the MacBride Museum in Whitehorse, preserving Yukon First Nations heritage, Klondike Gold Rush history, northern natural sciences, and historical archives.",
+      "creators": [
+        "MacBride Museum Society"
+      ],
+      "coverage": {
+        "scope": "city-of-whitehorse"
+      },
+      "access": "in-person-ticketed",
+      "status": "active",
+      "tags": [
+        "museum",
+        "history",
+        "whitehorse",
+        "yukon"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "antigravity-agent",
+        "added_date": "2026-12-28"
+      },
+      "collection": "yukon-open-deep",
+      "collection_name": "Yukon Open Geospatial & Heritage Index",
+      "jurisdiction": "YT",
+      "city": "Whitehorse",
+      "category_name": "Heritage Registers & Archives",
       "dimension": "heritage-archives"
     },
     {
@@ -1296,6 +2092,186 @@
       "dimension": "heritage-archives"
     },
     {
+      "id": "mun-research-repository",
+      "name": "Memorial University Research Repository",
+      "category": "heritage-digital-archives",
+      "entry_type": [
+        "archive",
+        "platform"
+      ],
+      "url": "https://memorial.scholaris.ca/",
+      "summary": "Institutional open-access research repository of Memorial University of Newfoundland providing theses, scholarly publications, and research outputs from across the university.",
+      "creators": [
+        "Memorial University Libraries"
+      ],
+      "coverage": {
+        "scope": "nl-provincial"
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "repository",
+        "research",
+        "memorial-university",
+        "newfoundland"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "academic",
+        "added_by": "antigravity-agent",
+        "added_date": "2026-12-28"
+      },
+      "collection": "newfoundland-labrador-open-deep",
+      "collection_name": "Newfoundland & Labrador Open & Marine Index",
+      "jurisdiction": "NL",
+      "city": "St. John's",
+      "category_name": "Digital Archives & Provincial Heritage Registers",
+      "dimension": "heritage-archives"
+    },
+    {
+      "id": "nctr-archives",
+      "name": "National Centre for Truth and Reconciliation (NCTR) Archives",
+      "category": "archives-museums-reconciliation",
+      "jurisdiction": "CA",
+      "city": "Winnipeg",
+      "entry_type": [
+        "archive",
+        "museum-archive",
+        "open-data-portal"
+      ],
+      "url": "https://archives.nctr.ca/",
+      "related_urls": [
+        {
+          "label": "NCTR Main Portal",
+          "url": "https://nctr.ca/"
+        },
+        {
+          "label": "TRC Publications and Reports",
+          "url": "https://nctr.ca/publications-and-reports/reports/"
+        }
+      ],
+      "summary": "Public archival portal preserving millions of records, photographs, reports, and survivor statements gathered by the Truth and Reconciliation Commission of Canada, hosted at the University of Manitoba.",
+      "creators": [
+        "National Centre for Truth and Reconciliation"
+      ],
+      "coverage": {
+        "scope": "pan-canadian",
+        "area_notes": "National mandate; physical centre hosted in Winnipeg, Manitoba."
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "nctr",
+        "trc",
+        "reconciliation",
+        "archives",
+        "residential-schools"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "HTTP 200 verified via urllib GET on archives.nctr.ca, nctr.ca, and reports subpage."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "col-indigenous-languages",
+        "added_date": "2026-12-28"
+      },
+      "notes": "Link only; archival materials are subject to trauma-informed access and NCTR stewardship policies.",
+      "collection": "canada-indigenous-languages",
+      "collection_name": "Indigenous Knowledge, Languages, Treaties & Archives",
+      "category_name": "Archives, Virtual Museums & Reconciliation",
+      "dimension": "heritage-archives"
+    },
+    {
+      "id": "new-brunswick-museum",
+      "name": "New Brunswick Museum (NBM / MNB)",
+      "category": "heritage-archives",
+      "entry_type": [
+        "museum-archive",
+        "platform"
+      ],
+      "url": "https://www.nbm-mnb.ca/en/",
+      "summary": "Official portal of Canada's oldest continuing museum, documenting New Brunswick natural history, geology, cultural heritage, and fine arts collections in Saint John.",
+      "creators": [
+        "New Brunswick Museum"
+      ],
+      "coverage": {
+        "scope": "new-brunswick-provincial"
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "museum",
+        "heritage",
+        "natural-history",
+        "new-brunswick",
+        "saint-john"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "antigravity-agent",
+        "added_date": "2026-12-28"
+      },
+      "collection": "new-brunswick-open-deep",
+      "collection_name": "New Brunswick Open & Geospatial Index",
+      "jurisdiction": "NB",
+      "city": "Fredericton",
+      "category_name": "Provincial Heritage & Archival Maps",
+      "dimension": "heritage-archives"
+    },
+    {
+      "id": "nl-public-libraries",
+      "name": "Newfoundland & Labrador Public Libraries (NLPL)",
+      "category": "heritage-digital-archives",
+      "entry_type": [
+        "platform",
+        "civic-tool"
+      ],
+      "url": "https://nlpl.ca/",
+      "summary": "Provincial public library network providing branch directories, catalogue search, digital collections, and community learning resources across Newfoundland and Labrador.",
+      "creators": [
+        "Newfoundland & Labrador Public Libraries"
+      ],
+      "coverage": {
+        "scope": "nl-provincial"
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "library",
+        "public-access",
+        "newfoundland",
+        "labrador"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "antigravity-agent",
+        "added_date": "2026-12-28"
+      },
+      "collection": "newfoundland-labrador-open-deep",
+      "collection_name": "Newfoundland & Labrador Open & Marine Index",
+      "jurisdiction": "NL",
+      "city": "St. John's",
+      "category_name": "Digital Archives & Provincial Heritage Registers",
+      "dimension": "heritage-archives"
+    },
+    {
       "id": "nwt-archives",
       "name": "Northwest Territories Archives",
       "category": "heritage-archives-place-names",
@@ -1387,6 +2363,87 @@
       "dimension": "heritage-archives"
     },
     {
+      "id": "nova-scotia-museum-portal",
+      "name": "Nova Scotia Museum",
+      "category": "heritage-museums-archives",
+      "entry_type": [
+        "museum-archive",
+        "platform"
+      ],
+      "url": "https://museum.novascotia.ca/",
+      "summary": "Official network portal for Nova Scotia's provincial museum family, covering natural history, maritime heritage, historic sites, and educational collections across the province.",
+      "creators": [
+        "Government of Nova Scotia — Nova Scotia Museum"
+      ],
+      "coverage": {
+        "scope": "nova-scotia-provincial"
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "museum",
+        "heritage",
+        "nova-scotia"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "antigravity-agent",
+        "added_date": "2026-12-28"
+      },
+      "collection": "nova-scotia-halifax-3d",
+      "collection_name": "Nova Scotia & Halifax 3D & Open Data Index",
+      "jurisdiction": "NS",
+      "city": "Halifax",
+      "category_name": "Historical Maps, Archives & Maritime Heritage",
+      "dimension": "heritage-archives"
+    },
+    {
+      "id": "nunavut-public-library-services",
+      "name": "Nunavut Public Library Services (NUPL)",
+      "category": "heritage-archives-place-names",
+      "entry_type": [
+        "platform",
+        "civic-tool"
+      ],
+      "url": "https://www.nupl.ca/",
+      "summary": "Territorial public library network serving communities across Nunavut with multilingual collections, shared catalogues, digital books, and literacy resources.",
+      "creators": [
+        "Nunavut Public Library Services"
+      ],
+      "coverage": {
+        "scope": "nunavut-territorial"
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "library",
+        "inuktut",
+        "public-access",
+        "nunavut"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "antigravity-agent",
+        "added_date": "2026-12-28"
+      },
+      "collection": "nunavut-open-deep",
+      "collection_name": "Nunavut Open Geospatial, Ice & Heritage Index",
+      "jurisdiction": "NU",
+      "city": "Iqaluit",
+      "category_name": "Inuit Place Names & Cultural Atlases",
+      "dimension": "heritage-archives"
+    },
+    {
       "id": "panb-land-grants",
       "name": "PANB Historical Land Grants Index",
       "category": "heritage-archives",
@@ -1425,6 +2482,46 @@
       "jurisdiction": "NB",
       "city": "Fredericton",
       "category_name": "Provincial Heritage & Archival Maps",
+      "dimension": "heritage-archives"
+    },
+    {
+      "id": "pei-museum-heritage-foundation",
+      "name": "PEI Museum and Heritage Foundation",
+      "category": "heritage-landmarks",
+      "entry_type": [
+        "museum-archive",
+        "platform"
+      ],
+      "url": "https://www.peimuseum.ca/",
+      "summary": "Official portal for Prince Edward Island's network of provincial museums, heritage sites, artifacts, natural heritage collections, and Island history resources.",
+      "creators": [
+        "PEI Museum and Heritage Foundation"
+      ],
+      "coverage": {
+        "scope": "pei-provincial"
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "museum",
+        "heritage",
+        "pei"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "antigravity-agent",
+        "added_date": "2026-12-28"
+      },
+      "collection": "pei-open-deep",
+      "collection_name": "Prince Edward Island Open & Coastal Index",
+      "jurisdiction": "PE",
+      "city": "Charlottetown",
+      "category_name": "Historical Cartography & Archives",
       "dimension": "heritage-archives"
     },
     {
@@ -1467,6 +2564,92 @@
       "jurisdiction": "QC",
       "city": "Montréal",
       "category_name": "Historical Reconstructions & Open Archives",
+      "dimension": "heritage-archives"
+    },
+    {
+      "id": "prince-albert-historical-society",
+      "name": "Prince Albert Historical Society & Museum",
+      "category": "heritage-archives",
+      "city": "Prince Albert",
+      "entry_type": [
+        "museum-archive",
+        "archive"
+      ],
+      "url": "https://historypa.com/",
+      "summary": "Community heritage society and historical museum preserving archival photographs, local history records, and exhibits documenting Prince Albert and northern Saskatchewan settlements.",
+      "creators": [
+        "Prince Albert Historical Society"
+      ],
+      "coverage": {
+        "scope": "saskatchewan-provincial",
+        "area_notes": "Prince Albert and surrounding region."
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "prince-albert",
+        "museum",
+        "heritage",
+        "archives"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "HTTP 200 verified ('Prince Albert Historical Society')."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "enrich-west-prairies",
+        "added_date": "2026-12-28"
+      },
+      "collection": "saskatchewan-open-deep",
+      "collection_name": "Saskatchewan Open Geospatial & Heritage Index",
+      "jurisdiction": "SK",
+      "category_name": "Provincial Heritage, Museums & Archives",
+      "dimension": "heritage-archives"
+    },
+    {
+      "id": "prince-albert-national-park",
+      "name": "Prince Albert National Park — Parks Canada Portal",
+      "category": "heritage-archives",
+      "city": "Prince Albert",
+      "entry_type": [
+        "platform",
+        "archive"
+      ],
+      "url": "https://parks.canada.ca/pn-np/sk/princealbert",
+      "summary": "Official Parks Canada portal for Prince Albert National Park documenting boreal forest ecosystems, protected lake watersheds, visitor maps, and regional cultural history in northern Saskatchewan.",
+      "creators": [
+        "Parks Canada"
+      ],
+      "coverage": {
+        "scope": "saskatchewan-provincial",
+        "area_notes": "Prince Albert National Park and Waskesiu area."
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "prince-albert",
+        "parks-canada",
+        "boreal",
+        "saskatchewan"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "HTTP 200 verified ('Prince Albert National Park')."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "enrich-west-prairies",
+        "added_date": "2026-12-28"
+      },
+      "collection": "saskatchewan-open-deep",
+      "collection_name": "Saskatchewan Open Geospatial & Heritage Index",
+      "jurisdiction": "SK",
+      "category_name": "Provincial Heritage, Museums & Archives",
       "dimension": "heritage-archives"
     },
     {
@@ -1597,6 +2780,144 @@
       "dimension": "heritage-archives"
     },
     {
+      "id": "reciprocal-research-network",
+      "name": "Reciprocal Research Network (RRN)",
+      "category": "archives-museums-reconciliation",
+      "jurisdiction": "BC",
+      "city": "Vancouver",
+      "entry_type": [
+        "platform",
+        "museum-archive",
+        "archive"
+      ],
+      "url": "https://www.rrncommunity.org/",
+      "summary": "Collaborative research platform co-developed by First Nations communities and the UBC Museum of Anthropology enabling shared study and attribution of Northwest Coast and global Indigenous heritage collections.",
+      "creators": [
+        "Musqueam Indian Band",
+        "Stó:lō Nation",
+        "U'mista Cultural Society",
+        "UBC Museum of Anthropology"
+      ],
+      "coverage": {
+        "scope": "global-with-canada",
+        "area_notes": "Co-developed in British Columbia with participating museums worldwide."
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "heritage",
+        "collections",
+        "bc",
+        "collaborative-research",
+        "museums"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "HTTP 200 verified via urllib GET (title: RRN)."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "col-indigenous-languages",
+        "added_date": "2026-12-28"
+      },
+      "collection": "canada-indigenous-languages",
+      "collection_name": "Indigenous Knowledge, Languages, Treaties & Archives",
+      "category_name": "Archives, Virtual Museums & Reconciliation",
+      "dimension": "heritage-archives"
+    },
+    {
+      "id": "royal-alberta-museum",
+      "name": "Royal Alberta Museum",
+      "category": "geology-heritage-fossils",
+      "city": "Edmonton",
+      "entry_type": [
+        "museum-archive",
+        "platform"
+      ],
+      "url": "https://royalalbertamuseum.ca/",
+      "summary": "Provincial museum in Edmonton curating extensive natural history, earth science, archaeology, and human history collections documenting Alberta's landscapes and cultural heritage.",
+      "creators": [
+        "Royal Alberta Museum",
+        "Government of Alberta"
+      ],
+      "coverage": {
+        "scope": "city-of-edmonton",
+        "area_notes": "Edmonton-based museum with province-wide collections."
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "edmonton",
+        "museum",
+        "natural-history",
+        "archaeology",
+        "alberta"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "HTTP 200 verified ('Home | Royal Alberta Museum')."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "enrich-west-prairies",
+        "added_date": "2026-12-28"
+      },
+      "collection": "alberta-calgary-edmonton-3d",
+      "collection_name": "Alberta, Calgary & Edmonton 3D Index",
+      "jurisdiction": "AB",
+      "category_name": "Geology, Paleontology & Heritage 3D",
+      "dimension": "heritage-archives"
+    },
+    {
+      "id": "royal-bc-museum-archives",
+      "name": "Royal BC Museum & BC Archives Collections",
+      "category": "historical-heritage",
+      "city": "Victoria",
+      "entry_type": [
+        "museum-archive",
+        "archive"
+      ],
+      "url": "https://collections.royalbcmuseum.bc.ca/",
+      "summary": "Digital collections portal of the Royal BC Museum and BC Archives indexing historic photographs, cartographic maps, textual records, and natural/human history artifacts from across British Columbia.",
+      "creators": [
+        "Royal BC Museum",
+        "BC Archives"
+      ],
+      "coverage": {
+        "scope": "victoria-crd",
+        "area_notes": "Province-wide heritage holdings curated in Victoria, BC."
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "victoria",
+        "museum",
+        "bc-archives",
+        "heritage",
+        "maps"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "search-snippet",
+        "confidence": "medium",
+        "notes": "HTTP 200 returned browser-verification challenge; metadata confirmed via search results."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "enrich-west-prairies",
+        "added_date": "2026-12-28"
+      },
+      "collection": "bc-vancouver-3d",
+      "collection_name": "BC & Vancouver 3D Index",
+      "jurisdiction": "BC",
+      "category_name": "Historical & Heritage 3D Projects",
+      "dimension": "heritage-archives"
+    },
+    {
       "id": "royal-saskatchewan-museum",
       "name": "Royal Saskatchewan Museum",
       "category": "heritage-archives",
@@ -1683,6 +3004,49 @@
       "dimension": "heritage-archives"
     },
     {
+      "id": "repertoire-patrimoine-culturel-qc",
+      "name": "Répertoire du patrimoine culturel du Québec",
+      "category": "historical-temporal",
+      "city": "Québec",
+      "entry_type": [
+        "museum-archive",
+        "registry"
+      ],
+      "url": "https://www.patrimoine-culturel.gouv.qc.ca/",
+      "summary": "Authoritative heritage registry operated by the Ministère de la Culture et des Communications indexing classified buildings, heritage districts, historic sites, and cultural assets across Québec.",
+      "creators": [
+        "Ministère de la Culture et des Communications du Québec"
+      ],
+      "coverage": {
+        "scope": "quebec-provincial"
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "heritage",
+        "patrimoine",
+        "quebec",
+        "architecture",
+        "registry"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "Verified HTTP 200 on patrimoine-culturel.gouv.qc.ca (canonical URL without jsessionid)."
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "enrich-central-on-qc",
+        "added_date": "2026-12-28"
+      },
+      "collection": "quebec-montreal-3d",
+      "collection_name": "Québec & Montréal 3D Index",
+      "jurisdiction": "QC",
+      "category_name": "Historical Reconstructions & Open Archives",
+      "dimension": "heritage-archives"
+    },
+    {
       "id": "evolution-of-toronto-1700-now",
       "name": "The Evolution of Toronto | 3D City Timelapse (1700–Now)",
       "category": "historical-temporal",
@@ -1719,6 +3083,63 @@
       "jurisdiction": "ON",
       "city": "Toronto",
       "category_name": "Historical & Time-Lapse 3D Models",
+      "dimension": "heritage-archives"
+    },
+    {
+      "id": "edmonton-historic-resources",
+      "name": "The Register and Inventory of Historic Resources in Edmonton",
+      "category": "geology-heritage-fossils",
+      "city": "Edmonton",
+      "entry_type": [
+        "dataset",
+        "registry",
+        "archive"
+      ],
+      "url": "https://data.edmonton.ca/Historic-Resource/The-Register-and-Inventory-of-Historic-Resources-i/jgsn-dhai",
+      "related_urls": [
+        {
+          "label": "Edmonton Historic Resources Map View",
+          "url": "https://data.edmonton.ca/d/y6z3-sitb"
+        }
+      ],
+      "summary": "Official City of Edmonton open dataset cataloging historic structures and resources meriting conservation or designated as Municipal Historic Resources due to architectural or social significance.",
+      "creators": [
+        "City of Edmonton"
+      ],
+      "last_updated": "2026-12-28",
+      "coverage": {
+        "scope": "city-of-edmonton",
+        "area_notes": "Designated and inventoried historic resources across Edmonton."
+      },
+      "access": "free-open",
+      "status": "active",
+      "formats": [
+        "CSV",
+        "GeoJSON",
+        "API"
+      ],
+      "tags": [
+        "edmonton",
+        "heritage",
+        "historic-places",
+        "registry",
+        "open-data"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "Verified via Socrata Catalog API, Views API (updated 2026-12-28), and HTTP 200 GET check."
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "enrich-west-prairies",
+        "added_date": "2026-12-28"
+      },
+      "collection": "alberta-calgary-edmonton-3d",
+      "collection_name": "Alberta, Calgary & Edmonton 3D Index",
+      "jurisdiction": "AB",
+      "category_name": "Geology, Paleontology & Heritage 3D",
       "dimension": "heritage-archives"
     },
     {
@@ -1761,6 +3182,51 @@
       "jurisdiction": "NL",
       "city": "St. John's",
       "category_name": "Digital Archives & Provincial Heritage Registers",
+      "dimension": "heritage-archives"
+    },
+    {
+      "id": "tipatshimuna-innu-archive",
+      "name": "Tipatshimuna: Innu Stories from the Land",
+      "category": "archives-museums-reconciliation",
+      "jurisdiction": "NL",
+      "entry_type": [
+        "archive",
+        "museum-archive",
+        "audio-media"
+      ],
+      "url": "https://tipatshimuna.ca/",
+      "summary": "Digital archive and cultural storytelling platform documenting Innu oral traditions, historical photographs, land-based knowledge, and community stories from Labrador and Québec.",
+      "creators": [
+        "Tipatshimuna project partners"
+      ],
+      "coverage": {
+        "scope": "regional-multi-province",
+        "area_notes": "Innu communities in Labrador (NL) and Québec."
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "innu",
+        "labrador",
+        "quebec",
+        "oral-history",
+        "archives"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "HTTP 200 verified via urllib GET (title: Home - Tipatshimuna)."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "col-indigenous-languages",
+        "added_date": "2026-12-28"
+      },
+      "collection": "canada-indigenous-languages",
+      "collection_name": "Indigenous Knowledge, Languages, Treaties & Archives",
+      "city": "",
+      "category_name": "Archives, Virtual Museums & Reconciliation",
       "dimension": "heritage-archives"
     },
     {
@@ -1880,6 +3346,56 @@
       "dimension": "heritage-archives"
     },
     {
+      "id": "umanitoba-archives-special-collections",
+      "name": "University of Manitoba Archives & Special Collections",
+      "category": "heritage-archives",
+      "city": "Winnipeg",
+      "entry_type": [
+        "archive",
+        "museum-archive"
+      ],
+      "url": "https://umanitoba.ca/libraries/archives-special-collections",
+      "related_urls": [
+        {
+          "label": "Manitoba Historic Resources Branch",
+          "url": "https://www.gov.mb.ca/chc/hrb/"
+        }
+      ],
+      "summary": "University of Manitoba archival repository holding historical maps, Prairie settlement photographs, architectural records, and special collections documenting Winnipeg and Manitoba history.",
+      "creators": [
+        "University of Manitoba Libraries"
+      ],
+      "coverage": {
+        "scope": "winnipeg-city",
+        "area_notes": "Located in Winnipeg with province-wide archival holdings."
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "winnipeg",
+        "umanitoba",
+        "archives",
+        "heritage",
+        "maps"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "HTTP 200 verified for umanitoba.ca archives and gov.mb.ca/chc/hrb/."
+      },
+      "provenance": {
+        "discovered_via": "academic",
+        "added_by": "enrich-west-prairies",
+        "added_date": "2026-12-28"
+      },
+      "collection": "manitoba-winnipeg-3d",
+      "collection_name": "Manitoba & Winnipeg 3D, Geospatial & Heritage Index",
+      "jurisdiction": "MB",
+      "category_name": "Historical Sites & Open Archives",
+      "dimension": "heritage-archives"
+    },
+    {
       "id": "uregina-ourspace-repository",
       "name": "University of Regina oURspace Repository",
       "category": "heritage-archives",
@@ -1920,6 +3436,47 @@
       "jurisdiction": "SK",
       "city": "Regina",
       "category_name": "Provincial Heritage, Museums & Archives",
+      "dimension": "heritage-archives"
+    },
+    {
+      "id": "village-historique-acadien",
+      "name": "Village Historique Acadien",
+      "category": "heritage-archives",
+      "entry_type": [
+        "museum-archive",
+        "platform"
+      ],
+      "url": "https://villagehistoriqueacadien.com/",
+      "summary": "Official site for the Acadian living history village in Bertrand near Caraquet, preserving historic Acadian architecture, crafts, and cultural heritage in New Brunswick.",
+      "creators": [
+        "Village Historique Acadien"
+      ],
+      "coverage": {
+        "scope": "new-brunswick-provincial"
+      },
+      "access": "in-person-ticketed",
+      "status": "active",
+      "tags": [
+        "acadian",
+        "heritage",
+        "museum",
+        "new-brunswick"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "antigravity-agent",
+        "added_date": "2026-12-28"
+      },
+      "collection": "new-brunswick-open-deep",
+      "collection_name": "New Brunswick Open & Geospatial Index",
+      "jurisdiction": "NB",
+      "city": "Fredericton",
+      "category_name": "Provincial Heritage & Archival Maps",
       "dimension": "heritage-archives"
     },
     {
@@ -1982,6 +3539,57 @@
       "dimension": "heritage-archives"
     },
     {
+      "id": "metis-virtual-museum",
+      "name": "Virtual Museum of Métis History and Culture",
+      "category": "archives-museums-reconciliation",
+      "jurisdiction": "SK",
+      "city": "Saskatoon",
+      "entry_type": [
+        "museum-archive",
+        "archive",
+        "platform"
+      ],
+      "url": "https://www.metismuseum.ca/",
+      "related_urls": [
+        {
+          "label": "Gabriel Dumont Institute",
+          "url": "https://gdins.org/"
+        }
+      ],
+      "summary": "Extensive digital museum and archival repository maintained by the Gabriel Dumont Institute preserving Métis historical documents, oral histories, photographs, educational kits, and Michif cultural materials.",
+      "creators": [
+        "Gabriel Dumont Institute"
+      ],
+      "coverage": {
+        "scope": "regional-multi-province",
+        "area_notes": "Métis homeland with institutional base in Saskatoon, Saskatchewan."
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "metis",
+        "virtual-museum",
+        "archives",
+        "oral-history",
+        "saskatchewan"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "HTTP 200 verified via urllib GET on both metismuseum.ca and gdins.org."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "col-indigenous-languages",
+        "added_date": "2026-12-28"
+      },
+      "collection": "canada-indigenous-languages",
+      "collection_name": "Indigenous Knowledge, Languages, Treaties & Archives",
+      "category_name": "Archives, Virtual Museums & Reconciliation",
+      "dimension": "heritage-archives"
+    },
+    {
       "id": "western-development-museum-collections",
       "name": "Western Development Museum Online Collection",
       "category": "heritage-archives",
@@ -2025,6 +3633,51 @@
       "dimension": "heritage-archives"
     },
     {
+      "id": "woodland-cultural-centre",
+      "name": "Woodland Cultural Centre",
+      "category": "archives-museums-reconciliation",
+      "jurisdiction": "ON",
+      "city": "Brantford",
+      "entry_type": [
+        "museum-archive",
+        "archive",
+        "platform"
+      ],
+      "url": "https://woodlandculturalcentre.ca/",
+      "summary": "Indigenous-run museum, gallery, and cultural centre in Brantford preserving Haudenosaunee art, language, history, and the former Mohawk Institute Residential School.",
+      "creators": [
+        "Woodland Cultural Centre"
+      ],
+      "coverage": {
+        "scope": "provincial-territorial",
+        "area_notes": "Brantford / Six Nations of the Grand River, Ontario."
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "haudenosaunee",
+        "ontario",
+        "museum",
+        "mohawk-institute",
+        "heritage"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "HTTP 200 verified via urllib GET (title: Woodland Cultural Centre - Indigenous Preservation Museum)."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "col-indigenous-languages",
+        "added_date": "2026-12-28"
+      },
+      "collection": "canada-indigenous-languages",
+      "collection_name": "Indigenous Knowledge, Languages, Treaties & Archives",
+      "category_name": "Archives, Virtual Museums & Reconciliation",
+      "dimension": "heritage-archives"
+    },
+    {
       "id": "yukon-archives-portal",
       "name": "Yukon Archives Online Collections",
       "category": "heritage-archives-place-names",
@@ -2059,6 +3712,128 @@
       "provenance": {
         "discovered_via": "web-search",
         "added_by": "col-north-agent",
+        "added_date": "2026-12-28"
+      },
+      "collection": "yukon-open-deep",
+      "collection_name": "Yukon Open Geospatial & Heritage Index",
+      "jurisdiction": "YT",
+      "city": "Whitehorse",
+      "category_name": "Heritage Registers & Archives",
+      "dimension": "heritage-archives"
+    },
+    {
+      "id": "yukon-beringia-centre",
+      "name": "Yukon Beringia Interpretive Centre",
+      "category": "heritage-archives-place-names",
+      "entry_type": [
+        "museum-archive",
+        "platform"
+      ],
+      "url": "https://beringia.com/",
+      "summary": "Official portal for the Yukon Beringia Interpretive Centre in Whitehorse, presenting Ice Age archaeology, paleontology, First Nations heritage, and ancient Beringian ecosystems.",
+      "creators": [
+        "Government of Yukon — Beringia Interpretive Centre"
+      ],
+      "coverage": {
+        "scope": "city-of-whitehorse"
+      },
+      "access": "in-person-ticketed",
+      "status": "active",
+      "tags": [
+        "museum",
+        "paleontology",
+        "whitehorse",
+        "yukon"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "antigravity-agent",
+        "added_date": "2026-12-28"
+      },
+      "collection": "yukon-open-deep",
+      "collection_name": "Yukon Open Geospatial & Heritage Index",
+      "jurisdiction": "YT",
+      "city": "Whitehorse",
+      "category_name": "Heritage Registers & Archives",
+      "dimension": "heritage-archives"
+    },
+    {
+      "id": "heritage-yukon-yhma",
+      "name": "Yukon Historical and Museums Association (YHMA)",
+      "category": "heritage-archives-place-names",
+      "entry_type": [
+        "museum-archive",
+        "platform"
+      ],
+      "url": "https://www.heritageyukon.ca/",
+      "summary": "Territorial heritage organization connecting Yukon museums, cultural centres, and historic sites, with resources on preservation, heritage awards, and local collections.",
+      "creators": [
+        "Yukon Historical and Museums Association"
+      ],
+      "coverage": {
+        "scope": "yukon-territorial"
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "heritage",
+        "museums",
+        "history",
+        "yukon"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "antigravity-agent",
+        "added_date": "2026-12-28"
+      },
+      "collection": "yukon-open-deep",
+      "collection_name": "Yukon Open Geospatial & Heritage Index",
+      "jurisdiction": "YT",
+      "city": "Whitehorse",
+      "category_name": "Heritage Registers & Archives",
+      "dimension": "heritage-archives"
+    },
+    {
+      "id": "yukon-public-libraries",
+      "name": "Yukon Public Libraries",
+      "category": "heritage-archives-place-names",
+      "entry_type": [
+        "platform",
+        "civic-tool"
+      ],
+      "url": "https://yukonlibraries.ca/",
+      "summary": "Territorial public library network serving Whitehorse and Yukon communities with shared catalogues, digital books, research databases, and community programming.",
+      "creators": [
+        "Yukon Public Libraries"
+      ],
+      "coverage": {
+        "scope": "yukon-territorial"
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "library",
+        "public-access",
+        "yukon"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "antigravity-agent",
         "added_date": "2026-12-28"
       },
       "collection": "yukon-open-deep",

@@ -1,0 +1,33 @@
+id: "statcan-agriculture-food-hub"
+name: "Statistics Canada Agriculture and Food Statistics Hub"
+category: "energy-natural-resources"
+jurisdiction: "CA"
+entry_type:
+  - "open-data-portal"
+  - "platform"
+url: "https://www.statcan.gc.ca/en/subjects-start/agriculture_and_food"
+summary: "Subject portal compiling Statistics Canada data tables, releases, and indicators on field crop production, livestock, food manufacturing, farm income, and agri-food trade."
+creators:
+  - "Statistics Canada"
+coverage:
+  scope: "canada-wide"
+access: "free-open"
+status: "active"
+license: "Statistics Canada Open Licence"
+formats:
+  - "HTML"
+  - "CSV"
+tags:
+  - "agriculture"
+  - "food"
+  - "statcan"
+  - "statistics"
+  - "canada"
+last_verified: "2026-12-28"
+verification:
+  method: "fetched-page"
+  confidence: "high"
+provenance:
+  discovered_via: "open-data-portal"
+  added_by: "col-economy-housing"
+  added_date: "2026-12-28"

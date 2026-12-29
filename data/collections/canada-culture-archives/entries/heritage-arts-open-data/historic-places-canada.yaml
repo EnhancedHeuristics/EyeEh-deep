@@ -1,0 +1,32 @@
+id: historic-places-canada
+name: HistoricPlaces.ca (Canadian Register of Historic Places)
+category: heritage-arts-open-data
+entry_type:
+  - registry
+  - archive
+  - platform
+url: https://www.historicplaces.ca/en/home-accueil.aspx
+summary: Legacy pan-Canadian searchable register of federally, provincially, territorially, and municipally recognized historic places, documenting heritage values and character-defining elements.
+creators:
+  - Parks Canada
+  - Federal/Provincial/Territorial Partners
+coverage:
+  scope: pan-canadian
+access: free-open
+status: active
+tags:
+  - historic-places
+  - heritage
+  - registry
+  - parks-canada
+  - architecture
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+  notes: Verified HTTP 200 via direct GET check; title HistoricPlaces.ca - Home.
+provenance:
+  discovered_via: web-search
+  added_by: col-culture-libraries
+  added_date: '2026-12-28'
+notes: Parks Canada announced planned retirement of the legacy web platform in spring 2026; see independent archival mirrors such as Heritage Guide.

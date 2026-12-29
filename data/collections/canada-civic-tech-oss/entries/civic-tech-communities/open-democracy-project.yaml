@@ -1,0 +1,32 @@
+id: "open-democracy-project"
+name: "Open Democracy Project & DemocracyXChange"
+category: "civic-tech-communities"
+entry_type:
+  - "civic-tool"
+  - "platform"
+url: "https://www.opendemocracy.ca/"
+related_urls:
+  - label: "DemocracyXChange"
+    url: "https://www.democracyxchange.org/"
+summary: "Canadian civic-engagement initiative housing DemocracyXChange and public-interest democratic innovation programs. The legacy DemocracyKit domain now redirects to DemocracyXChange."
+creators:
+  - "Open Democracy Project"
+coverage:
+  scope: "canada-wide"
+access: "free-open"
+status: "active"
+tags:
+  - "democracy"
+  - "civic-engagement"
+  - "summit"
+  - "canada"
+last_verified: "2026-12-28"
+verification:
+  method: "fetched-page"
+  confidence: "high"
+  notes: "Verified HTTP 200 on opendemocracy.ca and democracyxchange.org; confirmed democracykit.org redirects to democracyxchange.org."
+provenance:
+  discovered_via: "web-search"
+  added_by: "col-civic-open-source"
+  added_date: "2026-12-28"
+notes: "Legacy domain democracykit.org issues a redirect to https://www.democracyxchange.org/."

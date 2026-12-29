@@ -22,14 +22,14 @@ class TestValidateAndCatalog(unittest.TestCase):
     def test_validate_all_clean(self) -> None:
         errors, _warnings, stats = validate_all(REPO_ROOT)
         self.assertEqual(errors, [], f"Unexpected validation errors: {errors[:5]}")
-        self.assertGreaterEqual(stats["collections"], 19)
-        self.assertGreaterEqual(stats["categories"], 120)
-        self.assertGreaterEqual(stats["entries"], 540)
+        self.assertGreaterEqual(stats["collections"], 27)
+        self.assertGreaterEqual(stats["categories"], 156)
+        self.assertGreaterEqual(stats["entries"], 1100)
 
-    def test_all_9_dimensions_covered(self) -> None:
+    def test_dimensions_schema_and_coverage(self) -> None:
         dims_cfg = json.loads((REPO_ROOT / "config" / "dimensions.json").read_text(encoding="utf-8"))
         expected_dims = [d["id"] for d in dims_cfg["dimensions"]]
-        self.assertEqual(len(expected_dims), 9)
+        self.assertEqual(len(expected_dims), 12)
 
         collections = load_collections(REPO_ROOT)
         entries_by_dim: dict[str, int] = {dim: 0 for dim in expected_dims}
@@ -40,8 +40,8 @@ class TestValidateAndCatalog(unittest.TestCase):
                 if dim:
                     entries_by_dim[dim] = entries_by_dim.get(dim, 0) + 1
 
-        for dim in expected_dims:
-            self.assertGreaterEqual(entries_by_dim[dim], 1, f"Dimension {dim} has no entries")
+        active_dims = [dim for dim in expected_dims if entries_by_dim[dim] >= 1]
+        self.assertEqual(len(active_dims), 12, f"Expected 12 active dimensions, got {len(active_dims)}: {active_dims}")
 
     def test_all_14_jurisdictions_covered(self) -> None:
         jurs_cfg = json.loads((REPO_ROOT / "config" / "jurisdictions.json").read_text(encoding="utf-8"))
@@ -62,13 +62,13 @@ class TestValidateAndCatalog(unittest.TestCase):
 
         for code in expected_codes:
             self.assertGreaterEqual(len(cols_by_jur[code]), 1, f"Jurisdiction {code} missing collection")
-            self.assertGreaterEqual(entries_by_jur[code], 10, f"Jurisdiction {code} has < 10 entries: {entries_by_jur[code]}")
+            self.assertGreaterEqual(entries_by_jur[code], 16, f"Jurisdiction {code} has < 16 entries: {entries_by_jur[code]}")
 
     def test_catalog_render_matches_committed_file_with_unique_anchors(self) -> None:
         collections = load_collections(REPO_ROOT)
         stats = compute_stats(collections)
-        self.assertGreaterEqual(stats["collections"], 19)
-        self.assertGreaterEqual(stats["entries"], 540)
+        self.assertGreaterEqual(stats["collections"], 27)
+        self.assertGreaterEqual(stats["entries"], 1100)
         expected = render_catalog(collections)
         anchors = re.findall(r'<a id="([^"]+)"></a>', expected)
         self.assertEqual(len(anchors), len(set(anchors)), "Duplicate anchors found in rendered catalog")

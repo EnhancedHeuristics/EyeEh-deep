@@ -1,0 +1,35 @@
+id: western-open-repository
+name: Western University Open Repository
+category: institutional-repositories
+jurisdiction: 'ON'
+city: London
+entry_type:
+  - archive
+  - platform
+  - research-paper
+url: https://uwo.scholaris.ca/
+summary: Western University open-access institutional repository hosted on Scholaris replacing legacy Scholarship@Western for theses, dissertations, and open-access publications.
+creators:
+  - Western Libraries
+coverage:
+  scope: university-repository
+access: free-open
+status: active
+tech_stack:
+  - DSpace
+  - Scholaris
+tags:
+  - repository
+  - open-access
+  - western
+  - ontario
+  - theses
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+  notes: Verified HTTP 200 via direct urllib GET check. Legacy ir.lib.uwo.ca migrated to this Scholaris instance.
+provenance:
+  discovered_via: web-search
+  added_by: col-education-oer
+  added_date: '2026-12-28'

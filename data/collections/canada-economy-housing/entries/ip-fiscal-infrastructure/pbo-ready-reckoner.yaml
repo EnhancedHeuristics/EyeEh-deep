@@ -1,0 +1,31 @@
+id: "pbo-ready-reckoner"
+name: "PBO Ready Reckoner"
+category: "ip-fiscal-infrastructure"
+jurisdiction: "CA"
+entry_type:
+  - "simulation"
+  - "civic-tool"
+url: "https://www.pbo-dpb.ca/en/research--recherches/tools--outils/ready-reckoner--simulateur-budgetaire/index"
+summary: "Interactive fiscal simulation tool published by the Office of the Parliamentary Budget Officer allowing users to estimate federal revenue impacts from adjusting personal income tax brackets, credits, and GST parameters."
+creators:
+  - "Office of the Parliamentary Budget Officer"
+coverage:
+  scope: "canada-wide"
+access: "free-open"
+status: "active"
+formats:
+  - "HTML"
+tags:
+  - "fiscal"
+  - "pbo"
+  - "taxes"
+  - "budget"
+  - "simulator"
+last_verified: "2026-12-28"
+verification:
+  method: "fetched-page"
+  confidence: "high"
+provenance:
+  discovered_via: "open-data-portal"
+  added_by: "col-economy-housing"
+  added_date: "2026-12-28"

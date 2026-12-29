@@ -8,8 +8,9 @@
     "description_en": "Official Canadian federal, provincial, territorial, and municipal open-data portals, APIs, economic indicators, parliamentary bills, consolidated laws, recalls, and immigration datasets.",
     "description_fr": "Portails officiels canadiens de données ouvertes fédéraux, provinciaux, territoriaux et municipaux, API, indicateurs économiques, projets de loi, lois codifiées, rappels et données d'immigration."
   },
-  "count": 18,
+  "count": 61,
   "collections": [
+    "canada-economy-housing",
     "canada-govdata-portals"
   ],
   "jurisdictions": [
@@ -21,6 +22,280 @@
     "ON"
   ],
   "entries": [
+    {
+      "id": "aafc-annual-crop-inventory",
+      "name": "AAFC Annual Crop Inventory",
+      "category": "energy-natural-resources",
+      "jurisdiction": "CA",
+      "entry_type": [
+        "dataset",
+        "open-data-portal"
+      ],
+      "url": "https://open.canada.ca/data/en/dataset/ba2645d5-4458-414d-b196-6303ac06c1c9",
+      "summary": "Satellite-derived national agricultural land-cover dataset published by Agriculture and Agri-Food Canada on the Open Government Portal, classifying annual crop types across Canada's agricultural extent.",
+      "creators": [
+        "Agriculture and Agri-Food Canada"
+      ],
+      "coverage": {
+        "scope": "canada-wide"
+      },
+      "access": "free-open",
+      "status": "active",
+      "license": "Open Government Licence - Canada",
+      "formats": [
+        "GeoTIFF",
+        "HTML"
+      ],
+      "tags": [
+        "agriculture",
+        "aafc",
+        "crops",
+        "geospatial",
+        "open-data"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "col-economy-housing",
+        "added_date": "2026-12-28"
+      },
+      "collection": "canada-economy-housing",
+      "collection_name": "Canadian Economy, Housing, Energy & Trade Open Data",
+      "city": "",
+      "category_name": "Energy, Natural Resources & Agriculture",
+      "dimension": "government-open-data"
+    },
+    {
+      "id": "alberta-economic-dashboard",
+      "name": "Alberta Economic Dashboard",
+      "category": "macroeconomics-finance",
+      "jurisdiction": "AB",
+      "entry_type": [
+        "web-app",
+        "open-data-portal"
+      ],
+      "url": "https://economicdashboard.alberta.ca/",
+      "summary": "Interactive Government of Alberta dashboard tracking provincial economic indicators including GDP, employment, housing starts, oil and gas prices, retail sales, migration, and international exports.",
+      "creators": [
+        "Government of Alberta"
+      ],
+      "coverage": {
+        "scope": "provincial-territorial"
+      },
+      "access": "free-open",
+      "status": "active",
+      "formats": [
+        "HTML",
+        "CSV"
+      ],
+      "tags": [
+        "alberta",
+        "economy",
+        "dashboard",
+        "energy",
+        "housing"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "col-economy-housing",
+        "added_date": "2026-12-28"
+      },
+      "collection": "canada-economy-housing",
+      "collection_name": "Canadian Economy, Housing, Energy & Trade Open Data",
+      "city": "",
+      "category_name": "Macroeconomics, Banking & Securities",
+      "dimension": "government-open-data"
+    },
+    {
+      "id": "boc-monetary-policy-report",
+      "name": "Bank of Canada Monetary Policy Report",
+      "category": "macroeconomics-finance",
+      "jurisdiction": "CA",
+      "entry_type": [
+        "document",
+        "archive"
+      ],
+      "url": "https://www.bankofcanada.ca/publications/mpr/",
+      "summary": "Flagship quarterly publication presenting the Bank of Canada Governing Council's economic outlook, inflation projections, output gap assessments, and risk analysis supporting policy rate decisions.",
+      "creators": [
+        "Bank of Canada"
+      ],
+      "coverage": {
+        "scope": "canada-wide"
+      },
+      "access": "free-open",
+      "status": "active",
+      "formats": [
+        "HTML",
+        "PDF"
+      ],
+      "tags": [
+        "bank-of-canada",
+        "monetary-policy",
+        "inflation",
+        "outlook"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "col-economy-housing",
+        "added_date": "2026-12-28"
+      },
+      "collection": "canada-economy-housing",
+      "collection_name": "Canadian Economy, Housing, Energy & Trade Open Data",
+      "city": "",
+      "category_name": "Macroeconomics, Banking & Securities",
+      "dimension": "government-open-data"
+    },
+    {
+      "id": "boc-economic-indicators",
+      "name": "Bank of Canada Rates and Economic Indicators",
+      "category": "macroeconomics-finance",
+      "jurisdiction": "CA",
+      "entry_type": [
+        "dataset",
+        "platform"
+      ],
+      "url": "https://www.bankofcanada.ca/rates/indicators/",
+      "summary": "Central statistics hub aggregating Bank of Canada policy rates, core inflation gauges, capacity pressures, financial conditions, and links to key domestic macroeconomic indicator series.",
+      "creators": [
+        "Bank of Canada"
+      ],
+      "coverage": {
+        "scope": "canada-wide"
+      },
+      "access": "free-open",
+      "status": "active",
+      "formats": [
+        "HTML",
+        "CSV",
+        "JSON"
+      ],
+      "tags": [
+        "bank-of-canada",
+        "interest-rates",
+        "inflation",
+        "indicators"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "col-economy-housing",
+        "added_date": "2026-12-28"
+      },
+      "collection": "canada-economy-housing",
+      "collection_name": "Canadian Economy, Housing, Energy & Trade Open Data",
+      "city": "",
+      "category_name": "Macroeconomics, Banking & Securities",
+      "dimension": "government-open-data"
+    },
+    {
+      "id": "boc-staff-analytical-notes",
+      "name": "Bank of Canada Staff Analytical Notes",
+      "category": "macroeconomics-finance",
+      "jurisdiction": "CA",
+      "entry_type": [
+        "research-paper",
+        "archive"
+      ],
+      "url": "https://www.bankofcanada.ca/research/staff-analytical-notes/",
+      "summary": "Short policy-focused analytical briefs published by Bank of Canada staff examining timely developments in Canadian inflation, labour markets, household debt, payments, and global financial conditions.",
+      "creators": [
+        "Bank of Canada"
+      ],
+      "coverage": {
+        "scope": "canada-wide"
+      },
+      "access": "free-open",
+      "status": "active",
+      "formats": [
+        "HTML",
+        "PDF"
+      ],
+      "tags": [
+        "bank-of-canada",
+        "policy-analysis",
+        "macroeconomics",
+        "research"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "col-economy-housing",
+        "added_date": "2026-12-28"
+      },
+      "collection": "canada-economy-housing",
+      "collection_name": "Canadian Economy, Housing, Energy & Trade Open Data",
+      "city": "",
+      "category_name": "Macroeconomics, Banking & Securities",
+      "dimension": "government-open-data"
+    },
+    {
+      "id": "boc-staff-working-papers",
+      "name": "Bank of Canada Staff Working Papers",
+      "category": "macroeconomics-finance",
+      "jurisdiction": "CA",
+      "entry_type": [
+        "research-paper",
+        "archive"
+      ],
+      "url": "https://www.bankofcanada.ca/research/working-papers/",
+      "summary": "Open-access research series from Bank of Canada staff presenting work-in-progress empirical and theoretical studies on monetary policy, inflation, financial stability, housing, and macroeconomics.",
+      "creators": [
+        "Bank of Canada"
+      ],
+      "coverage": {
+        "scope": "canada-wide"
+      },
+      "access": "free-open",
+      "status": "active",
+      "formats": [
+        "HTML",
+        "PDF"
+      ],
+      "tags": [
+        "bank-of-canada",
+        "macroeconomics",
+        "research",
+        "monetary-policy"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "col-economy-housing",
+        "added_date": "2026-12-28"
+      },
+      "collection": "canada-economy-housing",
+      "collection_name": "Canadian Economy, Housing, Energy & Trade Open Data",
+      "city": "",
+      "category_name": "Macroeconomics, Banking & Securities",
+      "dimension": "government-open-data"
+    },
     {
       "id": "govdata-portal-ca-bankofcanada",
       "name": "Bank of Canada Valet & RPAA APIs",
@@ -125,6 +400,758 @@
       "collection_name": "Canadian Open Government Data Portals & Flagship Datasets",
       "city": "",
       "category_name": "Provincial & Territorial Open-Data Portals",
+      "dimension": "government-open-data"
+    },
+    {
+      "id": "bc-stats-economy",
+      "name": "BC Stats Economic Statistics",
+      "category": "macroeconomics-finance",
+      "jurisdiction": "BC",
+      "entry_type": [
+        "open-data-portal",
+        "dataset"
+      ],
+      "url": "https://www2.gov.bc.ca/gov/content/data/statistics/economy",
+      "summary": "Provincial statistical hub maintained by BC Stats providing official data, releases, and analytical summaries covering British Columbia GDP, business activity, inflation, labour markets, and trade.",
+      "creators": [
+        "BC Stats",
+        "Government of British Columbia"
+      ],
+      "coverage": {
+        "scope": "provincial-territorial"
+      },
+      "access": "free-open",
+      "status": "active",
+      "license": "Open Government Licence - British Columbia",
+      "formats": [
+        "HTML",
+        "CSV",
+        "XLSX"
+      ],
+      "tags": [
+        "bc",
+        "bc-stats",
+        "economy",
+        "provincial",
+        "trade"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "col-economy-housing",
+        "added_date": "2026-12-28"
+      },
+      "collection": "canada-economy-housing",
+      "collection_name": "Canadian Economy, Housing, Energy & Trade Open Data",
+      "city": "",
+      "category_name": "Macroeconomics, Banking & Securities",
+      "dimension": "government-open-data"
+    },
+    {
+      "id": "cer-data-analysis",
+      "name": "Canada Energy Regulator Data and Analysis Portal",
+      "category": "energy-natural-resources",
+      "jurisdiction": "CA",
+      "entry_type": [
+        "open-data-portal",
+        "platform"
+      ],
+      "url": "https://www.cer-rec.gc.ca/en/data-analysis/index.html",
+      "summary": "Official Canada Energy Regulator portal providing market snapshots, crude oil and natural gas pricing, electricity reports, pipeline throughput dashboards, and links to underlying open energy datasets.",
+      "creators": [
+        "Canada Energy Regulator"
+      ],
+      "coverage": {
+        "scope": "canada-wide"
+      },
+      "access": "free-open",
+      "status": "active",
+      "license": "Open Government Licence - Canada",
+      "formats": [
+        "HTML",
+        "CSV",
+        "XLSX"
+      ],
+      "tags": [
+        "energy",
+        "cer",
+        "oil-gas",
+        "electricity",
+        "open-data"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "col-economy-housing",
+        "added_date": "2026-12-28"
+      },
+      "collection": "canada-economy-housing",
+      "collection_name": "Canadian Economy, Housing, Energy & Trade Open Data",
+      "city": "",
+      "category_name": "Energy, Natural Resources & Agriculture",
+      "dimension": "government-open-data"
+    },
+    {
+      "id": "canada-tariff-finder",
+      "name": "Canada Tariff Finder",
+      "category": "labour-trade-procurement",
+      "jurisdiction": "CA",
+      "entry_type": [
+        "web-app",
+        "civic-tool"
+      ],
+      "url": "https://www.tariffinder.ca/en/",
+      "summary": "Free interactive customs and duty lookup tool supported by EDC, BDC, and the Canadian Trade Commissioner Service for checking tariff rates on Canadian exports and imports under free trade agreements.",
+      "creators": [
+        "Export Development Canada",
+        "Business Development Bank of Canada",
+        "Canadian Trade Commissioner Service"
+      ],
+      "coverage": {
+        "scope": "canada-wide"
+      },
+      "access": "free-open",
+      "status": "active",
+      "formats": [
+        "HTML"
+      ],
+      "tags": [
+        "trade",
+        "tariffs",
+        "customs",
+        "exports",
+        "fta"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "col-economy-housing",
+        "added_date": "2026-12-28"
+      },
+      "collection": "canada-economy-housing",
+      "collection_name": "Canadian Economy, Housing, Energy & Trade Open Data",
+      "city": "",
+      "category_name": "Labour Market, Trade & Public Procurement",
+      "dimension": "government-open-data"
+    },
+    {
+      "id": "canadabuys-contract-history",
+      "name": "CanadaBuys Contract History Archive",
+      "category": "labour-trade-procurement",
+      "jurisdiction": "CA",
+      "entry_type": [
+        "archive",
+        "dataset"
+      ],
+      "url": "https://open.canada.ca/data/en/dataset/53753f06-8b28-42d7-89f7-04cd014323b0",
+      "summary": "Archived open dataset on the Open Government Portal preserving historical federal contract awards issued by Public Services and Procurement Canada prior to the transition to current CanadaBuys reporting streams.",
+      "creators": [
+        "Public Services and Procurement Canada"
+      ],
+      "coverage": {
+        "scope": "canada-wide"
+      },
+      "access": "free-open",
+      "status": "archived",
+      "license": "Open Government Licence - Canada",
+      "formats": [
+        "CSV",
+        "XML",
+        "HTML"
+      ],
+      "tags": [
+        "procurement",
+        "contracts",
+        "archive",
+        "canadabuys",
+        "federal"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "Verified HTTP 200; Open Government Portal labels this record as archived."
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "col-economy-housing",
+        "added_date": "2026-12-28"
+      },
+      "collection": "canada-economy-housing",
+      "collection_name": "Canadian Economy, Housing, Energy & Trade Open Data",
+      "city": "",
+      "category_name": "Labour Market, Trade & Public Procurement",
+      "dimension": "government-open-data"
+    },
+    {
+      "id": "canadabuys-tender-notices",
+      "name": "CanadaBuys Tender Notices Open Dataset",
+      "category": "labour-trade-procurement",
+      "jurisdiction": "CA",
+      "entry_type": [
+        "dataset",
+        "open-data-portal"
+      ],
+      "url": "https://open.canada.ca/data/en/dataset/6abd20d4-7a1c-4b38-baa2-9525d0bb2fd2",
+      "summary": "Structured open dataset on the Open Government Portal publishing federal CanadaBuys tender notices for goods, services, and construction alongside daily open tenders, historical fiscal-year files, and an XML data dictionary.",
+      "creators": [
+        "Public Services and Procurement Canada"
+      ],
+      "coverage": {
+        "scope": "canada-wide"
+      },
+      "access": "free-open",
+      "status": "active",
+      "license": "Open Government Licence - Canada",
+      "formats": [
+        "CSV",
+        "XML",
+        "HTML"
+      ],
+      "tags": [
+        "procurement",
+        "canadabuys",
+        "tenders",
+        "open-data",
+        "federal"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "col-economy-housing",
+        "added_date": "2026-12-28"
+      },
+      "collection": "canada-economy-housing",
+      "collection_name": "Canadian Economy, Housing, Energy & Trade Open Data",
+      "city": "",
+      "category_name": "Labour Market, Trade & Public Procurement",
+      "dimension": "government-open-data"
+    },
+    {
+      "id": "nrcan-energy-info-centre",
+      "name": "Canadian Centre for Energy Information",
+      "category": "energy-natural-resources",
+      "jurisdiction": "CA",
+      "entry_type": [
+        "open-data-portal",
+        "platform"
+      ],
+      "url": "https://energy-information.canada.ca/en",
+      "summary": "Joint Natural Resources Canada and Statistics Canada portal consolidating authoritative national energy datasets, interactive visualizations, fuel maps, and energy market indicators in one hub.",
+      "creators": [
+        "Natural Resources Canada",
+        "Statistics Canada"
+      ],
+      "coverage": {
+        "scope": "canada-wide"
+      },
+      "access": "free-open",
+      "status": "active",
+      "license": "Open Government Licence - Canada",
+      "formats": [
+        "HTML",
+        "CSV"
+      ],
+      "tags": [
+        "energy",
+        "nrcan",
+        "statcan",
+        "open-data",
+        "portal"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "col-economy-housing",
+        "added_date": "2026-12-28"
+      },
+      "collection": "canada-economy-housing",
+      "collection_name": "Canadian Economy, Housing, Energy & Trade Open Data",
+      "city": "",
+      "category_name": "Energy, Natural Resources & Agriculture",
+      "dimension": "government-open-data"
+    },
+    {
+      "id": "statcan-chsp",
+      "name": "Canadian Housing Statistics Program (CHSP) Documentation",
+      "category": "housing-real-estate",
+      "jurisdiction": "CA",
+      "entry_type": [
+        "document",
+        "dataset"
+      ],
+      "url": "https://www23.statcan.gc.ca/imdb/p2SV.pl?Function=getSurvey&SDDS=5257",
+      "summary": "Official Statistics Canada Integrated Metadatabase record for the Canadian Housing Statistics Program (SDDS 5257), documenting definitions, administrative data sources, and methodology for residential property and owner statistics.",
+      "creators": [
+        "Statistics Canada"
+      ],
+      "coverage": {
+        "scope": "canada-wide"
+      },
+      "access": "free-open",
+      "status": "active",
+      "license": "Statistics Canada Open Licence",
+      "formats": [
+        "HTML"
+      ],
+      "tags": [
+        "housing",
+        "chsp",
+        "statcan",
+        "metadata",
+        "property"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "col-economy-housing",
+        "added_date": "2026-12-28"
+      },
+      "collection": "canada-economy-housing",
+      "collection_name": "Canadian Economy, Housing, Energy & Trade Open Data",
+      "city": "",
+      "category_name": "Housing, Mortgages & Infrastructure Projects",
+      "dimension": "government-open-data"
+    },
+    {
+      "id": "statcan-canadian-housing-survey",
+      "name": "Canadian Housing Survey (CHS) Documentation",
+      "category": "housing-real-estate",
+      "jurisdiction": "CA",
+      "entry_type": [
+        "document",
+        "dataset"
+      ],
+      "url": "https://www23.statcan.gc.ca/imdb/p2SV.pl?Function=getSurvey&SDDS=5269",
+      "summary": "Official Statistics Canada Integrated Metadatabase entry for the Canadian Housing Survey (SDDS 5269), detailing survey scope and methodology covering core housing need, dwelling conditions, and neighbourhood satisfaction.",
+      "creators": [
+        "Statistics Canada"
+      ],
+      "coverage": {
+        "scope": "canada-wide"
+      },
+      "access": "free-open",
+      "status": "active",
+      "license": "Statistics Canada Open Licence",
+      "formats": [
+        "HTML"
+      ],
+      "tags": [
+        "housing",
+        "chs",
+        "statcan",
+        "metadata",
+        "surveys"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "col-economy-housing",
+        "added_date": "2026-12-28"
+      },
+      "collection": "canada-economy-housing",
+      "collection_name": "Canadian Economy, Housing, Energy & Trade Open Data",
+      "city": "",
+      "category_name": "Housing, Mortgages & Infrastructure Projects",
+      "dimension": "government-open-data"
+    },
+    {
+      "id": "cipo-trademarks-database",
+      "name": "Canadian Trademarks Database",
+      "category": "ip-fiscal-infrastructure",
+      "jurisdiction": "CA",
+      "entry_type": [
+        "registry",
+        "web-app"
+      ],
+      "url": "https://ised-isde.canada.ca/cipo/trademark-search/srch",
+      "summary": "Official public search database maintained by the Canadian Intellectual Property Office covering active and inactive Canadian trademark applications, registrations, statuses, and Nice classifications.",
+      "creators": [
+        "Canadian Intellectual Property Office"
+      ],
+      "coverage": {
+        "scope": "canada-wide"
+      },
+      "access": "free-open",
+      "status": "active",
+      "formats": [
+        "HTML"
+      ],
+      "tags": [
+        "trademarks",
+        "cipo",
+        "intellectual-property",
+        "registry",
+        "ised"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "col-economy-housing",
+        "added_date": "2026-12-28"
+      },
+      "collection": "canada-economy-housing",
+      "collection_name": "Canadian Economy, Housing, Energy & Trade Open Data",
+      "city": "",
+      "category_name": "Intellectual Property & Fiscal Oversight",
+      "dimension": "government-open-data"
+    },
+    {
+      "id": "statcan-census-agriculture",
+      "name": "Census of Agriculture",
+      "category": "energy-natural-resources",
+      "jurisdiction": "CA",
+      "entry_type": [
+        "open-data-portal",
+        "dataset"
+      ],
+      "url": "https://www.statcan.gc.ca/en/census-agriculture",
+      "summary": "Official Statistics Canada hub for the quinquennial Census of Agriculture covering Canadian farm counts, land use, field crops, livestock, farm operating characteristics, and technology adoption.",
+      "creators": [
+        "Statistics Canada"
+      ],
+      "coverage": {
+        "scope": "canada-wide"
+      },
+      "access": "free-open",
+      "status": "active",
+      "license": "Statistics Canada Open Licence",
+      "formats": [
+        "HTML",
+        "CSV"
+      ],
+      "tags": [
+        "agriculture",
+        "census",
+        "statcan",
+        "farms",
+        "crops"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "col-economy-housing",
+        "added_date": "2026-12-28"
+      },
+      "collection": "canada-economy-housing",
+      "collection_name": "Canadian Economy, Housing, Energy & Trade Open Data",
+      "city": "",
+      "category_name": "Energy, Natural Resources & Agriculture",
+      "dimension": "government-open-data"
+    },
+    {
+      "id": "statcan-census-profile-2021",
+      "name": "Census Profile, 2021 Census of Population",
+      "category": "macroeconomics-finance",
+      "jurisdiction": "CA",
+      "entry_type": [
+        "dataset",
+        "platform"
+      ],
+      "url": "https://www12.statcan.gc.ca/census-recensement/2021/dp-pd/prof/index.cfm?Lang=E",
+      "summary": "Statistics Canada web product (Catalogue 98-316-X) providing community-level demographic, housing, income, education, labour, and language profiles from Canada down to census tracts and dissemination areas.",
+      "creators": [
+        "Statistics Canada"
+      ],
+      "coverage": {
+        "scope": "canada-wide"
+      },
+      "access": "free-open",
+      "status": "active",
+      "license": "Statistics Canada Open Licence",
+      "formats": [
+        "HTML",
+        "CSV"
+      ],
+      "tags": [
+        "census",
+        "statcan",
+        "demographics",
+        "housing",
+        "income"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "search-snippet",
+        "confidence": "medium",
+        "notes": "Direct HTTP request returned 403 WAF; verified via search snippets and official catalogue references."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "col-economy-housing",
+        "added_date": "2026-12-28"
+      },
+      "collection": "canada-economy-housing",
+      "collection_name": "Canadian Economy, Housing, Energy & Trade Open Data",
+      "city": "",
+      "category_name": "Macroeconomics, Banking & Securities",
+      "dimension": "government-open-data"
+    },
+    {
+      "id": "cer-energy-futures",
+      "name": "CER Canada's Energy Future",
+      "category": "energy-natural-resources",
+      "jurisdiction": "CA",
+      "entry_type": [
+        "dataset",
+        "document",
+        "web-app"
+      ],
+      "url": "https://www.cer-rec.gc.ca/en/data-analysis/canada-energy-future/index.html",
+      "summary": "Long-term energy supply, demand, and emissions projection series published by the Canada Energy Regulator exploring baseline and net-zero scenarios across Canadian provinces and territories to 2050.",
+      "creators": [
+        "Canada Energy Regulator"
+      ],
+      "coverage": {
+        "scope": "canada-wide"
+      },
+      "access": "free-open",
+      "status": "active",
+      "license": "Open Government Licence - Canada",
+      "formats": [
+        "HTML",
+        "CSV",
+        "PDF"
+      ],
+      "tags": [
+        "energy",
+        "cer",
+        "forecast",
+        "net-zero",
+        "scenarios"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "col-economy-housing",
+        "added_date": "2026-12-28"
+      },
+      "collection": "canada-economy-housing",
+      "collection_name": "Canadian Economy, Housing, Energy & Trade Open Data",
+      "city": "",
+      "category_name": "Energy, Natural Resources & Agriculture",
+      "dimension": "government-open-data"
+    },
+    {
+      "id": "cer-pipeline-profiles",
+      "name": "CER Pipeline Profiles",
+      "category": "energy-natural-resources",
+      "jurisdiction": "CA",
+      "entry_type": [
+        "web-app",
+        "infrastructure-directory"
+      ],
+      "url": "https://apps.cer-rec.gc.ca/PPS/en/pipeline-profiles",
+      "summary": "Interactive application from the Canada Energy Regulator displaying operational, toll, financial, and throughput profiles for federally regulated oil and natural gas pipeline systems across Canada.",
+      "creators": [
+        "Canada Energy Regulator"
+      ],
+      "coverage": {
+        "scope": "canada-wide"
+      },
+      "access": "free-open",
+      "status": "active",
+      "license": "Open Government Licence - Canada",
+      "formats": [
+        "HTML",
+        "CSV"
+      ],
+      "tags": [
+        "pipelines",
+        "cer",
+        "energy",
+        "infrastructure",
+        "throughput"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "col-economy-housing",
+        "added_date": "2026-12-28"
+      },
+      "collection": "canada-economy-housing",
+      "collection_name": "Canadian Economy, Housing, Energy & Trade Open Data",
+      "city": "",
+      "category_name": "Energy, Natural Resources & Agriculture",
+      "dimension": "government-open-data"
+    },
+    {
+      "id": "cipo-industrial-designs",
+      "name": "CIPO Industrial Designs Portal",
+      "category": "ip-fiscal-infrastructure",
+      "jurisdiction": "CA",
+      "entry_type": [
+        "registry",
+        "platform"
+      ],
+      "url": "https://ised-isde.canada.ca/site/canadian-intellectual-property-office/en/industrial-designs",
+      "summary": "Official portal from the Canadian Intellectual Property Office documenting Canadian industrial design registrations, filing requirements, classification tools, and links to public search services.",
+      "creators": [
+        "Canadian Intellectual Property Office"
+      ],
+      "coverage": {
+        "scope": "canada-wide"
+      },
+      "access": "free-open",
+      "status": "active",
+      "formats": [
+        "HTML"
+      ],
+      "tags": [
+        "industrial-designs",
+        "cipo",
+        "intellectual-property",
+        "ised"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "col-economy-housing",
+        "added_date": "2026-12-28"
+      },
+      "collection": "canada-economy-housing",
+      "collection_name": "Canadian Economy, Housing, Energy & Trade Open Data",
+      "city": "",
+      "category_name": "Intellectual Property & Fiscal Oversight",
+      "dimension": "government-open-data"
+    },
+    {
+      "id": "cipo-patents-portal",
+      "name": "CIPO Patents Portal",
+      "category": "ip-fiscal-infrastructure",
+      "jurisdiction": "CA",
+      "entry_type": [
+        "registry",
+        "platform"
+      ],
+      "url": "https://ised-isde.canada.ca/site/canadian-intellectual-property-office/en/patents",
+      "summary": "Official Canadian Intellectual Property Office portal providing access to Canadian patent resources, application guidance, examination information, and links to public patent search records.",
+      "creators": [
+        "Canadian Intellectual Property Office"
+      ],
+      "coverage": {
+        "scope": "canada-wide"
+      },
+      "access": "free-open",
+      "status": "active",
+      "formats": [
+        "HTML"
+      ],
+      "tags": [
+        "patents",
+        "cipo",
+        "intellectual-property",
+        "ised",
+        "canada"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "Verified HTTP 200 on ISED portal; legacy ic.gc.ca CPD endpoint returned HTTP 429 during probing."
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "col-economy-housing",
+        "added_date": "2026-12-28"
+      },
+      "collection": "canada-economy-housing",
+      "collection_name": "Canadian Economy, Housing, Energy & Trade Open Data",
+      "city": "",
+      "category_name": "Intellectual Property & Fiscal Oversight",
+      "dimension": "government-open-data"
+    },
+    {
+      "id": "cipo-ip-databases",
+      "name": "CIPO Search Intellectual Property Databases",
+      "category": "ip-fiscal-infrastructure",
+      "jurisdiction": "CA",
+      "entry_type": [
+        "registry",
+        "platform"
+      ],
+      "url": "https://ised-isde.canada.ca/site/canadian-intellectual-property-office/en/search-intellectual-property-databases",
+      "summary": "Central gateway from the Canadian Intellectual Property Office linking to official public search tools for Canadian patents, trademarks, industrial designs, copyright, and geographical indications.",
+      "creators": [
+        "Canadian Intellectual Property Office"
+      ],
+      "coverage": {
+        "scope": "canada-wide"
+      },
+      "access": "free-open",
+      "status": "active",
+      "formats": [
+        "HTML"
+      ],
+      "tags": [
+        "intellectual-property",
+        "cipo",
+        "patents",
+        "trademarks",
+        "ised"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "col-economy-housing",
+        "added_date": "2026-12-28"
+      },
+      "collection": "canada-economy-housing",
+      "collection_name": "Canadian Economy, Housing, Energy & Trade Open Data",
+      "city": "",
+      "category_name": "Intellectual Property & Fiscal Oversight",
       "dimension": "government-open-data"
     },
     {
@@ -287,6 +1314,155 @@
       "dimension": "government-open-data"
     },
     {
+      "id": "cmhc-hmip",
+      "name": "CMHC Housing Market Information Portal",
+      "category": "housing-real-estate",
+      "jurisdiction": "CA",
+      "entry_type": [
+        "web-app",
+        "open-data-portal",
+        "dataset"
+      ],
+      "url": "https://www03.cmhc-schl.gc.ca/hmip-pimh/en",
+      "related_urls": [
+        {
+          "label": "HMIP Direct Portal",
+          "url": "https://www03.cmhc-schl.gc.ca/hmip-pimh/portal"
+        }
+      ],
+      "summary": "Interactive portal from Canada Mortgage and Housing Corporation offering customizable charts, maps, and downloadable tables for housing starts, completions, absorptions, and primary rental market metrics across Canada.",
+      "creators": [
+        "Canada Mortgage and Housing Corporation"
+      ],
+      "coverage": {
+        "scope": "canada-wide"
+      },
+      "access": "free-open",
+      "status": "active",
+      "formats": [
+        "CSV",
+        "XLSX",
+        "HTML"
+      ],
+      "tags": [
+        "housing",
+        "cmhc",
+        "rental-market",
+        "housing-starts",
+        "canada"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "Verified HTTP 200 via curl; client-rendered portal interface."
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "col-economy-housing",
+        "added_date": "2026-12-28"
+      },
+      "collection": "canada-economy-housing",
+      "collection_name": "Canadian Economy, Housing, Energy & Trade Open Data",
+      "city": "",
+      "category_name": "Housing, Mortgages & Infrastructure Projects",
+      "dimension": "government-open-data"
+    },
+    {
+      "id": "cmhc-housing-data-hub",
+      "name": "CMHC Housing Markets, Data and Research Hub",
+      "category": "housing-real-estate",
+      "jurisdiction": "CA",
+      "entry_type": [
+        "open-data-portal",
+        "platform"
+      ],
+      "url": "https://www.cmhc-schl.gc.ca/professionals/housing-markets-data-and-research",
+      "summary": "Central directory maintained by CMHC providing housing market analysis, statistical tables, residential mortgage market dashboards, and research publications covering national, provincial, and CMA geographies.",
+      "creators": [
+        "Canada Mortgage and Housing Corporation"
+      ],
+      "coverage": {
+        "scope": "canada-wide"
+      },
+      "access": "free-open",
+      "status": "active",
+      "formats": [
+        "HTML",
+        "XLSX",
+        "PDF"
+      ],
+      "tags": [
+        "housing",
+        "cmhc",
+        "mortgages",
+        "market-research",
+        "canada"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "col-economy-housing",
+        "added_date": "2026-12-28"
+      },
+      "collection": "canada-economy-housing",
+      "collection_name": "Canadian Economy, Housing, Energy & Trade Open Data",
+      "city": "",
+      "category_name": "Housing, Mortgages & Infrastructure Projects",
+      "dimension": "government-open-data"
+    },
+    {
+      "id": "nrcan-neud-database",
+      "name": "Comprehensive Energy Use Database (NEUD)",
+      "category": "energy-natural-resources",
+      "jurisdiction": "CA",
+      "entry_type": [
+        "dataset",
+        "platform"
+      ],
+      "url": "https://oee.nrcan.gc.ca/corporate/statistics/neud/dpa/menus/trends/comprehensive_tables/list.cfm",
+      "summary": "Sectoral energy-use database maintained by Natural Resources Canada's Office of Energy Efficiency tracking secondary energy consumption, activity indices, and GHG emissions across residential, commercial, industrial, transport, and agriculture sectors.",
+      "creators": [
+        "Natural Resources Canada"
+      ],
+      "coverage": {
+        "scope": "canada-wide"
+      },
+      "access": "free-open",
+      "status": "active",
+      "license": "Open Government Licence - Canada",
+      "formats": [
+        "HTML",
+        "XLSX"
+      ],
+      "tags": [
+        "energy-efficiency",
+        "nrcan",
+        "emissions",
+        "neud",
+        "statistics"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "col-economy-housing",
+        "added_date": "2026-12-28"
+      },
+      "collection": "canada-economy-housing",
+      "collection_name": "Canadian Economy, Housing, Energy & Trade Open Data",
+      "city": "",
+      "category_name": "Energy, Natural Resources & Agriculture",
+      "dimension": "government-open-data"
+    },
+    {
       "id": "eyeeh-govdata-explorer",
       "name": "EyeEh GovData — Open Canadian Government Data Mirror",
       "category": "federal-portals-apis",
@@ -346,6 +1522,191 @@
       "dimension": "government-open-data"
     },
     {
+      "id": "fcac-financial-literacy",
+      "name": "FCAC Financial Literacy Programs and Tools",
+      "category": "macroeconomics-finance",
+      "jurisdiction": "CA",
+      "entry_type": [
+        "civic-tool",
+        "platform"
+      ],
+      "url": "https://www.canada.ca/en/financial-consumer-agency/services/financial-literacy-programs.html",
+      "summary": "Official Government of Canada portal from the Financial Consumer Agency of Canada compiling public financial literacy programs, consumer calculators, budgeting guides, and educational resources.",
+      "creators": [
+        "Financial Consumer Agency of Canada"
+      ],
+      "coverage": {
+        "scope": "canada-wide"
+      },
+      "access": "free-open",
+      "status": "active",
+      "formats": [
+        "HTML"
+      ],
+      "tags": [
+        "fcac",
+        "financial-literacy",
+        "consumer-protection",
+        "tools"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "col-economy-housing",
+        "added_date": "2026-12-28"
+      },
+      "collection": "canada-economy-housing",
+      "collection_name": "Canadian Economy, Housing, Energy & Trade Open Data",
+      "city": "",
+      "category_name": "Macroeconomics, Banking & Securities",
+      "dimension": "government-open-data"
+    },
+    {
+      "id": "fcac-research-data-exchange",
+      "name": "FCAC Research and Data Exchange (RDX)",
+      "category": "macroeconomics-finance",
+      "jurisdiction": "CA",
+      "entry_type": [
+        "open-data-portal",
+        "dataset"
+      ],
+      "url": "https://fcac-research-recherche-acfc.canada.ca/en/",
+      "summary": "Open research and dataset catalogue from the Financial Consumer Agency of Canada publishing anonymized survey data, monitors, and findings on Canadian financial capability, debt, and well-being.",
+      "creators": [
+        "Financial Consumer Agency of Canada"
+      ],
+      "coverage": {
+        "scope": "canada-wide"
+      },
+      "access": "free-open",
+      "status": "active",
+      "license": "Open Government Licence - Canada",
+      "formats": [
+        "HTML",
+        "CSV",
+        "PDF"
+      ],
+      "tags": [
+        "fcac",
+        "financial-literacy",
+        "consumer-finance",
+        "open-data"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "col-economy-housing",
+        "added_date": "2026-12-28"
+      },
+      "collection": "canada-economy-housing",
+      "collection_name": "Canadian Economy, Housing, Energy & Trade Open Data",
+      "city": "",
+      "category_name": "Macroeconomics, Banking & Securities",
+      "dimension": "government-open-data"
+    },
+    {
+      "id": "ontario-fao",
+      "name": "Financial Accountability Office of Ontario (FAO)",
+      "category": "ip-fiscal-infrastructure",
+      "jurisdiction": "ON",
+      "entry_type": [
+        "archive",
+        "document"
+      ],
+      "url": "https://fao-on.org/en/",
+      "summary": "Independent legislative office providing the Legislative Assembly of Ontario with non-partisan economic and financial analysis, provincial budget reviews, ministry spending reports, and housing and infrastructure assessments.",
+      "creators": [
+        "Financial Accountability Office of Ontario"
+      ],
+      "coverage": {
+        "scope": "provincial-territorial"
+      },
+      "access": "free-open",
+      "status": "active",
+      "formats": [
+        "HTML",
+        "PDF",
+        "XLSX"
+      ],
+      "tags": [
+        "ontario",
+        "fiscal",
+        "budget",
+        "oversight",
+        "economy"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "col-economy-housing",
+        "added_date": "2026-12-28"
+      },
+      "collection": "canada-economy-housing",
+      "collection_name": "Canadian Economy, Housing, Energy & Trade Open Data",
+      "city": "",
+      "category_name": "Intellectual Property & Fiscal Oversight",
+      "dimension": "government-open-data"
+    },
+    {
+      "id": "hicc-transparency-data",
+      "name": "HICC Transparency and Proactive Disclosure Hub",
+      "category": "ip-fiscal-infrastructure",
+      "jurisdiction": "CA",
+      "entry_type": [
+        "open-data-portal",
+        "platform"
+      ],
+      "url": "https://housing-infrastructure.canada.ca/pd-dp/index-eng.html",
+      "summary": "Proactive disclosure and transparency portal from Housing, Infrastructure and Communities Canada linking to grants and contributions, contracts, departmental reporting, and open public expenditure records.",
+      "creators": [
+        "Housing, Infrastructure and Communities Canada"
+      ],
+      "coverage": {
+        "scope": "canada-wide"
+      },
+      "access": "free-open",
+      "status": "active",
+      "license": "Open Government Licence - Canada",
+      "formats": [
+        "HTML"
+      ],
+      "tags": [
+        "transparency",
+        "infrastructure",
+        "housing",
+        "disclosure",
+        "federal"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "Verified HTTP 200 via curl using system certificate store."
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "col-economy-housing",
+        "added_date": "2026-12-28"
+      },
+      "collection": "canada-economy-housing",
+      "collection_name": "Canadian Economy, Housing, Energy & Trade Open Data",
+      "city": "",
+      "category_name": "Intellectual Property & Fiscal Oversight",
+      "dimension": "government-open-data"
+    },
+    {
       "id": "govdata-portal-ca-ourcommons",
       "name": "House of Commons of Canada — Open Data & Parliamentary Records",
       "category": "legislation-parliament-open-data",
@@ -390,6 +1751,103 @@
       "collection_name": "Canadian Open Government Data Portals & Flagship Datasets",
       "city": "",
       "category_name": "Legislation, Parliament & Elections Open Data",
+      "dimension": "government-open-data"
+    },
+    {
+      "id": "hicc-project-map",
+      "name": "Housing and Infrastructure Project Map",
+      "category": "housing-real-estate",
+      "jurisdiction": "CA",
+      "entry_type": [
+        "web-app",
+        "platform"
+      ],
+      "url": "https://housing-infrastructure.canada.ca/gmap-gcarte/index-eng.html",
+      "summary": "Interactive mapping portal operated by Housing, Infrastructure and Communities Canada allowing visitors to browse and filter federally funded housing, transit, and public infrastructure projects across provinces and territories.",
+      "creators": [
+        "Housing, Infrastructure and Communities Canada"
+      ],
+      "coverage": {
+        "scope": "canada-wide"
+      },
+      "access": "free-open",
+      "status": "active",
+      "license": "Open Government Licence - Canada",
+      "formats": [
+        "HTML",
+        "GeoJSON",
+        "CSV"
+      ],
+      "tags": [
+        "infrastructure",
+        "housing",
+        "funding",
+        "map",
+        "federal"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "Verified HTTP 200 via curl using system certificate store."
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "col-economy-housing",
+        "added_date": "2026-12-28"
+      },
+      "collection": "canada-economy-housing",
+      "collection_name": "Canadian Economy, Housing, Energy & Trade Open Data",
+      "city": "",
+      "category_name": "Housing, Mortgages & Infrastructure Projects",
+      "dimension": "government-open-data"
+    },
+    {
+      "id": "hicc-infrastructure-projects-dataset",
+      "name": "Infrastructure Canada Projects Open Dataset",
+      "category": "housing-real-estate",
+      "jurisdiction": "CA",
+      "entry_type": [
+        "dataset",
+        "open-data-portal"
+      ],
+      "url": "https://open.canada.ca/data/en/dataset/beee0771-dab9-4be8-9b80-f8e8b3fdfd9d",
+      "summary": "Official Open Government Portal dataset published by Housing, Infrastructure and Communities Canada detailing approved federal infrastructure projects, program streams, recipient categories, and locations.",
+      "creators": [
+        "Housing, Infrastructure and Communities Canada"
+      ],
+      "coverage": {
+        "scope": "canada-wide"
+      },
+      "access": "free-open",
+      "status": "active",
+      "license": "Open Government Licence - Canada",
+      "formats": [
+        "CSV",
+        "JSON",
+        "HTML"
+      ],
+      "tags": [
+        "infrastructure",
+        "open-data",
+        "funding",
+        "projects",
+        "federal"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "col-economy-housing",
+        "added_date": "2026-12-28"
+      },
+      "collection": "canada-economy-housing",
+      "collection_name": "Canadian Economy, Housing, Energy & Trade Open Data",
+      "city": "",
+      "category_name": "Housing, Mortgages & Infrastructure Projects",
       "dimension": "government-open-data"
     },
     {
@@ -447,6 +1905,144 @@
       "dimension": "government-open-data"
     },
     {
+      "id": "jobbank-advertised-postings-dataset",
+      "name": "Job Bank Advertised Job Postings Open Dataset",
+      "category": "labour-trade-procurement",
+      "jurisdiction": "CA",
+      "entry_type": [
+        "dataset",
+        "open-data-portal"
+      ],
+      "url": "https://open.canada.ca/data/en/dataset/ea639e28-c0fc-48bf-b5dd-b8899bd43072",
+      "summary": "Official Open Government Portal dataset compiling monthly advertised job postings from Canada's National Job Bank with occupational classifications, geographic regions, and posted compensation fields.",
+      "creators": [
+        "Employment and Social Development Canada"
+      ],
+      "coverage": {
+        "scope": "canada-wide"
+      },
+      "access": "free-open",
+      "status": "active",
+      "license": "Open Government Licence - Canada",
+      "formats": [
+        "CSV",
+        "XML",
+        "HTML"
+      ],
+      "tags": [
+        "labour",
+        "job-postings",
+        "open-data",
+        "noc",
+        "esdc"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "col-economy-housing",
+        "added_date": "2026-12-28"
+      },
+      "collection": "canada-economy-housing",
+      "collection_name": "Canadian Economy, Housing, Energy & Trade Open Data",
+      "city": "",
+      "category_name": "Labour Market, Trade & Public Procurement",
+      "dimension": "government-open-data"
+    },
+    {
+      "id": "jobbank-lmi-trend-analysis",
+      "name": "Job Bank Labour Market Information (LMI)",
+      "category": "labour-trade-procurement",
+      "jurisdiction": "CA",
+      "entry_type": [
+        "platform",
+        "civic-tool"
+      ],
+      "url": "https://www.jobbank.gc.ca/trend-analysis",
+      "summary": "Employment and Social Development Canada portal offering interactive labour market profiles, occupational demand outlooks, and regional employment trend analysis across Canadian provinces and territories.",
+      "creators": [
+        "Employment and Social Development Canada"
+      ],
+      "coverage": {
+        "scope": "canada-wide"
+      },
+      "access": "free-open",
+      "status": "active",
+      "formats": [
+        "HTML"
+      ],
+      "tags": [
+        "labour",
+        "job-bank",
+        "occupations",
+        "outlooks",
+        "esdc"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "col-economy-housing",
+        "added_date": "2026-12-28"
+      },
+      "collection": "canada-economy-housing",
+      "collection_name": "Canadian Economy, Housing, Energy & Trade Open Data",
+      "city": "",
+      "category_name": "Labour Market, Trade & Public Procurement",
+      "dimension": "government-open-data"
+    },
+    {
+      "id": "jobbank-wage-search",
+      "name": "Job Bank Wage Reports and Search",
+      "category": "labour-trade-procurement",
+      "jurisdiction": "CA",
+      "entry_type": [
+        "web-app",
+        "civic-tool"
+      ],
+      "url": "https://www.jobbank.gc.ca/trend-analysis/search-wages",
+      "summary": "Interactive Job Bank lookup tool displaying low, median, and high hourly wage rates by National Occupational Classification (NOC) code and Canadian economic region.",
+      "creators": [
+        "Employment and Social Development Canada"
+      ],
+      "coverage": {
+        "scope": "canada-wide"
+      },
+      "access": "free-open",
+      "status": "active",
+      "formats": [
+        "HTML"
+      ],
+      "tags": [
+        "wages",
+        "labour",
+        "job-bank",
+        "noc",
+        "esdc"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "col-economy-housing",
+        "added_date": "2026-12-28"
+      },
+      "collection": "canada-economy-housing",
+      "collection_name": "Canadian Economy, Housing, Energy & Trade Open Data",
+      "city": "",
+      "category_name": "Labour Market, Trade & Public Procurement",
+      "dimension": "government-open-data"
+    },
+    {
       "id": "govdata-portal-ca-justice-laws",
       "name": "Justice Laws Website (Consolidated Acts & Regulations)",
       "category": "legislation-parliament-open-data",
@@ -498,6 +2094,101 @@
       "collection_name": "Canadian Open Government Data Portals & Flagship Datasets",
       "city": "",
       "category_name": "Legislation, Parliament & Elections Open Data",
+      "dimension": "government-open-data"
+    },
+    {
+      "id": "statcan-labour-force-survey",
+      "name": "Labour Force Survey (LFS) Program Documentation",
+      "category": "labour-trade-procurement",
+      "jurisdiction": "CA",
+      "entry_type": [
+        "document",
+        "dataset"
+      ],
+      "url": "https://www23.statcan.gc.ca/imdb/p2SV.pl?Function=getSurvey&SDDS=3701",
+      "summary": "Official Statistics Canada Integrated Metadatabase record for the monthly Labour Force Survey (SDDS 3701), documenting survey design, concepts, and definitions behind Canada's headline employment and unemployment figures.",
+      "creators": [
+        "Statistics Canada"
+      ],
+      "coverage": {
+        "scope": "canada-wide"
+      },
+      "access": "free-open",
+      "status": "active",
+      "license": "Statistics Canada Open Licence",
+      "formats": [
+        "HTML"
+      ],
+      "tags": [
+        "labour",
+        "lfs",
+        "employment",
+        "statcan",
+        "metadata"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "col-economy-housing",
+        "added_date": "2026-12-28"
+      },
+      "collection": "canada-economy-housing",
+      "collection_name": "Canadian Economy, Housing, Energy & Trade Open Data",
+      "city": "",
+      "category_name": "Labour Market, Trade & Public Procurement",
+      "dimension": "government-open-data"
+    },
+    {
+      "id": "nrcan-energy-fact-book",
+      "name": "NRCan Energy Fact Book",
+      "category": "energy-natural-resources",
+      "jurisdiction": "CA",
+      "entry_type": [
+        "document",
+        "dataset"
+      ],
+      "url": "https://energy-information.canada.ca/en/energy-facts",
+      "summary": "Annual reference published through the Canadian Centre for Energy Information summarizing Canada's energy production, trade, capital investments, clean power, efficiency trends, and economic indicators.",
+      "creators": [
+        "Natural Resources Canada",
+        "Statistics Canada"
+      ],
+      "coverage": {
+        "scope": "canada-wide"
+      },
+      "access": "free-open",
+      "status": "active",
+      "license": "Open Government Licence - Canada",
+      "formats": [
+        "HTML",
+        "PDF",
+        "XLSX"
+      ],
+      "tags": [
+        "energy",
+        "nrcan",
+        "fact-book",
+        "renewables",
+        "oil-gas"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "col-economy-housing",
+        "added_date": "2026-12-28"
+      },
+      "collection": "canada-economy-housing",
+      "collection_name": "Canadian Economy, Housing, Energy & Trade Open Data",
+      "city": "",
+      "category_name": "Energy, Natural Resources & Agriculture",
       "dimension": "government-open-data"
     },
     {
@@ -861,6 +2552,98 @@
       "dimension": "government-open-data"
     },
     {
+      "id": "pbo-publications",
+      "name": "Parliamentary Budget Officer Publications and Costings",
+      "category": "ip-fiscal-infrastructure",
+      "jurisdiction": "CA",
+      "entry_type": [
+        "archive",
+        "document"
+      ],
+      "url": "https://www.pbo-dpb.ca/en/publications",
+      "summary": "Searchable publications archive from the Office of the Parliamentary Budget Officer featuring independent legislative costings, economic and fiscal outlooks, spending estimates reviews, and analytical notes.",
+      "creators": [
+        "Office of the Parliamentary Budget Officer"
+      ],
+      "coverage": {
+        "scope": "canada-wide"
+      },
+      "access": "free-open",
+      "status": "active",
+      "formats": [
+        "HTML",
+        "PDF",
+        "XLSX"
+      ],
+      "tags": [
+        "fiscal",
+        "pbo",
+        "parliament",
+        "budget",
+        "costing"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "col-economy-housing",
+        "added_date": "2026-12-28"
+      },
+      "collection": "canada-economy-housing",
+      "collection_name": "Canadian Economy, Housing, Energy & Trade Open Data",
+      "city": "",
+      "category_name": "Intellectual Property & Fiscal Oversight",
+      "dimension": "government-open-data"
+    },
+    {
+      "id": "pbo-ready-reckoner",
+      "name": "PBO Ready Reckoner",
+      "category": "ip-fiscal-infrastructure",
+      "jurisdiction": "CA",
+      "entry_type": [
+        "simulation",
+        "civic-tool"
+      ],
+      "url": "https://www.pbo-dpb.ca/en/research--recherches/tools--outils/ready-reckoner--simulateur-budgetaire/index",
+      "summary": "Interactive fiscal simulation tool published by the Office of the Parliamentary Budget Officer allowing users to estimate federal revenue impacts from adjusting personal income tax brackets, credits, and GST parameters.",
+      "creators": [
+        "Office of the Parliamentary Budget Officer"
+      ],
+      "coverage": {
+        "scope": "canada-wide"
+      },
+      "access": "free-open",
+      "status": "active",
+      "formats": [
+        "HTML"
+      ],
+      "tags": [
+        "fiscal",
+        "pbo",
+        "taxes",
+        "budget",
+        "simulator"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "col-economy-housing",
+        "added_date": "2026-12-28"
+      },
+      "collection": "canada-economy-housing",
+      "collection_name": "Canadian Economy, Housing, Energy & Trade Open Data",
+      "city": "",
+      "category_name": "Intellectual Property & Fiscal Oversight",
+      "dimension": "government-open-data"
+    },
+    {
       "id": "govdata-portal-ca-recalls",
       "name": "Recalls and Safety Alerts (Canada)",
       "category": "health-safety-immigration-data",
@@ -914,6 +2697,194 @@
       "dimension": "government-open-data"
     },
     {
+      "id": "sedarplus-filings",
+      "name": "SEDAR+ Canadian Securities Filings",
+      "category": "macroeconomics-finance",
+      "jurisdiction": "CA",
+      "entry_type": [
+        "registry",
+        "platform"
+      ],
+      "url": "https://www.sedarplus.ca/home/",
+      "summary": "National web-based securities filing and public disclosure system operated for the Canadian Securities Administrators (CSA), providing access to issuer profiles, financial statements, prospectuses, and cease trade orders.",
+      "creators": [
+        "Canadian Securities Administrators"
+      ],
+      "coverage": {
+        "scope": "canada-wide"
+      },
+      "access": "free-open",
+      "status": "active",
+      "formats": [
+        "HTML",
+        "PDF"
+      ],
+      "tags": [
+        "securities",
+        "filings",
+        "capital-markets",
+        "disclosure",
+        "csa"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "search-snippet",
+        "confidence": "medium",
+        "notes": "Automated probe received a Radware bot-protection challenge page (HTTP 200); verified via search snippets and CSA references."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "col-economy-housing",
+        "added_date": "2026-12-28"
+      },
+      "collection": "canada-economy-housing",
+      "collection_name": "Canadian Economy, Housing, Energy & Trade Open Data",
+      "city": "",
+      "category_name": "Macroeconomics, Banking & Securities",
+      "dimension": "government-open-data"
+    },
+    {
+      "id": "statcan-agriculture-food-hub",
+      "name": "Statistics Canada Agriculture and Food Statistics Hub",
+      "category": "energy-natural-resources",
+      "jurisdiction": "CA",
+      "entry_type": [
+        "open-data-portal",
+        "platform"
+      ],
+      "url": "https://www.statcan.gc.ca/en/subjects-start/agriculture_and_food",
+      "summary": "Subject portal compiling Statistics Canada data tables, releases, and indicators on field crop production, livestock, food manufacturing, farm income, and agri-food trade.",
+      "creators": [
+        "Statistics Canada"
+      ],
+      "coverage": {
+        "scope": "canada-wide"
+      },
+      "access": "free-open",
+      "status": "active",
+      "license": "Statistics Canada Open Licence",
+      "formats": [
+        "HTML",
+        "CSV"
+      ],
+      "tags": [
+        "agriculture",
+        "food",
+        "statcan",
+        "statistics",
+        "canada"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "col-economy-housing",
+        "added_date": "2026-12-28"
+      },
+      "collection": "canada-economy-housing",
+      "collection_name": "Canadian Economy, Housing, Energy & Trade Open Data",
+      "city": "",
+      "category_name": "Energy, Natural Resources & Agriculture",
+      "dimension": "government-open-data"
+    },
+    {
+      "id": "statcan-housing-statistics",
+      "name": "Statistics Canada Housing Statistics Hub",
+      "category": "housing-real-estate",
+      "jurisdiction": "CA",
+      "entry_type": [
+        "open-data-portal",
+        "platform"
+      ],
+      "url": "https://www.statcan.gc.ca/en/subjects-start/housing",
+      "summary": "Statistics Canada subject portal aggregating national datasets, analytical articles, and survey links on homeownership, housing affordability, residential construction, rental markets, and property ownership.",
+      "creators": [
+        "Statistics Canada"
+      ],
+      "coverage": {
+        "scope": "canada-wide"
+      },
+      "access": "free-open",
+      "status": "active",
+      "license": "Statistics Canada Open Licence",
+      "formats": [
+        "HTML",
+        "CSV"
+      ],
+      "tags": [
+        "housing",
+        "statcan",
+        "affordability",
+        "statistics",
+        "canada"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "col-economy-housing",
+        "added_date": "2026-12-28"
+      },
+      "collection": "canada-economy-housing",
+      "collection_name": "Canadian Economy, Housing, Energy & Trade Open Data",
+      "city": "",
+      "category_name": "Housing, Mortgages & Infrastructure Projects",
+      "dimension": "government-open-data"
+    },
+    {
+      "id": "statcan-labour-statistics-hub",
+      "name": "Statistics Canada Labour Statistics Hub",
+      "category": "labour-trade-procurement",
+      "jurisdiction": "CA",
+      "entry_type": [
+        "open-data-portal",
+        "platform"
+      ],
+      "url": "https://www.statcan.gc.ca/en/subjects-start/labour_",
+      "summary": "Statistics Canada subject hub centralizing employment, unemployment, job vacancies, wages, earnings, payroll employment, and unionization datasets and analytical releases.",
+      "creators": [
+        "Statistics Canada"
+      ],
+      "coverage": {
+        "scope": "canada-wide"
+      },
+      "access": "free-open",
+      "status": "active",
+      "license": "Statistics Canada Open Licence",
+      "formats": [
+        "HTML",
+        "CSV"
+      ],
+      "tags": [
+        "labour",
+        "employment",
+        "wages",
+        "statcan",
+        "statistics"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "col-economy-housing",
+        "added_date": "2026-12-28"
+      },
+      "collection": "canada-economy-housing",
+      "collection_name": "Canadian Economy, Housing, Energy & Trade Open Data",
+      "city": "",
+      "category_name": "Labour Market, Trade & Public Procurement",
+      "dimension": "government-open-data"
+    },
+    {
       "id": "govdata-portal-ca-statcan",
       "name": "Statistics Canada Web Data Service",
       "category": "economic-fiscal-open-data",
@@ -964,6 +2935,53 @@
       "collection_name": "Canadian Open Government Data Portals & Flagship Datasets",
       "city": "",
       "category_name": "Economic, Fiscal & Spending Open Data",
+      "dimension": "government-open-data"
+    },
+    {
+      "id": "ised-trade-data-online",
+      "name": "Trade Data Online (TDO)",
+      "category": "labour-trade-procurement",
+      "jurisdiction": "CA",
+      "entry_type": [
+        "web-app",
+        "open-data-portal"
+      ],
+      "url": "https://ised-isde.canada.ca/site/ised/en/canadian-importers-database/trade-data-online",
+      "demo_url": "https://ised-isde.canada.ca/app/ixb/tdo/crtr.html?productType=HS6&lang=eng",
+      "summary": "Business intelligence portal from Innovation, Science and Economic Development Canada generating custom Canada and U.S. merchandise trade reports by HS product code or NAICS industry across more than 200 countries.",
+      "creators": [
+        "Innovation, Science and Economic Development Canada"
+      ],
+      "coverage": {
+        "scope": "canada-wide"
+      },
+      "access": "free-open",
+      "status": "active",
+      "formats": [
+        "HTML",
+        "CSV"
+      ],
+      "tags": [
+        "trade",
+        "exports",
+        "imports",
+        "ised",
+        "hs-codes"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "col-economy-housing",
+        "added_date": "2026-12-28"
+      },
+      "collection": "canada-economy-housing",
+      "collection_name": "Canadian Economy, Housing, Energy & Trade Open Data",
+      "city": "",
+      "category_name": "Labour Market, Trade & Public Procurement",
       "dimension": "government-open-data"
     }
   ]

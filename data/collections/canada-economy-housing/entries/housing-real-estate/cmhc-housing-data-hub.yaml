@@ -1,0 +1,33 @@
+id: "cmhc-housing-data-hub"
+name: "CMHC Housing Markets, Data and Research Hub"
+category: "housing-real-estate"
+jurisdiction: "CA"
+entry_type:
+  - "open-data-portal"
+  - "platform"
+url: "https://www.cmhc-schl.gc.ca/professionals/housing-markets-data-and-research"
+summary: "Central directory maintained by CMHC providing housing market analysis, statistical tables, residential mortgage market dashboards, and research publications covering national, provincial, and CMA geographies."
+creators:
+  - "Canada Mortgage and Housing Corporation"
+coverage:
+  scope: "canada-wide"
+access: "free-open"
+status: "active"
+formats:
+  - "HTML"
+  - "XLSX"
+  - "PDF"
+tags:
+  - "housing"
+  - "cmhc"
+  - "mortgages"
+  - "market-research"
+  - "canada"
+last_verified: "2026-12-28"
+verification:
+  method: "fetched-page"
+  confidence: "high"
+provenance:
+  discovered_via: "open-data-portal"
+  added_by: "col-economy-housing"
+  added_date: "2026-12-28"

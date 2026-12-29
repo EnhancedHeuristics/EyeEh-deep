@@ -1,0 +1,26 @@
+id: nova-scotia-museum-portal
+name: Nova Scotia Museum
+category: heritage-museums-archives
+entry_type:
+- museum-archive
+- platform
+url: https://museum.novascotia.ca/
+summary: Official network portal for Nova Scotia's provincial museum family, covering natural history, maritime heritage, historic sites, and educational collections across the province.
+creators:
+- Government of Nova Scotia — Nova Scotia Museum
+coverage:
+  scope: nova-scotia-provincial
+access: free-open
+status: active
+tags:
+- museum
+- heritage
+- nova-scotia
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+provenance:
+  discovered_via: web-search
+  added_by: antigravity-agent
+  added_date: '2026-12-28'

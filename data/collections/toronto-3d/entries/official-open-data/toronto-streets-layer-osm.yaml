@@ -1,0 +1,37 @@
+id: toronto-streets-layer-osm
+name: toronto-streets-layer — TCL Tile Pipeline
+category: official-open-data
+entry_type:
+  - source-code
+  - tool-library
+url: https://github.com/toronto-maps/toronto-streets-layer
+summary: Open-source Python pipeline converting the City of Toronto Centreline (TCL) dataset into labelled map-tile layers for OpenStreetMap editors (iD and JOSM).
+creators:
+  - toronto-maps
+last_updated: '2026-12-03'
+coverage:
+  scope: city-of-toronto
+access: free-open
+status: active
+license: MIT
+open_source: true
+tech_stack:
+  - Python
+  - OpenStreetMap
+  - Tiles
+key_metrics: 0 GitHub stars
+tags:
+  - toronto
+  - openstreetmap
+  - centreline
+  - tiles
+  - gis
+last_verified: '2026-12-28'
+verification:
+  method: github-api
+  confidence: high
+  notes: 'Verified via GitHub API (MIT, Python, pushed 2026-12-03).'
+provenance:
+  discovered_via: github
+  added_by: enrich-central-on-qc
+  added_date: '2026-12-28'

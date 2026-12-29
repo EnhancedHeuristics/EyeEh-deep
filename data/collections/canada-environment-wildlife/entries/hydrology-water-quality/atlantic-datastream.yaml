@@ -1,0 +1,35 @@
+id: "atlantic-datastream"
+name: "Atlantic DataStream"
+category: "hydrology-water-quality"
+jurisdiction: "CA"
+entry_type:
+  - "open-data-portal"
+  - "web-app"
+  - "dataset"
+url: "https://atlanticdatastream.ca"
+summary: "Regional DataStream open water-quality hub coordinated with the Atlantic Water Network covering community, academic, and government freshwater monitoring sites across NS, NB, PE, and NL."
+creators:
+  - "The Gordon Foundation"
+  - "Atlantic Water Network"
+coverage:
+  scope: "regional-basin"
+  area_notes: "Atlantic Canada watersheds (NS, NB, PE, NL)."
+access: "free-open"
+status: "active"
+formats:
+  - "CSV"
+  - "WQX"
+tags:
+  - "water-quality"
+  - "atlantic"
+  - "datastream"
+  - "freshwater"
+last_verified: "2026-12-28"
+verification:
+  method: "fetched-page"
+  confidence: "high"
+  notes: "HTTP 200 verified; title 'Atlantic DataStream'."
+provenance:
+  discovered_via: "web-search"
+  added_by: "col-climate-nature"
+  added_date: "2026-12-28"

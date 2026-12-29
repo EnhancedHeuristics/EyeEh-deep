@@ -1,0 +1,31 @@
+id: "cioos-ocean-observing"
+name: "Canadian Integrated Ocean Observing System (CIOOS)"
+category: "hydrology-water-quality"
+jurisdiction: "CA"
+entry_type:
+  - "open-data-portal"
+  - "platform"
+  - "scientific-portal"
+url: "https://cioos.ca"
+summary: "National open-access ocean data platform uniting regional observing associations across Atlantic, St. Lawrence, and Pacific waters under FAIR and CARE data stewardship principles."
+creators:
+  - "Canadian Integrated Ocean Observing System"
+coverage:
+  scope: "coastal-marine"
+access: "free-open"
+status: "active"
+tags:
+  - "ocean"
+  - "marine"
+  - "open-data"
+  - "fair"
+  - "cioos"
+last_verified: "2026-12-28"
+verification:
+  method: "fetched-page"
+  confidence: "high"
+  notes: "HTTP 200 verified; title 'CIOOS'."
+provenance:
+  discovered_via: "web-search"
+  added_by: "col-climate-nature"
+  added_date: "2026-12-28"

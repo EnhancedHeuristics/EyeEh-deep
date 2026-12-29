@@ -1,0 +1,29 @@
+id: historica-canada
+name: Historica Canada
+category: encyclopedias-biography
+entry_type:
+  - platform
+  - archive
+url: https://www.historicacanada.ca/
+summary: National charitable organization operating bilingual Canadian history and citizenship education programs, public-interest digital archives, and educational resources.
+creators:
+  - Historica Canada
+coverage:
+  scope: pan-canadian
+access: free-open
+status: active
+tags:
+  - history
+  - education
+  - citizenship
+  - canada
+  - bilingual
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+  notes: Verified HTTP 200 via direct GET check; title Historica Canada.
+provenance:
+  discovered_via: web-search
+  added_by: col-culture-libraries
+  added_date: '2026-12-28'

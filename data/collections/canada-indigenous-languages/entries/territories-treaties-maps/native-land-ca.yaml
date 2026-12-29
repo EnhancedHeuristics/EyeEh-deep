@@ -1,0 +1,39 @@
+id: 'native-land-ca'
+name: 'Native-Land.ca'
+category: 'territories-treaties-maps'
+jurisdiction: CA
+entry_type:
+  - 'web-app'
+  - 'api-tiles'
+  - dataset
+url: 'https://native-land.ca/'
+related_urls:
+  - label: Native Land Digital API Documentation
+    url: 'https://api-docs.native-land.ca/'
+summary: 'Interactive community-driven map visualizing Indigenous territories, treaties, and languages across Canada and worldwide, paired with a documented GeoJSON API for attribution-respecting civic and educational use.'
+creators:
+  - Native Land Digital
+coverage:
+  scope: 'global-with-canada'
+  area_notes: 'Global coverage rooted in Canada with extensive First Nations, Inuit, and Métis territorial layers.'
+access: 'free-open'
+status: active
+formats:
+  - GeoJSON
+  - Web Map
+tags:
+  - territories
+  - treaties
+  - languages
+  - maps
+  - api
+last_verified: '2026-12-28'
+verification:
+  method: 'fetched-page'
+  confidence: high
+  notes: 'HTTP 200 verified on both native-land.ca and api-docs.native-land.ca via urllib GET.'
+provenance:
+  discovered_via: 'web-search'
+  added_by: 'col-indigenous-languages'
+  added_date: '2026-12-28'
+notes: 'API provides non-binding educational representations; verify directly with local Indigenous nations for legal or consultation purposes.'

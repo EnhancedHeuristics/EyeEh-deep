@@ -1,0 +1,28 @@
+id: lanse-aux-meadows-nhs
+name: L'Anse aux Meadows National Historic Site
+category: culture-parks-community
+entry_type:
+- museum-archive
+- platform
+url: https://parks.canada.ca/lhn-nhs/nl/meadows
+summary: Official Parks Canada portal for the UNESCO World Heritage archaeological site on Newfoundland's Great Northern Peninsula preserving evidence of a Norse settlement in North America.
+creators:
+- Parks Canada
+coverage:
+  scope: nl-provincial
+access: free-open
+status: active
+tags:
+- unesco
+- archaeology
+- heritage
+- parks
+- newfoundland
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+provenance:
+  discovered_via: web-search
+  added_by: antigravity-agent
+  added_date: '2026-12-28'

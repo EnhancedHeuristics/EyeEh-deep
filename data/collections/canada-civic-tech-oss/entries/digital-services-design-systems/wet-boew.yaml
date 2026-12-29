@@ -1,0 +1,41 @@
+id: "wet-boew"
+name: "Web Experience Toolkit (WET-BOEW)"
+category: "digital-services-design-systems"
+entry_type:
+  - "tool-library"
+  - "source-code"
+  - "platform"
+url: "https://wet-boew.github.io/wet-boew/index-en.html"
+repo_url: "https://github.com/wet-boew/wet-boew"
+summary: "Collaborative open-source front-end framework led by the Government of Canada for building accessible, mobile-friendly, multilingual, and interoperable websites conforming to WCAG standards."
+creators:
+  - "Government of Canada"
+  - "WET-BOEW Community"
+year_published: 2012
+last_updated: "2026-12-16"
+coverage:
+  scope: "canada-wide"
+access: "free-open"
+status: "active"
+license: "MIT"
+open_source: true
+tech_stack:
+  - "HTML"
+  - "CSS"
+  - "JavaScript"
+key_metrics: "GitHub stars: 1756; forks: 658; primary language: Handlebars."
+tags:
+  - "accessibility"
+  - "wcag"
+  - "frontend"
+  - "wet-boew"
+  - "bilingual"
+last_verified: "2026-12-28"
+verification:
+  method: "fetched-page"
+  confidence: "high"
+  notes: "Verified HTTP 200 on GitHub Pages examples; Crown Copyright MIT license confirmed in LICENSE file; repo metadata via GitHub API."
+provenance:
+  discovered_via: "web-search"
+  added_by: "col-civic-open-source"
+  added_date: "2026-12-28"

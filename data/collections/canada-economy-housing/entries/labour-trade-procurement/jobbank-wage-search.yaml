@@ -1,0 +1,31 @@
+id: "jobbank-wage-search"
+name: "Job Bank Wage Reports and Search"
+category: "labour-trade-procurement"
+jurisdiction: "CA"
+entry_type:
+  - "web-app"
+  - "civic-tool"
+url: "https://www.jobbank.gc.ca/trend-analysis/search-wages"
+summary: "Interactive Job Bank lookup tool displaying low, median, and high hourly wage rates by National Occupational Classification (NOC) code and Canadian economic region."
+creators:
+  - "Employment and Social Development Canada"
+coverage:
+  scope: "canada-wide"
+access: "free-open"
+status: "active"
+formats:
+  - "HTML"
+tags:
+  - "wages"
+  - "labour"
+  - "job-bank"
+  - "noc"
+  - "esdc"
+last_verified: "2026-12-28"
+verification:
+  method: "fetched-page"
+  confidence: "high"
+provenance:
+  discovered_via: "open-data-portal"
+  added_by: "col-economy-housing"
+  added_date: "2026-12-28"

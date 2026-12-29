@@ -1,0 +1,38 @@
+id: "bc-ferries-live-conditions"
+name: "BC Ferries Current Conditions & Sailing Status"
+category: "marine-ports-waterways"
+jurisdiction: "BC"
+entry_type:
+  - "platform"
+  - "web-app"
+  - "telemetry-feed"
+url: "https://www.bcferries.com/current-conditions"
+related_urls:
+  - label: "BC Ferries Official Portal"
+    url: "https://www.bcferries.com/"
+summary: "Official BC Ferries live traveler portal showing real-time sailing status, vessel delays, terminal capacities, service notices, and active advisories across coastal British Columbia routes."
+creators:
+  - "BC Ferries"
+coverage:
+  scope: "provincial-territorial"
+  area_notes: "Coastal British Columbia ferry network"
+access: "free-open"
+status: "active"
+formats:
+  - "Interactive Web App"
+  - "Live Status"
+tags:
+  - "ferries"
+  - "bc-ferries"
+  - "marine"
+  - "bc"
+  - "live-status"
+last_verified: "2026-12-28"
+verification:
+  method: "fetched-page"
+  confidence: "high"
+  notes: "Both Current Conditions and official homepage returned HTTP 200 OK."
+provenance:
+  discovered_via: "web-search"
+  added_by: "col-transit"
+  added_date: "2026-12-28"

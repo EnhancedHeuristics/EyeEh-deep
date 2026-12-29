@@ -1,0 +1,26 @@
+id: yukon-public-libraries
+name: Yukon Public Libraries
+category: heritage-archives-place-names
+entry_type:
+- platform
+- civic-tool
+url: https://yukonlibraries.ca/
+summary: Territorial public library network serving Whitehorse and Yukon communities with shared catalogues, digital books, research databases, and community programming.
+creators:
+- Yukon Public Libraries
+coverage:
+  scope: yukon-territorial
+access: free-open
+status: active
+tags:
+- library
+- public-access
+- yukon
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+provenance:
+  discovered_via: web-search
+  added_by: antigravity-agent
+  added_date: '2026-12-28'

@@ -1,0 +1,33 @@
+id: whistler-rmow-open-data
+name: Whistler (RMOW) Open Data Portal
+category: official-open-data
+city: Whistler
+entry_type:
+  - open-data-portal
+  - dataset
+url: https://portal-rmow.opendata.arcgis.com/
+summary: ArcGIS Hub open data portal for the Resort Municipality of Whistler providing public spatial layers covering municipal boundaries, Valley Trail routes, planning areas, and community assets.
+creators:
+  - Resort Municipality of Whistler
+coverage:
+  scope: bc-provincial
+  area_notes: Whistler and Sea-to-Sky corridor.
+access: free-open
+status: active
+tech_stack:
+  - ArcGIS Hub
+tags:
+  - whistler
+  - sea-to-sky
+  - open-data
+  - arcgis-hub
+  - trails
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+  notes: HTTP 200 verified ('RMOW Open Data Portal').
+provenance:
+  discovered_via: open-data-portal
+  added_by: enrich-west-prairies
+  added_date: '2026-12-28'

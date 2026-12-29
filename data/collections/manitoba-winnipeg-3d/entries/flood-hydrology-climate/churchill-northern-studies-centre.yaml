@@ -1,0 +1,31 @@
+id: churchill-northern-studies-centre
+name: Churchill Northern Studies Centre
+category: flood-hydrology-climate
+city: Churchill
+entry_type:
+  - scientific-portal
+  - platform
+url: https://churchillscience.ca/
+summary: Independent northern research and education centre near Churchill, Manitoba supporting subarctic climate, ecology, permafrost, and Hudson Bay coastal environmental monitoring.
+creators:
+  - Churchill Northern Studies Centre
+coverage:
+  scope: manitoba-provincial
+  area_notes: Churchill and western Hudson Bay subarctic region.
+access: free-open
+status: active
+tags:
+  - churchill
+  - subarctic
+  - climate
+  - hudson-bay
+  - research
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+  notes: HTTP 200 verified ('Home - Churchill Northern Studies Centre').
+provenance:
+  discovered_via: academic
+  added_by: enrich-west-prairies
+  added_date: '2026-12-28'

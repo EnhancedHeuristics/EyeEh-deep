@@ -9,11 +9,11 @@
     "col": 7
   },
   "counts": {
-    "collections": 3,
-    "entries": 20,
-    "free_open": 18,
+    "collections": 5,
+    "entries": 30,
+    "free_open": 28,
     "open_source": 0,
-    "high_confidence": 20,
+    "high_confidence": 30,
     "active_dimensions": 6
   },
   "collections": [
@@ -22,7 +22,7 @@
       "name": "Newfoundland & Labrador Open & Marine Index",
       "name_fr": "Index ouvert et marin de Terre-Neuve-et-Labrador",
       "city": "St. John's",
-      "entry_count": 18,
+      "entry_count": 26,
       "api_url": "https://deep.eyeeh.ca/v1/collections/newfoundland-labrador-open-deep.json"
     }
   ],
@@ -35,6 +35,53 @@
     "legal-registries-funding"
   ],
   "entries": [
+    {
+      "id": "511-newfoundland-labrador",
+      "name": "511 Newfoundland and Labrador",
+      "category": "road-511-active-mobility",
+      "jurisdiction": "NL",
+      "entry_type": [
+        "platform",
+        "web-app"
+      ],
+      "url": "https://511nl.ca/",
+      "summary": "Official Government of Newfoundland and Labrador 511 portal offering highway conditions, live road cameras, incidents, construction notices, and ferry status updates.",
+      "creators": [
+        "Government of Newfoundland and Labrador"
+      ],
+      "coverage": {
+        "scope": "provincial-territorial",
+        "area_notes": "Newfoundland and Labrador highways"
+      },
+      "access": "free-open",
+      "status": "active",
+      "formats": [
+        "Interactive Map",
+        "Web App"
+      ],
+      "tags": [
+        "511",
+        "newfoundland-labrador",
+        "highways",
+        "traffic"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "Verified HTTP 200 OK directly."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "col-transit",
+        "added_date": "2026-12-28"
+      },
+      "collection": "canada-transit-mobility",
+      "collection_name": "Canadian Transit, Aviation, Marine, Rail & 511 Mobility",
+      "city": "",
+      "category_name": "511 Road Conditions, Safety & Active Mobility",
+      "dimension": "civic-transit"
+    },
     {
       "id": "corner-brook-construction-map",
       "name": "City of Corner Brook Construction Map",
@@ -328,6 +375,90 @@
       "dimension": "environment-climate"
     },
     {
+      "id": "discovery-geopark-nl",
+      "name": "Discovery UNESCO Global Geopark",
+      "category": "culture-parks-community",
+      "entry_type": [
+        "scientific-portal",
+        "platform"
+      ],
+      "url": "https://discoverygeopark.com/",
+      "summary": "Official guide to the Discovery UNESCO Global Geopark on the Bonavista Peninsula of Newfoundland, interpreting Ediacaran fossils, coastal geology, and rural heritage.",
+      "creators": [
+        "Discovery UNESCO Global Geopark"
+      ],
+      "coverage": {
+        "scope": "nl-provincial"
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "geopark",
+        "fossils",
+        "geology",
+        "bonavista",
+        "newfoundland"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "antigravity-agent",
+        "added_date": "2026-12-28"
+      },
+      "collection": "newfoundland-labrador-open-deep",
+      "collection_name": "Newfoundland & Labrador Open & Marine Index",
+      "jurisdiction": "NL",
+      "city": "St. John's",
+      "category_name": "Icebergs, Parks & Public Discovery Maps",
+      "dimension": "culture-community"
+    },
+    {
+      "id": "mun-marine-institute",
+      "name": "Fisheries and Marine Institute of Memorial University",
+      "category": "marine-ice-environment",
+      "entry_type": [
+        "scientific-portal",
+        "platform"
+      ],
+      "url": "https://www.mi.mun.ca/",
+      "summary": "Official portal for the Fisheries and Marine Institute in St. John's, a Canadian centre for oceans and marine research, fisheries science, and maritime training.",
+      "creators": [
+        "Memorial University — Fisheries and Marine Institute"
+      ],
+      "coverage": {
+        "scope": "st-johns"
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "marine",
+        "fisheries",
+        "ocean",
+        "st-johns",
+        "newfoundland"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "academic",
+        "added_by": "antigravity-agent",
+        "added_date": "2026-12-28"
+      },
+      "collection": "newfoundland-labrador-open-deep",
+      "collection_name": "Newfoundland & Labrador Open & Marine Index",
+      "jurisdiction": "NL",
+      "city": "St. John's",
+      "category_name": "Marine Observing, Water & Coastal Conservation",
+      "dimension": "environment-climate"
+    },
+    {
       "id": "nl-govnl-geohub",
       "name": "Government of Newfoundland and Labrador GeoHub",
       "category": "official-open-data",
@@ -546,6 +677,89 @@
       "dimension": "culture-community"
     },
     {
+      "id": "lanse-aux-meadows-nhs",
+      "name": "L'Anse aux Meadows National Historic Site",
+      "category": "culture-parks-community",
+      "entry_type": [
+        "museum-archive",
+        "platform"
+      ],
+      "url": "https://parks.canada.ca/lhn-nhs/nl/meadows",
+      "summary": "Official Parks Canada portal for the UNESCO World Heritage archaeological site on Newfoundland's Great Northern Peninsula preserving evidence of a Norse settlement in North America.",
+      "creators": [
+        "Parks Canada"
+      ],
+      "coverage": {
+        "scope": "nl-provincial"
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "unesco",
+        "archaeology",
+        "heritage",
+        "parks",
+        "newfoundland"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "antigravity-agent",
+        "added_date": "2026-12-28"
+      },
+      "collection": "newfoundland-labrador-open-deep",
+      "collection_name": "Newfoundland & Labrador Open & Marine Index",
+      "jurisdiction": "NL",
+      "city": "St. John's",
+      "category_name": "Icebergs, Parks & Public Discovery Maps",
+      "dimension": "culture-community"
+    },
+    {
+      "id": "mun-labrador-campus",
+      "name": "Labrador Campus (Memorial University)",
+      "category": "culture-parks-community",
+      "entry_type": [
+        "scientific-portal",
+        "platform"
+      ],
+      "url": "https://www.mun.ca/labradorcampus/",
+      "summary": "Official portal of Memorial University's Labrador Campus in Happy Valley-Goose Bay, a northern centre for research, community collaboration, and Indigenous-led education.",
+      "creators": [
+        "Memorial University of Newfoundland"
+      ],
+      "coverage": {
+        "scope": "nl-provincial"
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "labrador",
+        "research",
+        "education",
+        "newfoundland"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "academic",
+        "added_by": "antigravity-agent",
+        "added_date": "2026-12-28"
+      },
+      "collection": "newfoundland-labrador-open-deep",
+      "collection_name": "Newfoundland & Labrador Open & Marine Index",
+      "jurisdiction": "NL",
+      "city": "St. John's",
+      "category_name": "Icebergs, Parks & Public Discovery Maps",
+      "dimension": "culture-community"
+    },
+    {
       "id": "mun-digital-archives-initiative",
       "name": "Memorial University Digital Archives Initiative (DAI)",
       "category": "heritage-digital-archives",
@@ -577,6 +791,170 @@
       },
       "provenance": {
         "discovered_via": "academic",
+        "added_by": "antigravity-agent",
+        "added_date": "2026-12-28"
+      },
+      "collection": "newfoundland-labrador-open-deep",
+      "collection_name": "Newfoundland & Labrador Open & Marine Index",
+      "jurisdiction": "NL",
+      "city": "St. John's",
+      "category_name": "Digital Archives & Provincial Heritage Registers",
+      "dimension": "heritage-archives"
+    },
+    {
+      "id": "mun-research-repository",
+      "name": "Memorial University Research Repository",
+      "category": "heritage-digital-archives",
+      "entry_type": [
+        "archive",
+        "platform"
+      ],
+      "url": "https://memorial.scholaris.ca/",
+      "summary": "Institutional open-access research repository of Memorial University of Newfoundland providing theses, scholarly publications, and research outputs from across the university.",
+      "creators": [
+        "Memorial University Libraries"
+      ],
+      "coverage": {
+        "scope": "nl-provincial"
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "repository",
+        "research",
+        "memorial-university",
+        "newfoundland"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "academic",
+        "added_by": "antigravity-agent",
+        "added_date": "2026-12-28"
+      },
+      "collection": "newfoundland-labrador-open-deep",
+      "collection_name": "Newfoundland & Labrador Open & Marine Index",
+      "jurisdiction": "NL",
+      "city": "St. John's",
+      "category_name": "Digital Archives & Provincial Heritage Registers",
+      "dimension": "heritage-archives"
+    },
+    {
+      "id": "metrobus-st-johns",
+      "name": "Metrobus Transit (St. John's)",
+      "category": "civic-transit-municipal",
+      "entry_type": [
+        "civic-tool",
+        "platform"
+      ],
+      "url": "https://www.metrobus.com/home/",
+      "summary": "Official public transit portal for Metrobus serving the St. John's metropolitan area in Newfoundland and Labrador, providing route schedules, fares, and real-time transit notices.",
+      "creators": [
+        "St. John's Transportation Commission (Metrobus)"
+      ],
+      "coverage": {
+        "scope": "st-johns"
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "transit",
+        "st-johns",
+        "mobility",
+        "newfoundland"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "antigravity-agent",
+        "added_date": "2026-12-28"
+      },
+      "collection": "newfoundland-labrador-open-deep",
+      "collection_name": "Newfoundland & Labrador Open & Marine Index",
+      "jurisdiction": "NL",
+      "city": "St. John's",
+      "category_name": "Municipal GIS, Fleet & Transit Maps",
+      "dimension": "civic-transit"
+    },
+    {
+      "id": "mistaken-point-reserve",
+      "name": "Mistaken Point Ecological Reserve (UNESCO Site)",
+      "category": "culture-parks-community",
+      "entry_type": [
+        "scientific-portal",
+        "platform"
+      ],
+      "url": "https://mistakenpoint.ca/",
+      "summary": "Official site for Mistaken Point Ecological Reserve on the Avalon Peninsula, a UNESCO World Heritage Site preserving some of the oldest known complex fossil assemblages on Earth.",
+      "creators": [
+        "Mistaken Point Ecological Reserve"
+      ],
+      "coverage": {
+        "scope": "nl-provincial"
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "fossils",
+        "unesco",
+        "geology",
+        "newfoundland"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "antigravity-agent",
+        "added_date": "2026-12-28"
+      },
+      "collection": "newfoundland-labrador-open-deep",
+      "collection_name": "Newfoundland & Labrador Open & Marine Index",
+      "jurisdiction": "NL",
+      "city": "St. John's",
+      "category_name": "Icebergs, Parks & Public Discovery Maps",
+      "dimension": "culture-community"
+    },
+    {
+      "id": "nl-public-libraries",
+      "name": "Newfoundland & Labrador Public Libraries (NLPL)",
+      "category": "heritage-digital-archives",
+      "entry_type": [
+        "platform",
+        "civic-tool"
+      ],
+      "url": "https://nlpl.ca/",
+      "summary": "Provincial public library network providing branch directories, catalogue search, digital collections, and community learning resources across Newfoundland and Labrador.",
+      "creators": [
+        "Newfoundland & Labrador Public Libraries"
+      ],
+      "coverage": {
+        "scope": "nl-provincial"
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "library",
+        "public-access",
+        "newfoundland",
+        "labrador"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "web-search",
         "added_by": "antigravity-agent",
         "added_date": "2026-12-28"
       },
@@ -884,6 +1262,51 @@
       "jurisdiction": "NL",
       "city": "St. John's",
       "category_name": "Digital Archives & Provincial Heritage Registers",
+      "dimension": "heritage-archives"
+    },
+    {
+      "id": "tipatshimuna-innu-archive",
+      "name": "Tipatshimuna: Innu Stories from the Land",
+      "category": "archives-museums-reconciliation",
+      "jurisdiction": "NL",
+      "entry_type": [
+        "archive",
+        "museum-archive",
+        "audio-media"
+      ],
+      "url": "https://tipatshimuna.ca/",
+      "summary": "Digital archive and cultural storytelling platform documenting Innu oral traditions, historical photographs, land-based knowledge, and community stories from Labrador and Québec.",
+      "creators": [
+        "Tipatshimuna project partners"
+      ],
+      "coverage": {
+        "scope": "regional-multi-province",
+        "area_notes": "Innu communities in Labrador (NL) and Québec."
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "innu",
+        "labrador",
+        "quebec",
+        "oral-history",
+        "archives"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "HTTP 200 verified via urllib GET (title: Home - Tipatshimuna)."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "col-indigenous-languages",
+        "added_date": "2026-12-28"
+      },
+      "collection": "canada-indigenous-languages",
+      "collection_name": "Indigenous Knowledge, Languages, Treaties & Archives",
+      "city": "",
+      "category_name": "Archives, Virtual Museums & Reconciliation",
       "dimension": "heritage-archives"
     }
   ]

@@ -1,0 +1,33 @@
+id: "statcan-airport-passenger-traffic"
+name: "Statistics Canada Air Passenger Traffic at Canadian Airports"
+category: "aviation-airspace-drones"
+jurisdiction: "CA"
+entry_type:
+  - "dataset"
+url: "https://open.canada.ca/data/en/dataset/86e2e0c7-150b-4a2b-b90c-ebc62f26f8a2"
+summary: "Annual Statistics Canada open dataset reporting enplaned and deplaned air passenger traffic volumes across Canadian airports, supporting aviation planning and regional mobility analysis."
+creators:
+  - "Statistics Canada"
+last_updated: "2026-07-21"
+coverage:
+  scope: "canada-wide"
+access: "free-open"
+status: "active"
+license: "Open Government Licence - Canada"
+formats:
+  - "CSV"
+  - "Open Data"
+tags:
+  - "aviation"
+  - "airports"
+  - "statcan"
+  - "open-data"
+last_verified: "2026-12-28"
+verification:
+  method: "fetched-page"
+  confidence: "high"
+  notes: "Verified via Open Government CKAN API and direct HTTP 200 check."
+provenance:
+  discovered_via: "open-data-portal"
+  added_by: "col-transit"
+  added_date: "2026-12-28"

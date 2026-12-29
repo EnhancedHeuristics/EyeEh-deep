@@ -1,0 +1,32 @@
+id: winnipeg-art-gallery-qaumajuq
+name: WAG-Qaumajuq (Winnipeg Art Gallery)
+category: provincial-civic-museums
+jurisdiction: MB
+city: Winnipeg
+entry_type:
+  - museum-archive
+  - platform
+url: https://www.wag.ca/
+summary: 'Manitoba''s flagship public art gallery housing the Qaumajuq Inuit art centre and one of the world''s largest public collections of contemporary Inuit art alongside historical and modern works.'
+creators:
+  - Winnipeg Art Gallery
+coverage:
+  scope: provincial-regional
+access: free-open
+status: active
+key_metrics: Over 27,000 artworks in the permanent collection.
+tags:
+  - wag
+  - qaumajuq
+  - inuit-art
+  - winnipeg
+  - manitoba
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+  notes: Verified HTTP 200 via direct GET check; title Home » WAG.
+provenance:
+  discovered_via: web-search
+  added_by: col-culture-libraries
+  added_date: '2026-12-28'

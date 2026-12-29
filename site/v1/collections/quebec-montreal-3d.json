@@ -154,7 +154,7 @@
       "order": 10
     }
   ],
-  "count": 41,
+  "count": 59,
   "entries": [
     {
       "id": "accessibilite-transport-montreal",
@@ -266,6 +266,49 @@
       "dimension": "civic-transit"
     },
     {
+      "id": "atlas-eau-melccfp-qc",
+      "name": "Atlas de l'eau — MELCCFP Québec",
+      "category": "simulations",
+      "city": "Québec",
+      "entry_type": [
+        "web-app",
+        "scientific-portal"
+      ],
+      "url": "https://www.environnement.gouv.qc.ca/eau/atlas/",
+      "summary": "Interactive provincial hydrology and water-resource atlas published by Québec’s environment ministry visualizing watersheds, flood zones, monitoring stations, and aquatic indicators.",
+      "creators": [
+        "Ministère de l’Environnement, de la Lutte contre les changements climatiques, de la Faune et des Parcs"
+      ],
+      "coverage": {
+        "scope": "quebec-provincial"
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "water",
+        "hydrology",
+        "flood-zones",
+        "quebec",
+        "atlas"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "Verified HTTP 200 on environnement.gouv.qc.ca/eau/atlas/."
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "enrich-central-on-qc",
+        "added_date": "2026-12-28"
+      },
+      "collection": "quebec-montreal-3d",
+      "collection_name": "Québec & Montréal 3D Index",
+      "jurisdiction": "QC",
+      "category_name": "Climate, Flood & Analytical Simulations",
+      "dimension": "environment-climate"
+    },
+    {
       "id": "banq-numerique-archives",
       "name": "BAnQ numérique — Cartes, plans et archives patrimoniales",
       "category": "historical-temporal",
@@ -361,6 +404,112 @@
       "dimension": "3d-spatial"
     },
     {
+      "id": "ville-de-repentigny-carte",
+      "name": "Carte interactive — Ville de Repentigny",
+      "category": "interactive-web-maps",
+      "city": "Repentigny",
+      "entry_type": [
+        "web-app",
+        "platform"
+      ],
+      "url": "https://repentigny.ca/carte-interactive",
+      "related_urls": [
+        {
+          "label": "Repentigny ArcGIS Online Portal",
+          "url": "https://repentigny.maps.arcgis.com/home/index.html"
+        }
+      ],
+      "summary": "Interactive citizen map published by the City of Repentigny covering cycling infrastructure, parks, municipal facilities, libraries, and territory divisions.",
+      "creators": [
+        "Ville de Repentigny"
+      ],
+      "coverage": {
+        "scope": "greater-montreal"
+      },
+      "access": "free-open",
+      "status": "active",
+      "formats": [
+        "Esri REST",
+        "Web Map"
+      ],
+      "tags": [
+        "repentigny",
+        "lanaudiere",
+        "interactive-map",
+        "arcgis",
+        "municipal"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "Verified HTTP 200 on repentigny.ca/carte-interactive and repentigny.maps.arcgis.com."
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "enrich-central-on-qc",
+        "added_date": "2026-12-28"
+      },
+      "collection": "quebec-montreal-3d",
+      "collection_name": "Québec & Montréal 3D Index",
+      "jurisdiction": "QC",
+      "category_name": "Interactive 3D Web Maps & Viewers",
+      "dimension": "3d-spatial"
+    },
+    {
+      "id": "ville-de-terrebonne-cartes",
+      "name": "Cartes interactives — Ville de Terrebonne",
+      "category": "interactive-web-maps",
+      "city": "Terrebonne",
+      "entry_type": [
+        "web-app",
+        "platform"
+      ],
+      "url": "https://www.terrebonne.ca/cartes-interactives/",
+      "related_urls": [
+        {
+          "label": "Terrebonne ArcGIS Online Portal",
+          "url": "https://terrebonne.maps.arcgis.com/home/index.html"
+        }
+      ],
+      "summary": "Official interactive mapping hub for the City of Terrebonne providing web maps for urban planning, municipal services, ongoing construction, and Lanaudière territory layers.",
+      "creators": [
+        "Ville de Terrebonne"
+      ],
+      "coverage": {
+        "scope": "greater-montreal"
+      },
+      "access": "free-open",
+      "status": "active",
+      "formats": [
+        "Esri REST",
+        "Web Map"
+      ],
+      "tags": [
+        "terrebonne",
+        "lanaudiere",
+        "interactive-map",
+        "arcgis",
+        "gis"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "Verified HTTP 200 on terrebonne.ca/cartes-interactives/ and terrebonne.maps.arcgis.com."
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "enrich-central-on-qc",
+        "added_date": "2026-12-28"
+      },
+      "collection": "quebec-montreal-3d",
+      "collection_name": "Québec & Montréal 3D Index",
+      "jurisdiction": "QC",
+      "category_name": "Interactive 3D Web Maps & Viewers",
+      "dimension": "3d-spatial"
+    },
+    {
       "id": "cities-skylines-montreal-vanilla",
       "name": "Cities: Skylines — Montreal (Steam Workshop Map)",
       "category": "games-virtual-worlds",
@@ -400,6 +549,55 @@
       "city": "Montréal",
       "category_name": "Games, City Builders & Virtual Worlds",
       "dimension": "culture-community"
+    },
+    {
+      "id": "musee-civilisation-collections",
+      "name": "Collections en ligne — Musée de la civilisation",
+      "category": "historical-temporal",
+      "city": "Québec",
+      "entry_type": [
+        "museum-archive",
+        "platform"
+      ],
+      "url": "https://collections.mcq.org/",
+      "related_urls": [
+        {
+          "label": "Musée de la civilisation",
+          "url": "https://mcq.org/"
+        }
+      ],
+      "summary": "Online collections portal of the Musée de la civilisation in Québec City offering searchable access to historical artifacts, archival documents, and cultural heritage records.",
+      "creators": [
+        "Musée de la civilisation"
+      ],
+      "coverage": {
+        "scope": "quebec-city"
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "museum",
+        "quebec-city",
+        "heritage",
+        "collections",
+        "archives"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "Verified HTTP 200 on collections.mcq.org and mcq.org."
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "enrich-central-on-qc",
+        "added_date": "2026-12-28"
+      },
+      "collection": "quebec-montreal-3d",
+      "collection_name": "Québec & Montréal 3D Index",
+      "jurisdiction": "QC",
+      "category_name": "Historical Reconstructions & Open Archives",
+      "dimension": "heritage-archives"
     },
     {
       "id": "crdig-ulaval",
@@ -748,6 +946,160 @@
       "dimension": "civic-transit"
     },
     {
+      "id": "geohub-ville-de-longueuil",
+      "name": "GeoHub — Ville de Longueuil",
+      "category": "official-open-data",
+      "city": "Longueuil",
+      "entry_type": [
+        "open-data-portal",
+        "web-app"
+      ],
+      "url": "https://geohub.longueuil.quebec/",
+      "summary": "Official ArcGIS Hub geospatial portal for the City of Longueuil centralizing South Shore open datasets, zoning grids, cycling networks, property assessment layers, and interactive maps.",
+      "creators": [
+        "Ville de Longueuil"
+      ],
+      "coverage": {
+        "scope": "greater-montreal"
+      },
+      "access": "free-open",
+      "status": "active",
+      "formats": [
+        "GeoJSON",
+        "Shapefile",
+        "CSV",
+        "Esri REST"
+      ],
+      "tags": [
+        "longueuil",
+        "monteregie",
+        "geohub",
+        "arcgis",
+        "open-data"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "Verified HTTP 200 on geohub.longueuil.quebec."
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "enrich-central-on-qc",
+        "added_date": "2026-12-28"
+      },
+      "collection": "quebec-montreal-3d",
+      "collection_name": "Québec & Montréal 3D Index",
+      "jurisdiction": "QC",
+      "category_name": "Official & Open Geospatial Data",
+      "dimension": "geospatial-maps"
+    },
+    {
+      "id": "montreal-grands-parcs-donnees",
+      "name": "Grands parcs et espaces publics — Ville de Montréal",
+      "category": "official-open-data",
+      "city": "Montréal",
+      "entry_type": [
+        "dataset",
+        "open-data-portal"
+      ],
+      "url": "https://donnees.montreal.ca/dataset/grands-parcs-parcs-d-arrondissements-et-espaces-publics",
+      "summary": "Official City of Montréal open dataset mapping large urban parks, borough parks, and public green spaces across the Island of Montréal in downloadable geospatial formats.",
+      "creators": [
+        "Ville de Montréal"
+      ],
+      "coverage": {
+        "scope": "montreal-island"
+      },
+      "access": "free-open",
+      "status": "active",
+      "formats": [
+        "GeoJSON",
+        "Shapefile"
+      ],
+      "tags": [
+        "montreal",
+        "parks",
+        "green-space",
+        "open-data",
+        "geospatial"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "Verified HTTP 200 on donnees.montreal.ca dataset page."
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "enrich-central-on-qc",
+        "added_date": "2026-12-28"
+      },
+      "collection": "quebec-montreal-3d",
+      "collection_name": "Québec & Montréal 3D Index",
+      "jurisdiction": "QC",
+      "category_name": "Official & Open Geospatial Data",
+      "dimension": "geospatial-maps"
+    },
+    {
+      "id": "igo2-infra-geo-ouverte",
+      "name": "IGO2 — Infrastructure Géomatique Ouverte",
+      "category": "interactive-web-maps",
+      "city": "Québec",
+      "entry_type": [
+        "source-code",
+        "tool-library"
+      ],
+      "url": "https://github.com/infra-geo-ouverte/igo2",
+      "demo_url": "https://infra-geo-ouverte.github.io/igo2-lib/",
+      "related_urls": [
+        {
+          "label": "igo2-lib TypeScript Library",
+          "url": "https://github.com/infra-geo-ouverte/igo2-lib"
+        }
+      ],
+      "summary": "Open-source web GIS framework developed by Québec public-sector partners using Angular, TypeScript, and OpenLayers to power interactive provincial and municipal map viewers.",
+      "creators": [
+        "Infrastructure Géomatique Ouverte"
+      ],
+      "last_updated": "2026-12-22",
+      "coverage": {
+        "scope": "quebec-provincial"
+      },
+      "access": "free-open",
+      "status": "active",
+      "open_source": true,
+      "tech_stack": [
+        "TypeScript",
+        "Angular",
+        "OpenLayers"
+      ],
+      "key_metrics": "69 GitHub stars (igo2); 43 stars (igo2-lib, MIT)",
+      "tags": [
+        "igo2",
+        "quebec",
+        "openlayers",
+        "web-gis",
+        "open-source"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "github-api",
+        "confidence": "high",
+        "notes": "Verified via GitHub API (igo2: 69 stars, pushed 2026-12-22; igo2-lib: 43 stars, MIT)."
+      },
+      "provenance": {
+        "discovered_via": "github",
+        "added_by": "enrich-central-on-qc",
+        "added_date": "2026-12-28"
+      },
+      "collection": "quebec-montreal-3d",
+      "collection_name": "Québec & Montréal 3D Index",
+      "jurisdiction": "QC",
+      "category_name": "Interactive 3D Web Maps & Viewers",
+      "dimension": "3d-spatial"
+    },
+    {
       "id": "inspq-ilots-de-chaleur-urbains",
       "name": "INSPQ — Îlots de chaleur et de fraîcheur urbains (2020–2022)",
       "category": "simulations",
@@ -798,6 +1150,65 @@
       "city": "Montréal",
       "category_name": "Climate, Flood & Analytical Simulations",
       "dimension": "environment-climate"
+    },
+    {
+      "id": "rlidar-lidr-ulaval",
+      "name": "lidR — Airborne LiDAR Analysis Package (ULaval)",
+      "category": "lidar-photogrammetry",
+      "city": "Québec",
+      "entry_type": [
+        "source-code",
+        "tool-library"
+      ],
+      "url": "https://github.com/r-lidar/lidR",
+      "related_urls": [
+        {
+          "label": "The lidR Package Book",
+          "url": "https://r-lidar.github.io/lidRbook/"
+        }
+      ],
+      "summary": "Open-source R package originating from forestry geomatics research at Université Laval for reading, classifying, normalizing, and visualizing airborne LiDAR point clouds.",
+      "creators": [
+        "r-lidar",
+        "Université Laval"
+      ],
+      "last_updated": "2026-11-18",
+      "coverage": {
+        "scope": "quebec-provincial"
+      },
+      "access": "free-open",
+      "status": "active",
+      "license": "GPL-3.0",
+      "open_source": true,
+      "tech_stack": [
+        "R",
+        "C++",
+        "LAS/LAZ"
+      ],
+      "key_metrics": "725 GitHub stars",
+      "tags": [
+        "lidar",
+        "r-package",
+        "ulaval",
+        "forestry",
+        "point-cloud"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "github-api",
+        "confidence": "high",
+        "notes": "Verified via GitHub API (725 stars, GPL-3.0, pushed 2026-11-18) and HTTP 200 on lidRbook."
+      },
+      "provenance": {
+        "discovered_via": "github",
+        "added_by": "enrich-central-on-qc",
+        "added_date": "2026-12-28"
+      },
+      "collection": "quebec-montreal-3d",
+      "collection_name": "Québec & Montréal 3D Index",
+      "jurisdiction": "QC",
+      "category_name": "LiDAR, Point Clouds & Canopy Modeling",
+      "dimension": "geospatial-maps"
     },
     {
       "id": "luxterra-quebec-solar-lidar",
@@ -1266,6 +1677,54 @@
       "dimension": "culture-community"
     },
     {
+      "id": "supersplat-olympic-stadium-mtl",
+      "name": "Olympic Stadium Montréal — 3D Gaussian Splat",
+      "category": "lidar-photogrammetry",
+      "city": "Montréal",
+      "entry_type": [
+        "point-cloud",
+        "web-app"
+      ],
+      "url": "https://superspl.at/scene/27d35f1d",
+      "summary": "Publicly viewable 3D Gaussian Splatting capture of Montréal’s Olympic Stadium hosted on PlayCanvas SuperSplat for interactive browser exploration.",
+      "creators": [
+        "SuperSplat Community"
+      ],
+      "coverage": {
+        "scope": "montreal-island"
+      },
+      "access": "free-open",
+      "status": "active",
+      "tech_stack": [
+        "SuperSplat",
+        "PlayCanvas",
+        "3D Gaussian Splatting"
+      ],
+      "tags": [
+        "montreal",
+        "gaussian-splatting",
+        "olympic-stadium",
+        "3dgs",
+        "landmark"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "Verified HTTP 200 on superspl.at/scene/27d35f1d (title: Olympic Stadium - Montreal - SuperSplat)."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "enrich-central-on-qc",
+        "added_date": "2026-12-28"
+      },
+      "collection": "quebec-montreal-3d",
+      "collection_name": "Québec & Montréal 3D Index",
+      "jurisdiction": "QC",
+      "category_name": "LiDAR, Point Clouds & Canopy Modeling",
+      "dimension": "geospatial-maps"
+    },
+    {
       "id": "ouranos-portraits-climatiques",
       "name": "Ouranos — Portraits climatiques",
       "category": "simulations",
@@ -1510,6 +1969,149 @@
       "dimension": "3d-spatial"
     },
     {
+      "id": "rtc-quebec-donnees-ouvertes",
+      "name": "RTC Québec — Données ouvertes (GTFS)",
+      "category": "underground-indoor-transit",
+      "city": "Québec",
+      "entry_type": [
+        "dataset",
+        "telemetry-feed"
+      ],
+      "url": "https://www.rtcquebec.ca/donnees-ouvertes",
+      "related_urls": [
+        {
+          "label": "Direct GTFS Archive",
+          "url": "https://cdn.rtcquebec.ca/Site_Internet/DonneesOuvertes/googletransit.zip"
+        }
+      ],
+      "summary": "Open data hub for the Réseau de transport de la Capitale publishing static GTFS schedules, routes, and stops supporting transit mapping and routing across Québec City.",
+      "creators": [
+        "Réseau de transport de la Capitale"
+      ],
+      "coverage": {
+        "scope": "quebec-city"
+      },
+      "access": "free-open",
+      "status": "active",
+      "formats": [
+        "GTFS",
+        "Shapefile"
+      ],
+      "tags": [
+        "rtc",
+        "quebec-city",
+        "gtfs",
+        "transit",
+        "open-data"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "Verified HTTP 200 on rtcquebec.ca/donnees-ouvertes and HEAD 200 on googletransit.zip."
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "enrich-central-on-qc",
+        "added_date": "2026-12-28"
+      },
+      "collection": "quebec-montreal-3d",
+      "collection_name": "Québec & Montréal 3D Index",
+      "jurisdiction": "QC",
+      "category_name": "Underground RÉSO, Transit & Indoor 3D",
+      "dimension": "civic-transit"
+    },
+    {
+      "id": "rtl-longueuil-donnees-ouvertes",
+      "name": "RTL Longueuil — Données ouvertes",
+      "category": "underground-indoor-transit",
+      "city": "Longueuil",
+      "entry_type": [
+        "dataset",
+        "telemetry-feed"
+      ],
+      "url": "https://www.rtl-longueuil.qc.ca/donnees-ouvertes",
+      "summary": "Open data portal for the Réseau de transport de Longueuil publishing GTFS schedule feeds and real-time transit data serving the Longueuil agglomeration.",
+      "creators": [
+        "Réseau de transport de Longueuil"
+      ],
+      "coverage": {
+        "scope": "greater-montreal"
+      },
+      "access": "free-open",
+      "status": "active",
+      "formats": [
+        "GTFS",
+        "GTFS-RT"
+      ],
+      "tags": [
+        "rtl",
+        "longueuil",
+        "gtfs",
+        "transit",
+        "open-data"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "Verified HTTP 200 on rtl-longueuil.qc.ca/donnees-ouvertes."
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "enrich-central-on-qc",
+        "added_date": "2026-12-28"
+      },
+      "collection": "quebec-montreal-3d",
+      "collection_name": "Québec & Montréal 3D Index",
+      "jurisdiction": "QC",
+      "category_name": "Underground RÉSO, Transit & Indoor 3D",
+      "dimension": "civic-transit"
+    },
+    {
+      "id": "repertoire-patrimoine-culturel-qc",
+      "name": "Répertoire du patrimoine culturel du Québec",
+      "category": "historical-temporal",
+      "city": "Québec",
+      "entry_type": [
+        "museum-archive",
+        "registry"
+      ],
+      "url": "https://www.patrimoine-culturel.gouv.qc.ca/",
+      "summary": "Authoritative heritage registry operated by the Ministère de la Culture et des Communications indexing classified buildings, heritage districts, historic sites, and cultural assets across Québec.",
+      "creators": [
+        "Ministère de la Culture et des Communications du Québec"
+      ],
+      "coverage": {
+        "scope": "quebec-provincial"
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "heritage",
+        "patrimoine",
+        "quebec",
+        "architecture",
+        "registry"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "Verified HTTP 200 on patrimoine-culturel.gouv.qc.ca (canonical URL without jsessionid)."
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "enrich-central-on-qc",
+        "added_date": "2026-12-28"
+      },
+      "collection": "quebec-montreal-3d",
+      "collection_name": "Québec & Montréal 3D Index",
+      "jurisdiction": "QC",
+      "category_name": "Historical Reconstructions & Open Archives",
+      "dimension": "heritage-archives"
+    },
+    {
       "id": "sketchfab-montreal-tag",
       "name": "Sketchfab — Montréal 3D Models Tag",
       "category": "asset-models-3d-printing",
@@ -1551,6 +2153,59 @@
       "city": "Montréal",
       "category_name": "Downloadable 3D Assets & Printable Models",
       "dimension": "3d-spatial"
+    },
+    {
+      "id": "stl-laval-donnees-ouvertes",
+      "name": "STL Laval — Développeurs et données ouvertes (GTFS)",
+      "category": "underground-indoor-transit",
+      "city": "Laval",
+      "entry_type": [
+        "dataset",
+        "telemetry-feed"
+      ],
+      "url": "https://stlaval.ca/affaires/donnees-ouvertes",
+      "related_urls": [
+        {
+          "label": "Direct GTFS Archive",
+          "url": "https://stlaval.ca/datas/opendata/GTF_STL.zip"
+        }
+      ],
+      "summary": "Developer and open data portal for the Société de transport de Laval providing planned GTFS schedule archives and real-time transit feed resources for Laval.",
+      "creators": [
+        "Société de transport de Laval"
+      ],
+      "coverage": {
+        "scope": "laval"
+      },
+      "access": "free-open",
+      "status": "active",
+      "formats": [
+        "GTFS",
+        "GTFS-RT"
+      ],
+      "tags": [
+        "stl",
+        "laval",
+        "gtfs",
+        "transit",
+        "open-data"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "Verified HTTP 200 on stlaval.ca/affaires/donnees-ouvertes and HEAD 200 on GTF_STL.zip."
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "enrich-central-on-qc",
+        "added_date": "2026-12-28"
+      },
+      "collection": "quebec-montreal-3d",
+      "collection_name": "Québec & Montréal 3D Index",
+      "jurisdiction": "QC",
+      "category_name": "Underground RÉSO, Transit & Indoor 3D",
+      "dimension": "civic-transit"
     },
     {
       "id": "stm-bus-gtfs-realtime",
@@ -1598,6 +2253,49 @@
       "city": "Montréal",
       "category_name": "Digital Twins & Real-Time City Feeds",
       "dimension": "3d-spatial"
+    },
+    {
+      "id": "sts-sherbrooke-transport",
+      "name": "STS — Société de transport de Sherbrooke",
+      "category": "underground-indoor-transit",
+      "city": "Sherbrooke",
+      "entry_type": [
+        "platform",
+        "civic-tool"
+      ],
+      "url": "https://www.sts.qc.ca/",
+      "summary": "Official transit agency portal for the Société de transport de Sherbrooke serving route maps, stop schedules, and public mobility information in the Estrie region.",
+      "creators": [
+        "Société de transport de Sherbrooke"
+      ],
+      "coverage": {
+        "scope": "sherbrooke"
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "sts",
+        "sherbrooke",
+        "estrie",
+        "transit",
+        "mobility"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "Verified HTTP 200 on sts.qc.ca."
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "enrich-central-on-qc",
+        "added_date": "2026-12-28"
+      },
+      "collection": "quebec-montreal-3d",
+      "collection_name": "Québec & Montréal 3D Index",
+      "jurisdiction": "QC",
+      "category_name": "Underground RÉSO, Transit & Indoor 3D",
+      "dimension": "civic-transit"
     },
     {
       "id": "ville-de-gatineau-zones-inondables",
@@ -1686,6 +2384,59 @@
       "provenance": {
         "discovered_via": "open-data-portal",
         "added_by": "antigravity-agent",
+        "added_date": "2026-12-28"
+      },
+      "collection": "quebec-montreal-3d",
+      "collection_name": "Québec & Montréal 3D Index",
+      "jurisdiction": "QC",
+      "category_name": "Official & Open Geospatial Data",
+      "dimension": "geospatial-maps"
+    },
+    {
+      "id": "ville-de-levis-geomatique",
+      "name": "Ville de Lévis — Portail et SIG",
+      "category": "official-open-data",
+      "city": "Lévis",
+      "entry_type": [
+        "open-data-portal",
+        "web-app"
+      ],
+      "url": "https://levis.maps.arcgis.com/home/index.html",
+      "related_urls": [
+        {
+          "label": "Ville de Lévis",
+          "url": "https://levis.ca/"
+        }
+      ],
+      "summary": "Municipal ArcGIS Online mapping portal for the City of Lévis covering zoning, urban planning, municipal boundaries, and public infrastructure across the South Shore of Québec City.",
+      "creators": [
+        "Ville de Lévis"
+      ],
+      "coverage": {
+        "scope": "quebec-city"
+      },
+      "access": "free-open",
+      "status": "active",
+      "formats": [
+        "Esri REST",
+        "Web Map"
+      ],
+      "tags": [
+        "levis",
+        "chaudiere-appalaches",
+        "arcgis",
+        "gis",
+        "municipal"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "Verified HTTP 200 on levis.maps.arcgis.com/home/index.html and levis.ca. Données Québec org page blocked bot UA with HTTP 405."
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "enrich-central-on-qc",
         "added_date": "2026-12-28"
       },
       "collection": "quebec-montreal-3d",
@@ -2164,6 +2915,157 @@
       "provenance": {
         "discovered_via": "open-data-portal",
         "added_by": "antigravity-agent",
+        "added_date": "2026-12-28"
+      },
+      "collection": "quebec-montreal-3d",
+      "collection_name": "Québec & Montréal 3D Index",
+      "jurisdiction": "QC",
+      "category_name": "Official & Open Geospatial Data",
+      "dimension": "geospatial-maps"
+    },
+    {
+      "id": "ville-de-saguenay-cartes",
+      "name": "Ville de Saguenay — Portail et cartographie",
+      "category": "official-open-data",
+      "city": "Saguenay",
+      "entry_type": [
+        "platform",
+        "open-data-portal"
+      ],
+      "url": "https://ville.saguenay.ca/",
+      "related_urls": [
+        {
+          "label": "Données Québec — Saguenay",
+          "url": "https://www.donneesquebec.ca/recherche/organization/ville-de-saguenay"
+        }
+      ],
+      "summary": "Official portal of the City of Saguenay giving citizens access to its JMapWeb interactive map, zoning plans across Chicoutimi, Jonquière, and La Baie, and regional datasets.",
+      "creators": [
+        "Ville de Saguenay"
+      ],
+      "coverage": {
+        "scope": "quebec-provincial"
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "saguenay",
+        "chicoutimi",
+        "gis",
+        "zoning",
+        "open-data"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "Verified HTTP 200 on ville.saguenay.ca; Données Québec org URL returned WAF HTTP 405."
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "enrich-central-on-qc",
+        "added_date": "2026-12-28"
+      },
+      "collection": "quebec-montreal-3d",
+      "collection_name": "Québec & Montréal 3D Index",
+      "jurisdiction": "QC",
+      "category_name": "Official & Open Geospatial Data",
+      "dimension": "geospatial-maps"
+    },
+    {
+      "id": "ville-de-sjsr-gis",
+      "name": "Ville de Saint-Jean-sur-Richelieu — Portail SIG",
+      "category": "official-open-data",
+      "city": "Saint-Jean-sur-Richelieu",
+      "entry_type": [
+        "web-app",
+        "open-data-portal"
+      ],
+      "url": "https://sjsr.maps.arcgis.com/home/index.html",
+      "related_urls": [
+        {
+          "label": "Ville de Saint-Jean-sur-Richelieu",
+          "url": "https://sjsr.ca/"
+        }
+      ],
+      "summary": "Municipal ArcGIS Online portal for Saint-Jean-sur-Richelieu hosting public zoning, district, planning, and civic infrastructure maps in the Haut-Richelieu region.",
+      "creators": [
+        "Ville de Saint-Jean-sur-Richelieu"
+      ],
+      "coverage": {
+        "scope": "greater-montreal"
+      },
+      "access": "free-open",
+      "status": "active",
+      "formats": [
+        "Esri REST",
+        "Web Map"
+      ],
+      "tags": [
+        "saint-jean-sur-richelieu",
+        "monteregie",
+        "arcgis",
+        "gis",
+        "municipal"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "Verified HTTP 200 on sjsr.maps.arcgis.com/home/index.html and sjsr.ca."
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "enrich-central-on-qc",
+        "added_date": "2026-12-28"
+      },
+      "collection": "quebec-montreal-3d",
+      "collection_name": "Québec & Montréal 3D Index",
+      "jurisdiction": "QC",
+      "category_name": "Official & Open Geospatial Data",
+      "dimension": "geospatial-maps"
+    },
+    {
+      "id": "ville-de-trois-rivieres-cartes",
+      "name": "Ville de Trois-Rivières — Cartes et géomatique",
+      "category": "official-open-data",
+      "city": "Trois-Rivières",
+      "entry_type": [
+        "platform",
+        "open-data-portal"
+      ],
+      "url": "https://www.v3r.net/",
+      "related_urls": [
+        {
+          "label": "Données Québec — Trois-Rivières",
+          "url": "https://www.donneesquebec.ca/recherche/organization/ville-de-trois-rivieres"
+        }
+      ],
+      "summary": "Official portal of the City of Trois-Rivières providing access to its multiplatform interactive citizen map, JMap urban-planning GIS viewer, and Mauricie municipal datasets.",
+      "creators": [
+        "Ville de Trois-Rivières"
+      ],
+      "coverage": {
+        "scope": "quebec-provincial"
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "trois-rivieres",
+        "mauricie",
+        "jmap",
+        "gis",
+        "open-data"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "Verified HTTP 200 on v3r.net; Données Québec org URL returned WAF HTTP 405."
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "enrich-central-on-qc",
         "added_date": "2026-12-28"
       },
       "collection": "quebec-montreal-3d",

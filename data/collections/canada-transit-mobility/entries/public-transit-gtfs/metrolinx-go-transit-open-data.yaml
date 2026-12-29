@@ -1,0 +1,40 @@
+id: "metrolinx-go-transit-open-data"
+name: "Metrolinx / GO Transit Open Data & GTFS"
+category: "public-transit-gtfs"
+jurisdiction: "ON"
+entry_type:
+  - "open-data-portal"
+  - "dataset"
+url: "https://www.metrolinx.com/en/about-us/open-data"
+related_urls:
+  - label: "GO Transit Software Developers"
+    url: "https://www.gotransit.com/en/partner-with-us/software-developers"
+summary: "Official Metrolinx open data portal and GO Transit developer hub providing regularly updated static GTFS feeds for GO Transit and UP Express alongside network shapefiles and API registration."
+creators:
+  - "Metrolinx"
+  - "GO Transit"
+coverage:
+  scope: "regional-corridor"
+  area_notes: "Greater Golden Horseshoe, Ontario"
+access: "free-open"
+status: "active"
+formats:
+  - "GTFS"
+  - "GTFS-RT"
+  - "SHP"
+  - "REST API"
+tags:
+  - "go-transit"
+  - "metrolinx"
+  - "gtfs"
+  - "ontario"
+  - "up-express"
+last_verified: "2026-12-28"
+verification:
+  method: "fetched-page"
+  confidence: "high"
+  notes: "Both primary and related developer URLs returned HTTP 200 OK."
+provenance:
+  discovered_via: "open-data-portal"
+  added_by: "col-transit"
+  added_date: "2026-12-28"

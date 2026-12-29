@@ -1,0 +1,35 @@
+id: "can-bics-chatr-lab"
+name: "Can-BICS Active Transportation Classification (CHATR Lab)"
+category: "road-511-active-mobility"
+jurisdiction: "CA"
+entry_type:
+  - "scientific-portal"
+  - "dataset"
+url: "https://chatrlab.ca/"
+summary: "Research portal of the Cities, Health, and Active Transportation Research (CHATR) Lab stewarding the Canadian Bikeway Comfort and Safety (Can-BICS) classification system used nationally to standardize cycling infrastructure data."
+creators:
+  - "CHATR Lab"
+  - "Simon Fraser University"
+coverage:
+  scope: "canada-wide"
+access: "free-open"
+status: "active"
+formats:
+  - "Classification Framework"
+  - "Web Portal"
+  - "Open Data"
+tags:
+  - "can-bics"
+  - "cycling"
+  - "active-mobility"
+  - "research"
+  - "sfu"
+last_verified: "2026-12-28"
+verification:
+  method: "fetched-page"
+  confidence: "high"
+  notes: "CHATR Lab homepage returned HTTP 200 OK; Can-BICS details cross-verified via search."
+provenance:
+  discovered_via: "academic"
+  added_by: "col-transit"
+  added_date: "2026-12-28"

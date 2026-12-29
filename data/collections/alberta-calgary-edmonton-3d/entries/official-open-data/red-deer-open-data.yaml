@@ -1,0 +1,34 @@
+id: red-deer-open-data
+name: City of Red Deer Open Data Catalogue
+category: official-open-data
+city: Red Deer
+entry_type:
+  - open-data-portal
+  - dataset
+url: https://data.reddeer.ca/
+summary: Official municipal open data portal for Red Deer, Alberta providing downloadable spatial and civic datasets including neighbourhood boundaries, parcel addresses, and road networks.
+creators:
+  - City of Red Deer
+coverage:
+  scope: alberta-provincial
+  area_notes: City of Red Deer in central Alberta.
+access: free-open
+status: active
+formats:
+  - Shapefile
+  - KMZ
+  - API
+tags:
+  - red-deer
+  - alberta
+  - open-data
+  - gis
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+  notes: HTTP 200 verified ('Datasets List - Red Deer Open Data').
+provenance:
+  discovered_via: open-data-portal
+  added_by: enrich-west-prairies
+  added_date: '2026-12-28'

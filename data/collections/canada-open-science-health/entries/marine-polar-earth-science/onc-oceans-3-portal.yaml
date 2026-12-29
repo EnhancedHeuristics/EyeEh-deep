@@ -1,0 +1,40 @@
+id: "onc-oceans-3-portal"
+name: "Ocean Networks Canada — Oceans 3.0 Data Portal"
+category: "marine-polar-earth-science"
+entry_type:
+  - "telemetry-feed"
+  - "scientific-portal"
+  - "dataset"
+  - "api-tiles"
+url: "https://data.oceannetworks.ca/"
+related_urls:
+  - label: "Ocean Networks Canada"
+    url: "https://www.oceannetworks.ca/"
+summary: "Open ocean-observing data portal delivering real-time and archived seafloor observatory telemetry, hydrophones, video, and environmental time-series from Canada's Pacific, Arctic, and Atlantic coasts."
+creators:
+  - "Ocean Networks Canada"
+  - "University of Victoria"
+coverage:
+  scope: "canada-wide"
+access: "free-open"
+status: "active"
+formats:
+  - "JSON"
+  - "CSV"
+  - "NetCDF"
+  - "HTML"
+tags:
+  - "ocean"
+  - "observatory"
+  - "telemetry"
+  - "marine"
+  - "arctic"
+  - "canada"
+last_verified: "2026-12-28"
+verification:
+  method: "fetched-page"
+  confidence: "high"
+provenance:
+  discovered_via: "academic"
+  added_by: "col-science-health"
+  added_date: "2026-12-28"

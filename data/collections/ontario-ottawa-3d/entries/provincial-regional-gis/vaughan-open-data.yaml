@@ -1,0 +1,35 @@
+id: vaughan-open-data
+name: City of Vaughan Open Data Hub
+category: provincial-regional-gis
+city: Vaughan
+entry_type:
+  - open-data-portal
+  - dataset
+url: https://data-vaughan.opendata.arcgis.com/
+summary: 'ArcGIS Hub open data catalogue for the City of Vaughan providing municipal boundaries, parcel fabric, road networks, planning layers, and infrastructure datasets in York Region.'
+creators:
+  - City of Vaughan
+coverage:
+  scope: ontario-provincial
+access: free-open
+status: active
+formats:
+  - GeoJSON
+  - Shapefile
+  - CSV
+  - Esri REST
+tags:
+  - vaughan
+  - york-region
+  - open-data
+  - arcgis
+  - gis
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+  notes: Verified HTTP 200 on data-vaughan.opendata.arcgis.com.
+provenance:
+  discovered_via: open-data-portal
+  added_by: enrich-central-on-qc
+  added_date: '2026-12-28'

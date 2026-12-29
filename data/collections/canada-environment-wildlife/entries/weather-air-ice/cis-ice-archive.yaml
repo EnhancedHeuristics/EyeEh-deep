@@ -1,0 +1,31 @@
+id: "cis-ice-archive"
+name: "Canadian Ice Service Historical Ice Archive"
+category: "weather-air-ice"
+jurisdiction: "CA"
+entry_type:
+  - "archive"
+  - "dataset"
+url: "https://iceweb1.cis.ec.gc.ca/Archive/page1.xhtml"
+summary: "Searchable historical archive of regional sea-ice and lake-ice charts, image products, and stage-of-development records published by the Canadian Ice Service."
+creators:
+  - "Environment and Climate Change Canada (Canadian Ice Service)"
+coverage:
+  scope: "coastal-marine"
+access: "free-open"
+status: "active"
+license: "Open Government Licence - Canada"
+tags:
+  - "sea-ice"
+  - "archive"
+  - "charts"
+  - "arctic"
+  - "eccc"
+last_verified: "2026-12-28"
+verification:
+  method: "fetched-page"
+  confidence: "high"
+  notes: "HTTP 200 verified; title 'Archive Search'."
+provenance:
+  discovered_via: "web-search"
+  added_by: "col-climate-nature"
+  added_date: "2026-12-28"

@@ -1,0 +1,37 @@
+id: "national-hydro-network-nhn"
+name: "National Hydro Network (NHN) — GeoBase Series"
+category: "hydrology-water-quality"
+jurisdiction: "CA"
+entry_type:
+  - "dataset"
+  - "api-tiles"
+url: "https://open.canada.ca/data/en/dataset/a4b190fe-e090-4e6d-881e-b87956c07977"
+summary: "Foundational Natural Resources Canada geospatial dataset describing Canada's inland surface waters—lakes, reservoirs, rivers, streams, canals, islands, and obstacles—organized by watershed work units at 1:50,000 scale or better."
+creators:
+  - "Natural Resources Canada (GeoBase)"
+coverage:
+  scope: "canada-wide"
+access: "free-open"
+status: "active"
+license: "Open Government Licence - Canada"
+formats:
+  - "Shapefile"
+  - "FGDB"
+  - "GML"
+  - "KMZ"
+  - "WMS"
+tags:
+  - "hydrography"
+  - "nhn"
+  - "watersheds"
+  - "nrcan"
+  - "geobase"
+last_verified: "2026-12-28"
+verification:
+  method: "fetched-page"
+  confidence: "high"
+  notes: "HTTP 200 verified via curl.exe on open.canada.ca."
+provenance:
+  discovered_via: "open-data-portal"
+  added_by: "col-climate-nature"
+  added_date: "2026-12-28"

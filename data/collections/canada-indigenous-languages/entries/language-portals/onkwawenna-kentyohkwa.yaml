@@ -1,0 +1,31 @@
+id: 'onkwawenna-kentyohkwa'
+name: Onkwawenna Kentyohkwa
+category: 'language-portals'
+jurisdiction: 'ON'
+entry_type:
+  - platform
+  - 'language-resource'
+url: 'https://onkwawenna.info/'
+summary: 'Kanien''kéha (Mohawk) adult immersion school portal at Six Nations of the Grand River sharing root-word learning methodologies and interactive verb-building tools.'
+creators:
+  - Onkwawenna Kentyohkwa
+coverage:
+  scope: 'provincial-territorial'
+  area_notes: 'Six Nations of the Grand River Territory, Ontario.'
+access: 'free-open'
+status: active
+tags:
+  - mohawk
+  - kanienkeha
+  - immersion
+  - ontario
+  - 'six-nations'
+last_verified: '2026-12-28'
+verification:
+  method: 'fetched-page'
+  confidence: high
+  notes: 'HTTP 200 verified via urllib GET (title: Onkwawenna Kentyohkwa).'
+provenance:
+  discovered_via: 'web-search'
+  added_by: 'col-indigenous-languages'
+  added_date: '2026-12-28'

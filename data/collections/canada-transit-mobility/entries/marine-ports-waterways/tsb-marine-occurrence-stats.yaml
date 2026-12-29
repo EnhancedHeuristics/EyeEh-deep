@@ -1,0 +1,36 @@
+id: "tsb-marine-occurrence-stats"
+name: "TSB Monthly Marine Occurrence Statistics"
+category: "marine-ports-waterways"
+jurisdiction: "CA"
+entry_type:
+  - "dataset"
+url: "https://open.canada.ca/data/en/dataset/e5c5625c-2143-4b31-b050-33e0aa083395"
+related_urls:
+  - label: "Annual Marine Occurrence Statistics"
+    url: "https://open.canada.ca/data/en/dataset/3bd6b4ac-0050-4cb3-b427-020813a5a8b0"
+summary: "Monthly and annual Transportation Safety Board of Canada open datasets tracking marine transportation occurrences, incidents, and vessel safety statistics across Canadian waters."
+creators:
+  - "Transportation Safety Board of Canada"
+last_updated: "2026-12-24"
+coverage:
+  scope: "canada-wide"
+access: "free-open"
+status: "active"
+license: "Open Government Licence - Canada"
+formats:
+  - "CSV"
+  - "Open Data"
+tags:
+  - "marine"
+  - "safety"
+  - "tsb"
+  - "open-data"
+last_verified: "2026-12-28"
+verification:
+  method: "fetched-page"
+  confidence: "high"
+  notes: "Verified via Open Government CKAN API and direct HTTP 200 check."
+provenance:
+  discovered_via: "open-data-portal"
+  added_by: "col-transit"
+  added_date: "2026-12-28"

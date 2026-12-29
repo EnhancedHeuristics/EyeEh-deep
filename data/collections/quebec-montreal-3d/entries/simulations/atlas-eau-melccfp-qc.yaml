@@ -1,0 +1,30 @@
+id: atlas-eau-melccfp-qc
+name: 'Atlas de l''eau — MELCCFP Québec'
+category: simulations
+city: Québec
+entry_type:
+  - web-app
+  - scientific-portal
+url: https://www.environnement.gouv.qc.ca/eau/atlas/
+summary: 'Interactive provincial hydrology and water-resource atlas published by Québec’s environment ministry visualizing watersheds, flood zones, monitoring stations, and aquatic indicators.'
+creators:
+  - 'Ministère de l’Environnement, de la Lutte contre les changements climatiques, de la Faune et des Parcs'
+coverage:
+  scope: quebec-provincial
+access: free-open
+status: active
+tags:
+  - water
+  - hydrology
+  - flood-zones
+  - quebec
+  - atlas
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+  notes: Verified HTTP 200 on environnement.gouv.qc.ca/eau/atlas/.
+provenance:
+  discovered_via: open-data-portal
+  added_by: enrich-central-on-qc
+  added_date: '2026-12-28'

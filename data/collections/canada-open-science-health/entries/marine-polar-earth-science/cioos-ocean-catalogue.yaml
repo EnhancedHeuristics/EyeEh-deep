@@ -1,0 +1,35 @@
+id: "cioos-ocean-catalogue"
+name: "CIOOS Ocean Data Catalogue"
+category: "marine-polar-earth-science"
+entry_type:
+  - "scientific-portal"
+  - "dataset"
+  - "open-data-portal"
+url: "https://catalogue.cioos.ca/"
+summary: "Canadian Integrated Ocean Observing System (CIOOS) federated catalogue providing discovery and open access to oceanographic, coastal, and marine biodiversity datasets across Pacific, Atlantic, and St. Lawrence regions."
+creators:
+  - "Canadian Integrated Ocean Observing System"
+coverage:
+  scope: "canada-wide"
+access: "free-open"
+status: "active"
+formats:
+  - "NetCDF"
+  - "CSV"
+  - "JSON"
+  - "HTML"
+tags:
+  - "cioos"
+  - "ocean"
+  - "marine"
+  - "federated-catalogue"
+  - "canada"
+last_verified: "2026-12-28"
+verification:
+  method: "search-snippet"
+  confidence: "medium"
+  notes: "HTTP 403 to Python urllib user agent; HTTP 200 confirmed via curl.exe -I and verified via web search."
+provenance:
+  discovered_via: "web-search"
+  added_by: "col-science-health"
+  added_date: "2026-12-28"

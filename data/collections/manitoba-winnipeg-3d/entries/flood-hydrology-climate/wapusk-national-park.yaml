@@ -1,0 +1,31 @@
+id: wapusk-national-park
+name: Wapusk National Park — Parks Canada Portal
+category: flood-hydrology-climate
+city: Churchill
+entry_type:
+  - platform
+  - archive
+url: https://parks.canada.ca/pn-np/mb/wapusk
+summary: Official Parks Canada portal for Wapusk National Park east of Churchill covering subarctic wetland ecosystems, polar bear maternity denning areas, and Hudson Bay coastal conservation.
+creators:
+  - Parks Canada
+coverage:
+  scope: manitoba-provincial
+  area_notes: Northeastern Manitoba along Hudson Bay.
+access: free-open
+status: active
+tags:
+  - churchill
+  - wapusk
+  - parks-canada
+  - arctic
+  - conservation
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+  notes: HTTP 200 verified ('Wapusk National Park').
+provenance:
+  discovered_via: web-search
+  added_by: enrich-west-prairies
+  added_date: '2026-12-28'

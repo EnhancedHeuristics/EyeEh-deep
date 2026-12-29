@@ -1,0 +1,34 @@
+id: "hicc-infrastructure-projects-dataset"
+name: "Infrastructure Canada Projects Open Dataset"
+category: "housing-real-estate"
+jurisdiction: "CA"
+entry_type:
+  - "dataset"
+  - "open-data-portal"
+url: "https://open.canada.ca/data/en/dataset/beee0771-dab9-4be8-9b80-f8e8b3fdfd9d"
+summary: "Official Open Government Portal dataset published by Housing, Infrastructure and Communities Canada detailing approved federal infrastructure projects, program streams, recipient categories, and locations."
+creators:
+  - "Housing, Infrastructure and Communities Canada"
+coverage:
+  scope: "canada-wide"
+access: "free-open"
+status: "active"
+license: "Open Government Licence - Canada"
+formats:
+  - "CSV"
+  - "JSON"
+  - "HTML"
+tags:
+  - "infrastructure"
+  - "open-data"
+  - "funding"
+  - "projects"
+  - "federal"
+last_verified: "2026-12-28"
+verification:
+  method: "fetched-page"
+  confidence: "high"
+provenance:
+  discovered_via: "open-data-portal"
+  added_by: "col-economy-housing"
+  added_date: "2026-12-28"

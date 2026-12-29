@@ -1,0 +1,30 @@
+id: crkn-rcdr
+name: Canadian Research Knowledge Network (CRKN / RCDR)
+category: open-publishing-journals
+jurisdiction: CA
+entry_type:
+  - platform
+  - archive
+  - scientific-portal
+url: https://www.crkn-rcdr.ca/en
+summary: National consortium of Canadian universities advancing sustainable access to digital scholarly content, open-access publishing agreements, persistent identifiers, and heritage preservation.
+creators:
+  - Canadian Research Knowledge Network (CRKN / RCDR)
+coverage:
+  scope: pan-canadian
+access: free-open
+status: active
+tags:
+  - consortium
+  - open-access
+  - scholarly-communication
+  - bilingual
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+  notes: Verified HTTP 200 via direct urllib GET check.
+provenance:
+  discovered_via: web-search
+  added_by: col-education-oer
+  added_date: '2026-12-28'

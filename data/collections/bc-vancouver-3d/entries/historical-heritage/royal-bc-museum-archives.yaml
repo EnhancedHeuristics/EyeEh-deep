@@ -1,0 +1,32 @@
+id: royal-bc-museum-archives
+name: Royal BC Museum & BC Archives Collections
+category: historical-heritage
+city: Victoria
+entry_type:
+  - museum-archive
+  - archive
+url: https://collections.royalbcmuseum.bc.ca/
+summary: Digital collections portal of the Royal BC Museum and BC Archives indexing historic photographs, cartographic maps, textual records, and natural/human history artifacts from across British Columbia.
+creators:
+  - Royal BC Museum
+  - BC Archives
+coverage:
+  scope: victoria-crd
+  area_notes: Province-wide heritage holdings curated in Victoria, BC.
+access: free-open
+status: active
+tags:
+  - victoria
+  - museum
+  - bc-archives
+  - heritage
+  - maps
+last_verified: '2026-12-28'
+verification:
+  method: search-snippet
+  confidence: medium
+  notes: HTTP 200 returned browser-verification challenge; metadata confirmed via search results.
+provenance:
+  discovered_via: web-search
+  added_by: enrich-west-prairies
+  added_date: '2026-12-28'

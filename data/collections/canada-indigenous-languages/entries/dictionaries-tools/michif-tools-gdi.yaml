@@ -1,0 +1,32 @@
+id: 'michif-tools-gdi'
+name: Gabriel Dumont Institute Michif Language Tools
+category: 'dictionaries-tools'
+jurisdiction: SK
+entry_type:
+  - platform
+  - 'language-resource'
+  - 'audio-media'
+url: 'https://www.metismuseum.ca/michif_tools.php'
+summary: Digital Michif language toolkit hosted by the Gabriel Dumont Institute offering Heritage Michif and Northern Michif dictionaries with spoken audio by fluent Métis language keepers.
+creators:
+  - Gabriel Dumont Institute
+coverage:
+  scope: 'regional-multi-province'
+  area_notes: 'Métis homeland across Saskatchewan, Manitoba, Alberta, and neighbouring regions.'
+access: 'free-open'
+status: active
+tags:
+  - michif
+  - metis
+  - dictionary
+  - audio
+  - saskatchewan
+last_verified: '2026-12-28'
+verification:
+  method: 'fetched-page'
+  confidence: high
+  notes: 'HTTP 200 verified via urllib GET (title: The Virtual Museum of Métis History and Culture).'
+provenance:
+  discovered_via: 'web-search'
+  added_by: 'col-indigenous-languages'
+  added_date: '2026-12-28'

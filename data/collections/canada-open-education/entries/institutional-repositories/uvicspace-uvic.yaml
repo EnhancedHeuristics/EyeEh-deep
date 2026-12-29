@@ -1,0 +1,34 @@
+id: uvicspace-uvic
+name: UVicSpace (University of Victoria)
+category: institutional-repositories
+jurisdiction: BC
+city: Victoria
+entry_type:
+  - archive
+  - platform
+  - research-paper
+url: https://dspace.library.uvic.ca/
+summary: University of Victoria open-access digital repository preserving theses, dissertations, faculty publications, and scholarly outputs.
+creators:
+  - University of Victoria Libraries
+coverage:
+  scope: university-repository
+access: free-open
+status: active
+tech_stack:
+  - DSpace
+tags:
+  - repository
+  - open-access
+  - uvic
+  - british-columbia
+  - theses
+last_verified: '2026-12-28'
+verification:
+  method: search-snippet
+  confidence: medium
+  notes: Automated urllib and curl.exe checks received HTTP 403 WAF response. Confirmed active via search snippets.
+provenance:
+  discovered_via: web-search
+  added_by: col-education-oer
+  added_date: '2026-12-28'

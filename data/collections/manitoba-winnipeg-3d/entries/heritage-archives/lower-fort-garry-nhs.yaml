@@ -1,0 +1,30 @@
+id: lower-fort-garry-nhs
+name: Lower Fort Garry National Historic Site
+category: heritage-archives
+city: Selkirk
+entry_type:
+  - museum-archive
+  - archive
+url: https://parks.canada.ca/lhn-nhs/mb/fortgarry
+summary: Official Parks Canada site for Lower Fort Garry along the Red River north of Winnipeg, preserving historic stone fur-trade architecture and Treaty 1 heritage resources.
+creators:
+  - Parks Canada
+coverage:
+  scope: red-river-valley
+  area_notes: Red River corridor near Selkirk, Manitoba.
+access: free-open
+status: active
+tags:
+  - red-river
+  - heritage
+  - parks-canada
+  - manitoba
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+  notes: HTTP 200 verified ('Lower Fort Garry National Historic Site').
+provenance:
+  discovered_via: web-search
+  added_by: enrich-west-prairies
+  added_date: '2026-12-28'

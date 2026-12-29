@@ -212,11 +212,39 @@
     <summary type="text">Government of Alberta portal explaining how to obtain official corporate registry searches, certified current searches, and corporation profile records for Alberta corporations, non-profits, partnerships, and trade names.</summary>
   </entry>
   <entry>
+    <id>https://deep.eyeeh.ca/collections/canada-open-education/open-publishing-journals/#erudit-scholarly-platform</id>
+    <title>[canada-open-education] Érudit</title>
+    <updated>2026-12-28T00:00:00Z</updated>
+    <link href="https://www.erudit.org/en/" rel="alternate" />
+    <summary type="text">Non-profit inter-university consortium platform (UdeM, ULaval, UQAM) providing digital dissemination and open-access hosting for Canadian social sciences and humanities journals, books, theses, and proceedings.</summary>
+  </entry>
+  <entry>
     <id>https://deep.eyeeh.ca/collections/manitoba-winnipeg-3d/culture-community-media/#wpg-weatherchan</id>
     <title>[manitoba-winnipeg-3d] wpg-weatherchan — 1990s Winnipeg Cable Weather Channel</title>
     <updated>2026-12-28T00:00:00Z</updated>
     <link href="https://github.com/probnot/wpg-weatherchan" rel="alternate" />
     <summary type="text">Open-source Python recreation of the classic retro Winnipeg cable television weather channel broadcast into the 1990s.</summary>
+  </entry>
+  <entry>
+    <id>https://deep.eyeeh.ca/collections/canada-open-education/institutional-repositories/#ruor-uottawa</id>
+    <title>[canada-open-education] uO Research / RUOR (University of Ottawa)</title>
+    <updated>2026-12-28T00:00:00Z</updated>
+    <link href="https://ruor.uottawa.ca/" rel="alternate" />
+    <summary type="text">Bilingual institutional repository of the University of Ottawa preserving and providing open access to theses, dissertations, faculty publications, and open-access books.</summary>
+  </entry>
+  <entry>
+    <id>https://deep.eyeeh.ca/collections/toronto-3d/underground-indoor-transit/#ttc-mcp-server</id>
+    <title>[toronto-3d] ttc-mcp — TTC Model Context Protocol Server</title>
+    <updated>2026-12-28T00:00:00Z</updated>
+    <link href="https://github.com/EmilSoleymani/ttc-mcp" rel="alternate" />
+    <summary type="text">Open-source TypeScript Model Context Protocol (MCP) server exposing TTC subway, streetcar, and bus schedules, live vehicle positions, and trip planning from official open feeds.</summary>
+  </entry>
+  <entry>
+    <id>https://deep.eyeeh.ca/collections/toronto-3d/official-open-data/#toronto-streets-layer-osm</id>
+    <title>[toronto-3d] toronto-streets-layer — TCL Tile Pipeline</title>
+    <updated>2026-12-28T00:00:00Z</updated>
+    <link href="https://github.com/toronto-maps/toronto-streets-layer" rel="alternate" />
+    <summary type="text">Open-source Python pipeline converting the City of Toronto Centreline (TCL) dataset into labelled map-tile layers for OpenStreetMap editors (iD and JOSM).</summary>
   </entry>
   <entry>
     <id>https://deep.eyeeh.ca/collections/toronto-3d/games-virtual-worlds/#dwhiffing-toronto-drive</id>
@@ -226,11 +254,25 @@
     <summary type="text">Experimental browser driving game prototype set in 3D Toronto built with React Three Fiber, Koota state management, Vite, and TypeScript.</summary>
   </entry>
   <entry>
+    <id>https://deep.eyeeh.ca/collections/canada-environment-wildlife/hydrology-water-quality/#tidyhydat-r-package</id>
+    <title>[canada-environment-wildlife] tidyhydat — R Package for Water Survey of Canada Data</title>
+    <updated>2026-12-28T00:00:00Z</updated>
+    <link href="https://github.com/ropensci/tidyhydat" rel="alternate" />
+    <summary type="text">rOpenSci R package providing clean functions to download, query, and tidy real-time and historical Canadian hydrometric data directly from the Water Survey of Canada HYDAT database.</summary>
+  </entry>
+  <entry>
     <id>https://deep.eyeeh.ca/collections/quebec-montreal-3d/lidar-photogrammetry/#quebec-lidar-3d-forest</id>
     <title>[quebec-montreal-3d] quebec-lidar-3d — Southern Québec 3D Forest Structure Pipeline</title>
     <updated>2026-12-28T00:00:00Z</updated>
     <link href="https://github.com/tofunori/quebec-lidar-3d" rel="alternate" />
     <summary type="text">HPC/cloud pipeline computing 3D topography, vertical forest structure metrics, and WebGL point-cloud scenes from open Québec LiDAR for pilot zones in Parc national de la Mauricie (132 km²) and Chibougamau (289 km²).</summary>
+  </entry>
+  <entry>
+    <id>https://deep.eyeeh.ca/collections/canada-civic-tech-oss/open-gov-oss-tools/#pypostalcode</id>
+    <title>[canada-civic-tech-oss] pypostalcode — Canadian Postal Code Lookup</title>
+    <updated>2026-12-28T00:00:00Z</updated>
+    <link href="https://github.com/inkjet/pypostalcode" rel="alternate" />
+    <summary type="text">Lightweight MIT-licensed Python library supporting Canadian postal-code lookup and radius-based geographic queries for civic-tech mapping and open-data tooling.</summary>
   </entry>
   <entry>
     <id>https://deep.eyeeh.ca/collections/pei-open-deep/academic-community-tools/#pei-schools-map</id>
@@ -254,11 +296,39 @@
     <summary type="text">Open-source PHP code repository for monitoring and distributing electricity generation and demand data for Prince Edward Island.</summary>
   </entry>
   <entry>
+    <id>https://deep.eyeeh.ca/collections/toronto-3d/official-open-data/#opendatatoronto-r-package</id>
+    <title>[toronto-3d] opendatatoronto — R Client for Toronto Open Data</title>
+    <updated>2026-12-28T00:00:00Z</updated>
+    <link href="https://github.com/sharlagelfand/opendatatoronto" rel="alternate" />
+    <summary type="text">Open-source R package offering programmatic discovery and download of datasets from the City of Toronto Open Data Portal for reproducible spatial and civic analysis.</summary>
+  </entry>
+  <entry>
     <id>https://deep.eyeeh.ca/collections/quebec-montreal-3d/lidar-photogrammetry/#mtl-roofs-lod2-benchmark</id>
     <title>[quebec-montreal-3d] mtl-roofs — LOD2 Roof Reconstruction Benchmark for Montréal</title>
     <updated>2026-12-28T00:00:00Z</updated>
     <link href="https://grigorybaluev.github.io/mtl-roofs/" rel="alternate" />
     <summary type="text">Reconstructs LOD2 building roofs across Montréal from 2015 aerial LiDAR and building footprints, then scores every reconstructed roof (vertical RMSE, plane orientation, coverage) against the city's 2016 LOD2 CityGML model.</summary>
+  </entry>
+  <entry>
+    <id>https://deep.eyeeh.ca/collections/quebec-montreal-3d/lidar-photogrammetry/#rlidar-lidr-ulaval</id>
+    <title>[quebec-montreal-3d] lidR — Airborne LiDAR Analysis Package (ULaval)</title>
+    <updated>2026-12-28T00:00:00Z</updated>
+    <link href="https://github.com/r-lidar/lidR" rel="alternate" />
+    <summary type="text">Open-source R package originating from forestry geomatics research at Université Laval for reading, classifying, normalizing, and visualizing airborne LiDAR point clouds.</summary>
+  </entry>
+  <entry>
+    <id>https://deep.eyeeh.ca/collections/canada-indigenous-languages/dictionaries-tools/#itwewina-plains-cree</id>
+    <title>[canada-indigenous-languages] itwêwina Plains Cree Intelligent Dictionary</title>
+    <updated>2026-12-28T00:00:00Z</updated>
+    <link href="https://itwewina.altlab.app/" rel="alternate" />
+    <summary type="text">Morphologically aware Plains Cree (nēhiyawēwin / ᓀᐦᐃᔭᐍᐏᐣ) online dictionary developed by the Alberta Language Technology Lab with Indigenous language keepers, supporting inflected word analysis, full paradigms, and syllabics.</summary>
+  </entry>
+  <entry>
+    <id>https://deep.eyeeh.ca/collections/canada-open-science-health/biodiversity-agriculture-forestry/#inaturalist-canada</id>
+    <title>[canada-open-science-health] iNaturalist.ca</title>
+    <updated>2026-12-28T00:00:00Z</updated>
+    <link href="https://www.inaturalist.ca/" rel="alternate" />
+    <summary type="text">Canadian citizen-science biodiversity observation platform operated in partnership with the Canadian Wildlife Federation, NatureServe Canada, Parks Canada, and the Royal Ontario Museum.</summary>
   </entry>
   <entry>
     <id>https://deep.eyeeh.ca/collections/toronto-3d/digital-twins/#icity-3d-geovisualization</id>
@@ -275,87 +345,17 @@
     <summary type="text">City of Ottawa's public interactive web mapping viewer offering property lookup, historical and current aerial imagery, zoning overlays, and municipal infrastructure layers.</summary>
   </entry>
   <entry>
-    <id>https://deep.eyeeh.ca/collections/canada-digital-infrastructure/datacentre-cloud-directories/#atlas-res-op-estruxture</id>
-    <title>[canada-digital-infrastructure] eStruxture Data Centers</title>
+    <id>https://deep.eyeeh.ca/collections/bc-vancouver-3d/simulations/#newgraph-flooded-bc</id>
+    <title>[bc-vancouver-3d] flooded — BC Floodplain &amp; Valley Bottom Mapper</title>
     <updated>2026-12-28T00:00:00Z</updated>
-    <link href="https://www.estruxture.com/" rel="alternate" />
-    <summary type="text">Largest Canadian-owned carrier-neutral operator with campuses across Montréal, Toronto, Barrie, Vancouver, and Calgary.</summary>
+    <link href="https://github.com/NewGraphEnvironment/flooded" rel="alternate" />
+    <summary type="text">Open-source R package that delineates floodplains and valley bottoms from digital elevation models (such as 1 m LiDAR) and stream networks, isolating dykes, road grades, and fill across BC watersheds.</summary>
   </entry>
   <entry>
-    <id>https://deep.eyeeh.ca/collections/pei-open-deep/academic-community-tools/#charlottetown-zoning-archive</id>
-    <title>[pei-open-deep] charlottetown-zoning (Planning Maps Archive)</title>
+    <id>https://deep.eyeeh.ca/collections/canada-open-education/oer-open-textbooks/#fabriquerel-quebec</id>
+    <title>[canada-open-education] fabriqueREL</title>
     <updated>2026-12-28T00:00:00Z</updated>
-    <link href="https://github.com/reinvented/charlottetown-zoning" rel="alternate" />
-    <summary type="text">Historical open-source GitHub repository archiving zoning maps and planning resources for the City of Charlottetown.</summary>
-  </entry>
-  <entry>
-    <id>https://deep.eyeeh.ca/collections/alberta-calgary-edmonton-3d/games-virtual-worlds/#calgary-mc-minecraft-converter</id>
-    <title>[alberta-calgary-edmonton-3d] calgary-mc — Calgary 3D Buildings to Minecraft Schematics</title>
-    <updated>2026-12-28T00:00:00Z</updated>
-    <link href="https://github.com/gavmor/calgary-mc" rel="alternate" />
-    <summary type="text">MIT-licensed Python utility that fetches City of Calgary open 3D building data, extrudes each footprint to roof height at 1 block = 1 m, and exports Sponge Schematic v3 (.schem) files for WorldEdit.</summary>
-  </entry>
-  <entry>
-    <id>https://deep.eyeeh.ca/collections/yukon-open-deep/environment-climate-permafrost/#yukon-wildfires-hub</id>
-    <title>[yukon-open-deep] Yukon Wildfires Hub</title>
-    <updated>2026-12-28T00:00:00Z</updated>
-    <link href="https://wildfires.service.yukon.ca/" rel="alternate" />
-    <summary type="text">Official ArcGIS Hub operated by Yukon Wildland Fire Management hosting active wildfire dashboards, spatial applications, fire danger ratings, and seasonal wildfire information.</summary>
-  </entry>
-  <entry>
-    <id>https://deep.eyeeh.ca/collections/yukon-open-deep/heritage-archives-place-names/#yukon-register-historic-places</id>
-    <title>[yukon-open-deep] Yukon Register of Historic Places</title>
-    <updated>2026-12-28T00:00:00Z</updated>
-    <link href="https://yukonhistoricplaces.ca/" rel="alternate" />
-    <summary type="text">Interactive searchable register and map of designated municipal, territorial, and national historic sites across Yukon, featuring offline download support and site documentation.</summary>
-  </entry>
-  <entry>
-    <id>https://deep.eyeeh.ca/collections/yukon-open-deep/environment-climate-permafrost/#yukon-permafrost-data</id>
-    <title>[yukon-open-deep] Yukon Permafrost Data &amp; Geotechnical Portal</title>
-    <updated>2026-12-28T00:00:00Z</updated>
-    <link href="https://yukon.ca/en/science-and-natural-resources/geology/access-yukon-permafrost-data" rel="alternate" />
-    <summary type="text">Official Government of Yukon entry point for the Yukon Permafrost Database, ground temperature records, geotechnical borehole reports, and permafrost probability modelling.</summary>
-  </entry>
-  <entry>
-    <id>https://deep.eyeeh.ca/collections/yukon-open-deep/official-open-data/#yukon-open-government-portal</id>
-    <title>[yukon-open-deep] Yukon Open Government Portal</title>
-    <updated>2026-12-28T00:00:00Z</updated>
-    <link href="https://open.yukon.ca/" rel="alternate" />
-    <summary type="text">Central Government of Yukon open data and open information portal distributing machine-readable datasets, publications, and geospatial records under the Open Government Licence - Yukon.</summary>
-  </entry>
-  <entry>
-    <id>https://deep.eyeeh.ca/collections/yukon-open-deep/interactive-web-maps/#yukon-geological-survey-portal</id>
-    <title>[yukon-open-deep] Yukon Geological Survey Data Portal</title>
-    <updated>2026-12-28T00:00:00Z</updated>
-    <link href="https://data.geology.gov.yk.ca/" rel="alternate" />
-    <summary type="text">Geoscience database and publication repository maintained by the Yukon Geological Survey covering bedrock and surficial geology, MINFILE mineral occurrences, assessment reports, and drill core records.</summary>
-  </entry>
-  <entry>
-    <id>https://deep.eyeeh.ca/collections/canada-legal-registries/corporate-business-registries/#corp-reg-yt-reg</id>
-    <title>[canada-legal-registries] Yukon Corporate Affairs</title>
-    <updated>2026-12-28T00:00:00Z</updated>
-    <link href="https://yukon.ca/en/doing-business/corporate-affairs" rel="alternate" />
-    <summary type="text">Yukon corporate registry operated by Government of Yukon. Verifies: Corporations, societies, business names, partnerships, and extra-territorial registrations.</summary>
-  </entry>
-  <entry>
-    <id>https://deep.eyeeh.ca/collections/yukon-open-deep/heritage-archives-place-names/#yukon-archives-portal</id>
-    <title>[yukon-open-deep] Yukon Archives Online Collections</title>
-    <updated>2026-12-28T00:00:00Z</updated>
-    <link href="https://www.yukonarchives.ca/" rel="alternate" />
-    <summary type="text">Territorial archival repository preserving historical photographs, manuscripts, government records, oral histories, and cartographic collections documenting Yukon's past.</summary>
-  </entry>
-  <entry>
-    <id>https://deep.eyeeh.ca/collections/manitoba-winnipeg-3d/transit-walkways/#winnipeg-transit-api</id>
-    <title>[manitoba-winnipeg-3d] Winnipeg Transit Open Data Web Service (API)</title>
-    <updated>2026-12-28T00:00:00Z</updated>
-    <link href="https://api.winnipegtransit.com/" rel="alternate" />
-    <summary type="text">Official developer API portal providing real-time stop schedules, route information, trip planning, and service advisories for Winnipeg Transit.</summary>
-  </entry>
-  <entry>
-    <id>https://deep.eyeeh.ca/collections/manitoba-winnipeg-3d/transit-walkways/#winnipeg-transit-on-time-performance</id>
-    <title>[manitoba-winnipeg-3d] Winnipeg Transit On-Time Performance Data</title>
-    <updated>2026-12-28T00:00:00Z</updated>
-    <link href="https://data.winnipeg.ca/Transit/Recent-Transit-On-Time-Performance-Data/gp3k-am4u" rel="alternate" />
-    <summary type="text">Open GPS telemetry dataset recording scheduled versus actual stop departure times across Winnipeg Transit buses for schedule reliability analysis.</summary>
+    <link href="https://fabriquerel.org/" rel="alternate" />
+    <summary type="text">Quebec inter-university initiative developing, supporting, and disseminating French-language open educational resources (ressources éducatives libres) for higher education.</summary>
   </entry>
 </feed>

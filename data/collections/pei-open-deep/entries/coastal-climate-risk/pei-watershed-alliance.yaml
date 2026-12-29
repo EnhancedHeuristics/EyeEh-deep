@@ -1,0 +1,27 @@
+id: pei-watershed-alliance
+name: PEI Watershed Alliance
+category: coastal-climate-risk
+entry_type:
+- platform
+- scientific-portal
+url: https://peiwatershedalliance.org/
+summary: Province-wide non-profit network uniting community watershed groups across Prince Edward Island to support freshwater stewardship, habitat restoration, and coastal monitoring.
+creators:
+- PEI Watershed Alliance
+coverage:
+  scope: pei-provincial
+access: free-open
+status: active
+tags:
+- watersheds
+- water
+- environment
+- pei
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+provenance:
+  discovered_via: web-search
+  added_by: antigravity-agent
+  added_date: '2026-12-28'

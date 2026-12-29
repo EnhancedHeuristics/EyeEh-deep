@@ -1,0 +1,40 @@
+id: "511-alberta"
+name: "511 Alberta & Developer API"
+category: "road-511-active-mobility"
+jurisdiction: "AB"
+entry_type:
+  - "platform"
+  - "web-app"
+  - "telemetry-feed"
+url: "https://511.alberta.ca/"
+related_urls:
+  - label: "511 Alberta API Documentation"
+    url: "https://511.alberta.ca/developers/doc"
+summary: "Official Alberta traveler information service and developer REST API covering highway and winter road conditions, traffic cameras, rest areas, ferries, weather stations, and construction alerts."
+creators:
+  - "Government of Alberta"
+coverage:
+  scope: "provincial-territorial"
+  area_notes: "Alberta highways"
+access: "free-account"
+status: "active"
+formats:
+  - "JSON"
+  - "XML"
+  - "REST API"
+  - "Interactive Map"
+tags:
+  - "511"
+  - "alberta"
+  - "highways"
+  - "api"
+  - "traffic"
+last_verified: "2026-12-28"
+verification:
+  method: "fetched-page"
+  confidence: "high"
+  notes: "Both portal and API documentation URLs returned HTTP 200 OK."
+provenance:
+  discovered_via: "web-search"
+  added_by: "col-transit"
+  added_date: "2026-12-28"

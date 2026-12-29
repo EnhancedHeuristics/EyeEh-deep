@@ -1,0 +1,39 @@
+id: edmonton-transit-gtfs
+name: Edmonton Transit Service (ETS) GTFS Downloads
+category: transit-plus15-infrastructure
+city: Edmonton
+entry_type:
+  - dataset
+  - telemetry-feed
+url: https://data.edmonton.ca/Transit/GTFS-Downloads/yiem-dcbw
+related_urls:
+  - label: Edmonton LRT Network Dataset
+    url: https://data.edmonton.ca/d/p4jk-ys2y
+summary: Official City of Edmonton Open Data Portal index for ETS static GTFS schedule downloads covering municipal bus routes and LRT corridors, updated regularly via Socrata.
+creators:
+  - City of Edmonton
+  - Edmonton Transit Service
+last_updated: '2026-12-28'
+coverage:
+  scope: city-of-edmonton
+  area_notes: City of Edmonton ETS bus and LRT network.
+access: free-open
+status: active
+formats:
+  - GTFS
+  - ZIP
+tags:
+  - edmonton
+  - ets
+  - lrt
+  - gtfs
+  - transit
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+  notes: Verified via Socrata Catalog API (updated 2026-12-28) and HTTP 200 HEAD check.
+provenance:
+  discovered_via: open-data-portal
+  added_by: enrich-west-prairies
+  added_date: '2026-12-28'

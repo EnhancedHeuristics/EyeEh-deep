@@ -1,0 +1,44 @@
+id: pkp-open-journal-systems
+name: Public Knowledge Project (PKP) & Open Journal Systems (OJS)
+category: open-publishing-journals
+jurisdiction: CA
+entry_type:
+  - source-code
+  - tool-library
+  - platform
+url: https://pkp.sfu.ca/
+repo_url: https://github.com/pkp/ojs
+related_urls:
+  - label: Open Monograph Press (OMP) on GitHub
+    url: https://github.com/pkp/omp
+  - label: Open Preprint Systems (OPS) on GitHub
+    url: https://github.com/pkp/ops
+summary: Simon Fraser University-led open-source scholarly publishing initiative developing Open Journal Systems (OJS), Open Monograph Press (OMP), and Open Preprint Systems (OPS) used globally for diamond and open-access journals.
+creators:
+  - Public Knowledge Project (Simon Fraser University)
+coverage:
+  scope: open-publishing
+access: free-open
+status: active
+license: GPL-3.0
+open_source: true
+tech_stack:
+  - PHP
+  - MySQL
+  - Vue.js
+key_metrics: 'pkp/ojs: 1,075 GitHub stars (verified via GitHub API, GPL-3.0, active Dec 2026); pkp/omp: 148 stars; pkp/ops: 55 stars.'
+tags:
+  - open-source
+  - ojs
+  - pkp
+  - scholarly-publishing
+  - sfu
+last_verified: '2026-12-28'
+verification:
+  method: github-api
+  confidence: high
+  notes: Verified pkp.sfu.ca HTTP 200 via urllib and pkp/ojs, pkp/omp, pkp/ops metadata via gh api.
+provenance:
+  discovered_via: web-search
+  added_by: col-education-oer
+  added_date: '2026-12-28'

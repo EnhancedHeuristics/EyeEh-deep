@@ -1,0 +1,31 @@
+id: "fair-vote-canada"
+name: "Fair Vote Canada"
+category: "civic-tech-communities"
+entry_type:
+  - "platform"
+  - "document"
+url: "https://www.fairvote.ca/"
+related_urls:
+  - label: "Citizens' Assembly Campaign"
+    url: "https://www.citizensassembly.ca/"
+summary: "National non-partisan citizens' campaign publishing research, backgrounders, and electoral-reform analysis on proportional representation across Canadian federal and provincial elections."
+creators:
+  - "Fair Vote Canada"
+coverage:
+  scope: "canada-wide"
+access: "free-open"
+status: "active"
+tags:
+  - "elections"
+  - "electoral-reform"
+  - "democracy"
+  - "advocacy"
+last_verified: "2026-12-28"
+verification:
+  method: "fetched-page"
+  confidence: "high"
+  notes: "Verified HTTP 200 on fairvote.ca and related citizensassembly.ca."
+provenance:
+  discovered_via: "web-search"
+  added_by: "col-civic-open-source"
+  added_date: "2026-12-28"

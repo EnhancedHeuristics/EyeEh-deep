@@ -1,0 +1,33 @@
+id: richmond-interactive-map
+name: Richmond Interactive Map (RIM)
+category: interactive-web-maps
+city: Richmond
+entry_type:
+  - web-app
+  - civic-tool
+url: https://maps.richmond.ca/rim/
+summary: Official City of Richmond interactive GIS web map covering property lines, zoning bylaws, Official Community Plan land uses, municipal utilities, and environmentally sensitive areas.
+creators:
+  - City of Richmond
+coverage:
+  scope: metro-vancouver
+  area_notes: City of Richmond and Lulu Island.
+access: free-open
+status: active
+tech_stack:
+  - ArcGIS Web App
+tags:
+  - richmond
+  - gis
+  - web-map
+  - zoning
+  - ocp
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+  notes: HTTP 200 verified at maps.richmond.ca/rim/ (ArcGIS Web Application).
+provenance:
+  discovered_via: open-data-portal
+  added_by: enrich-west-prairies
+  added_date: '2026-12-28'

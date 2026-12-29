@@ -1,0 +1,35 @@
+id: "bold-systems-barcoding"
+name: "BOLD Systems (Barcode of Life Data Systems)"
+category: "biodiversity-agriculture-forestry"
+entry_type:
+  - "scientific-portal"
+  - "dataset"
+  - "platform"
+url: "https://boldsystems.org/"
+summary: "Cloud-based DNA barcoding informatics and reference library created at the University of Guelph in Ontario, supporting species identification and global biodiversity discovery."
+creators:
+  - "Centre for Biodiversity Genomics"
+  - "University of Guelph"
+coverage:
+  scope: "global-with-canada"
+access: "free-open"
+status: "active"
+formats:
+  - "HTML"
+  - "CSV"
+  - "FASTA"
+  - "JSON"
+tags:
+  - "dna-barcoding"
+  - "genomics"
+  - "biodiversity"
+  - "guelph"
+  - "canada"
+last_verified: "2026-12-28"
+verification:
+  method: "fetched-page"
+  confidence: "high"
+provenance:
+  discovered_via: "academic"
+  added_by: "col-science-health"
+  added_date: "2026-12-28"

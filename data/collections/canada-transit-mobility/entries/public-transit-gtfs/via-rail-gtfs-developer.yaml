@@ -1,0 +1,33 @@
+id: "via-rail-gtfs-developer"
+name: "VIA Rail Developer Resources (GTFS)"
+category: "public-transit-gtfs"
+jurisdiction: "CA"
+entry_type:
+  - "dataset"
+  - "open-data-portal"
+url: "https://www.viarail.ca/en/developer-resources"
+summary: "Official VIA Rail developer page publishing the national intercity passenger rail timetable in static GTFS format, including routes, stations, trips, stop times, and shapes without registration or API keys."
+creators:
+  - "VIA Rail Canada"
+coverage:
+  scope: "canada-wide"
+access: "free-open"
+status: "active"
+license: "Open Government Licence - Canada 2.0"
+formats:
+  - "GTFS"
+  - "ZIP"
+tags:
+  - "via-rail"
+  - "gtfs"
+  - "passenger-rail"
+  - "open-data"
+last_verified: "2026-12-28"
+verification:
+  method: "fetched-page"
+  confidence: "high"
+  notes: "Verified HTTP 200 OK directly."
+provenance:
+  discovered_via: "open-data-portal"
+  added_by: "col-transit"
+  added_date: "2026-12-28"

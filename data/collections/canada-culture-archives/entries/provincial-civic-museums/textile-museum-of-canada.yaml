@@ -1,0 +1,31 @@
+id: textile-museum-of-canada
+name: Textile Museum of Canada — Collection Spotlight
+category: provincial-civic-museums
+jurisdiction: 'ON'
+city: Toronto
+entry_type:
+  - museum-archive
+  - archive
+url: https://textilemuseum.ca/collection/
+summary: Specialized museum collection portal in Toronto documenting textiles, garments, weaving traditions, and material culture from Canada and across the globe.
+creators:
+  - Textile Museum of Canada
+coverage:
+  scope: municipal-local
+access: free-open
+status: active
+tags:
+  - textiles
+  - museum
+  - toronto
+  - material-culture
+  - ontario
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+  notes: Verified HTTP 200 via direct GET check; title Collection Spotlight Archives - Textile Museum of Canada.
+provenance:
+  discovered_via: web-search
+  added_by: col-culture-libraries
+  added_date: '2026-12-28'

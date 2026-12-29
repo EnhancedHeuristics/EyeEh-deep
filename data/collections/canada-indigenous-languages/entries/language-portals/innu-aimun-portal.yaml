@@ -1,0 +1,33 @@
+id: 'innu-aimun-portal'
+name: 'Innu-aimun Language Resources Portal'
+category: 'language-portals'
+jurisdiction: CA
+entry_type:
+  - platform
+  - 'language-resource'
+  - 'audio-media'
+url: 'https://innu-aimun.ca/'
+summary: 'Language revitalization portal gathering Innu-aimun grammar resources, audio stories, terminology lists, and educational materials for Innu communities in Québec and Labrador.'
+creators:
+  - 'Innu-aimun community partners'
+  - Carleton University
+coverage:
+  scope: 'regional-multi-province'
+  area_notes: Innu communities in Québec (Nitassinan) and Labrador (NL).
+access: 'free-open'
+status: active
+tags:
+  - 'innu-aimun'
+  - quebec
+  - labrador
+  - 'language-learning'
+  - audio
+last_verified: '2026-12-28'
+verification:
+  method: 'fetched-page'
+  confidence: high
+  notes: 'HTTP 200 verified via urllib GET (title: Innu-aimun - Ressources de langue).'
+provenance:
+  discovered_via: 'web-search'
+  added_by: 'col-indigenous-languages'
+  added_date: '2026-12-28'

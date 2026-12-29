@@ -1,0 +1,36 @@
+id: rtc-quebec-donnees-ouvertes
+name: RTC Québec — Données ouvertes (GTFS)
+category: underground-indoor-transit
+city: Québec
+entry_type:
+  - dataset
+  - telemetry-feed
+url: https://www.rtcquebec.ca/donnees-ouvertes
+related_urls:
+  - label: Direct GTFS Archive
+    url: https://cdn.rtcquebec.ca/Site_Internet/DonneesOuvertes/googletransit.zip
+summary: 'Open data hub for the Réseau de transport de la Capitale publishing static GTFS schedules, routes, and stops supporting transit mapping and routing across Québec City.'
+creators:
+  - Réseau de transport de la Capitale
+coverage:
+  scope: quebec-city
+access: free-open
+status: active
+formats:
+  - GTFS
+  - Shapefile
+tags:
+  - rtc
+  - quebec-city
+  - gtfs
+  - transit
+  - open-data
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+  notes: Verified HTTP 200 on rtcquebec.ca/donnees-ouvertes and HEAD 200 on googletransit.zip.
+provenance:
+  discovered_via: open-data-portal
+  added_by: enrich-central-on-qc
+  added_date: '2026-12-28'

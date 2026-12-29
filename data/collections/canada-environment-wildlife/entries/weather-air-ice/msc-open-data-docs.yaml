@@ -1,0 +1,38 @@
+id: "msc-open-data-docs"
+name: "MSC Open Data Documentation & AniMet"
+category: "weather-air-ice"
+jurisdiction: "CA"
+entry_type:
+  - "document"
+  - "source-code"
+  - "web-app"
+url: "https://eccc-msc.github.io/open-data/"
+repo_url: "https://github.com/ECCC-MSC/msc-animet"
+related_urls:
+  - label: "ECCC-MSC GitHub Organization"
+    url: "https://github.com/ECCC-MSC"
+summary: "Official Meteorological Service of Canada developer documentation portal for MSC GeoMet, OGC APIs, and Datamart access, accompanied by the open-source MSC AniMet weather animation tool."
+creators:
+  - "Environment and Climate Change Canada (Meteorological Service of Canada)"
+last_updated: "2026-12-18"
+coverage:
+  scope: "canada-wide"
+access: "free-open"
+status: "active"
+open_source: true
+key_metrics: "28 GitHub stars on msc-animet; pushed 2026-12-18"
+tags:
+  - "weather"
+  - "open-data"
+  - "documentation"
+  - "geomet"
+  - "eccc"
+last_verified: "2026-12-28"
+verification:
+  method: "github-api"
+  confidence: "high"
+  notes: "Docs HTTP 200 verified; companion repo ECCC-MSC/msc-animet verified via GitHub API (28 stars, pushed 2026-12-18)."
+provenance:
+  discovered_via: "github"
+  added_by: "col-climate-nature"
+  added_date: "2026-12-28"

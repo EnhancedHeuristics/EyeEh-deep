@@ -1,0 +1,41 @@
+id: "msc-datamart"
+name: "Meteorological Service of Canada (MSC) Datamart"
+category: "weather-air-ice"
+jurisdiction: "CA"
+entry_type:
+  - "open-data-portal"
+  - "telemetry-feed"
+  - "dataset"
+url: "https://dd.weather.gc.ca"
+related_urls:
+  - label: "MSC Open Data Documentation"
+    url: "https://eccc-msc.github.io/open-data/"
+summary: "Raw open-access HTTPS and AMQP server distributing real-time numerical weather prediction model output, surface weather observations, radar imagery, hydrometric readings, and CMIP6 climate projections in bulk."
+creators:
+  - "Environment and Climate Change Canada (Meteorological Service of Canada)"
+coverage:
+  scope: "canada-wide"
+access: "free-open"
+status: "active"
+license: "Open Government Licence - Canada"
+formats:
+  - "GRIB2"
+  - "GeoJSON"
+  - "CSV"
+  - "XML"
+  - "NetCDF"
+tags:
+  - "weather"
+  - "datamart"
+  - "amqp"
+  - "nwp"
+  - "eccc"
+last_verified: "2026-12-28"
+verification:
+  method: "fetched-page"
+  confidence: "high"
+  notes: "HTTP 200 verified; HTTPS directory index live ('Index of /')."
+provenance:
+  discovered_via: "open-data-portal"
+  added_by: "col-climate-nature"
+  added_date: "2026-12-28"

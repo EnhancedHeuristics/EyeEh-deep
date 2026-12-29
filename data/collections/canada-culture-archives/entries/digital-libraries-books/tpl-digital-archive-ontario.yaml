@@ -1,0 +1,34 @@
+id: tpl-digital-archive-ontario
+name: Digital Archive Ontario (Toronto Public Library)
+category: digital-libraries-books
+jurisdiction: 'ON'
+city: Toronto
+entry_type:
+  - archive
+  - platform
+  - museum-archive
+url: https://www.digitalarchiveontario.ca/
+summary: 'Toronto Public Library''s free public digital archive providing worldwide access to digitized historical photographs, maps, postcards, posters, rare books, and manuscripts from Toronto and Ontario.'
+creators:
+  - Toronto Public Library
+coverage:
+  scope: provincial-regional
+access: free-open
+status: active
+key_metrics: Over 100,000 digitized historical items.
+tags:
+  - tpl
+  - toronto
+  - ontario
+  - digital-archive
+  - photographs
+last_verified: '2026-12-28'
+verification:
+  method: search-snippet
+  confidence: medium
+  notes: Official HTTPS URL confirmed via web search; automated HTTP requests receive WAF 403.
+provenance:
+  discovered_via: web-search
+  added_by: col-culture-libraries
+  added_date: '2026-12-28'
+notes: Formerly served at digitalarchive.tpl.ca (also WAF-protected).

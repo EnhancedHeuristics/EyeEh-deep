@@ -1,0 +1,32 @@
+id: 'tlicho-online-dictionary'
+name: Tłı̨chǫ Online Dictionary
+category: 'dictionaries-tools'
+jurisdiction: NT
+entry_type:
+  - 'web-app'
+  - 'language-resource'
+  - 'audio-media'
+url: 'https://tlichodictionary.ca/'
+summary: 'Living bilingual Tłı̨chǫ-English dictionary maintained by the Tłı̨chǫ Government with speaker audio recordings, topic browsing, and grammar notes supporting language revitalization in the Northwest Territories.'
+creators:
+  - Tłı̨chǫ Government
+coverage:
+  scope: 'provincial-territorial'
+  area_notes: 'Tłı̨chǫ communities (Behchokǫ̀, Whatì, Gamètì, Wekweètì), Northwest Territories.'
+access: 'free-open'
+status: active
+tags:
+  - tlicho
+  - dene
+  - nwt
+  - dictionary
+  - audio
+last_verified: '2026-12-28'
+verification:
+  method: 'fetched-page'
+  confidence: high
+  notes: 'HTTP 200 verified via urllib GET (title: Tłı̨chǫ Online Dictionary).'
+provenance:
+  discovered_via: 'web-search'
+  added_by: 'col-indigenous-languages'
+  added_date: '2026-12-28'

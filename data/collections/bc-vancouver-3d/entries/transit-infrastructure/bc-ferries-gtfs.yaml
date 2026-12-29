@@ -1,0 +1,35 @@
+id: bc-ferries-gtfs
+name: GTFS for Major BC Ferries Routes
+category: transit-infrastructure
+entry_type:
+  - dataset
+  - source-code
+url: https://github.com/GTFSForBCFerries/gtfs
+repo_url: https://github.com/GTFSForBCFerries/gtfs
+summary: Community-maintained GTFS archive covering major BC Ferries routes that connect directly with TransLink and BC Transit bus corridors between Vancouver Island and the Lower Mainland.
+creators:
+  - GTFSForBCFerries Contributors
+last_updated: '2021-09-18'
+coverage:
+  scope: bc-provincial
+  area_notes: Major BC Ferries routes linking TransLink and BC Transit.
+access: free-open
+status: static-snapshot
+open_source: true
+formats:
+  - GTFS
+key_metrics: 3 GitHub stars; last pushed 2021-09-18
+tags:
+  - bc-ferries
+  - gtfs
+  - marine
+  - transit
+last_verified: '2026-12-28'
+verification:
+  method: github-api
+  confidence: high
+  notes: Verified via GitHub API (3 stars, pushed 2021-09-18, no license declared).
+provenance:
+  discovered_via: github
+  added_by: enrich-west-prairies
+  added_date: '2026-12-28'

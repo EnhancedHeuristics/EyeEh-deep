@@ -1,0 +1,31 @@
+id: mnbaq-collections
+name: Musée national des beaux-arts du Québec — Collections
+category: provincial-civic-museums
+jurisdiction: QC
+city: Québec City
+entry_type:
+  - museum-archive
+  - platform
+url: https://www.mnbaq.org/en/collections
+summary: 'Digital collections portal of Quebec''s national fine arts museum highlighting historical, modern, contemporary, Inuit, and decorative artworks from Quebec artists.'
+creators:
+  - Musée national des beaux-arts du Québec
+coverage:
+  scope: provincial-regional
+access: free-open
+status: active
+tags:
+  - mnbaq
+  - art
+  - quebec-city
+  - quebec
+  - museum
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+  notes: Verified HTTP 200 via direct GET check; title Our Collections | Musée national des beaux-arts du Québec - MNBAQ.
+provenance:
+  discovered_via: web-search
+  added_by: col-culture-libraries
+  added_date: '2026-12-28'

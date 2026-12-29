@@ -1,0 +1,35 @@
+id: "transitland-open-catalog"
+name: "Transitland"
+category: "public-transit-gtfs"
+jurisdiction: "CA"
+entry_type:
+  - "platform"
+  - "api-tiles"
+  - "dataset"
+url: "https://www.transit.land/"
+summary: "Open transit data platform aggregating GTFS Schedule and GTFS Realtime feeds from agencies worldwide, including Canadian municipal and regional operators, for mapping, routing, and research."
+creators:
+  - "Interline Technologies"
+coverage:
+  scope: "global-with-canada"
+access: "freemium"
+status: "active"
+formats:
+  - "GTFS"
+  - "GTFS-RT"
+  - "GeoJSON"
+  - "REST API"
+tags:
+  - "gtfs"
+  - "gtfs-rt"
+  - "transit"
+  - "api"
+last_verified: "2026-12-28"
+verification:
+  method: "fetched-page"
+  confidence: "high"
+  notes: "Verified HTTP 200 OK via Python urllib and curl HEAD."
+provenance:
+  discovered_via: "web-search"
+  added_by: "col-transit"
+  added_date: "2026-12-28"

@@ -1,0 +1,37 @@
+id: "trans-canada-trail-map"
+name: "Trans Canada Trail Interactive Map"
+category: "road-511-active-mobility"
+jurisdiction: "CA"
+entry_type:
+  - "web-app"
+  - "infrastructure-directory"
+url: "https://tctrail.ca/explore-the-map/"
+related_urls:
+  - label: "Trans Canada Trail Portal"
+    url: "https://tctrail.ca/"
+summary: "Official interactive web map for Canada's national multi-use recreational trail network spanning over 29,000 km coast to coast to coast, filterable by surface type, activity, amenities, and access points."
+creators:
+  - "Trans Canada Trail"
+coverage:
+  scope: "canada-wide"
+access: "free-open"
+status: "active"
+formats:
+  - "Interactive Map"
+  - "ArcGIS Web App"
+key_metrics: "Over 29,000 km of connected multi-use land and water trails nationwide."
+tags:
+  - "trails"
+  - "active-mobility"
+  - "cycling"
+  - "hiking"
+  - "mapping"
+last_verified: "2026-12-28"
+verification:
+  method: "fetched-page"
+  confidence: "high"
+  notes: "Both map and homepage URLs returned HTTP 200 OK."
+provenance:
+  discovered_via: "web-search"
+  added_by: "col-transit"
+  added_date: "2026-12-28"

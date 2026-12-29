@@ -1,0 +1,38 @@
+id: burlington-navigate-geohub
+name: Navigate Burlington Open Data
+category: provincial-regional-gis
+city: Burlington
+entry_type:
+  - open-data-portal
+  - web-app
+url: https://navburl-burlington.opendata.arcgis.com/
+related_urls:
+  - label: Burlington ArcGIS Online Portal
+    url: https://burlington.maps.arcgis.com/home/index.html
+summary: 'Official ArcGIS Hub portal for the City of Burlington uniting its open data catalogue, tree inventory apps, zoning viewers, and interactive municipal web maps.'
+creators:
+  - City of Burlington
+coverage:
+  scope: ontario-provincial
+access: free-open
+status: active
+formats:
+  - GeoJSON
+  - Shapefile
+  - CSV
+  - Esri REST
+tags:
+  - burlington
+  - halton-region
+  - open-data
+  - arcgis
+  - gis
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+  notes: Verified HTTP 200 on navburl-burlington.opendata.arcgis.com.
+provenance:
+  discovered_via: open-data-portal
+  added_by: enrich-central-on-qc
+  added_date: '2026-12-28'

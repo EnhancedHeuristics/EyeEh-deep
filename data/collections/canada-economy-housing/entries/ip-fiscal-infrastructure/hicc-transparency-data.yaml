@@ -1,0 +1,33 @@
+id: "hicc-transparency-data"
+name: "HICC Transparency and Proactive Disclosure Hub"
+category: "ip-fiscal-infrastructure"
+jurisdiction: "CA"
+entry_type:
+  - "open-data-portal"
+  - "platform"
+url: "https://housing-infrastructure.canada.ca/pd-dp/index-eng.html"
+summary: "Proactive disclosure and transparency portal from Housing, Infrastructure and Communities Canada linking to grants and contributions, contracts, departmental reporting, and open public expenditure records."
+creators:
+  - "Housing, Infrastructure and Communities Canada"
+coverage:
+  scope: "canada-wide"
+access: "free-open"
+status: "active"
+license: "Open Government Licence - Canada"
+formats:
+  - "HTML"
+tags:
+  - "transparency"
+  - "infrastructure"
+  - "housing"
+  - "disclosure"
+  - "federal"
+last_verified: "2026-12-28"
+verification:
+  method: "fetched-page"
+  confidence: "high"
+  notes: "Verified HTTP 200 via curl using system certificate store."
+provenance:
+  discovered_via: "open-data-portal"
+  added_by: "col-economy-housing"
+  added_date: "2026-12-28"

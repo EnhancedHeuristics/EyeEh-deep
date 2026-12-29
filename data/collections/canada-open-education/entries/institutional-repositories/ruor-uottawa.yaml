@@ -1,0 +1,34 @@
+id: ruor-uottawa
+name: uO Research / RUOR (University of Ottawa)
+category: institutional-repositories
+jurisdiction: 'ON'
+city: Ottawa
+entry_type:
+  - archive
+  - platform
+  - research-paper
+url: https://ruor.uottawa.ca/
+summary: Bilingual institutional repository of the University of Ottawa preserving and providing open access to theses, dissertations, faculty publications, and open-access books.
+creators:
+  - University of Ottawa Library
+coverage:
+  scope: university-repository
+access: free-open
+status: active
+tech_stack:
+  - DSpace
+tags:
+  - repository
+  - open-access
+  - uottawa
+  - ontario
+  - bilingual
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+  notes: Verified HTTP 200 via direct urllib GET check.
+provenance:
+  discovered_via: web-search
+  added_by: col-education-oer
+  added_date: '2026-12-28'

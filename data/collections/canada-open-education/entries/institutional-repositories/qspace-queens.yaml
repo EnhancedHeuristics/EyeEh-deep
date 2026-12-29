@@ -1,0 +1,35 @@
+id: qspace-queens
+name: "QSpace (Queen's University)"
+category: institutional-repositories
+jurisdiction: 'ON'
+city: Kingston
+entry_type:
+  - archive
+  - platform
+  - research-paper
+url: https://queensu.scholaris.ca/
+summary: "Queen's University open-access institutional repository hosted on Scholaris preserving theses, dissertations, faculty articles, and research collections."
+creators:
+  - "Queen's University Library"
+coverage:
+  scope: university-repository
+access: free-open
+status: active
+tech_stack:
+  - DSpace
+  - Scholaris
+tags:
+  - repository
+  - open-access
+  - queens
+  - ontario
+  - theses
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+  notes: Verified HTTP 200 via direct urllib GET check; legacy qspace.library.queensu.ca redirects here.
+provenance:
+  discovered_via: web-search
+  added_by: col-education-oer
+  added_date: '2026-12-28'

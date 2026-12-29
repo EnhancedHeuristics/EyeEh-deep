@@ -1,0 +1,32 @@
+id: "snolab-underground-lab"
+name: "SNOLAB Underground Science Facility"
+category: "physics-research-computing"
+jurisdiction: "ON"
+entry_type:
+  - "scientific-portal"
+  - "platform"
+url: "https://www.snolab.ca/"
+summary: "Deep-underground astroparticle physics laboratory located near Sudbury, Ontario, hosting neutrino and dark-matter experiments with public science documentation and open outreach materials."
+creators:
+  - "SNOLAB"
+coverage:
+  scope: "canada-wide"
+access: "free-open"
+status: "active"
+formats:
+  - "HTML"
+  - "PDF"
+tags:
+  - "astroparticle"
+  - "neutrino"
+  - "dark-matter"
+  - "ontario"
+  - "canada"
+last_verified: "2026-12-28"
+verification:
+  method: "fetched-page"
+  confidence: "high"
+provenance:
+  discovered_via: "academic"
+  added_by: "col-science-health"
+  added_date: "2026-12-28"

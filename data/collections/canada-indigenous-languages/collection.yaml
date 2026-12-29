@@ -1,0 +1,31 @@
+id: 'canada-indigenous-languages'
+name: 'Indigenous Knowledge, Languages, Treaties & Archives'
+name_fr: 'Savoirs autochtones, langues, traités et archives'
+summary: 'Respectful, link-only index of community-stewarded Indigenous language portals, online dictionaries, linguistic atlases, treaty and territory maps, Truth and Reconciliation archives, virtual museums, and data sovereignty frameworks across Canada. Guided by attribution and OCAP principles; content is never scraped or mirrored.'
+summary_fr: 'Répertoire respectueux par liens seulement de portails de langues autochtones gérés par les communautés, dictionnaires en ligne, atlas linguistiques, cartes des traités et territoires, archives de vérité et réconciliation, musées virtuels et cadres de souveraineté des données au Canada. Guidé par les principes d''attribution et PCAP; aucun contenu n''est moissonné ni copié.'
+jurisdiction: CA
+dimensions:
+  - 'indigenous-language-civic'
+  - 'heritage-archives'
+  - 'geospatial-maps'
+  - 'culture-community'
+status: active
+coverage_scopes:
+  - 'pan-canadian'
+  - 'regional-multi-province'
+  - 'provincial-territorial'
+  - 'cross-border-turtle-island'
+  - 'global-with-canada'
+maintainer: 'TitanHold / EyeEh-deep'
+roadmap_doc: docs/ROADMAP.md
+created_date: '2026-12-28'
+tags:
+  - canada
+  - indigenous
+  - languages
+  - dictionaries
+  - treaties
+  - reconciliation
+  - archives
+  - ocap
+  - 'data-sovereignty'

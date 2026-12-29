@@ -1,0 +1,27 @@
+id: stonehammer-geopark
+name: Stonehammer UNESCO Global Geopark
+category: environment-coastal-flood
+entry_type:
+- scientific-portal
+- platform
+url: https://stonehammergeopark.com/
+summary: Official guide to North America's first UNESCO Global Geopark, spanning geological and coastal heritage sites around Saint John and the Bay of Fundy in New Brunswick.
+creators:
+- Stonehammer UNESCO Global Geopark
+coverage:
+  scope: coastal-bay-of-fundy-gulf
+access: free-open
+status: active
+tags:
+- geopark
+- geology
+- bay-of-fundy
+- new-brunswick
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+provenance:
+  discovered_via: web-search
+  added_by: antigravity-agent
+  added_date: '2026-12-28'

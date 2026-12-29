@@ -1,0 +1,36 @@
+id: stl-laval-donnees-ouvertes
+name: STL Laval — Développeurs et données ouvertes (GTFS)
+category: underground-indoor-transit
+city: Laval
+entry_type:
+  - dataset
+  - telemetry-feed
+url: https://stlaval.ca/affaires/donnees-ouvertes
+related_urls:
+  - label: Direct GTFS Archive
+    url: https://stlaval.ca/datas/opendata/GTF_STL.zip
+summary: Developer and open data portal for the Société de transport de Laval providing planned GTFS schedule archives and real-time transit feed resources for Laval.
+creators:
+  - Société de transport de Laval
+coverage:
+  scope: laval
+access: free-open
+status: active
+formats:
+  - GTFS
+  - GTFS-RT
+tags:
+  - stl
+  - laval
+  - gtfs
+  - transit
+  - open-data
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+  notes: Verified HTTP 200 on stlaval.ca/affaires/donnees-ouvertes and HEAD 200 on GTF_STL.zip.
+provenance:
+  discovered_via: open-data-portal
+  added_by: enrich-central-on-qc
+  added_date: '2026-12-28'

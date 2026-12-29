@@ -1,0 +1,27 @@
+id: ns-well-logs-database
+name: Nova Scotia Well Logs Database
+category: elevation-coastal-hazard
+entry_type:
+- dataset
+- platform
+url: https://novascotia.ca/nse/groundwater/welldatabase.asp
+summary: Searchable provincial groundwater database maintained by Nova Scotia Environment, providing water well log records searchable by civic address, community, and county.
+creators:
+- Government of Nova Scotia
+coverage:
+  scope: nova-scotia-provincial
+access: free-open
+status: active
+tags:
+- groundwater
+- wells
+- hydrology
+- nova-scotia
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+provenance:
+  discovered_via: open-data-portal
+  added_by: antigravity-agent
+  added_date: '2026-12-28'

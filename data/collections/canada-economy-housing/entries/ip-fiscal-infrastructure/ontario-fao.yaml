@@ -1,0 +1,33 @@
+id: "ontario-fao"
+name: "Financial Accountability Office of Ontario (FAO)"
+category: "ip-fiscal-infrastructure"
+jurisdiction: "ON"
+entry_type:
+  - "archive"
+  - "document"
+url: "https://fao-on.org/en/"
+summary: "Independent legislative office providing the Legislative Assembly of Ontario with non-partisan economic and financial analysis, provincial budget reviews, ministry spending reports, and housing and infrastructure assessments."
+creators:
+  - "Financial Accountability Office of Ontario"
+coverage:
+  scope: "provincial-territorial"
+access: "free-open"
+status: "active"
+formats:
+  - "HTML"
+  - "PDF"
+  - "XLSX"
+tags:
+  - "ontario"
+  - "fiscal"
+  - "budget"
+  - "oversight"
+  - "economy"
+last_verified: "2026-12-28"
+verification:
+  method: "fetched-page"
+  confidence: "high"
+provenance:
+  discovered_via: "open-data-portal"
+  added_by: "col-economy-housing"
+  added_date: "2026-12-28"

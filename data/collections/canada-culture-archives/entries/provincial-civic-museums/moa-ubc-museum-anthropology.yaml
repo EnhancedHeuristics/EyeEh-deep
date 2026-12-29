@@ -1,0 +1,33 @@
+id: moa-ubc-museum-anthropology
+name: Museum of Anthropology at UBC (MOA)
+category: provincial-civic-museums
+jurisdiction: BC
+city: Vancouver
+entry_type:
+  - museum-archive
+  - platform
+url: https://moa.ubc.ca/
+summary: Renowned university museum of world arts and cultures in Vancouver featuring extensive Northwest Coast First Nations works, global ethnographic collections, and library archives.
+creators:
+  - University of British Columbia
+coverage:
+  scope: provincial-regional
+access: free-open
+status: active
+key_metrics: Approximately 50,000 objects referenced in MOA online collection.
+tags:
+  - moa
+  - ubc
+  - anthropology
+  - vancouver
+  - museum
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+  notes: Verified HTTP 200 via direct GET check; title Home - Museum of Anthropology at UBC.
+provenance:
+  discovered_via: web-search
+  added_by: col-culture-libraries
+  added_date: '2026-12-28'
+notes: The standalone collection-online.moa.ubc.ca subdomain timed out during automated checks.

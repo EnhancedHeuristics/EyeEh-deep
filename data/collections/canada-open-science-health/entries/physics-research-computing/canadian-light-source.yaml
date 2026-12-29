@@ -1,0 +1,33 @@
+id: "canadian-light-source"
+name: "Canadian Light Source (CLS)"
+category: "physics-research-computing"
+jurisdiction: "SK"
+entry_type:
+  - "scientific-portal"
+  - "platform"
+url: "https://www.lightsource.ca/"
+summary: "Canada's national synchrotron light facility at the University of Saskatchewan supporting beamline experiments in health, agriculture, environment, and materials science."
+creators:
+  - "Canadian Light Source"
+  - "University of Saskatchewan"
+coverage:
+  scope: "canada-wide"
+access: "free-open"
+status: "active"
+formats:
+  - "HTML"
+  - "PDF"
+tags:
+  - "synchrotron"
+  - "beamline"
+  - "physics"
+  - "sk"
+  - "canada"
+last_verified: "2026-12-28"
+verification:
+  method: "fetched-page"
+  confidence: "high"
+provenance:
+  discovered_via: "academic"
+  added_by: "col-science-health"
+  added_date: "2026-12-28"

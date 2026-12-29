@@ -1,0 +1,40 @@
+id: edmonton-historic-resources
+name: The Register and Inventory of Historic Resources in Edmonton
+category: geology-heritage-fossils
+city: Edmonton
+entry_type:
+  - dataset
+  - registry
+  - archive
+url: https://data.edmonton.ca/Historic-Resource/The-Register-and-Inventory-of-Historic-Resources-i/jgsn-dhai
+related_urls:
+  - label: Edmonton Historic Resources Map View
+    url: https://data.edmonton.ca/d/y6z3-sitb
+summary: Official City of Edmonton open dataset cataloging historic structures and resources meriting conservation or designated as Municipal Historic Resources due to architectural or social significance.
+creators:
+  - City of Edmonton
+last_updated: '2026-12-28'
+coverage:
+  scope: city-of-edmonton
+  area_notes: Designated and inventoried historic resources across Edmonton.
+access: free-open
+status: active
+formats:
+  - CSV
+  - GeoJSON
+  - API
+tags:
+  - edmonton
+  - heritage
+  - historic-places
+  - registry
+  - open-data
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+  notes: Verified via Socrata Catalog API, Views API (updated 2026-12-28), and HTTP 200 GET check.
+provenance:
+  discovered_via: open-data-portal
+  added_by: enrich-west-prairies
+  added_date: '2026-12-28'

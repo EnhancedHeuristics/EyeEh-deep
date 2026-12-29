@@ -1,0 +1,34 @@
+id: erudit-scholarly-platform
+name: Érudit
+category: open-publishing-journals
+jurisdiction: CA
+entry_type:
+  - platform
+  - archive
+  - scientific-portal
+url: https://www.erudit.org/en/
+related_urls:
+  - label: Érudit (Version française)
+    url: https://www.erudit.org/fr/
+summary: Non-profit inter-university consortium platform (UdeM, ULaval, UQAM) providing digital dissemination and open-access hosting for Canadian social sciences and humanities journals, books, theses, and proceedings.
+creators:
+  - Érudit Consortium (UdeM, ULaval, UQAM)
+coverage:
+  scope: pan-canadian
+access: freemium
+status: active
+tags:
+  - scholarly-publishing
+  - open-access
+  - journals
+  - humanities
+  - bilingual
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+  notes: Verified HTTP 200 HTML via urllib and curl.exe. Most content is open access; recent issues of select journals use a moving wall.
+provenance:
+  discovered_via: web-search
+  added_by: col-education-oer
+  added_date: '2026-12-28'

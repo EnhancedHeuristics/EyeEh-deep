@@ -1,0 +1,33 @@
+id: "canadensys-biodiversity"
+name: "Canadensys"
+category: "biodiversity-agriculture-forestry"
+entry_type:
+  - "scientific-portal"
+  - "dataset"
+  - "platform"
+url: "https://www.canadensys.net/"
+summary: "Pan-Canadian biodiversity information network publishing specimen records, checklists, and taxonomic tools from Canadian university collections, botanical gardens, and museums."
+creators:
+  - "Canadensys"
+coverage:
+  scope: "canada-wide"
+access: "free-open"
+status: "active"
+formats:
+  - "HTML"
+  - "CSV"
+  - "DarwinCore"
+tags:
+  - "biodiversity"
+  - "taxonomy"
+  - "specimens"
+  - "botany"
+  - "canada"
+last_verified: "2026-12-28"
+verification:
+  method: "fetched-page"
+  confidence: "high"
+provenance:
+  discovered_via: "academic"
+  added_by: "col-science-health"
+  added_date: "2026-12-28"

@@ -1,0 +1,40 @@
+id: "mountainmath-cansim"
+name: "cansim — Statistics Canada Tables R Package"
+category: "open-gov-oss-tools"
+entry_type:
+  - "tool-library"
+  - "source-code"
+url: "https://mountainmath.github.io/cansim/"
+repo_url: "https://github.com/mountainMath/cansim"
+summary: "Open-source R client enabling programmatic download, caching, and tidying of public Statistics Canada data tables and vector time series from the Web Data Service."
+creators:
+  - "Jens von Bergmann"
+  - "Dmitry Shkolnik"
+year_published: 2018
+last_updated: "2026-11-21"
+coverage:
+  scope: "canada-wide"
+access: "free-open"
+status: "active"
+license: "MIT"
+open_source: true
+tech_stack:
+  - "R"
+data_sources:
+  - "Statistics Canada Web Data Service"
+key_metrics: "GitHub stars: 51; forks: 7; primary language: R."
+tags:
+  - "statcan"
+  - "cansim"
+  - "r-package"
+  - "economics"
+  - "open-data"
+last_verified: "2026-12-28"
+verification:
+  method: "fetched-page"
+  confidence: "high"
+  notes: "Verified HTTP 200 on pkgdown docs; MIT license confirmed in DESCRIPTION file; repo metadata via GitHub API."
+provenance:
+  discovered_via: "web-search"
+  added_by: "col-civic-open-source"
+  added_date: "2026-12-28"

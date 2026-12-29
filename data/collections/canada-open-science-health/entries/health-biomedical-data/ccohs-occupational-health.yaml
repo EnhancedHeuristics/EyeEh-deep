@@ -1,0 +1,31 @@
+id: "ccohs-occupational-health"
+name: "Canadian Centre for Occupational Health and Safety (CCOHS)"
+category: "health-biomedical-data"
+entry_type:
+  - "scientific-portal"
+  - "platform"
+  - "document"
+url: "https://www.ccohs.ca/"
+summary: "National agency promoting safe and healthy working environments in Canada through open fact sheets, chemical safety guidance, workplace legislation summaries, and occupational-health tools."
+creators:
+  - "Canadian Centre for Occupational Health and Safety"
+coverage:
+  scope: "canada-wide"
+access: "free-open"
+status: "active"
+formats:
+  - "HTML"
+  - "PDF"
+tags:
+  - "occupational-health"
+  - "workplace-safety"
+  - "ccohs"
+  - "canada"
+last_verified: "2026-12-28"
+verification:
+  method: "fetched-page"
+  confidence: "high"
+provenance:
+  discovered_via: "web-search"
+  added_by: "col-science-health"
+  added_date: "2026-12-28"

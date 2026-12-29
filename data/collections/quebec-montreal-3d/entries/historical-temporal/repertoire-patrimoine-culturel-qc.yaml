@@ -1,0 +1,30 @@
+id: repertoire-patrimoine-culturel-qc
+name: Répertoire du patrimoine culturel du Québec
+category: historical-temporal
+city: Québec
+entry_type:
+  - museum-archive
+  - registry
+url: https://www.patrimoine-culturel.gouv.qc.ca/
+summary: 'Authoritative heritage registry operated by the Ministère de la Culture et des Communications indexing classified buildings, heritage districts, historic sites, and cultural assets across Québec.'
+creators:
+  - Ministère de la Culture et des Communications du Québec
+coverage:
+  scope: quebec-provincial
+access: free-open
+status: active
+tags:
+  - heritage
+  - patrimoine
+  - quebec
+  - architecture
+  - registry
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+  notes: Verified HTTP 200 on patrimoine-culturel.gouv.qc.ca (canonical URL without jsessionid).
+provenance:
+  discovered_via: open-data-portal
+  added_by: enrich-central-on-qc
+  added_date: '2026-12-28'

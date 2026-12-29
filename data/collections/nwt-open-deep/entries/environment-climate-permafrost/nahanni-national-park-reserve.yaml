@@ -1,0 +1,27 @@
+id: nahanni-national-park-reserve
+name: Nahanni National Park Reserve (Parks Canada)
+category: environment-climate-permafrost
+entry_type:
+- platform
+- scientific-portal
+url: https://parks.canada.ca/pn-np/nt/nahanni
+summary: Official Parks Canada site for Nahanni National Park Reserve, a UNESCO World Heritage Site featuring canyon rivers, karst landscapes, and northern ecosystem conservation data.
+creators:
+- Parks Canada
+coverage:
+  scope: nwt-territorial
+access: free-open
+status: active
+tags:
+- parks
+- unesco
+- nahanni
+- nwt
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+provenance:
+  discovered_via: web-search
+  added_by: antigravity-agent
+  added_date: '2026-12-28'

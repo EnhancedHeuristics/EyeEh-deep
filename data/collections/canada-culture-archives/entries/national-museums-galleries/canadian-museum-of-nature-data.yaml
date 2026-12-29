@@ -1,0 +1,30 @@
+id: canadian-museum-of-nature-data
+name: Canadian Museum of Nature Online Collection Data
+category: national-museums-galleries
+entry_type:
+  - museum-archive
+  - dataset
+  - scientific-portal
+url: https://nature.ca/en/our-science/collections/online-collection-data/
+summary: Gateway to digitized biodiversity, botany, zoology, palaeobiology, and aquatic specimen records maintained by the Canadian Museum of Nature, linking to global open-data publishers.
+creators:
+  - Canadian Museum of Nature
+coverage:
+  scope: pan-canadian
+access: free-open
+status: active
+tags:
+  - natural-history
+  - biodiversity
+  - museum
+  - open-data
+  - gbif
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+  notes: Verified HTTP 200 via direct GET check; title Online Collection Data - Canadian Museum of Nature.
+provenance:
+  discovered_via: web-search
+  added_by: col-culture-libraries
+  added_date: '2026-12-28'

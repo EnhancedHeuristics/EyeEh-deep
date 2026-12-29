@@ -1,0 +1,33 @@
+id: ocean-networks-canada
+name: Ocean Networks Canada (Oceans 3.0)
+category: digital-twins
+city: Victoria
+entry_type:
+  - scientific-portal
+  - telemetry-feed
+  - platform
+url: https://www.oceannetworks.ca/
+summary: University of Victoria initiative operating cabled coastal ocean observatories and Oceans 3.0 marine telemetry across the Strait of Georgia, Juan de Fuca Strait, and BC Ferries sensor routes.
+creators:
+  - Ocean Networks Canada
+  - University of Victoria
+coverage:
+  scope: victoria-crd
+  area_notes: Salish Sea, Strait of Georgia, and BC coastal waters.
+access: free-open
+status: active
+tags:
+  - oceanography
+  - marine-telemetry
+  - uvic
+  - victoria
+  - salish-sea
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+  notes: HTTP 200 verified ('Ocean Networks Canada').
+provenance:
+  discovered_via: web-search
+  added_by: enrich-west-prairies
+  added_date: '2026-12-28'

@@ -1,0 +1,42 @@
+id: "bc-design-system"
+name: "B.C. Design System"
+category: "digital-services-design-systems"
+jurisdiction: "BC"
+entry_type:
+  - "tool-library"
+  - "platform"
+  - "source-code"
+url: "https://www2.gov.bc.ca/gov/content/digital/design-system"
+repo_url: "https://github.com/bcgov/design-system"
+summary: "Province of British Columbia open-source design system delivering design tokens, React Aria-based components, Storybook docs, and UI guidance for accessible public-sector services."
+creators:
+  - "Connected Services BC"
+  - "Government of British Columbia"
+year_published: 2018
+last_updated: "2026-12-28"
+coverage:
+  scope: "provincial-territorial"
+access: "free-open"
+status: "active"
+license: "Apache-2.0"
+open_source: true
+tech_stack:
+  - "TypeScript"
+  - "React"
+  - "CSS"
+key_metrics: "GitHub stars: 64; forks: 46; primary language: TypeScript."
+tags:
+  - "british-columbia"
+  - "design-system"
+  - "react"
+  - "tokens"
+  - "wcag"
+last_verified: "2026-12-28"
+verification:
+  method: "fetched-page"
+  confidence: "high"
+  notes: "Verified HTTP 200 after redirect from gov.bc.ca/designsystem; repo verified via GitHub API."
+provenance:
+  discovered_via: "web-search"
+  added_by: "col-civic-open-source"
+  added_date: "2026-12-28"

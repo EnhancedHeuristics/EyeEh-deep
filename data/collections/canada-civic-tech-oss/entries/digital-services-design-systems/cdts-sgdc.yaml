@@ -1,0 +1,39 @@
+id: "cdts-sgdc"
+name: "Centrally Deployed Templates Solution (CDTS / SGDC)"
+category: "digital-services-design-systems"
+entry_type:
+  - "tool-library"
+  - "source-code"
+  - "document"
+url: "https://cenw-wscoe.github.io/sgdc-cdts/docs/index-en.html"
+repo_url: "https://github.com/wet-boew/cdts-sgdc"
+summary: "Reusable centrally hosted template solution allowing Government of Canada web applications to adopt consistent Canada.ca branding and WET-BOEW components without bundling static assets."
+creators:
+  - "Web Standards Centre of Expertise"
+  - "ESDC"
+year_published: 2020
+last_updated: "2026-12-28"
+coverage:
+  scope: "canada-wide"
+access: "free-open"
+status: "active"
+license: "MIT"
+open_source: true
+tech_stack:
+  - "JavaScript"
+  - "HTML"
+key_metrics: "GitHub stars: 21; forks: 13; primary language: JavaScript."
+tags:
+  - "cdts"
+  - "wet-boew"
+  - "templates"
+  - "federal"
+last_verified: "2026-12-28"
+verification:
+  method: "fetched-page"
+  confidence: "high"
+  notes: "Verified HTTP 200 on documentation index; GitHub repo verified via GitHub API."
+provenance:
+  discovered_via: "web-search"
+  added_by: "col-civic-open-source"
+  added_date: "2026-12-28"

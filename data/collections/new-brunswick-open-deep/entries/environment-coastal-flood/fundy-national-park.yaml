@@ -1,0 +1,27 @@
+id: fundy-national-park
+name: Fundy National Park (Parks Canada)
+category: environment-coastal-flood
+entry_type:
+- platform
+- scientific-portal
+url: https://parks.canada.ca/pn-np/nb/fundy
+summary: Official Parks Canada portal for Fundy National Park along the Bay of Fundy coastline, covering tide schedules, coastal ecology, trail maps, and conservation programs.
+creators:
+- Parks Canada
+coverage:
+  scope: coastal-bay-of-fundy-gulf
+access: free-open
+status: active
+tags:
+- parks
+- bay-of-fundy
+- coastal
+- new-brunswick
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+provenance:
+  discovered_via: web-search
+  added_by: antigravity-agent
+  added_date: '2026-12-28'

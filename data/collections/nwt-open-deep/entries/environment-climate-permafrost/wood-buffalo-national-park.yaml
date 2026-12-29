@@ -1,0 +1,27 @@
+id: wood-buffalo-national-park
+name: Wood Buffalo National Park (Parks Canada)
+category: environment-climate-permafrost
+entry_type:
+- platform
+- scientific-portal
+url: https://parks.canada.ca/pn-np/nt/woodbuffalo
+summary: Official Parks Canada site for Canada's largest national park spanning southern NWT and northern Alberta, home to the Peace-Athabasca Delta and a UNESCO World Heritage Site.
+creators:
+- Parks Canada
+coverage:
+  scope: nwt-territorial
+access: free-open
+status: active
+tags:
+- parks
+- unesco
+- wetlands
+- nwt
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+provenance:
+  discovered_via: web-search
+  added_by: antigravity-agent
+  added_date: '2026-12-28'

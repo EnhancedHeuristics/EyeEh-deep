@@ -1,0 +1,29 @@
+id: canadian-historical-association
+name: Canadian Historical Association / Société historique du Canada
+category: encyclopedias-biography
+entry_type:
+  - platform
+  - document
+url: https://cha-shc.ca/
+summary: National scholarly association for historians in Canada publishing open-access historical booklets, research resources, and bilingual historiographical materials.
+creators:
+  - Canadian Historical Association
+coverage:
+  scope: pan-canadian
+access: free-open
+status: active
+tags:
+  - history
+  - scholarly
+  - bilingual
+  - open-access
+  - canada
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+  notes: Verified HTTP 200 via direct GET check; title Canadian Historical Association.
+provenance:
+  discovered_via: web-search
+  added_by: col-culture-libraries
+  added_date: '2026-12-28'

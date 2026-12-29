@@ -1,0 +1,30 @@
+id: "natureserve-canada"
+name: "NatureServe Canada"
+category: "protected-areas-biodiversity"
+jurisdiction: "CA"
+entry_type:
+  - "scientific-portal"
+  - "platform"
+url: "https://www.natureserve.org/canada"
+summary: "National network linking provincial and territorial Conservation Data Centres (CDCs) to supply authoritative scientific data on species, ecosystems, conservation status ranks, and the Canadian National Vegetation Classification."
+creators:
+  - "NatureServe Canada"
+coverage:
+  scope: "canada-wide"
+access: "free-open"
+status: "active"
+tags:
+  - "biodiversity"
+  - "conservation"
+  - "cdc"
+  - "ecosystems"
+  - "natureserve"
+last_verified: "2026-12-28"
+verification:
+  method: "fetched-page"
+  confidence: "high"
+  notes: "HTTP 200 verified via curl.exe at https://www.natureserve.org/canada (note: www.natureserve.ca timed out during checks)."
+provenance:
+  discovered_via: "web-search"
+  added_by: "col-climate-nature"
+  added_date: "2026-12-28"

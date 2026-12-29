@@ -1,0 +1,36 @@
+id: project-gutenberg-canada
+name: Project Gutenberg Canada
+category: digital-libraries-books
+entry_type:
+  - archive
+  - document
+  - platform
+url: https://gutenberg.ca/
+summary: Online digital library hosting public-domain English and French literary works, classic books, and Canadian texts; currently operated under the World Library Foundation.
+creators:
+  - Project Gutenberg Canada
+  - World Library Foundation
+coverage:
+  scope: pan-canadian
+access: free-open
+status: active
+formats:
+  - HTML
+  - EPUB
+  - TXT
+tags:
+  - ebooks
+  - public-domain
+  - literature
+  - bilingual
+  - canada
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+  notes: Verified HTTP 200 via direct GET check; title Project Gutenberg Canada | Classic Books in English and French.
+provenance:
+  discovered_via: web-search
+  added_by: col-culture-libraries
+  added_date: '2026-12-28'
+notes: Independent from US-based Project Gutenberg (gutenberg.org).

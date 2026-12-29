@@ -1,0 +1,36 @@
+id: "eccc-historical-climate-data"
+name: "ECCC Historical Climate Data & Normals"
+category: "weather-air-ice"
+jurisdiction: "CA"
+entry_type:
+  - "archive"
+  - "dataset"
+  - "open-data-portal"
+url: "https://climate.weather.gc.ca"
+summary: "Official Environment and Climate Change Canada archive for hourly, daily, and monthly historical weather observations, Canadian Climate Normals (including 1991-2020), and Adjusted and Homogenized Canadian Climate Data (AHCCD)."
+creators:
+  - "Environment and Climate Change Canada"
+coverage:
+  scope: "canada-wide"
+access: "free-open"
+status: "active"
+license: "Open Government Licence - Canada"
+formats:
+  - "CSV"
+  - "XML"
+  - "HTML"
+tags:
+  - "climate"
+  - "weather"
+  - "historical"
+  - "normals"
+  - "ahccd"
+last_verified: "2026-12-28"
+verification:
+  method: "fetched-page"
+  confidence: "high"
+  notes: "HTTP 200 verified; title 'Historical Climate Data - Climate - Environment and Climate Change Canada'."
+provenance:
+  discovered_via: "open-data-portal"
+  added_by: "col-climate-nature"
+  added_date: "2026-12-28"

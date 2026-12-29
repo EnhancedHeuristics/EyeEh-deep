@@ -1,0 +1,35 @@
+id: "inaturalist-canada"
+name: "iNaturalist.ca"
+category: "biodiversity-agriculture-forestry"
+entry_type:
+  - "platform"
+  - "dataset"
+  - "web-app"
+url: "https://www.inaturalist.ca/"
+summary: "Canadian citizen-science biodiversity observation platform operated in partnership with the Canadian Wildlife Federation, NatureServe Canada, Parks Canada, and the Royal Ontario Museum."
+creators:
+  - "Canadian Wildlife Federation"
+  - "iNaturalist"
+coverage:
+  scope: "canada-wide"
+access: "free-open"
+status: "active"
+formats:
+  - "HTML"
+  - "CSV"
+  - "JSON"
+tags:
+  - "citizen-science"
+  - "biodiversity"
+  - "species"
+  - "observations"
+  - "canada"
+last_verified: "2026-12-28"
+verification:
+  method: "search-snippet"
+  confidence: "medium"
+  notes: "HTTP 403 bot/WAF protection observed on automated urllib and curl checks; URL confirmed via web search."
+provenance:
+  discovered_via: "web-search"
+  added_by: "col-science-health"
+  added_date: "2026-12-28"

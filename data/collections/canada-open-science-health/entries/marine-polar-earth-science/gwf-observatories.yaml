@@ -1,0 +1,33 @@
+id: "gwf-observatories"
+name: "Global Water Futures Observatories (GWFO)"
+category: "marine-polar-earth-science"
+entry_type:
+  - "scientific-portal"
+  - "telemetry-feed"
+  - "platform"
+url: "https://gwfo.ca/"
+summary: "National network of instrumented watersheds, lakes, and hydro-meteorological observatories operated by Canadian universities to monitor freshwater systems, snowpacks, glaciers, and water quality."
+creators:
+  - "Global Water Futures Observatories"
+  - "University of Saskatchewan"
+coverage:
+  scope: "canada-wide"
+access: "free-open"
+status: "active"
+formats:
+  - "HTML"
+  - "CSV"
+tags:
+  - "hydrology"
+  - "freshwater"
+  - "observatories"
+  - "watersheds"
+  - "canada"
+last_verified: "2026-12-28"
+verification:
+  method: "fetched-page"
+  confidence: "high"
+provenance:
+  discovered_via: "academic"
+  added_by: "col-science-health"
+  added_date: "2026-12-28"

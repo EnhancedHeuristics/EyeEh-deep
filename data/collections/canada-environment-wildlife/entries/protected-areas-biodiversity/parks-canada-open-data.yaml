@@ -1,0 +1,36 @@
+id: "parks-canada-open-data"
+name: "Parks Canada Open Data Catalogue"
+category: "protected-areas-biodiversity"
+jurisdiction: "CA"
+entry_type:
+  - "open-data-portal"
+  - "dataset"
+url: "https://search.open.canada.ca/opendata/?owner_org=pc"
+summary: "Official Parks Canada open-data catalogue on Open.Canada.ca publishing trail networks, campgrounds, place names, attendance statistics, and ecological monitoring datasets for national parks, historic sites, and marine conservation areas."
+creators:
+  - "Parks Canada"
+coverage:
+  scope: "canada-wide"
+access: "free-open"
+status: "active"
+license: "Open Government Licence - Canada"
+formats:
+  - "CSV"
+  - "GeoJSON"
+  - "Shapefile"
+  - "KML"
+  - "Esri REST"
+tags:
+  - "parks-canada"
+  - "open-data"
+  - "trails"
+  - "conservation"
+last_verified: "2026-12-28"
+verification:
+  method: "fetched-page"
+  confidence: "high"
+  notes: "HTTP 200 verified via curl.exe on search.open.canada.ca."
+provenance:
+  discovered_via: "open-data-portal"
+  added_by: "col-climate-nature"
+  added_date: "2026-12-28"

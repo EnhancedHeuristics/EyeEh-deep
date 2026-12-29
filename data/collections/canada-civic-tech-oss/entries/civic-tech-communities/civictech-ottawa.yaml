@@ -1,0 +1,30 @@
+id: "civictech-ottawa"
+name: "Ottawa Civic Tech"
+category: "civic-tech-communities"
+jurisdiction: "ON"
+city: "Ottawa"
+entry_type:
+  - "civic-tool"
+  - "platform"
+url: "https://www.ottawacivictech.ca/"
+summary: "Volunteer-run civic-technology community in Ottawa convening residents, public servants, and open-data advocates to prototype public-interest tools and share digital government lessons."
+creators:
+  - "Ottawa Civic Tech"
+coverage:
+  scope: "municipal"
+access: "free-open"
+status: "active"
+tags:
+  - "ottawa"
+  - "civic-tech"
+  - "community"
+  - "ontario"
+last_verified: "2026-12-28"
+verification:
+  method: "fetched-page"
+  confidence: "high"
+  notes: "Verified HTTP 200 on www.ottawacivictech.ca."
+provenance:
+  discovered_via: "web-search"
+  added_by: "col-civic-open-source"
+  added_date: "2026-12-28"

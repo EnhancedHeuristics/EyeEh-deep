@@ -1,0 +1,30 @@
+id: 'trcm-manitoba'
+name: Treaty Relations Commission of Manitoba
+category: 'territories-treaties-maps'
+jurisdiction: MB
+entry_type:
+  - platform
+  - document
+url: 'https://trcm.ca/'
+summary: 'Independent public body partnered with the Assembly of Manitoba Chiefs and Canada providing treaty research, educational curricula, maps, and public outreach on Treaty relationships in Manitoba.'
+creators:
+  - Treaty Relations Commission of Manitoba
+coverage:
+  scope: 'provincial-territorial'
+  area_notes: Treaties 1 through 6 and 10 in Manitoba.
+access: 'free-open'
+status: active
+tags:
+  - manitoba
+  - treaties
+  - education
+  - reconciliation
+last_verified: '2026-12-28'
+verification:
+  method: 'fetched-page'
+  confidence: high
+  notes: 'HTTP 200 verified via urllib GET on bare domain https://trcm.ca/ (note: www.trcm.ca has cert hostname mismatch).'
+provenance:
+  discovered_via: 'web-search'
+  added_by: 'col-indigenous-languages'
+  added_date: '2026-12-28'

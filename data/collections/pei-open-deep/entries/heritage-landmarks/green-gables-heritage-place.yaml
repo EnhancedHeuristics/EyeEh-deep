@@ -1,0 +1,27 @@
+id: green-gables-heritage-place
+name: Green Gables Heritage Place (Parks Canada)
+category: heritage-landmarks
+entry_type:
+- museum-archive
+- platform
+url: https://parks.canada.ca/lhn-nhs/pe/greengables
+summary: Official Parks Canada portal for Green Gables Heritage Place in Cavendish, preserving the literary and cultural heritage associated with Lucy Maud Montgomery on Prince Edward Island.
+creators:
+- Parks Canada
+coverage:
+  scope: pei-provincial
+access: free-open
+status: active
+tags:
+- heritage
+- parks
+- literature
+- pei
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+provenance:
+  discovered_via: web-search
+  added_by: antigravity-agent
+  added_date: '2026-12-28'

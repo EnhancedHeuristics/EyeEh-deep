@@ -9,12 +9,12 @@
     "col": 3
   },
   "counts": {
-    "collections": 4,
-    "entries": 17,
-    "free_open": 16,
+    "collections": 5,
+    "entries": 27,
+    "free_open": 26,
     "open_source": 1,
-    "high_confidence": 17,
-    "active_dimensions": 8
+    "high_confidence": 27,
+    "active_dimensions": 9
   },
   "collections": [
     {
@@ -22,7 +22,7 @@
       "name": "Northwest Territories Open Geospatial & Heritage Index",
       "name_fr": "Index géospatial et patrimonial ouvert des Territoires du Nord-Ouest",
       "city": "Yellowknife",
-      "entry_count": 14,
+      "entry_count": 22,
       "api_url": "https://deep.eyeeh.ca/v1/collections/nwt-open-deep.json"
     }
   ],
@@ -34,6 +34,7 @@
     "geospatial-maps",
     "government-open-data",
     "heritage-archives",
+    "indigenous-language-civic",
     "legal-registries-funding"
   ],
   "entries": [
@@ -204,6 +205,91 @@
       "provenance": {
         "discovered_via": "web-search",
         "added_by": "col-north-agent",
+        "added_date": "2026-12-28"
+      },
+      "collection": "nwt-open-deep",
+      "collection_name": "Northwest Territories Open Geospatial & Heritage Index",
+      "jurisdiction": "NT",
+      "city": "Yellowknife",
+      "category_name": "Transit & Civic Infrastructure",
+      "dimension": "civic-transit"
+    },
+    {
+      "id": "denekede-portal",
+      "name": "Dene Kǝdǝ́ Language Portal",
+      "category": "language-portals",
+      "jurisdiction": "NT",
+      "entry_type": [
+        "platform",
+        "language-resource",
+        "audio-media"
+      ],
+      "url": "https://www.denekede.ca/",
+      "summary": "Community-stewarded Dene Kǝdǝ́ language portal serving Sahtú region communities in the Northwest Territories with spoken word preservation and digital learning resources.",
+      "creators": [
+        "Dene Kǝdǝ́ contributors"
+      ],
+      "coverage": {
+        "scope": "provincial-territorial",
+        "area_notes": "Sahtú region, Northwest Territories."
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "dene",
+        "sahtu",
+        "nwt",
+        "language-revitalization"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "HTTP 200 verified via urllib GET (title: Dene Kǝdǝ́)."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "col-indigenous-languages",
+        "added_date": "2026-12-28"
+      },
+      "collection": "canada-indigenous-languages",
+      "collection_name": "Indigenous Knowledge, Languages, Treaties & Archives",
+      "city": "",
+      "category_name": "Community Language Revitalization Portals",
+      "dimension": "indigenous-language-civic"
+    },
+    {
+      "id": "drivenwt-highways",
+      "name": "DriveNWT Highway & Ferry Conditions",
+      "category": "civic-transit-infrastructure",
+      "entry_type": [
+        "civic-tool",
+        "telemetry-feed"
+      ],
+      "url": "https://drivenwt.ca/",
+      "summary": "Official Government of the Northwest Territories traveller information service displaying highway conditions, ferry status, winter road openings, and advisories across NWT.",
+      "creators": [
+        "Government of the Northwest Territories"
+      ],
+      "coverage": {
+        "scope": "nwt-territorial"
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "highways",
+        "ferries",
+        "winter-roads",
+        "nwt"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "antigravity-agent",
         "added_date": "2026-12-28"
       },
       "collection": "nwt-open-deep",
@@ -390,6 +476,170 @@
       "city": "Yellowknife",
       "category_name": "Official & Open Geospatial Data",
       "dimension": "geospatial-maps"
+    },
+    {
+      "id": "inuvialuit-joint-secretariat",
+      "name": "Joint Secretariat — Inuvialuit Settlement Region",
+      "category": "research-community-media",
+      "entry_type": [
+        "scientific-portal",
+        "platform"
+      ],
+      "url": "https://www.jointsecretariat.ca/",
+      "summary": "Administrative and technical hub based in Inuvik supporting co-management committees responsible for wildlife, fisheries, and environmental review in the Inuvialuit Settlement Region.",
+      "creators": [
+        "Joint Secretariat (Inuvik)"
+      ],
+      "coverage": {
+        "scope": "northern-research"
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "inuvialuit",
+        "inuvik",
+        "co-management",
+        "nwt"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "antigravity-agent",
+        "added_date": "2026-12-28"
+      },
+      "collection": "nwt-open-deep",
+      "collection_name": "Northwest Territories Open Geospatial & Heritage Index",
+      "jurisdiction": "NT",
+      "city": "Yellowknife",
+      "category_name": "Research Institutes, Observatories & Open Maps",
+      "dimension": "culture-community"
+    },
+    {
+      "id": "mvlwb-land-water-board",
+      "name": "Mackenzie Valley Land and Water Board (MVLWB)",
+      "category": "environment-climate-permafrost",
+      "entry_type": [
+        "registry",
+        "platform"
+      ],
+      "url": "https://mvlwb.com/",
+      "summary": "Co-management regulatory board overseeing land use permits and water licences in the Mackenzie Valley, providing open public registry access to applications and decisions.",
+      "creators": [
+        "Mackenzie Valley Land and Water Board"
+      ],
+      "coverage": {
+        "scope": "mackenzie-great-slave"
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "water",
+        "land-use",
+        "registry",
+        "nwt"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "antigravity-agent",
+        "added_date": "2026-12-28"
+      },
+      "collection": "nwt-open-deep",
+      "collection_name": "Northwest Territories Open Geospatial & Heritage Index",
+      "jurisdiction": "NT",
+      "city": "Yellowknife",
+      "category_name": "Wildfire, Water & Climate Portals",
+      "dimension": "environment-climate"
+    },
+    {
+      "id": "mackenzie-valley-review-board",
+      "name": "Mackenzie Valley Review Board",
+      "category": "environment-climate-permafrost",
+      "entry_type": [
+        "registry",
+        "platform"
+      ],
+      "url": "https://reviewboard.ca/en",
+      "summary": "Independent co-management board conducting environmental impact assessments across the Mackenzie Valley, hosting a searchable public registry of assessment records.",
+      "creators": [
+        "Mackenzie Valley Review Board"
+      ],
+      "coverage": {
+        "scope": "mackenzie-great-slave"
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "environment",
+        "registry",
+        "mackenzie-valley",
+        "nwt"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "antigravity-agent",
+        "added_date": "2026-12-28"
+      },
+      "collection": "nwt-open-deep",
+      "collection_name": "Northwest Territories Open Geospatial & Heritage Index",
+      "jurisdiction": "NT",
+      "city": "Yellowknife",
+      "category_name": "Wildfire, Water & Climate Portals",
+      "dimension": "environment-climate"
+    },
+    {
+      "id": "nahanni-national-park-reserve",
+      "name": "Nahanni National Park Reserve (Parks Canada)",
+      "category": "environment-climate-permafrost",
+      "entry_type": [
+        "platform",
+        "scientific-portal"
+      ],
+      "url": "https://parks.canada.ca/pn-np/nt/nahanni",
+      "summary": "Official Parks Canada site for Nahanni National Park Reserve, a UNESCO World Heritage Site featuring canyon rivers, karst landscapes, and northern ecosystem conservation data.",
+      "creators": [
+        "Parks Canada"
+      ],
+      "coverage": {
+        "scope": "nwt-territorial"
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "parks",
+        "unesco",
+        "nahanni",
+        "nwt"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "antigravity-agent",
+        "added_date": "2026-12-28"
+      },
+      "collection": "nwt-open-deep",
+      "collection_name": "Northwest Territories Open Geospatial & Heritage Index",
+      "jurisdiction": "NT",
+      "city": "Yellowknife",
+      "category_name": "Wildfire, Water & Climate Portals",
+      "dimension": "environment-climate"
     },
     {
       "id": "nwt-archives",
@@ -618,6 +868,47 @@
       "dimension": "geospatial-maps"
     },
     {
+      "id": "nwt-species-at-risk",
+      "name": "NWT Species at Risk",
+      "category": "environment-climate-permafrost",
+      "entry_type": [
+        "scientific-portal",
+        "platform"
+      ],
+      "url": "https://www.nwtspeciesatrisk.ca/en",
+      "summary": "Official territorial portal documenting species assessment reports, recovery strategies, and stewardship programs for plants and wildlife at risk in the Northwest Territories.",
+      "creators": [
+        "NWT Species at Risk Committee & Conference"
+      ],
+      "coverage": {
+        "scope": "nwt-territorial"
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "biodiversity",
+        "wildlife",
+        "conservation",
+        "nwt"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "antigravity-agent",
+        "added_date": "2026-12-28"
+      },
+      "collection": "nwt-open-deep",
+      "collection_name": "Northwest Territories Open Geospatial & Heritage Index",
+      "jurisdiction": "NT",
+      "city": "Yellowknife",
+      "category_name": "Wildfire, Water & Climate Portals",
+      "dimension": "environment-climate"
+    },
+    {
       "id": "nwt-water-stewardship",
       "name": "NWT Water Stewardship Portal",
       "category": "environment-climate-permafrost",
@@ -795,6 +1086,133 @@
       "city": "Yellowknife",
       "category_name": "Research Institutes, Observatories & Open Maps",
       "dimension": "culture-community"
+    },
+    {
+      "id": "town-of-inuvik",
+      "name": "Town of Inuvik",
+      "category": "civic-transit-infrastructure",
+      "entry_type": [
+        "civic-tool",
+        "platform"
+      ],
+      "url": "https://www.inuvik.ca/",
+      "summary": "Official municipal portal for the Town of Inuvik in the Mackenzie Delta, providing community services, planning bylaws, infrastructure updates, and local governance records.",
+      "creators": [
+        "Town of Inuvik"
+      ],
+      "coverage": {
+        "scope": "northern-research"
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "municipal",
+        "inuvik",
+        "mackenzie-delta",
+        "nwt"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "antigravity-agent",
+        "added_date": "2026-12-28"
+      },
+      "collection": "nwt-open-deep",
+      "collection_name": "Northwest Territories Open Geospatial & Heritage Index",
+      "jurisdiction": "NT",
+      "city": "Yellowknife",
+      "category_name": "Transit & Civic Infrastructure",
+      "dimension": "civic-transit"
+    },
+    {
+      "id": "tlicho-online-dictionary",
+      "name": "Tłı̨chǫ Online Dictionary",
+      "category": "dictionaries-tools",
+      "jurisdiction": "NT",
+      "entry_type": [
+        "web-app",
+        "language-resource",
+        "audio-media"
+      ],
+      "url": "https://tlichodictionary.ca/",
+      "summary": "Living bilingual Tłı̨chǫ-English dictionary maintained by the Tłı̨chǫ Government with speaker audio recordings, topic browsing, and grammar notes supporting language revitalization in the Northwest Territories.",
+      "creators": [
+        "Tłı̨chǫ Government"
+      ],
+      "coverage": {
+        "scope": "provincial-territorial",
+        "area_notes": "Tłı̨chǫ communities (Behchokǫ̀, Whatì, Gamètì, Wekweètì), Northwest Territories."
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "tlicho",
+        "dene",
+        "nwt",
+        "dictionary",
+        "audio"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "HTTP 200 verified via urllib GET (title: Tłı̨chǫ Online Dictionary)."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "col-indigenous-languages",
+        "added_date": "2026-12-28"
+      },
+      "collection": "canada-indigenous-languages",
+      "collection_name": "Indigenous Knowledge, Languages, Treaties & Archives",
+      "city": "",
+      "category_name": "Online Dictionaries & Linguistic Tools",
+      "dimension": "indigenous-language-civic"
+    },
+    {
+      "id": "wood-buffalo-national-park",
+      "name": "Wood Buffalo National Park (Parks Canada)",
+      "category": "environment-climate-permafrost",
+      "entry_type": [
+        "platform",
+        "scientific-portal"
+      ],
+      "url": "https://parks.canada.ca/pn-np/nt/woodbuffalo",
+      "summary": "Official Parks Canada site for Canada's largest national park spanning southern NWT and northern Alberta, home to the Peace-Athabasca Delta and a UNESCO World Heritage Site.",
+      "creators": [
+        "Parks Canada"
+      ],
+      "coverage": {
+        "scope": "nwt-territorial"
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "parks",
+        "unesco",
+        "wetlands",
+        "nwt"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "antigravity-agent",
+        "added_date": "2026-12-28"
+      },
+      "collection": "nwt-open-deep",
+      "collection_name": "Northwest Territories Open Geospatial & Heritage Index",
+      "jurisdiction": "NT",
+      "city": "Yellowknife",
+      "category_name": "Wildfire, Water & Climate Portals",
+      "dimension": "environment-climate"
     }
   ]
 }

@@ -1,0 +1,35 @@
+id: "hc-canadian-nutrient-file"
+name: "Canadian Nutrient File 2026 (Health Infobase)"
+category: "health-biomedical-data"
+entry_type:
+  - "dataset"
+  - "web-app"
+  - "scientific-portal"
+url: "https://health-infobase.canada.ca/nutrition/canadian-nutrient-file/"
+summary: "Interactive federal nutrition database on Health Infobase presenting nutrient profiles for foods included in the 2026 Canadian Nutrient File for dietary research, public health analysis, and consumer reference."
+creators:
+  - "Health Canada"
+  - "Public Health Agency of Canada"
+coverage:
+  scope: "canada-wide"
+access: "free-open"
+status: "active"
+license: "Open Government Licence - Canada"
+formats:
+  - "HTML"
+  - "CSV"
+  - "Dashboard"
+tags:
+  - "nutrition"
+  - "food"
+  - "health-canada"
+  - "infobase"
+  - "canada"
+last_verified: "2026-12-28"
+verification:
+  method: "fetched-page"
+  confidence: "high"
+provenance:
+  discovered_via: "web-search"
+  added_by: "col-science-health"
+  added_date: "2026-12-28"

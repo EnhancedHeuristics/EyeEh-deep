@@ -1,0 +1,34 @@
+id: "nrcan-energy-info-centre"
+name: "Canadian Centre for Energy Information"
+category: "energy-natural-resources"
+jurisdiction: "CA"
+entry_type:
+  - "open-data-portal"
+  - "platform"
+url: "https://energy-information.canada.ca/en"
+summary: "Joint Natural Resources Canada and Statistics Canada portal consolidating authoritative national energy datasets, interactive visualizations, fuel maps, and energy market indicators in one hub."
+creators:
+  - "Natural Resources Canada"
+  - "Statistics Canada"
+coverage:
+  scope: "canada-wide"
+access: "free-open"
+status: "active"
+license: "Open Government Licence - Canada"
+formats:
+  - "HTML"
+  - "CSV"
+tags:
+  - "energy"
+  - "nrcan"
+  - "statcan"
+  - "open-data"
+  - "portal"
+last_verified: "2026-12-28"
+verification:
+  method: "fetched-page"
+  confidence: "high"
+provenance:
+  discovered_via: "open-data-portal"
+  added_by: "col-economy-housing"
+  added_date: "2026-12-28"

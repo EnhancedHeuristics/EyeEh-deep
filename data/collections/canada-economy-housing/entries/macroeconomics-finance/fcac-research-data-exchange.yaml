@@ -1,0 +1,33 @@
+id: "fcac-research-data-exchange"
+name: "FCAC Research and Data Exchange (RDX)"
+category: "macroeconomics-finance"
+jurisdiction: "CA"
+entry_type:
+  - "open-data-portal"
+  - "dataset"
+url: "https://fcac-research-recherche-acfc.canada.ca/en/"
+summary: "Open research and dataset catalogue from the Financial Consumer Agency of Canada publishing anonymized survey data, monitors, and findings on Canadian financial capability, debt, and well-being."
+creators:
+  - "Financial Consumer Agency of Canada"
+coverage:
+  scope: "canada-wide"
+access: "free-open"
+status: "active"
+license: "Open Government Licence - Canada"
+formats:
+  - "HTML"
+  - "CSV"
+  - "PDF"
+tags:
+  - "fcac"
+  - "financial-literacy"
+  - "consumer-finance"
+  - "open-data"
+last_verified: "2026-12-28"
+verification:
+  method: "fetched-page"
+  confidence: "high"
+provenance:
+  discovered_via: "open-data-portal"
+  added_by: "col-economy-housing"
+  added_date: "2026-12-28"

@@ -1,0 +1,31 @@
+id: jasper-national-park
+name: Jasper National Park — Parks Canada Portal
+category: geology-heritage-fossils
+city: Jasper
+entry_type:
+  - platform
+  - archive
+url: https://parks.canada.ca/pn-np/ab/jasper
+summary: Official Parks Canada portal for Jasper National Park providing park maps, glaciology and geology context, ecological monitoring notes, and heritage site documentation in the Rocky Mountains.
+creators:
+  - Parks Canada
+coverage:
+  scope: banff-jasper-rockies
+  area_notes: Jasper National Park, Alberta.
+access: free-open
+status: active
+tags:
+  - jasper
+  - parks-canada
+  - rockies
+  - glaciers
+  - heritage
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+  notes: HTTP 200 verified ('Jasper National Park').
+provenance:
+  discovered_via: web-search
+  added_by: enrich-west-prairies
+  added_date: '2026-12-28'

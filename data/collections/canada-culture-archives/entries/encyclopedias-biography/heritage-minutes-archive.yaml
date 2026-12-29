@@ -1,0 +1,30 @@
+id: heritage-minutes-archive
+name: Heritage Minutes (Historica Canada)
+category: encyclopedias-biography
+entry_type:
+  - archive
+  - audio-media
+  - video-timelapse
+url: https://www.historicacanada.ca/productions/minutes
+summary: Online catalog of short bilingual dramatic vignettes portraying defining moments, figures, and communities in Canadian history, produced for public broadcast and education.
+creators:
+  - Historica Canada
+coverage:
+  scope: pan-canadian
+access: free-open
+status: active
+tags:
+  - heritage-minutes
+  - video
+  - history
+  - bilingual
+  - canada
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+  notes: Verified HTTP 200 via direct GET check (redirect from /heritageminutes); title Heritage Minutes | Historica Canada.
+provenance:
+  discovered_via: web-search
+  added_by: col-culture-libraries
+  added_date: '2026-12-28'

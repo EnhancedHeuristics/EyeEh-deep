@@ -1,0 +1,33 @@
+id: rtl-longueuil-donnees-ouvertes
+name: RTL Longueuil — Données ouvertes
+category: underground-indoor-transit
+city: Longueuil
+entry_type:
+  - dataset
+  - telemetry-feed
+url: https://www.rtl-longueuil.qc.ca/donnees-ouvertes
+summary: Open data portal for the Réseau de transport de Longueuil publishing GTFS schedule feeds and real-time transit data serving the Longueuil agglomeration.
+creators:
+  - Réseau de transport de Longueuil
+coverage:
+  scope: greater-montreal
+access: free-open
+status: active
+formats:
+  - GTFS
+  - GTFS-RT
+tags:
+  - rtl
+  - longueuil
+  - gtfs
+  - transit
+  - open-data
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+  notes: Verified HTTP 200 on rtl-longueuil.qc.ca/donnees-ouvertes.
+provenance:
+  discovered_via: open-data-portal
+  added_by: enrich-central-on-qc
+  added_date: '2026-12-28'

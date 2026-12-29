@@ -1,0 +1,42 @@
+id: calgary-transit-gtfs
+name: Calgary Transit & CTrain GTFS Schedule Data
+category: transit-plus15-infrastructure
+city: Calgary
+entry_type:
+  - dataset
+  - telemetry-feed
+url: https://data.calgary.ca/Transportation-Transit/Calgary-Transit-Scheduling-Data/npk7-z3bj
+related_urls:
+  - label: Calgary Transit GTFS-RT Vehicle Positions
+    url: https://data.calgary.ca/d/am7c-qe3u
+  - label: Calgary LRT Tracks Dataset
+    url: https://data.calgary.ca/d/873d-3sim
+summary: Published Calgary Transit static GTFS schedule, calendar, and routing archive covering buses and CTrain light rail lines, complemented by open Socrata datasets for LRT tracks and GTFS-RT feeds.
+creators:
+  - City of Calgary
+  - Calgary Transit
+last_updated: '2026-12-01'
+coverage:
+  scope: city-of-calgary
+  area_notes: City of Calgary bus and CTrain network.
+access: free-open
+status: active
+formats:
+  - GTFS
+  - ZIP
+  - CSV
+tags:
+  - calgary
+  - ctrain
+  - lrt
+  - gtfs
+  - transit
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+  notes: Verified via Socrata Catalog API, Views API, and HTTP 200 HEAD check.
+provenance:
+  discovered_via: open-data-portal
+  added_by: enrich-west-prairies
+  added_date: '2026-12-28'

@@ -1,0 +1,36 @@
+id: ville-de-repentigny-carte
+name: Carte interactive — Ville de Repentigny
+category: interactive-web-maps
+city: Repentigny
+entry_type:
+  - web-app
+  - platform
+url: https://repentigny.ca/carte-interactive
+related_urls:
+  - label: Repentigny ArcGIS Online Portal
+    url: https://repentigny.maps.arcgis.com/home/index.html
+summary: 'Interactive citizen map published by the City of Repentigny covering cycling infrastructure, parks, municipal facilities, libraries, and territory divisions.'
+creators:
+  - Ville de Repentigny
+coverage:
+  scope: greater-montreal
+access: free-open
+status: active
+formats:
+  - Esri REST
+  - Web Map
+tags:
+  - repentigny
+  - lanaudiere
+  - interactive-map
+  - arcgis
+  - municipal
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+  notes: Verified HTTP 200 on repentigny.ca/carte-interactive and repentigny.maps.arcgis.com.
+provenance:
+  discovered_via: open-data-portal
+  added_by: enrich-central-on-qc
+  added_date: '2026-12-28'

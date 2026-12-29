@@ -1,0 +1,27 @@
+id: fundy-force-tidal
+name: FORCE — Fundy Ocean Research Centre for Energy
+category: ocean-marine-observing
+entry_type:
+- scientific-portal
+- platform
+url: https://fundyforce.ca/
+summary: Official site of Canada's leading research centre for in-stream tidal energy in the Minas Passage of the Bay of Fundy, publishing environmental monitoring research and ocean data.
+creators:
+- Fundy Ocean Research Centre for Energy
+coverage:
+  scope: atlantic-region
+access: free-open
+status: active
+tags:
+- tidal-energy
+- ocean
+- bay-of-fundy
+- nova-scotia
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+provenance:
+  discovered_via: web-search
+  added_by: antigravity-agent
+  added_date: '2026-12-28'

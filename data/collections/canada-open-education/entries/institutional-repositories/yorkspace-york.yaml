@@ -1,0 +1,32 @@
+id: yorkspace-york
+name: YorkSpace (York University)
+category: institutional-repositories
+jurisdiction: 'ON'
+city: Toronto
+entry_type:
+  - archive
+  - platform
+  - research-paper
+url: https://yorkspace.library.yorku.ca/
+summary: York University open-access institutional repository collecting electronic theses, dissertations, faculty scholarship, and York research collections.
+creators:
+  - York University Libraries
+coverage:
+  scope: university-repository
+access: free-open
+status: active
+tags:
+  - repository
+  - open-access
+  - yorku
+  - toronto
+  - ontario
+last_verified: '2026-12-28'
+verification:
+  method: search-snippet
+  confidence: medium
+  notes: Automated urllib GET redirected to a browser challenge page (/challenge/); curl.exe -I returned HTTP 200. Confirmed active via search.
+provenance:
+  discovered_via: web-search
+  added_by: col-education-oer
+  added_date: '2026-12-28'

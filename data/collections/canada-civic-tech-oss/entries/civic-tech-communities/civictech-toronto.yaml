@@ -1,0 +1,40 @@
+id: "civictech-toronto"
+name: "Civic Tech Toronto (CivicTechTO)"
+category: "civic-tech-communities"
+jurisdiction: "ON"
+city: "Toronto"
+entry_type:
+  - "civic-tool"
+  - "platform"
+  - "source-code"
+url: "https://civictech.ca/"
+repo_url: "https://github.com/CivicTechTO/civictech.ca"
+related_urls:
+  - label: "CivicTechTO Projects Directory"
+    url: "https://civictech.ca/projects/"
+summary: "Weekly volunteer civic-technology hacknight community in Toronto connecting designers, developers, researchers, and residents to collaborate on open public-interest projects."
+creators:
+  - "Civic Tech Toronto"
+year_published: 2024
+last_updated: "2026-12-27"
+coverage:
+  scope: "municipal"
+access: "free-open"
+status: "active"
+open_source: true
+key_metrics: "GitHub stars: 1; forks: 7; primary language: HTML."
+tags:
+  - "toronto"
+  - "hacknight"
+  - "civic-tech"
+  - "community"
+  - "ontario"
+last_verified: "2026-12-28"
+verification:
+  method: "fetched-page"
+  confidence: "high"
+  notes: "Verified HTTP 200 on civictech.ca and /projects/; GitHub API checked for site repo."
+provenance:
+  discovered_via: "web-search"
+  added_by: "col-civic-open-source"
+  added_date: "2026-12-28"

@@ -1,0 +1,39 @@
+id: "tc-vessel-registration-query"
+name: "Transport Canada Vessel Registration Query System"
+category: "marine-ports-waterways"
+jurisdiction: "CA"
+entry_type:
+  - "registry"
+  - "dataset"
+url: "https://wwwapps.tc.gc.ca/Saf-Sec-Sur/4/vrqs-srib/eng/vessel-registrations"
+related_urls:
+  - label: "Canadian Register of Large Vessels"
+    url: "https://open.canada.ca/data/en/dataset/bf00b7f4-e370-46b7-94e4-0bdedc98531b"
+  - label: "Small Commercial Vessel Registry"
+    url: "https://open.canada.ca/data/en/dataset/5cb32773-e7b1-4681-b82a-43cc39778c1a"
+summary: "Official Transport Canada lookup tool for registered commercial and pleasure vessels in Canada, linked with downloadable Open Government datasets for large vessels and small commercial vessels."
+creators:
+  - "Transport Canada"
+coverage:
+  scope: "canada-wide"
+access: "free-open"
+status: "active"
+license: "Open Government Licence - Canada"
+formats:
+  - "Web Registry"
+  - "XLSX"
+  - "Open Data"
+tags:
+  - "marine"
+  - "vessels"
+  - "registry"
+  - "transport-canada"
+last_verified: "2026-12-28"
+verification:
+  method: "fetched-page"
+  confidence: "high"
+  notes: "Primary URL and both Open Government related datasets returned HTTP 200 OK."
+provenance:
+  discovered_via: "open-data-portal"
+  added_by: "col-transit"
+  added_date: "2026-12-28"

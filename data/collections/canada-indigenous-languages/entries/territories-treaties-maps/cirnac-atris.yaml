@@ -1,0 +1,32 @@
+id: 'cirnac-atris'
+name: Aboriginal and Treaty Rights Information System (ATRIS)
+category: 'territories-treaties-maps'
+jurisdiction: CA
+entry_type:
+  - 'web-app'
+  - platform
+  - registry
+url: 'https://sidait-atris.rcaanc-cirnac.gc.ca/SIDAIT-GEO-ATRIS/'
+summary: 'Federal web-based geographic information system mapping Indigenous communities, nations, and organizations alongside records of potential or established Aboriginal and treaty rights.'
+creators:
+  - 'Crown-Indigenous Relations and Northern Affairs Canada'
+coverage:
+  scope: 'pan-canadian'
+  area_notes: 'Canada-wide Section 35 consultation reference map.'
+access: 'free-open'
+status: active
+tags:
+  - atris
+  - gis
+  - 'treaty-rights'
+  - federal
+  - consultation
+last_verified: '2026-12-28'
+verification:
+  method: 'fetched-page'
+  confidence: high
+  notes: 'HTTP 200 verified via urllib GET (resolved redirect to SIDAIT-GEO-ATRIS).'
+provenance:
+  discovered_via: 'web-search'
+  added_by: 'col-indigenous-languages'
+  added_date: '2026-12-28'

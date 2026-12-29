@@ -1,0 +1,35 @@
+id: "pirsa-perimeter-archive"
+name: "PIRSA — Perimeter Institute Recorded Seminar Archive"
+category: "physics-research-computing"
+jurisdiction: "ON"
+entry_type:
+  - "archive"
+  - "audio-media"
+  - "scientific-portal"
+url: "https://pirsa.org/"
+summary: "Openly accessible video and audio archive of recorded theoretical physics seminars, workshops, conferences, and courses hosted by the Perimeter Institute in Waterloo, Ontario."
+creators:
+  - "Perimeter Institute for Theoretical Physics"
+coverage:
+  scope: "canada-wide"
+access: "free-open"
+status: "active"
+formats:
+  - "HTML"
+  - "MP4"
+  - "MP3"
+tags:
+  - "physics"
+  - "seminars"
+  - "open-archive"
+  - "video"
+  - "ontario"
+  - "canada"
+last_verified: "2026-12-28"
+verification:
+  method: "fetched-page"
+  confidence: "high"
+provenance:
+  discovered_via: "academic"
+  added_by: "col-science-health"
+  added_date: "2026-12-28"

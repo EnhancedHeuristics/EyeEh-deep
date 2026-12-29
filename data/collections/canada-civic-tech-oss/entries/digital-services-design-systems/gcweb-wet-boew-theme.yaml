@@ -1,0 +1,40 @@
+id: "gcweb-wet-boew-theme"
+name: "GCWeb Canada.ca Theme (WET-BOEW)"
+category: "digital-services-design-systems"
+entry_type:
+  - "tool-library"
+  - "source-code"
+url: "https://wet-boew.github.io/GCWeb/index-en.html"
+repo_url: "https://github.com/wet-boew/GCWeb"
+summary: "Reference WET-BOEW implementation of the Canada.ca Content and Information Architecture Specification, supplying compiled headers, footers, navigation menus, and page templates."
+creators:
+  - "Government of Canada"
+  - "WET-BOEW Community"
+year_published: 2013
+last_updated: "2026-12-23"
+coverage:
+  scope: "canada-wide"
+access: "free-open"
+status: "active"
+license: "MIT"
+open_source: true
+tech_stack:
+  - "HTML"
+  - "SCSS"
+  - "JavaScript"
+key_metrics: "GitHub stars: 122; forks: 139; primary language: HTML."
+tags:
+  - "wet-boew"
+  - "gcweb"
+  - "canada-ca"
+  - "theme"
+  - "templates"
+last_verified: "2026-12-28"
+verification:
+  method: "fetched-page"
+  confidence: "high"
+  notes: "Verified HTTP 200 on GCWeb Pages; repo metadata via GitHub API; LICENSE mirrors WET-BOEW MIT terms."
+provenance:
+  discovered_via: "web-search"
+  added_by: "col-civic-open-source"
+  added_date: "2026-12-28"

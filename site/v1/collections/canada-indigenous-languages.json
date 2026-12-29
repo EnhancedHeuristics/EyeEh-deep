@@ -1,0 +1,2466 @@
+{
+  "schema_version": 1,
+  "collection": {
+    "id": "canada-indigenous-languages",
+    "name": "Indigenous Knowledge, Languages, Treaties & Archives",
+    "name_fr": "Savoirs autochtones, langues, traités et archives",
+    "summary": "Respectful, link-only index of community-stewarded Indigenous language portals, online dictionaries, linguistic atlases, treaty and territory maps, Truth and Reconciliation archives, virtual museums, and data sovereignty frameworks across Canada. Guided by attribution and OCAP principles; content is never scraped or mirrored.",
+    "summary_fr": "Répertoire respectueux par liens seulement de portails de langues autochtones gérés par les communautés, dictionnaires en ligne, atlas linguistiques, cartes des traités et territoires, archives de vérité et réconciliation, musées virtuels et cadres de souveraineté des données au Canada. Guidé par les principes d'attribution et PCAP; aucun contenu n'est moissonné ni copié.",
+    "jurisdiction": "CA",
+    "dimensions": [
+      "indigenous-language-civic",
+      "heritage-archives",
+      "geospatial-maps",
+      "culture-community"
+    ],
+    "status": "active",
+    "coverage_scopes": [
+      "pan-canadian",
+      "regional-multi-province",
+      "provincial-territorial",
+      "cross-border-turtle-island",
+      "global-with-canada"
+    ],
+    "maintainer": "TitanHold / EyeEh-deep",
+    "roadmap_doc": "docs/ROADMAP.md",
+    "created_date": "2026-12-28",
+    "tags": [
+      "canada",
+      "indigenous",
+      "languages",
+      "dictionaries",
+      "treaties",
+      "reconciliation",
+      "archives",
+      "ocap",
+      "data-sovereignty"
+    ]
+  },
+  "categories": [
+    {
+      "id": "language-portals",
+      "name": "Community Language Revitalization Portals",
+      "name_fr": "Portails communautaires de revitalisation linguistique",
+      "short_name": "Language Portals",
+      "short_name_fr": "Portails linguistiques",
+      "dimension": "indigenous-language-civic",
+      "description": "Community-stewarded Indigenous language learning platforms, immersion hubs, phrase archives, and audio-backed revitalization portals across Canada.",
+      "description_fr": "Plateformes communautaires d'apprentissage des langues autochtones, centres d'immersion, archives de phrases et portails audio de revitalisation au Canada.",
+      "order": 1
+    },
+    {
+      "id": "dictionaries-tools",
+      "name": "Online Dictionaries & Linguistic Tools",
+      "name_fr": "Dictionnaires en ligne et outils linguistiques",
+      "short_name": "Dictionaries & Tools",
+      "short_name_fr": "Dictionnaires et outils",
+      "dimension": "indigenous-language-civic",
+      "description": "Searchable bilingual and trilingual Indigenous talking dictionaries, morphological analyzers, orthography tools, and open linguistic atlases.",
+      "description_fr": "Dictionnaires parlants bilingues et trilingues, analyseurs morphologiques, outils orthographiques et atlas linguistiques ouverts.",
+      "order": 2
+    },
+    {
+      "id": "territories-treaties-maps",
+      "name": "Territories, Treaties & Interactive Maps",
+      "name_fr": "Territoires, traités et cartes interactives",
+      "short_name": "Territories & Treaties",
+      "short_name_fr": "Territoires et traités",
+      "dimension": "geospatial-maps",
+      "description": "Interactive maps of Indigenous territories and place names, treaty education commissions, federal treaty boundary datasets, and community directories.",
+      "description_fr": "Cartes interactives des territoires et toponymes autochtones, commissions éducatives sur les traités, jeux de données fédéraux et répertoires.",
+      "order": 3
+    },
+    {
+      "id": "archives-museums-reconciliation",
+      "name": "Archives, Virtual Museums & Reconciliation",
+      "name_fr": "Archives, musées virtuels et réconciliation",
+      "short_name": "Archives & Museums",
+      "short_name_fr": "Archives et musées",
+      "dimension": "heritage-archives",
+      "description": "Truth and Reconciliation archival collections, Indigenous virtual museums, cultural centres, and collaborative heritage research platforms.",
+      "description_fr": "Collections d'archives de vérité et réconciliation, musées virtuels autochtones, centres culturels et plateformes collaboratives de patrimoine.",
+      "order": 4
+    },
+    {
+      "id": "governance-data-sovereignty",
+      "name": "Data Sovereignty, Policy & Knowledge Hubs",
+      "name_fr": "Souveraineté des données, politiques et savoirs",
+      "short_name": "Data Sovereignty",
+      "short_name_fr": "Souveraineté des données",
+      "dimension": "indigenous-language-civic",
+      "description": "Indigenous data governance frameworks including OCAP principles, Traditional Knowledge labels, policy institutes, climate hubs, and reconciliation trackers.",
+      "description_fr": "Cadres de gouvernance des données autochtones incluant les principes PCAP, étiquettes de savoirs traditionnels, instituts de recherche et suivi de réconciliation.",
+      "order": 5
+    }
+  ],
+  "count": 51,
+  "entries": [
+    {
+      "id": "cirnac-atris",
+      "name": "Aboriginal and Treaty Rights Information System (ATRIS)",
+      "category": "territories-treaties-maps",
+      "jurisdiction": "CA",
+      "entry_type": [
+        "web-app",
+        "platform",
+        "registry"
+      ],
+      "url": "https://sidait-atris.rcaanc-cirnac.gc.ca/SIDAIT-GEO-ATRIS/",
+      "summary": "Federal web-based geographic information system mapping Indigenous communities, nations, and organizations alongside records of potential or established Aboriginal and treaty rights.",
+      "creators": [
+        "Crown-Indigenous Relations and Northern Affairs Canada"
+      ],
+      "coverage": {
+        "scope": "pan-canadian",
+        "area_notes": "Canada-wide Section 35 consultation reference map."
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "atris",
+        "gis",
+        "treaty-rights",
+        "federal",
+        "consultation"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "HTTP 200 verified via urllib GET (resolved redirect to SIDAIT-GEO-ATRIS)."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "col-indigenous-languages",
+        "added_date": "2026-12-28"
+      },
+      "collection": "canada-indigenous-languages",
+      "collection_name": "Indigenous Knowledge, Languages, Treaties & Archives",
+      "city": "",
+      "category_name": "Territories, Treaties & Interactive Maps",
+      "dimension": "geospatial-maps"
+    },
+    {
+      "id": "aboriginal-lands-legislative-boundaries",
+      "name": "Aboriginal Lands of Canada Legislative Boundaries",
+      "category": "territories-treaties-maps",
+      "jurisdiction": "CA",
+      "entry_type": [
+        "dataset",
+        "open-data-portal"
+      ],
+      "url": "https://open.canada.ca/data/en/dataset/522b07b9-78e2-4819-b736-ad9208eb1067",
+      "summary": "Open Government Portal geospatial dataset from Natural Resources Canada delineating legislative boundaries for Indian reserves, Sechelt lands, and comprehensive land-claim settlement lands across Canada.",
+      "creators": [
+        "Natural Resources Canada"
+      ],
+      "coverage": {
+        "scope": "pan-canadian",
+        "area_notes": "Canada-wide legislative land boundaries."
+      },
+      "access": "free-open",
+      "status": "active",
+      "license": "Open Government Licence - Canada",
+      "formats": [
+        "SHP",
+        "FGDB",
+        "WMS"
+      ],
+      "tags": [
+        "open-data",
+        "geospatial",
+        "boundaries",
+        "reserves",
+        "settlement-lands"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "HTTP 200 verified via urllib GET (title: Aboriginal Lands of Canada Legislative Boundaries - Open Government Portal)."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "col-indigenous-languages",
+        "added_date": "2026-12-28"
+      },
+      "collection": "canada-indigenous-languages",
+      "collection_name": "Indigenous Knowledge, Languages, Treaties & Archives",
+      "city": "",
+      "category_name": "Territories, Treaties & Interactive Maps",
+      "dimension": "geospatial-maps"
+    },
+    {
+      "id": "algonquian-linguistic-atlas",
+      "name": "Algonquian Linguistics Atlas",
+      "category": "dictionaries-tools",
+      "jurisdiction": "CA",
+      "entry_type": [
+        "platform",
+        "language-resource",
+        "api-tiles"
+      ],
+      "url": "https://atlas-ling.ca/",
+      "summary": "Interactive linguistic atlas and hub linking collaborative multimedia dictionaries, conversation guides, and regional language maps across Algonquian languages including Cree, Innu, Naskapi, Ojibwe, and Blackfoot.",
+      "creators": [
+        "Carleton University",
+        "Algonquian community partners"
+      ],
+      "coverage": {
+        "scope": "pan-canadian",
+        "area_notes": "Covers Algonquian languages across Canada and neighbouring regions."
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "algonquian",
+        "linguistics",
+        "atlas",
+        "dictionaries",
+        "maps"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "HTTP 200 verified via urllib GET (title: Algonquian Linguistics Atlas)."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "col-indigenous-languages",
+        "added_date": "2026-12-28"
+      },
+      "collection": "canada-indigenous-languages",
+      "collection_name": "Indigenous Knowledge, Languages, Treaties & Archives",
+      "city": "",
+      "category_name": "Online Dictionaries & Linguistic Tools",
+      "dimension": "indigenous-language-civic"
+    },
+    {
+      "id": "blackfoot-online-dictionary",
+      "name": "Blackfoot Online Dictionary",
+      "category": "dictionaries-tools",
+      "jurisdiction": "AB",
+      "entry_type": [
+        "web-app",
+        "language-resource"
+      ],
+      "url": "https://dictionary.blackfoot.atlas-ling.ca/",
+      "summary": "Searchable online dictionary for Blackfoot (Niitsítapi / Siksiká, Káínaa, Piikani) hosted through the Algonquian Dictionaries Project at Carleton University.",
+      "creators": [
+        "Algonquian Dictionaries Project",
+        "Blackfoot language contributors"
+      ],
+      "coverage": {
+        "scope": "cross-border-turtle-island",
+        "area_notes": "Blackfoot Confederacy territory in southern Alberta and northern Montana."
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "blackfoot",
+        "siksika",
+        "dictionary",
+        "alberta"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "HTTP 200 verified via urllib GET (title: Blackfoot: online dictionary: Pages)."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "col-indigenous-languages",
+        "added_date": "2026-12-28"
+      },
+      "collection": "canada-indigenous-languages",
+      "collection_name": "Indigenous Knowledge, Languages, Treaties & Archives",
+      "city": "",
+      "category_name": "Online Dictionaries & Linguistic Tools",
+      "dimension": "indigenous-language-civic"
+    },
+    {
+      "id": "secwepemc-cas-sten",
+      "name": "CAS-STEN Secwepemc Teachings Educational Network",
+      "category": "language-portals",
+      "jurisdiction": "BC",
+      "entry_type": [
+        "platform",
+        "language-resource"
+      ],
+      "url": "https://atahm.info/",
+      "summary": "Online Secwepemctsin language and education network developed alongside Chief Atahm School offering searchable vocabulary, learning materials, and immersion teaching support.",
+      "creators": [
+        "Chief Atahm School",
+        "Secwepemc Teachings Educational Network"
+      ],
+      "coverage": {
+        "scope": "provincial-territorial",
+        "area_notes": "Secwepemcúl'ecw (Shuswap) territory, interior British Columbia."
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "secwepemctsin",
+        "shuswap",
+        "bc",
+        "immersion",
+        "language-learning"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "HTTP 200 verified via urllib GET (title: Pages CAS-STEN - Secwepemc Teachings Educational Network)."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "col-indigenous-languages",
+        "added_date": "2026-12-28"
+      },
+      "collection": "canada-indigenous-languages",
+      "collection_name": "Indigenous Knowledge, Languages, Treaties & Archives",
+      "city": "",
+      "category_name": "Community Language Revitalization Portals",
+      "dimension": "indigenous-language-civic"
+    },
+    {
+      "id": "cirnac-treaties-agreements",
+      "name": "CIRNAC Treaties, Agreements and Negotiations",
+      "category": "territories-treaties-maps",
+      "jurisdiction": "CA",
+      "entry_type": [
+        "platform",
+        "document",
+        "registry"
+      ],
+      "url": "https://www.rcaanc-cirnac.gc.ca/eng/1100100028574/1529354437231",
+      "summary": "Official Government of Canada reference hub publishing texts, summaries, and policy frameworks for historic treaties, modern treaties, self-government agreements, and ongoing negotiations.",
+      "creators": [
+        "Crown-Indigenous Relations and Northern Affairs Canada"
+      ],
+      "coverage": {
+        "scope": "pan-canadian",
+        "area_notes": "Canada-wide Crown-Indigenous treaties and agreements."
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "treaties",
+        "federal",
+        "historic-treaties",
+        "modern-treaties",
+        "self-government"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "HTTP 200 verified via urllib GET (title: About treaties)."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "col-indigenous-languages",
+        "added_date": "2026-12-28"
+      },
+      "collection": "canada-indigenous-languages",
+      "collection_name": "Indigenous Knowledge, Languages, Treaties & Archives",
+      "city": "",
+      "category_name": "Territories, Treaties & Interactive Maps",
+      "dimension": "geospatial-maps"
+    },
+    {
+      "id": "cree-literacy-network",
+      "name": "Cree Literacy Network",
+      "category": "language-portals",
+      "jurisdiction": "CA",
+      "entry_type": [
+        "platform",
+        "language-resource"
+      ],
+      "url": "https://creeliteracy.org/",
+      "summary": "Community-supported literacy network curating Cree language lessons, Standard Roman Orthography guides, syllabics learning aids, dialect references, and community links across Plains, Swampy, and Woods Cree.",
+      "creators": [
+        "Cree Literacy Network"
+      ],
+      "coverage": {
+        "scope": "pan-canadian",
+        "area_notes": "Serves Cree learners and educators across the Prairies, Ontario, and northern Canada."
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "cree",
+        "nehiyawewin",
+        "literacy",
+        "syllabics",
+        "community"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "HTTP 200 verified via urllib GET (title: Cree Literacy Network)."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "col-indigenous-languages",
+        "added_date": "2026-12-28"
+      },
+      "collection": "canada-indigenous-languages",
+      "collection_name": "Indigenous Knowledge, Languages, Treaties & Archives",
+      "city": "",
+      "category_name": "Community Language Revitalization Portals",
+      "dimension": "indigenous-language-civic"
+    },
+    {
+      "id": "dakota-dictionary-swodli",
+      "name": "Dakota-English Online Dictionary (SWODLI)",
+      "category": "dictionaries-tools",
+      "jurisdiction": "CA",
+      "entry_type": [
+        "web-app",
+        "language-resource"
+      ],
+      "url": "https://dictionary.swodli.com/",
+      "summary": "Searchable online Dakota-English dictionary maintained by the Sisseton-Wahpeton Oyate Dakotah Language Institute, serving Dakota learners and communities across the Northern Plains.",
+      "creators": [
+        "Sisseton-Wahpeton Oyate Dakotah Language Institute"
+      ],
+      "coverage": {
+        "scope": "cross-border-turtle-island",
+        "area_notes": "Includes Dakota language communities across Manitoba, Saskatchewan, and US Northern Plains."
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "dakota",
+        "dictionary",
+        "prairies",
+        "cross-border"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "HTTP 200 verified via urllib GET (title: Dakota-English Dictionary)."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "col-indigenous-languages",
+        "added_date": "2026-12-28"
+      },
+      "collection": "canada-indigenous-languages",
+      "collection_name": "Indigenous Knowledge, Languages, Treaties & Archives",
+      "city": "",
+      "category_name": "Online Dictionaries & Linguistic Tools",
+      "dimension": "indigenous-language-civic"
+    },
+    {
+      "id": "denekede-portal",
+      "name": "Dene Kǝdǝ́ Language Portal",
+      "category": "language-portals",
+      "jurisdiction": "NT",
+      "entry_type": [
+        "platform",
+        "language-resource",
+        "audio-media"
+      ],
+      "url": "https://www.denekede.ca/",
+      "summary": "Community-stewarded Dene Kǝdǝ́ language portal serving Sahtú region communities in the Northwest Territories with spoken word preservation and digital learning resources.",
+      "creators": [
+        "Dene Kǝdǝ́ contributors"
+      ],
+      "coverage": {
+        "scope": "provincial-territorial",
+        "area_notes": "Sahtú region, Northwest Territories."
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "dene",
+        "sahtu",
+        "nwt",
+        "language-revitalization"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "HTTP 200 verified via urllib GET (title: Dene Kǝdǝ́)."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "col-indigenous-languages",
+        "added_date": "2026-12-28"
+      },
+      "collection": "canada-indigenous-languages",
+      "collection_name": "Indigenous Knowledge, Languages, Treaties & Archives",
+      "city": "",
+      "category_name": "Community Language Revitalization Portals",
+      "dimension": "indigenous-language-civic"
+    },
+    {
+      "id": "east-cree",
+      "name": "East Cree Language Resources",
+      "category": "language-portals",
+      "jurisdiction": "QC",
+      "entry_type": [
+        "platform",
+        "language-resource",
+        "archive"
+      ],
+      "url": "https://eastcree.org/cree/en/",
+      "summary": "Collaborative East Cree language portal presenting learning lessons, grammar guides, stories, spelling references, and dictionary links for Southern and Northern East Cree dialects in Eeyou Istchee.",
+      "creators": [
+        "Cree School Board",
+        "Carleton University"
+      ],
+      "coverage": {
+        "scope": "provincial-territorial",
+        "area_notes": "Eeyou Istchee / James Bay region of northern Québec."
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "east-cree",
+        "iyiyuw-ayimuwin",
+        "quebec",
+        "syllabics",
+        "language-learning"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "HTTP 200 verified via urllib GET (redirect from eastcree.org to /cree/en/)."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "col-indigenous-languages",
+        "added_date": "2026-12-28"
+      },
+      "collection": "canada-indigenous-languages",
+      "collection_name": "Indigenous Knowledge, Languages, Treaties & Archives",
+      "city": "",
+      "category_name": "Community Language Revitalization Portals",
+      "dimension": "indigenous-language-civic"
+    },
+    {
+      "id": "first-nation-profiles",
+      "name": "First Nation Profiles",
+      "category": "territories-treaties-maps",
+      "jurisdiction": "CA",
+      "entry_type": [
+        "registry",
+        "open-data-portal"
+      ],
+      "url": "https://fnp-ppn.aadnc-aandc.gc.ca/fnp/Main/index.aspx?lang=eng",
+      "summary": "Searchable federal directory providing individual First Nation profiles including governance structures, reserve lands, tribal council affiliations, registered population figures, and census summaries.",
+      "creators": [
+        "Indigenous Services Canada",
+        "Crown-Indigenous Relations and Northern Affairs Canada"
+      ],
+      "coverage": {
+        "scope": "pan-canadian",
+        "area_notes": "All recognized First Nations across Canada."
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "first-nations",
+        "directory",
+        "governance",
+        "reserves",
+        "census"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "HTTP 200 verified via urllib GET (title: First Nation Profiles)."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "col-indigenous-languages",
+        "added_date": "2026-12-28"
+      },
+      "collection": "canada-indigenous-languages",
+      "collection_name": "Indigenous Knowledge, Languages, Treaties & Archives",
+      "city": "",
+      "category_name": "Territories, Treaties & Interactive Maps",
+      "dimension": "geospatial-maps"
+    },
+    {
+      "id": "first-nations-technology-council",
+      "name": "First Nations Technology Council",
+      "category": "governance-data-sovereignty",
+      "jurisdiction": "BC",
+      "entry_type": [
+        "platform",
+        "civic-tool"
+      ],
+      "url": "https://firstnationstech.ca/",
+      "summary": "Indigenous-led organization advancing digital equity, broadband connectivity, data sovereignty, and technology skills development across First Nations in British Columbia.",
+      "creators": [
+        "First Nations Technology Council"
+      ],
+      "coverage": {
+        "scope": "provincial-territorial",
+        "area_notes": "British Columbia."
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "bc",
+        "digital-equity",
+        "connectivity",
+        "technology",
+        "first-nations"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "HTTP 200 verified via urllib GET (title: First Nations Technology Council)."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "col-indigenous-languages",
+        "added_date": "2026-12-28"
+      },
+      "collection": "canada-indigenous-languages",
+      "collection_name": "Indigenous Knowledge, Languages, Treaties & Archives",
+      "city": "",
+      "category_name": "Data Sovereignty, Policy & Knowledge Hubs",
+      "dimension": "indigenous-language-civic"
+    },
+    {
+      "id": "fpcc-cultural-council",
+      "name": "First Peoples' Cultural Council (FPCC)",
+      "category": "governance-data-sovereignty",
+      "jurisdiction": "BC",
+      "city": "Brentwood Bay",
+      "entry_type": [
+        "platform",
+        "funding-program"
+      ],
+      "url": "https://fpcc.ca/",
+      "related_urls": [
+        {
+          "label": "FPCC Overview",
+          "url": "https://fpcc.ca/about-us/overview/"
+        }
+      ],
+      "summary": "British Columbia Indigenous-led provincial Crown corporation delivering funding, training, research, and programs supporting First Nations languages, arts, and cultural heritage revitalization.",
+      "creators": [
+        "First Peoples' Cultural Council"
+      ],
+      "coverage": {
+        "scope": "provincial-territorial",
+        "area_notes": "British Columbia."
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "fpcc",
+        "bc",
+        "languages",
+        "arts",
+        "heritage",
+        "grants"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "HTTP 200 verified via urllib GET on both fpcc.ca and /about-us/overview/."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "col-indigenous-languages",
+        "added_date": "2026-12-28"
+      },
+      "collection": "canada-indigenous-languages",
+      "collection_name": "Indigenous Knowledge, Languages, Treaties & Archives",
+      "category_name": "Data Sovereignty, Policy & Knowledge Hubs",
+      "dimension": "indigenous-language-civic"
+    },
+    {
+      "id": "fpcc-language-map-bc",
+      "name": "First Peoples' Map of B.C.",
+      "category": "territories-treaties-maps",
+      "jurisdiction": "BC",
+      "entry_type": [
+        "web-app",
+        "language-resource"
+      ],
+      "url": "https://maps.fpcc.ca/",
+      "summary": "Interactive map produced by the First Peoples' Cultural Council displaying Indigenous language regions, communities, arts, and cultural heritage locations across British Columbia.",
+      "creators": [
+        "First Peoples' Cultural Council"
+      ],
+      "coverage": {
+        "scope": "provincial-territorial",
+        "area_notes": "British Columbia."
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "bc",
+        "languages",
+        "arts",
+        "heritage",
+        "interactive-map"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "HTTP 200 verified via urllib GET (title: First Peoples' Map of B.C.)."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "col-indigenous-languages",
+        "added_date": "2026-12-28"
+      },
+      "collection": "canada-indigenous-languages",
+      "collection_name": "Indigenous Knowledge, Languages, Treaties & Archives",
+      "city": "",
+      "category_name": "Territories, Treaties & Interactive Maps",
+      "dimension": "geospatial-maps"
+    },
+    {
+      "id": "firstvoices",
+      "name": "FirstVoices",
+      "category": "language-portals",
+      "jurisdiction": "CA",
+      "entry_type": [
+        "platform",
+        "language-resource",
+        "archive"
+      ],
+      "url": "https://www.firstvoices.com/",
+      "summary": "Community-led Indigenous language archiving and teaching platform administered by the First Peoples' Cultural Council, allowing nations to document words, phrases, stories, songs, and speaker audio under community control.",
+      "creators": [
+        "First Peoples' Cultural Council",
+        "Partnering Indigenous communities"
+      ],
+      "coverage": {
+        "scope": "pan-canadian",
+        "area_notes": "Primary community participation in British Columbia with languages across Canada."
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "indigenous",
+        "languages",
+        "audio",
+        "community-stewarded",
+        "firstvoices"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "HTTP 200 verified via urllib GET (title: FirstVoices)."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "col-indigenous-languages",
+        "added_date": "2026-12-28"
+      },
+      "notes": "Link only; community archives retain ownership and cultural protocols over language recordings and entries.",
+      "collection": "canada-indigenous-languages",
+      "collection_name": "Indigenous Knowledge, Languages, Treaties & Archives",
+      "city": "",
+      "category_name": "Community Language Revitalization Portals",
+      "dimension": "indigenous-language-civic"
+    },
+    {
+      "id": "fnigc-ocap",
+      "name": "FNIGC & First Nations Principles of OCAP®",
+      "category": "governance-data-sovereignty",
+      "jurisdiction": "CA",
+      "entry_type": [
+        "platform",
+        "document"
+      ],
+      "url": "https://fnigc.ca/ocap-training/",
+      "related_urls": [
+        {
+          "label": "FNIGC Home",
+          "url": "https://fnigc.ca/"
+        }
+      ],
+      "summary": "Official resource of the First Nations Information Governance Centre presenting the First Nations Principles of OCAP® (Ownership, Control, Access, and Possession) governing First Nations data sovereignty in Canada.",
+      "creators": [
+        "First Nations Information Governance Centre (FNIGC)"
+      ],
+      "coverage": {
+        "scope": "pan-canadian",
+        "area_notes": "Canada-wide First Nations data governance standard."
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "ocap",
+        "data-sovereignty",
+        "fnigc",
+        "governance",
+        "first-nations"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "search-snippet",
+        "confidence": "high",
+        "notes": "Python urllib received Cloudflare 403 WAF; curl.exe -sI returned HTTP/1.1 200 OK (title: The First Nations Principles of OCAP®)."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "col-indigenous-languages",
+        "added_date": "2026-12-28"
+      },
+      "notes": "Core reference guiding EyeEh-deep's link-only, zero-scraping policy for Indigenous resources.",
+      "collection": "canada-indigenous-languages",
+      "collection_name": "Indigenous Knowledge, Languages, Treaties & Archives",
+      "city": "",
+      "category_name": "Data Sovereignty, Policy & Knowledge Hubs",
+      "dimension": "indigenous-language-civic"
+    },
+    {
+      "id": "michif-tools-gdi",
+      "name": "Gabriel Dumont Institute Michif Language Tools",
+      "category": "dictionaries-tools",
+      "jurisdiction": "SK",
+      "entry_type": [
+        "platform",
+        "language-resource",
+        "audio-media"
+      ],
+      "url": "https://www.metismuseum.ca/michif_tools.php",
+      "summary": "Digital Michif language toolkit hosted by the Gabriel Dumont Institute offering Heritage Michif and Northern Michif dictionaries with spoken audio by fluent Métis language keepers.",
+      "creators": [
+        "Gabriel Dumont Institute"
+      ],
+      "coverage": {
+        "scope": "regional-multi-province",
+        "area_notes": "Métis homeland across Saskatchewan, Manitoba, Alberta, and neighbouring regions."
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "michif",
+        "metis",
+        "dictionary",
+        "audio",
+        "saskatchewan"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "HTTP 200 verified via urllib GET (title: The Virtual Museum of Métis History and Culture)."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "col-indigenous-languages",
+        "added_date": "2026-12-28"
+      },
+      "collection": "canada-indigenous-languages",
+      "collection_name": "Indigenous Knowledge, Languages, Treaties & Archives",
+      "city": "",
+      "category_name": "Online Dictionaries & Linguistic Tools",
+      "dimension": "indigenous-language-civic"
+    },
+    {
+      "id": "historic-treaties-open-data",
+      "name": "Historic Treaties (Pre-1975) Open Dataset",
+      "category": "territories-treaties-maps",
+      "jurisdiction": "CA",
+      "entry_type": [
+        "dataset",
+        "open-data-portal"
+      ],
+      "url": "https://open.canada.ca/data/en/dataset/f281b150-0645-48e4-9c30-01f55f93f78e",
+      "summary": "Federal open geospatial dataset documenting pre-1975 historic treaties signed between the Crown and Indigenous peoples in Canada, including Peace and Friendship, Robinson, Douglas, and Numbered Treaties.",
+      "creators": [
+        "Crown-Indigenous Relations and Northern Affairs Canada"
+      ],
+      "coverage": {
+        "scope": "pan-canadian",
+        "area_notes": "Pre-1975 historic treaty areas across Canada."
+      },
+      "access": "free-open",
+      "status": "active",
+      "license": "Open Government Licence - Canada",
+      "formats": [
+        "SHP",
+        "FGDB",
+        "WMS"
+      ],
+      "tags": [
+        "open-data",
+        "treaties",
+        "historic-treaties",
+        "geospatial"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "HTTP 200 verified via urllib GET (title: Historic treaties - Open Government Portal)."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "col-indigenous-languages",
+        "added_date": "2026-12-28"
+      },
+      "collection": "canada-indigenous-languages",
+      "collection_name": "Indigenous Knowledge, Languages, Treaties & Archives",
+      "city": "",
+      "category_name": "Territories, Treaties & Interactive Maps",
+      "dimension": "geospatial-maps"
+    },
+    {
+      "id": "indigenous-climate-hub",
+      "name": "Indigenous Climate Hub",
+      "category": "governance-data-sovereignty",
+      "jurisdiction": "CA",
+      "entry_type": [
+        "platform",
+        "archive"
+      ],
+      "url": "https://indigenousclimatehub.ca/",
+      "summary": "Knowledge-sharing platform built by and for Indigenous peoples across Canada highlighting community-led climate monitoring, adaptation initiatives, and environmental stewardship.",
+      "creators": [
+        "Indigenous Climate Hub"
+      ],
+      "coverage": {
+        "scope": "pan-canadian",
+        "area_notes": "First Nations, Inuit, and Métis climate projects across Canada."
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "climate",
+        "environment",
+        "indigenous-knowledge",
+        "monitoring"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "HTTP 200 verified via urllib GET (title: Home - Indigenous Climate Hub)."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "col-indigenous-languages",
+        "added_date": "2026-12-28"
+      },
+      "collection": "canada-indigenous-languages",
+      "collection_name": "Indigenous Knowledge, Languages, Treaties & Archives",
+      "city": "",
+      "category_name": "Data Sovereignty, Policy & Knowledge Hubs",
+      "dimension": "indigenous-language-civic"
+    },
+    {
+      "id": "indigenous-mapping-collective",
+      "name": "Indigenous Mapping Collective",
+      "category": "territories-treaties-maps",
+      "jurisdiction": "CA",
+      "entry_type": [
+        "platform",
+        "civic-tool"
+      ],
+      "url": "https://www.indigenousmaps.com/",
+      "summary": "Hub connecting Indigenous mappers, trainers, and community GIS teams across Canada and globally through workshops, open mapping guides, and geospatial sovereignty resources.",
+      "creators": [
+        "Indigenous Mapping Collective"
+      ],
+      "coverage": {
+        "scope": "global-with-canada",
+        "area_notes": "Originated in Canada with global Indigenous mapping community participation."
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "gis",
+        "mapping",
+        "workshops",
+        "data-sovereignty"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "HTTP 200 verified via urllib GET (title: Indigenous Maps - Indigenous Mapping Collective)."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "col-indigenous-languages",
+        "added_date": "2026-12-28"
+      },
+      "collection": "canada-indigenous-languages",
+      "collection_name": "Indigenous Knowledge, Languages, Treaties & Archives",
+      "city": "",
+      "category_name": "Territories, Treaties & Interactive Maps",
+      "dimension": "geospatial-maps"
+    },
+    {
+      "id": "indigenous-peoples-atlas-canada",
+      "name": "Indigenous Peoples Atlas of Canada",
+      "category": "territories-treaties-maps",
+      "jurisdiction": "CA",
+      "entry_type": [
+        "web-app",
+        "museum-archive",
+        "platform"
+      ],
+      "url": "https://indigenouspeoplesatlasofcanada.ca/",
+      "summary": "Interactive national atlas created by the Royal Canadian Geographical Society in partnership with the Assembly of First Nations, Inuit Tapiriit Kanatami, Métis National Council, NCTR, and Indspire.",
+      "creators": [
+        "Royal Canadian Geographical Society",
+        "Assembly of First Nations",
+        "Inuit Tapiriit Kanatami",
+        "Métis National Council",
+        "NCTR"
+      ],
+      "coverage": {
+        "scope": "pan-canadian",
+        "area_notes": "Canada-wide coverage of First Nations, Inuit, and Métis histories, languages, and treaties."
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "atlas",
+        "canada",
+        "first-nations",
+        "inuit",
+        "metis",
+        "treaties"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "HTTP 200 verified via urllib GET (title: Indigenous Peoples Atlas of Canada)."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "col-indigenous-languages",
+        "added_date": "2026-12-28"
+      },
+      "collection": "canada-indigenous-languages",
+      "collection_name": "Indigenous Knowledge, Languages, Treaties & Archives",
+      "city": "",
+      "category_name": "Territories, Treaties & Interactive Maps",
+      "dimension": "geospatial-maps"
+    },
+    {
+      "id": "indigenous-watchdog",
+      "name": "Indigenous Watchdog",
+      "category": "governance-data-sovereignty",
+      "jurisdiction": "CA",
+      "entry_type": [
+        "civic-tool",
+        "platform",
+        "registry"
+      ],
+      "url": "https://www.indigenouswatchdog.org/",
+      "summary": "Independent public accountability platform tracking federal, provincial, and territorial progress on the Truth and Reconciliation Commission Calls to Action, UNDRIP, and MMIWG Calls for Justice.",
+      "creators": [
+        "Indigenous Watchdog"
+      ],
+      "coverage": {
+        "scope": "pan-canadian",
+        "area_notes": "Canada-wide reconciliation accountability tracking."
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "reconciliation",
+        "trc",
+        "undrip",
+        "civic-tech",
+        "accountability"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "HTTP 200 verified via urllib GET (title: Home - Indigenous Watchdog)."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "col-indigenous-languages",
+        "added_date": "2026-12-28"
+      },
+      "collection": "canada-indigenous-languages",
+      "collection_name": "Indigenous Knowledge, Languages, Treaties & Archives",
+      "city": "",
+      "category_name": "Data Sovereignty, Policy & Knowledge Hubs",
+      "dimension": "indigenous-language-civic"
+    },
+    {
+      "id": "innu-aimun-portal",
+      "name": "Innu-aimun Language Resources Portal",
+      "category": "language-portals",
+      "jurisdiction": "CA",
+      "entry_type": [
+        "platform",
+        "language-resource",
+        "audio-media"
+      ],
+      "url": "https://innu-aimun.ca/",
+      "summary": "Language revitalization portal gathering Innu-aimun grammar resources, audio stories, terminology lists, and educational materials for Innu communities in Québec and Labrador.",
+      "creators": [
+        "Innu-aimun community partners",
+        "Carleton University"
+      ],
+      "coverage": {
+        "scope": "regional-multi-province",
+        "area_notes": "Innu communities in Québec (Nitassinan) and Labrador (NL)."
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "innu-aimun",
+        "quebec",
+        "labrador",
+        "language-learning",
+        "audio"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "HTTP 200 verified via urllib GET (title: Innu-aimun - Ressources de langue)."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "col-indigenous-languages",
+        "added_date": "2026-12-28"
+      },
+      "collection": "canada-indigenous-languages",
+      "collection_name": "Indigenous Knowledge, Languages, Treaties & Archives",
+      "city": "",
+      "category_name": "Community Language Revitalization Portals",
+      "dimension": "indigenous-language-civic"
+    },
+    {
+      "id": "innu-aimun-dictionary",
+      "name": "Innu-aimun Online Dictionary",
+      "category": "dictionaries-tools",
+      "jurisdiction": "CA",
+      "entry_type": [
+        "web-app",
+        "language-resource"
+      ],
+      "url": "https://dictionary.innu-aimun.ca/",
+      "summary": "Trilingual Innu-aimun, French, and English searchable online dictionary covering Labrador and Québec Innu dialects.",
+      "creators": [
+        "Innu-aimun Dictionary Project"
+      ],
+      "coverage": {
+        "scope": "regional-multi-province",
+        "area_notes": "Innu communities in Québec and Labrador (NL)."
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "innu-aimun",
+        "dictionary",
+        "bilingual",
+        "quebec",
+        "labrador"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "HTTP 200 verified via urllib GET and curl.exe (meta description: Innu Dictionary Public Interface)."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "col-indigenous-languages",
+        "added_date": "2026-12-28"
+      },
+      "collection": "canada-indigenous-languages",
+      "collection_name": "Indigenous Knowledge, Languages, Treaties & Archives",
+      "city": "",
+      "category_name": "Online Dictionaries & Linguistic Tools",
+      "dimension": "indigenous-language-civic"
+    },
+    {
+      "id": "inuit-tapiriit-kanatami",
+      "name": "Inuit Tapiriit Kanatami (ITK)",
+      "category": "governance-data-sovereignty",
+      "jurisdiction": "CA",
+      "city": "Ottawa",
+      "entry_type": [
+        "platform",
+        "document"
+      ],
+      "url": "https://itk.ca/",
+      "related_urls": [
+        {
+          "label": "National Inuit Strategy on Research Implementation Plan",
+          "url": "https://itk.ca/national-inuit-strategy-on-research-implementation-plan/"
+        }
+      ],
+      "summary": "National representational organization for Inuit in Canada publishing Inuit Nunangat policy briefs, climate research, and the National Inuit Strategy on Research (NISR) advancing Inuit research governance.",
+      "creators": [
+        "Inuit Tapiriit Kanatami"
+      ],
+      "coverage": {
+        "scope": "pan-canadian",
+        "area_notes": "Inuit Nunangat (Inuvialuit, Nunavut, Nunavik, Nunatsiavut) and urban Inuit."
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "inuit",
+        "inuit-nunangat",
+        "nisr",
+        "research-governance",
+        "policy"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "HTTP 200 verified via urllib GET on both itk.ca and NISR implementation plan."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "col-indigenous-languages",
+        "added_date": "2026-12-28"
+      },
+      "collection": "canada-indigenous-languages",
+      "collection_name": "Indigenous Knowledge, Languages, Treaties & Archives",
+      "category_name": "Data Sovereignty, Policy & Knowledge Hubs",
+      "dimension": "indigenous-language-civic"
+    },
+    {
+      "id": "inuktitut-computing",
+      "name": "Inuktitut Computing",
+      "category": "dictionaries-tools",
+      "jurisdiction": "CA",
+      "entry_type": [
+        "tool-library",
+        "language-resource"
+      ],
+      "url": "https://www.inuktitutcomputing.ca/",
+      "summary": "Open reference hub offering Inuktitut syllabics and Roman orthography transliteration tools, Unicode font documentation, and morphological analysis resources.",
+      "creators": [
+        "Inuktitut Computing"
+      ],
+      "coverage": {
+        "scope": "pan-canadian",
+        "area_notes": "Supports Inuktitut writing systems across Nunavut and Nunavik."
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "inuktitut",
+        "syllabics",
+        "unicode",
+        "transliteration",
+        "tools"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "HTTP 200 verified via urllib GET (title: Inuktitut Computing)."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "col-indigenous-languages",
+        "added_date": "2026-12-28"
+      },
+      "collection": "canada-indigenous-languages",
+      "collection_name": "Indigenous Knowledge, Languages, Treaties & Archives",
+      "city": "",
+      "category_name": "Online Dictionaries & Linguistic Tools",
+      "dimension": "indigenous-language-civic"
+    },
+    {
+      "id": "inuktut-tusaalanga",
+      "name": "Inuktut Tusaalanga",
+      "category": "language-portals",
+      "jurisdiction": "CA",
+      "entry_type": [
+        "platform",
+        "language-resource",
+        "audio-media"
+      ],
+      "url": "https://www.tusaalanga.ca/",
+      "summary": "Free online Inuktut language learning portal developed by the Pirurvik Centre offering structured lessons, audio pronunciations, grammar references, and syllabics practice across Inuit Nunangat dialects.",
+      "creators": [
+        "Pirurvik Centre"
+      ],
+      "coverage": {
+        "scope": "regional-multi-province",
+        "area_notes": "Covers dialects across Nunavut, Nunavik, Nunatsiavut, and the Inuvialuit Settlement Region."
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "inuktut",
+        "inuktitut",
+        "inuit",
+        "language-learning",
+        "syllabics"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "HTTP 200 verified via urllib GET (title: Welcome to Tusaalanga | Inuktut Tusaalanga)."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "col-indigenous-languages",
+        "added_date": "2026-12-28"
+      },
+      "collection": "canada-indigenous-languages",
+      "collection_name": "Indigenous Knowledge, Languages, Treaties & Archives",
+      "city": "",
+      "category_name": "Community Language Revitalization Portals",
+      "dimension": "indigenous-language-civic"
+    },
+    {
+      "id": "itwewina-plains-cree",
+      "name": "itwêwina Plains Cree Intelligent Dictionary",
+      "category": "dictionaries-tools",
+      "jurisdiction": "AB",
+      "city": "Edmonton",
+      "entry_type": [
+        "web-app",
+        "language-resource",
+        "source-code"
+      ],
+      "url": "https://itwewina.altlab.app/",
+      "repo_url": "https://github.com/UAlbertaALTLab/morphodict",
+      "related_urls": [
+        {
+          "label": "Alberta Language Technology Lab",
+          "url": "https://altlab.ualberta.ca/"
+        }
+      ],
+      "summary": "Morphologically aware Plains Cree (nēhiyawēwin / ᓀᐦᐃᔭᐍᐏᐣ) online dictionary developed by the Alberta Language Technology Lab with Indigenous language keepers, supporting inflected word analysis, full paradigms, and syllabics.",
+      "creators": [
+        "Alberta Language Technology Lab (University of Alberta)",
+        "Plains Cree language keepers"
+      ],
+      "coverage": {
+        "scope": "regional-multi-province",
+        "area_notes": "Plains Cree across Alberta, Saskatchewan, and Manitoba."
+      },
+      "access": "free-open",
+      "status": "active",
+      "license": "Apache-2.0 (morphodict framework)",
+      "open_source": true,
+      "tags": [
+        "cree",
+        "plains-cree",
+        "dictionary",
+        "morphology",
+        "syllabics",
+        "open-source"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "HTTP 200 verified via urllib GET; morphodict repo verified via gh api (Apache-2.0, 26 stars, pushed 2026-11-02)."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "col-indigenous-languages",
+        "added_date": "2026-12-28"
+      },
+      "collection": "canada-indigenous-languages",
+      "collection_name": "Indigenous Knowledge, Languages, Treaties & Archives",
+      "category_name": "Online Dictionaries & Linguistic Tools",
+      "dimension": "indigenous-language-civic"
+    },
+    {
+      "id": "korlcc-kahnawake",
+      "name": "KORLCC Kanien'kehá:ka Language & Cultural Center",
+      "category": "language-portals",
+      "jurisdiction": "QC",
+      "entry_type": [
+        "platform",
+        "language-resource",
+        "museum-archive"
+      ],
+      "url": "https://www.korkahnawake.org/",
+      "related_urls": [
+        {
+          "label": "Kanien'kéha Resource Hub",
+          "url": "https://www.kanienkeha.org/"
+        }
+      ],
+      "summary": "Kanien'kehá:ka Onkwawén:na Raotitióhkwa Language and Cultural Center in Kahnawà:ke providing community language programs, Kanien'kéha reference materials, and cultural programming.",
+      "creators": [
+        "KORLCC"
+      ],
+      "coverage": {
+        "scope": "provincial-territorial",
+        "area_notes": "Kahnawà:ke Mohawk Territory, Québec."
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "mohawk",
+        "kanienkeha",
+        "kahnawake",
+        "quebec",
+        "cultural-centre"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "HTTP 200 verified via urllib GET (both korkahnawake.org and kanienkeha.org confirmed live)."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "col-indigenous-languages",
+        "added_date": "2026-12-28"
+      },
+      "collection": "canada-indigenous-languages",
+      "collection_name": "Indigenous Knowledge, Languages, Treaties & Archives",
+      "city": "",
+      "category_name": "Community Language Revitalization Portals",
+      "dimension": "indigenous-language-civic"
+    },
+    {
+      "id": "ktunaxa-language-resources",
+      "name": "Ktunaxa Nation Language Resources",
+      "category": "language-portals",
+      "jurisdiction": "BC",
+      "entry_type": [
+        "platform",
+        "language-resource",
+        "audio-media"
+      ],
+      "url": "https://ktunaxa.org/tkl/language-revitalization/language-resources/",
+      "summary": "Official Ktunaxa Nation Council portal sharing community-stewarded Ktunaxa language audio, picture books, pronunciation aids, and revitalization materials for this unique language isolate.",
+      "creators": [
+        "Ktunaxa Nation Council"
+      ],
+      "coverage": {
+        "scope": "provincial-territorial",
+        "area_notes": "Ktunaxa territory (ʔamakʔis Ktunaxa) in southeastern British Columbia."
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "ktunaxa",
+        "bc",
+        "language-isolate",
+        "audio",
+        "revitalization"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "HTTP 200 verified via urllib GET (redirect from /our-culture/language/ to /tkl/language-revitalization/language-resources/)."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "col-indigenous-languages",
+        "added_date": "2026-12-28"
+      },
+      "collection": "canada-indigenous-languages",
+      "collection_name": "Indigenous Knowledge, Languages, Treaties & Archives",
+      "city": "",
+      "category_name": "Community Language Revitalization Portals",
+      "dimension": "indigenous-language-civic"
+    },
+    {
+      "id": "learning-haida",
+      "name": "Learning Haida (X̱aad Kíl / X̱aayda Kíl)",
+      "category": "language-portals",
+      "jurisdiction": "BC",
+      "entry_type": [
+        "platform",
+        "language-resource"
+      ],
+      "url": "https://learninghaida.com/",
+      "related_urls": [
+        {
+          "label": "Council of the Haida Nation",
+          "url": "https://www.haidanation.ca/"
+        }
+      ],
+      "summary": "Educational portal supporting Haida language speakers, teachers, and learners with links to X̱aad Kíl and X̱aayda Kíl grammar references, dictionaries, audio resources, and community curriculum.",
+      "creators": [
+        "Learning Haida contributors"
+      ],
+      "coverage": {
+        "scope": "provincial-territorial",
+        "area_notes": "Haida Gwaii, British Columbia, and cross-border Haida dialect resources."
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "haida",
+        "xaad-kil",
+        "bc",
+        "language-learning"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "HTTP 200 verified via urllib GET (title: Welcome to Learning Haida)."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "col-indigenous-languages",
+        "added_date": "2026-12-28"
+      },
+      "collection": "canada-indigenous-languages",
+      "collection_name": "Indigenous Knowledge, Languages, Treaties & Archives",
+      "city": "",
+      "category_name": "Community Language Revitalization Portals",
+      "dimension": "indigenous-language-civic"
+    },
+    {
+      "id": "legacy-of-hope-foundation",
+      "name": "Legacy of Hope Foundation",
+      "category": "archives-museums-reconciliation",
+      "jurisdiction": "CA",
+      "entry_type": [
+        "museum-archive",
+        "platform",
+        "document"
+      ],
+      "url": "https://legacyofhope.ca/",
+      "summary": "National Indigenous-led charitable organization publishing free educational exhibitions, oral histories, and learning toolkits on the history and impacts of the Residential and Day School systems.",
+      "creators": [
+        "Legacy of Hope Foundation"
+      ],
+      "coverage": {
+        "scope": "pan-canadian",
+        "area_notes": "Canada-wide educational resources."
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "reconciliation",
+        "exhibitions",
+        "education",
+        "residential-schools"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "HTTP 200 verified via urllib GET (title: Home - Legacy of Hope Foundation)."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "col-indigenous-languages",
+        "added_date": "2026-12-28"
+      },
+      "collection": "canada-indigenous-languages",
+      "collection_name": "Indigenous Knowledge, Languages, Treaties & Archives",
+      "city": "",
+      "category_name": "Archives, Virtual Museums & Reconciliation",
+      "dimension": "heritage-archives"
+    },
+    {
+      "id": "local-contexts-tk-labels",
+      "name": "Local Contexts (Traditional Knowledge Labels)",
+      "category": "governance-data-sovereignty",
+      "jurisdiction": "CA",
+      "entry_type": [
+        "platform",
+        "civic-tool",
+        "document"
+      ],
+      "url": "https://localcontexts.org/",
+      "summary": "International Indigenous data sovereignty initiative providing digital Traditional Knowledge (TK) and Biocultural (BC) Labels and Notices enabling communities to express cultural protocols in archives and datasets.",
+      "creators": [
+        "Local Contexts"
+      ],
+      "coverage": {
+        "scope": "global-with-canada",
+        "area_notes": "Adopted by Canadian universities, museums, and Indigenous communities alongside global partners."
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "data-sovereignty",
+        "tk-labels",
+        "archives",
+        "metadata",
+        "protocols"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "HTTP 200 verified via urllib GET (title: Local Contexts - Grounding Indigenous Rights)."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "col-indigenous-languages",
+        "added_date": "2026-12-28"
+      },
+      "collection": "canada-indigenous-languages",
+      "collection_name": "Indigenous Knowledge, Languages, Treaties & Archives",
+      "city": "",
+      "category_name": "Data Sovereignty, Policy & Knowledge Hubs",
+      "dimension": "indigenous-language-civic"
+    },
+    {
+      "id": "mikmaq-online",
+      "name": "Mi'gmaq/Mi'kmaq Online Talking Dictionary",
+      "category": "dictionaries-tools",
+      "jurisdiction": "CA",
+      "entry_type": [
+        "web-app",
+        "language-resource",
+        "audio-media"
+      ],
+      "url": "https://mikmaqonline.org/",
+      "summary": "Community-driven online talking dictionary for Mi'gmaq/Mi'kmaq featuring thousands of searchable entries with audio recordings by fluent speakers from across Mi'kma'ki.",
+      "creators": [
+        "Mi'gmaq/Mi'kmaq Online contributors"
+      ],
+      "coverage": {
+        "scope": "regional-multi-province",
+        "area_notes": "Mi'kma'ki covering Nova Scotia, New Brunswick, Prince Edward Island, Newfoundland, and eastern Québec."
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "mikmaq",
+        "migmaq",
+        "mikmaki",
+        "dictionary",
+        "audio",
+        "atlantic"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "HTTP 200 verified via urllib GET (title: Mi'gmaq/Mi'kmaq Online Talking Dictionary)."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "col-indigenous-languages",
+        "added_date": "2026-12-28"
+      },
+      "collection": "canada-indigenous-languages",
+      "collection_name": "Indigenous Knowledge, Languages, Treaties & Archives",
+      "city": "",
+      "category_name": "Online Dictionaries & Linguistic Tools",
+      "dimension": "indigenous-language-civic"
+    },
+    {
+      "id": "modern-treaties-open-data",
+      "name": "Modern Treaties (Post-1975) Open Dataset",
+      "category": "territories-treaties-maps",
+      "jurisdiction": "CA",
+      "entry_type": [
+        "dataset",
+        "open-data-portal"
+      ],
+      "url": "https://open.canada.ca/data/en/dataset/be54680b-ea62-46f3-aaa9-7644ed970aef",
+      "summary": "Federal open geospatial dataset delineating post-1975 modern treaties and comprehensive land-claim agreements, including overall treaty areas and settlement lands.",
+      "creators": [
+        "Crown-Indigenous Relations and Northern Affairs Canada"
+      ],
+      "coverage": {
+        "scope": "pan-canadian",
+        "area_notes": "Post-1975 modern treaty regions across northern, western, and eastern Canada."
+      },
+      "access": "free-open",
+      "status": "active",
+      "license": "Open Government Licence - Canada",
+      "formats": [
+        "SHP",
+        "FGDB",
+        "WMS"
+      ],
+      "tags": [
+        "open-data",
+        "treaties",
+        "modern-treaties",
+        "land-claims",
+        "geospatial"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "HTTP 200 verified via urllib GET (title: Modern treaties - Open Government Portal)."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "col-indigenous-languages",
+        "added_date": "2026-12-28"
+      },
+      "collection": "canada-indigenous-languages",
+      "collection_name": "Indigenous Knowledge, Languages, Treaties & Archives",
+      "city": "",
+      "category_name": "Territories, Treaties & Interactive Maps",
+      "dimension": "geospatial-maps"
+    },
+    {
+      "id": "nctr-archives",
+      "name": "National Centre for Truth and Reconciliation (NCTR) Archives",
+      "category": "archives-museums-reconciliation",
+      "jurisdiction": "CA",
+      "city": "Winnipeg",
+      "entry_type": [
+        "archive",
+        "museum-archive",
+        "open-data-portal"
+      ],
+      "url": "https://archives.nctr.ca/",
+      "related_urls": [
+        {
+          "label": "NCTR Main Portal",
+          "url": "https://nctr.ca/"
+        },
+        {
+          "label": "TRC Publications and Reports",
+          "url": "https://nctr.ca/publications-and-reports/reports/"
+        }
+      ],
+      "summary": "Public archival portal preserving millions of records, photographs, reports, and survivor statements gathered by the Truth and Reconciliation Commission of Canada, hosted at the University of Manitoba.",
+      "creators": [
+        "National Centre for Truth and Reconciliation"
+      ],
+      "coverage": {
+        "scope": "pan-canadian",
+        "area_notes": "National mandate; physical centre hosted in Winnipeg, Manitoba."
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "nctr",
+        "trc",
+        "reconciliation",
+        "archives",
+        "residential-schools"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "HTTP 200 verified via urllib GET on archives.nctr.ca, nctr.ca, and reports subpage."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "col-indigenous-languages",
+        "added_date": "2026-12-28"
+      },
+      "notes": "Link only; archival materials are subject to trauma-informed access and NCTR stewardship policies.",
+      "collection": "canada-indigenous-languages",
+      "collection_name": "Indigenous Knowledge, Languages, Treaties & Archives",
+      "category_name": "Archives, Virtual Museums & Reconciliation",
+      "dimension": "heritage-archives"
+    },
+    {
+      "id": "native-land-ca",
+      "name": "Native-Land.ca",
+      "category": "territories-treaties-maps",
+      "jurisdiction": "CA",
+      "entry_type": [
+        "web-app",
+        "api-tiles",
+        "dataset"
+      ],
+      "url": "https://native-land.ca/",
+      "related_urls": [
+        {
+          "label": "Native Land Digital API Documentation",
+          "url": "https://api-docs.native-land.ca/"
+        }
+      ],
+      "summary": "Interactive community-driven map visualizing Indigenous territories, treaties, and languages across Canada and worldwide, paired with a documented GeoJSON API for attribution-respecting civic and educational use.",
+      "creators": [
+        "Native Land Digital"
+      ],
+      "coverage": {
+        "scope": "global-with-canada",
+        "area_notes": "Global coverage rooted in Canada with extensive First Nations, Inuit, and Métis territorial layers."
+      },
+      "access": "free-open",
+      "status": "active",
+      "formats": [
+        "GeoJSON",
+        "Web Map"
+      ],
+      "tags": [
+        "territories",
+        "treaties",
+        "languages",
+        "maps",
+        "api"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "HTTP 200 verified on both native-land.ca and api-docs.native-land.ca via urllib GET."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "col-indigenous-languages",
+        "added_date": "2026-12-28"
+      },
+      "notes": "API provides non-binding educational representations; verify directly with local Indigenous nations for legal or consultation purposes.",
+      "collection": "canada-indigenous-languages",
+      "collection_name": "Indigenous Knowledge, Languages, Treaties & Archives",
+      "city": "",
+      "category_name": "Territories, Treaties & Interactive Maps",
+      "dimension": "geospatial-maps"
+    },
+    {
+      "id": "otc-saskatchewan",
+      "name": "Office of the Treaty Commissioner (Saskatchewan)",
+      "category": "territories-treaties-maps",
+      "jurisdiction": "SK",
+      "entry_type": [
+        "platform",
+        "document"
+      ],
+      "url": "https://otc.ca/",
+      "summary": "Independent office advancing treaty education, historical maps, facilitation, and reconciliation initiatives across Saskatchewan in partnership with First Nations and Crown stakeholders.",
+      "creators": [
+        "Office of the Treaty Commissioner"
+      ],
+      "coverage": {
+        "scope": "provincial-territorial",
+        "area_notes": "Saskatchewan treaty territories (Treaties 2, 4, 5, 6, 8, and 10)."
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "saskatchewan",
+        "treaties",
+        "education",
+        "reconciliation"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "HTTP 200 verified via urllib GET (title: Office of the Treaty Commissioner in Saskatchewan)."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "col-indigenous-languages",
+        "added_date": "2026-12-28"
+      },
+      "collection": "canada-indigenous-languages",
+      "collection_name": "Indigenous Knowledge, Languages, Treaties & Archives",
+      "city": "",
+      "category_name": "Territories, Treaties & Interactive Maps",
+      "dimension": "geospatial-maps"
+    },
+    {
+      "id": "onkwawenna-kentyohkwa",
+      "name": "Onkwawenna Kentyohkwa",
+      "category": "language-portals",
+      "jurisdiction": "ON",
+      "entry_type": [
+        "platform",
+        "language-resource"
+      ],
+      "url": "https://onkwawenna.info/",
+      "summary": "Kanien'kéha (Mohawk) adult immersion school portal at Six Nations of the Grand River sharing root-word learning methodologies and interactive verb-building tools.",
+      "creators": [
+        "Onkwawenna Kentyohkwa"
+      ],
+      "coverage": {
+        "scope": "provincial-territorial",
+        "area_notes": "Six Nations of the Grand River Territory, Ontario."
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "mohawk",
+        "kanienkeha",
+        "immersion",
+        "ontario",
+        "six-nations"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "HTTP 200 verified via urllib GET (title: Onkwawenna Kentyohkwa)."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "col-indigenous-languages",
+        "added_date": "2026-12-28"
+      },
+      "collection": "canada-indigenous-languages",
+      "collection_name": "Indigenous Knowledge, Languages, Treaties & Archives",
+      "city": "",
+      "category_name": "Community Language Revitalization Portals",
+      "dimension": "indigenous-language-civic"
+    },
+    {
+      "id": "online-cree-dictionary",
+      "name": "Online Cree Dictionary (Maskwacis / Alberta Elders')",
+      "category": "dictionaries-tools",
+      "jurisdiction": "AB",
+      "entry_type": [
+        "web-app",
+        "language-resource",
+        "tool-library"
+      ],
+      "url": "https://www.creedictionary.com/",
+      "summary": "Searchable Cree-English online dictionary incorporating Maskwacis and Alberta Elders' Cree Dictionary materials alongside syllabics and Standard Roman Orthography conversion utilities.",
+      "creators": [
+        "Online Cree Dictionary project"
+      ],
+      "coverage": {
+        "scope": "regional-multi-province",
+        "area_notes": "Maskwacis, Alberta, and wider Cree-speaking communities."
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "cree",
+        "dictionary",
+        "maskwacis",
+        "syllabics",
+        "alberta"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "HTTP 200 verified via urllib GET (title: Online Cree Dictionary)."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "col-indigenous-languages",
+        "added_date": "2026-12-28"
+      },
+      "collection": "canada-indigenous-languages",
+      "collection_name": "Indigenous Knowledge, Languages, Treaties & Archives",
+      "city": "",
+      "category_name": "Online Dictionaries & Linguistic Tools",
+      "dimension": "indigenous-language-civic"
+    },
+    {
+      "id": "reciprocal-research-network",
+      "name": "Reciprocal Research Network (RRN)",
+      "category": "archives-museums-reconciliation",
+      "jurisdiction": "BC",
+      "city": "Vancouver",
+      "entry_type": [
+        "platform",
+        "museum-archive",
+        "archive"
+      ],
+      "url": "https://www.rrncommunity.org/",
+      "summary": "Collaborative research platform co-developed by First Nations communities and the UBC Museum of Anthropology enabling shared study and attribution of Northwest Coast and global Indigenous heritage collections.",
+      "creators": [
+        "Musqueam Indian Band",
+        "Stó:lō Nation",
+        "U'mista Cultural Society",
+        "UBC Museum of Anthropology"
+      ],
+      "coverage": {
+        "scope": "global-with-canada",
+        "area_notes": "Co-developed in British Columbia with participating museums worldwide."
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "heritage",
+        "collections",
+        "bc",
+        "collaborative-research",
+        "museums"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "HTTP 200 verified via urllib GET (title: RRN)."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "col-indigenous-languages",
+        "added_date": "2026-12-28"
+      },
+      "collection": "canada-indigenous-languages",
+      "collection_name": "Indigenous Knowledge, Languages, Treaties & Archives",
+      "category_name": "Archives, Virtual Museums & Reconciliation",
+      "dimension": "heritage-archives"
+    },
+    {
+      "id": "mikmaw-place-names-atlas",
+      "name": "Ta'n Weji-sqalia'tiek Mi'kmaw Place Names Digital Atlas",
+      "category": "territories-treaties-maps",
+      "jurisdiction": "NS",
+      "entry_type": [
+        "web-app",
+        "language-resource",
+        "archive"
+      ],
+      "url": "https://mikmawplacenames.ca/",
+      "summary": "Digital atlas mapping traditional Mi'kmaw place names, pronunciation audio, and historical geography across Mi'kma'ki to document millennia of Indigenous presence and language.",
+      "creators": [
+        "Ta'n Weji-sqalia'tiek project partners"
+      ],
+      "coverage": {
+        "scope": "regional-multi-province",
+        "area_notes": "Mi'kma'ki across Nova Scotia, Prince Edward Island, New Brunswick, and adjacent regions."
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "mikmaq",
+        "place-names",
+        "atlas",
+        "nova-scotia",
+        "atlantic"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "HTTP 200 verified via urllib GET (title: Ta’n Weji-sqalia’tiek - Mi'kmaw Place Names)."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "col-indigenous-languages",
+        "added_date": "2026-12-28"
+      },
+      "collection": "canada-indigenous-languages",
+      "collection_name": "Indigenous Knowledge, Languages, Treaties & Archives",
+      "city": "",
+      "category_name": "Territories, Treaties & Interactive Maps",
+      "dimension": "geospatial-maps"
+    },
+    {
+      "id": "ojibwe-peoples-dictionary",
+      "name": "The Ojibwe People's Dictionary",
+      "category": "dictionaries-tools",
+      "jurisdiction": "CA",
+      "entry_type": [
+        "web-app",
+        "language-resource",
+        "audio-media"
+      ],
+      "url": "https://ojibwe.lib.umn.edu/",
+      "summary": "Searchable talking dictionary of Ojibwe (Anishinaabemowin) created through community collaboration with elders and fluent speakers across the Great Lakes region, including audio clips, example sentences, and cultural notes.",
+      "creators": [
+        "University of Minnesota Libraries",
+        "Ojibwe elders and contributors"
+      ],
+      "coverage": {
+        "scope": "cross-border-turtle-island",
+        "area_notes": "Covers Great Lakes Ojibwe/Anishinaabe communities across Ontario, Manitoba, and neighbouring US states."
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "ojibwe",
+        "anishinaabemowin",
+        "dictionary",
+        "audio",
+        "great-lakes"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "HTTP 200 verified via urllib GET (title: Ojibwe People's Dictionary)."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "col-indigenous-languages",
+        "added_date": "2026-12-28"
+      },
+      "collection": "canada-indigenous-languages",
+      "collection_name": "Indigenous Knowledge, Languages, Treaties & Archives",
+      "city": "",
+      "category_name": "Online Dictionaries & Linguistic Tools",
+      "dimension": "indigenous-language-civic"
+    },
+    {
+      "id": "tipatshimuna-innu-archive",
+      "name": "Tipatshimuna: Innu Stories from the Land",
+      "category": "archives-museums-reconciliation",
+      "jurisdiction": "NL",
+      "entry_type": [
+        "archive",
+        "museum-archive",
+        "audio-media"
+      ],
+      "url": "https://tipatshimuna.ca/",
+      "summary": "Digital archive and cultural storytelling platform documenting Innu oral traditions, historical photographs, land-based knowledge, and community stories from Labrador and Québec.",
+      "creators": [
+        "Tipatshimuna project partners"
+      ],
+      "coverage": {
+        "scope": "regional-multi-province",
+        "area_notes": "Innu communities in Labrador (NL) and Québec."
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "innu",
+        "labrador",
+        "quebec",
+        "oral-history",
+        "archives"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "HTTP 200 verified via urllib GET (title: Home - Tipatshimuna)."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "col-indigenous-languages",
+        "added_date": "2026-12-28"
+      },
+      "collection": "canada-indigenous-languages",
+      "collection_name": "Indigenous Knowledge, Languages, Treaties & Archives",
+      "city": "",
+      "category_name": "Archives, Virtual Museums & Reconciliation",
+      "dimension": "heritage-archives"
+    },
+    {
+      "id": "trcm-manitoba",
+      "name": "Treaty Relations Commission of Manitoba",
+      "category": "territories-treaties-maps",
+      "jurisdiction": "MB",
+      "entry_type": [
+        "platform",
+        "document"
+      ],
+      "url": "https://trcm.ca/",
+      "summary": "Independent public body partnered with the Assembly of Manitoba Chiefs and Canada providing treaty research, educational curricula, maps, and public outreach on Treaty relationships in Manitoba.",
+      "creators": [
+        "Treaty Relations Commission of Manitoba"
+      ],
+      "coverage": {
+        "scope": "provincial-territorial",
+        "area_notes": "Treaties 1 through 6 and 10 in Manitoba."
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "manitoba",
+        "treaties",
+        "education",
+        "reconciliation"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "HTTP 200 verified via urllib GET on bare domain https://trcm.ca/ (note: www.trcm.ca has cert hostname mismatch)."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "col-indigenous-languages",
+        "added_date": "2026-12-28"
+      },
+      "collection": "canada-indigenous-languages",
+      "collection_name": "Indigenous Knowledge, Languages, Treaties & Archives",
+      "city": "",
+      "category_name": "Territories, Treaties & Interactive Maps",
+      "dimension": "geospatial-maps"
+    },
+    {
+      "id": "tlicho-online-dictionary",
+      "name": "Tłı̨chǫ Online Dictionary",
+      "category": "dictionaries-tools",
+      "jurisdiction": "NT",
+      "entry_type": [
+        "web-app",
+        "language-resource",
+        "audio-media"
+      ],
+      "url": "https://tlichodictionary.ca/",
+      "summary": "Living bilingual Tłı̨chǫ-English dictionary maintained by the Tłı̨chǫ Government with speaker audio recordings, topic browsing, and grammar notes supporting language revitalization in the Northwest Territories.",
+      "creators": [
+        "Tłı̨chǫ Government"
+      ],
+      "coverage": {
+        "scope": "provincial-territorial",
+        "area_notes": "Tłı̨chǫ communities (Behchokǫ̀, Whatì, Gamètì, Wekweètì), Northwest Territories."
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "tlicho",
+        "dene",
+        "nwt",
+        "dictionary",
+        "audio"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "HTTP 200 verified via urllib GET (title: Tłı̨chǫ Online Dictionary)."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "col-indigenous-languages",
+        "added_date": "2026-12-28"
+      },
+      "collection": "canada-indigenous-languages",
+      "collection_name": "Indigenous Knowledge, Languages, Treaties & Archives",
+      "city": "",
+      "category_name": "Online Dictionaries & Linguistic Tools",
+      "dimension": "indigenous-language-civic"
+    },
+    {
+      "id": "umista-kwakwala",
+      "name": "U'mista Cultural Society Kwak̓wala Portal",
+      "category": "language-portals",
+      "jurisdiction": "BC",
+      "city": "Alert Bay",
+      "entry_type": [
+        "platform",
+        "language-resource",
+        "audio-media"
+      ],
+      "url": "https://www.umistakwakwala.ca/",
+      "summary": "Online Kwak̓wala language learning and cultural heritage portal maintained by the U'mista Cultural Society in Alert Bay supporting learners of Kwakwa̱ka̱'wakw language and traditions.",
+      "creators": [
+        "U'mista Cultural Society"
+      ],
+      "coverage": {
+        "scope": "provincial-territorial",
+        "area_notes": "Alert Bay / northern Vancouver Island and adjacent mainland, British Columbia."
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "kwakwala",
+        "kwakwakawakw",
+        "bc",
+        "language-learning"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "HTTP 200 verified via curl.exe and urllib GET (title: Home | umistakwakwala U'mista Cultural Society Kwak̓wala)."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "col-indigenous-languages",
+        "added_date": "2026-12-28"
+      },
+      "collection": "canada-indigenous-languages",
+      "collection_name": "Indigenous Knowledge, Languages, Treaties & Archives",
+      "category_name": "Community Language Revitalization Portals",
+      "dimension": "indigenous-language-civic"
+    },
+    {
+      "id": "metis-virtual-museum",
+      "name": "Virtual Museum of Métis History and Culture",
+      "category": "archives-museums-reconciliation",
+      "jurisdiction": "SK",
+      "city": "Saskatoon",
+      "entry_type": [
+        "museum-archive",
+        "archive",
+        "platform"
+      ],
+      "url": "https://www.metismuseum.ca/",
+      "related_urls": [
+        {
+          "label": "Gabriel Dumont Institute",
+          "url": "https://gdins.org/"
+        }
+      ],
+      "summary": "Extensive digital museum and archival repository maintained by the Gabriel Dumont Institute preserving Métis historical documents, oral histories, photographs, educational kits, and Michif cultural materials.",
+      "creators": [
+        "Gabriel Dumont Institute"
+      ],
+      "coverage": {
+        "scope": "regional-multi-province",
+        "area_notes": "Métis homeland with institutional base in Saskatoon, Saskatchewan."
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "metis",
+        "virtual-museum",
+        "archives",
+        "oral-history",
+        "saskatchewan"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "HTTP 200 verified via urllib GET on both metismuseum.ca and gdins.org."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "col-indigenous-languages",
+        "added_date": "2026-12-28"
+      },
+      "collection": "canada-indigenous-languages",
+      "collection_name": "Indigenous Knowledge, Languages, Treaties & Archives",
+      "category_name": "Archives, Virtual Museums & Reconciliation",
+      "dimension": "heritage-archives"
+    },
+    {
+      "id": "whose-land",
+      "name": "Whose Land",
+      "category": "territories-treaties-maps",
+      "jurisdiction": "CA",
+      "entry_type": [
+        "web-app",
+        "civic-tool"
+      ],
+      "url": "https://www.whose.land/en/",
+      "summary": "Interactive web mapping tool that lets visitors look up Indigenous Nations, traditional territories, treaties, and agreements tied to geographic locations to support informed land acknowledgements.",
+      "creators": [
+        "Whose Land"
+      ],
+      "coverage": {
+        "scope": "cross-border-turtle-island",
+        "area_notes": "Focused on Canada with broader North American context."
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "territories",
+        "treaties",
+        "land-acknowledgement",
+        "maps"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "HTTP 200 verified via urllib GET (redirect from whose.land to /en/)."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "col-indigenous-languages",
+        "added_date": "2026-12-28"
+      },
+      "collection": "canada-indigenous-languages",
+      "collection_name": "Indigenous Knowledge, Languages, Treaties & Archives",
+      "city": "",
+      "category_name": "Territories, Treaties & Interactive Maps",
+      "dimension": "geospatial-maps"
+    },
+    {
+      "id": "woodland-cultural-centre",
+      "name": "Woodland Cultural Centre",
+      "category": "archives-museums-reconciliation",
+      "jurisdiction": "ON",
+      "city": "Brantford",
+      "entry_type": [
+        "museum-archive",
+        "archive",
+        "platform"
+      ],
+      "url": "https://woodlandculturalcentre.ca/",
+      "summary": "Indigenous-run museum, gallery, and cultural centre in Brantford preserving Haudenosaunee art, language, history, and the former Mohawk Institute Residential School.",
+      "creators": [
+        "Woodland Cultural Centre"
+      ],
+      "coverage": {
+        "scope": "provincial-territorial",
+        "area_notes": "Brantford / Six Nations of the Grand River, Ontario."
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "haudenosaunee",
+        "ontario",
+        "museum",
+        "mohawk-institute",
+        "heritage"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "HTTP 200 verified via urllib GET (title: Woodland Cultural Centre - Indigenous Preservation Museum)."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "col-indigenous-languages",
+        "added_date": "2026-12-28"
+      },
+      "collection": "canada-indigenous-languages",
+      "collection_name": "Indigenous Knowledge, Languages, Treaties & Archives",
+      "category_name": "Archives, Virtual Museums & Reconciliation",
+      "dimension": "heritage-archives"
+    },
+    {
+      "id": "yellowhead-institute",
+      "name": "Yellowhead Institute",
+      "category": "governance-data-sovereignty",
+      "jurisdiction": "CA",
+      "city": "Toronto",
+      "entry_type": [
+        "platform",
+        "research-paper"
+      ],
+      "url": "https://yellowheadinstitute.org/",
+      "summary": "Indigenous-led research and education centre based at Toronto Metropolitan University publishing policy briefs, legal analyses, Land Back reports, and annual TRC Calls to Action accountability reviews.",
+      "creators": [
+        "Yellowhead Institute"
+      ],
+      "coverage": {
+        "scope": "pan-canadian",
+        "area_notes": "National policy scope; based in Toronto, Ontario."
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "policy",
+        "research",
+        "reconciliation",
+        "land-rights",
+        "governance"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "HTTP 200 verified via urllib GET (title: Home - Yellowhead Institute)."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "col-indigenous-languages",
+        "added_date": "2026-12-28"
+      },
+      "collection": "canada-indigenous-languages",
+      "collection_name": "Indigenous Knowledge, Languages, Treaties & Archives",
+      "category_name": "Data Sovereignty, Policy & Knowledge Hubs",
+      "dimension": "indigenous-language-civic"
+    }
+  ]
+}

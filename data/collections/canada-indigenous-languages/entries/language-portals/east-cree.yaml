@@ -1,0 +1,33 @@
+id: 'east-cree'
+name: East Cree Language Resources
+category: 'language-portals'
+jurisdiction: QC
+entry_type:
+  - platform
+  - 'language-resource'
+  - archive
+url: 'https://eastcree.org/cree/en/'
+summary: 'Collaborative East Cree language portal presenting learning lessons, grammar guides, stories, spelling references, and dictionary links for Southern and Northern East Cree dialects in Eeyou Istchee.'
+creators:
+  - Cree School Board
+  - Carleton University
+coverage:
+  scope: 'provincial-territorial'
+  area_notes: Eeyou Istchee / James Bay region of northern Québec.
+access: 'free-open'
+status: active
+tags:
+  - 'east-cree'
+  - 'iyiyuw-ayimuwin'
+  - quebec
+  - syllabics
+  - 'language-learning'
+last_verified: '2026-12-28'
+verification:
+  method: 'fetched-page'
+  confidence: high
+  notes: HTTP 200 verified via urllib GET (redirect from eastcree.org to /cree/en/).
+provenance:
+  discovered_via: 'web-search'
+  added_by: 'col-indigenous-languages'
+  added_date: '2026-12-28'

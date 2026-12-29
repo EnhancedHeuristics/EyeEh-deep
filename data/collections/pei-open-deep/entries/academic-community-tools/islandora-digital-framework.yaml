@@ -1,0 +1,30 @@
+id: islandora-digital-framework
+name: Islandora Open-Source Digital Asset Management
+category: academic-community-tools
+entry_type:
+- source-code
+- tool-library
+- platform
+url: https://www.islandora.ca/
+summary: Open-source digital asset management framework originally created at the University of Prince Edward Island's Robertson Library in Charlottetown and widely used for digital archives.
+creators:
+- Islandora Foundation
+coverage:
+  scope: charlottetown
+access: free-open
+status: active
+open_source: true
+tags:
+- open-source
+- archives
+- upei
+- charlottetown
+- pei
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+provenance:
+  discovered_via: web-search
+  added_by: antigravity-agent
+  added_date: '2026-12-28'

@@ -1,0 +1,37 @@
+id: "tsb-air-occurrence-data"
+name: "TSB Air Occurrence Open Data (1995–Present)"
+category: "aviation-airspace-drones"
+jurisdiction: "CA"
+entry_type:
+  - "dataset"
+  - "archive"
+url: "https://open.canada.ca/data/en/dataset/a376864b-18f2-49d8-9b98-1b7268ffb3c0"
+related_urls:
+  - label: "Monthly Aviation Occurrence Statistics"
+    url: "https://open.canada.ca/data/en/dataset/08132980-c6b8-45e5-a9e0-9a88f9808c8a"
+summary: "Transportation Safety Board of Canada historical open dataset capturing civil aviation occurrences in Canada from January 1995 to present, complemented by monthly aviation occurrence statistical releases."
+creators:
+  - "Transportation Safety Board of Canada"
+last_updated: "2026-03-06"
+coverage:
+  scope: "canada-wide"
+access: "free-open"
+status: "active"
+license: "Open Government Licence - Canada"
+formats:
+  - "CSV"
+  - "Open Data"
+tags:
+  - "aviation"
+  - "safety"
+  - "tsb"
+  - "open-data"
+last_verified: "2026-12-28"
+verification:
+  method: "fetched-page"
+  confidence: "high"
+  notes: "Verified via Open Government CKAN API and direct HTTP 200 check."
+provenance:
+  discovered_via: "open-data-portal"
+  added_by: "col-transit"
+  added_date: "2026-12-28"

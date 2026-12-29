@@ -1,0 +1,30 @@
+id: "eccc-freshwater-quality-monitoring"
+name: "ECCC Freshwater Quality Monitoring & Surveillance"
+category: "hydrology-water-quality"
+jurisdiction: "CA"
+entry_type:
+  - "scientific-portal"
+  - "dataset"
+url: "https://www.canada.ca/en/environment-climate-change/services/freshwater-quality-monitoring.html"
+summary: "Federal-provincial freshwater quality monitoring program tracking temperature, pH, alkalinity, turbidity, major ions, nutrients, and trace metals across Canada's major drainage basins and transboundary waters."
+creators:
+  - "Environment and Climate Change Canada"
+coverage:
+  scope: "canada-wide"
+access: "free-open"
+status: "active"
+license: "Open Government Licence - Canada"
+tags:
+  - "water-quality"
+  - "freshwater"
+  - "eccc"
+  - "transboundary"
+last_verified: "2026-12-28"
+verification:
+  method: "fetched-page"
+  confidence: "high"
+  notes: "HTTP 200 verified on Canada.ca."
+provenance:
+  discovered_via: "web-search"
+  added_by: "col-climate-nature"
+  added_date: "2026-12-28"

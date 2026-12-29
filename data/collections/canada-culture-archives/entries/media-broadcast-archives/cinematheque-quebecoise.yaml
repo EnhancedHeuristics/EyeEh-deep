@@ -1,0 +1,32 @@
+id: cinematheque-quebecoise
+name: Cinémathèque québécoise
+category: media-broadcast-archives
+jurisdiction: QC
+city: Montréal
+entry_type:
+  - museum-archive
+  - archive
+  - audio-media
+url: https://www.cinematheque.qc.ca/en/
+summary: Montréal-based moving-image archive and museum dedicated to preserving, documenting, and showcasing Quebec, Canadian, and international cinema, animation, and audiovisual heritage.
+creators:
+  - Cinémathèque québécoise
+coverage:
+  scope: provincial-regional
+access: free-open
+status: active
+tags:
+  - cinema
+  - film-archive
+  - animation
+  - montreal
+  - quebec
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+  notes: Verified HTTP 200 via curl check (urllib received WAF 403).
+provenance:
+  discovered_via: web-search
+  added_by: col-culture-libraries
+  added_date: '2026-12-28'

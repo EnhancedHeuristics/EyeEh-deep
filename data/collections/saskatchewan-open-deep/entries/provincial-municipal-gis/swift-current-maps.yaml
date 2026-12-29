@@ -1,0 +1,30 @@
+id: swift-current-maps
+name: City of Swift Current Municipal Maps
+category: provincial-municipal-gis
+city: Swift Current
+entry_type:
+  - civic-tool
+  - web-app
+url: https://www.swiftcurrent.ca/city-services/maps
+summary: Official City of Swift Current maps directory hosting zoning layouts, municipal street maps, downtown directories, and community service maps for southwestern Saskatchewan.
+creators:
+  - City of Swift Current
+coverage:
+  scope: saskatchewan-provincial
+  area_notes: City of Swift Current, Saskatchewan.
+access: free-open
+status: active
+tags:
+  - swift-current
+  - maps
+  - zoning
+  - saskatchewan
+last_verified: '2026-12-28'
+verification:
+  method: search-snippet
+  confidence: medium
+  notes: Live probe returned Akamai HTTP 403 WAF; verified via search snippet.
+provenance:
+  discovered_via: web-search
+  added_by: enrich-west-prairies
+  added_date: '2026-12-28'

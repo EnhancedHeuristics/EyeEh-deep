@@ -1,0 +1,43 @@
+id: "quebec-511"
+name: "Québec 511 & MTMD Road Condition Open Data"
+category: "road-511-active-mobility"
+jurisdiction: "QC"
+entry_type:
+  - "platform"
+  - "web-app"
+  - "dataset"
+url: "https://www.quebec511.info/en/default.aspx"
+related_urls:
+  - label: "Données Québec Chantiers Routiers"
+    url: "https://www.donneesquebec.ca/recherche/dataset/chantiers-routiers"
+  - label: "Données Québec Winter Road Conditions"
+    url: "https://www.donneesquebec.ca/recherche/dataset/condition-routiere-hivernale-du-reseau-routier-mtq"
+summary: "Official Québec traveler information portal for highway conditions, closures, and construction, complemented by MTMD open datasets for construction sites and winter road conditions on Données Québec."
+creators:
+  - "Ministère des Transports et de la Mobilité durable"
+coverage:
+  scope: "provincial-territorial"
+  area_notes: "Québec highway network"
+access: "free-open"
+status: "active"
+license: "CC-BY-4.0 (related Données Québec datasets)"
+formats:
+  - "Interactive Map"
+  - "CSV"
+  - "GeoJSON"
+  - "WMS/WFS"
+tags:
+  - "511"
+  - "quebec"
+  - "highways"
+  - "open-data"
+  - "traffic"
+last_verified: "2026-12-28"
+verification:
+  method: "search-snippet"
+  confidence: "medium"
+  notes: "quebec511.info returned WAF HTTP 403 to automated probes; both Données Québec open datasets verified HTTP 200 / CKAN API."
+provenance:
+  discovered_via: "web-search"
+  added_by: "col-transit"
+  added_date: "2026-12-28"

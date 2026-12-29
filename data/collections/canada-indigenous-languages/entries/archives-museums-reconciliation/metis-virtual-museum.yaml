@@ -1,0 +1,36 @@
+id: 'metis-virtual-museum'
+name: Virtual Museum of Métis History and Culture
+category: 'archives-museums-reconciliation'
+jurisdiction: SK
+city: Saskatoon
+entry_type:
+  - 'museum-archive'
+  - archive
+  - platform
+url: 'https://www.metismuseum.ca/'
+related_urls:
+  - label: Gabriel Dumont Institute
+    url: 'https://gdins.org/'
+summary: 'Extensive digital museum and archival repository maintained by the Gabriel Dumont Institute preserving Métis historical documents, oral histories, photographs, educational kits, and Michif cultural materials.'
+creators:
+  - Gabriel Dumont Institute
+coverage:
+  scope: 'regional-multi-province'
+  area_notes: 'Métis homeland with institutional base in Saskatoon, Saskatchewan.'
+access: 'free-open'
+status: active
+tags:
+  - metis
+  - 'virtual-museum'
+  - archives
+  - 'oral-history'
+  - saskatchewan
+last_verified: '2026-12-28'
+verification:
+  method: 'fetched-page'
+  confidence: high
+  notes: HTTP 200 verified via urllib GET on both metismuseum.ca and gdins.org.
+provenance:
+  discovered_via: 'web-search'
+  added_by: 'col-indigenous-languages'
+  added_date: '2026-12-28'

@@ -1,0 +1,41 @@
+id: "openrailwaymap-canada"
+name: "OpenRailwayMap"
+category: "public-transit-gtfs"
+jurisdiction: "CA"
+entry_type:
+  - "web-app"
+  - "api-tiles"
+  - "source-code"
+url: "https://www.openrailwaymap.org/"
+repo_url: "https://github.com/OpenRailwayMap/OpenRailwayMap"
+related_urls:
+  - label: "OpenRailwayMap App Mirror"
+    url: "https://openrailwaymap.app/"
+summary: "OpenStreetMap-based interactive map of global railway infrastructure covering Canada's freight, passenger, and light-rail corridors, including max speeds, signalling, electrification, and abandoned lines."
+creators:
+  - "OpenRailwayMap Contributors"
+coverage:
+  scope: "global-with-canada"
+access: "free-open"
+status: "active"
+license: "GPL-3.0"
+open_source: true
+formats:
+  - "Vector/Raster Tiles"
+  - "OpenStreetMap"
+  - "Web App"
+key_metrics: "527 GitHub stars on OpenRailwayMap/OpenRailwayMap (pushed 2026-04-20)."
+tags:
+  - "rail"
+  - "openstreetmap"
+  - "mapping"
+  - "infrastructure"
+last_verified: "2026-12-28"
+verification:
+  method: "github-api"
+  confidence: "high"
+  notes: "Primary URL and mirror returned HTTP 200; GitHub repo verified via gh api."
+provenance:
+  discovered_via: "github"
+  added_by: "col-transit"
+  added_date: "2026-12-28"

@@ -1,0 +1,34 @@
+id: supersplat-olympic-stadium-mtl
+name: Olympic Stadium Montréal — 3D Gaussian Splat
+category: lidar-photogrammetry
+city: Montréal
+entry_type:
+  - point-cloud
+  - web-app
+url: https://superspl.at/scene/27d35f1d
+summary: Publicly viewable 3D Gaussian Splatting capture of Montréal’s Olympic Stadium hosted on PlayCanvas SuperSplat for interactive browser exploration.
+creators:
+  - SuperSplat Community
+coverage:
+  scope: montreal-island
+access: free-open
+status: active
+tech_stack:
+  - SuperSplat
+  - PlayCanvas
+  - 3D Gaussian Splatting
+tags:
+  - montreal
+  - gaussian-splatting
+  - olympic-stadium
+  - 3dgs
+  - landmark
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+  notes: 'Verified HTTP 200 on superspl.at/scene/27d35f1d (title: Olympic Stadium - Montreal - SuperSplat).'
+provenance:
+  discovered_via: web-search
+  added_by: enrich-central-on-qc
+  added_date: '2026-12-28'

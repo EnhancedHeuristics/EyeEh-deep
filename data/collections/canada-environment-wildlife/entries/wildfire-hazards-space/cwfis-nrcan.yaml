@@ -1,0 +1,42 @@
+id: "cwfis-nrcan"
+name: "Canadian Wildland Fire Information System (CWFIS)"
+category: "wildfire-hazards-space"
+jurisdiction: "CA"
+entry_type:
+  - "scientific-portal"
+  - "telemetry-feed"
+  - "dataset"
+url: "https://cwfis.cfs.nrcan.gc.ca/home"
+repo_url: "https://github.com/cffdrs/cffdrs_r"
+summary: "Natural Resources Canada's national wildland fire monitoring system providing daily fire weather, fire behaviour, active fire hotspots, and burned-area mapping using the Canadian Forest Fire Danger Rating System (CFFDRS)."
+creators:
+  - "Natural Resources Canada (Canadian Forest Service)"
+coverage:
+  scope: "canada-wide"
+access: "free-open"
+status: "active"
+license: "Open Government Licence - Canada"
+formats:
+  - "GeoServer WMS/WFS"
+  - "Shapefile"
+  - "GeoTIFF"
+  - "CSV"
+data_sources:
+  - "2,500+ weather stations"
+  - "Satellite hotspots"
+  - "Provincial/territorial fire agencies"
+tags:
+  - "wildfire"
+  - "nrcan"
+  - "cffdrs"
+  - "fwi"
+  - "hotspots"
+last_verified: "2026-12-28"
+verification:
+  method: "search-snippet"
+  confidence: "medium"
+  notes: "Automated HTTP checks return 403 WAF from cwfis.cfs.nrcan.gc.ca; official existence and scope verified via search snippets and companion GitHub repository."
+provenance:
+  discovered_via: "web-search"
+  added_by: "col-climate-nature"
+  added_date: "2026-12-28"

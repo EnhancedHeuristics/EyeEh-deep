@@ -1,0 +1,34 @@
+id: "conp-open-neuroscience"
+name: "Canadian Open Neuroscience Platform (CONP)"
+category: "health-biomedical-data"
+entry_type:
+  - "scientific-portal"
+  - "platform"
+  - "dataset"
+url: "https://conp.ca/"
+demo_url: "https://portal.conp.ca/"
+summary: "Pan-Canadian open-science consortium providing an open portal for sharing neuroscience datasets, reproducible analytical pipelines, neuroimaging tools, and open training resources."
+creators:
+  - "Canadian Open Neuroscience Platform"
+coverage:
+  scope: "canada-wide"
+access: "free-open"
+status: "active"
+formats:
+  - "HTML"
+  - "JSON"
+  - "NIfTI"
+tags:
+  - "neuroscience"
+  - "open-science"
+  - "neuroimaging"
+  - "pipelines"
+  - "canada"
+last_verified: "2026-12-28"
+verification:
+  method: "fetched-page"
+  confidence: "high"
+provenance:
+  discovered_via: "academic"
+  added_by: "col-science-health"
+  added_date: "2026-12-28"

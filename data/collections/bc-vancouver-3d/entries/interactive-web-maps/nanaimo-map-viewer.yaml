@@ -1,0 +1,30 @@
+id: nanaimo-map-viewer
+name: NanaimoMap Interactive Web Map
+category: interactive-web-maps
+city: Nanaimo
+entry_type:
+  - web-app
+  - civic-tool
+url: https://www.nanaimo.ca/nanaimomap/
+summary: Browser-based municipal GIS viewer for Nanaimo, BC displaying lot lines, zoning bylaws, local infrastructure, parks, and orthophoto basemaps across the city.
+creators:
+  - City of Nanaimo
+coverage:
+  scope: bc-provincial
+  area_notes: City of Nanaimo.
+access: free-open
+status: active
+tags:
+  - nanaimo
+  - vancouver-island
+  - web-map
+  - zoning
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+  notes: HTTP 200 verified at nanaimo.ca/nanaimomap/ ('NanaimoMap | City of Nanaimo').
+provenance:
+  discovered_via: open-data-portal
+  added_by: enrich-west-prairies
+  added_date: '2026-12-28'

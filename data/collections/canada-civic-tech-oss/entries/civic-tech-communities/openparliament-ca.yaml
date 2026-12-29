@@ -1,0 +1,49 @@
+id: "openparliament-ca"
+name: "OpenParliament.ca"
+category: "civic-tech-communities"
+entry_type:
+  - "civic-tool"
+  - "web-app"
+  - "api-tiles"
+  - "source-code"
+url: "https://openparliament.ca/"
+repo_url: "https://github.com/michaelmulley/openparliament"
+related_urls:
+  - label: "OpenParliament JSON API"
+    url: "https://api.openparliament.ca/"
+summary: "Independent civic-tech platform tracking Canadian House of Commons debates, bills, votes, committees, and Members of Parliament with a public REST API and open-source Django codebase."
+creators:
+  - "Michael Mulley"
+year_published: 2010
+last_updated: "2026-12-16"
+coverage:
+  scope: "canada-wide"
+access: "free-open"
+status: "active"
+license: "AGPL-3.0"
+open_source: true
+tech_stack:
+  - "Python"
+  - "Django"
+formats:
+  - "HTML"
+  - "JSON"
+data_sources:
+  - "House of Commons Hansard"
+  - "LEGISinfo"
+key_metrics: "GitHub stars: 313; forks: 47; primary language: HTML."
+tags:
+  - "parliament"
+  - "democracy"
+  - "hansard"
+  - "api"
+  - "civic-tech"
+last_verified: "2026-12-28"
+verification:
+  method: "fetched-page"
+  confidence: "high"
+  notes: "Verified HTTP 200 on main site and API endpoint; repository metadata confirmed via GitHub API."
+provenance:
+  discovered_via: "github"
+  added_by: "col-civic-open-source"
+  added_date: "2026-12-28"

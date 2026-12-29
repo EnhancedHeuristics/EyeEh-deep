@@ -1,0 +1,32 @@
+id: john-bland-canadian-architecture-collection
+name: John Bland Canadian Architecture Collection (McGill)
+category: digital-libraries-books
+jurisdiction: QC
+city: Montréal
+entry_type:
+  - archive
+  - museum-archive
+  - platform
+url: https://archivalcollections.library.mcgill.ca/index.php/canadian-architecture-collection
+summary: Digitized archival catalogue of architectural drawings, photographs, plans, and project records documenting Canadian and Montréal built heritage, maintained by McGill University Library.
+creators:
+  - McGill University Library
+coverage:
+  scope: pan-canadian
+access: free-open
+status: active
+tags:
+  - architecture
+  - mcgill
+  - montreal
+  - archives
+  - heritage
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+  notes: Verified HTTP 200 via direct GET check (redirect from cac.mcgill.ca/home/cover.htm).
+provenance:
+  discovered_via: web-search
+  added_by: col-culture-libraries
+  added_date: '2026-12-28'

@@ -1,0 +1,39 @@
+id: "opennorth-represent-boundaries"
+name: "Represent Boundaries (Django App)"
+category: "open-gov-oss-tools"
+entry_type:
+  - "tool-library"
+  - "source-code"
+  - "api-tiles"
+url: "https://opennorth.github.io/represent-boundaries-docs/"
+repo_url: "https://github.com/opennorth/represent-boundaries"
+summary: "Reusable Django and GeoDjango web API application built by Open North for loading shapefile geographic boundaries and serving spatial point-in-polygon electoral lookups."
+creators:
+  - "Open North"
+year_published: 2011
+last_updated: "2024-06-26"
+coverage:
+  scope: "canada-wide"
+access: "free-open"
+status: "active"
+open_source: true
+tech_stack:
+  - "Python"
+  - "Django"
+  - "GeoDjango"
+key_metrics: "GitHub stars: 27; forks: 17; primary language: Python."
+tags:
+  - "boundaries"
+  - "django"
+  - "geospatial"
+  - "api"
+  - "civic-tech"
+last_verified: "2026-12-28"
+verification:
+  method: "fetched-page"
+  confidence: "high"
+  notes: "Verified HTTP 200 on documentation site; repo metadata verified via GitHub API."
+provenance:
+  discovered_via: "web-search"
+  added_by: "col-civic-open-source"
+  added_date: "2026-12-28"

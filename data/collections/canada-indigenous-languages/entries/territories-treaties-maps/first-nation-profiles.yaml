@@ -1,0 +1,32 @@
+id: 'first-nation-profiles'
+name: First Nation Profiles
+category: 'territories-treaties-maps'
+jurisdiction: CA
+entry_type:
+  - registry
+  - 'open-data-portal'
+url: 'https://fnp-ppn.aadnc-aandc.gc.ca/fnp/Main/index.aspx?lang=eng'
+summary: 'Searchable federal directory providing individual First Nation profiles including governance structures, reserve lands, tribal council affiliations, registered population figures, and census summaries.'
+creators:
+  - Indigenous Services Canada
+  - 'Crown-Indigenous Relations and Northern Affairs Canada'
+coverage:
+  scope: 'pan-canadian'
+  area_notes: All recognized First Nations across Canada.
+access: 'free-open'
+status: active
+tags:
+  - 'first-nations'
+  - directory
+  - governance
+  - reserves
+  - census
+last_verified: '2026-12-28'
+verification:
+  method: 'fetched-page'
+  confidence: high
+  notes: 'HTTP 200 verified via urllib GET (title: First Nation Profiles).'
+provenance:
+  discovered_via: 'web-search'
+  added_by: 'col-indigenous-languages'
+  added_date: '2026-12-28'

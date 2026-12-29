@@ -39,7 +39,7 @@ Every entry lives at `data/collections/<collection>/entries/<category>/<id>.yaml
 | `id` | string | Lowercase kebab-case (`^[a-z0-9]+(?:-[a-z0-9]+)*$`), 3–64 chars. **Must match filename without `.yaml`.** |
 | `name` | string | 2–140 chars. Official or widely recognized title. |
 | `category` | string | Must exist in the parent collection's `categories.yaml` and **match parent directory name**. |
-| `entry_type` | list[enum] | >= 1 unique values (`dataset`, `web-app`, `simulation`, `digital-twin`, `point-cloud`, `mesh-model`, `3d-print`, `game-world`, `flight-sim`, `physical-model`, `video-timelapse`, `research-paper`, `source-code`, `platform`, `api-tiles`, `archive`, `document`, `audio-media`, `tool-library`). |
+| `entry_type` | list[enum] | >= 1 unique values (`dataset`, `web-app`, `simulation`, `digital-twin`, `point-cloud`, `mesh-model`, `3d-print`, `game-world`, `flight-sim`, `physical-model`, `video-timelapse`, `research-paper`, `source-code`, `platform`, `api-tiles`, `archive`, `document`, `audio-media`, `tool-library`, `registry`, `funding-program`, `legal-feed`, `open-data-portal`, `infrastructure-directory`, `open-textbook`, `museum-archive`, `language-resource`, `civic-tool`, `telemetry-feed`, `scientific-portal`). |
 | `url` | string | Canonical `http://` or `https://` URL (prefer `https://`). Duplicate canonicalized URLs fail validation. |
 | `summary` | string | 25–600 chars. Neutral, factual 1–3 sentence description. |
 | `coverage` | object | `{ scope: <string>, area_notes?: string }`. `scope` must be in the parent collection's `coverage_scopes`. |

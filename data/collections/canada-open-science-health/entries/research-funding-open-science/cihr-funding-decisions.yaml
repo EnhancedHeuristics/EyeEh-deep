@@ -1,0 +1,31 @@
+id: "cihr-funding-decisions"
+name: "CIHR Funding Decisions Database"
+category: "research-funding-open-science"
+entry_type:
+  - "registry"
+  - "web-app"
+  - "funding-program"
+url: "https://webapps.cihr-irsc.gc.ca/decisions/p/main.html?lang=en"
+summary: "Searchable public database of health-research grants and awards approved by the Canadian Institutes of Health Research, filterable by researcher, institution, program, competition date, and research theme."
+creators:
+  - "Canadian Institutes of Health Research"
+coverage:
+  scope: "canada-wide"
+access: "free-open"
+status: "active"
+formats:
+  - "HTML"
+tags:
+  - "cihr"
+  - "grants"
+  - "funding-decisions"
+  - "health-research"
+  - "canada"
+last_verified: "2026-12-28"
+verification:
+  method: "fetched-page"
+  confidence: "high"
+provenance:
+  discovered_via: "open-data-portal"
+  added_by: "col-science-health"
+  added_date: "2026-12-28"

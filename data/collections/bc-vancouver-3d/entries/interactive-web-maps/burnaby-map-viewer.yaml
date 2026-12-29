@@ -1,0 +1,33 @@
+id: burnaby-map-viewer
+name: BurnabyMap Interactive GIS Viewer
+category: interactive-web-maps
+city: Burnaby
+entry_type:
+  - web-app
+  - civic-tool
+url: https://gis.burnaby.ca/burnabymap/
+summary: Official City of Burnaby interactive ArcGIS web mapping application providing public access to property parcels, zoning boundaries, municipal infrastructure, and historical aerial imagery.
+creators:
+  - City of Burnaby
+coverage:
+  scope: metro-vancouver
+  area_notes: City of Burnaby municipal area.
+access: free-open
+status: active
+tech_stack:
+  - ArcGIS Web App
+tags:
+  - burnaby
+  - gis
+  - web-map
+  - zoning
+  - aerial-imagery
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+  notes: HTTP 200 verified at gis.burnaby.ca/burnabymap/ (ArcGIS Web Application).
+provenance:
+  discovered_via: open-data-portal
+  added_by: enrich-west-prairies
+  added_date: '2026-12-28'

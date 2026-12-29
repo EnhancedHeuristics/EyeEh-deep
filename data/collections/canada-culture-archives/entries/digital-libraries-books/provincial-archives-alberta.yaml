@@ -1,0 +1,32 @@
+id: provincial-archives-alberta
+name: Provincial Archives of Alberta
+category: digital-libraries-books
+jurisdiction: AB
+city: Edmonton
+entry_type:
+  - archive
+  - museum-archive
+  - platform
+url: https://www.provincialarchives.alberta.ca/
+summary: 'Provincial repository preserving Alberta''s government records, private papers, photographs, maps, film, and sound recordings for public research and cultural memory.'
+creators:
+  - Government of Alberta
+coverage:
+  scope: provincial-regional
+access: free-open
+status: active
+tags:
+  - archives
+  - alberta
+  - edmonton
+  - history
+  - government-records
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+  notes: Verified HTTP 200 via direct GET check; title Provincial Archives of Alberta.
+provenance:
+  discovered_via: web-search
+  added_by: col-culture-libraries
+  added_date: '2026-12-28'

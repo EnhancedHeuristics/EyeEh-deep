@@ -1,0 +1,36 @@
+id: sault-ste-marie-arcgis
+name: 'Sault Ste. Marie GIS & ArcGIS Portal'
+category: provincial-regional-gis
+city: Sault Ste. Marie
+entry_type:
+  - web-app
+  - platform
+url: https://saultstemarie.maps.arcgis.com/home/index.html
+related_urls:
+  - label: Sault Ste. Marie Region Conservation Authority
+    url: https://ssmrca.ca/
+summary: 'Municipal ArcGIS Online portal for the City of Sault Ste. Marie hosting interactive civic infrastructure, zoning, parcel, and environmental mapping layers in Algoma.'
+creators:
+  - City of Sault Ste. Marie
+coverage:
+  scope: ontario-provincial
+access: free-open
+status: active
+formats:
+  - Esri REST
+  - Web Map
+tags:
+  - sault-ste-marie
+  - algoma
+  - northern-ontario
+  - arcgis
+  - gis
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+  notes: Verified HTTP 200 on saultstemarie.maps.arcgis.com/home/index.html and ssmrca.ca.
+provenance:
+  discovered_via: open-data-portal
+  added_by: enrich-central-on-qc
+  added_date: '2026-12-28'

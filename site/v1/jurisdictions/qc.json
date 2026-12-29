@@ -9,12 +9,12 @@
     "col": 6
   },
   "counts": {
-    "collections": 4,
-    "entries": 53,
-    "free_open": 51,
-    "open_source": 7,
-    "high_confidence": 52,
-    "active_dimensions": 8
+    "collections": 9,
+    "entries": 88,
+    "free_open": 86,
+    "open_source": 9,
+    "high_confidence": 84,
+    "active_dimensions": 11
   },
   "collections": [
     {
@@ -22,19 +22,22 @@
       "name": "Québec & Montréal 3D Index",
       "name_fr": "Index 3D du Québec et de Montréal",
       "city": "Montréal",
-      "entry_count": 41,
+      "entry_count": 59,
       "api_url": "https://deep.eyeeh.ca/v1/collections/quebec-montreal-3d.json"
     }
   ],
   "active_dimensions": [
     "3d-spatial",
+    "arts-culture-media",
     "civic-transit",
     "culture-community",
     "digital-infra-energy",
     "environment-climate",
     "geospatial-maps",
     "heritage-archives",
-    "legal-registries-funding"
+    "indigenous-language-civic",
+    "legal-registries-funding",
+    "science-health-education"
   ],
   "entries": [
     {
@@ -92,6 +95,53 @@
       "dimension": "environment-climate"
     },
     {
+      "id": "archipel-uqam",
+      "name": "Archipel (UQAM)",
+      "category": "institutional-repositories",
+      "jurisdiction": "QC",
+      "city": "Montréal",
+      "entry_type": [
+        "archive",
+        "platform",
+        "research-paper"
+      ],
+      "url": "https://archipel.uqam.ca/",
+      "summary": "Université du Québec à Montréal open-access institutional repository disseminating French-language theses, dissertations, research reports, and scholarly publications.",
+      "creators": [
+        "Service des bibliothèques de l'UQAM"
+      ],
+      "coverage": {
+        "scope": "university-repository"
+      },
+      "access": "free-open",
+      "status": "active",
+      "tech_stack": [
+        "EPrints"
+      ],
+      "tags": [
+        "repository",
+        "open-access",
+        "uqam",
+        "quebec",
+        "french"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "Verified HTTP 200 via direct urllib GET check."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "col-education-oer",
+        "added_date": "2026-12-28"
+      },
+      "collection": "canada-open-education",
+      "collection_name": "Canada Open Education, Publishing & Repositories",
+      "category_name": "Canadian University Institutional Repositories",
+      "dimension": "science-health-education"
+    },
+    {
       "id": "artm-pole-donnees-mobilite",
       "name": "ARTM — Pôle de données en mobilité (GTFS & GTFS-RT)",
       "category": "underground-indoor-transit",
@@ -145,6 +195,49 @@
       "city": "Montréal",
       "category_name": "Underground RÉSO, Transit & Indoor 3D",
       "dimension": "civic-transit"
+    },
+    {
+      "id": "atlas-eau-melccfp-qc",
+      "name": "Atlas de l'eau — MELCCFP Québec",
+      "category": "simulations",
+      "city": "Québec",
+      "entry_type": [
+        "web-app",
+        "scientific-portal"
+      ],
+      "url": "https://www.environnement.gouv.qc.ca/eau/atlas/",
+      "summary": "Interactive provincial hydrology and water-resource atlas published by Québec’s environment ministry visualizing watersheds, flood zones, monitoring stations, and aquatic indicators.",
+      "creators": [
+        "Ministère de l’Environnement, de la Lutte contre les changements climatiques, de la Faune et des Parcs"
+      ],
+      "coverage": {
+        "scope": "quebec-provincial"
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "water",
+        "hydrology",
+        "flood-zones",
+        "quebec",
+        "atlas"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "Verified HTTP 200 on environnement.gouv.qc.ca/eau/atlas/."
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "enrich-central-on-qc",
+        "added_date": "2026-12-28"
+      },
+      "collection": "quebec-montreal-3d",
+      "collection_name": "Québec & Montréal 3D Index",
+      "jurisdiction": "QC",
+      "category_name": "Climate, Flood & Analytical Simulations",
+      "dimension": "environment-climate"
     },
     {
       "id": "banq-numerique-archives",
@@ -281,6 +374,112 @@
       "dimension": "legal-registries-funding"
     },
     {
+      "id": "ville-de-repentigny-carte",
+      "name": "Carte interactive — Ville de Repentigny",
+      "category": "interactive-web-maps",
+      "city": "Repentigny",
+      "entry_type": [
+        "web-app",
+        "platform"
+      ],
+      "url": "https://repentigny.ca/carte-interactive",
+      "related_urls": [
+        {
+          "label": "Repentigny ArcGIS Online Portal",
+          "url": "https://repentigny.maps.arcgis.com/home/index.html"
+        }
+      ],
+      "summary": "Interactive citizen map published by the City of Repentigny covering cycling infrastructure, parks, municipal facilities, libraries, and territory divisions.",
+      "creators": [
+        "Ville de Repentigny"
+      ],
+      "coverage": {
+        "scope": "greater-montreal"
+      },
+      "access": "free-open",
+      "status": "active",
+      "formats": [
+        "Esri REST",
+        "Web Map"
+      ],
+      "tags": [
+        "repentigny",
+        "lanaudiere",
+        "interactive-map",
+        "arcgis",
+        "municipal"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "Verified HTTP 200 on repentigny.ca/carte-interactive and repentigny.maps.arcgis.com."
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "enrich-central-on-qc",
+        "added_date": "2026-12-28"
+      },
+      "collection": "quebec-montreal-3d",
+      "collection_name": "Québec & Montréal 3D Index",
+      "jurisdiction": "QC",
+      "category_name": "Interactive 3D Web Maps & Viewers",
+      "dimension": "3d-spatial"
+    },
+    {
+      "id": "ville-de-terrebonne-cartes",
+      "name": "Cartes interactives — Ville de Terrebonne",
+      "category": "interactive-web-maps",
+      "city": "Terrebonne",
+      "entry_type": [
+        "web-app",
+        "platform"
+      ],
+      "url": "https://www.terrebonne.ca/cartes-interactives/",
+      "related_urls": [
+        {
+          "label": "Terrebonne ArcGIS Online Portal",
+          "url": "https://terrebonne.maps.arcgis.com/home/index.html"
+        }
+      ],
+      "summary": "Official interactive mapping hub for the City of Terrebonne providing web maps for urban planning, municipal services, ongoing construction, and Lanaudière territory layers.",
+      "creators": [
+        "Ville de Terrebonne"
+      ],
+      "coverage": {
+        "scope": "greater-montreal"
+      },
+      "access": "free-open",
+      "status": "active",
+      "formats": [
+        "Esri REST",
+        "Web Map"
+      ],
+      "tags": [
+        "terrebonne",
+        "lanaudiere",
+        "interactive-map",
+        "arcgis",
+        "gis"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "Verified HTTP 200 on terrebonne.ca/cartes-interactives/ and terrebonne.maps.arcgis.com."
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "enrich-central-on-qc",
+        "added_date": "2026-12-28"
+      },
+      "collection": "quebec-montreal-3d",
+      "collection_name": "Québec & Montréal 3D Index",
+      "jurisdiction": "QC",
+      "category_name": "Interactive 3D Web Maps & Viewers",
+      "dimension": "3d-spatial"
+    },
+    {
       "id": "funding-fed-cedq",
       "name": "CED-Q / DEC (Québec RDA)",
       "category": "federal-grants-tax-credits",
@@ -322,6 +521,50 @@
       "dimension": "legal-registries-funding"
     },
     {
+      "id": "cinematheque-quebecoise",
+      "name": "Cinémathèque québécoise",
+      "category": "media-broadcast-archives",
+      "jurisdiction": "QC",
+      "city": "Montréal",
+      "entry_type": [
+        "museum-archive",
+        "archive",
+        "audio-media"
+      ],
+      "url": "https://www.cinematheque.qc.ca/en/",
+      "summary": "Montréal-based moving-image archive and museum dedicated to preserving, documenting, and showcasing Quebec, Canadian, and international cinema, animation, and audiovisual heritage.",
+      "creators": [
+        "Cinémathèque québécoise"
+      ],
+      "coverage": {
+        "scope": "provincial-regional"
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "cinema",
+        "film-archive",
+        "animation",
+        "montreal",
+        "quebec"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "Verified HTTP 200 via curl check (urllib received WAF 403)."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "col-culture-libraries",
+        "added_date": "2026-12-28"
+      },
+      "collection": "canada-culture-archives",
+      "collection_name": "Canadian Culture, Museums, Libraries & Open Media",
+      "category_name": "Broadcast, Film, Audio & Open Media Archives",
+      "dimension": "arts-culture-media"
+    },
+    {
       "id": "cities-skylines-montreal-vanilla",
       "name": "Cities: Skylines — Montreal (Steam Workshop Map)",
       "category": "games-virtual-worlds",
@@ -361,6 +604,142 @@
       "city": "Montréal",
       "category_name": "Games, City Builders & Virtual Worlds",
       "dimension": "culture-community"
+    },
+    {
+      "id": "musee-civilisation-collections",
+      "name": "Collections en ligne — Musée de la civilisation",
+      "category": "historical-temporal",
+      "city": "Québec",
+      "entry_type": [
+        "museum-archive",
+        "platform"
+      ],
+      "url": "https://collections.mcq.org/",
+      "related_urls": [
+        {
+          "label": "Musée de la civilisation",
+          "url": "https://mcq.org/"
+        }
+      ],
+      "summary": "Online collections portal of the Musée de la civilisation in Québec City offering searchable access to historical artifacts, archival documents, and cultural heritage records.",
+      "creators": [
+        "Musée de la civilisation"
+      ],
+      "coverage": {
+        "scope": "quebec-city"
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "museum",
+        "quebec-city",
+        "heritage",
+        "collections",
+        "archives"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "Verified HTTP 200 on collections.mcq.org and mcq.org."
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "enrich-central-on-qc",
+        "added_date": "2026-12-28"
+      },
+      "collection": "quebec-montreal-3d",
+      "collection_name": "Québec & Montréal 3D Index",
+      "jurisdiction": "QC",
+      "category_name": "Historical Reconstructions & Open Archives",
+      "dimension": "heritage-archives"
+    },
+    {
+      "id": "concordia-university-press",
+      "name": "Concordia University Press",
+      "category": "open-publishing-journals",
+      "jurisdiction": "QC",
+      "city": "Montréal",
+      "entry_type": [
+        "platform",
+        "document"
+      ],
+      "url": "https://www.concordia.ca/press.html",
+      "summary": "Non-profit scholarly publisher at Concordia University producing open-access digital monographs and peer-reviewed academic books in the humanities, arts, and social sciences.",
+      "creators": [
+        "Concordia University"
+      ],
+      "coverage": {
+        "scope": "open-publishing"
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "university-press",
+        "open-access",
+        "quebec",
+        "concordia",
+        "montreal"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "Verified HTTP 200 via direct urllib GET check."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "col-education-oer",
+        "added_date": "2026-12-28"
+      },
+      "collection": "canada-open-education",
+      "collection_name": "Canada Open Education, Publishing & Repositories",
+      "category_name": "Open Scholarly Publishing, Journals & Consortia",
+      "dimension": "science-health-education"
+    },
+    {
+      "id": "corpusul-ulaval",
+      "name": "CorpusUL (Université Laval)",
+      "category": "institutional-repositories",
+      "jurisdiction": "QC",
+      "city": "Québec",
+      "entry_type": [
+        "archive",
+        "platform",
+        "research-paper"
+      ],
+      "url": "https://corpus.ulaval.ca/",
+      "summary": "Université Laval open-access institutional repository preserving theses, dissertations, scholarly articles, and research documents in French and English.",
+      "creators": [
+        "Bibliothèque de l'Université Laval"
+      ],
+      "coverage": {
+        "scope": "university-repository"
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "repository",
+        "open-access",
+        "ulaval",
+        "quebec",
+        "french"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "search-snippet",
+        "confidence": "medium",
+        "notes": "Automated urllib GET returned a WAF Request Rejected page; curl.exe -I returned HTTP 200. Confirmed active via search."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "col-education-oer",
+        "added_date": "2026-12-28"
+      },
+      "collection": "canada-open-education",
+      "collection_name": "Canada Open Education, Publishing & Repositories",
+      "category_name": "Canadian University Institutional Repositories",
+      "dimension": "science-health-education"
     },
     {
       "id": "crdig-ulaval",
@@ -653,6 +1032,193 @@
       "dimension": "legal-registries-funding"
     },
     {
+      "id": "east-cree",
+      "name": "East Cree Language Resources",
+      "category": "language-portals",
+      "jurisdiction": "QC",
+      "entry_type": [
+        "platform",
+        "language-resource",
+        "archive"
+      ],
+      "url": "https://eastcree.org/cree/en/",
+      "summary": "Collaborative East Cree language portal presenting learning lessons, grammar guides, stories, spelling references, and dictionary links for Southern and Northern East Cree dialects in Eeyou Istchee.",
+      "creators": [
+        "Cree School Board",
+        "Carleton University"
+      ],
+      "coverage": {
+        "scope": "provincial-territorial",
+        "area_notes": "Eeyou Istchee / James Bay region of northern Québec."
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "east-cree",
+        "iyiyuw-ayimuwin",
+        "quebec",
+        "syllabics",
+        "language-learning"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "HTTP 200 verified via urllib GET (redirect from eastcree.org to /cree/en/)."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "col-indigenous-languages",
+        "added_date": "2026-12-28"
+      },
+      "collection": "canada-indigenous-languages",
+      "collection_name": "Indigenous Knowledge, Languages, Treaties & Archives",
+      "city": "",
+      "category_name": "Community Language Revitalization Portals",
+      "dimension": "indigenous-language-civic"
+    },
+    {
+      "id": "escholarship-mcgill",
+      "name": "eScholarship@McGill (McGill University)",
+      "category": "institutional-repositories",
+      "jurisdiction": "QC",
+      "city": "Montréal",
+      "entry_type": [
+        "archive",
+        "platform",
+        "research-paper"
+      ],
+      "url": "https://mcgill.scholaris.ca/",
+      "summary": "McGill University open-access institutional repository hosted on Scholaris collecting graduate theses, dissertations, faculty articles, and research materials.",
+      "creators": [
+        "McGill Library"
+      ],
+      "coverage": {
+        "scope": "university-repository"
+      },
+      "access": "free-open",
+      "status": "active",
+      "tech_stack": [
+        "DSpace",
+        "Scholaris"
+      ],
+      "tags": [
+        "repository",
+        "open-access",
+        "mcgill",
+        "quebec",
+        "theses"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "Verified HTTP 200 via direct urllib GET check; legacy escholarship.mcgill.ca redirects here."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "col-education-oer",
+        "added_date": "2026-12-28"
+      },
+      "collection": "canada-open-education",
+      "collection_name": "Canada Open Education, Publishing & Repositories",
+      "category_name": "Canadian University Institutional Repositories",
+      "dimension": "science-health-education"
+    },
+    {
+      "id": "exo-trains-gtfs-quebec",
+      "name": "Exo Commuter Rail GTFS Open Data",
+      "category": "public-transit-gtfs",
+      "jurisdiction": "QC",
+      "entry_type": [
+        "dataset"
+      ],
+      "url": "https://www.donneesquebec.ca/recherche/dataset/exo-trains-gtfs",
+      "summary": "Official Données Québec dataset publishing scheduled timetables, stops, routes, and shapes in GTFS format for Exo commuter rail lines serving the greater Montréal metropolitan region.",
+      "creators": [
+        "Exo"
+      ],
+      "coverage": {
+        "scope": "regional-corridor",
+        "area_notes": "Greater Montréal, Québec"
+      },
+      "access": "free-open",
+      "status": "active",
+      "license": "CC-BY-4.0",
+      "formats": [
+        "GTFS",
+        "ZIP"
+      ],
+      "tags": [
+        "exo",
+        "gtfs",
+        "commuter-rail",
+        "quebec"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "Verified via Données Québec CKAN API (CC-BY 4.0)."
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "col-transit",
+        "added_date": "2026-12-28"
+      },
+      "collection": "canada-transit-mobility",
+      "collection_name": "Canadian Transit, Aviation, Marine, Rail & 511 Mobility",
+      "city": "",
+      "category_name": "Public Transit, Rail & GTFS Feeds",
+      "dimension": "civic-transit"
+    },
+    {
+      "id": "fabriquerel-quebec",
+      "name": "fabriqueREL",
+      "category": "oer-open-textbooks",
+      "jurisdiction": "QC",
+      "entry_type": [
+        "open-textbook",
+        "platform"
+      ],
+      "url": "https://fabriquerel.org/",
+      "summary": "Quebec inter-university initiative developing, supporting, and disseminating French-language open educational resources (ressources éducatives libres) for higher education.",
+      "creators": [
+        "Université Laval",
+        "Université de Montréal",
+        "Université de Sherbrooke",
+        "UQAM"
+      ],
+      "coverage": {
+        "scope": "provincial-oer"
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "oer",
+        "rel",
+        "quebec",
+        "french",
+        "higher-education"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "Verified HTTP 200 via direct urllib GET check."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "col-education-oer",
+        "added_date": "2026-12-28"
+      },
+      "collection": "canada-open-education",
+      "collection_name": "Canada Open Education, Publishing & Repositories",
+      "city": "",
+      "category_name": "Open Educational Resources & Open Textbooks",
+      "dimension": "science-health-education"
+    },
+    {
       "id": "funding-qc-frq",
       "name": "Fonds de recherche du Québec (FRQ)",
       "category": "provincial-territorial-funding",
@@ -793,6 +1359,102 @@
       "dimension": "civic-transit"
     },
     {
+      "id": "geohub-ville-de-longueuil",
+      "name": "GeoHub — Ville de Longueuil",
+      "category": "official-open-data",
+      "city": "Longueuil",
+      "entry_type": [
+        "open-data-portal",
+        "web-app"
+      ],
+      "url": "https://geohub.longueuil.quebec/",
+      "summary": "Official ArcGIS Hub geospatial portal for the City of Longueuil centralizing South Shore open datasets, zoning grids, cycling networks, property assessment layers, and interactive maps.",
+      "creators": [
+        "Ville de Longueuil"
+      ],
+      "coverage": {
+        "scope": "greater-montreal"
+      },
+      "access": "free-open",
+      "status": "active",
+      "formats": [
+        "GeoJSON",
+        "Shapefile",
+        "CSV",
+        "Esri REST"
+      ],
+      "tags": [
+        "longueuil",
+        "monteregie",
+        "geohub",
+        "arcgis",
+        "open-data"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "Verified HTTP 200 on geohub.longueuil.quebec."
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "enrich-central-on-qc",
+        "added_date": "2026-12-28"
+      },
+      "collection": "quebec-montreal-3d",
+      "collection_name": "Québec & Montréal 3D Index",
+      "jurisdiction": "QC",
+      "category_name": "Official & Open Geospatial Data",
+      "dimension": "geospatial-maps"
+    },
+    {
+      "id": "montreal-grands-parcs-donnees",
+      "name": "Grands parcs et espaces publics — Ville de Montréal",
+      "category": "official-open-data",
+      "city": "Montréal",
+      "entry_type": [
+        "dataset",
+        "open-data-portal"
+      ],
+      "url": "https://donnees.montreal.ca/dataset/grands-parcs-parcs-d-arrondissements-et-espaces-publics",
+      "summary": "Official City of Montréal open dataset mapping large urban parks, borough parks, and public green spaces across the Island of Montréal in downloadable geospatial formats.",
+      "creators": [
+        "Ville de Montréal"
+      ],
+      "coverage": {
+        "scope": "montreal-island"
+      },
+      "access": "free-open",
+      "status": "active",
+      "formats": [
+        "GeoJSON",
+        "Shapefile"
+      ],
+      "tags": [
+        "montreal",
+        "parks",
+        "green-space",
+        "open-data",
+        "geospatial"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "Verified HTTP 200 on donnees.montreal.ca dataset page."
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "enrich-central-on-qc",
+        "added_date": "2026-12-28"
+      },
+      "collection": "quebec-montreal-3d",
+      "collection_name": "Québec & Montréal 3D Index",
+      "jurisdiction": "QC",
+      "category_name": "Official & Open Geospatial Data",
+      "dimension": "geospatial-maps"
+    },
+    {
       "id": "atlas-res-hydro-quebec",
       "name": "Hydro-Québec Electricity & Large Loads",
       "category": "power-grids-satellites-policy",
@@ -835,6 +1497,64 @@
       "city": "",
       "category_name": "Power Grids, Satellites & Spectrum Policy",
       "dimension": "digital-infra-energy"
+    },
+    {
+      "id": "igo2-infra-geo-ouverte",
+      "name": "IGO2 — Infrastructure Géomatique Ouverte",
+      "category": "interactive-web-maps",
+      "city": "Québec",
+      "entry_type": [
+        "source-code",
+        "tool-library"
+      ],
+      "url": "https://github.com/infra-geo-ouverte/igo2",
+      "demo_url": "https://infra-geo-ouverte.github.io/igo2-lib/",
+      "related_urls": [
+        {
+          "label": "igo2-lib TypeScript Library",
+          "url": "https://github.com/infra-geo-ouverte/igo2-lib"
+        }
+      ],
+      "summary": "Open-source web GIS framework developed by Québec public-sector partners using Angular, TypeScript, and OpenLayers to power interactive provincial and municipal map viewers.",
+      "creators": [
+        "Infrastructure Géomatique Ouverte"
+      ],
+      "last_updated": "2026-12-22",
+      "coverage": {
+        "scope": "quebec-provincial"
+      },
+      "access": "free-open",
+      "status": "active",
+      "open_source": true,
+      "tech_stack": [
+        "TypeScript",
+        "Angular",
+        "OpenLayers"
+      ],
+      "key_metrics": "69 GitHub stars (igo2); 43 stars (igo2-lib, MIT)",
+      "tags": [
+        "igo2",
+        "quebec",
+        "openlayers",
+        "web-gis",
+        "open-source"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "github-api",
+        "confidence": "high",
+        "notes": "Verified via GitHub API (igo2: 69 stars, pushed 2026-12-22; igo2-lib: 43 stars, MIT)."
+      },
+      "provenance": {
+        "discovered_via": "github",
+        "added_by": "enrich-central-on-qc",
+        "added_date": "2026-12-28"
+      },
+      "collection": "quebec-montreal-3d",
+      "collection_name": "Québec & Montréal 3D Index",
+      "jurisdiction": "QC",
+      "category_name": "Interactive 3D Web Maps & Viewers",
+      "dimension": "3d-spatial"
     },
     {
       "id": "inspq-ilots-de-chaleur-urbains",
@@ -889,6 +1609,53 @@
       "dimension": "environment-climate"
     },
     {
+      "id": "inspq-quebec-public-health",
+      "name": "Institut national de santé publique du Québec (INSPQ)",
+      "category": "health-biomedical-data",
+      "jurisdiction": "QC",
+      "entry_type": [
+        "scientific-portal",
+        "dataset",
+        "platform"
+      ],
+      "url": "https://www.inspq.qc.ca/",
+      "summary": "Québec's public health expertise and reference centre producing epidemiological surveillance, environmental health analyses, infectious-disease monitoring, and public research reports.",
+      "creators": [
+        "Institut national de santé publique du Québec"
+      ],
+      "coverage": {
+        "scope": "provincial-territorial"
+      },
+      "access": "free-open",
+      "status": "active",
+      "formats": [
+        "HTML",
+        "PDF"
+      ],
+      "tags": [
+        "quebec",
+        "inspq",
+        "public-health",
+        "epidemiology"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "search-snippet",
+        "confidence": "medium",
+        "notes": "HTTP 403 bot/WAF protection observed on automated urllib and curl checks; official domain verified via web search."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "col-science-health",
+        "added_date": "2026-12-28"
+      },
+      "collection": "canada-open-science-health",
+      "collection_name": "Canadian Open Science, Health, Marine & Agricultural Data",
+      "city": "",
+      "category_name": "Health, Epidemiology & Biomedical Open Data",
+      "dimension": "science-health-education"
+    },
+    {
       "id": "funding-qc-iq",
       "name": "Investissement Québec (ESSOR & Impulsion PME)",
       "category": "provincial-territorial-funding",
@@ -928,6 +1695,160 @@
       "city": "",
       "category_name": "Provincial & Territorial Programs & Credits",
       "dimension": "legal-registries-funding"
+    },
+    {
+      "id": "john-bland-canadian-architecture-collection",
+      "name": "John Bland Canadian Architecture Collection (McGill)",
+      "category": "digital-libraries-books",
+      "jurisdiction": "QC",
+      "city": "Montréal",
+      "entry_type": [
+        "archive",
+        "museum-archive",
+        "platform"
+      ],
+      "url": "https://archivalcollections.library.mcgill.ca/index.php/canadian-architecture-collection",
+      "summary": "Digitized archival catalogue of architectural drawings, photographs, plans, and project records documenting Canadian and Montréal built heritage, maintained by McGill University Library.",
+      "creators": [
+        "McGill University Library"
+      ],
+      "coverage": {
+        "scope": "pan-canadian"
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "architecture",
+        "mcgill",
+        "montreal",
+        "archives",
+        "heritage"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "Verified HTTP 200 via direct GET check (redirect from cac.mcgill.ca/home/cover.htm)."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "col-culture-libraries",
+        "added_date": "2026-12-28"
+      },
+      "collection": "canada-culture-archives",
+      "collection_name": "Canadian Culture, Museums, Libraries & Open Media",
+      "category_name": "Digital Libraries, Open Books & Archival Repositories",
+      "dimension": "arts-culture-media"
+    },
+    {
+      "id": "korlcc-kahnawake",
+      "name": "KORLCC Kanien'kehá:ka Language & Cultural Center",
+      "category": "language-portals",
+      "jurisdiction": "QC",
+      "entry_type": [
+        "platform",
+        "language-resource",
+        "museum-archive"
+      ],
+      "url": "https://www.korkahnawake.org/",
+      "related_urls": [
+        {
+          "label": "Kanien'kéha Resource Hub",
+          "url": "https://www.kanienkeha.org/"
+        }
+      ],
+      "summary": "Kanien'kehá:ka Onkwawén:na Raotitióhkwa Language and Cultural Center in Kahnawà:ke providing community language programs, Kanien'kéha reference materials, and cultural programming.",
+      "creators": [
+        "KORLCC"
+      ],
+      "coverage": {
+        "scope": "provincial-territorial",
+        "area_notes": "Kahnawà:ke Mohawk Territory, Québec."
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "mohawk",
+        "kanienkeha",
+        "kahnawake",
+        "quebec",
+        "cultural-centre"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "HTTP 200 verified via urllib GET (both korkahnawake.org and kanienkeha.org confirmed live)."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "col-indigenous-languages",
+        "added_date": "2026-12-28"
+      },
+      "collection": "canada-indigenous-languages",
+      "collection_name": "Indigenous Knowledge, Languages, Treaties & Archives",
+      "city": "",
+      "category_name": "Community Language Revitalization Portals",
+      "dimension": "indigenous-language-civic"
+    },
+    {
+      "id": "rlidar-lidr-ulaval",
+      "name": "lidR — Airborne LiDAR Analysis Package (ULaval)",
+      "category": "lidar-photogrammetry",
+      "city": "Québec",
+      "entry_type": [
+        "source-code",
+        "tool-library"
+      ],
+      "url": "https://github.com/r-lidar/lidR",
+      "related_urls": [
+        {
+          "label": "The lidR Package Book",
+          "url": "https://r-lidar.github.io/lidRbook/"
+        }
+      ],
+      "summary": "Open-source R package originating from forestry geomatics research at Université Laval for reading, classifying, normalizing, and visualizing airborne LiDAR point clouds.",
+      "creators": [
+        "r-lidar",
+        "Université Laval"
+      ],
+      "last_updated": "2026-11-18",
+      "coverage": {
+        "scope": "quebec-provincial"
+      },
+      "access": "free-open",
+      "status": "active",
+      "license": "GPL-3.0",
+      "open_source": true,
+      "tech_stack": [
+        "R",
+        "C++",
+        "LAS/LAZ"
+      ],
+      "key_metrics": "725 GitHub stars",
+      "tags": [
+        "lidar",
+        "r-package",
+        "ulaval",
+        "forestry",
+        "point-cloud"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "github-api",
+        "confidence": "high",
+        "notes": "Verified via GitHub API (725 stars, GPL-3.0, pushed 2026-11-18) and HTTP 200 on lidRbook."
+      },
+      "provenance": {
+        "discovered_via": "github",
+        "added_by": "enrich-central-on-qc",
+        "added_date": "2026-12-28"
+      },
+      "collection": "quebec-montreal-3d",
+      "collection_name": "Québec & Montréal 3D Index",
+      "jurisdiction": "QC",
+      "category_name": "LiDAR, Point Clouds & Canopy Modeling",
+      "dimension": "geospatial-maps"
     },
     {
       "id": "luxterra-quebec-solar-lidar",
@@ -1119,6 +2040,49 @@
       "city": "Montréal",
       "category_name": "Climate, Flood & Analytical Simulations",
       "dimension": "environment-climate"
+    },
+    {
+      "id": "mmfa-collections-online",
+      "name": "Montreal Museum of Fine Arts — Collections Online",
+      "category": "provincial-civic-museums",
+      "jurisdiction": "QC",
+      "city": "Montréal",
+      "entry_type": [
+        "museum-archive",
+        "platform"
+      ],
+      "url": "https://www.mbam.qc.ca/en/collections/",
+      "summary": "Online collections portal of the Montreal Museum of Fine Arts (MBAM) covering Quebec and Canadian art, Inuit art, international fine art, decorative arts, and contemporary works.",
+      "creators": [
+        "Montreal Museum of Fine Arts"
+      ],
+      "coverage": {
+        "scope": "provincial-regional"
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "mmfa",
+        "mbam",
+        "art",
+        "montreal",
+        "quebec"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "Verified HTTP 200 via direct GET check; title The Collections online | Montreal Museum of Fine Arts."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "col-culture-libraries",
+        "added_date": "2026-12-28"
+      },
+      "collection": "canada-culture-archives",
+      "collection_name": "Canadian Culture, Museums, Libraries & Open Media",
+      "category_name": "Provincial, Regional & Civic Museums",
+      "dimension": "arts-culture-media"
     },
     {
       "id": "montreal3d-org",
@@ -1437,6 +2401,97 @@
       "dimension": "culture-community"
     },
     {
+      "id": "mnbaq-collections",
+      "name": "Musée national des beaux-arts du Québec — Collections",
+      "category": "provincial-civic-museums",
+      "jurisdiction": "QC",
+      "city": "Québec City",
+      "entry_type": [
+        "museum-archive",
+        "platform"
+      ],
+      "url": "https://www.mnbaq.org/en/collections",
+      "summary": "Digital collections portal of Quebec's national fine arts museum highlighting historical, modern, contemporary, Inuit, and decorative artworks from Quebec artists.",
+      "creators": [
+        "Musée national des beaux-arts du Québec"
+      ],
+      "coverage": {
+        "scope": "provincial-regional"
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "mnbaq",
+        "art",
+        "quebec-city",
+        "quebec",
+        "museum"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "Verified HTTP 200 via direct GET check; title Our Collections | Musée national des beaux-arts du Québec - MNBAQ."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "col-culture-libraries",
+        "added_date": "2026-12-28"
+      },
+      "collection": "canada-culture-archives",
+      "collection_name": "Canadian Culture, Museums, Libraries & Open Media",
+      "category_name": "Provincial, Regional & Civic Museums",
+      "dimension": "arts-culture-media"
+    },
+    {
+      "id": "supersplat-olympic-stadium-mtl",
+      "name": "Olympic Stadium Montréal — 3D Gaussian Splat",
+      "category": "lidar-photogrammetry",
+      "city": "Montréal",
+      "entry_type": [
+        "point-cloud",
+        "web-app"
+      ],
+      "url": "https://superspl.at/scene/27d35f1d",
+      "summary": "Publicly viewable 3D Gaussian Splatting capture of Montréal’s Olympic Stadium hosted on PlayCanvas SuperSplat for interactive browser exploration.",
+      "creators": [
+        "SuperSplat Community"
+      ],
+      "coverage": {
+        "scope": "montreal-island"
+      },
+      "access": "free-open",
+      "status": "active",
+      "tech_stack": [
+        "SuperSplat",
+        "PlayCanvas",
+        "3D Gaussian Splatting"
+      ],
+      "tags": [
+        "montreal",
+        "gaussian-splatting",
+        "olympic-stadium",
+        "3dgs",
+        "landmark"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "Verified HTTP 200 on superspl.at/scene/27d35f1d (title: Olympic Stadium - Montreal - SuperSplat)."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "enrich-central-on-qc",
+        "added_date": "2026-12-28"
+      },
+      "collection": "quebec-montreal-3d",
+      "collection_name": "Québec & Montréal 3D Index",
+      "jurisdiction": "QC",
+      "category_name": "LiDAR, Point Clouds & Canopy Modeling",
+      "dimension": "geospatial-maps"
+    },
+    {
       "id": "ouranos-portraits-climatiques",
       "name": "Ouranos — Portraits climatiques",
       "category": "simulations",
@@ -1484,6 +2539,54 @@
       "city": "Montréal",
       "category_name": "Climate, Flood & Analytical Simulations",
       "dimension": "environment-climate"
+    },
+    {
+      "id": "papyrus-udem",
+      "name": "Papyrus (Université de Montréal)",
+      "category": "institutional-repositories",
+      "jurisdiction": "QC",
+      "city": "Montréal",
+      "entry_type": [
+        "archive",
+        "platform",
+        "research-paper"
+      ],
+      "url": "https://umontreal.scholaris.ca/",
+      "summary": "Open-access institutional repository of Université de Montréal on Scholaris archiving French and English theses, dissertations, articles, and research reports.",
+      "creators": [
+        "Bibliothèques de l'Université de Montréal"
+      ],
+      "coverage": {
+        "scope": "university-repository"
+      },
+      "access": "free-open",
+      "status": "active",
+      "tech_stack": [
+        "DSpace",
+        "Scholaris"
+      ],
+      "tags": [
+        "repository",
+        "open-access",
+        "udem",
+        "quebec",
+        "theses"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "Verified HTTP 200 via direct urllib GET check; legacy papyrus.bib.umontreal.ca redirects here."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "col-education-oer",
+        "added_date": "2026-12-28"
+      },
+      "collection": "canada-open-education",
+      "collection_name": "Canada Open Education, Publishing & Repositories",
+      "category_name": "Canadian University Institutional Repositories",
+      "dimension": "science-health-education"
     },
     {
       "id": "pointe-a-calliere-museum",
@@ -1720,6 +2823,68 @@
       "dimension": "3d-spatial"
     },
     {
+      "id": "quebec-511",
+      "name": "Québec 511 & MTMD Road Condition Open Data",
+      "category": "road-511-active-mobility",
+      "jurisdiction": "QC",
+      "entry_type": [
+        "platform",
+        "web-app",
+        "dataset"
+      ],
+      "url": "https://www.quebec511.info/en/default.aspx",
+      "related_urls": [
+        {
+          "label": "Données Québec Chantiers Routiers",
+          "url": "https://www.donneesquebec.ca/recherche/dataset/chantiers-routiers"
+        },
+        {
+          "label": "Données Québec Winter Road Conditions",
+          "url": "https://www.donneesquebec.ca/recherche/dataset/condition-routiere-hivernale-du-reseau-routier-mtq"
+        }
+      ],
+      "summary": "Official Québec traveler information portal for highway conditions, closures, and construction, complemented by MTMD open datasets for construction sites and winter road conditions on Données Québec.",
+      "creators": [
+        "Ministère des Transports et de la Mobilité durable"
+      ],
+      "coverage": {
+        "scope": "provincial-territorial",
+        "area_notes": "Québec highway network"
+      },
+      "access": "free-open",
+      "status": "active",
+      "license": "CC-BY-4.0 (related Données Québec datasets)",
+      "formats": [
+        "Interactive Map",
+        "CSV",
+        "GeoJSON",
+        "WMS/WFS"
+      ],
+      "tags": [
+        "511",
+        "quebec",
+        "highways",
+        "open-data",
+        "traffic"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "search-snippet",
+        "confidence": "medium",
+        "notes": "quebec511.info returned WAF HTTP 403 to automated probes; both Données Québec open datasets verified HTTP 200 / CKAN API."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "col-transit",
+        "added_date": "2026-12-28"
+      },
+      "collection": "canada-transit-mobility",
+      "collection_name": "Canadian Transit, Aviation, Marine, Rail & 511 Mobility",
+      "city": "",
+      "category_name": "511 Road Conditions, Safety & Active Mobility",
+      "dimension": "civic-transit"
+    },
+    {
       "id": "funding-qc-tax-rd",
       "name": "Québec Refundable R&D & CDAE / CDAEIA Tax Credits",
       "category": "provincial-territorial-funding",
@@ -1841,6 +3006,106 @@
       "dimension": "legal-registries-funding"
     },
     {
+      "id": "rtc-quebec-donnees-ouvertes",
+      "name": "RTC Québec — Données ouvertes (GTFS)",
+      "category": "underground-indoor-transit",
+      "city": "Québec",
+      "entry_type": [
+        "dataset",
+        "telemetry-feed"
+      ],
+      "url": "https://www.rtcquebec.ca/donnees-ouvertes",
+      "related_urls": [
+        {
+          "label": "Direct GTFS Archive",
+          "url": "https://cdn.rtcquebec.ca/Site_Internet/DonneesOuvertes/googletransit.zip"
+        }
+      ],
+      "summary": "Open data hub for the Réseau de transport de la Capitale publishing static GTFS schedules, routes, and stops supporting transit mapping and routing across Québec City.",
+      "creators": [
+        "Réseau de transport de la Capitale"
+      ],
+      "coverage": {
+        "scope": "quebec-city"
+      },
+      "access": "free-open",
+      "status": "active",
+      "formats": [
+        "GTFS",
+        "Shapefile"
+      ],
+      "tags": [
+        "rtc",
+        "quebec-city",
+        "gtfs",
+        "transit",
+        "open-data"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "Verified HTTP 200 on rtcquebec.ca/donnees-ouvertes and HEAD 200 on googletransit.zip."
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "enrich-central-on-qc",
+        "added_date": "2026-12-28"
+      },
+      "collection": "quebec-montreal-3d",
+      "collection_name": "Québec & Montréal 3D Index",
+      "jurisdiction": "QC",
+      "category_name": "Underground RÉSO, Transit & Indoor 3D",
+      "dimension": "civic-transit"
+    },
+    {
+      "id": "rtl-longueuil-donnees-ouvertes",
+      "name": "RTL Longueuil — Données ouvertes",
+      "category": "underground-indoor-transit",
+      "city": "Longueuil",
+      "entry_type": [
+        "dataset",
+        "telemetry-feed"
+      ],
+      "url": "https://www.rtl-longueuil.qc.ca/donnees-ouvertes",
+      "summary": "Open data portal for the Réseau de transport de Longueuil publishing GTFS schedule feeds and real-time transit data serving the Longueuil agglomeration.",
+      "creators": [
+        "Réseau de transport de Longueuil"
+      ],
+      "coverage": {
+        "scope": "greater-montreal"
+      },
+      "access": "free-open",
+      "status": "active",
+      "formats": [
+        "GTFS",
+        "GTFS-RT"
+      ],
+      "tags": [
+        "rtl",
+        "longueuil",
+        "gtfs",
+        "transit",
+        "open-data"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "Verified HTTP 200 on rtl-longueuil.qc.ca/donnees-ouvertes."
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "enrich-central-on-qc",
+        "added_date": "2026-12-28"
+      },
+      "collection": "quebec-montreal-3d",
+      "collection_name": "Québec & Montréal 3D Index",
+      "jurisdiction": "QC",
+      "category_name": "Underground RÉSO, Transit & Indoor 3D",
+      "dimension": "civic-transit"
+    },
+    {
       "id": "sector-reg-regie-energie-qc",
       "name": "Régie de l'énergie — Regulated Carriers & Distributors",
       "category": "sector-regulatory-registers",
@@ -1879,6 +3144,97 @@
       "city": "",
       "category_name": "Sector Licensing & Entity Registers",
       "dimension": "legal-registries-funding"
+    },
+    {
+      "id": "repertoire-patrimoine-culturel-qc",
+      "name": "Répertoire du patrimoine culturel du Québec",
+      "category": "historical-temporal",
+      "city": "Québec",
+      "entry_type": [
+        "museum-archive",
+        "registry"
+      ],
+      "url": "https://www.patrimoine-culturel.gouv.qc.ca/",
+      "summary": "Authoritative heritage registry operated by the Ministère de la Culture et des Communications indexing classified buildings, heritage districts, historic sites, and cultural assets across Québec.",
+      "creators": [
+        "Ministère de la Culture et des Communications du Québec"
+      ],
+      "coverage": {
+        "scope": "quebec-provincial"
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "heritage",
+        "patrimoine",
+        "quebec",
+        "architecture",
+        "registry"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "Verified HTTP 200 on patrimoine-culturel.gouv.qc.ca (canonical URL without jsessionid)."
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "enrich-central-on-qc",
+        "added_date": "2026-12-28"
+      },
+      "collection": "quebec-montreal-3d",
+      "collection_name": "Québec & Montréal 3D Index",
+      "jurisdiction": "QC",
+      "category_name": "Historical Reconstructions & Open Archives",
+      "dimension": "heritage-archives"
+    },
+    {
+      "id": "savoirs-udes",
+      "name": "Savoirs UdeS (Université de Sherbrooke)",
+      "category": "institutional-repositories",
+      "jurisdiction": "QC",
+      "city": "Sherbrooke",
+      "entry_type": [
+        "archive",
+        "platform",
+        "research-paper"
+      ],
+      "url": "https://usherbrooke.scholaris.ca/home",
+      "summary": "Université de Sherbrooke open-access institutional repository hosted on Scholaris providing access to French-language theses, dissertations, and scholarly works.",
+      "creators": [
+        "Service des bibliothèques et archives, Université de Sherbrooke"
+      ],
+      "coverage": {
+        "scope": "university-repository"
+      },
+      "access": "free-open",
+      "status": "active",
+      "tech_stack": [
+        "DSpace",
+        "Scholaris"
+      ],
+      "tags": [
+        "repository",
+        "open-access",
+        "usherbrooke",
+        "quebec",
+        "french"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "Verified HTTP 200 via direct urllib GET check."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "col-education-oer",
+        "added_date": "2026-12-28"
+      },
+      "collection": "canada-open-education",
+      "collection_name": "Canada Open Education, Publishing & Repositories",
+      "category_name": "Canadian University Institutional Repositories",
+      "dimension": "science-health-education"
     },
     {
       "id": "sketchfab-montreal-tag",
@@ -1922,6 +3278,106 @@
       "city": "Montréal",
       "category_name": "Downloadable 3D Assets & Printable Models",
       "dimension": "3d-spatial"
+    },
+    {
+      "id": "spectrum-concordia",
+      "name": "Spectrum Research Repository (Concordia University)",
+      "category": "institutional-repositories",
+      "jurisdiction": "QC",
+      "city": "Montréal",
+      "entry_type": [
+        "archive",
+        "platform",
+        "research-paper"
+      ],
+      "url": "https://spectrum.library.concordia.ca/",
+      "summary": "Concordia University open-access research repository hosting graduate theses, dissertations, preprints, postprints, and faculty scholarship.",
+      "creators": [
+        "Concordia University Library"
+      ],
+      "coverage": {
+        "scope": "university-repository"
+      },
+      "access": "free-open",
+      "status": "active",
+      "tech_stack": [
+        "EPrints"
+      ],
+      "tags": [
+        "repository",
+        "open-access",
+        "concordia",
+        "quebec",
+        "theses"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "Verified HTTP 200 via direct urllib GET check."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "col-education-oer",
+        "added_date": "2026-12-28"
+      },
+      "collection": "canada-open-education",
+      "collection_name": "Canada Open Education, Publishing & Repositories",
+      "category_name": "Canadian University Institutional Repositories",
+      "dimension": "science-health-education"
+    },
+    {
+      "id": "stl-laval-donnees-ouvertes",
+      "name": "STL Laval — Développeurs et données ouvertes (GTFS)",
+      "category": "underground-indoor-transit",
+      "city": "Laval",
+      "entry_type": [
+        "dataset",
+        "telemetry-feed"
+      ],
+      "url": "https://stlaval.ca/affaires/donnees-ouvertes",
+      "related_urls": [
+        {
+          "label": "Direct GTFS Archive",
+          "url": "https://stlaval.ca/datas/opendata/GTF_STL.zip"
+        }
+      ],
+      "summary": "Developer and open data portal for the Société de transport de Laval providing planned GTFS schedule archives and real-time transit feed resources for Laval.",
+      "creators": [
+        "Société de transport de Laval"
+      ],
+      "coverage": {
+        "scope": "laval"
+      },
+      "access": "free-open",
+      "status": "active",
+      "formats": [
+        "GTFS",
+        "GTFS-RT"
+      ],
+      "tags": [
+        "stl",
+        "laval",
+        "gtfs",
+        "transit",
+        "open-data"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "Verified HTTP 200 on stlaval.ca/affaires/donnees-ouvertes and HEAD 200 on GTF_STL.zip."
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "enrich-central-on-qc",
+        "added_date": "2026-12-28"
+      },
+      "collection": "quebec-montreal-3d",
+      "collection_name": "Québec & Montréal 3D Index",
+      "jurisdiction": "QC",
+      "category_name": "Underground RÉSO, Transit & Indoor 3D",
+      "dimension": "civic-transit"
     },
     {
       "id": "stm-bus-gtfs-realtime",
@@ -1969,6 +3425,49 @@
       "city": "Montréal",
       "category_name": "Digital Twins & Real-Time City Feeds",
       "dimension": "3d-spatial"
+    },
+    {
+      "id": "sts-sherbrooke-transport",
+      "name": "STS — Société de transport de Sherbrooke",
+      "category": "underground-indoor-transit",
+      "city": "Sherbrooke",
+      "entry_type": [
+        "platform",
+        "civic-tool"
+      ],
+      "url": "https://www.sts.qc.ca/",
+      "summary": "Official transit agency portal for the Société de transport de Sherbrooke serving route maps, stop schedules, and public mobility information in the Estrie region.",
+      "creators": [
+        "Société de transport de Sherbrooke"
+      ],
+      "coverage": {
+        "scope": "sherbrooke"
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "sts",
+        "sherbrooke",
+        "estrie",
+        "transit",
+        "mobility"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "Verified HTTP 200 on sts.qc.ca."
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "enrich-central-on-qc",
+        "added_date": "2026-12-28"
+      },
+      "collection": "quebec-montreal-3d",
+      "collection_name": "Québec & Montréal 3D Index",
+      "jurisdiction": "QC",
+      "category_name": "Underground RÉSO, Transit & Indoor 3D",
+      "dimension": "civic-transit"
     },
     {
       "id": "ville-de-gatineau-zones-inondables",
@@ -2057,6 +3556,59 @@
       "provenance": {
         "discovered_via": "open-data-portal",
         "added_by": "antigravity-agent",
+        "added_date": "2026-12-28"
+      },
+      "collection": "quebec-montreal-3d",
+      "collection_name": "Québec & Montréal 3D Index",
+      "jurisdiction": "QC",
+      "category_name": "Official & Open Geospatial Data",
+      "dimension": "geospatial-maps"
+    },
+    {
+      "id": "ville-de-levis-geomatique",
+      "name": "Ville de Lévis — Portail et SIG",
+      "category": "official-open-data",
+      "city": "Lévis",
+      "entry_type": [
+        "open-data-portal",
+        "web-app"
+      ],
+      "url": "https://levis.maps.arcgis.com/home/index.html",
+      "related_urls": [
+        {
+          "label": "Ville de Lévis",
+          "url": "https://levis.ca/"
+        }
+      ],
+      "summary": "Municipal ArcGIS Online mapping portal for the City of Lévis covering zoning, urban planning, municipal boundaries, and public infrastructure across the South Shore of Québec City.",
+      "creators": [
+        "Ville de Lévis"
+      ],
+      "coverage": {
+        "scope": "quebec-city"
+      },
+      "access": "free-open",
+      "status": "active",
+      "formats": [
+        "Esri REST",
+        "Web Map"
+      ],
+      "tags": [
+        "levis",
+        "chaudiere-appalaches",
+        "arcgis",
+        "gis",
+        "municipal"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "Verified HTTP 200 on levis.maps.arcgis.com/home/index.html and levis.ca. Données Québec org page blocked bot UA with HTTP 405."
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "enrich-central-on-qc",
         "added_date": "2026-12-28"
       },
       "collection": "quebec-montreal-3d",
@@ -2535,6 +4087,157 @@
       "provenance": {
         "discovered_via": "open-data-portal",
         "added_by": "antigravity-agent",
+        "added_date": "2026-12-28"
+      },
+      "collection": "quebec-montreal-3d",
+      "collection_name": "Québec & Montréal 3D Index",
+      "jurisdiction": "QC",
+      "category_name": "Official & Open Geospatial Data",
+      "dimension": "geospatial-maps"
+    },
+    {
+      "id": "ville-de-saguenay-cartes",
+      "name": "Ville de Saguenay — Portail et cartographie",
+      "category": "official-open-data",
+      "city": "Saguenay",
+      "entry_type": [
+        "platform",
+        "open-data-portal"
+      ],
+      "url": "https://ville.saguenay.ca/",
+      "related_urls": [
+        {
+          "label": "Données Québec — Saguenay",
+          "url": "https://www.donneesquebec.ca/recherche/organization/ville-de-saguenay"
+        }
+      ],
+      "summary": "Official portal of the City of Saguenay giving citizens access to its JMapWeb interactive map, zoning plans across Chicoutimi, Jonquière, and La Baie, and regional datasets.",
+      "creators": [
+        "Ville de Saguenay"
+      ],
+      "coverage": {
+        "scope": "quebec-provincial"
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "saguenay",
+        "chicoutimi",
+        "gis",
+        "zoning",
+        "open-data"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "Verified HTTP 200 on ville.saguenay.ca; Données Québec org URL returned WAF HTTP 405."
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "enrich-central-on-qc",
+        "added_date": "2026-12-28"
+      },
+      "collection": "quebec-montreal-3d",
+      "collection_name": "Québec & Montréal 3D Index",
+      "jurisdiction": "QC",
+      "category_name": "Official & Open Geospatial Data",
+      "dimension": "geospatial-maps"
+    },
+    {
+      "id": "ville-de-sjsr-gis",
+      "name": "Ville de Saint-Jean-sur-Richelieu — Portail SIG",
+      "category": "official-open-data",
+      "city": "Saint-Jean-sur-Richelieu",
+      "entry_type": [
+        "web-app",
+        "open-data-portal"
+      ],
+      "url": "https://sjsr.maps.arcgis.com/home/index.html",
+      "related_urls": [
+        {
+          "label": "Ville de Saint-Jean-sur-Richelieu",
+          "url": "https://sjsr.ca/"
+        }
+      ],
+      "summary": "Municipal ArcGIS Online portal for Saint-Jean-sur-Richelieu hosting public zoning, district, planning, and civic infrastructure maps in the Haut-Richelieu region.",
+      "creators": [
+        "Ville de Saint-Jean-sur-Richelieu"
+      ],
+      "coverage": {
+        "scope": "greater-montreal"
+      },
+      "access": "free-open",
+      "status": "active",
+      "formats": [
+        "Esri REST",
+        "Web Map"
+      ],
+      "tags": [
+        "saint-jean-sur-richelieu",
+        "monteregie",
+        "arcgis",
+        "gis",
+        "municipal"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "Verified HTTP 200 on sjsr.maps.arcgis.com/home/index.html and sjsr.ca."
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "enrich-central-on-qc",
+        "added_date": "2026-12-28"
+      },
+      "collection": "quebec-montreal-3d",
+      "collection_name": "Québec & Montréal 3D Index",
+      "jurisdiction": "QC",
+      "category_name": "Official & Open Geospatial Data",
+      "dimension": "geospatial-maps"
+    },
+    {
+      "id": "ville-de-trois-rivieres-cartes",
+      "name": "Ville de Trois-Rivières — Cartes et géomatique",
+      "category": "official-open-data",
+      "city": "Trois-Rivières",
+      "entry_type": [
+        "platform",
+        "open-data-portal"
+      ],
+      "url": "https://www.v3r.net/",
+      "related_urls": [
+        {
+          "label": "Données Québec — Trois-Rivières",
+          "url": "https://www.donneesquebec.ca/recherche/organization/ville-de-trois-rivieres"
+        }
+      ],
+      "summary": "Official portal of the City of Trois-Rivières providing access to its multiplatform interactive citizen map, JMap urban-planning GIS viewer, and Mauricie municipal datasets.",
+      "creators": [
+        "Ville de Trois-Rivières"
+      ],
+      "coverage": {
+        "scope": "quebec-provincial"
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "trois-rivieres",
+        "mauricie",
+        "jmap",
+        "gis",
+        "open-data"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "Verified HTTP 200 on v3r.net; Données Québec org URL returned WAF HTTP 405."
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "enrich-central-on-qc",
         "added_date": "2026-12-28"
       },
       "collection": "quebec-montreal-3d",

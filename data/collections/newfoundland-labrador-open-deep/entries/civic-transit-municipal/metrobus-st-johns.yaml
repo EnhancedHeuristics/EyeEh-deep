@@ -1,0 +1,27 @@
+id: metrobus-st-johns
+name: Metrobus Transit (St. John's)
+category: civic-transit-municipal
+entry_type:
+- civic-tool
+- platform
+url: https://www.metrobus.com/home/
+summary: Official public transit portal for Metrobus serving the St. John's metropolitan area in Newfoundland and Labrador, providing route schedules, fares, and real-time transit notices.
+creators:
+- St. John's Transportation Commission (Metrobus)
+coverage:
+  scope: st-johns
+access: free-open
+status: active
+tags:
+- transit
+- st-johns
+- mobility
+- newfoundland
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+provenance:
+  discovered_via: web-search
+  added_by: antigravity-agent
+  added_date: '2026-12-28'

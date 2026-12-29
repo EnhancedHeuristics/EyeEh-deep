@@ -1,0 +1,34 @@
+id: "ccg-enavigation-portal"
+name: "Canadian Coast Guard e-Navigation Portal"
+category: "marine-ports-waterways"
+jurisdiction: "CA"
+entry_type:
+  - "platform"
+  - "web-app"
+  - "open-data-portal"
+url: "https://e-navigation.canada.ca/"
+summary: "Centralized Canadian Coast Guard maritime information hub combining an interactive GIS map, marine data catalogue, tides and water levels, weather, ice conditions, and navigational warnings across Canadian waters."
+creators:
+  - "Canadian Coast Guard"
+coverage:
+  scope: "canada-wide"
+access: "free-open"
+status: "active"
+formats:
+  - "Interactive Map"
+  - "GIS Services"
+  - "Web App"
+tags:
+  - "marine"
+  - "coast-guard"
+  - "e-navigation"
+  - "gis"
+last_verified: "2026-12-28"
+verification:
+  method: "fetched-page"
+  confidence: "high"
+  notes: "Verified HTTP 200 OK directly (bilingual language selection page)."
+provenance:
+  discovered_via: "open-data-portal"
+  added_by: "col-transit"
+  added_date: "2026-12-28"

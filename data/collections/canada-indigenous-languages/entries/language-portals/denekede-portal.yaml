@@ -1,0 +1,31 @@
+id: 'denekede-portal'
+name: Dene Kǝdǝ́ Language Portal
+category: 'language-portals'
+jurisdiction: NT
+entry_type:
+  - platform
+  - 'language-resource'
+  - 'audio-media'
+url: 'https://www.denekede.ca/'
+summary: 'Community-stewarded Dene Kǝdǝ́ language portal serving Sahtú region communities in the Northwest Territories with spoken word preservation and digital learning resources.'
+creators:
+  - Dene Kǝdǝ́ contributors
+coverage:
+  scope: 'provincial-territorial'
+  area_notes: 'Sahtú region, Northwest Territories.'
+access: 'free-open'
+status: active
+tags:
+  - dene
+  - sahtu
+  - nwt
+  - 'language-revitalization'
+last_verified: '2026-12-28'
+verification:
+  method: 'fetched-page'
+  confidence: high
+  notes: 'HTTP 200 verified via urllib GET (title: Dene Kǝdǝ́).'
+provenance:
+  discovered_via: 'web-search'
+  added_by: 'col-indigenous-languages'
+  added_date: '2026-12-28'

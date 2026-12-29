@@ -1,0 +1,27 @@
+id: nunavut-arctic-college
+name: Nunavut Arctic College
+category: research-community-media
+entry_type:
+- platform
+- scientific-portal
+url: https://www.arcticcollege.com/
+summary: Official portal for Nunavut's territorial post-secondary college with campuses in Iqaluit, Rankin Inlet, and Cambridge Bay, supporting education and northern research programs.
+creators:
+- Nunavut Arctic College
+coverage:
+  scope: city-of-iqaluit
+access: free-open
+status: active
+tags:
+- education
+- iqaluit
+- research
+- nunavut
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+provenance:
+  discovered_via: academic
+  added_by: antigravity-agent
+  added_date: '2026-12-28'

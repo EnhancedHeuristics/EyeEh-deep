@@ -1,0 +1,35 @@
+id: "lake-winnipeg-datastream"
+name: "Lake Winnipeg DataStream"
+category: "hydrology-water-quality"
+jurisdiction: "CA"
+entry_type:
+  - "open-data-portal"
+  - "web-app"
+  - "dataset"
+url: "https://lakewinnipegdatastream.ca"
+summary: "Regional DataStream open water-quality hub coordinated with the Lake Winnipeg Foundation covering freshwater monitoring sites across the Lake Winnipeg Basin from Alberta through Saskatchewan and Manitoba to northwestern Ontario."
+creators:
+  - "The Gordon Foundation"
+  - "Lake Winnipeg Foundation"
+coverage:
+  scope: "regional-basin"
+  area_notes: "Lake Winnipeg Basin (AB, SK, MB, northwestern ON)."
+access: "free-open"
+status: "active"
+formats:
+  - "CSV"
+  - "WQX"
+tags:
+  - "water-quality"
+  - "lake-winnipeg"
+  - "datastream"
+  - "freshwater"
+last_verified: "2026-12-28"
+verification:
+  method: "fetched-page"
+  confidence: "high"
+  notes: "HTTP 200 verified; title 'Lake Winnipeg DataStream'."
+provenance:
+  discovered_via: "web-search"
+  added_by: "col-climate-nature"
+  added_date: "2026-12-28"

@@ -9,10 +9,18 @@
 - Catalog Index JSON: https://deep.eyeeh.ca/v1/catalog/index.json
 - All Entries JSON: https://deep.eyeeh.ca/v1/catalog/entries.json
 - Canada Federal & Pan-Canadian Open Geospatial (CA): https://deep.eyeeh.ca/v1/collections/canada-open-deep.json
+- Canada Open Education, Publishing & Repositories (CA): https://deep.eyeeh.ca/v1/collections/canada-open-education.json
+- Canadian Civic Tech, Open Government Tooling & Public Cybersecurity (CA): https://deep.eyeeh.ca/v1/collections/canada-civic-tech-oss.json
 - Canadian Corporate Registries, Regulators & Legal Intelligence (CA): https://deep.eyeeh.ca/v1/collections/canada-legal-registries.json
+- Canadian Culture, Museums, Libraries & Open Media (CA): https://deep.eyeeh.ca/v1/collections/canada-culture-archives.json
 - Canadian Digital Infrastructure, Telecom, Energy & Space (CA): https://deep.eyeeh.ca/v1/collections/canada-digital-infrastructure.json
+- Canadian Economy, Housing, Energy & Trade Open Data (CA): https://deep.eyeeh.ca/v1/collections/canada-economy-housing.json
+- Canadian Environment, Wildfire, Hydrology & Wildlife (CA): https://deep.eyeeh.ca/v1/collections/canada-environment-wildlife.json
 - Canadian Open Government Data Portals & Flagship Datasets (CA): https://deep.eyeeh.ca/v1/collections/canada-govdata-portals.json
+- Canadian Open Science, Health, Marine & Agricultural Data (CA): https://deep.eyeeh.ca/v1/collections/canada-open-science-health.json
 - Canadian Public Funding, Grants & R&D Tax Credits (CA): https://deep.eyeeh.ca/v1/collections/canada-public-funding.json
+- Canadian Transit, Aviation, Marine, Rail & 511 Mobility (CA): https://deep.eyeeh.ca/v1/collections/canada-transit-mobility.json
+- Indigenous Knowledge, Languages, Treaties & Archives (CA): https://deep.eyeeh.ca/v1/collections/canada-indigenous-languages.json
 - Alberta, Calgary & Edmonton 3D Index (AB): https://deep.eyeeh.ca/v1/collections/alberta-calgary-edmonton-3d.json
 - BC & Vancouver 3D Index (BC): https://deep.eyeeh.ca/v1/collections/bc-vancouver-3d.json
 - Manitoba & Winnipeg 3D, Geospatial & Heritage Index (MB): https://deep.eyeeh.ca/v1/collections/manitoba-winnipeg-3d.json

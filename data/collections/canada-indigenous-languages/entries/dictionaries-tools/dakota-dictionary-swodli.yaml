@@ -1,0 +1,30 @@
+id: 'dakota-dictionary-swodli'
+name: 'Dakota-English Online Dictionary (SWODLI)'
+category: 'dictionaries-tools'
+jurisdiction: CA
+entry_type:
+  - 'web-app'
+  - 'language-resource'
+url: 'https://dictionary.swodli.com/'
+summary: 'Searchable online Dakota-English dictionary maintained by the Sisseton-Wahpeton Oyate Dakotah Language Institute, serving Dakota learners and communities across the Northern Plains.'
+creators:
+  - 'Sisseton-Wahpeton Oyate Dakotah Language Institute'
+coverage:
+  scope: 'cross-border-turtle-island'
+  area_notes: 'Includes Dakota language communities across Manitoba, Saskatchewan, and US Northern Plains.'
+access: 'free-open'
+status: active
+tags:
+  - dakota
+  - dictionary
+  - prairies
+  - 'cross-border'
+last_verified: '2026-12-28'
+verification:
+  method: 'fetched-page'
+  confidence: high
+  notes: 'HTTP 200 verified via urllib GET (title: Dakota-English Dictionary).'
+provenance:
+  discovered_via: 'web-search'
+  added_by: 'col-indigenous-languages'
+  added_date: '2026-12-28'

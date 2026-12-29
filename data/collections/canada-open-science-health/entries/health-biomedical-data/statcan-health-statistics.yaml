@@ -1,0 +1,33 @@
+id: "statcan-health-statistics"
+name: "Statistics Canada Health Statistics Portal"
+category: "health-biomedical-data"
+entry_type:
+  - "scientific-portal"
+  - "dataset"
+url: "https://www.statcan.gc.ca/en/subjects-start/health"
+summary: "Central Statistics Canada subject hub aggregating official population health tables, vital statistics, life expectancy, mental health indicators, disability data, and health-care access surveys."
+creators:
+  - "Statistics Canada"
+coverage:
+  scope: "canada-wide"
+access: "free-open"
+status: "active"
+license: "Statistics Canada Open Licence"
+formats:
+  - "HTML"
+  - "CSV"
+  - "JSON"
+tags:
+  - "statcan"
+  - "health"
+  - "statistics"
+  - "vital-statistics"
+  - "canada"
+last_verified: "2026-12-28"
+verification:
+  method: "fetched-page"
+  confidence: "high"
+provenance:
+  discovered_via: "open-data-portal"
+  added_by: "col-science-health"
+  added_date: "2026-12-28"

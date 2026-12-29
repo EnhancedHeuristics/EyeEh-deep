@@ -1,0 +1,45 @@
+id: "drivebc-open511"
+name: "DriveBC & Open511 API"
+category: "road-511-active-mobility"
+jurisdiction: "BC"
+entry_type:
+  - "platform"
+  - "web-app"
+  - "telemetry-feed"
+url: "https://www.drivebc.ca/"
+related_urls:
+  - label: "BC Data Catalogue Open511 Record"
+    url: "https://catalogue.data.gov.bc.ca/dataset/open511-drivebc-api"
+  - label: "Open511 Live Events Endpoint"
+    url: "https://api.open511.gov.bc.ca/events?limit=1"
+summary: "Official British Columbia highway conditions portal backed by a key-free public Open511 REST API offering real-time road incidents, construction events, jurisdictions, and advisories in JSON and XML."
+creators:
+  - "Government of British Columbia"
+  - "DriveBC"
+coverage:
+  scope: "provincial-territorial"
+  area_notes: "British Columbia highways"
+access: "free-open"
+status: "active"
+license: "Open Government Licence - British Columbia"
+formats:
+  - "JSON"
+  - "XML"
+  - "Open511"
+  - "Interactive Map"
+tags:
+  - "511"
+  - "drivebc"
+  - "open511"
+  - "bc"
+  - "highways"
+  - "api"
+last_verified: "2026-12-28"
+verification:
+  method: "fetched-page"
+  confidence: "high"
+  notes: "Portal, BC Data Catalogue record, and live Open511 endpoint all returned HTTP 200 OK."
+provenance:
+  discovered_via: "open-data-portal"
+  added_by: "col-transit"
+  added_date: "2026-12-28"

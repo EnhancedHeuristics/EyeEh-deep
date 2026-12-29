@@ -1,0 +1,35 @@
+id: "nav-canada-drone-viewer"
+name: "NAV CANADA NAV Drone Viewer"
+category: "aviation-airspace-drones"
+jurisdiction: "CA"
+entry_type:
+  - "web-app"
+  - "civic-tool"
+url: "https://map.navdrone.ca/"
+related_urls:
+  - label: "NAV CANADA Drone Flight Planning"
+    url: "https://www.navcanada.ca/en/flight-planning/drone-flight-planning.aspx"
+summary: "Interactive web airspace map operated by NAV CANADA for Remotely Piloted Aircraft System (RPAS) operators to inspect controlled airspace, restrictions, and NOTAMs prior to submitting flight authorizations."
+creators:
+  - "NAV CANADA"
+coverage:
+  scope: "canada-wide"
+access: "free-open"
+status: "active"
+formats:
+  - "Interactive Map"
+  - "Web App"
+tags:
+  - "drones"
+  - "rpas"
+  - "airspace"
+  - "nav-canada"
+last_verified: "2026-12-28"
+verification:
+  method: "fetched-page"
+  confidence: "high"
+  notes: "Both map viewer and documentation URLs returned HTTP 200 OK."
+provenance:
+  discovered_via: "web-search"
+  added_by: "col-transit"
+  added_date: "2026-12-28"

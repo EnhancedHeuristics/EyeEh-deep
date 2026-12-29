@@ -1,0 +1,32 @@
+id: 'tipatshimuna-innu-archive'
+name: 'Tipatshimuna: Innu Stories from the Land'
+category: 'archives-museums-reconciliation'
+jurisdiction: NL
+entry_type:
+  - archive
+  - 'museum-archive'
+  - 'audio-media'
+url: 'https://tipatshimuna.ca/'
+summary: 'Digital archive and cultural storytelling platform documenting Innu oral traditions, historical photographs, land-based knowledge, and community stories from Labrador and Québec.'
+creators:
+  - Tipatshimuna project partners
+coverage:
+  scope: 'regional-multi-province'
+  area_notes: Innu communities in Labrador (NL) and Québec.
+access: 'free-open'
+status: active
+tags:
+  - innu
+  - labrador
+  - quebec
+  - 'oral-history'
+  - archives
+last_verified: '2026-12-28'
+verification:
+  method: 'fetched-page'
+  confidence: high
+  notes: 'HTTP 200 verified via urllib GET (title: Home - Tipatshimuna).'
+provenance:
+  discovered_via: 'web-search'
+  added_by: 'col-indigenous-languages'
+  added_date: '2026-12-28'

@@ -1,0 +1,34 @@
+id: firstvoices
+name: FirstVoices
+category: 'language-portals'
+jurisdiction: CA
+entry_type:
+  - platform
+  - 'language-resource'
+  - archive
+url: 'https://www.firstvoices.com/'
+summary: 'Community-led Indigenous language archiving and teaching platform administered by the First Peoples'' Cultural Council, allowing nations to document words, phrases, stories, songs, and speaker audio under community control.'
+creators:
+  - 'First Peoples'' Cultural Council'
+  - Partnering Indigenous communities
+coverage:
+  scope: 'pan-canadian'
+  area_notes: Primary community participation in British Columbia with languages across Canada.
+access: 'free-open'
+status: active
+tags:
+  - indigenous
+  - languages
+  - audio
+  - 'community-stewarded'
+  - firstvoices
+last_verified: '2026-12-28'
+verification:
+  method: 'fetched-page'
+  confidence: high
+  notes: 'HTTP 200 verified via urllib GET (title: FirstVoices).'
+provenance:
+  discovered_via: 'web-search'
+  added_by: 'col-indigenous-languages'
+  added_date: '2026-12-28'
+notes: Link only; community archives retain ownership and cultural protocols over language recordings and entries.

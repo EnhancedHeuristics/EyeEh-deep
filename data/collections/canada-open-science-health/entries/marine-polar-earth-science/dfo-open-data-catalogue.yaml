@@ -1,0 +1,37 @@
+id: "dfo-open-data-catalogue"
+name: "DFO Open Data Catalogue (Open Government Portal)"
+category: "marine-polar-earth-science"
+entry_type:
+  - "open-data-portal"
+  - "dataset"
+url: "https://search.open.canada.ca/opendata/?owner_org=dfo-mpo"
+summary: "Official Government of Canada Open Government Portal search slice indexing Fisheries and Oceans Canada (DFO) open datasets covering oceanography, bathymetry, marine ecosystems, aquaculture, and fisheries."
+creators:
+  - "Fisheries and Oceans Canada"
+coverage:
+  scope: "canada-wide"
+access: "free-open"
+status: "active"
+license: "Open Government Licence - Canada"
+formats:
+  - "CSV"
+  - "GeoJSON"
+  - "Shapefile"
+  - "NetCDF"
+  - "HTML"
+key_metrics: "943 published CKAN datasets indexed under owner_org dfo-mpo (verified via Open Canada API)."
+tags:
+  - "dfo"
+  - "open-data"
+  - "ckan"
+  - "fisheries"
+  - "ocean"
+  - "canada"
+last_verified: "2026-12-28"
+verification:
+  method: "fetched-page"
+  confidence: "high"
+provenance:
+  discovered_via: "open-data-portal"
+  added_by: "col-science-health"
+  added_date: "2026-12-28"

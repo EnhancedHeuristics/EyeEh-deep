@@ -92,7 +92,7 @@
       "order": 5
     }
   ],
-  "count": 16,
+  "count": 24,
   "entries": [
     {
       "id": "511-yukon",
@@ -231,6 +231,47 @@
       "city": "Whitehorse",
       "category_name": "Transit, Highways & Civic Infrastructure",
       "dimension": "civic-transit"
+    },
+    {
+      "id": "dawson-city-museum",
+      "name": "Dawson City Museum",
+      "category": "heritage-archives-place-names",
+      "entry_type": [
+        "museum-archive",
+        "platform"
+      ],
+      "url": "https://dawsonmuseum.ca/",
+      "summary": "Official website for the Dawson City Museum preserving Klondike Gold Rush artifacts, regional archival photographs, historic locomotives, and community history in Dawson City, Yukon.",
+      "creators": [
+        "Dawson City Museum Society"
+      ],
+      "coverage": {
+        "scope": "yukon-territorial"
+      },
+      "access": "in-person-ticketed",
+      "status": "active",
+      "tags": [
+        "museum",
+        "dawson-city",
+        "klondike",
+        "yukon"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "antigravity-agent",
+        "added_date": "2026-12-28"
+      },
+      "collection": "yukon-open-deep",
+      "collection_name": "Yukon Open Geospatial & Heritage Index",
+      "jurisdiction": "YT",
+      "city": "Whitehorse",
+      "category_name": "Heritage Registers & Archives",
+      "dimension": "heritage-archives"
     },
     {
       "id": "geoyukon-data-repository",
@@ -423,6 +464,88 @@
       "dimension": "geospatial-maps"
     },
     {
+      "id": "kluane-lake-research-station",
+      "name": "Kluane Lake Research Station (KLRS)",
+      "category": "environment-climate-permafrost",
+      "entry_type": [
+        "scientific-portal",
+        "platform"
+      ],
+      "url": "https://klrs.ca/",
+      "summary": "Official site for the Kluane Lake Research Station operated by the Arctic Institute of North America, supporting alpine, boreal, and glacial science in southwestern Yukon.",
+      "creators": [
+        "Arctic Institute of North America (University of Calgary)"
+      ],
+      "coverage": {
+        "scope": "kluane-region"
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "research-station",
+        "kluane",
+        "glaciers",
+        "yukon"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "academic",
+        "added_by": "antigravity-agent",
+        "added_date": "2026-12-28"
+      },
+      "collection": "yukon-open-deep",
+      "collection_name": "Yukon Open Geospatial & Heritage Index",
+      "jurisdiction": "YT",
+      "city": "Whitehorse",
+      "category_name": "Permafrost, Wildfires, Glaciers & Water",
+      "dimension": "environment-climate"
+    },
+    {
+      "id": "kluane-national-park",
+      "name": "Kluane National Park and Reserve (Parks Canada)",
+      "category": "environment-climate-permafrost",
+      "entry_type": [
+        "platform",
+        "scientific-portal"
+      ],
+      "url": "https://parks.canada.ca/pn-np/yt/kluane",
+      "summary": "Official Parks Canada portal for Kluane National Park and Reserve in southwestern Yukon, covering icefields, mountain ecosystems, backcountry safety, and conservation research.",
+      "creators": [
+        "Parks Canada"
+      ],
+      "coverage": {
+        "scope": "kluane-region"
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "parks",
+        "glaciers",
+        "kluane",
+        "yukon"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "antigravity-agent",
+        "added_date": "2026-12-28"
+      },
+      "collection": "yukon-open-deep",
+      "collection_name": "Yukon Open Geospatial & Heritage Index",
+      "jurisdiction": "YT",
+      "city": "Whitehorse",
+      "category_name": "Permafrost, Wildfires, Glaciers & Water",
+      "dimension": "environment-climate"
+    },
+    {
       "id": "yukon-cryospheric-glacier-lab",
       "name": "Laboratory for Cryospheric Research (Glacier & Permafrost Data)",
       "category": "environment-climate-permafrost",
@@ -465,6 +588,88 @@
       "city": "Whitehorse",
       "category_name": "Permafrost, Wildfires, Glaciers & Water",
       "dimension": "environment-climate"
+    },
+    {
+      "id": "macbride-museum-yukon",
+      "name": "MacBride Museum of Yukon History",
+      "category": "heritage-archives-place-names",
+      "entry_type": [
+        "museum-archive",
+        "platform"
+      ],
+      "url": "https://macbridemuseum.com/",
+      "summary": "Official website of the MacBride Museum in Whitehorse, preserving Yukon First Nations heritage, Klondike Gold Rush history, northern natural sciences, and historical archives.",
+      "creators": [
+        "MacBride Museum Society"
+      ],
+      "coverage": {
+        "scope": "city-of-whitehorse"
+      },
+      "access": "in-person-ticketed",
+      "status": "active",
+      "tags": [
+        "museum",
+        "history",
+        "whitehorse",
+        "yukon"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "antigravity-agent",
+        "added_date": "2026-12-28"
+      },
+      "collection": "yukon-open-deep",
+      "collection_name": "Yukon Open Geospatial & Heritage Index",
+      "jurisdiction": "YT",
+      "city": "Whitehorse",
+      "category_name": "Heritage Registers & Archives",
+      "dimension": "heritage-archives"
+    },
+    {
+      "id": "mapping-the-way-yukon",
+      "name": "Mapping the Way — Yukon First Nations Self-Government",
+      "category": "interactive-web-maps",
+      "entry_type": [
+        "web-app",
+        "civic-tool"
+      ],
+      "url": "https://www.mappingtheway.ca/",
+      "summary": "Public education and interactive mapping resource documenting Yukon First Nations traditional territories, modern treaties, final agreements, and self-government milestones.",
+      "creators": [
+        "Mapping the Way"
+      ],
+      "coverage": {
+        "scope": "yukon-territorial"
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "indigenous",
+        "treaties",
+        "maps",
+        "yukon"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "antigravity-agent",
+        "added_date": "2026-12-28"
+      },
+      "collection": "yukon-open-deep",
+      "collection_name": "Yukon Open Geospatial & Heritage Index",
+      "jurisdiction": "YT",
+      "city": "Whitehorse",
+      "category_name": "Interactive Maps, Hubs & Geoscience",
+      "dimension": "3d-spatial"
     },
     {
       "id": "wcs-yukon-spatial-data-tool",
@@ -555,6 +760,47 @@
       "dimension": "heritage-archives"
     },
     {
+      "id": "yukon-beringia-centre",
+      "name": "Yukon Beringia Interpretive Centre",
+      "category": "heritage-archives-place-names",
+      "entry_type": [
+        "museum-archive",
+        "platform"
+      ],
+      "url": "https://beringia.com/",
+      "summary": "Official portal for the Yukon Beringia Interpretive Centre in Whitehorse, presenting Ice Age archaeology, paleontology, First Nations heritage, and ancient Beringian ecosystems.",
+      "creators": [
+        "Government of Yukon — Beringia Interpretive Centre"
+      ],
+      "coverage": {
+        "scope": "city-of-whitehorse"
+      },
+      "access": "in-person-ticketed",
+      "status": "active",
+      "tags": [
+        "museum",
+        "paleontology",
+        "whitehorse",
+        "yukon"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "antigravity-agent",
+        "added_date": "2026-12-28"
+      },
+      "collection": "yukon-open-deep",
+      "collection_name": "Yukon Open Geospatial & Heritage Index",
+      "jurisdiction": "YT",
+      "city": "Whitehorse",
+      "category_name": "Heritage Registers & Archives",
+      "dimension": "heritage-archives"
+    },
+    {
       "id": "yukon-geological-survey-portal",
       "name": "Yukon Geological Survey Data Portal",
       "category": "interactive-web-maps",
@@ -597,6 +843,47 @@
       "city": "Whitehorse",
       "category_name": "Interactive Maps, Hubs & Geoscience",
       "dimension": "3d-spatial"
+    },
+    {
+      "id": "heritage-yukon-yhma",
+      "name": "Yukon Historical and Museums Association (YHMA)",
+      "category": "heritage-archives-place-names",
+      "entry_type": [
+        "museum-archive",
+        "platform"
+      ],
+      "url": "https://www.heritageyukon.ca/",
+      "summary": "Territorial heritage organization connecting Yukon museums, cultural centres, and historic sites, with resources on preservation, heritage awards, and local collections.",
+      "creators": [
+        "Yukon Historical and Museums Association"
+      ],
+      "coverage": {
+        "scope": "yukon-territorial"
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "heritage",
+        "museums",
+        "history",
+        "yukon"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "antigravity-agent",
+        "added_date": "2026-12-28"
+      },
+      "collection": "yukon-open-deep",
+      "collection_name": "Yukon Open Geospatial & Heritage Index",
+      "jurisdiction": "YT",
+      "city": "Whitehorse",
+      "category_name": "Heritage Registers & Archives",
+      "dimension": "heritage-archives"
     },
     {
       "id": "yukon-open-government-portal",
@@ -685,6 +972,46 @@
       "city": "Whitehorse",
       "category_name": "Permafrost, Wildfires, Glaciers & Water",
       "dimension": "environment-climate"
+    },
+    {
+      "id": "yukon-public-libraries",
+      "name": "Yukon Public Libraries",
+      "category": "heritage-archives-place-names",
+      "entry_type": [
+        "platform",
+        "civic-tool"
+      ],
+      "url": "https://yukonlibraries.ca/",
+      "summary": "Territorial public library network serving Whitehorse and Yukon communities with shared catalogues, digital books, research databases, and community programming.",
+      "creators": [
+        "Yukon Public Libraries"
+      ],
+      "coverage": {
+        "scope": "yukon-territorial"
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "library",
+        "public-access",
+        "yukon"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high"
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "antigravity-agent",
+        "added_date": "2026-12-28"
+      },
+      "collection": "yukon-open-deep",
+      "collection_name": "Yukon Open Geospatial & Heritage Index",
+      "jurisdiction": "YT",
+      "city": "Whitehorse",
+      "category_name": "Heritage Registers & Archives",
+      "dimension": "heritage-archives"
     },
     {
       "id": "yukon-register-historic-places",

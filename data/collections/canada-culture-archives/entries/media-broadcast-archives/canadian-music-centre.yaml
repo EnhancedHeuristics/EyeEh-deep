@@ -1,0 +1,30 @@
+id: canadian-music-centre
+name: Canadian Music Centre / Centre de musique canadienne
+category: media-broadcast-archives
+entry_type:
+  - archive
+  - audio-media
+  - platform
+url: https://cmccanada.org/
+summary: National non-profit resource centre archiving and promoting Canadian concert music scores, recordings, composer biographies, and open cultural documentation.
+creators:
+  - Canadian Music Centre
+coverage:
+  scope: pan-canadian
+access: free-open
+status: active
+tags:
+  - music
+  - scores
+  - recordings
+  - composers
+  - canada
+last_verified: '2026-12-28'
+verification:
+  method: search-snippet
+  confidence: medium
+  notes: Official HTTPS URL confirmed via web search; automated HTTP requests receive WAF 403.
+provenance:
+  discovered_via: web-search
+  added_by: col-culture-libraries
+  added_date: '2026-12-28'

@@ -1,0 +1,27 @@
+id: fortress-of-louisbourg-nhs
+name: Fortress of Louisbourg National Historic Site
+category: heritage-museums-archives
+entry_type:
+- museum-archive
+- platform
+url: https://parks.canada.ca/lhn-nhs/ns/louisbourg
+summary: Official Parks Canada site for the reconstructed 18th-century French fortified town on Cape Breton Island, providing heritage history, visitor maps, and interpretive resources.
+creators:
+- Parks Canada
+coverage:
+  scope: nova-scotia-provincial
+access: free-open
+status: active
+tags:
+- heritage
+- parks
+- cape-breton
+- nova-scotia
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+provenance:
+  discovered_via: web-search
+  added_by: antigravity-agent
+  added_date: '2026-12-28'

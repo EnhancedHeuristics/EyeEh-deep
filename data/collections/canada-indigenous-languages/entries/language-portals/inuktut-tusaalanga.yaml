@@ -1,0 +1,32 @@
+id: 'inuktut-tusaalanga'
+name: Inuktut Tusaalanga
+category: 'language-portals'
+jurisdiction: CA
+entry_type:
+  - platform
+  - 'language-resource'
+  - 'audio-media'
+url: 'https://www.tusaalanga.ca/'
+summary: 'Free online Inuktut language learning portal developed by the Pirurvik Centre offering structured lessons, audio pronunciations, grammar references, and syllabics practice across Inuit Nunangat dialects.'
+creators:
+  - Pirurvik Centre
+coverage:
+  scope: 'regional-multi-province'
+  area_notes: 'Covers dialects across Nunavut, Nunavik, Nunatsiavut, and the Inuvialuit Settlement Region.'
+access: 'free-open'
+status: active
+tags:
+  - inuktut
+  - inuktitut
+  - inuit
+  - 'language-learning'
+  - syllabics
+last_verified: '2026-12-28'
+verification:
+  method: 'fetched-page'
+  confidence: high
+  notes: 'HTTP 200 verified via urllib GET (title: Welcome to Tusaalanga | Inuktut Tusaalanga).'
+provenance:
+  discovered_via: 'web-search'
+  added_by: 'col-indigenous-languages'
+  added_date: '2026-12-28'

@@ -1,0 +1,38 @@
+id: "gc-articles"
+name: "GC Articles Source Repository"
+category: "digital-services-design-systems"
+entry_type:
+  - "source-code"
+  - "archive"
+url: "https://github.com/cds-snc/gc-articles"
+summary: "Open-source WordPress-based bilingual web publishing codebase created by the Canadian Digital Service for rapid government content publication; hosted service retired in 2024."
+creators:
+  - "Canadian Digital Service"
+year_published: 2021
+last_updated: "2026-12-28"
+coverage:
+  scope: "canada-wide"
+access: "free-open"
+status: "archived"
+license: "GPL-2.0"
+open_source: true
+tech_stack:
+  - "PHP"
+  - "WordPress"
+  - "Docker"
+key_metrics: "GitHub stars: 8; forks: 5; primary language: PHP."
+tags:
+  - "publishing"
+  - "wordpress"
+  - "cds-snc"
+  - "archived"
+last_verified: "2026-12-28"
+verification:
+  method: "github-api"
+  confidence: "high"
+  notes: "Verified repository via GitHub API and README; hosted GC Articles service discontinued August 2024 per web search."
+provenance:
+  discovered_via: "github"
+  added_by: "col-civic-open-source"
+  added_date: "2026-12-28"
+notes: "Hosted service shut down August 1, 2024; GitHub repository remains publicly accessible."

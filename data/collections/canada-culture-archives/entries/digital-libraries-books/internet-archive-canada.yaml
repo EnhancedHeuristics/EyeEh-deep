@@ -1,0 +1,30 @@
+id: internet-archive-canada
+name: Internet Archive Canada
+category: digital-libraries-books
+entry_type:
+  - archive
+  - platform
+url: https://internetarchivecanada.org/
+summary: Independent Canadian non-profit digital library affiliated with the Internet Archive since 2006, preserving Canadian books, government publications, web history, and cultural heritage.
+creators:
+  - Internet Archive Canada
+year_published: 2006
+coverage:
+  scope: pan-canadian
+access: free-open
+status: active
+tags:
+  - internet-archive
+  - digital-library
+  - preservation
+  - books
+  - canada
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+  notes: Verified HTTP 200 via direct GET check; title Internet Archive Canada.
+provenance:
+  discovered_via: web-search
+  added_by: col-culture-libraries
+  added_date: '2026-12-28'

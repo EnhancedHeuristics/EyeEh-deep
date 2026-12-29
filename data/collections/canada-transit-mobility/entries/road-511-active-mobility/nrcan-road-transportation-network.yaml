@@ -1,0 +1,33 @@
+id: "nrcan-road-transportation-network"
+name: "NRCan Road Transportation Network"
+category: "road-511-active-mobility"
+jurisdiction: "CA"
+entry_type:
+  - "dataset"
+url: "https://open.canada.ca/data/en/dataset/9d48606c-e412-5661-8013-039a5d2a3160"
+summary: "Natural Resources Canada open geospatial road transportation network dataset providing nationwide vector coverage of highways and roads for mapping, routing, and spatial analysis."
+creators:
+  - "Natural Resources Canada"
+last_updated: "2022-03-14"
+coverage:
+  scope: "canada-wide"
+access: "free-open"
+status: "active"
+license: "Open Government Licence - Canada"
+formats:
+  - "GIS Vector"
+  - "Open Data"
+tags:
+  - "roads"
+  - "geospatial"
+  - "nrcan"
+  - "open-data"
+last_verified: "2026-12-28"
+verification:
+  method: "fetched-page"
+  confidence: "high"
+  notes: "Verified via Open Government CKAN API and direct HTTP 200 check."
+provenance:
+  discovered_via: "open-data-portal"
+  added_by: "col-transit"
+  added_date: "2026-12-28"

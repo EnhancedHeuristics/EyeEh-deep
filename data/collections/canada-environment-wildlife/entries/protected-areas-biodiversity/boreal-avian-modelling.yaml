@@ -1,0 +1,31 @@
+id: "boreal-avian-modelling"
+name: "Boreal Avian Modelling Centre (BAM)"
+category: "protected-areas-biodiversity"
+jurisdiction: "CA"
+entry_type:
+  - "scientific-portal"
+  - "dataset"
+url: "https://borealbirds.ca/"
+summary: "Collaborative research centre modelling North American boreal bird populations, densities, and habitat distributions using harmonized point-count datasets to support conservation planning."
+creators:
+  - "Boreal Avian Modelling Centre"
+coverage:
+  scope: "regional-basin"
+  area_notes: "Canadian and North American boreal forest region."
+access: "free-open"
+status: "active"
+tags:
+  - "birds"
+  - "boreal"
+  - "ecology"
+  - "modelling"
+  - "biodiversity"
+last_verified: "2026-12-28"
+verification:
+  method: "fetched-page"
+  confidence: "high"
+  notes: "HTTP 200 verified at https://borealbirds.ca/."
+provenance:
+  discovered_via: "academic"
+  added_by: "col-climate-nature"
+  added_date: "2026-12-28"

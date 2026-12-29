@@ -1,0 +1,31 @@
+id: "cipo-ip-databases"
+name: "CIPO Search Intellectual Property Databases"
+category: "ip-fiscal-infrastructure"
+jurisdiction: "CA"
+entry_type:
+  - "registry"
+  - "platform"
+url: "https://ised-isde.canada.ca/site/canadian-intellectual-property-office/en/search-intellectual-property-databases"
+summary: "Central gateway from the Canadian Intellectual Property Office linking to official public search tools for Canadian patents, trademarks, industrial designs, copyright, and geographical indications."
+creators:
+  - "Canadian Intellectual Property Office"
+coverage:
+  scope: "canada-wide"
+access: "free-open"
+status: "active"
+formats:
+  - "HTML"
+tags:
+  - "intellectual-property"
+  - "cipo"
+  - "patents"
+  - "trademarks"
+  - "ised"
+last_verified: "2026-12-28"
+verification:
+  method: "fetched-page"
+  confidence: "high"
+provenance:
+  discovered_via: "open-data-portal"
+  added_by: "col-economy-housing"
+  added_date: "2026-12-28"

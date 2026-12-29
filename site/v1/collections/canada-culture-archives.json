@@ -1,0 +1,2364 @@
+{
+  "schema_version": 1,
+  "collection": {
+    "id": "canada-culture-archives",
+    "name": "Canadian Culture, Museums, Libraries & Open Media",
+    "name_fr": "Culture canadienne, musées, bibliothèques et médias ouverts",
+    "summary": "Curated index of Canadian cultural encyclopedias, biographical dictionaries, national and provincial museum collections, public digital libraries, archival portals, broadcast and film archives, open media repositories, and arts open data.",
+    "summary_fr": "Répertoire organisé d'encyclopédies culturelles canadiennes, de dictionnaires biographiques, de collections muséales nationales et provinciales, de bibliothèques numériques publiques, de portails d'archives, d'archives audiovisuelles et de données ouvertes culturelles.",
+    "jurisdiction": "CA",
+    "dimensions": [
+      "arts-culture-media"
+    ],
+    "status": "active",
+    "coverage_scopes": [
+      "pan-canadian",
+      "provincial-regional",
+      "municipal-local",
+      "thematic-national",
+      "global-with-canada"
+    ],
+    "maintainer": "TitanHold / EyeEh-deep",
+    "roadmap_doc": "docs/ROADMAP.md",
+    "created_date": "2026-12-28",
+    "tags": [
+      "canada",
+      "culture",
+      "museums",
+      "galleries",
+      "libraries",
+      "archives",
+      "open-media",
+      "public-domain"
+    ]
+  },
+  "categories": [
+    {
+      "id": "encyclopedias-biography",
+      "name": "Encyclopedias, History & Biographical Reference",
+      "name_fr": "Encyclopédies, histoire et références biographiques",
+      "short_name": "Encyclopedias & Bio",
+      "short_name_fr": "Encyclopédies et bio",
+      "dimension": "arts-culture-media",
+      "description": "Authoritative bilingual Canadian encyclopedias, biographical dictionaries, historical associations, and archival discovery networks.",
+      "description_fr": "Encyclopédies canadiennes bilingues de référence, dictionnaires biographiques, sociétés historiques et réseaux de découverte d'archives.",
+      "order": 1
+    },
+    {
+      "id": "national-museums-galleries",
+      "name": "National Museums, Galleries & Performing Arts",
+      "name_fr": "Musées nationaux, galeries et arts de la scène",
+      "short_name": "National Museums",
+      "short_name_fr": "Musées nationaux",
+      "dimension": "arts-culture-media",
+      "description": "Federal Crown museums, national galleries, Library and Archives Canada holdings, and national performing arts institutions with public online collections or open data.",
+      "description_fr": "Musées fédéraux, galeries nationales, collections de Bibliothèque et Archives Canada et institutions nationales des arts de la scène.",
+      "order": 2
+    },
+    {
+      "id": "provincial-civic-museums",
+      "name": "Provincial, Regional & Civic Museums",
+      "name_fr": "Musées provinciaux, régionaux et civiques",
+      "short_name": "Provincial Museums",
+      "short_name_fr": "Musées provinciaux",
+      "dimension": "arts-culture-media",
+      "description": "Major provincial, university, and municipal art galleries, natural history museums, and cultural collections providing digitized public access.",
+      "description_fr": "Grands musées d'art, d'histoire naturelle et collections culturelles provinciaux, universitaires et municipaux accessibles en ligne.",
+      "order": 3
+    },
+    {
+      "id": "digital-libraries-books",
+      "name": "Digital Libraries, Open Books & Archival Repositories",
+      "name_fr": "Bibliothèques numériques, livres libres et dépôts d'archives",
+      "short_name": "Libraries & Books",
+      "short_name_fr": "Bibliothèques et livres",
+      "dimension": "arts-culture-media",
+      "description": "Public digital archives, provincial archival repositories, public-domain e-book libraries, and regional heritage digitization networks.",
+      "description_fr": "Archives numériques publiques, dépôts d'archives provinciaux, bibliothèques de livres libres et réseaux régionaux de numérisation.",
+      "order": 4
+    },
+    {
+      "id": "media-broadcast-archives",
+      "name": "Broadcast, Film, Audio & Open Media Archives",
+      "name_fr": "Archives audiovisuelles, cinéma, audio et médias ouverts",
+      "short_name": "Media & Film Archives",
+      "short_name_fr": "Archives audiovisuelles",
+      "dimension": "arts-culture-media",
+      "description": "Public broadcaster archives, cinematheques, parliamentary video archives, Canadian music centres, and open-licensed Wikimedia media collections.",
+      "description_fr": "Archives de diffuseurs publics, cinémathèques, archives vidéo parlementaires, centres de musique et médias ouverts Wikimedia.",
+      "order": 5
+    },
+    {
+      "id": "heritage-arts-open-data",
+      "name": "Cultural Heritage, Historic Places & Arts Open Data",
+      "name_fr": "Patrimoine culturel, lieux historiques et données ouvertes culturelles",
+      "short_name": "Heritage & Arts Data",
+      "short_name_fr": "Patrimoine et données",
+      "dimension": "arts-culture-media",
+      "description": "Historic place registries, open linked knowledge graphs for the arts, grant recipient datasets, and heritage preservation portals.",
+      "description_fr": "Registres de lieux patrimoniaux, graphes de connaissances ouverts pour les arts, données de subventions et portails de préservation du patrimoine.",
+      "order": 6
+    }
+  ],
+  "count": 51,
+  "entries": [
+    {
+      "id": "aga-khan-museum-collections",
+      "name": "Aga Khan Museum Online Collection",
+      "category": "provincial-civic-museums",
+      "jurisdiction": "ON",
+      "city": "Toronto",
+      "entry_type": [
+        "museum-archive",
+        "platform"
+      ],
+      "url": "https://collections.agakhanmuseum.org/collection/index.html",
+      "summary": "Searchable permanent collection database of the Aga Khan Museum in Toronto presenting Islamic arts, manuscripts, ceramics, textiles, and cultural heritage objects spanning over a millennium.",
+      "creators": [
+        "Aga Khan Museum"
+      ],
+      "coverage": {
+        "scope": "municipal-local"
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "aga-khan",
+        "museum",
+        "toronto",
+        "islamic-art",
+        "ontario"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "Verified HTTP 200 via direct GET check; title Aga Khan Museum."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "col-culture-libraries",
+        "added_date": "2026-12-28"
+      },
+      "collection": "canada-culture-archives",
+      "collection_name": "Canadian Culture, Museums, Libraries & Open Media",
+      "category_name": "Provincial, Regional & Civic Museums",
+      "dimension": "arts-culture-media"
+    },
+    {
+      "id": "archeion-ontario-archives",
+      "name": "Archeion (Ontario Archival Information Network)",
+      "category": "encyclopedias-biography",
+      "jurisdiction": "ON",
+      "entry_type": [
+        "platform",
+        "archive",
+        "museum-archive"
+      ],
+      "url": "https://www.archeion.ca/",
+      "summary": "Centralized province-wide discovery portal aggregating archival descriptions, fonds, photographs, and institutional profiles from museums and archives across Ontario.",
+      "creators": [
+        "Archives Association of Ontario"
+      ],
+      "coverage": {
+        "scope": "provincial-regional"
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "archives",
+        "ontario",
+        "discovery",
+        "heritage",
+        "catalog"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "Verified HTTP 200 via direct GET check; title Welcome - Archeion."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "col-culture-libraries",
+        "added_date": "2026-12-28"
+      },
+      "collection": "canada-culture-archives",
+      "collection_name": "Canadian Culture, Museums, Libraries & Open Media",
+      "city": "",
+      "category_name": "Encyclopedias, History & Biographical Reference",
+      "dimension": "arts-culture-media"
+    },
+    {
+      "id": "archives-of-ontario",
+      "name": "Archives of Ontario",
+      "category": "digital-libraries-books",
+      "jurisdiction": "ON",
+      "entry_type": [
+        "archive",
+        "museum-archive",
+        "platform"
+      ],
+      "url": "https://www.archives.gov.on.ca/",
+      "summary": "Official provincial archives of Ontario preserving government records, historical photographs, maps, genealogical indexes, visual art, and digitized online exhibits.",
+      "creators": [
+        "Government of Ontario"
+      ],
+      "coverage": {
+        "scope": "provincial-regional"
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "archives",
+        "ontario",
+        "government-records",
+        "genealogy",
+        "history"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "search-snippet",
+        "confidence": "medium",
+        "notes": "Official HTTPS URL confirmed via web search; automated requests redirect (302) to a Radware bot-challenge page (validate.perfdrive.com)."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "col-culture-libraries",
+        "added_date": "2026-12-28"
+      },
+      "collection": "canada-culture-archives",
+      "collection_name": "Canadian Culture, Museums, Libraries & Open Media",
+      "city": "",
+      "category_name": "Digital Libraries, Open Books & Archival Repositories",
+      "dimension": "arts-culture-media"
+    },
+    {
+      "id": "agns-collections-online",
+      "name": "Art Gallery of Nova Scotia — Collections Online",
+      "category": "provincial-civic-museums",
+      "jurisdiction": "NS",
+      "city": "Halifax",
+      "entry_type": [
+        "museum-archive",
+        "platform"
+      ],
+      "url": "https://collections.artgalleryofnovascotia.ca/argusnet/",
+      "summary": "Online collections database (Argus) for the Art Gallery of Nova Scotia providing public access to Atlantic Canadian, folk art, contemporary, and historical artworks.",
+      "creators": [
+        "Art Gallery of Nova Scotia"
+      ],
+      "coverage": {
+        "scope": "provincial-regional"
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "agns",
+        "art",
+        "gallery",
+        "nova-scotia",
+        "halifax"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "Verified HTTP 200 via direct GET check; title Database Selector."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "col-culture-libraries",
+        "added_date": "2026-12-28"
+      },
+      "collection": "canada-culture-archives",
+      "collection_name": "Canadian Culture, Museums, Libraries & Open Media",
+      "category_name": "Provincial, Regional & Civic Museums",
+      "dimension": "arts-culture-media"
+    },
+    {
+      "id": "art-gallery-of-ontario-collection",
+      "name": "Art Gallery of Ontario (AGO) Collection",
+      "category": "provincial-civic-museums",
+      "jurisdiction": "ON",
+      "city": "Toronto",
+      "entry_type": [
+        "museum-archive",
+        "platform"
+      ],
+      "url": "https://ago.ca/collection",
+      "summary": "Online collection overview for the Art Gallery of Ontario in Toronto, featuring Canadian historical art, Indigenous works, European masters, photography, and contemporary art.",
+      "creators": [
+        "Art Gallery of Ontario"
+      ],
+      "coverage": {
+        "scope": "provincial-regional"
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "ago",
+        "art",
+        "gallery",
+        "toronto",
+        "ontario"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "search-snippet",
+        "confidence": "medium",
+        "notes": "Official HTTPS URL confirmed via web search; automated HTTP requests receive WAF 403."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "col-culture-libraries",
+        "added_date": "2026-12-28"
+      },
+      "collection": "canada-culture-archives",
+      "collection_name": "Canadian Culture, Museums, Libraries & Open Media",
+      "category_name": "Provincial, Regional & Civic Museums",
+      "dimension": "arts-culture-media"
+    },
+    {
+      "id": "artsdata-knowledge-graph",
+      "name": "Artsdata — Canadian Linked Open Data Graph for the Arts",
+      "category": "heritage-arts-open-data",
+      "entry_type": [
+        "platform",
+        "dataset",
+        "open-data-portal"
+      ],
+      "url": "https://www.artsdata.ca/",
+      "summary": "Pan-Canadian open knowledge graph connecting linked structured data about performing arts events, cultural venues, organizations, and artists for shared reuse across the arts sector.",
+      "creators": [
+        "Artsdata Community",
+        "Culture Creates"
+      ],
+      "coverage": {
+        "scope": "pan-canadian"
+      },
+      "access": "free-open",
+      "status": "active",
+      "open_source": true,
+      "tags": [
+        "artsdata",
+        "linked-data",
+        "knowledge-graph",
+        "arts",
+        "open-data"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "Verified HTTP 200 via direct GET check; title Artsdata - Artsdata."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "col-culture-libraries",
+        "added_date": "2026-12-28"
+      },
+      "collection": "canada-culture-archives",
+      "collection_name": "Canadian Culture, Museums, Libraries & Open Media",
+      "jurisdiction": "CA",
+      "city": "",
+      "category_name": "Cultural Heritage, Historic Places & Arts Open Data",
+      "dimension": "arts-culture-media"
+    },
+    {
+      "id": "canada-council-open-data",
+      "name": "Canada Council for the Arts — Grant Recipients Open Data",
+      "category": "heritage-arts-open-data",
+      "entry_type": [
+        "dataset",
+        "open-data-portal"
+      ],
+      "url": "https://open.canada.ca/data/en/dataset/3b041a9c-9136-4949-bceb-a491a653e262",
+      "summary": "Official Open Government Portal dataset publishing structured funding statistics and grant recipient lists from the Canada Council for the Arts in machine-readable formats.",
+      "creators": [
+        "Canada Council for the Arts",
+        "Government of Canada"
+      ],
+      "coverage": {
+        "scope": "pan-canadian"
+      },
+      "access": "free-open",
+      "status": "active",
+      "license": "Open Government Licence - Canada",
+      "formats": [
+        "CSV",
+        "XLSX"
+      ],
+      "tags": [
+        "canada-council",
+        "arts",
+        "grants",
+        "open-data",
+        "funding"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "Verified HTTP 200 via direct GET check on open.canada.ca."
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "col-culture-libraries",
+        "added_date": "2026-12-28"
+      },
+      "collection": "canada-culture-archives",
+      "collection_name": "Canadian Culture, Museums, Libraries & Open Media",
+      "jurisdiction": "CA",
+      "city": "",
+      "category_name": "Cultural Heritage, Historic Places & Arts Open Data",
+      "dimension": "arts-culture-media"
+    },
+    {
+      "id": "canada-council-data-tables",
+      "name": "Canada Council for the Arts — Research & Data Tables",
+      "category": "heritage-arts-open-data",
+      "entry_type": [
+        "dataset",
+        "platform"
+      ],
+      "url": "https://canadacouncil.ca/research/data-tables",
+      "summary": "Annual institutional funding tables, discipline breakdowns, regional distributions, and equity reporting datasets published by Canada's national public arts funder.",
+      "creators": [
+        "Canada Council for the Arts"
+      ],
+      "coverage": {
+        "scope": "pan-canadian"
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "canada-council",
+        "arts",
+        "research",
+        "statistics",
+        "canada"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "Verified HTTP 200 via direct GET check; title Data Tables | Canada Council for the Arts."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "col-culture-libraries",
+        "added_date": "2026-12-28"
+      },
+      "collection": "canada-culture-archives",
+      "collection_name": "Canadian Culture, Museums, Libraries & Open Media",
+      "jurisdiction": "CA",
+      "city": "",
+      "category_name": "Cultural Heritage, Historic Places & Arts Open Data",
+      "dimension": "arts-culture-media"
+    },
+    {
+      "id": "canadian-historical-association",
+      "name": "Canadian Historical Association / Société historique du Canada",
+      "category": "encyclopedias-biography",
+      "entry_type": [
+        "platform",
+        "document"
+      ],
+      "url": "https://cha-shc.ca/",
+      "summary": "National scholarly association for historians in Canada publishing open-access historical booklets, research resources, and bilingual historiographical materials.",
+      "creators": [
+        "Canadian Historical Association"
+      ],
+      "coverage": {
+        "scope": "pan-canadian"
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "history",
+        "scholarly",
+        "bilingual",
+        "open-access",
+        "canada"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "Verified HTTP 200 via direct GET check; title Canadian Historical Association."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "col-culture-libraries",
+        "added_date": "2026-12-28"
+      },
+      "collection": "canada-culture-archives",
+      "collection_name": "Canadian Culture, Museums, Libraries & Open Media",
+      "jurisdiction": "CA",
+      "city": "",
+      "category_name": "Encyclopedias, History & Biographical Reference",
+      "dimension": "arts-culture-media"
+    },
+    {
+      "id": "cmhr-human-rights-stories",
+      "name": "Canadian Museum for Human Rights — Stories",
+      "category": "national-museums-galleries",
+      "jurisdiction": "MB",
+      "city": "Winnipeg",
+      "entry_type": [
+        "museum-archive",
+        "archive",
+        "platform"
+      ],
+      "url": "https://humanrights.ca/stories",
+      "summary": "Public digital archive of contemporary and historic human rights narratives, museum object features, and testimonies from Canada and around the world.",
+      "creators": [
+        "Canadian Museum for Human Rights"
+      ],
+      "coverage": {
+        "scope": "pan-canadian"
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "human-rights",
+        "museum",
+        "winnipeg",
+        "stories",
+        "canada"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "Verified HTTP 200 via direct GET check; title Stories | CMHR."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "col-culture-libraries",
+        "added_date": "2026-12-28"
+      },
+      "collection": "canada-culture-archives",
+      "collection_name": "Canadian Culture, Museums, Libraries & Open Media",
+      "category_name": "National Museums, Galleries & Performing Arts",
+      "dimension": "arts-culture-media"
+    },
+    {
+      "id": "canadian-museum-of-nature-data",
+      "name": "Canadian Museum of Nature Online Collection Data",
+      "category": "national-museums-galleries",
+      "entry_type": [
+        "museum-archive",
+        "dataset",
+        "scientific-portal"
+      ],
+      "url": "https://nature.ca/en/our-science/collections/online-collection-data/",
+      "summary": "Gateway to digitized biodiversity, botany, zoology, palaeobiology, and aquatic specimen records maintained by the Canadian Museum of Nature, linking to global open-data publishers.",
+      "creators": [
+        "Canadian Museum of Nature"
+      ],
+      "coverage": {
+        "scope": "pan-canadian"
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "natural-history",
+        "biodiversity",
+        "museum",
+        "open-data",
+        "gbif"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "Verified HTTP 200 via direct GET check; title Online Collection Data - Canadian Museum of Nature."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "col-culture-libraries",
+        "added_date": "2026-12-28"
+      },
+      "collection": "canada-culture-archives",
+      "collection_name": "Canadian Culture, Museums, Libraries & Open Media",
+      "jurisdiction": "CA",
+      "city": "",
+      "category_name": "National Museums, Galleries & Performing Arts",
+      "dimension": "arts-culture-media"
+    },
+    {
+      "id": "canadian-music-centre",
+      "name": "Canadian Music Centre / Centre de musique canadienne",
+      "category": "media-broadcast-archives",
+      "entry_type": [
+        "archive",
+        "audio-media",
+        "platform"
+      ],
+      "url": "https://cmccanada.org/",
+      "summary": "National non-profit resource centre archiving and promoting Canadian concert music scores, recordings, composer biographies, and open cultural documentation.",
+      "creators": [
+        "Canadian Music Centre"
+      ],
+      "coverage": {
+        "scope": "pan-canadian"
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "music",
+        "scores",
+        "recordings",
+        "composers",
+        "canada"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "search-snippet",
+        "confidence": "medium",
+        "notes": "Official HTTPS URL confirmed via web search; automated HTTP requests receive WAF 403."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "col-culture-libraries",
+        "added_date": "2026-12-28"
+      },
+      "collection": "canada-culture-archives",
+      "collection_name": "Canadian Culture, Museums, Libraries & Open Media",
+      "jurisdiction": "CA",
+      "city": "",
+      "category_name": "Broadcast, Film, Audio & Open Media Archives",
+      "dimension": "arts-culture-media"
+    },
+    {
+      "id": "canadian-war-museum-collections",
+      "name": "Canadian War Museum Online Collections",
+      "category": "national-museums-galleries",
+      "entry_type": [
+        "museum-archive",
+        "archive",
+        "platform"
+      ],
+      "url": "https://www.warmuseum.ca/collections/",
+      "summary": "Searchable national military history collection portal featuring digitized artifacts, photographs, posters, letters, artworks, and oral histories spanning Canadian conflicts.",
+      "creators": [
+        "Canadian War Museum"
+      ],
+      "coverage": {
+        "scope": "pan-canadian"
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "war-museum",
+        "military-history",
+        "artifacts",
+        "archives",
+        "canada"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "Verified HTTP 200 via direct GET check; title Search Collections."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "col-culture-libraries",
+        "added_date": "2026-12-28"
+      },
+      "collection": "canada-culture-archives",
+      "collection_name": "Canadian Culture, Museums, Libraries & Open Media",
+      "jurisdiction": "CA",
+      "city": "",
+      "category_name": "National Museums, Galleries & Performing Arts",
+      "dimension": "arts-culture-media"
+    },
+    {
+      "id": "cinematheque-quebecoise",
+      "name": "Cinémathèque québécoise",
+      "category": "media-broadcast-archives",
+      "jurisdiction": "QC",
+      "city": "Montréal",
+      "entry_type": [
+        "museum-archive",
+        "archive",
+        "audio-media"
+      ],
+      "url": "https://www.cinematheque.qc.ca/en/",
+      "summary": "Montréal-based moving-image archive and museum dedicated to preserving, documenting, and showcasing Quebec, Canadian, and international cinema, animation, and audiovisual heritage.",
+      "creators": [
+        "Cinémathèque québécoise"
+      ],
+      "coverage": {
+        "scope": "provincial-regional"
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "cinema",
+        "film-archive",
+        "animation",
+        "montreal",
+        "quebec"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "Verified HTTP 200 via curl check (urllib received WAF 403)."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "col-culture-libraries",
+        "added_date": "2026-12-28"
+      },
+      "collection": "canada-culture-archives",
+      "collection_name": "Canadian Culture, Museums, Libraries & Open Media",
+      "category_name": "Broadcast, Film, Audio & Open Media Archives",
+      "dimension": "arts-culture-media"
+    },
+    {
+      "id": "cpac-parliamentary-archive",
+      "name": "CPAC — Cable Public Affairs Channel",
+      "category": "media-broadcast-archives",
+      "entry_type": [
+        "archive",
+        "audio-media",
+        "platform"
+      ],
+      "url": "https://www.cpac.ca/",
+      "summary": "Canada's bilingual public-affairs broadcaster offering free streaming and archival video of parliamentary proceedings, committee hearings, political events, and civic documentaries.",
+      "creators": [
+        "Cable Public Affairs Channel"
+      ],
+      "coverage": {
+        "scope": "pan-canadian"
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "cpac",
+        "parliament",
+        "video-archive",
+        "public-affairs",
+        "bilingual"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "Verified HTTP 200 via direct GET check; title CPAC - Watch for Democracy."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "col-culture-libraries",
+        "added_date": "2026-12-28"
+      },
+      "collection": "canada-culture-archives",
+      "collection_name": "Canadian Culture, Museums, Libraries & Open Media",
+      "jurisdiction": "CA",
+      "city": "",
+      "category_name": "Broadcast, Film, Audio & Open Media Archives",
+      "dimension": "arts-culture-media"
+    },
+    {
+      "id": "dictionary-of-canadian-biography",
+      "name": "Dictionary of Canadian Biography",
+      "category": "encyclopedias-biography",
+      "entry_type": [
+        "platform",
+        "archive",
+        "document"
+      ],
+      "url": "https://www.biographi.ca/en/",
+      "summary": "Bilingual scholarly reference project providing thoroughly researched biographies of notable historical figures in Canadian history, jointly directed by the University of Toronto and Université Laval.",
+      "creators": [
+        "University of Toronto",
+        "Université Laval"
+      ],
+      "coverage": {
+        "scope": "pan-canadian"
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "biography",
+        "history",
+        "bilingual",
+        "scholarly",
+        "canada"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "Verified HTTP 200 via direct GET check; title Home – Dictionary of Canadian Biography."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "col-culture-libraries",
+        "added_date": "2026-12-28"
+      },
+      "notes": "Also published in French as Dictionnaire biographique du Canada.",
+      "collection": "canada-culture-archives",
+      "collection_name": "Canadian Culture, Museums, Libraries & Open Media",
+      "jurisdiction": "CA",
+      "city": "",
+      "category_name": "Encyclopedias, History & Biographical Reference",
+      "dimension": "arts-culture-media"
+    },
+    {
+      "id": "tpl-digital-archive-ontario",
+      "name": "Digital Archive Ontario (Toronto Public Library)",
+      "category": "digital-libraries-books",
+      "jurisdiction": "ON",
+      "city": "Toronto",
+      "entry_type": [
+        "archive",
+        "platform",
+        "museum-archive"
+      ],
+      "url": "https://www.digitalarchiveontario.ca/",
+      "summary": "Toronto Public Library's free public digital archive providing worldwide access to digitized historical photographs, maps, postcards, posters, rare books, and manuscripts from Toronto and Ontario.",
+      "creators": [
+        "Toronto Public Library"
+      ],
+      "coverage": {
+        "scope": "provincial-regional"
+      },
+      "access": "free-open",
+      "status": "active",
+      "key_metrics": "Over 100,000 digitized historical items.",
+      "tags": [
+        "tpl",
+        "toronto",
+        "ontario",
+        "digital-archive",
+        "photographs"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "search-snippet",
+        "confidence": "medium",
+        "notes": "Official HTTPS URL confirmed via web search; automated HTTP requests receive WAF 403."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "col-culture-libraries",
+        "added_date": "2026-12-28"
+      },
+      "notes": "Formerly served at digitalarchive.tpl.ca (also WAF-protected).",
+      "collection": "canada-culture-archives",
+      "collection_name": "Canadian Culture, Museums, Libraries & Open Media",
+      "category_name": "Digital Libraries, Open Books & Archival Repositories",
+      "dimension": "arts-culture-media"
+    },
+    {
+      "id": "faded-page-ebooks",
+      "name": "Faded Page",
+      "category": "digital-libraries-books",
+      "entry_type": [
+        "archive",
+        "document",
+        "platform"
+      ],
+      "url": "https://www.fadedpage.com/",
+      "summary": "Community-proofread Canadian public-domain e-book archive operated with Distributed Proofreaders Canada, offering free downloads in multiple formats.",
+      "creators": [
+        "Distributed Proofreaders Canada"
+      ],
+      "coverage": {
+        "scope": "pan-canadian"
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "ebooks",
+        "public-domain",
+        "proofreading",
+        "literature",
+        "canada"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "Verified HTTP 200 via direct GET check; title fadedpage.com."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "col-culture-libraries",
+        "added_date": "2026-12-28"
+      },
+      "collection": "canada-culture-archives",
+      "collection_name": "Canadian Culture, Museums, Libraries & Open Media",
+      "jurisdiction": "CA",
+      "city": "",
+      "category_name": "Digital Libraries, Open Books & Archival Repositories",
+      "dimension": "arts-culture-media"
+    },
+    {
+      "id": "glenbow-museum-collections",
+      "name": "Glenbow Museum — Collections, Art & Cultural Belongings",
+      "category": "provincial-civic-museums",
+      "jurisdiction": "AB",
+      "city": "Calgary",
+      "entry_type": [
+        "museum-archive",
+        "archive",
+        "platform"
+      ],
+      "url": "https://glenbow.org/exhibitions-collections/collections/",
+      "summary": "Public collections hub for Glenbow in Calgary covering Western Canadian art, historical objects, archival photographs, manuscripts, and Indigenous cultural belongings.",
+      "creators": [
+        "Glenbow Museum"
+      ],
+      "coverage": {
+        "scope": "provincial-regional"
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "glenbow",
+        "calgary",
+        "alberta",
+        "art",
+        "archives"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "Verified HTTP 200 via direct GET check (redirect from www.glenbow.org/collections/)."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "col-culture-libraries",
+        "added_date": "2026-12-28"
+      },
+      "collection": "canada-culture-archives",
+      "collection_name": "Canadian Culture, Museums, Libraries & Open Media",
+      "category_name": "Provincial, Regional & Civic Museums",
+      "dimension": "arts-culture-media"
+    },
+    {
+      "id": "heritage-guide-crhp-mirror",
+      "name": "Heritage Guide (Open Historic Places Archive)",
+      "category": "heritage-arts-open-data",
+      "entry_type": [
+        "archive",
+        "registry",
+        "platform"
+      ],
+      "url": "https://heritageguide.ca/",
+      "summary": "Independent public-interest archive preserving searchable access to Canadian Register of Historic Places records, descriptions, heritage values, and location metadata.",
+      "creators": [
+        "Heritage Guide Contributors"
+      ],
+      "coverage": {
+        "scope": "pan-canadian"
+      },
+      "access": "free-open",
+      "status": "active",
+      "key_metrics": "Approximately 13,500+ archived historic place records.",
+      "tags": [
+        "historic-places",
+        "crhp",
+        "heritage",
+        "archive",
+        "open-data"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "Verified HTTP 200 via direct GET check; title Heritage Guide | Canada's historic places, kept open."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "col-culture-libraries",
+        "added_date": "2026-12-28"
+      },
+      "collection": "canada-culture-archives",
+      "collection_name": "Canadian Culture, Museums, Libraries & Open Media",
+      "jurisdiction": "CA",
+      "city": "",
+      "category_name": "Cultural Heritage, Historic Places & Arts Open Data",
+      "dimension": "arts-culture-media"
+    },
+    {
+      "id": "heritage-minutes-archive",
+      "name": "Heritage Minutes (Historica Canada)",
+      "category": "encyclopedias-biography",
+      "entry_type": [
+        "archive",
+        "audio-media",
+        "video-timelapse"
+      ],
+      "url": "https://www.historicacanada.ca/productions/minutes",
+      "summary": "Online catalog of short bilingual dramatic vignettes portraying defining moments, figures, and communities in Canadian history, produced for public broadcast and education.",
+      "creators": [
+        "Historica Canada"
+      ],
+      "coverage": {
+        "scope": "pan-canadian"
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "heritage-minutes",
+        "video",
+        "history",
+        "bilingual",
+        "canada"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "Verified HTTP 200 via direct GET check (redirect from /heritageminutes); title Heritage Minutes | Historica Canada."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "col-culture-libraries",
+        "added_date": "2026-12-28"
+      },
+      "collection": "canada-culture-archives",
+      "collection_name": "Canadian Culture, Museums, Libraries & Open Media",
+      "jurisdiction": "CA",
+      "city": "",
+      "category_name": "Encyclopedias, History & Biographical Reference",
+      "dimension": "arts-culture-media"
+    },
+    {
+      "id": "historic-places-canada-2-api",
+      "name": "Historic Places Canada 2",
+      "category": "heritage-arts-open-data",
+      "entry_type": [
+        "registry",
+        "archive",
+        "api-tiles",
+        "platform"
+      ],
+      "url": "https://historicplaces2.ca/",
+      "summary": "Community-maintained bilingual mirror and open API providing continued searchable access to Canadian Register of Historic Places records and coordinates.",
+      "creators": [
+        "Historic Places Canada 2 Contributors"
+      ],
+      "coverage": {
+        "scope": "pan-canadian"
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "historic-places",
+        "api",
+        "bilingual",
+        "heritage",
+        "canada"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "Verified HTTP 200 via direct GET check; title Historic Places Canada | Lieux patrimoniaux du Canada."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "col-culture-libraries",
+        "added_date": "2026-12-28"
+      },
+      "collection": "canada-culture-archives",
+      "collection_name": "Canadian Culture, Museums, Libraries & Open Media",
+      "jurisdiction": "CA",
+      "city": "",
+      "category_name": "Cultural Heritage, Historic Places & Arts Open Data",
+      "dimension": "arts-culture-media"
+    },
+    {
+      "id": "historica-canada",
+      "name": "Historica Canada",
+      "category": "encyclopedias-biography",
+      "entry_type": [
+        "platform",
+        "archive"
+      ],
+      "url": "https://www.historicacanada.ca/",
+      "summary": "National charitable organization operating bilingual Canadian history and citizenship education programs, public-interest digital archives, and educational resources.",
+      "creators": [
+        "Historica Canada"
+      ],
+      "coverage": {
+        "scope": "pan-canadian"
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "history",
+        "education",
+        "citizenship",
+        "canada",
+        "bilingual"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "Verified HTTP 200 via direct GET check; title Historica Canada."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "col-culture-libraries",
+        "added_date": "2026-12-28"
+      },
+      "collection": "canada-culture-archives",
+      "collection_name": "Canadian Culture, Museums, Libraries & Open Media",
+      "jurisdiction": "CA",
+      "city": "",
+      "category_name": "Encyclopedias, History & Biographical Reference",
+      "dimension": "arts-culture-media"
+    },
+    {
+      "id": "historic-places-canada",
+      "name": "HistoricPlaces.ca (Canadian Register of Historic Places)",
+      "category": "heritage-arts-open-data",
+      "entry_type": [
+        "registry",
+        "archive",
+        "platform"
+      ],
+      "url": "https://www.historicplaces.ca/en/home-accueil.aspx",
+      "summary": "Legacy pan-Canadian searchable register of federally, provincially, territorially, and municipally recognized historic places, documenting heritage values and character-defining elements.",
+      "creators": [
+        "Parks Canada",
+        "Federal/Provincial/Territorial Partners"
+      ],
+      "coverage": {
+        "scope": "pan-canadian"
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "historic-places",
+        "heritage",
+        "registry",
+        "parks-canada",
+        "architecture"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "Verified HTTP 200 via direct GET check; title HistoricPlaces.ca - Home."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "col-culture-libraries",
+        "added_date": "2026-12-28"
+      },
+      "notes": "Parks Canada announced planned retirement of the legacy web platform in spring 2026; see independent archival mirrors such as Heritage Guide.",
+      "collection": "canada-culture-archives",
+      "collection_name": "Canadian Culture, Museums, Libraries & Open Media",
+      "jurisdiction": "CA",
+      "city": "",
+      "category_name": "Cultural Heritage, Historic Places & Arts Open Data",
+      "dimension": "arts-culture-media"
+    },
+    {
+      "id": "ingenium-open-data",
+      "name": "Ingenium Open Government Datasets",
+      "category": "national-museums-galleries",
+      "entry_type": [
+        "open-data-portal",
+        "dataset",
+        "museum-archive"
+      ],
+      "url": "https://search.open.canada.ca/opendata/?owner_org=ingenium",
+      "summary": "Open Government Portal holdings published by Ingenium, covering Canada's Agriculture and Food Museum, Aviation and Space Museum, and Science and Technology Museum.",
+      "creators": [
+        "Ingenium – Canada's Museums of Science and Innovation"
+      ],
+      "coverage": {
+        "scope": "pan-canadian"
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "ingenium",
+        "science-museum",
+        "aviation",
+        "open-data",
+        "canada"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "Verified HTTP 200 via direct GET check on search.open.canada.ca; ingeniumcanada.org returns WAF 403."
+      },
+      "provenance": {
+        "discovered_via": "open-data-portal",
+        "added_by": "col-culture-libraries",
+        "added_date": "2026-12-28"
+      },
+      "notes": "Ingenium's main institutional website (ingeniumcanada.org) blocks automated fetches with HTTP 403.",
+      "collection": "canada-culture-archives",
+      "collection_name": "Canadian Culture, Museums, Libraries & Open Media",
+      "jurisdiction": "CA",
+      "city": "",
+      "category_name": "National Museums, Galleries & Performing Arts",
+      "dimension": "arts-culture-media"
+    },
+    {
+      "id": "internet-archive-canada",
+      "name": "Internet Archive Canada",
+      "category": "digital-libraries-books",
+      "entry_type": [
+        "archive",
+        "platform"
+      ],
+      "url": "https://internetarchivecanada.org/",
+      "summary": "Independent Canadian non-profit digital library affiliated with the Internet Archive since 2006, preserving Canadian books, government publications, web history, and cultural heritage.",
+      "creators": [
+        "Internet Archive Canada"
+      ],
+      "year_published": 2006,
+      "coverage": {
+        "scope": "pan-canadian"
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "internet-archive",
+        "digital-library",
+        "preservation",
+        "books",
+        "canada"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "Verified HTTP 200 via direct GET check; title Internet Archive Canada."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "col-culture-libraries",
+        "added_date": "2026-12-28"
+      },
+      "collection": "canada-culture-archives",
+      "collection_name": "Canadian Culture, Museums, Libraries & Open Media",
+      "jurisdiction": "CA",
+      "city": "",
+      "category_name": "Digital Libraries, Open Books & Archival Repositories",
+      "dimension": "arts-culture-media"
+    },
+    {
+      "id": "ia-toronto-public-collection",
+      "name": "Internet Archive — Toronto Digitization Collection",
+      "category": "digital-libraries-books",
+      "jurisdiction": "ON",
+      "city": "Toronto",
+      "entry_type": [
+        "archive",
+        "dataset",
+        "document"
+      ],
+      "url": "https://archive.org/details/toronto",
+      "summary": "Large open-access Internet Archive collection of historical books, city directories, civic publications, and Canadiana digitized by Toronto-area research libraries.",
+      "creators": [
+        "Internet Archive",
+        "Toronto Partner Libraries"
+      ],
+      "coverage": {
+        "scope": "municipal-local"
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "internet-archive",
+        "toronto",
+        "books",
+        "digitized",
+        "public-domain"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "Verified HTTP 200 via direct GET check on archive.org/details/toronto."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "col-culture-libraries",
+        "added_date": "2026-12-28"
+      },
+      "collection": "canada-culture-archives",
+      "collection_name": "Canadian Culture, Museums, Libraries & Open Media",
+      "category_name": "Digital Libraries, Open Books & Archival Repositories",
+      "dimension": "arts-culture-media"
+    },
+    {
+      "id": "john-bland-canadian-architecture-collection",
+      "name": "John Bland Canadian Architecture Collection (McGill)",
+      "category": "digital-libraries-books",
+      "jurisdiction": "QC",
+      "city": "Montréal",
+      "entry_type": [
+        "archive",
+        "museum-archive",
+        "platform"
+      ],
+      "url": "https://archivalcollections.library.mcgill.ca/index.php/canadian-architecture-collection",
+      "summary": "Digitized archival catalogue of architectural drawings, photographs, plans, and project records documenting Canadian and Montréal built heritage, maintained by McGill University Library.",
+      "creators": [
+        "McGill University Library"
+      ],
+      "coverage": {
+        "scope": "pan-canadian"
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "architecture",
+        "mcgill",
+        "montreal",
+        "archives",
+        "heritage"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "Verified HTTP 200 via direct GET check (redirect from cac.mcgill.ca/home/cover.htm)."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "col-culture-libraries",
+        "added_date": "2026-12-28"
+      },
+      "collection": "canada-culture-archives",
+      "collection_name": "Canadian Culture, Museums, Libraries & Open Media",
+      "category_name": "Digital Libraries, Open Books & Archival Repositories",
+      "dimension": "arts-culture-media"
+    },
+    {
+      "id": "library-and-archives-canada",
+      "name": "Library and Archives Canada / Bibliothèque et Archives Canada",
+      "category": "national-museums-galleries",
+      "entry_type": [
+        "platform",
+        "archive",
+        "museum-archive"
+      ],
+      "url": "https://www.canada.ca/en/library-archives.html",
+      "summary": "Federal institution preserving and providing public access to Canada's documentary heritage, federal government records, genealogical resources, photographs, maps, and published works.",
+      "creators": [
+        "Library and Archives Canada",
+        "Government of Canada"
+      ],
+      "coverage": {
+        "scope": "pan-canadian"
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "lac",
+        "bac",
+        "national-library",
+        "national-archives",
+        "canada"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "Verified HTTP 200 via direct GET check (redirect from library-archives.canada.ca/eng/)."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "col-culture-libraries",
+        "added_date": "2026-12-28"
+      },
+      "notes": "The dedicated Collection Search subdomain (recherche-collection-search.bac-lac.gc.ca) returns WAF 403 to automated HTTP checks.",
+      "collection": "canada-culture-archives",
+      "collection_name": "Canadian Culture, Museums, Libraries & Open Media",
+      "jurisdiction": "CA",
+      "city": "",
+      "category_name": "National Museums, Galleries & Performing Arts",
+      "dimension": "arts-culture-media"
+    },
+    {
+      "id": "mcmichael-canadian-art-collection",
+      "name": "McMichael Canadian Art Collection",
+      "category": "provincial-civic-museums",
+      "jurisdiction": "ON",
+      "city": "Kleinburg",
+      "entry_type": [
+        "museum-archive",
+        "platform"
+      ],
+      "url": "https://mcmichael.com/",
+      "summary": "Major public gallery in Kleinburg dedicated exclusively to Canadian art, including the Group of Seven, Tom Thomson, Indigenous artists, and contemporary Canadian creators.",
+      "creators": [
+        "McMichael Canadian Art Collection"
+      ],
+      "coverage": {
+        "scope": "provincial-regional"
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "mcmichael",
+        "group-of-seven",
+        "art",
+        "ontario",
+        "gallery"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "Verified HTTP 200 via direct GET check; title Home to the Art of Canada | McMichael Canadian Art Collection."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "col-culture-libraries",
+        "added_date": "2026-12-28"
+      },
+      "collection": "canada-culture-archives",
+      "collection_name": "Canadian Culture, Museums, Libraries & Open Media",
+      "category_name": "Provincial, Regional & Civic Museums",
+      "dimension": "arts-culture-media"
+    },
+    {
+      "id": "mmfa-collections-online",
+      "name": "Montreal Museum of Fine Arts — Collections Online",
+      "category": "provincial-civic-museums",
+      "jurisdiction": "QC",
+      "city": "Montréal",
+      "entry_type": [
+        "museum-archive",
+        "platform"
+      ],
+      "url": "https://www.mbam.qc.ca/en/collections/",
+      "summary": "Online collections portal of the Montreal Museum of Fine Arts (MBAM) covering Quebec and Canadian art, Inuit art, international fine art, decorative arts, and contemporary works.",
+      "creators": [
+        "Montreal Museum of Fine Arts"
+      ],
+      "coverage": {
+        "scope": "provincial-regional"
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "mmfa",
+        "mbam",
+        "art",
+        "montreal",
+        "quebec"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "Verified HTTP 200 via direct GET check; title The Collections online | Montreal Museum of Fine Arts."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "col-culture-libraries",
+        "added_date": "2026-12-28"
+      },
+      "collection": "canada-culture-archives",
+      "collection_name": "Canadian Culture, Museums, Libraries & Open Media",
+      "category_name": "Provincial, Regional & Civic Museums",
+      "dimension": "arts-culture-media"
+    },
+    {
+      "id": "moa-ubc-museum-anthropology",
+      "name": "Museum of Anthropology at UBC (MOA)",
+      "category": "provincial-civic-museums",
+      "jurisdiction": "BC",
+      "city": "Vancouver",
+      "entry_type": [
+        "museum-archive",
+        "platform"
+      ],
+      "url": "https://moa.ubc.ca/",
+      "summary": "Renowned university museum of world arts and cultures in Vancouver featuring extensive Northwest Coast First Nations works, global ethnographic collections, and library archives.",
+      "creators": [
+        "University of British Columbia"
+      ],
+      "coverage": {
+        "scope": "provincial-regional"
+      },
+      "access": "free-open",
+      "status": "active",
+      "key_metrics": "Approximately 50,000 objects referenced in MOA online collection.",
+      "tags": [
+        "moa",
+        "ubc",
+        "anthropology",
+        "vancouver",
+        "museum"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "Verified HTTP 200 via direct GET check; title Home - Museum of Anthropology at UBC."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "col-culture-libraries",
+        "added_date": "2026-12-28"
+      },
+      "notes": "The standalone collection-online.moa.ubc.ca subdomain timed out during automated checks.",
+      "collection": "canada-culture-archives",
+      "collection_name": "Canadian Culture, Museums, Libraries & Open Media",
+      "category_name": "Provincial, Regional & Civic Museums",
+      "dimension": "arts-culture-media"
+    },
+    {
+      "id": "museum-of-vancouver",
+      "name": "Museum of Vancouver",
+      "category": "provincial-civic-museums",
+      "jurisdiction": "BC",
+      "city": "Vancouver",
+      "entry_type": [
+        "museum-archive",
+        "platform"
+      ],
+      "url": "https://museumofvancouver.ca/",
+      "summary": "Largest civic museum in Canada exploring Vancouver's social, urban, Indigenous, and natural history through exhibitions, community partnerships, and public collection access.",
+      "creators": [
+        "Museum of Vancouver"
+      ],
+      "coverage": {
+        "scope": "municipal-local"
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "mov",
+        "vancouver",
+        "civic-museum",
+        "history",
+        "british-columbia"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "Verified HTTP 200 via direct GET check; title MOV | Museum of Vancouver."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "col-culture-libraries",
+        "added_date": "2026-12-28"
+      },
+      "collection": "canada-culture-archives",
+      "collection_name": "Canadian Culture, Museums, Libraries & Open Media",
+      "category_name": "Provincial, Regional & Civic Museums",
+      "dimension": "arts-culture-media"
+    },
+    {
+      "id": "mnbaq-collections",
+      "name": "Musée national des beaux-arts du Québec — Collections",
+      "category": "provincial-civic-museums",
+      "jurisdiction": "QC",
+      "city": "Québec City",
+      "entry_type": [
+        "museum-archive",
+        "platform"
+      ],
+      "url": "https://www.mnbaq.org/en/collections",
+      "summary": "Digital collections portal of Quebec's national fine arts museum highlighting historical, modern, contemporary, Inuit, and decorative artworks from Quebec artists.",
+      "creators": [
+        "Musée national des beaux-arts du Québec"
+      ],
+      "coverage": {
+        "scope": "provincial-regional"
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "mnbaq",
+        "art",
+        "quebec-city",
+        "quebec",
+        "museum"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "Verified HTTP 200 via direct GET check; title Our Collections | Musée national des beaux-arts du Québec - MNBAQ."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "col-culture-libraries",
+        "added_date": "2026-12-28"
+      },
+      "collection": "canada-culture-archives",
+      "collection_name": "Canadian Culture, Museums, Libraries & Open Media",
+      "category_name": "Provincial, Regional & Civic Museums",
+      "dimension": "arts-culture-media"
+    },
+    {
+      "id": "national-arts-centre",
+      "name": "National Arts Centre / Centre national des Arts",
+      "category": "national-museums-galleries",
+      "entry_type": [
+        "platform",
+        "audio-media"
+      ],
+      "url": "https://nac-cna.ca/en/",
+      "summary": "Canada's bilingual national performing arts hub presenting music, theatre, dance, and Indigenous theatre programming alongside digital cultural archives and educational resources.",
+      "creators": [
+        "National Arts Centre"
+      ],
+      "coverage": {
+        "scope": "pan-canadian"
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "performing-arts",
+        "music",
+        "theatre",
+        "bilingual",
+        "ottawa"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "Verified HTTP 200 via direct GET check; title National Arts Centre | Canada is our stage."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "col-culture-libraries",
+        "added_date": "2026-12-28"
+      },
+      "collection": "canada-culture-archives",
+      "collection_name": "Canadian Culture, Museums, Libraries & Open Media",
+      "jurisdiction": "CA",
+      "city": "",
+      "category_name": "National Museums, Galleries & Performing Arts",
+      "dimension": "arts-culture-media"
+    },
+    {
+      "id": "national-gallery-of-canada",
+      "name": "National Gallery of Canada Collection",
+      "category": "national-museums-galleries",
+      "entry_type": [
+        "museum-archive",
+        "platform"
+      ],
+      "url": "https://www.gallery.ca/collection",
+      "summary": "Official online collection gateway for Canada's national art museum in Ottawa, spanning Indigenous, historical Canadian, contemporary, European, and photographic works.",
+      "creators": [
+        "National Gallery of Canada"
+      ],
+      "coverage": {
+        "scope": "pan-canadian"
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "art",
+        "museum",
+        "gallery",
+        "ottawa",
+        "canada"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "search-snippet",
+        "confidence": "medium",
+        "notes": "Official HTTPS URL confirmed via web search; automated HTTP requests receive WAF 403."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "col-culture-libraries",
+        "added_date": "2026-12-28"
+      },
+      "notes": "French portal is hosted at beaux-arts.ca (also WAF-protected).",
+      "collection": "canada-culture-archives",
+      "collection_name": "Canadian Culture, Museums, Libraries & Open Media",
+      "jurisdiction": "CA",
+      "city": "",
+      "category_name": "National Museums, Galleries & Performing Arts",
+      "dimension": "arts-culture-media"
+    },
+    {
+      "id": "national-trust-for-canada",
+      "name": "National Trust for Canada",
+      "category": "heritage-arts-open-data",
+      "entry_type": [
+        "platform",
+        "archive",
+        "document"
+      ],
+      "url": "https://nationaltrustcanada.ca/",
+      "summary": "National charitable heritage organization publishing endangered places lists, heritage conservation policy updates, regeneration resources, and national cultural site directories.",
+      "creators": [
+        "National Trust for Canada"
+      ],
+      "coverage": {
+        "scope": "pan-canadian"
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "heritage",
+        "conservation",
+        "historic-places",
+        "nonprofit",
+        "canada"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "Verified HTTP 200 via direct GET check; title Home - National Trust for Canada - Bringing heritage to life."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "col-culture-libraries",
+        "added_date": "2026-12-28"
+      },
+      "collection": "canada-culture-archives",
+      "collection_name": "Canadian Culture, Museums, Libraries & Open Media",
+      "jurisdiction": "CA",
+      "city": "",
+      "category_name": "Cultural Heritage, Historic Places & Arts Open Data",
+      "dimension": "arts-culture-media"
+    },
+    {
+      "id": "ontario-heritage-trust",
+      "name": "Ontario Heritage Trust",
+      "category": "heritage-arts-open-data",
+      "jurisdiction": "ON",
+      "entry_type": [
+        "registry",
+        "archive",
+        "platform"
+      ],
+      "url": "https://www.heritagetrust.on.ca/",
+      "summary": "Provincial heritage agency preserving and documenting Ontario's architectural, natural, and cultural heritage sites, provincial plaque database, and Doors Open Ontario listings.",
+      "creators": [
+        "Ontario Heritage Trust"
+      ],
+      "coverage": {
+        "scope": "provincial-regional"
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "heritage",
+        "ontario",
+        "plaques",
+        "historic-sites",
+        "doors-open"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "Verified HTTP 200 via direct GET check; title Ontario Heritage Trust | Home."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "col-culture-libraries",
+        "added_date": "2026-12-28"
+      },
+      "collection": "canada-culture-archives",
+      "collection_name": "Canadian Culture, Museums, Libraries & Open Media",
+      "city": "",
+      "category_name": "Cultural Heritage, Historic Places & Arts Open Data",
+      "dimension": "arts-culture-media"
+    },
+    {
+      "id": "ourdigitalworld-network",
+      "name": "OurDigitalWorld",
+      "category": "digital-libraries-books",
+      "jurisdiction": "ON",
+      "entry_type": [
+        "platform",
+        "archive"
+      ],
+      "url": "https://ourdigitalworld.org/",
+      "summary": "Canadian non-profit supporting libraries, archives, museums, and historical societies with open-access digital collection hosting, newspaper digitization, and cultural heritage tools.",
+      "creators": [
+        "OurDigitalWorld"
+      ],
+      "coverage": {
+        "scope": "provincial-regional"
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "digitization",
+        "newspapers",
+        "libraries",
+        "ontario",
+        "heritage"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "Verified HTTP 200 via curl check (urllib received WAF 403)."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "col-culture-libraries",
+        "added_date": "2026-12-28"
+      },
+      "collection": "canada-culture-archives",
+      "collection_name": "Canadian Culture, Museums, Libraries & Open Media",
+      "city": "",
+      "category_name": "Digital Libraries, Open Books & Archival Repositories",
+      "dimension": "arts-culture-media"
+    },
+    {
+      "id": "peels-prairie-provinces",
+      "name": "Peel's Prairie Provinces",
+      "category": "digital-libraries-books",
+      "jurisdiction": "AB",
+      "entry_type": [
+        "archive",
+        "document",
+        "platform"
+      ],
+      "url": "https://library.ualberta.ca/peel",
+      "summary": "University of Alberta Library digital collection documenting Western Canada and the Prairie provinces through digitized books, newspapers, postcards, maps, and historical ephemera.",
+      "creators": [
+        "University of Alberta Library"
+      ],
+      "coverage": {
+        "scope": "provincial-regional"
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "prairies",
+        "western-canada",
+        "newspapers",
+        "postcards",
+        "ualberta"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "Verified HTTP 200 via direct GET check (redirect from peel.library.ualberta.ca); title Peel Prairie Provinces."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "col-culture-libraries",
+        "added_date": "2026-12-28"
+      },
+      "collection": "canada-culture-archives",
+      "collection_name": "Canadian Culture, Museums, Libraries & Open Media",
+      "city": "",
+      "category_name": "Digital Libraries, Open Books & Archival Repositories",
+      "dimension": "arts-culture-media"
+    },
+    {
+      "id": "project-gutenberg-canada",
+      "name": "Project Gutenberg Canada",
+      "category": "digital-libraries-books",
+      "entry_type": [
+        "archive",
+        "document",
+        "platform"
+      ],
+      "url": "https://gutenberg.ca/",
+      "summary": "Online digital library hosting public-domain English and French literary works, classic books, and Canadian texts; currently operated under the World Library Foundation.",
+      "creators": [
+        "Project Gutenberg Canada",
+        "World Library Foundation"
+      ],
+      "coverage": {
+        "scope": "pan-canadian"
+      },
+      "access": "free-open",
+      "status": "active",
+      "formats": [
+        "HTML",
+        "EPUB",
+        "TXT"
+      ],
+      "tags": [
+        "ebooks",
+        "public-domain",
+        "literature",
+        "bilingual",
+        "canada"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "Verified HTTP 200 via direct GET check; title Project Gutenberg Canada | Classic Books in English and French."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "col-culture-libraries",
+        "added_date": "2026-12-28"
+      },
+      "notes": "Independent from US-based Project Gutenberg (gutenberg.org).",
+      "collection": "canada-culture-archives",
+      "collection_name": "Canadian Culture, Museums, Libraries & Open Media",
+      "jurisdiction": "CA",
+      "city": "",
+      "category_name": "Digital Libraries, Open Books & Archival Repositories",
+      "dimension": "arts-culture-media"
+    },
+    {
+      "id": "provincial-archives-alberta",
+      "name": "Provincial Archives of Alberta",
+      "category": "digital-libraries-books",
+      "jurisdiction": "AB",
+      "city": "Edmonton",
+      "entry_type": [
+        "archive",
+        "museum-archive",
+        "platform"
+      ],
+      "url": "https://www.provincialarchives.alberta.ca/",
+      "summary": "Provincial repository preserving Alberta's government records, private papers, photographs, maps, film, and sound recordings for public research and cultural memory.",
+      "creators": [
+        "Government of Alberta"
+      ],
+      "coverage": {
+        "scope": "provincial-regional"
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "archives",
+        "alberta",
+        "edmonton",
+        "history",
+        "government-records"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "Verified HTTP 200 via direct GET check; title Provincial Archives of Alberta."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "col-culture-libraries",
+        "added_date": "2026-12-28"
+      },
+      "collection": "canada-culture-archives",
+      "collection_name": "Canadian Culture, Museums, Libraries & Open Media",
+      "category_name": "Digital Libraries, Open Books & Archival Repositories",
+      "dimension": "arts-culture-media"
+    },
+    {
+      "id": "radio-canada-archives",
+      "name": "Radio-Canada Archives",
+      "category": "media-broadcast-archives",
+      "entry_type": [
+        "archive",
+        "audio-media",
+        "platform"
+      ],
+      "url": "https://ici.radio-canada.ca/source/archives",
+      "summary": "French-language public broadcaster archival hub presenting curated television, radio, and digital news segments documenting Quebec and Canadian society and culture.",
+      "creators": [
+        "CBC / Radio-Canada"
+      ],
+      "coverage": {
+        "scope": "pan-canadian"
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "radio-canada",
+        "broadcast",
+        "french",
+        "archives",
+        "media"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "Verified HTTP 200 via direct GET check (redirect from /archives); title Archives | Radio-Canada."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "col-culture-libraries",
+        "added_date": "2026-12-28"
+      },
+      "collection": "canada-culture-archives",
+      "collection_name": "Canadian Culture, Museums, Libraries & Open Media",
+      "jurisdiction": "CA",
+      "city": "",
+      "category_name": "Broadcast, Film, Audio & Open Media Archives",
+      "dimension": "arts-culture-media"
+    },
+    {
+      "id": "royal-alberta-museum-collections",
+      "name": "Royal Alberta Museum Collections",
+      "category": "provincial-civic-museums",
+      "jurisdiction": "AB",
+      "city": "Edmonton",
+      "entry_type": [
+        "museum-archive",
+        "platform"
+      ],
+      "url": "https://www.royalalbertamuseum.ca/collections",
+      "summary": "Overview and gateway to the Royal Alberta Museum's cultural and natural history collections in Edmonton, encompassing archaeology, ethnology, botany, geology, and vertebrate palaeontology.",
+      "creators": [
+        "Royal Alberta Museum"
+      ],
+      "coverage": {
+        "scope": "provincial-regional"
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "ram",
+        "museum",
+        "alberta",
+        "edmonton",
+        "natural-history"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "Verified HTTP 200 via direct GET check; title Collections | Royal Alberta Museum."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "col-culture-libraries",
+        "added_date": "2026-12-28"
+      },
+      "collection": "canada-culture-archives",
+      "collection_name": "Canadian Culture, Museums, Libraries & Open Media",
+      "category_name": "Provincial, Regional & Civic Museums",
+      "dimension": "arts-culture-media"
+    },
+    {
+      "id": "royal-bc-museum",
+      "name": "Royal BC Museum",
+      "category": "provincial-civic-museums",
+      "jurisdiction": "BC",
+      "city": "Victoria",
+      "entry_type": [
+        "museum-archive",
+        "platform"
+      ],
+      "url": "https://rbcm.ca/",
+      "summary": "Provincial museum and archives of British Columbia in Victoria stewarding natural history, human history, and documentary heritage collections documenting BC's peoples and ecosystems.",
+      "creators": [
+        "Royal BC Museum"
+      ],
+      "coverage": {
+        "scope": "provincial-regional"
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "rbcm",
+        "museum",
+        "british-columbia",
+        "victoria",
+        "archives"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "Verified HTTP 200 via direct GET check (redirect from royalbcmuseum.bc.ca); title Royal BC Museum."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "col-culture-libraries",
+        "added_date": "2026-12-28"
+      },
+      "notes": "The separate collections subdomain displays an automated browser-verification check.",
+      "collection": "canada-culture-archives",
+      "collection_name": "Canadian Culture, Museums, Libraries & Open Media",
+      "category_name": "Provincial, Regional & Civic Museums",
+      "dimension": "arts-culture-media"
+    },
+    {
+      "id": "royal-ontario-museum-collections",
+      "name": "Royal Ontario Museum Online Collections",
+      "category": "provincial-civic-museums",
+      "jurisdiction": "ON",
+      "city": "Toronto",
+      "entry_type": [
+        "museum-archive",
+        "platform"
+      ],
+      "url": "https://collections.rom.on.ca/",
+      "summary": "Digitized online collections portal for the Royal Ontario Museum in Toronto, showcasing natural history specimens, world cultures, archaeology, art, and Canadian historical objects.",
+      "creators": [
+        "Royal Ontario Museum"
+      ],
+      "coverage": {
+        "scope": "provincial-regional"
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "rom",
+        "museum",
+        "toronto",
+        "natural-history",
+        "collections"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "search-snippet",
+        "confidence": "medium",
+        "notes": "Official HTTPS URL confirmed via web search; automated HTTP requests receive WAF 403."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "col-culture-libraries",
+        "added_date": "2026-12-28"
+      },
+      "collection": "canada-culture-archives",
+      "collection_name": "Canadian Culture, Museums, Libraries & Open Media",
+      "category_name": "Provincial, Regional & Civic Museums",
+      "dimension": "arts-culture-media"
+    },
+    {
+      "id": "textile-museum-of-canada",
+      "name": "Textile Museum of Canada — Collection Spotlight",
+      "category": "provincial-civic-museums",
+      "jurisdiction": "ON",
+      "city": "Toronto",
+      "entry_type": [
+        "museum-archive",
+        "archive"
+      ],
+      "url": "https://textilemuseum.ca/collection/",
+      "summary": "Specialized museum collection portal in Toronto documenting textiles, garments, weaving traditions, and material culture from Canada and across the globe.",
+      "creators": [
+        "Textile Museum of Canada"
+      ],
+      "coverage": {
+        "scope": "municipal-local"
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "textiles",
+        "museum",
+        "toronto",
+        "material-culture",
+        "ontario"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "Verified HTTP 200 via direct GET check; title Collection Spotlight Archives - Textile Museum of Canada."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "col-culture-libraries",
+        "added_date": "2026-12-28"
+      },
+      "collection": "canada-culture-archives",
+      "collection_name": "Canadian Culture, Museums, Libraries & Open Media",
+      "category_name": "Provincial, Regional & Civic Museums",
+      "dimension": "arts-culture-media"
+    },
+    {
+      "id": "the-canadian-encyclopedia",
+      "name": "The Canadian Encyclopedia",
+      "category": "encyclopedias-biography",
+      "entry_type": [
+        "platform",
+        "archive"
+      ],
+      "url": "https://www.thecanadianencyclopedia.ca/en",
+      "summary": "Bilingual national reference encyclopedia publishing peer-reviewed articles, timelines, and study guides across Canadian history, Indigenous peoples, culture, geography, politics, and science.",
+      "creators": [
+        "Historica Canada"
+      ],
+      "coverage": {
+        "scope": "pan-canadian"
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "encyclopedia",
+        "bilingual",
+        "history",
+        "canada",
+        "reference"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "search-snippet",
+        "confidence": "medium",
+        "notes": "Official HTTPS site confirmed via web search; automated HTTP requests receive WAF 403."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "col-culture-libraries",
+        "added_date": "2026-12-28"
+      },
+      "notes": "French edition is accessible at thecanadianencyclopedia.ca/fr.",
+      "collection": "canada-culture-archives",
+      "collection_name": "Canadian Culture, Museums, Libraries & Open Media",
+      "jurisdiction": "CA",
+      "city": "",
+      "category_name": "Encyclopedias, History & Biographical Reference",
+      "dimension": "arts-culture-media"
+    },
+    {
+      "id": "ia-thomas-fisher-canadiana",
+      "name": "Thomas Fisher Canadiana Collection (Internet Archive)",
+      "category": "digital-libraries-books",
+      "jurisdiction": "ON",
+      "city": "Toronto",
+      "entry_type": [
+        "archive",
+        "document"
+      ],
+      "url": "https://archive.org/details/thomasfishercanadiana",
+      "summary": "Digitized early Canadian books, pamphlets, travelogues, and historical documents from the University of Toronto's Thomas Fisher Rare Book Library hosted on the Internet Archive.",
+      "creators": [
+        "Thomas Fisher Rare Book Library",
+        "University of Toronto",
+        "Internet Archive"
+      ],
+      "coverage": {
+        "scope": "pan-canadian"
+      },
+      "access": "free-open",
+      "status": "active",
+      "tags": [
+        "canadiana",
+        "rare-books",
+        "uoft",
+        "internet-archive",
+        "history"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "Verified HTTP 200 via direct GET check on archive.org/details/thomasfishercanadiana."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "col-culture-libraries",
+        "added_date": "2026-12-28"
+      },
+      "collection": "canada-culture-archives",
+      "collection_name": "Canadian Culture, Museums, Libraries & Open Media",
+      "category_name": "Digital Libraries, Open Books & Archival Repositories",
+      "dimension": "arts-culture-media"
+    },
+    {
+      "id": "winnipeg-art-gallery-qaumajuq",
+      "name": "WAG-Qaumajuq (Winnipeg Art Gallery)",
+      "category": "provincial-civic-museums",
+      "jurisdiction": "MB",
+      "city": "Winnipeg",
+      "entry_type": [
+        "museum-archive",
+        "platform"
+      ],
+      "url": "https://www.wag.ca/",
+      "summary": "Manitoba's flagship public art gallery housing the Qaumajuq Inuit art centre and one of the world's largest public collections of contemporary Inuit art alongside historical and modern works.",
+      "creators": [
+        "Winnipeg Art Gallery"
+      ],
+      "coverage": {
+        "scope": "provincial-regional"
+      },
+      "access": "free-open",
+      "status": "active",
+      "key_metrics": "Over 27,000 artworks in the permanent collection.",
+      "tags": [
+        "wag",
+        "qaumajuq",
+        "inuit-art",
+        "winnipeg",
+        "manitoba"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "Verified HTTP 200 via direct GET check; title Home » WAG."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "col-culture-libraries",
+        "added_date": "2026-12-28"
+      },
+      "collection": "canada-culture-archives",
+      "collection_name": "Canadian Culture, Museums, Libraries & Open Media",
+      "category_name": "Provincial, Regional & Civic Museums",
+      "dimension": "arts-culture-media"
+    },
+    {
+      "id": "wikimedia-commons-canada",
+      "name": "Wikimedia Commons — Category:Canada",
+      "category": "media-broadcast-archives",
+      "entry_type": [
+        "archive",
+        "audio-media",
+        "platform"
+      ],
+      "url": "https://commons.wikimedia.org/wiki/Category:Canada",
+      "summary": "Open-licensed repository of photographs, historical scans, maps, audio recordings, and video media depicting Canadian geography, culture, architecture, and history.",
+      "creators": [
+        "Wikimedia Commons Contributors"
+      ],
+      "coverage": {
+        "scope": "global-with-canada"
+      },
+      "access": "free-open",
+      "status": "active",
+      "license": "Creative Commons / Public Domain (per file)",
+      "tags": [
+        "wikimedia",
+        "open-media",
+        "creative-commons",
+        "photos",
+        "canada"
+      ],
+      "last_verified": "2026-12-28",
+      "verification": {
+        "method": "fetched-page",
+        "confidence": "high",
+        "notes": "Verified HTTP 200 via direct GET check; title Category:Canada - Wikimedia Commons."
+      },
+      "provenance": {
+        "discovered_via": "web-search",
+        "added_by": "col-culture-libraries",
+        "added_date": "2026-12-28"
+      },
+      "collection": "canada-culture-archives",
+      "collection_name": "Canadian Culture, Museums, Libraries & Open Media",
+      "jurisdiction": "CA",
+      "city": "",
+      "category_name": "Broadcast, Film, Audio & Open Media Archives",
+      "dimension": "arts-culture-media"
+    }
+  ]
+}

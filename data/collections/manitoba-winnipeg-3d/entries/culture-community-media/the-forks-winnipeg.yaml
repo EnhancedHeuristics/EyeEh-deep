@@ -1,0 +1,30 @@
+id: the-forks-winnipeg
+name: The Forks National & Historic Site Hub
+category: culture-community-media
+city: Winnipeg
+entry_type:
+  - platform
+url: https://www.theforks.com/
+summary: Official portal for The Forks at the confluence of the Red and Assiniboine rivers in downtown Winnipeg, documenting river trail conditions, heritage grounds, and public civic space.
+creators:
+  - The Forks North Portage Partnership
+coverage:
+  scope: winnipeg-city
+  area_notes: Red and Assiniboine river confluence, downtown Winnipeg.
+access: free-open
+status: active
+tags:
+  - winnipeg
+  - the-forks
+  - red-river
+  - assiniboine
+  - heritage
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+  notes: HTTP 200 verified ('Home Page | The Forks').
+provenance:
+  discovered_via: web-search
+  added_by: enrich-west-prairies
+  added_date: '2026-12-28'

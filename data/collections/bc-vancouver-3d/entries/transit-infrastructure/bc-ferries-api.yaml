@@ -1,0 +1,38 @@
+id: bc-ferries-api
+name: BC Ferries Unofficial Public API
+category: transit-infrastructure
+entry_type:
+  - source-code
+  - api-tiles
+  - telemetry-feed
+url: https://github.com/samuel-pratt/bc-ferries-api
+repo_url: https://github.com/samuel-pratt/bc-ferries-api
+summary: Open-source public API providing JSON access to current BC Ferries schedules, sailing capacities, and service notices connecting Vancouver Island, the Lower Mainland, and coastal communities.
+creators:
+  - Samuel Pratt
+last_updated: '2026-12-23'
+coverage:
+  scope: bc-provincial
+  area_notes: BC Ferries coastal marine routes.
+access: free-open
+status: active
+license: MIT
+open_source: true
+formats:
+  - JSON
+key_metrics: 44 GitHub stars; MIT license; pushed 2026-12-23
+tags:
+  - bc-ferries
+  - marine
+  - api
+  - transit
+  - open-source
+last_verified: '2026-12-28'
+verification:
+  method: github-api
+  confidence: high
+  notes: Verified via GitHub API (44 stars, MIT, pushed 2026-12-23).
+provenance:
+  discovered_via: github
+  added_by: enrich-west-prairies
+  added_date: '2026-12-28'

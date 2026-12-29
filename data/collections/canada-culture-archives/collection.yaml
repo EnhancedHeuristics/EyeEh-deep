@@ -1,0 +1,27 @@
+id: canada-culture-archives
+name: Canadian Culture, Museums, Libraries & Open Media
+name_fr: Culture canadienne, musées, bibliothèques et médias ouverts
+summary: Curated index of Canadian cultural encyclopedias, biographical dictionaries, national and provincial museum collections, public digital libraries, archival portals, broadcast and film archives, open media repositories, and arts open data.
+summary_fr: Répertoire organisé d'encyclopédies culturelles canadiennes, de dictionnaires biographiques, de collections muséales nationales et provinciales, de bibliothèques numériques publiques, de portails d'archives, d'archives audiovisuelles et de données ouvertes culturelles.
+jurisdiction: CA
+dimensions:
+  - arts-culture-media
+status: active
+coverage_scopes:
+  - pan-canadian
+  - provincial-regional
+  - municipal-local
+  - thematic-national
+  - global-with-canada
+maintainer: TitanHold / EyeEh-deep
+roadmap_doc: docs/ROADMAP.md
+created_date: '2026-12-28'
+tags:
+  - canada
+  - culture
+  - museums
+  - galleries
+  - libraries
+  - archives
+  - open-media
+  - public-domain

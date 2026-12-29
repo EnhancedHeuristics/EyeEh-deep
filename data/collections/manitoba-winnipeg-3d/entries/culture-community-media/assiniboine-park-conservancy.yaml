@@ -1,0 +1,29 @@
+id: assiniboine-park-conservancy
+name: Assiniboine Park Conservancy
+category: culture-community-media
+city: Winnipeg
+entry_type:
+  - platform
+url: https://www.assiniboinepark.ca/
+summary: Official portal for Assiniboine Park along the Assiniboine River in Winnipeg providing interactive park maps, ecological gardens, conservatory programs, and civic recreation info.
+creators:
+  - Assiniboine Park Conservancy
+coverage:
+  scope: winnipeg-city
+  area_notes: Assiniboine Park along the Assiniboine River, Winnipeg.
+access: free-open
+status: active
+tags:
+  - winnipeg
+  - assiniboine
+  - parks
+  - maps
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+  notes: HTTP 200 verified ('Assiniboine Park Conservancy').
+provenance:
+  discovered_via: web-search
+  added_by: enrich-west-prairies
+  added_date: '2026-12-28'

@@ -1,0 +1,31 @@
+id: caal-cbpa-atlantic-libraries
+name: Council of Atlantic Academic Libraries (CAAL-CBPA)
+category: open-publishing-journals
+jurisdiction: CA
+entry_type:
+  - platform
+  - scientific-portal
+url: https://caal-cbpa.ca/en/
+summary: Bilingual consortium of Atlantic Canadian post-secondary libraries (formerly CAUL-CBUA) coordinating shared digital infrastructure, scholarly communication, and open education via AtlanticOER.
+creators:
+  - Council of Atlantic Academic Libraries (CAAL-CBPA)
+coverage:
+  scope: regional-academic
+  area_notes: Represents universities and colleges across NB, NS, PE, and NL.
+access: free-open
+status: active
+tags:
+  - consortium
+  - libraries
+  - atlantic-canada
+  - oer
+  - bilingual
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+  notes: Verified HTTP 200 via direct urllib GET check; former caul-cbua.ca redirects here.
+provenance:
+  discovered_via: web-search
+  added_by: col-education-oer
+  added_date: '2026-12-28'

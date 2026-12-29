@@ -1,0 +1,32 @@
+id: saskoer-open-education
+name: Saskatchewan Open Education Resources (SaskOER)
+category: oer-open-textbooks
+jurisdiction: SK
+entry_type:
+  - open-textbook
+  - platform
+url: https://www.saskoer.ca/
+summary: Provincial Saskatchewan open education portal aggregating free textbooks, lab manuals, videos, audio, and adapted academic resources from Saskatchewan post-secondary institutions.
+creators:
+  - University of Saskatchewan
+  - University of Regina
+  - Saskatchewan Polytechnic
+coverage:
+  scope: provincial-oer
+access: free-open
+status: active
+tags:
+  - oer
+  - open-textbooks
+  - saskatchewan
+  - usask
+  - uregina
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+  notes: Verified HTTP 200 via direct urllib GET check; openpress.usask.ca and opentextbooks.uregina.ca both redirect here.
+provenance:
+  discovered_via: web-search
+  added_by: col-education-oer
+  added_date: '2026-12-28'

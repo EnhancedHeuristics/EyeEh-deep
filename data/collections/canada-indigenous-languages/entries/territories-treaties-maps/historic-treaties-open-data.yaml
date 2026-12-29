@@ -1,0 +1,35 @@
+id: 'historic-treaties-open-data'
+name: 'Historic Treaties (Pre-1975) Open Dataset'
+category: 'territories-treaties-maps'
+jurisdiction: CA
+entry_type:
+  - dataset
+  - 'open-data-portal'
+url: 'https://open.canada.ca/data/en/dataset/f281b150-0645-48e4-9c30-01f55f93f78e'
+summary: 'Federal open geospatial dataset documenting pre-1975 historic treaties signed between the Crown and Indigenous peoples in Canada, including Peace and Friendship, Robinson, Douglas, and Numbered Treaties.'
+creators:
+  - 'Crown-Indigenous Relations and Northern Affairs Canada'
+coverage:
+  scope: 'pan-canadian'
+  area_notes: 'Pre-1975 historic treaty areas across Canada.'
+access: 'free-open'
+status: active
+license: 'Open Government Licence - Canada'
+formats:
+  - SHP
+  - FGDB
+  - WMS
+tags:
+  - 'open-data'
+  - treaties
+  - 'historic-treaties'
+  - geospatial
+last_verified: '2026-12-28'
+verification:
+  method: 'fetched-page'
+  confidence: high
+  notes: 'HTTP 200 verified via urllib GET (title: Historic treaties - Open Government Portal).'
+provenance:
+  discovered_via: 'web-search'
+  added_by: 'col-indigenous-languages'
+  added_date: '2026-12-28'

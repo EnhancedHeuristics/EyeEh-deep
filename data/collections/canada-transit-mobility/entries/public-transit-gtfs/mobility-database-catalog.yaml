@@ -1,0 +1,41 @@
+id: "mobility-database-catalog"
+name: "Mobility Database"
+category: "public-transit-gtfs"
+jurisdiction: "CA"
+entry_type:
+  - "open-data-portal"
+  - "registry"
+  - "source-code"
+url: "https://mobilitydatabase.org/"
+repo_url: "https://github.com/MobilityData/mobility-database-catalogs"
+summary: "Global open catalog of GTFS Schedule, GTFS Realtime, and GBFS shared-mobility feeds curated by Montreal-based MobilityData, serving as the successor to TransitFeeds with extensive coverage of Canadian transit agencies."
+creators:
+  - "MobilityData"
+coverage:
+  scope: "global-with-canada"
+access: "free-open"
+status: "active"
+license: "Apache-2.0"
+open_source: true
+formats:
+  - "GTFS"
+  - "GTFS-RT"
+  - "GBFS"
+  - "CSV"
+  - "JSON"
+key_metrics: "358 GitHub stars on MobilityData/mobility-database-catalogs (pushed 2026-12-21)."
+tags:
+  - "gtfs"
+  - "gtfs-rt"
+  - "gbfs"
+  - "open-data"
+  - "transit"
+last_verified: "2026-12-28"
+verification:
+  method: "github-api"
+  confidence: "high"
+  notes: "Primary URL returned HTTP 200; GitHub repo metadata verified via gh api."
+provenance:
+  discovered_via: "github"
+  added_by: "col-transit"
+  added_date: "2026-12-28"

@@ -1,0 +1,34 @@
+id: "hc-drug-product-database"
+name: "Health Canada Drug Product Database (DPD)"
+category: "health-biomedical-data"
+entry_type:
+  - "registry"
+  - "dataset"
+  - "web-app"
+url: "https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html"
+summary: "Official Health Canada registry containing product-specific information on human, veterinary, disinfectant, and radiopharmaceutical drugs approved for use in Canada, with searchable records and downloadable extracts."
+creators:
+  - "Health Canada"
+coverage:
+  scope: "canada-wide"
+access: "free-open"
+status: "active"
+license: "Open Government Licence - Canada"
+formats:
+  - "HTML"
+  - "CSV"
+  - "JSON"
+tags:
+  - "health-canada"
+  - "drugs"
+  - "pharmaceuticals"
+  - "registry"
+  - "canada"
+last_verified: "2026-12-28"
+verification:
+  method: "fetched-page"
+  confidence: "high"
+provenance:
+  discovered_via: "open-data-portal"
+  added_by: "col-science-health"
+  added_date: "2026-12-28"

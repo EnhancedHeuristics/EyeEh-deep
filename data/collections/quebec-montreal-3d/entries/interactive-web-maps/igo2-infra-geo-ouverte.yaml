@@ -1,0 +1,41 @@
+id: igo2-infra-geo-ouverte
+name: IGO2 — Infrastructure Géomatique Ouverte
+category: interactive-web-maps
+city: Québec
+entry_type:
+  - source-code
+  - tool-library
+url: https://github.com/infra-geo-ouverte/igo2
+demo_url: https://infra-geo-ouverte.github.io/igo2-lib/
+related_urls:
+  - label: igo2-lib TypeScript Library
+    url: https://github.com/infra-geo-ouverte/igo2-lib
+summary: 'Open-source web GIS framework developed by Québec public-sector partners using Angular, TypeScript, and OpenLayers to power interactive provincial and municipal map viewers.'
+creators:
+  - Infrastructure Géomatique Ouverte
+last_updated: '2026-12-22'
+coverage:
+  scope: quebec-provincial
+access: free-open
+status: active
+open_source: true
+tech_stack:
+  - TypeScript
+  - Angular
+  - OpenLayers
+key_metrics: '69 GitHub stars (igo2); 43 stars (igo2-lib, MIT)'
+tags:
+  - igo2
+  - quebec
+  - openlayers
+  - web-gis
+  - open-source
+last_verified: '2026-12-28'
+verification:
+  method: github-api
+  confidence: high
+  notes: 'Verified via GitHub API (igo2: 69 stars, pushed 2026-12-22; igo2-lib: 43 stars, MIT).'
+provenance:
+  discovered_via: github
+  added_by: enrich-central-on-qc
+  added_date: '2026-12-28'

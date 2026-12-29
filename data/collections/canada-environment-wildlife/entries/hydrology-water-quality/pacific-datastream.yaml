@@ -1,0 +1,36 @@
+id: "pacific-datastream"
+name: "Pacific DataStream"
+category: "hydrology-water-quality"
+jurisdiction: "CA"
+entry_type:
+  - "open-data-portal"
+  - "web-app"
+  - "dataset"
+url: "https://pacificdatastream.ca"
+summary: "Regional DataStream open water-quality hub serving freshwater monitoring datasets shared by Indigenous Nations, stewardship groups, and agencies across British Columbia and Yukon watersheds."
+creators:
+  - "The Gordon Foundation"
+  - "Pacific Watershed Monitoring Partners"
+coverage:
+  scope: "regional-basin"
+  area_notes: "British Columbia and Yukon Pacific-draining watersheds."
+access: "free-open"
+status: "active"
+formats:
+  - "CSV"
+  - "WQX"
+tags:
+  - "water-quality"
+  - "pacific"
+  - "datastream"
+  - "bc"
+  - "yukon"
+last_verified: "2026-12-28"
+verification:
+  method: "fetched-page"
+  confidence: "high"
+  notes: "HTTP 200 verified; title 'Pacific DataStream'."
+provenance:
+  discovered_via: "web-search"
+  added_by: "col-climate-nature"
+  added_date: "2026-12-28"

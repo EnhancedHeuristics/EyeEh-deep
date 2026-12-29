@@ -1,0 +1,37 @@
+id: "cihi-data-holdings"
+name: "CIHI Data Holdings"
+category: "health-biomedical-data"
+entry_type:
+  - "scientific-portal"
+  - "dataset"
+  - "platform"
+url: "https://www.cihi.ca/en/access-data-and-reports/data-holdings"
+related_urls:
+  - label: "CIHI Quick Stats"
+    url: "https://www.cihi.ca/en/quick-stats"
+summary: "Directory of national health-system databases maintained by the Canadian Institute for Health Information covering hospital discharges, emergency visits, prescription drugs, health workforce, and health spending."
+creators:
+  - "Canadian Institute for Health Information"
+coverage:
+  scope: "canada-wide"
+access: "free-open"
+status: "active"
+formats:
+  - "HTML"
+  - "XLSX"
+  - "CSV"
+tags:
+  - "cihi"
+  - "health-systems"
+  - "hospitals"
+  - "workforce"
+  - "canada"
+last_verified: "2026-12-28"
+verification:
+  method: "fetched-page"
+  confidence: "high"
+provenance:
+  discovered_via: "web-search"
+  added_by: "col-science-health"
+  added_date: "2026-12-28"
+notes: "Aggregate reports and Quick Stats are free and open; record-level extracts require data-access approval."

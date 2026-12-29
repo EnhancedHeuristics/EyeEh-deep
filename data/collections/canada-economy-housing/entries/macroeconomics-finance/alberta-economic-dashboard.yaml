@@ -1,0 +1,32 @@
+id: "alberta-economic-dashboard"
+name: "Alberta Economic Dashboard"
+category: "macroeconomics-finance"
+jurisdiction: "AB"
+entry_type:
+  - "web-app"
+  - "open-data-portal"
+url: "https://economicdashboard.alberta.ca/"
+summary: "Interactive Government of Alberta dashboard tracking provincial economic indicators including GDP, employment, housing starts, oil and gas prices, retail sales, migration, and international exports."
+creators:
+  - "Government of Alberta"
+coverage:
+  scope: "provincial-territorial"
+access: "free-open"
+status: "active"
+formats:
+  - "HTML"
+  - "CSV"
+tags:
+  - "alberta"
+  - "economy"
+  - "dashboard"
+  - "energy"
+  - "housing"
+last_verified: "2026-12-28"
+verification:
+  method: "fetched-page"
+  confidence: "high"
+provenance:
+  discovered_via: "open-data-portal"
+  added_by: "col-economy-housing"
+  added_date: "2026-12-28"

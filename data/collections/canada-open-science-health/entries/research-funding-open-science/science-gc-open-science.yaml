@@ -1,0 +1,35 @@
+id: "science-gc-open-science"
+name: "Science.gc.ca — Federal Open Science Portal"
+category: "research-funding-open-science"
+entry_type:
+  - "scientific-portal"
+  - "document"
+url: "https://science.gc.ca/site/science/en/open-science"
+related_urls:
+  - label: "Science.gc.ca Home"
+    url: "https://science.gc.ca/site/science/en"
+summary: "Official Government of Canada open-science hub outlining the federal Roadmap for Open Science, action plans, citizen-science initiatives, and links to federal scientific data and repositories."
+creators:
+  - "Government of Canada"
+  - "Office of the Chief Science Advisor"
+coverage:
+  scope: "canada-wide"
+access: "free-open"
+status: "active"
+formats:
+  - "HTML"
+  - "PDF"
+tags:
+  - "open-science"
+  - "federal"
+  - "policy"
+  - "roadmap"
+  - "canada"
+last_verified: "2026-12-28"
+verification:
+  method: "fetched-page"
+  confidence: "high"
+provenance:
+  discovered_via: "web-search"
+  added_by: "col-science-health"
+  added_date: "2026-12-28"

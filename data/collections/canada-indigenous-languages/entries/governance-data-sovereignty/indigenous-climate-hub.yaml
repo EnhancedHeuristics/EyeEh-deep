@@ -1,0 +1,30 @@
+id: 'indigenous-climate-hub'
+name: Indigenous Climate Hub
+category: 'governance-data-sovereignty'
+jurisdiction: CA
+entry_type:
+  - platform
+  - archive
+url: 'https://indigenousclimatehub.ca/'
+summary: 'Knowledge-sharing platform built by and for Indigenous peoples across Canada highlighting community-led climate monitoring, adaptation initiatives, and environmental stewardship.'
+creators:
+  - Indigenous Climate Hub
+coverage:
+  scope: 'pan-canadian'
+  area_notes: 'First Nations, Inuit, and Métis climate projects across Canada.'
+access: 'free-open'
+status: active
+tags:
+  - climate
+  - environment
+  - 'indigenous-knowledge'
+  - monitoring
+last_verified: '2026-12-28'
+verification:
+  method: 'fetched-page'
+  confidence: high
+  notes: 'HTTP 200 verified via urllib GET (title: Home - Indigenous Climate Hub).'
+provenance:
+  discovered_via: 'web-search'
+  added_by: 'col-indigenous-languages'
+  added_date: '2026-12-28'

@@ -1,0 +1,27 @@
+id: saint-john-transit
+name: Saint John Transit
+category: civic-transit-infrastructure
+entry_type:
+- civic-tool
+- platform
+url: https://saintjohn.ca/en/transit
+summary: Official municipal transit hub for Saint John, New Brunswick, providing route maps, schedules, fares, passes, and accessible transit information.
+creators:
+- City of Saint John
+coverage:
+  scope: saint-john
+access: free-open
+status: active
+tags:
+- transit
+- saint-john
+- mobility
+- new-brunswick
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+provenance:
+  discovered_via: web-search
+  added_by: antigravity-agent
+  added_date: '2026-12-28'

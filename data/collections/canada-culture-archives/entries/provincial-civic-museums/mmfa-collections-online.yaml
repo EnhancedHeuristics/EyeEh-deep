@@ -1,0 +1,31 @@
+id: mmfa-collections-online
+name: Montreal Museum of Fine Arts — Collections Online
+category: provincial-civic-museums
+jurisdiction: QC
+city: Montréal
+entry_type:
+  - museum-archive
+  - platform
+url: https://www.mbam.qc.ca/en/collections/
+summary: Online collections portal of the Montreal Museum of Fine Arts (MBAM) covering Quebec and Canadian art, Inuit art, international fine art, decorative arts, and contemporary works.
+creators:
+  - Montreal Museum of Fine Arts
+coverage:
+  scope: provincial-regional
+access: free-open
+status: active
+tags:
+  - mmfa
+  - mbam
+  - art
+  - montreal
+  - quebec
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+  notes: Verified HTTP 200 via direct GET check; title The Collections online | Montreal Museum of Fine Arts.
+provenance:
+  discovered_via: web-search
+  added_by: col-culture-libraries
+  added_date: '2026-12-28'

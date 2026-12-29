@@ -1,0 +1,39 @@
+id: "birds-canada-naturecounts"
+name: "Birds Canada & NatureCounts"
+category: "protected-areas-biodiversity"
+jurisdiction: "CA"
+entry_type:
+  - "open-data-portal"
+  - "scientific-portal"
+  - "tool-library"
+url: "https://naturecounts.ca/nc/default/main.jsp"
+repo_url: "https://github.com/BirdsCanada/naturecounts"
+related_urls:
+  - label: "Birds Canada Home"
+    url: "https://www.birdscanada.org"
+summary: "Centralized avian biodiversity data platform operated by Birds Canada hosting hundreds of millions of monitoring records from breeding bird atlases and surveys, with a companion open-source R package."
+creators:
+  - "Birds Canada"
+last_updated: "2026-11-26"
+coverage:
+  scope: "canada-wide"
+access: "free-open"
+status: "active"
+open_source: true
+tech_stack:
+  - "R"
+key_metrics: "19 GitHub stars on BirdsCanada/naturecounts; pushed 2026-11-26"
+tags:
+  - "birds"
+  - "biodiversity"
+  - "naturecounts"
+  - "citizen-science"
+last_verified: "2026-12-28"
+verification:
+  method: "github-api"
+  confidence: "high"
+  notes: "Portal HTTP 200 verified; BirdsCanada/naturecounts verified via GitHub API (19 stars, pushed 2026-11-26)."
+provenance:
+  discovered_via: "web-search"
+  added_by: "col-climate-nature"
+  added_date: "2026-12-28"

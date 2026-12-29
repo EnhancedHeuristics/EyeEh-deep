@@ -1,0 +1,43 @@
+id: "gc-notify"
+name: "GC Notify (Notification GC)"
+category: "digital-services-design-systems"
+entry_type:
+  - "civic-tool"
+  - "platform"
+  - "api-tiles"
+  - "source-code"
+url: "https://notification.canada.ca/"
+repo_url: "https://github.com/cds-snc/notification-api"
+summary: "Open-source federal notification platform operated by the Canadian Digital Service enabling public-sector teams to send transactional emails and SMS messages via API or web dashboard."
+creators:
+  - "Canadian Digital Service"
+year_published: 2019
+last_updated: "2026-12-29"
+coverage:
+  scope: "canada-wide"
+access: "free-open"
+status: "active"
+license: "MIT"
+open_source: true
+tech_stack:
+  - "Python"
+  - "Flask"
+formats:
+  - "JSON"
+  - "REST API"
+key_metrics: "GitHub stars: 59; forks: 20; primary language: Python."
+tags:
+  - "notifications"
+  - "api"
+  - "cds-snc"
+  - "digital-government"
+last_verified: "2026-12-28"
+verification:
+  method: "fetched-page"
+  confidence: "high"
+  notes: "Verified HTTP 200 on notification.canada.ca; API repo verified via GitHub API."
+provenance:
+  discovered_via: "web-search"
+  added_by: "col-civic-open-source"
+  added_date: "2026-12-28"
+notes: "Hosted service is available to eligible Canadian government teams; source code is openly reusable under MIT."

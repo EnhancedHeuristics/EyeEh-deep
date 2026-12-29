@@ -1,0 +1,28 @@
+categories:
+  - id: oer-open-textbooks
+    name: Open Educational Resources & Open Textbooks
+    name_fr: Ressources éducatives libres et manuels ouverts
+    short_name: OER & Textbooks
+    short_name_fr: REL et manuels
+    dimension: science-health-education
+    description: Provincial, regional, and university-led open textbook catalogues, Pressbooks networks, and interactive H5P learning libraries across Canada.
+    description_fr: Catalogues provinciaux, régionaux et universitaires de manuels ouverts, réseaux Pressbooks et bibliothèques interactives H5P au Canada.
+    order: 1
+  - id: open-publishing-journals
+    name: Open Scholarly Publishing, Journals & Consortia
+    name_fr: Édition savante ouverte, revues et consortiums
+    short_name: Publishing & Journals
+    short_name_fr: Édition et revues
+    dimension: science-health-education
+    description: Canadian open-access publishing platforms, open-source journal software, university presses, shared repository infrastructure, and research library consortia.
+    description_fr: Plateformes canadiennes d'édition en libre accès, logiciels libres de revues, presses universitaires, infrastructure partagée et consortiums de bibliothèques.
+    order: 2
+  - id: institutional-repositories
+    name: Canadian University Institutional Repositories
+    name_fr: Dépôts institutionnels des universités canadiennes
+    short_name: Institutional Repos
+    short_name_fr: Dépôts institutionnels
+    dimension: science-health-education
+    description: Open-access theses, dissertations, preprints, faculty publications, and scholarly archives hosted by Canadian universities and Scholaris.
+    description_fr: Thèses, mémoires, prépublications, publications universitaires et archives savantes en libre accès hébergés par les universités canadiennes et Scholaris.
+    order: 3

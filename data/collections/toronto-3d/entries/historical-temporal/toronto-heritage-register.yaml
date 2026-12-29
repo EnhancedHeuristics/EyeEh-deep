@@ -1,0 +1,36 @@
+id: toronto-heritage-register
+name: City of Toronto Heritage Register
+category: historical-temporal
+entry_type:
+  - dataset
+  - registry
+url: https://open.toronto.ca/dataset/heritage-register/
+related_urls:
+  - label: City of Toronto Archives
+    url: https://www.toronto.ca/city-government/accountability-operations-customer-service/access-city-information-or-records/city-of-toronto-archives/
+summary: Authoritative City of Toronto open dataset documenting designated and listed cultural heritage properties under the Ontario Heritage Act across all Toronto districts.
+creators:
+  - City of Toronto — Heritage Planning
+coverage:
+  scope: city-of-toronto
+access: free-open
+status: active
+formats:
+  - GeoJSON
+  - CSV
+  - Shapefile
+tags:
+  - heritage
+  - ontario-heritage-act
+  - architecture
+  - open-data
+  - toronto
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+  notes: Verified HTTP 200 on open.toronto.ca/dataset/heritage-register/ and City of Toronto Archives page.
+provenance:
+  discovered_via: open-data-portal
+  added_by: enrich-central-on-qc
+  added_date: '2026-12-28'

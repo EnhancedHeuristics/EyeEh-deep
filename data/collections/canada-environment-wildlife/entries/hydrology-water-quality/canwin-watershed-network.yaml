@@ -1,0 +1,36 @@
+id: "canwin-watershed-network"
+name: "Canadian Watershed Information Network (CanWIN)"
+category: "hydrology-water-quality"
+jurisdiction: "CA"
+entry_type:
+  - "open-data-portal"
+  - "scientific-portal"
+  - "dataset"
+url: "https://canwin-datahub.ad.umanitoba.ca"
+summary: "Spatial research data hub hosted by the University of Manitoba Centre for Earth Observation Science sharing freshwater, marine, climate, and watershed health records from the Nelson River Basin to Hudson Bay."
+creators:
+  - "University of Manitoba (Centre for Earth Observation Science)"
+coverage:
+  scope: "regional-basin"
+  area_notes: "Nelson River watershed, Canadian Prairies, and Hudson Bay drainage."
+access: "free-open"
+status: "active"
+tech_stack:
+  - "CKAN"
+  - "ERDDAP"
+  - "TerriaJS"
+tags:
+  - "watersheds"
+  - "water-quality"
+  - "manitoba"
+  - "hudson-bay"
+  - "canwin"
+last_verified: "2026-12-28"
+verification:
+  method: "fetched-page"
+  confidence: "high"
+  notes: "HTTP 200 verified; title 'Canadian Watershed Information Network'."
+provenance:
+  discovered_via: "academic"
+  added_by: "col-climate-nature"
+  added_date: "2026-12-28"

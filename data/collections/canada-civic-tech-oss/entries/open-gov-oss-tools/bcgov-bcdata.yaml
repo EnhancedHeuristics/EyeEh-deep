@@ -1,0 +1,42 @@
+id: "bcgov-bcdata"
+name: "bcdata — B.C. Data Catalogue R Package"
+category: "open-gov-oss-tools"
+jurisdiction: "BC"
+entry_type:
+  - "tool-library"
+  - "source-code"
+url: "https://bcgov.github.io/bcdata/"
+repo_url: "https://github.com/bcgov/bcdata"
+summary: "Open-source R package maintained by the Government of British Columbia to search, filter, and programmatically retrieve tabular and WFS geospatial layers from the B.C. Data Catalogue."
+creators:
+  - "Government of British Columbia"
+year_published: 2018
+last_updated: "2026-11-18"
+coverage:
+  scope: "provincial-territorial"
+access: "free-open"
+status: "active"
+license: "Apache-2.0"
+open_source: true
+tech_stack:
+  - "R"
+  - "sf"
+  - "WFS"
+data_sources:
+  - "B.C. Data Catalogue"
+key_metrics: "GitHub stars: 88; forks: 15; primary language: R."
+tags:
+  - "british-columbia"
+  - "r-package"
+  - "wfs"
+  - "open-data"
+  - "geospatial"
+last_verified: "2026-12-28"
+verification:
+  method: "fetched-page"
+  confidence: "high"
+  notes: "Verified HTTP 200 on bcdata docs; repo metadata verified via GitHub API."
+provenance:
+  discovered_via: "web-search"
+  added_by: "col-civic-open-source"
+  added_date: "2026-12-28"

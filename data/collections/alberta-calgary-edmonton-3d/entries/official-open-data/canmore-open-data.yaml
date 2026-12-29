@@ -1,0 +1,33 @@
+id: canmore-open-data
+name: Town of Canmore Open Data Portal
+category: official-open-data
+city: Canmore
+entry_type:
+  - open-data-portal
+  - dataset
+url: https://opendata-canmore.opendata.arcgis.com/
+summary: ArcGIS Hub open data portal for Canmore in the Bow Valley offering geospatial layers including roads, hydrography, trails, civic addresses, and LiDAR-derived contours.
+creators:
+  - Town of Canmore
+coverage:
+  scope: banff-jasper-rockies
+  area_notes: Town of Canmore and Bow Valley corridor.
+access: free-open
+status: active
+tech_stack:
+  - ArcGIS Hub
+tags:
+  - canmore
+  - bow-valley
+  - rockies
+  - open-data
+  - lidar
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+  notes: HTTP 200 verified ('Town of Canmore Open Data Portal').
+provenance:
+  discovered_via: open-data-portal
+  added_by: enrich-west-prairies
+  added_date: '2026-12-28'

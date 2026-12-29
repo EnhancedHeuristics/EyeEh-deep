@@ -1,0 +1,31 @@
+id: "cipo-trademarks-database"
+name: "Canadian Trademarks Database"
+category: "ip-fiscal-infrastructure"
+jurisdiction: "CA"
+entry_type:
+  - "registry"
+  - "web-app"
+url: "https://ised-isde.canada.ca/cipo/trademark-search/srch"
+summary: "Official public search database maintained by the Canadian Intellectual Property Office covering active and inactive Canadian trademark applications, registrations, statuses, and Nice classifications."
+creators:
+  - "Canadian Intellectual Property Office"
+coverage:
+  scope: "canada-wide"
+access: "free-open"
+status: "active"
+formats:
+  - "HTML"
+tags:
+  - "trademarks"
+  - "cipo"
+  - "intellectual-property"
+  - "registry"
+  - "ised"
+last_verified: "2026-12-28"
+verification:
+  method: "fetched-page"
+  confidence: "high"
+provenance:
+  discovered_via: "open-data-portal"
+  added_by: "col-economy-housing"
+  added_date: "2026-12-28"

@@ -1,0 +1,35 @@
+id: bc-transit-open-data
+name: BC Transit Open Data & GTFS Feeds
+category: transit-infrastructure
+city: Victoria
+entry_type:
+  - open-data-portal
+  - dataset
+  - telemetry-feed
+url: https://www.bctransit.com/open-data/
+summary: Official BC Transit open data portal publishing static GTFS schedule, route, and stop datasets covering regional transit systems across Victoria and communities throughout British Columbia outside Metro Vancouver.
+creators:
+  - BC Transit
+coverage:
+  scope: bc-provincial
+  area_notes: Victoria and BC regional transit systems outside Metro Vancouver.
+access: free-open
+status: active
+formats:
+  - GTFS
+  - ZIP
+tags:
+  - bc-transit
+  - gtfs
+  - victoria
+  - transit
+  - open-data
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+  notes: HTTP 200 verified via curl HEAD and Python GET (298 KB page).
+provenance:
+  discovered_via: open-data-portal
+  added_by: enrich-west-prairies
+  added_date: '2026-12-28'

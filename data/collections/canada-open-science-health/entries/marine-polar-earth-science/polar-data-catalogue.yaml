@@ -1,0 +1,34 @@
+id: "polar-data-catalogue"
+name: "Polar Data Catalogue"
+category: "marine-polar-earth-science"
+entry_type:
+  - "scientific-portal"
+  - "archive"
+  - "dataset"
+url: "https://www.polardata.ca/"
+summary: "Long-running Canadian repository providing open discovery and archival access to Arctic and Antarctic metadata and datasets spanning physical, biological, and social polar research."
+creators:
+  - "Polar Data Catalogue"
+  - "University of Waterloo"
+coverage:
+  scope: "canada-wide"
+access: "free-open"
+status: "active"
+formats:
+  - "HTML"
+  - "XML"
+  - "CSV"
+tags:
+  - "polar"
+  - "arctic"
+  - "cryosphere"
+  - "metadata"
+  - "canada"
+last_verified: "2026-12-28"
+verification:
+  method: "fetched-page"
+  confidence: "high"
+provenance:
+  discovered_via: "academic"
+  added_by: "col-science-health"
+  added_date: "2026-12-28"

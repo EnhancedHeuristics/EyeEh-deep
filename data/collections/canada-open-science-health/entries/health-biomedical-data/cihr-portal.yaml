@@ -1,0 +1,31 @@
+id: "cihr-portal"
+name: "Canadian Institutes of Health Research (CIHR)"
+category: "health-biomedical-data"
+entry_type:
+  - "scientific-portal"
+  - "platform"
+url: "https://cihr-irsc.gc.ca/e/193.html"
+summary: "Canada's federal funding agency for health research, connecting 13 national institutes across biomedical, clinical, health-systems, and population-health sciences with open policy guidance and program publications."
+creators:
+  - "Canadian Institutes of Health Research"
+coverage:
+  scope: "canada-wide"
+access: "free-open"
+status: "active"
+formats:
+  - "HTML"
+  - "PDF"
+tags:
+  - "cihr"
+  - "health-research"
+  - "biomedical"
+  - "federal"
+  - "canada"
+last_verified: "2026-12-28"
+verification:
+  method: "fetched-page"
+  confidence: "high"
+provenance:
+  discovered_via: "web-search"
+  added_by: "col-science-health"
+  added_date: "2026-12-28"

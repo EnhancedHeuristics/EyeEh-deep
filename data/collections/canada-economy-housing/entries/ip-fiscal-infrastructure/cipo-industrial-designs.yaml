@@ -1,0 +1,30 @@
+id: "cipo-industrial-designs"
+name: "CIPO Industrial Designs Portal"
+category: "ip-fiscal-infrastructure"
+jurisdiction: "CA"
+entry_type:
+  - "registry"
+  - "platform"
+url: "https://ised-isde.canada.ca/site/canadian-intellectual-property-office/en/industrial-designs"
+summary: "Official portal from the Canadian Intellectual Property Office documenting Canadian industrial design registrations, filing requirements, classification tools, and links to public search services."
+creators:
+  - "Canadian Intellectual Property Office"
+coverage:
+  scope: "canada-wide"
+access: "free-open"
+status: "active"
+formats:
+  - "HTML"
+tags:
+  - "industrial-designs"
+  - "cipo"
+  - "intellectual-property"
+  - "ised"
+last_verified: "2026-12-28"
+verification:
+  method: "fetched-page"
+  confidence: "high"
+provenance:
+  discovered_via: "open-data-portal"
+  added_by: "col-economy-housing"
+  added_date: "2026-12-28"

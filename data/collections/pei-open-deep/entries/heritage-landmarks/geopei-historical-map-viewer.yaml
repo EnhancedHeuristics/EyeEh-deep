@@ -1,0 +1,27 @@
+id: geopei-historical-map-viewer
+name: GeoPEI — Historical Map Viewer (UPEI GeoREACH Lab)
+category: heritage-landmarks
+entry_type:
+- web-app
+- archive
+url: https://projects.upei.ca/geolab/resources/pei-map-resources/geopei/
+summary: Interactive historical map viewer developed by the GeoREACH Lab at UPEI, overlaying historical maps and archival aerial photography of Prince Edward Island onto modern basemaps.
+creators:
+- UPEI GeoREACH Lab
+coverage:
+  scope: pei-provincial
+access: free-open
+status: active
+tags:
+- historical-maps
+- gis
+- upei
+- pei
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+provenance:
+  discovered_via: academic
+  added_by: antigravity-agent
+  added_date: '2026-12-28'

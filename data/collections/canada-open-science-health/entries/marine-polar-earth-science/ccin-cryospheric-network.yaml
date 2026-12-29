@@ -1,0 +1,33 @@
+id: "ccin-cryospheric-network"
+name: "Canadian Cryospheric Information Network (CCIN)"
+category: "marine-polar-earth-science"
+entry_type:
+  - "scientific-portal"
+  - "archive"
+  - "dataset"
+url: "https://ccin.ca/index.html"
+summary: "National network facilitating access to snow, sea-ice, glacier, permafrost, and polar data and educational information for Canadian cryospheric researchers and the public."
+creators:
+  - "Canadian Cryospheric Information Network"
+  - "University of Waterloo"
+coverage:
+  scope: "canada-wide"
+access: "free-open"
+status: "active"
+formats:
+  - "HTML"
+  - "CSV"
+tags:
+  - "cryosphere"
+  - "sea-ice"
+  - "glaciers"
+  - "permafrost"
+  - "canada"
+last_verified: "2026-12-28"
+verification:
+  method: "fetched-page"
+  confidence: "high"
+provenance:
+  discovered_via: "academic"
+  added_by: "col-science-health"
+  added_date: "2026-12-28"

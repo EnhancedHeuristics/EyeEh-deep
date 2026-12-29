@@ -1,0 +1,33 @@
+id: "ocean-tracking-network"
+name: "Ocean Tracking Network (OTN)"
+category: "marine-polar-earth-science"
+entry_type:
+  - "scientific-portal"
+  - "dataset"
+  - "telemetry-feed"
+url: "https://oceantrackingnetwork.org/"
+summary: "Global aquatic animal telemetry and ocean-observing research network headquartered at Dalhousie University in Halifax, tracking marine species movements and environmental conditions across Canadian and international waters."
+creators:
+  - "Ocean Tracking Network"
+  - "Dalhousie University"
+coverage:
+  scope: "global-with-canada"
+access: "free-open"
+status: "active"
+formats:
+  - "HTML"
+  - "CSV"
+tags:
+  - "marine"
+  - "telemetry"
+  - "species-tracking"
+  - "dalhousie"
+  - "canada"
+last_verified: "2026-12-28"
+verification:
+  method: "fetched-page"
+  confidence: "high"
+provenance:
+  discovered_via: "academic"
+  added_by: "col-science-health"
+  added_date: "2026-12-28"

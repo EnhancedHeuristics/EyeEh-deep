@@ -1,0 +1,27 @@
+id: nwt-species-at-risk
+name: NWT Species at Risk
+category: environment-climate-permafrost
+entry_type:
+- scientific-portal
+- platform
+url: https://www.nwtspeciesatrisk.ca/en
+summary: Official territorial portal documenting species assessment reports, recovery strategies, and stewardship programs for plants and wildlife at risk in the Northwest Territories.
+creators:
+- NWT Species at Risk Committee & Conference
+coverage:
+  scope: nwt-territorial
+access: free-open
+status: active
+tags:
+- biodiversity
+- wildlife
+- conservation
+- nwt
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+provenance:
+  discovered_via: web-search
+  added_by: antigravity-agent
+  added_date: '2026-12-28'

@@ -1,0 +1,35 @@
+id: "earthquakes-canada"
+name: "Earthquakes Canada"
+category: "wildfire-hazards-space"
+jurisdiction: "CA"
+entry_type:
+  - "scientific-portal"
+  - "telemetry-feed"
+  - "dataset"
+url: "https://earthquakescanada.nrcan.gc.ca/index-en.php"
+summary: "Natural Resources Canada's national seismic monitoring portal providing recent and significant earthquake maps, live Canadian National Seismograph Network (CNSN) waveform viewers, and historical seismic archives back to 1985."
+creators:
+  - "Natural Resources Canada (Geological Survey of Canada)"
+coverage:
+  scope: "canada-wide"
+access: "free-open"
+status: "active"
+license: "Open Government Licence - Canada"
+formats:
+  - "HTML"
+  - "RSS"
+  - "CSV"
+tags:
+  - "seismic"
+  - "earthquakes"
+  - "nrcan"
+  - "geohazards"
+last_verified: "2026-12-28"
+verification:
+  method: "fetched-page"
+  confidence: "high"
+  notes: "HTTP 200 verified; title 'Earthquakes Canada'. Note: automated RSS query parameters may return 403 WAF."
+provenance:
+  discovered_via: "web-search"
+  added_by: "col-climate-nature"
+  added_date: "2026-12-28"

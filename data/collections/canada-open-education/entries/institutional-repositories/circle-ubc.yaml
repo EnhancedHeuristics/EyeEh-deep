@@ -1,0 +1,37 @@
+id: circle-ubc
+name: cIRcle (University of British Columbia)
+category: institutional-repositories
+jurisdiction: BC
+city: Vancouver
+entry_type:
+  - archive
+  - platform
+  - research-paper
+url: https://circle.ubc.ca/
+related_urls:
+  - label: UBC Library Open Collections
+    url: https://open.library.ubc.ca/
+summary: Open-access digital repository of the University of British Columbia collecting and preserving published and unpublished research materials, theses, dissertations, and community outputs.
+creators:
+  - University of British Columbia Library
+coverage:
+  scope: university-repository
+access: free-open
+status: active
+tech_stack:
+  - DSpace
+tags:
+  - repository
+  - open-access
+  - ubc
+  - british-columbia
+  - theses
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+  notes: Verified HTTP 200 via direct urllib GET check.
+provenance:
+  discovered_via: web-search
+  added_by: col-education-oer
+  added_date: '2026-12-28'

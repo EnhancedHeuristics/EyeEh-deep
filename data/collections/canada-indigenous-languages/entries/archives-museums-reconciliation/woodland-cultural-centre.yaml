@@ -1,0 +1,33 @@
+id: 'woodland-cultural-centre'
+name: Woodland Cultural Centre
+category: 'archives-museums-reconciliation'
+jurisdiction: 'ON'
+city: Brantford
+entry_type:
+  - 'museum-archive'
+  - archive
+  - platform
+url: 'https://woodlandculturalcentre.ca/'
+summary: 'Indigenous-run museum, gallery, and cultural centre in Brantford preserving Haudenosaunee art, language, history, and the former Mohawk Institute Residential School.'
+creators:
+  - Woodland Cultural Centre
+coverage:
+  scope: 'provincial-territorial'
+  area_notes: 'Brantford / Six Nations of the Grand River, Ontario.'
+access: 'free-open'
+status: active
+tags:
+  - haudenosaunee
+  - ontario
+  - museum
+  - 'mohawk-institute'
+  - heritage
+last_verified: '2026-12-28'
+verification:
+  method: 'fetched-page'
+  confidence: high
+  notes: 'HTTP 200 verified via urllib GET (title: Woodland Cultural Centre - Indigenous Preservation Museum).'
+provenance:
+  discovered_via: 'web-search'
+  added_by: 'col-indigenous-languages'
+  added_date: '2026-12-28'

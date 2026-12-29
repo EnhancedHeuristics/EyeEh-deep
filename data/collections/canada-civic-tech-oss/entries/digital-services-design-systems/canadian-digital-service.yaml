@@ -1,0 +1,31 @@
+id: "canadian-digital-service"
+name: "Canadian Digital Service (CDS)"
+category: "digital-services-design-systems"
+entry_type:
+  - "platform"
+  - "civic-tool"
+url: "https://digital.canada.ca/"
+related_urls:
+  - label: "CDS Products Directory"
+    url: "https://digital.canada.ca/products/"
+summary: "Federal digital service team within Employment and Social Development Canada building reusable open-source government platforms including GC Notify, GC Forms, and the GC Design System."
+creators:
+  - "Canadian Digital Service"
+coverage:
+  scope: "canada-wide"
+access: "free-open"
+status: "active"
+tags:
+  - "digital-government"
+  - "federal"
+  - "cds-snc"
+  - "public-service"
+last_verified: "2026-12-28"
+verification:
+  method: "fetched-page"
+  confidence: "high"
+  notes: "Verified HTTP 200 on digital.canada.ca and /products/."
+provenance:
+  discovered_via: "web-search"
+  added_by: "col-civic-open-source"
+  added_date: "2026-12-28"

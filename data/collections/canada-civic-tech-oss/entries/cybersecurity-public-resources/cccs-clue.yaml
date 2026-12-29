@@ -1,0 +1,38 @@
+id: "cccs-clue"
+name: "Clue — SOC Enrichment Platform"
+category: "cybersecurity-public-resources"
+entry_type:
+  - "source-code"
+  - "tool-library"
+url: "https://cybercentrecanada.github.io/clue/"
+repo_url: "https://github.com/CybercentreCanada/clue"
+summary: "Open-source security-operations enrichment platform created by the Canadian Centre for Cyber Security to unify threat-intelligence lookups and indicator context inside analyst workflows."
+creators:
+  - "Canadian Centre for Cyber Security"
+year_published: 2025
+last_updated: "2026-12-29"
+coverage:
+  scope: "canada-wide"
+access: "free-open"
+status: "active"
+license: "MIT"
+open_source: true
+tech_stack:
+  - "Python"
+  - "TypeScript"
+key_metrics: "GitHub stars: 23; forks: 6; primary language: Python."
+tags:
+  - "threat-intel"
+  - "soc"
+  - "cybersecurity"
+  - "open-source"
+  - "federal"
+last_verified: "2026-12-28"
+verification:
+  method: "fetched-page"
+  confidence: "high"
+  notes: "Verified HTTP 200 on Clue docs; repo metadata verified via GitHub API."
+provenance:
+  discovered_via: "web-search"
+  added_by: "col-civic-open-source"
+  added_date: "2026-12-28"

@@ -72,6 +72,30 @@
       "name_fr": "Infrastructures numériques, télécoms, énergie et espace",
       "description_en": "Subsea and long-haul fibre maps, internet exchange points (IXPs), routing telemetry, data-centre directories, provincial electricity grids, satellite orbital resources, and spectrum policy.",
       "description_fr": "Cartes de câbles sous-marins et fibre longue distance, points d'échange Internet (IXP), télémétrie de routage, répertoires de centres de données, réseaux électriques, satellites et spectre."
+    },
+    {
+      "id": "science-health-education",
+      "order": 10,
+      "name_en": "Open Science, Public Health & Education",
+      "name_fr": "Science ouverte, santé publique et éducation",
+      "description_en": "Open scientific portals, public health surveillance and datasets, marine and polar research repositories, biodiversity records, open textbooks, scholarly publishing platforms, and university institutional repositories.",
+      "description_fr": "Portails scientifiques ouverts, surveillance et données de santé publique, dépôts de recherche marine et polaire, registres de biodiversité, manuels libres, plateformes d'édition savante et dépôts institutionnels universitaires."
+    },
+    {
+      "id": "arts-culture-media",
+      "order": 11,
+      "name_en": "Canadian Culture, Museums, Libraries & Open Media",
+      "name_fr": "Culture, musées, bibliothèques et médias ouverts",
+      "description_en": "National and provincial museum collections, digital libraries, film and broadcast archives, public-domain imagery, open sound and music repositories, and cultural heritage portals.",
+      "description_fr": "Collections muséales nationales et provinciales, bibliothèques numériques, archives cinématographiques et audiovisuelles, images du domaine public, dépôts audio ouverts et portails du patrimoine culturel."
+    },
+    {
+      "id": "indigenous-language-civic",
+      "order": 12,
+      "name_en": "Indigenous Knowledge, Languages & Open Civic Tech",
+      "name_fr": "Savoirs autochtones, langues et technologies civiques",
+      "description_en": "Indigenous-led language revitalization archives, dictionaries and audio corpora, Treaty and territorial mapping resources, parliamentary trackers, budget transparency tools, and open civic-tech platforms.",
+      "description_fr": "Archives de revitalisation linguistique menées par des communautés autochtones, dictionnaires et corpus audio, cartes des traités et territoires, outils de suivi parlementaire, transparence budgétaire et technologies civiques ouvertes."
     }
   ]
 }

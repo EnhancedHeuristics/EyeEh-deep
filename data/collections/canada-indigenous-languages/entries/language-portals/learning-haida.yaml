@@ -1,0 +1,33 @@
+id: 'learning-haida'
+name: Learning Haida (X̱aad Kíl / X̱aayda Kíl)
+category: 'language-portals'
+jurisdiction: BC
+entry_type:
+  - platform
+  - 'language-resource'
+url: 'https://learninghaida.com/'
+related_urls:
+  - label: Council of the Haida Nation
+    url: 'https://www.haidanation.ca/'
+summary: 'Educational portal supporting Haida language speakers, teachers, and learners with links to X̱aad Kíl and X̱aayda Kíl grammar references, dictionaries, audio resources, and community curriculum.'
+creators:
+  - Learning Haida contributors
+coverage:
+  scope: 'provincial-territorial'
+  area_notes: 'Haida Gwaii, British Columbia, and cross-border Haida dialect resources.'
+access: 'free-open'
+status: active
+tags:
+  - haida
+  - 'xaad-kil'
+  - bc
+  - 'language-learning'
+last_verified: '2026-12-28'
+verification:
+  method: 'fetched-page'
+  confidence: high
+  notes: 'HTTP 200 verified via urllib GET (title: Welcome to Learning Haida).'
+provenance:
+  discovered_via: 'web-search'
+  added_by: 'col-indigenous-languages'
+  added_date: '2026-12-28'

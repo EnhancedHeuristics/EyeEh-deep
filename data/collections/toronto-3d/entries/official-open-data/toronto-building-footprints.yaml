@@ -1,0 +1,32 @@
+id: toronto-building-footprints
+name: Toronto Topographic Mapping — Building Footprints
+category: official-open-data
+entry_type:
+  - dataset
+url: https://open.toronto.ca/dataset/topographic-mapping-building-footprints/
+summary: 'Official City of Toronto 2D building footprint layer providing municipal structure outlines suitable for extrusion, GIS basemaps, urban morphology, and flood-exposure analysis.'
+creators:
+  - City of Toronto
+coverage:
+  scope: city-of-toronto
+access: free-open
+status: active
+formats:
+  - Shapefile
+  - GeoJSON
+  - CAD
+tags:
+  - building-footprints
+  - topography
+  - gis
+  - open-data
+  - toronto
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+  notes: Verified HTTP 200 on open.toronto.ca/dataset/topographic-mapping-building-footprints/.
+provenance:
+  discovered_via: open-data-portal
+  added_by: enrich-central-on-qc
+  added_date: '2026-12-28'

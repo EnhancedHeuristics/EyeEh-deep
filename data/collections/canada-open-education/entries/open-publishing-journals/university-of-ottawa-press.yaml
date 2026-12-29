@@ -1,0 +1,32 @@
+id: university-of-ottawa-press
+name: University of Ottawa Press
+category: open-publishing-journals
+jurisdiction: 'ON'
+city: Ottawa
+entry_type:
+  - platform
+  - document
+  - archive
+url: https://press.uottawa.ca/en/
+summary: "North America's only fully bilingual university press, publishing peer-reviewed English and French scholarly books including open-access editions deposited via uO Research and open directories."
+creators:
+  - University of Ottawa Press
+coverage:
+  scope: open-publishing
+access: freemium
+status: active
+tags:
+  - university-press
+  - bilingual
+  - open-access
+  - ontario
+  - uottawa
+last_verified: '2026-12-28'
+verification:
+  method: fetched-page
+  confidence: high
+  notes: Verified HTTP 200 via direct urllib GET check. Offers open-access titles alongside print/commercial editions.
+provenance:
+  discovered_via: web-search
+  added_by: col-education-oer
+  added_date: '2026-12-28'

@@ -1,0 +1,41 @@
+id: "manitoba-511"
+name: "Manitoba 511 & Developer API"
+category: "road-511-active-mobility"
+jurisdiction: "MB"
+entry_type:
+  - "platform"
+  - "web-app"
+  - "telemetry-feed"
+url: "https://www.manitoba511.ca/"
+related_urls:
+  - label: "Manitoba 511 API Documentation"
+    url: "https://www.manitoba511.ca/developers/doc"
+summary: "Official Manitoba traveler information portal and developer REST API providing road conditions, traffic events, cameras, advisories, winter roads, and plow-tracking data under the OpenMB licence."
+creators:
+  - "Government of Manitoba"
+coverage:
+  scope: "provincial-territorial"
+  area_notes: "Manitoba highways and winter roads"
+access: "free-account"
+status: "active"
+license: "OpenMB Information and Data Use Licence"
+formats:
+  - "JSON"
+  - "XML"
+  - "REST API"
+  - "Interactive Map"
+tags:
+  - "511"
+  - "manitoba"
+  - "highways"
+  - "api"
+  - "winter-roads"
+last_verified: "2026-12-28"
+verification:
+  method: "fetched-page"
+  confidence: "high"
+  notes: "Both portal and API documentation URLs returned HTTP 200 OK."
+provenance:
+  discovered_via: "web-search"
+  added_by: "col-transit"
+  added_date: "2026-12-28"
