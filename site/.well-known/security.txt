@@ -1,0 +1,6 @@
+Contact: mailto:security@titanhold.ca
+Contact: https://github.com/TitanHold/EyeEh-deep/security/advisories/new
+Policy: https://github.com/TitanHold/EyeEh-deep/blob/main/SECURITY.md
+Preferred-Languages: en, fr
+Expires: 2027-12-31T23:59:59.000Z
+Canonical: https://deep.eyeeh.ca/.well-known/security.txt

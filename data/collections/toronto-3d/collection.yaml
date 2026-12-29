@@ -1,0 +1,35 @@
+id: toronto-3d
+name: Toronto 3D Index
+name_fr: Index 3D de Toronto
+summary: Curated, schema-validated index of 3D models, interactive maps, digital twins, simulations, point clouds, underground networks, virtual worlds, and physical scale models of Toronto, Ontario, Canada.
+summary_fr: Répertoire organisé et validé par schéma de modèles 3D, cartes interactives, jumeaux numériques, simulations, nuages de points, réseaux souterrains, mondes virtuels et maquettes physiques de Toronto, Ontario, Canada.
+jurisdiction: 'ON'
+city: Toronto
+dimensions:
+  - 3d-spatial
+  - geospatial-maps
+  - civic-transit
+  - heritage-archives
+  - environment-climate
+  - culture-community
+status: active
+coverage_scopes:
+  - city-of-toronto
+  - downtown-core
+  - old-toronto
+  - neighbourhood-corridor
+  - waterfront-portlands
+  - landmark-site
+  - gta-gtha
+  - ontario-provincial
+  - global-with-toronto
+imported_from: https://github.com/adpaolucci/toronto-3d-index
+maintainer: TitanHold / EyeEh-deep
+roadmap_doc: docs/ROADMAP.md
+created_date: '2026-12-28'
+tags:
+  - toronto
+  - ontario
+  - 3d-models
+  - digital-twins
+  - geospatial

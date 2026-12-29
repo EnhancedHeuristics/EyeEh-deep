@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "jurisdictions": [
+    { "code": "CA", "name_en": "Canada (Federal)", "name_fr": "Canada (Fédéral)", "tier": "federal", "row": 1, "col": 1 },
+    { "code": "YT", "name_en": "Yukon", "name_fr": "Yukon", "tier": "territorial", "row": 1, "col": 2 },
+    { "code": "NT", "name_en": "Northwest Territories", "name_fr": "Territoires du Nord-Ouest", "tier": "territorial", "row": 1, "col": 3 },
+    { "code": "NU", "name_en": "Nunavut", "name_fr": "Nunavut", "tier": "territorial", "row": 1, "col": 4 },
+    { "code": "NL", "name_en": "Newfoundland and Labrador", "name_fr": "Terre-Neuve-et-Labrador", "tier": "provincial", "row": 1, "col": 7 },
+    { "code": "BC", "name_en": "British Columbia", "name_fr": "Colombie-Britannique", "tier": "provincial", "row": 2, "col": 1 },
+    { "code": "AB", "name_en": "Alberta", "name_fr": "Alberta", "tier": "provincial", "row": 2, "col": 2 },
+    { "code": "SK", "name_en": "Saskatchewan", "name_fr": "Saskatchewan", "tier": "provincial", "row": 2, "col": 3 },
+    { "code": "MB", "name_en": "Manitoba", "name_fr": "Manitoba", "tier": "provincial", "row": 2, "col": 4 },
+    { "code": "ON", "name_en": "Ontario", "name_fr": "Ontario", "tier": "provincial", "row": 2, "col": 5 },
+    { "code": "QC", "name_en": "Québec", "name_fr": "Québec", "tier": "provincial", "row": 2, "col": 6 },
+    { "code": "PE", "name_en": "Prince Edward Island", "name_fr": "Île-du-Prince-Édouard", "tier": "provincial", "row": 2, "col": 7 },
+    { "code": "NB", "name_en": "New Brunswick", "name_fr": "Nouveau-Brunswick", "tier": "provincial", "row": 3, "col": 6 },
+    { "code": "NS", "name_en": "Nova Scotia", "name_fr": "Nouvelle-Écosse", "tier": "provincial", "row": 3, "col": 7 }
+  ]
+}

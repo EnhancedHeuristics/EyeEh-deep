@@ -1,0 +1,70 @@
+name: Suggest an Open Canadian Resource
+description: Submit a resource to an existing EyeEh-deep collection (e.g., toronto-3d) or propose a new Canadian collection.
+title: "[Add]: "
+labels: ["new-entry"]
+body:
+  - type: input
+    id: collection
+    attributes:
+      label: Collection ID
+      description: Existing collection slug (e.g., toronto-3d) or proposed new collection slug (e.g., vancouver-3d).
+      value: toronto-3d
+    validations:
+      required: true
+  - type: input
+    id: name
+    attributes:
+      label: Resource Name
+      placeholder: e.g., Harbourfront Gaussian Splat
+    validations:
+      required: true
+  - type: input
+    id: url
+    attributes:
+      label: Primary URL
+      description: Canonical website, repo, Open Data page, or download link.
+      placeholder: https://...
+    validations:
+      required: true
+  - type: input
+    id: category
+    attributes:
+      label: Suggested Category
+      description: For toronto-3d, see data/collections/toronto-3d/categories.yaml.
+      placeholder: e.g., lidar-photogrammetry
+    validations:
+      required: true
+  - type: textarea
+    id: summary
+    attributes:
+      label: Short Description
+      description: What does it show/simulate, what Canadian area does it cover, and is it free/open-source/paid?
+    validations:
+      required: true
+  - type: dropdown
+    id: discovered_via
+    attributes:
+      label: Where did you find it?
+      options:
+        - web-search
+        - github
+        - open-data-portal
+        - reddit
+        - x-twitter
+        - bluesky
+        - youtube
+        - tiktok
+        - instagram
+        - linkedin
+        - mastodon
+        - discord
+        - academic
+        - news-media
+        - other
+    validations:
+      required: true
+  - type: textarea
+    id: sources
+    attributes:
+      label: Social Post / Demo / Extra Links (optional)
+      description: Include any discovery thread, demo, GitHub repo, or caveat notes.

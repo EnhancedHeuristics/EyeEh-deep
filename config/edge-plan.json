@@ -1,0 +1,24 @@
+{
+  "schema_version": 1,
+  "zone": "eyeeh.ca",
+  "site_host": "deep.eyeeh.ca",
+  "pages_project": "eyeeh-deep",
+  "geo_policy": "CA_only",
+  "universal_ssl_single_level": true,
+  "zero_worker_hot_read": true,
+  "zero_r2_required": true,
+  "cache_control_html": "public, max-age=300, stale-while-revalidate=3600, stale-if-error=86400",
+  "cache_control_api": "public, max-age=300, stale-while-revalidate=3600, stale-if-error=86400",
+  "cache_control_schema": "public, max-age=3600, stale-while-revalidate=86400, stale-if-error=86400",
+  "cache_control_notice": "private, no-store",
+  "waf_rule_slots_budget": 5,
+  "waf_integration_notes": [
+    "Respect the eyeeh.ca zone Free-plan 5-rule custom WAF cap (ceh_waf_1..5).",
+    "Extend ceh_waf_1 host allowlist with deep.eyeeh.ca (keep total expression length <= 4096 chars).",
+    "Extend ceh_waf_2, ceh_waf_3, and ceh_waf_4 exemptions to include deep.eyeeh.ca /region-unavailable/, /assets/css/deep.css, and /favicon.svg.",
+    "Extend ceh_waf_5 to enforce Canada-only access on deep.eyeeh.ca with public exemptions for /region-unavailable/, /assets/css/deep.css, /favicon.svg, /robots.txt, /sitemap.xml, /llms.txt, /.well-known/security.txt, and /cdn-cgi/*.",
+    "Extend ceh_rw_eyeeh_geo_notice, ceh_cache_eyeeh_notice_bypass, ceh_cache_eyeeh_pages, and ceh_cfg_govdata (email_obfuscation: false) to cover deep.eyeeh.ca.",
+    "Never combine s-maxage with stale-while-revalidate (RFC 9111 §4.2.4).",
+    "Always back up all live zone rulesets before applying any zone update."
+  ]
+}

@@ -1,0 +1,10 @@
+# EyeEh-deep
+
+> Layered, multi-dimensional public repository for open content related to Canada.
+
+- Web Explorer: https://deep.eyeeh.ca/
+- Catalog Index JSON: https://deep.eyeeh.ca/v1/catalog/index.json
+- All Entries JSON: https://deep.eyeeh.ca/v1/catalog/entries.json
+- Toronto 3D Collection JSON: https://deep.eyeeh.ca/v1/collections/toronto-3d.json
+- Atom Feed: https://deep.eyeeh.ca/feeds/updates.xml
+- Source Repository: https://github.com/TitanHold/EyeEh-deep

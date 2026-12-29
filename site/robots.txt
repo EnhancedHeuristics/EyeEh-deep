@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+Disallow: /region-unavailable/
+Sitemap: https://deep.eyeeh.ca/sitemap.xml

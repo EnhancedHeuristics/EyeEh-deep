@@ -1,0 +1,113 @@
+# Category definitions for the toronto-3d collection.
+# Each entry YAML lives at: data/collections/toronto-3d/entries/<category_id>/<entry_id>.yaml
+
+categories:
+  - id: official-open-data
+    name: Official & Open Geospatial Data
+    name_fr: Données géospatiales ouvertes officielles
+    short_name: Open Data
+    short_name_fr: Données ouvertes
+    dimension: geospatial-maps
+    description: Authoritative municipal, provincial, conservation-authority, and federal 3D datasets, LiDAR, elevation models, hillshades, and backbone GIS layers for Toronto and Ontario.
+    description_fr: Jeux de données 3D officiels municipaux, provinciaux, fédéraux et d'offices de protection de la nature (LiDAR, modèles d'élévation, ombrages et couches SIG).
+    order: 1
+
+  - id: interactive-web-maps
+    name: Interactive 3D Web Maps & Viewers
+    name_fr: Cartes et visionneuses web 3D interactives
+    short_name: Web Maps
+    short_name_fr: Cartes web
+    dimension: 3d-spatial
+    description: Browser-based 3D explorers, illustrated isometric maps, proposed-development viewers, density point clouds, and global 3D globes with strong Toronto coverage.
+    description_fr: Explorateurs 3D dans le navigateur, cartes isométriques illustrées, visionneuses de projets immobiliers, nuages de densité et globes 3D couvrant Toronto.
+    order: 2
+
+  - id: digital-twins
+    name: Digital Twins & Real-Time City Dashboards
+    name_fr: Jumeaux numériques et tableaux de bord en temps réel
+    short_name: Digital Twins
+    short_name_fr: Jumeaux numériques
+    dimension: 3d-spatial
+    description: Living or near-real-time digital twins integrating live transit, traffic cameras, flights, bike share, weather, or multi-agent city overlays.
+    description_fr: Jumeaux numériques actifs ou en temps quasi réel intégrant transport en commun, caméras de circulation, vols, vélopartage ou météo.
+    order: 3
+
+  - id: simulations
+    name: Simulations & Analytical Models
+    name_fr: Simulations et modèles analytiques
+    short_name: Simulations
+    short_name_fr: Simulations
+    dimension: environment-climate
+    description: Traffic, transit, pedestrian, flood, wind, shadow, solar, zoning feasibility, and microclimate simulations grounded in Toronto data.
+    description_fr: Simulations de circulation, de transport collectif, piétonnes, d'inondation, de vent, d'ombre, d'ensoleillement, de zonage et de microclimat.
+    order: 4
+
+  - id: lidar-photogrammetry
+    name: LiDAR, Point Clouds, Photogrammetry & Splats
+    name_fr: LiDAR, nuages de points, photogrammétrie et éclaboussures
+    short_name: LiDAR & Splats
+    short_name_fr: LiDAR et Splats
+    dimension: geospatial-maps
+    description: Mobile and aerial LiDAR benchmarks, photogrammetry pipelines, Blender/GIS terrain builds, NeRFs, and 3D Gaussian Splatting datasets or research.
+    description_fr: Jeux de référence LiDAR mobiles et aériens, pipelines photogrammétriques, rendus terrain Blender/SIG, NeRF et éclaboussures gaussiennes 3D.
+    order: 5
+
+  - id: historical-temporal
+    name: Historical & Time-Lapse 3D Models
+    name_fr: Modèles 3D historiques et chronologiques
+    short_name: Historical
+    short_name_fr: Historique
+    dimension: heritage-archives
+    description: Multi-decade and multi-century 3D maps, lost-building reconstructions, corridor massing-change analyses, and 3D urban-evolution timelapses.
+    description_fr: Cartes 3D sur plusieurs décennies ou siècles, reconstitutions de bâtiments disparus, analyses de corridors et accélérés d'évolution urbaine.
+    order: 6
+
+  - id: underground-indoor-transit
+    name: Underground, PATH, Transit & Indoor 3D
+    name_fr: Réseaux souterrains, PATH, transport et intérieur 3D
+    short_name: Underground & PATH
+    short_name_fr: Souterrain et PATH
+    dimension: civic-transit
+    description: Multi-level underground maps of Toronto's PATH network, transit stations, tunnels, and indoor wayfinding tools.
+    description_fr: Cartes souterraines multiniveaux du réseau PATH de Toronto, gares de transport collectif, tunnels et orientation intérieure.
+    order: 7
+
+  - id: asset-models-3d-printing
+    name: Downloadable 3D Assets & Printable Models
+    name_fr: Actifs 3D téléchargeables et modèles imprimables
+    short_name: Assets & 3D Print
+    short_name_fr: Actifs et impression 3D
+    dimension: 3d-spatial
+    description: STL, 3MF, OBJ, GLB, and CAD/Sketchfab models of Toronto skylines, neighbourhoods, and landmarks for rendering or 3D printing.
+    description_fr: Modèles STL, 3MF, OBJ, GLB et CAO/Sketchfab de la ligne d'horizon, des quartiers et des sites emblématiques de Toronto.
+    order: 8
+
+  - id: games-virtual-worlds
+    name: Games, Flight Sims & Virtual Worlds
+    name_fr: Jeux, simulateurs de vol et mondes virtuels
+    short_name: Games & Sims
+    short_name_fr: Jeux et simulateurs
+    dimension: culture-community
+    description: "Scale Minecraft builds, Cities: Skylines maps and assets, Microsoft Flight Simulator scenery, and indie games set in 3D Toronto."
+    description_fr: "Reconstructions Minecraft à l'échelle, cartes et actifs Cities: Skylines, scènes Microsoft Flight Simulator et jeux indépendants situés à Toronto."
+    order: 9
+
+  - id: physical-scale-models
+    name: Physical Scale Models & Exhibitions
+    name_fr: Maquettes physiques à l'échelle et expositions
+    short_name: Physical Models
+    short_name_fr: Maquettes physiques
+    dimension: culture-community
+    description: Publicly viewable physical architectural and animated miniature models of Toronto (often linked to digital datasets and multimedia projections).
+    description_fr: Maquettes architecturales physiques et miniatures animées de Toronto accessibles au public.
+    order: 10
+
+  - id: commercial-aec-platforms
+    name: Commercial, AEC & Enterprise Platforms
+    name_fr: Plateformes commerciales, AEC et d'entreprise
+    short_name: Commercial & AEC
+    short_name_fr: Commercial et AEC
+    dimension: 3d-spatial
+    description: Paid or enterprise 3D tiles, HD autonomous-vehicle maps, urban-planning SaaS, and commercial CAD/GIS data platforms covering Toronto.
+    description_fr: Tuiles 3D commerciales, cartes HD pour véhicules autonomes, SaaS d'urbanisme et plateformes CAO/SIG couvrant Toronto.
+    order: 11

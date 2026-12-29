@@ -1,0 +1,116 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://deep.eyeeh.ca/v1/schemas/collection.schema.json",
+  "title": "EyeEh-deep Collection Metadata",
+  "description": "Schema for a modular Canadian open-content collection under data/collections/<id>/collection.yaml.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "id",
+    "name",
+    "name_fr",
+    "summary",
+    "summary_fr",
+    "jurisdiction",
+    "dimensions",
+    "status",
+    "coverage_scopes",
+    "created_date"
+  ],
+  "properties": {
+    "id": {
+      "type": "string",
+      "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$",
+      "minLength": 3,
+      "maxLength": 48,
+      "description": "Unique lowercase kebab-case slug matching the collection folder name."
+    },
+    "name": {
+      "type": "string",
+      "minLength": 3,
+      "maxLength": 100
+    },
+    "name_fr": {
+      "type": "string",
+      "minLength": 3,
+      "maxLength": 120
+    },
+    "summary": {
+      "type": "string",
+      "minLength": 20,
+      "maxLength": 500
+    },
+    "summary_fr": {
+      "type": "string",
+      "minLength": 20,
+      "maxLength": 560
+    },
+    "jurisdiction": {
+      "type": "string",
+      "enum": ["CA", "BC", "AB", "SK", "MB", "ON", "QC", "NB", "NS", "PE", "NL", "YT", "NT", "NU"]
+    },
+    "city": {
+      "type": "string",
+      "minLength": 2,
+      "maxLength": 80
+    },
+    "dimensions": {
+      "type": "array",
+      "minItems": 1,
+      "uniqueItems": true,
+      "items": {
+        "type": "string",
+        "enum": [
+          "3d-spatial",
+          "geospatial-maps",
+          "civic-transit",
+          "heritage-archives",
+          "environment-climate",
+          "culture-community"
+        ]
+      }
+    },
+    "status": {
+      "type": "string",
+      "enum": ["active", "beta", "archived"]
+    },
+    "coverage_scopes": {
+      "type": "array",
+      "minItems": 1,
+      "uniqueItems": true,
+      "items": {
+        "type": "string",
+        "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$",
+        "minLength": 2,
+        "maxLength": 48
+      }
+    },
+    "imported_from": {
+      "type": "string",
+      "pattern": "^https://[^\\s]+$"
+    },
+    "maintainer": {
+      "type": "string",
+      "minLength": 2,
+      "maxLength": 80
+    },
+    "roadmap_doc": {
+      "type": "string",
+      "minLength": 3,
+      "maxLength": 120
+    },
+    "created_date": {
+      "type": "string",
+      "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}$"
+    },
+    "tags": {
+      "type": "array",
+      "uniqueItems": true,
+      "items": {
+        "type": "string",
+        "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$",
+        "maxLength": 40
+      }
+    }
+  }
+}

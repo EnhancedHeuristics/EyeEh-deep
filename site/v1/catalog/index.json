@@ -1,0 +1,200 @@
+{
+  "schema_version": 1,
+  "site_origin": "https://deep.eyeeh.ca",
+  "repository": "https://github.com/TitanHold/EyeEh-deep",
+  "geo_policy": "CA_only",
+  "counts": {
+    "collections": 1,
+    "categories": 11,
+    "entries": 84,
+    "free_open": 53,
+    "open_source": 33,
+    "high_confidence": 67,
+    "active_jurisdictions": 1
+  },
+  "last_verified": "2026-12-28",
+  "collections": [
+    {
+      "id": "toronto-3d",
+      "name": "Toronto 3D Index",
+      "name_fr": "Index 3D de Toronto",
+      "summary": "Curated, schema-validated index of 3D models, interactive maps, digital twins, simulations, point clouds, underground networks, virtual worlds, and physical scale models of Toronto, Ontario, Canada.",
+      "jurisdiction": "ON",
+      "city": "Toronto",
+      "entry_count": 84,
+      "category_count": 11,
+      "api_url": "https://deep.eyeeh.ca/v1/collections/toronto-3d.json"
+    }
+  ],
+  "dimensions": [
+    {
+      "id": "3d-spatial",
+      "order": 1,
+      "name_en": "3D Models, Digital Twins & Spatial Media",
+      "name_fr": "Modèles 3D, jumeaux numériques et médias spatiaux",
+      "description_en": "Interactive 3D web viewers, real-time digital twins, printable city models, architectural assets, and commercial spatial platforms.",
+      "description_fr": "Visionneuses web 3D interactives, jumeaux numériques en temps réel, modèles imprimables en 3D, actifs architecturaux et plateformes spatiales."
+    },
+    {
+      "id": "geospatial-maps",
+      "order": 2,
+      "name_en": "Geospatial, LiDAR & Mapping",
+      "name_fr": "Géospatial, LiDAR et cartographie",
+      "description_en": "Authoritative municipal, provincial, and federal open geospatial layers, LiDAR elevation models, point clouds, photogrammetry, and Gaussian splats.",
+      "description_fr": "Couches géospatiales ouvertes officielles, modèles d'élévation LiDAR, nuages de points, photogrammétrie et éclaboussures gaussiennes."
+    },
+    {
+      "id": "civic-transit",
+      "order": 3,
+      "name_en": "Transit, Infrastructure & Civic Tech",
+      "name_fr": "Transport collectif, infrastructures et civique",
+      "description_en": "Underground networks, PATH and indoor station models, GTFS/transit visualizations, corridor planning, and open civic-tech tools.",
+      "description_fr": "Réseaux souterrains, modèles PATH et gares intérieures, visualisations GTFS, planification de corridors et outils civiques ouverts."
+    },
+    {
+      "id": "heritage-archives",
+      "order": 4,
+      "name_en": "Historical Reconstructions & Open Archives",
+      "name_fr": "Reconstitutions historiques et archives ouvertes",
+      "description_en": "Multi-decade urban evolution timelines, lost-landmark reconstructions, archival imagery, and temporal change analyses.",
+      "description_fr": "Chronologies d'évolution urbaine multi-décennales, reconstitutions de sites disparus, archives visuelles et analyses temporelles."
+    },
+    {
+      "id": "environment-climate",
+      "order": 5,
+      "name_en": "Environment, Hydrology & Climate Models",
+      "name_fr": "Environnement, hydrologie et climat",
+      "description_en": "Floodplain, solar, shadow, wind, thermal, mobility, and urban-systems analytical simulations grounded in Canadian data.",
+      "description_fr": "Simulations analytiques de zones inondables, d'ensoleillement, d'ombre, de vent, de chaleur, de mobilité et de systèmes urbains."
+    },
+    {
+      "id": "culture-community",
+      "order": 6,
+      "name_en": "Open Media, Games, Virtual Worlds & Community",
+      "name_fr": "Médias ouverts, mondes virtuels et communauté",
+      "description_en": "Scale Minecraft builds, city-builder maps, flight-sim scenery, indie virtual worlds, and publicly viewable physical scale models.",
+      "description_fr": "Reconstructions Minecraft à l'échelle, cartes de simulateurs urbains et de vol, mondes virtuels indépendants et maquettes physiques."
+    }
+  ],
+  "jurisdictions": [
+    {
+      "code": "CA",
+      "name_en": "Canada (Federal)",
+      "name_fr": "Canada (Fédéral)",
+      "tier": "federal",
+      "row": 1,
+      "col": 1
+    },
+    {
+      "code": "YT",
+      "name_en": "Yukon",
+      "name_fr": "Yukon",
+      "tier": "territorial",
+      "row": 1,
+      "col": 2
+    },
+    {
+      "code": "NT",
+      "name_en": "Northwest Territories",
+      "name_fr": "Territoires du Nord-Ouest",
+      "tier": "territorial",
+      "row": 1,
+      "col": 3
+    },
+    {
+      "code": "NU",
+      "name_en": "Nunavut",
+      "name_fr": "Nunavut",
+      "tier": "territorial",
+      "row": 1,
+      "col": 4
+    },
+    {
+      "code": "NL",
+      "name_en": "Newfoundland and Labrador",
+      "name_fr": "Terre-Neuve-et-Labrador",
+      "tier": "provincial",
+      "row": 1,
+      "col": 7
+    },
+    {
+      "code": "BC",
+      "name_en": "British Columbia",
+      "name_fr": "Colombie-Britannique",
+      "tier": "provincial",
+      "row": 2,
+      "col": 1
+    },
+    {
+      "code": "AB",
+      "name_en": "Alberta",
+      "name_fr": "Alberta",
+      "tier": "provincial",
+      "row": 2,
+      "col": 2
+    },
+    {
+      "code": "SK",
+      "name_en": "Saskatchewan",
+      "name_fr": "Saskatchewan",
+      "tier": "provincial",
+      "row": 2,
+      "col": 3
+    },
+    {
+      "code": "MB",
+      "name_en": "Manitoba",
+      "name_fr": "Manitoba",
+      "tier": "provincial",
+      "row": 2,
+      "col": 4
+    },
+    {
+      "code": "ON",
+      "name_en": "Ontario",
+      "name_fr": "Ontario",
+      "tier": "provincial",
+      "row": 2,
+      "col": 5
+    },
+    {
+      "code": "QC",
+      "name_en": "Québec",
+      "name_fr": "Québec",
+      "tier": "provincial",
+      "row": 2,
+      "col": 6
+    },
+    {
+      "code": "PE",
+      "name_en": "Prince Edward Island",
+      "name_fr": "Île-du-Prince-Édouard",
+      "tier": "provincial",
+      "row": 2,
+      "col": 7
+    },
+    {
+      "code": "NB",
+      "name_en": "New Brunswick",
+      "name_fr": "Nouveau-Brunswick",
+      "tier": "provincial",
+      "row": 3,
+      "col": 6
+    },
+    {
+      "code": "NS",
+      "name_en": "Nova Scotia",
+      "name_fr": "Nouvelle-Écosse",
+      "tier": "provincial",
+      "row": 3,
+      "col": 7
+    }
+  ],
+  "endpoints": {
+    "catalog_index": "https://deep.eyeeh.ca/v1/catalog/index.json",
+    "entries": "https://deep.eyeeh.ca/v1/catalog/entries.json",
+    "entry_schema": "https://deep.eyeeh.ca/v1/schemas/entry.schema.json",
+    "collection_schema": "https://deep.eyeeh.ca/v1/schemas/collection.schema.json",
+    "atom_feed": "https://deep.eyeeh.ca/feeds/updates.xml"
+  }
+}

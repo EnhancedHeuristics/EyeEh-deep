@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "dimensions": [
+    {
+      "id": "3d-spatial",
+      "order": 1,
+      "name_en": "3D Models, Digital Twins & Spatial Media",
+      "name_fr": "Modèles 3D, jumeaux numériques et médias spatiaux",
+      "description_en": "Interactive 3D web viewers, real-time digital twins, printable city models, architectural assets, and commercial spatial platforms.",
+      "description_fr": "Visionneuses web 3D interactives, jumeaux numériques en temps réel, modèles imprimables en 3D, actifs architecturaux et plateformes spatiales."
+    },
+    {
+      "id": "geospatial-maps",
+      "order": 2,
+      "name_en": "Geospatial, LiDAR & Mapping",
+      "name_fr": "Géospatial, LiDAR et cartographie",
+      "description_en": "Authoritative municipal, provincial, and federal open geospatial layers, LiDAR elevation models, point clouds, photogrammetry, and Gaussian splats.",
+      "description_fr": "Couches géospatiales ouvertes officielles, modèles d'élévation LiDAR, nuages de points, photogrammétrie et éclaboussures gaussiennes."
+    },
+    {
+      "id": "civic-transit",
+      "order": 3,
+      "name_en": "Transit, Infrastructure & Civic Tech",
+      "name_fr": "Transport collectif, infrastructures et civique",
+      "description_en": "Underground networks, PATH and indoor station models, GTFS/transit visualizations, corridor planning, and open civic-tech tools.",
+      "description_fr": "Réseaux souterrains, modèles PATH et gares intérieures, visualisations GTFS, planification de corridors et outils civiques ouverts."
+    },
+    {
+      "id": "heritage-archives",
+      "order": 4,
+      "name_en": "Historical Reconstructions & Open Archives",
+      "name_fr": "Reconstitutions historiques et archives ouvertes",
+      "description_en": "Multi-decade urban evolution timelines, lost-landmark reconstructions, archival imagery, and temporal change analyses.",
+      "description_fr": "Chronologies d'évolution urbaine multi-décennales, reconstitutions de sites disparus, archives visuelles et analyses temporelles."
+    },
+    {
+      "id": "environment-climate",
+      "order": 5,
+      "name_en": "Environment, Hydrology & Climate Models",
+      "name_fr": "Environnement, hydrologie et climat",
+      "description_en": "Floodplain, solar, shadow, wind, thermal, mobility, and urban-systems analytical simulations grounded in Canadian data.",
+      "description_fr": "Simulations analytiques de zones inondables, d'ensoleillement, d'ombre, de vent, de chaleur, de mobilité et de systèmes urbains."
+    },
+    {
+      "id": "culture-community",
+      "order": 6,
+      "name_en": "Open Media, Games, Virtual Worlds & Community",
+      "name_fr": "Médias ouverts, mondes virtuels et communauté",
+      "description_en": "Scale Minecraft builds, city-builder maps, flight-sim scenery, indie virtual worlds, and publicly viewable physical scale models.",
+      "description_fr": "Reconstructions Minecraft à l'échelle, cartes de simulateurs urbains et de vol, mondes virtuels indépendants et maquettes physiques."
+    }
+  ]
+}
