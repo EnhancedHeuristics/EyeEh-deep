@@ -61,6 +61,11 @@ class TestBuildAndVerify(unittest.TestCase):
         self.assertIn("/compare/*", headers)
         self.assertIn("/v1/*", headers)
         self.assertNotIn("s-maxage", headers.lower())
+        self.assertGreaterEqual(headers.count("script-src 'none'"), 4)
+        for noscript_page in ("404.html", "region-unavailable/index.html"):
+            self.assertNotIn("<script", artifacts[noscript_page].lower())
+            self.assertIn('lang="fr"', artifacts[noscript_page])
+        self.assertIn("Page introuvable", artifacts["404.html"])
 
         ET.fromstring(artifacts["feeds/updates.xml"])
         ET.fromstring(artifacts["sitemap.xml"])

@@ -80,13 +80,43 @@
   Cache-Control: public, max-age=86400, stale-while-revalidate=604800, stale-if-error=604800
 
 /region-unavailable/
+  ! Content-Security-Policy
+  Content-Security-Policy: default-src 'self'; script-src 'none'; script-src-attr 'none'; style-src 'self'; img-src 'self'; connect-src 'none'; object-src 'none'; frame-ancestors 'none'; base-uri 'none'; form-action 'none'
   ! Cache-Control
   Cache-Control: private, no-store
 
 /region-unavailable/index.html
+  ! Content-Security-Policy
+  Content-Security-Policy: default-src 'self'; script-src 'none'; script-src-attr 'none'; style-src 'self'; img-src 'self'; connect-src 'none'; object-src 'none'; frame-ancestors 'none'; base-uri 'none'; form-action 'none'
   ! Cache-Control
   Cache-Control: private, no-store
 
+/404
+  ! Content-Security-Policy
+  Content-Security-Policy: default-src 'self'; script-src 'none'; script-src-attr 'none'; style-src 'self'; img-src 'self'; connect-src 'none'; object-src 'none'; frame-ancestors 'none'; base-uri 'none'; form-action 'none'
+  ! Cache-Control
+  Cache-Control: public, max-age=3600, stale-while-revalidate=86400, stale-if-error=86400
+
 /404.html
+  ! Content-Security-Policy
+  Content-Security-Policy: default-src 'self'; script-src 'none'; script-src-attr 'none'; style-src 'self'; img-src 'self'; connect-src 'none'; object-src 'none'; frame-ancestors 'none'; base-uri 'none'; form-action 'none'
+  ! Cache-Control
+  Cache-Control: public, max-age=3600, stale-while-revalidate=86400, stale-if-error=86400
+
+/robots.txt
+  ! Cache-Control
+  Cache-Control: public, max-age=3600, stale-while-revalidate=86400, stale-if-error=86400
+
+/sitemap.xml
+  ! Cache-Control
+  Cache-Control: public, max-age=3600, stale-while-revalidate=86400, stale-if-error=86400
+
+/llms.txt
+  Content-Type: text/plain; charset=utf-8
+  ! Cache-Control
+  Cache-Control: public, max-age=3600, stale-while-revalidate=86400, stale-if-error=86400
+
+/.well-known/security.txt
+  Content-Type: text/plain; charset=utf-8
   ! Cache-Control
   Cache-Control: public, max-age=3600, stale-while-revalidate=86400, stale-if-error=86400

@@ -20,7 +20,7 @@ from scripts.build_catalog import compute_stats, load_collections
 
 SITE_ORIGIN = "https://deep.eyeeh.ca"
 REPO_URL = "https://github.com/TitanHold/EyeEh-deep"
-ASSET_VERSION = "4"
+ASSET_VERSION = "5"
 SITE_DIR = REPO_ROOT / "site"
 
 BRAND_SVG = (
@@ -333,7 +333,13 @@ def _render_page(
     )
 
 
-def _render_entry_card(entry: dict[str, Any], cat_name: str, *, show_collection: bool = False) -> str:
+def _render_entry_card(
+    entry: dict[str, Any],
+    cat_name: str,
+    *,
+    show_collection: bool = False,
+    heading_tag: str = "h3",
+) -> str:
     ver = entry.get("verification") or {}
     acc = entry.get("access", "")
     acc_en, acc_fr = ACCESS_LABELS.get(acc, (acc, acc))
@@ -416,7 +422,7 @@ def _render_entry_card(entry: dict[str, Any], cat_name: str, *, show_collection:
     return (
         f'<article class="card" data-search-text="{_e(search_blob)}">'
         f'<div class="badge-row">{"".join(badges)}</div>'
-        f'<h3><a href="{_e(entry["url"])}" rel="noopener noreferrer">{_e(entry["name"])}</a></h3>'
+        f'<{heading_tag}><a href="{_e(entry["url"])}" rel="noopener noreferrer">{_e(entry["name"])}</a></{heading_tag}>'
         f'<p class="card-desc">{_e(entry.get("summary", ""))}</p>'
         f'<dl class="meta-grid">{"".join(meta_items)}</dl>'
         f"{tags_html}{notes_html}"
@@ -1224,7 +1230,7 @@ def build_artifacts(repo_root: Path = REPO_ROOT) -> dict[str, str]:
                 f'<p id="quick-filter-status" class="hint-line" aria-live="polite">{len(c_entries)} resources</p>'
                 "</section>"
                 '<section class="card-grid-wide" data-filterable-cards="true">'
-                + "".join(_render_entry_card(e, cat["name"]) for e in c_entries)
+                + "".join(_render_entry_card(e, cat["name"], heading_tag="h2") for e in c_entries)
                 + "</section>"
             )
             out[f"collections/{cid}/{cat['id']}/index.html"] = _render_page(
@@ -1306,7 +1312,12 @@ def build_artifacts(repo_root: Path = REPO_ROOT) -> dict[str, str]:
 
         if d_list:
             d_cards_html = "".join(
-                _render_entry_card(e, e.get("category_name", e.get("category", "")), show_collection=True)
+                _render_entry_card(
+                    e,
+                    e.get("category_name", e.get("category", "")),
+                    show_collection=True,
+                    heading_tag="h2",
+                )
                 for e in d_list
             )
             dim_grid_html = (
@@ -1393,7 +1404,7 @@ def build_artifacts(repo_root: Path = REPO_ROOT) -> dict[str, str]:
             col_ids_set = {c["meta"]["id"] for c in jur_cols}
             cross_entries = [e for e in j_list if e["collection"] not in col_ids_set]
             inner = '<div class="card-grid-wide">' + "".join(
-                _render_collection_card(c, heading_tag="h3") for c in jur_cols
+                _render_collection_card(c, heading_tag="h2") for c in jur_cols
             ) + "</div>"
             if cross_entries:
                 inner += (
@@ -1415,7 +1426,12 @@ def build_artifacts(repo_root: Path = REPO_ROOT) -> dict[str, str]:
                 )
         elif j_list:
             inner = '<div class="card-grid-wide">' + "".join(
-                _render_entry_card(e, e.get("category_name", e.get("category", "")), show_collection=True)
+                _render_entry_card(
+                    e,
+                    e.get("category_name", e.get("category", "")),
+                    show_collection=True,
+                    heading_tag="h2",
+                )
                 for e in j_list
             ) + "</div>"
         else:
@@ -1673,6 +1689,9 @@ def build_artifacts(repo_root: Path = REPO_ROOT) -> dict[str, str]:
         '<p class="error-code">404</p>'
         "<h1>Page not found</h1>"
         "<p>The requested page does not exist on EyeEh-deep.</p>"
+        "<hr>"
+        '<h2 lang="fr">Page introuvable</h2>'
+        '<p lang="fr">La page demandée n\u2019existe pas sur EyeEh-deep.</p>'
         '<div class="banner-actions"><a class="btn btn-primary" href="/">Return Home</a>'
         '<a class="btn btn-secondary" href="/explore/">Open Explorer</a></div>'
         "</section>"
@@ -1906,6 +1925,11 @@ def build_artifacts(repo_root: Path = REPO_ROOT) -> dict[str, str]:
     out["sitemap.xml"] = "\n".join(urlset_lines)
 
     # 15. Cloudflare Pages _headers (strict CSP, zero s-maxage with SWR per RFC 9111 §4.2.4)
+    noscript_csp = (
+        "default-src 'self'; script-src 'none'; script-src-attr 'none'; style-src 'self'; "
+        "img-src 'self'; connect-src 'none'; object-src 'none'; frame-ancestors 'none'; "
+        "base-uri 'none'; form-action 'none'"
+    )
     out["_headers"] = (
         "# EyeEh-deep Pure-Static Pages Security & RFC 9111 Caching Headers\n"
         "/*\n"
@@ -1989,14 +2013,44 @@ def build_artifacts(repo_root: Path = REPO_ROOT) -> dict[str, str]:
         "  Cache-Control: public, max-age=86400, stale-while-revalidate=604800, stale-if-error=604800\n"
         "\n"
         "/region-unavailable/\n"
+        "  ! Content-Security-Policy\n"
+        f"  Content-Security-Policy: {noscript_csp}\n"
         "  ! Cache-Control\n"
         "  Cache-Control: private, no-store\n"
         "\n"
         "/region-unavailable/index.html\n"
+        "  ! Content-Security-Policy\n"
+        f"  Content-Security-Policy: {noscript_csp}\n"
         "  ! Cache-Control\n"
         "  Cache-Control: private, no-store\n"
         "\n"
+        "/404\n"
+        "  ! Content-Security-Policy\n"
+        f"  Content-Security-Policy: {noscript_csp}\n"
+        "  ! Cache-Control\n"
+        "  Cache-Control: public, max-age=3600, stale-while-revalidate=86400, stale-if-error=86400\n"
+        "\n"
         "/404.html\n"
+        "  ! Content-Security-Policy\n"
+        f"  Content-Security-Policy: {noscript_csp}\n"
+        "  ! Cache-Control\n"
+        "  Cache-Control: public, max-age=3600, stale-while-revalidate=86400, stale-if-error=86400\n"
+        "\n"
+        "/robots.txt\n"
+        "  ! Cache-Control\n"
+        "  Cache-Control: public, max-age=3600, stale-while-revalidate=86400, stale-if-error=86400\n"
+        "\n"
+        "/sitemap.xml\n"
+        "  ! Cache-Control\n"
+        "  Cache-Control: public, max-age=3600, stale-while-revalidate=86400, stale-if-error=86400\n"
+        "\n"
+        "/llms.txt\n"
+        "  Content-Type: text/plain; charset=utf-8\n"
+        "  ! Cache-Control\n"
+        "  Cache-Control: public, max-age=3600, stale-while-revalidate=86400, stale-if-error=86400\n"
+        "\n"
+        "/.well-known/security.txt\n"
+        "  Content-Type: text/plain; charset=utf-8\n"
         "  ! Cache-Control\n"
         "  Cache-Control: public, max-age=3600, stale-while-revalidate=86400, stale-if-error=86400\n"
     )
