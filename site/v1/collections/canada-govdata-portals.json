@@ -16,8 +16,8 @@
       "provincial-territorial",
       "municipal"
     ],
-    "imported_from": "https://github.com/TitanHold/EyeEh-GovData",
-    "maintainer": "TitanHold / EyeEh-deep",
+    "imported_from": "https://github.com/EnhancedHeuristics/EyeEh-GovData",
+    "maintainer": "Enhanced Heuristics / EyeEh-deep",
     "roadmap_doc": "docs/ROADMAP.md",
     "created_date": "2026-12-28",
     "tags": [
@@ -381,7 +381,7 @@
         "added_date": "2026-12-28"
       },
       "creators": [
-        "Andrew Paolucci / TitanHold"
+        "Andrew Paolucci / Enhanced Heuristics"
       ],
       "license": "Apache-2.0",
       "formats": [
@@ -404,7 +404,7 @@
         }
       ],
       "open_source": true,
-      "repo_url": "https://github.com/TitanHold/EyeEh-GovData",
+      "repo_url": "https://github.com/EnhancedHeuristics/EyeEh-GovData",
       "collection": "canada-govdata-portals",
       "collection_name": "Canadian Open Government Data Portals & Flagship Datasets",
       "city": "",

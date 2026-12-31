@@ -1,6 +1,6 @@
 # EyeEh-deep Operating Invariants (`D1`–`D12`) & Contributor Rules
 
-Every human contributor, maintainer, and automated AI agent working on **EyeEh-deep** (`https://github.com/TitanHold/EyeEh-deep`, live at `https://deep.eyeeh.ca`) MUST uphold these 12 invariants without exception:
+Every human contributor, maintainer, and automated AI agent working on **EyeEh-deep** (`https://github.com/EnhancedHeuristics/EyeEh-deep`, live at `https://deep.eyeeh.ca`) MUST uphold these 12 invariants without exception:
 
 1. **`D1` — Zero-Worker Pure-Static Read Plane:**
    - `deep.eyeeh.ca` is served from pure-static Cloudflare Pages project `eyeeh-deep` (`site/`), with **zero** `_worker.js`, **zero** `functions/` directories, **zero** Cloudflare Workers, **zero** D1 databases, **zero** R2 buckets, and **zero** Cloudflare Crons.
@@ -53,7 +53,7 @@ Every human contributor, maintainer, and automated AI agent working on **EyeEh-d
 
 11. **`D11` — Non-Affiliation & Public Contact Policy:**
     - Display an explicit non-affiliation disclaimer: EyeEh-deep is an independent public-interest project and is not affiliated with, endorsed by, or sponsored by the Government of Canada, any provincial/territorial/municipal government, or any indexed third-party creator.
-    - Public contact: `+1 (437) 332-1211` (Telegram `TitanHoldCA` / Signal) and `security@titanhold.ca` only.
+    - Public contact: `+1 (437) 332-1211` (Telegram `TitanHoldCA` / Signal) and `security@enhancedheuristics.ca` only.
 
 12. **`D12` — Protected Title Restriction:**
     - Never refer to Andrew Paolucci (or use the legally protected Canadian title or any compound/French variant anywhere in repository copy, docs, code, comments, or metadata). Enforced automatically by `scripts/verify_repo.py`.

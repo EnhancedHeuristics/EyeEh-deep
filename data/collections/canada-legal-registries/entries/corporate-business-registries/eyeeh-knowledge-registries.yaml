@@ -21,7 +21,7 @@ provenance:
   added_by: "eyeeh-ecosystem-importer"
   added_date: "2026-12-28"
 creators:
-  - "Andrew Paolucci / TitanHold"
+  - "Andrew Paolucci / Enhanced Heuristics"
 license: "Apache-2.0"
 tags:
   - "eyeeh"
@@ -29,4 +29,4 @@ tags:
   - "compliance"
   - "canada"
 open_source: true
-repo_url: "https://github.com/TitanHold/EyeEh"
+repo_url: "https://github.com/EnhancedHeuristics/EyeEh"

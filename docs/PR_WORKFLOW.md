@@ -7,7 +7,7 @@ Designed so dozens of humans and AI agents can contribute across Canadian collec
 ### 1. Fork & Branch
 
 ```bash
-git clone https://github.com/TitanHold/EyeEh-deep.git
+git clone https://github.com/EnhancedHeuristics/EyeEh-deep.git
 cd EyeEh-deep
 git checkout -b add/<collection>-<entry-id>
 ```
@@ -40,7 +40,7 @@ python3 -m unittest discover -s tests -v
 
 ### 4. Commit & Push
 
-Use clear commit messages (`add: <entry-id>`, `collection: <id>`, `update: <entry-id>`, `verify: <scope>`, `docs: <scope>`). Note that `TitanHold/EyeEh-deep` uses **64-character SHA-256 Git object format** (`Git 2.41+`).
+Use clear commit messages (`add: <entry-id>`, `collection: <id>`, `update: <entry-id>`, `verify: <scope>`, `docs: <scope>`). Note that `EnhancedHeuristics/EyeEh-deep` uses **64-character SHA-256 Git object format** (`Git 2.41+`).
 
 ### 5. Automated Checks
 

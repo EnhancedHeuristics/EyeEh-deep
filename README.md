@@ -86,6 +86,6 @@ python3 scripts/verify_live.py --dry-run
 EyeEh-deep is an independent public-interest project and is **not affiliated with, endorsed by, or sponsored by** the Government of Canada, any provincial, territorial, regional, or municipal government, or any indexed third-party creator.
 
 - **Privacy Policy:** [https://eyeeh.ca/privacy/](https://eyeeh.ca/privacy/)
-- **Security Advisories:** [GitHub Private Vulnerability Reporting](https://github.com/TitanHold/EyeEh-deep/security/advisories/new) or `security@titanhold.ca` (see [SECURITY.md](SECURITY.md))
+- **Security Advisories:** [GitHub Private Vulnerability Reporting](https://github.com/EnhancedHeuristics/EyeEh-deep/security/advisories/new) or `security@enhancedheuristics.ca` (see [SECURITY.md](SECURITY.md))
 - **Direct Messaging:** `+1 (437) 332-1211` via Telegram ([`TitanHoldCA`](https://t.me/TitanHoldCA)) or Signal
 - **License:** Apache License 2.0 (see [LICENSE](LICENSE) and [NOTICE](NOTICE))

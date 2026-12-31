@@ -19,7 +19,7 @@ if str(REPO_ROOT) not in sys.path:
 from scripts.build_catalog import compute_stats, load_collections
 
 SITE_ORIGIN = "https://deep.eyeeh.ca"
-REPO_URL = "https://github.com/TitanHold/EyeEh-deep"
+REPO_URL = "https://github.com/EnhancedHeuristics/EyeEh-deep"
 ASSET_VERSION = "5"
 SITE_DIR = REPO_ROOT / "site"
 
@@ -273,7 +273,7 @@ def _render_footer() -> str:
         '<span aria-hidden="true">&middot;</span>'
         '<a href="/feeds/updates.xml" data-en="Atom Feed" data-fr="Flux Atom">Atom Feed</a>'
         '<span aria-hidden="true">&middot;</span>'
-        '<a href="mailto:security@titanhold.ca">security@titanhold.ca</a>'
+        '<a href="mailto:security@enhancedheuristics.ca">security@enhancedheuristics.ca</a>'
         '<span aria-hidden="true">&middot;</span>'
         '<span>+1 (437) 332-1211 (<a href="https://t.me/TitanHoldCA" rel="noopener noreferrer">Telegram TitanHoldCA</a> / Signal)</span>'
         '<span aria-hidden="true">&middot;</span>'
@@ -534,7 +534,7 @@ def _build_openapi_spec(
             ),
             "contact": {
                 "name": "EyeEh-deep",
-                "email": "security@titanhold.ca",
+                "email": "security@enhancedheuristics.ca",
                 "url": REPO_URL,
             },
             "license": {
@@ -1645,7 +1645,7 @@ def build_artifacts(repo_root: Path = REPO_ROOT) -> dict[str, str]:
         '<ul class="clean-list">'
         '<li><a href="https://eyeeh.ca/" rel="noopener noreferrer">eyeeh.ca</a> — Canadian service &amp; infrastructure status</li>'
         '<li><a href="https://govdata.eyeeh.ca/" rel="noopener noreferrer">govdata.eyeeh.ca</a> — SHA-256 mirrored Canadian open government data</li>'
-        f'<li><a href="{REPO_URL}" rel="noopener noreferrer">TitanHold/EyeEh-deep</a> — SHA-256 Git repository</li>'
+        f'<li><a href="{REPO_URL}" rel="noopener noreferrer">EnhancedHeuristics/EyeEh-deep</a> — SHA-256 Git repository</li>'
         "</ul></article>"
         "</div>"
         f"{verification_breakdown_html}"
@@ -1903,7 +1903,7 @@ def build_artifacts(repo_root: Path = REPO_ROOT) -> dict[str, str]:
         f"- Source Repository: {REPO_URL}\n"
     )
     out[".well-known/security.txt"] = (
-        "Contact: mailto:security@titanhold.ca\n"
+        "Contact: mailto:security@enhancedheuristics.ca\n"
         f"Contact: {REPO_URL}/security/advisories/new\n"
         f"Policy: {REPO_URL}/blob/main/SECURITY.md\n"
         "Preferred-Languages: en, fr\n"

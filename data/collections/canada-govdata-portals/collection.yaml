@@ -11,8 +11,8 @@ coverage_scopes:
   - "canada-wide"
   - "provincial-territorial"
   - "municipal"
-imported_from: "https://github.com/TitanHold/EyeEh-GovData"
-maintainer: "TitanHold / EyeEh-deep"
+imported_from: "https://github.com/EnhancedHeuristics/EyeEh-GovData"
+maintainer: "Enhanced Heuristics / EyeEh-deep"
 roadmap_doc: "docs/ROADMAP.md"
 created_date: "2026-12-28"
 tags:

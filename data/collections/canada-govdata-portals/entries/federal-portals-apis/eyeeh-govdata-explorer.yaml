@@ -22,7 +22,7 @@ provenance:
   added_by: "eyeeh-ecosystem-importer"
   added_date: "2026-12-28"
 creators:
-  - "Andrew Paolucci / TitanHold"
+  - "Andrew Paolucci / Enhanced Heuristics"
 license: "Apache-2.0"
 formats:
   - "JSON"
@@ -39,4 +39,4 @@ related_urls:
   - label: "Static API Catalog"
     url: "https://govdata-api.eyeeh.ca/v1/catalog/index.json"
 open_source: true
-repo_url: "https://github.com/TitanHold/EyeEh-GovData"
+repo_url: "https://github.com/EnhancedHeuristics/EyeEh-GovData"
