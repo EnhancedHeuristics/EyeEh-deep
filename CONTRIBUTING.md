@@ -40,8 +40,16 @@ python3 scripts/validate.py --check-urls   # optional polite HTTPS reachability 
 python3 scripts/build_catalog.py --out-catalog /tmp/catalog-preview.md
 python3 scripts/build_site.py --check
 python3 scripts/verify_repo.py
-python3 -m unittest discover -s tests -v
+python3 -O -m unittest discover -s tests -v
+node --test tests/js/deep.test.mjs
 ```
+
+## Pure-Static Web, Client JS & Python Verifier Best Practices
+
+- **100% Pure-Static Cloudflare Pages (`D1`/`D2`):** `site/` deploys to pure-static Cloudflare Pages with zero `_worker.js`, zero `wrangler.*`, zero Pages Functions (`functions/`), zero Workers/D1/R2/Crons, strictly `< 5,000` files, and `< 5 MiB` per file.
+- **Strict CSP & Trusted Types Report-Only (`site/_headers`):** Enforce zero `'unsafe-inline'`, `'unsafe-eval'`, or `'wasm-unsafe-eval'`, keep `script-src-attr 'none'`, `object-src 'none'`, `frame-ancestors 'none'`, `base-uri 'none'`, and `Content-Security-Policy-Report-Only: require-trusted-types-for 'script'; trusted-types 'none'`, lock `404.html` and `/region-unavailable/` to `script-src 'none'`, and follow RFC 9111 caching (never combining `s-maxage` with `stale-while-revalidate`).
+- **Single-Script Client JS & DOM-Sink Bans (`D5`):** Interactive HTML pages load a single deferred `/assets/js/deep.js?v=5` module (`0` `<script>` tags on `404.html` and `region-unavailable/index.html`; zero inline `<script>`, `<style>`, `style=`, or `on*=` attributes). `site/assets/js/deep.js` must use `textContent` and `createElement` exclusively — `scripts/verify_repo.py` bans `innerHTML`, `outerHTML`, `insertAdjacentHTML`, `document.write`, `document.writeln`, `createContextualFragment`, `DOMParser`, `eval`, `new Function`, and `setAttribute('on*'|'style')`. Run `node --test tests/js/deep.test.mjs` locally and target **Biome** or **Oxlint** static JS linting in CI.
+- **HTML, CSS & Python Verifier Standards:** Run `py scripts/verify_repo.py` (or `python3 scripts/verify_repo.py`) and `python -O` (`py -O -m unittest discover -s tests -v`) so runtime guards never depend on stripped `assert` statements, maintaining BOM-free UTF-8 with Unix LF (`\n`). Target CI quality gates add The Nu Html Checker (`vnu`) or `HTMLHint` for HTML5/ARIA validation, **Stylelint** (`stylelint-config-standard`) for `site/assets/css/deep.css`, **`ruff`** (`ruff check` + `ruff format --check`) for `scripts/` and `tests/`, and **`zizmor`** static workflow auditing across `.github/workflows/*.yml` (with full-SHA action pins and SHA-256 Git per `D9`).
 
 ## Licensing & Non-Affiliation
 
