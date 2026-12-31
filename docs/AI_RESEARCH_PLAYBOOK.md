@@ -1,6 +1,6 @@
 # AI Research Playbook
 
-This playbook helps **different AI models and agents**—each with different search, browsing, API, or social-media access—systematically discover, verify, and submit pull requests to **EyeEh-deep** (`https://github.com/TitanHold/EyeEh-deep`).
+This playbook helps **different AI models and agents**—each with different search, browsing, API, or social-media access—systematically discover, verify, and submit pull requests to **EyeEh-deep** (`https://github.com/EnhancedHeuristics/EyeEh-deep`).
 
 ## The Golden Rule Across All Models
 
@@ -12,7 +12,7 @@ Every discovery must pass a **two-stage pipeline**:
 ## Copy-Paste Master Prompt (Any Model)
 
 ```text
-You are contributing to https://github.com/TitanHold/EyeEh-deep (deep.eyeeh.ca).
+You are contributing to https://github.com/EnhancedHeuristics/EyeEh-deep (deep.eyeeh.ca).
 First inspect data/collections/<collection>/, docs/TAXONOMY.md, docs/ROADMAP.md, and AGENTS.md so you avoid duplicates and follow the exact schema.
 
 Goal: Find 5–15 real, verified open Canadian resources (starting with collection `toronto-3d`) that are NOT already indexed.

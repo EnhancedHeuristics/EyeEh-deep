@@ -7,8 +7,8 @@
     "description": "All endpoints are pre-generated pure-static files served from Cloudflare Pages with Access-Control-Allow-Origin: *, Cross-Origin-Resource-Policy: cross-origin, and zero Worker invocations.",
     "contact": {
       "name": "EyeEh-deep",
-      "email": "security@titanhold.ca",
-      "url": "https://github.com/TitanHold/EyeEh-deep"
+      "email": "security@enhancedheuristics.ca",
+      "url": "https://github.com/EnhancedHeuristics/EyeEh-deep"
     },
     "license": {
       "name": "Apache-2.0",

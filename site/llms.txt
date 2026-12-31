@@ -36,4 +36,4 @@
 - Saskatchewan Open Geospatial & Heritage Index (SK): https://deep.eyeeh.ca/v1/collections/saskatchewan-open-deep.json
 - Yukon Open Geospatial & Heritage Index (YT): https://deep.eyeeh.ca/v1/collections/yukon-open-deep.json
 - Atom Feed: https://deep.eyeeh.ca/feeds/updates.xml
-- Source Repository: https://github.com/TitanHold/EyeEh-deep
+- Source Repository: https://github.com/EnhancedHeuristics/EyeEh-deep

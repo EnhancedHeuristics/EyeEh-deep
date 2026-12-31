@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "site_origin": "https://deep.eyeeh.ca",
-  "repository": "https://github.com/TitanHold/EyeEh-deep",
+  "repository": "https://github.com/EnhancedHeuristics/EyeEh-deep",
   "geo_policy": "CA_only",
   "counts": {
     "collections": 27,
