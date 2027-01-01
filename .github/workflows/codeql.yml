@@ -9,15 +9,21 @@ on:
     - cron: "41 6 * * 1"
   workflow_dispatch:
 
-permissions:
-  security-events: write
-  actions: read
-  contents: read
+permissions: {}
+
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
 
 jobs:
   analyze:
     if: github.event.repository.private == false
     runs-on: ubuntu-latest
+    timeout-minutes: 30
+    permissions:
+      security-events: write
+      actions: read
+      contents: read
     strategy:
       fail-fast: false
       matrix:
