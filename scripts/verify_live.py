@@ -9,6 +9,7 @@ import json
 from pathlib import Path
 import sys
 import urllib.error
+import ssl
 import urllib.request
 import xml.etree.ElementTree as ET
 
@@ -143,7 +144,9 @@ def _run_probe(probe: Probe, timeout: float = 12.0) -> tuple[bool, str]:
     headers: dict[str, str] = {}
     body = b""
     try:
-        with urllib.request.urlopen(req, timeout=timeout) as resp:
+        ctx = ssl.create_default_context()
+        ctx.minimum_version = ssl.TLSVersion.TLSv1_2
+        with urllib.request.urlopen(req, timeout=timeout, context=ctx) as resp:
             status = int(resp.status)
             headers = {k.lower(): v for k, v in resp.headers.items()}
             body = resp.read(512 * 1024)

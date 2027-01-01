@@ -248,7 +248,7 @@
   function loadEntries() {
     if (!entriesPromise) {
       entriesPromise = window
-        .fetch(ENTRIES_URL, { method: "GET" })
+        .fetch(ENTRIES_URL, { method: "GET", signal: (typeof AbortSignal !== "undefined" && typeof AbortSignal.timeout === "function") ? AbortSignal.timeout(15000) : undefined })
         .then(function (r) {
           if (!r.ok) {
             throw new Error("HTTP " + r.status);

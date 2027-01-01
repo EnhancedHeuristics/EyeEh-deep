@@ -53,7 +53,7 @@ Every human contributor, maintainer, and automated AI agent working on **EyeEh-d
 
 11. **`D11` — Non-Affiliation & Public Contact Policy:**
     - Display an explicit non-affiliation disclaimer: EyeEh-deep is an independent public-interest project and is not affiliated with, endorsed by, or sponsored by the Government of Canada, any provincial/territorial/municipal government, or any indexed third-party creator.
-    - Public contact: `+1 (437) 332-1211` (Telegram `TitanHoldCA` / Signal) and `security@enhancedheuristics.ca` only.
+    - Public contact: `+1 (437) 332-1211` (Signal / Telegram) and `security@enhancedheuristics.ca` only.
 
 12. **`D12` — Protected Title Restriction:**
     - Never refer to Andrew Paolucci (or use the legally protected Canadian title or any compound/French variant anywhere in repository copy, docs, code, comments, or metadata). Enforced automatically by `scripts/verify_repo.py`.

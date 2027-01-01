@@ -48,6 +48,13 @@ jobs:
       - name: Run frontend JS unit tests
         run: node --test tests/js/deep.test.mjs
 
+      - name: Install Wrangler CLI (isolated, zero Cloudflare secrets)
+        env:
+          NPM_CONFIG_IGNORE_SCRIPTS: "true"
+        run: |
+          mkdir -p "${RUNNER_TEMP}/wrangler-bin"
+          npm --prefix "${RUNNER_TEMP}/wrangler-bin" install --no-save --ignore-scripts wrangler@4.173.1
+
       - name: Deploy Pages (eyeeh-deep)
         env:
           CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
@@ -57,7 +64,7 @@ jobs:
             echo "::notice::Skipping Pages deploy (CLOUDFLARE_API_TOKEN or CLOUDFLARE_ACCOUNT_ID secret not set)."
             exit 0
           fi
-          npx --yes wrangler@4.173.1 pages deploy site \
+          "${RUNNER_TEMP}/wrangler-bin/node_modules/.bin/wrangler" pages deploy site \
             --project-name=eyeeh-deep \
             --branch=main \
             --commit-hash="${GITHUB_SHA}" \

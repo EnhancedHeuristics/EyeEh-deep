@@ -87,5 +87,5 @@ EyeEh-deep is an independent public-interest project and is **not affiliated wit
 
 - **Privacy Policy:** [https://eyeeh.ca/privacy/](https://eyeeh.ca/privacy/)
 - **Security Advisories:** [GitHub Private Vulnerability Reporting](https://github.com/EnhancedHeuristics/EyeEh-deep/security/advisories/new) or `security@enhancedheuristics.ca` (see [SECURITY.md](SECURITY.md))
-- **Direct Messaging:** `+1 (437) 332-1211` via Telegram ([`TitanHoldCA`](https://t.me/TitanHoldCA)) or Signal
+- **Direct Messaging:** `+1 (437) 332-1211` (Signal / Telegram)
 - **License:** Apache License 2.0 (see [LICENSE](LICENSE) and [NOTICE](NOTICE))

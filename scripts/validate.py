@@ -10,6 +10,7 @@ from pathlib import Path
 import sys
 import urllib.error
 import urllib.parse
+import ssl
 import urllib.request
 from typing import Any
 
@@ -62,7 +63,9 @@ def probe_url(url: str, timeout: float = 10.0) -> tuple[int | None, str]:
     for method in ("HEAD", "GET"):
         req = urllib.request.Request(url, headers=headers, method=method)
         try:
-            with urllib.request.urlopen(req, timeout=timeout) as resp:
+            ctx = ssl.create_default_context()
+            ctx.minimum_version = ssl.TLSVersion.TLSv1_2
+            with urllib.request.urlopen(req, timeout=timeout, context=ctx) as resp:
                 return resp.status, "ok"
         except urllib.error.HTTPError as exc:
             if method == "HEAD" and exc.code in (403, 405, 406):

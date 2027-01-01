@@ -7,7 +7,7 @@ Designed so dozens of humans and AI agents can contribute across Canadian collec
 ### 1. Fork & Branch
 
 ```bash
-git clone https://github.com/EnhancedHeuristics/EyeEh-deep.git
+git clone https://github.com/EnhancedHeuristics/EyeEh-deep
 cd EyeEh-deep
 git checkout -b add/<collection>-<entry-id>
 ```
@@ -32,7 +32,7 @@ Suggested branch prefixes:
 ```bash
 python3 scripts/validate.py
 python3 scripts/validate.py --check-urls   # optional polite HTTPS probe
-python3 scripts/build_catalog.py --out-catalog /tmp/catalog-preview.md
+python3 scripts/build_catalog.py --check   # or --out-catalog <temp-dir>/catalog-preview.md
 python3 scripts/build_site.py --check
 python3 scripts/verify_repo.py
 python3 -m unittest discover -s tests -v

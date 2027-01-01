@@ -37,7 +37,7 @@ To launch a new regional, civic, cultural, heritage, or thematic collection (e.g
 ```bash
 python3 scripts/validate.py
 python3 scripts/validate.py --check-urls   # optional polite HTTPS reachability probe
-python3 scripts/build_catalog.py --out-catalog /tmp/catalog-preview.md
+python3 scripts/build_catalog.py --check   # or --out-catalog <temp-dir>/catalog-preview.md
 python3 scripts/build_site.py --check
 python3 scripts/verify_repo.py
 python3 -O -m unittest discover -s tests -v

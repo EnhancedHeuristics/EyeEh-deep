@@ -275,7 +275,7 @@ def _render_footer() -> str:
         '<span aria-hidden="true">&middot;</span>'
         '<a href="mailto:security@enhancedheuristics.ca">security@enhancedheuristics.ca</a>'
         '<span aria-hidden="true">&middot;</span>'
-        '<span>+1 (437) 332-1211 (<a href="https://t.me/TitanHoldCA" rel="noopener noreferrer">Telegram TitanHoldCA</a> / Signal)</span>'
+        '<span>+1 (437) 332-1211 (Signal / Telegram)</span>'
         '<span aria-hidden="true">&middot;</span>'
         f'<a href="{REPO_URL}" rel="noopener noreferrer">GitHub</a>'
         '<span aria-hidden="true">&middot;</span>'

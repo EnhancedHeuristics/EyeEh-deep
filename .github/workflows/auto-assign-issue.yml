@@ -1,0 +1,19 @@
+name: Auto-Assign Issue
+
+on:
+  issues:
+    types: [opened]
+
+permissions: {}
+
+concurrency:
+  group: auto-assign-${{ github.event.issue.number || github.run_id }}
+  cancel-in-progress: false
+
+jobs:
+  assign:
+    permissions:
+      issues: write
+    uses: EnhancedHeuristics/.github/.github/workflows/auto-assign-issue.yml@0919cb1b70ffc3b64c9149d931772dbd218f1a68af4cc96ebca86e85c53b5c95 # zizmor: ignore[unpinned-uses] 64-char Git SHA-256 commit OID
+    with:
+      assignees: adpaolucci

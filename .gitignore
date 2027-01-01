@@ -6,3 +6,10 @@ __pycache__/
 output/
 .DS_Store
 Thumbs.db
+.env
+.env.*
+!.env.example
+.dev.vars*
+*.pem
+*.key
+node_modules/
